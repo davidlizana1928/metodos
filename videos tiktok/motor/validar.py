@@ -9,6 +9,8 @@ Revisa:
   - Look por fotograma (1 por segundo): saturación media, luminosidad y contraste dentro de rango.
   - Quietud: ningún tramo de más de 3 s sin cambio visible (solo video).
   - Duración: 61 s mínimo, objetivo 70 a 90 s (solo video).
+Opción --fundidos T1,T2,…: segundos donde empieza un fundido entre planos; el segundo que cae dentro
+de ese fundido (0,35 s) queda fuera de la medición de look, porque mezcla dos imágenes.
 Opción --sala INI-FIN[,INI-FIN]: tramos (en segundos) que muestran la sala de cine de la marca;
 ahí el contraste mínimo es CONTRASTE_SALA (la sala es oscura por diseño, ESTILO.md §7.1 punto 8).
 Sale con código 1 si algo falla. La revisión visual de §7.1 (forma humana, escala,
@@ -64,6 +66,11 @@ def main():
             a, b = tramo.split("-")
             salas.append((float(a), float(b)))
 
+    fundidos = [float(x) for x in sys.argv[sys.argv.index("--fundidos") + 1].split(",")] if "--fundidos" in sys.argv else []
+
+    def en_fundido(seg):
+        return seg is not None and any(seg - 0.4 <= t <= seg + 1.0 for t in fundidos)
+
     def en_sala(seg):
         return seg is not None and any(a <= seg <= b for a, b in salas)
     fallas = []
@@ -83,13 +90,15 @@ def main():
         for i, c in enumerate(cuadros):
             sat, luma, con = look(Image.open(c))
             malo = []
-            if not SAT_MIN <= sat <= SAT_MAX:
-                malo.append(f"saturación {sat:.2f}")
             if es_video:
                 seg = float(i)
             else:
                 m = re.search(r"at-([0-9.]+)s", c.name)
                 seg = float(m.group(1)) if m else None
+            if en_fundido(seg):
+                continue
+            if not SAT_MIN <= sat <= SAT_MAX:
+                malo.append(f"saturación {sat:.2f}")
             if con < (CONTRASTE_SALA if en_sala(seg) else CONTRASTE_MIN):
                 malo.append(f"contraste {con:.0f}")
             if not LUMA_MIN <= luma <= LUMA_MAX:

@@ -521,7 +521,7 @@ def build():
 
     # 12 · la noche de la propuesta (frases 26-27)
     ini, fin = f(26)[0], f(28)[0]
-    plano("p12", ini, fin, escena_calle_noche(), {"scale": 1.0, "y": 0}, {"scale": 1.12, "y": -60})
+    plano("p12", ini, fin, escena_calle_noche(), {"scale": 1.0, "y": 0, "x": 40}, {"scale": 1.24, "y": -120, "x": -60})
     t_v = palabra(27, "versión")
     tw(f'tl.fromTo("#cp12 .bomb",{{opacity:1}},{{opacity:.35,duration:.25,repeat:{int((fin-ini)/.25)-1},yoyo:true,stagger:{{each:.04,from:"random"}},ease:"none"}},{ini:.3f});')
     tw(f'tl.to("#cartel0",{{fill:"#7a3ad8",duration:.4}},{t_v:.3f});')
@@ -547,10 +547,10 @@ def build():
     plano("p14", ini, fin, sala_cine(d, pant, polvo_id="polvo14"), {"scale": 2.6, "y": 520}, {"scale": 1.0, "y": 0},
           pintura=False, ease="power2.out", cam_dur=1.3,
           extra_html='<div class="tarjeta-wrap"><div class="tarjeta" id="tarjeta" style="opacity:0"><div class="titulo">MARJORIE PRIME</div><div class="sub">2017</div></div></div>')
-    tw(f'tl.fromTo("#cp14",{{svgOrigin:"540 960",scale:1.0,y:0}},{{scale:1.12,y:-40,duration:{fin-ini-1.3:.3f},ease:"none",immediateRender:false}},{ini+1.3:.3f});')  # …y sigue avanzando lento
+    tw(f'tl.fromTo("#cp14",{{svgOrigin:"540 960",scale:1.0,y:0}},{{scale:1.22,y:-90,duration:{fin-ini-1.3:.3f},ease:"none",immediateRender:false}},{ini+1.3:.3f});')  # …y sigue avanzando lento
     tw(f'tl.fromTo("#p14r13holoN",{{opacity:.95}},{{opacity:.45,duration:.25,repeat:{int((fin-ini)/.25)-1},yoyo:true,ease:"steps(2)"}},{ini:.3f});')
     tw(f'tl.fromTo("#p14r13olasN",{{x:0}},{{x:-60,duration:{fin-ini:.3f},ease:"none"}},{ini:.3f});')
-    tw(f'tl.fromTo("#polvo14",{{x:0,y:0}},{{x:-110,y:50,duration:{fin-ini:.3f},ease:"none"}},{ini:.3f});')
+    tw(f'tl.fromTo("#polvo14",{{x:0,y:0}},{{x:-220,y:90,duration:{fin-ini:.3f},ease:"none"}},{ini:.3f});')
     tw(f'tl.fromTo("#tarjeta",{{opacity:0}},{{opacity:1,duration:.4,ease:"power1.out"}},{t_se:.3f});')
 
     audio = f'<audio id="voz" src="assets/audio/voz.mp3" data-start="0" data-duration="{TOTAL}" data-track-index="9"></audio>'
