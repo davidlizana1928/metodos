@@ -19,6 +19,7 @@ Meta: **5 videos al día sin saturar el uso**, con la calidad aprobada (Marjorie
 
 ## Flujo (5 pasos)
 
+0. **Sin guion:** usar la skill `resenas-cine-tiktok` del repositorio (no la de la cuenta), que deja `guion-voz.txt`, `guion-visual.txt` y `publicacion.txt` en `instrucciones/<nombre>/` listos para el paso 2. Pedido «reseña y video de [título]» = ese paso 0 + este flujo.
 1. **Guion** (`instrucciones/<AAAA-MM-DD-titulo>/`). Si el usuario trae guion de voz y guion visual (skill `resenas-cine-tiktok`), revisar solo contra `ESTILO.md` §6.1: «Imagina que…» con la paradoja, un hecho por frase (≤12 palabras), «Se trata de…» + «Si fueras tú, ¿…?», 215-280 palabras. Proponer cambios marcados en una lista corta y esperar el visto bueno.
 2. **Crear el proyecto** (un comando; voz Alex + proyecto + `build.py` con la firma armada):
    `python3 -I "videos tiktok/motor/nuevo.py" <nombre> <guion-voz.txt> "<TÍTULO EN CHILE>" <año>`
