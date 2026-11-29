@@ -87,6 +87,8 @@ def main():
             elif not DUR_OBJ[0] <= d <= DUR_OBJ[1]:
                 print(f"  aviso: fuera del objetivo {DUR_OBJ[0]:.0f}-{DUR_OBJ[1]:.0f} s")
             cuadros = fotogramas_de_video(ruta, 1, tmp / "1fps" if (tmp / "1fps").mkdir() is None else tmp)
+        if not cuadros:
+            sys.exit("FALLA: no hay fotogramas que validar")
         for i, c in enumerate(cuadros):
             sat, luma, con = look(Image.open(c))
             malo = []
