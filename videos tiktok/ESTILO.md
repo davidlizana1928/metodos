@@ -1,4 +1,4 @@
-# Estilo de la casa · versión 1.0
+# Estilo de la casa · versión 1.1
 
 Archivo vivo. Cada referencia nueva y cada corrección aprobada lo actualiza. Manda sobre cualquier valor por defecto de HyperFrames o Remotion.
 
@@ -36,6 +36,8 @@ Archivo vivo. Cada referencia nueva y cada corrección aprobada lo actualiza. Ma
 - **Texto, color y estructura los define Claude desde el guion** (decisión del usuario, 28-11-2026); el usuario revisa el resultado.
 - **Palabras de énfasis = la palabra exacta que dice la voz**, en el momento en que la dice, en formato banner (carmesí, Archivo Black), sobre una zona sin sujetos. Nada de sellos flotando sobre objetos ni palabras que la voz no dice (error «SECRETO»/«EDITADO», Marjorie Prime v1).
 - **Sin subtítulos continuos (decisión del usuario).** En pantalla solo aparecen **palabras de énfasis** (banner, sello o número) en los momentos clave. Su entrada se sincroniza con la palabra exacta usando `tiempos.json`.
+- **Fichas de interfaz (ref04):** tarjeta que explica **un dato de la película** (una regla del mundo, una cifra, un lugar, un plazo) en el momento en que la voz lo dice: título corto en mayúsculas + 2 a 6 palabras. Mismo diseño en todo el video, con los colores de la paleta de la película; entra con un pequeño rebote; nunca tapa rostros. Máximo una cada 10 s. Pieza: `Video.ficha()`.
+- **Paleta de la película (ref04):** 3 colores por video, sacados del tono y género de la película: **acento** (fichas, banner, detalles clave), **oscuro** (fondo de fichas) y **claro** (luces). Se definen una vez en `build.py` (`Video(paleta=…)`) junto a la paleta fija de la marca (sala, crema, Archivo Black).
 - **Zona segura TikTok:** texto entre 288 y 1248 px de alto, y entre 120 y 888 px de ancho.
 
 ## 5. Ritmo y movimiento
@@ -43,6 +45,7 @@ Archivo vivo. Cada referencia nueva y cada corrección aprobada lo actualiza. Ma
 - Cambio visual cada 2 a 3 s, en el tiempo fuerte de la música.
 - Fondo con avance lento continuo (zoom 1,00 → 1,06 por escena).
 - Acentos en contratiempos: micro-zoom de 2 a 3 % o sacudida leve.
+- **Ritmo según el género (ref04):** cambio visual cada **1,5 a 2 s** en acción y suspenso, **2 a 2,5 s** en ciencia ficción y aventura, **2,5 a 3 s** en drama y romance; en terror, lento hasta el susto y rápido después. Se fija una vez por video según la ficha.
 - **Nada queda quieto más de 3 s**, tampoco el cierre: la sala final sigue con un avance lento, polvo en el haz del proyector o luz de la pantalla que cambia.
 - **Dinamismo obligatorio:** el video nunca se siente detenido. En cada escena se mueven al menos 2 cosas a la vez (cámara y algo del lugar).
 - Entre lugares se prefiere el **movimiento de cámara continuo** (paneo, entrada por una ventana o pantalla) al corte duro. Referencia: ref01 tuvo 8 cortes duros en 74 s.
@@ -67,6 +70,11 @@ La estructura de §1 y §6 no cambia. Dentro de ella, la historia se explica as�
 5. **Números concretos** cuando la historia los tiene (años, días, personas), siempre con 2 fuentes.
 6. **Cada frase tiene su imagen literal:** lo que la voz nombra, la pantalla lo muestra en ese momento. Si una frase no se puede dibujar, se reescribe.
 7. **Cambiar de escala para explicar:** personaje → mapa o vista desde arriba → plano general → detalle. El mapa explica dónde y cómo; el detalle, por qué importa.
+
+### 6.1 b Gancho y voz (ref04)
+
+- **Gancho:** en las primeras 10 palabras de «Imagina que…» va la promesa completa del video: la situación más extrema de la película, dicha en concreto. El primer fotograma ya la muestra (texto del gancho + imagen literal).
+- **Voz continua:** sin silencios de más de 0,4 s salvo el segundo final; las pausas «…» se usan solo donde cambia la historia.
 
 ### 6.2 Hilo narrativo que retiene (ref03)
 
@@ -132,7 +140,7 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 
 ## 9. Historial de cambios
 
-- v0 (28-11-2026): estilo base tomado de la skill «resenas-cine-tiktok». Plantilla de prueba en `motor/plantilla/`.
+- v0 (28-11-2026): estilo base tomado de la skill «guion-pelicula». Plantilla de prueba en `motor/plantilla/`.
 - v0.1 (28-11-2026): **aprobados** texto, color, tipografía y posición de la plantilla v0. Se agrega el lenguaje visual ilustrativo 2D/3D (§7).
 - v0.2 (28-11-2026): ref01. Estructura narrativa aprobada (§6), nivel de diseño mínimo (§7.1), nada quieto más de 3 s y transiciones con movimiento de cámara (§5).
 - v0.3 (28-11-2026): duración 61 s mínimo y objetivo 70-90 s; voz Alex; dinamismo obligatorio; acabado preferido pintura digital o 2D con volumen; look vívido con rangos medibles; validación por fotograma (§7.2).
@@ -143,3 +151,4 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - v0.8 (28-11-2026): acabado mixto (fondos pintados realistas + personajes 2D con volumen); integración por luz, sombra y velo; aprendizajes de generación de fondos en el registro de errores.
 - v0.9 (28-11-2026): vuelta al 2D con volumen en código (v2). Fondos con IA descartados por alucinaciones e incoherencias.
 - v1.0 (30-11-2026): ref03 (Instagram, descrita por el usuario). Hilo narrativo que retiene (§6.2) y coherencia visual con ficha de continuidad (§7.1 b).
+- v1.1 (30-11-2026): ref04. Gancho con la promesa en 10 palabras y voz continua (§6.1 b); fichas de interfaz y paleta de 3 colores por película (§4); ritmo según el género (§5). Del ref04 no se toma: presentador fijo, subtítulos continuos, llamado a comentar.

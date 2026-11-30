@@ -1,4 +1,4 @@
-"""Ensamblador reutilizable de videos 9:16 (HyperFrames + GSAP) para la skill video-resena-tiktok.
+"""Ensamblador reutilizable de videos 9:16 (HyperFrames + GSAP) para la skill video-pelicula.
 
 Uso típico en motor/proyectos/<slug>/build.py:
 
@@ -14,6 +14,7 @@ Reglas incorporadas (ESTILO.md): fundido de 0,35 s entre planos, cámara con svg
 grano sobre todo el cuadro, banners en la palabra exacta, timeline determinista.
 """
 import json
+import math
 import pathlib
 import sys
 
@@ -21,6 +22,10 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "biblioteca"))
 from svgkit import Defs  # noqa: E402
 
 FUNDIDO = 0.35
+# Segundos por cambio visual según el género (ESTILO §5). Terror: base lenta; acelerar a mano tras el susto.
+RITMOS = {"accion": (1.5, 2.0), "suspenso": (1.5, 2.0), "thriller": (1.5, 2.0), "ciencia ficcion": (2.0, 2.5),
+          "aventura": (2.0, 2.5), "fantasia": (2.0, 2.5), "animacion": (2.0, 2.5), "drama": (2.5, 3.0),
+          "romance": (2.5, 3.0), "comedia": (2.0, 2.5), "terror": (2.5, 3.0)}
 CSS = """
 :root{--mostaza:#e0a526;--carmesi:#7a1020;--crema:#f4ead2}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -36,12 +41,22 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0a0608}
 .tarjeta-wrap{position:absolute;left:120px;right:192px;top:300px}
 .tarjeta{background:rgba(8,16,18,.72);padding:34px 40px 30px;text-align:center;border-top:6px solid var(--mostaza)}
 .tarjeta .titulo{font-family:"Archivo Black";color:var(--crema);font-size:84px;line-height:1}
+.ficha-wrap{position:absolute;left:120px;right:192px;display:flex}
+.ficha{background:var(--oscuro,#14202a);border-left:10px solid var(--acento,#e0a526);border-radius:18px;padding:22px 30px 20px;box-shadow:0 14px 40px rgba(0,0,0,.45);max-width:760px}
+.ficha .t{font-family:"Oswald";color:var(--acento,#e0a526);font-size:34px;letter-spacing:.1em;text-transform:uppercase}
+.ficha .x{font-family:"Archivo Black";color:var(--crema);font-size:50px;line-height:1.08;margin-top:6px}
 .tarjeta .sub{font-family:"Oswald";color:var(--mostaza);font-size:40px;margin-top:14px;letter-spacing:.08em}
 """
 
 
 class Video:
-    def __init__(self, proyecto, tiempos_json, silencio_final=1.0, prefijo="m"):
+    def __init__(self, proyecto, tiempos_json, silencio_final=1.0, prefijo="m", paleta=None, genero="drama"):
+        """paleta: colores de la película (ESTILO §4 b), ej. {"acento": "#e05a2a", "oscuro": "#14202a"}.
+        genero: fija el ritmo (RITMOS); escribir() agrega micro-acentos donde falten cambios visuales."""
+        self.paleta = paleta or {}
+        self.genero = genero
+        self.ritmo = RITMOS.get(genero, (2.0, 2.5))
+        self.intervalos = []
         self.dir = pathlib.Path(proyecto)
         self.tiempos = json.load(open(tiempos_json, encoding="utf-8"))
         self.total = round(self.tiempos[-1]["fin"] + silencio_final, 3)
@@ -73,6 +88,7 @@ class Video:
         """Un plano con cámara: entra con fundido sobre el anterior (salvo el primero)."""
         dur = fin - ini + (FUNDIDO if fin < self.total - 0.01 else 0)
         self.inicios.append(round(ini, 3))
+        self.intervalos.append((pid, ini, fin))
         self.planos.append(f'<div id="{pid}" class="clip esc" data-start="{ini:.3f}" data-duration="{dur:.3f}" data-track-index="0">'
                            f'{self.lienzo(contenido, "c" + pid, pintura)}{extra_html}</div>')
         de = ",".join(f"{k}:{v}" for k, v in cam_de.items())
@@ -88,6 +104,14 @@ class Video:
         self.tw(f'tl.to("#{bid}",{{opacity:0,duration:.15}},{hasta:.3f});')
         return f'<div class="banner-wrap" style="top:{top}px"><div class="banner" id="{bid}" style="opacity:0">{texto}</div></div>'
 
+    def ficha(self, fid, titulo, texto, n_frase, palabra_txt, top, hasta):
+        """Ficha de interfaz (ESTILO §4 b): explica UN dato de la película en la palabra exacta. Mismo diseño en todo el video."""
+        t = self.palabra(n_frase, palabra_txt)
+        self.tw(f'tl.fromTo("#{fid}",{{opacity:0,y:24,scale:.92}},{{opacity:1,y:0,scale:1,duration:.35,ease:"back.out(1.7)"}},{t:.3f});')
+        self.tw(f'tl.to("#{fid}",{{opacity:0,y:-12,duration:.2}},{hasta:.3f});')
+        return (f'<div class="ficha-wrap" style="top:{top}px"><div class="ficha" id="{fid}" style="opacity:0">'
+                f'<div class="t">{titulo}</div><div class="x">{texto}</div></div></div>')
+
     def gancho_html(self, texto_html, hasta):
         self.tw('tl.fromTo("#gancho",{opacity:0,y:30},{opacity:1,y:0,duration:.3,ease:"power3.out"},0);')
         self.tw(f'tl.to("#gancho",{{opacity:0,duration:.25}},{hasta:.3f});')
@@ -98,13 +122,36 @@ class Video:
         return (f'<div class="tarjeta-wrap"><div class="tarjeta" id="tarjeta" style="opacity:0">'
                 f'<div class="titulo">{titulo}</div><div class="sub">{sub}</div></div></div>')
 
+    # -- ritmo automático
+    def _acentos_ritmo(self):
+        """Donde pasan más de ritmo_max s sin un cambio (inicio de un movimiento o aparición), agrega un
+        micro-zoom de 2,5 % sobre el plano (acento de montaje permitido por ESTILO §5). Devuelve cuántos agregó."""
+        import re
+        eventos = sorted(float(m.group(1)) for t in self.tws for m in [re.search(r",([0-9.]+)\);$", t)] if m)
+        lo, hi = self.ritmo
+        paso = (lo + hi) / 2
+        n = 0
+        for pid, ini, fin in self.intervalos:
+            evs = sorted({ini} | {e for e in eventos if ini <= e < fin} | {fin})
+            for a, b in zip(evs, evs[1:]):
+                if b - a <= hi:
+                    continue
+                k = math.ceil((b - a) / paso) - 1  # acentos repartidos parejos: ningún hueco supera «paso»
+                for j in range(1, k + 1):
+                    t = a + (b - a) * j / (k + 1)
+                    self.tws.append(f'tl.fromTo("#{pid}",{{scale:1}},{{scale:1.025,duration:.22,yoyo:true,repeat:1,'
+                                    f'ease:"sine.inOut",immediateRender:false}},{t:.3f});')
+                    n += 1
+        return n
+
     # -- salida
     def escribir(self, audio="assets/audio/voz.mp3"):
+        acentos = self._acentos_ritmo()
         page = f"""<!doctype html>
 <html lang="es" data-resolution="portrait">
 <head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-<style>{CSS}</style></head>
+<style>{CSS}:root{{{";".join(f"--{k}:{v}" for k, v in self.paleta.items())}}}</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute"><defs>{self.d.render()}</defs></svg>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{self.total}" data-width="1080" data-height="1920">
@@ -122,4 +169,8 @@ tl.seek(0);
 """
         (self.dir / "index.html").write_text(page, encoding="utf-8")
         (self.dir / "fundidos.txt").write_text(",".join(f"{t:.3f}" for t in self.inicios), encoding="utf-8")
-        print(f"index.html: {len(page) // 1024} KB · {self.total} s · {len(self.planos)} planos")
+        json.dump({"genero": self.genero, "ritmo": self.ritmo, "acentos": acentos, "paleta": self.paleta,
+                   "planos": [[p, round(a, 3), round(b, 3)] for p, a, b in self.intervalos]},
+                  open(self.dir / "ritmo.json", "w"), ensure_ascii=False)
+        print(f"index.html: {len(page) // 1024} KB · {self.total} s · {len(self.planos)} planos · "
+              f"ritmo {self.genero} {self.ritmo[0]}-{self.ritmo[1]} s · {acentos} acentos automáticos")

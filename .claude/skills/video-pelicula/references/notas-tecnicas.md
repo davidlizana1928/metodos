@@ -7,7 +7,7 @@ Leer solo cuando algo falla: red y HeyGen, GSAP y transform, mix-blend, svgOrigi
 
 Convierte un guion en un video ilustrativo listo para publicar, con la firma del canal. Las ilustraciones y la animación se construyen en código (SVG, CSS, Three.js), no se graban: cada pieza es diseño gráfico 2D o 3D. Trabaja en tres pasos con aprobación del usuario entre ellos: **fotogramas → correcciones → exportable**.
 
-El contenido (ficha, guion de voz, guion visual) lo produce la skill `resenas-cine-tiktok`. Esta skill edita, anima y exporta. Si el usuario no trae guion, se genera primero con esa skill.
+El contenido (ficha, guion de voz, guion visual) lo produce la skill `guion-pelicula`. Esta skill edita, anima y exporta. Si el usuario no trae guion, se genera primero con esa skill.
 
 ## 0. Rutas
 
@@ -137,7 +137,7 @@ Misma calidad, menos vueltas de Claude:
 
 1. Render: `npx hyperframes render -o "videos tiktok/exportables/<AAAA-MM-DD-titulo>.mp4"` (1080×1920, 30 fps).
 2. `validar.py` sobre el MP4: duración (61 s mínimo, objetivo 70 a 90 s), sin tramos quietos de más de 3 s, look en rango. Con ffprobe: 1080×1920 y audio presente. Si falla, se corrige antes de entregar.
-3. Escribir al lado `<AAAA-MM-DD-titulo>.txt` con descripción, hashtags y comentario fijado (formato de `resenas-cine-tiktok` §9).
+3. Escribir al lado `<AAAA-MM-DD-titulo>.txt` con descripción, hashtags y comentario fijado (formato de `guion-pelicula` §9).
 4. Commit y push de `exportables/`, `ESTILO.md` y el proyecto.
 
 ## 5. Analizar una referencia
