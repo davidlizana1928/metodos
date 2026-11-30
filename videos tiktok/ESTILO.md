@@ -1,4 +1,21 @@
-# Estilo de la casa · versión 1.2
+# Estilo de la casa · versión 2.0
+
+## 0. Estilo vigente: Sci-Fi Sitcom Toon (lemo-opuscar) · desde el 30-11-2026
+
+Manda sobre las secciones visuales de abajo (§2-§5 y §7 eran del 2D con volumen de HyperFrames, hoy archivado). Siguen vigentes: la firma (§1), la duración (§1.1), la narración (§6, §6.1, §6.1 b, §6.2), la coherencia (§7.1 b), el protagonista ancla (§7.1 c), el ritmo según el género y el registro de errores.
+
+- **Motor:** `videos tiktok/motor-toon/` sobre la librería lemo-opuscar (`~/lemo-opuscar`, estilo `scifi-toon`). Invariantes del estilo: `~/lemo-opuscar/styles/scifi-toon/STYLE.md` (línea gruesa casi negra que "hierve" a 12 fps, colores planos con sombras duras sin degradados, ojos grandes blancos con pupila chica, bocas elásticas, cielos en bandas planas, personajes a 12 fps y cámara a 24 fps, anticipación y squash & stretch).
+- **Firma (igual que antes, redibujada):** sala de cine con el Espectador de espaldas y la historia ya en la pantalla → la cámara entra a la pantalla → historia → la cámara sale a la sala → tarjeta del título en «Se trata de» → pregunta final. El Espectador solo aparece en la sala.
+- **Voz:** narrador Alex (`em_alex`), sin diálogos del dúo.
+- **Subtítulos (decisión del usuario, 30-11-2026):** los del estilo, en todo el video: Baloo 2 ExtraBold blanco con contorno negro y la pastilla «NARRADOR» en el color de acento; a 1300 px de alto (sobre la zona de la app).
+- **Música y efectos:** música sintetizada por tramo (`musica.py`: intro, tema, tensión, calma, pánico, silencio, final; theremín, bajo analógico, arpegio, batería retro) bajo la voz (−7 dB) y efectos sintetizados (portal, whoosh, golpe del título). Master a −14 LUFS. El silencio también es una pista: se usa en la revelación.
+- **Paleta:** una paleta de 3 a 5 colores por lugar, muy distinta del lugar anterior en tono y valor; la línea y el blanco de los ojos nunca cambian. El color del portal es solo del portal (nada más brilla con él). La paleta de la película (acento, oscuro, claro) va en `PALETA` de `pelicula.js`.
+- **Transiciones:** corte duro o remolino del portal (al cambiar de lugar o saltar en el tiempo). Sin fundidos.
+- **Gramática de cámara:** plano medio de dos, corte duro a primer plano en una interrupción, inserto de objeto para el detalle absurdo, primer plano de reacción después de cada imagen absurda, temblor corto en la palabra clave, empuje muy lento en el silencio.
+- **Textos:** etiqueta de terminal VT323 escrita letra a letra arriba a la izquierda (cabecera de lugar y tiempo, o un dato); título en letras gruesas Bungee con sombra dura en el color oscuro, que entra a 12 fps en el golpe musical.
+- **Personajes:** siluetas que se leen en negro; cada protagonista con una idea de vestuario propia; nunca copiar personajes, colores ni objetos de series existentes (ni el portal de ninguna).
+- **Rendimiento:** revisión en ~5 s (`revisar.py`) y render final en ~1,5 min (`exportar.py`).
+
 
 Archivo vivo. Cada referencia nueva y cada corrección aprobada lo actualiza. Manda sobre cualquier valor por defecto de HyperFrames o Remotion.
 
@@ -161,3 +178,4 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - v1.0 (30-11-2026): ref03 (Instagram, descrita por el usuario). Hilo narrativo que retiene (§6.2) y coherencia visual con ficha de continuidad (§7.1 b).
 - v1.1 (30-11-2026): ref04. Gancho con la promesa en 10 palabras y voz continua (§6.1 b); fichas de interfaz y paleta de 3 colores por película (§4); ritmo según el género (§5). Del ref04 no se toma: presentador fijo, subtítulos continuos, llamado a comentar.
 - v1.2 (30-11-2026): ref05. Protagonista ancla y foco teatral (§7.1 c); etiquetas ancladas con rol, cabeceras de lugar y tiempo, un solo texto a la vez (§4).
+- v2.0 (30-11-2026): cambio completo al estilo Sci-Fi Sitcom Toon de lemo-opuscar (§0): motor-toon, subtítulos del estilo, música y efectos sintetizados, paleta por lugar, transiciones por corte o portal. Firma, narración, coherencia y ritmo se mantienen. El 2D con volumen de HyperFrames queda archivado.
