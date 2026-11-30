@@ -36,12 +36,18 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0a0608}
 .tarjeta-wrap{position:absolute;left:120px;right:192px;top:300px}
 .tarjeta{background:rgba(8,16,18,.72);padding:34px 40px 30px;text-align:center;border-top:6px solid var(--mostaza)}
 .tarjeta .titulo{font-family:"Archivo Black";color:var(--crema);font-size:84px;line-height:1}
+.ficha-wrap{position:absolute;left:120px;right:192px;display:flex}
+.ficha{background:var(--oscuro,#14202a);border-left:10px solid var(--acento,#e0a526);border-radius:18px;padding:22px 30px 20px;box-shadow:0 14px 40px rgba(0,0,0,.45);max-width:760px}
+.ficha .t{font-family:"Oswald";color:var(--acento,#e0a526);font-size:34px;letter-spacing:.1em;text-transform:uppercase}
+.ficha .x{font-family:"Archivo Black";color:var(--crema);font-size:50px;line-height:1.08;margin-top:6px}
 .tarjeta .sub{font-family:"Oswald";color:var(--mostaza);font-size:40px;margin-top:14px;letter-spacing:.08em}
 """
 
 
 class Video:
-    def __init__(self, proyecto, tiempos_json, silencio_final=1.0, prefijo="m"):
+    def __init__(self, proyecto, tiempos_json, silencio_final=1.0, prefijo="m", paleta=None):
+        """paleta: colores de la película (ESTILO §4 b), ej. {"acento": "#e05a2a", "oscuro": "#14202a"}."""
+        self.paleta = paleta or {}
         self.dir = pathlib.Path(proyecto)
         self.tiempos = json.load(open(tiempos_json, encoding="utf-8"))
         self.total = round(self.tiempos[-1]["fin"] + silencio_final, 3)
@@ -88,6 +94,14 @@ class Video:
         self.tw(f'tl.to("#{bid}",{{opacity:0,duration:.15}},{hasta:.3f});')
         return f'<div class="banner-wrap" style="top:{top}px"><div class="banner" id="{bid}" style="opacity:0">{texto}</div></div>'
 
+    def ficha(self, fid, titulo, texto, n_frase, palabra_txt, top, hasta):
+        """Ficha de interfaz (ESTILO §4 b): explica UN dato de la película en la palabra exacta. Mismo diseño en todo el video."""
+        t = self.palabra(n_frase, palabra_txt)
+        self.tw(f'tl.fromTo("#{fid}",{{opacity:0,y:24,scale:.92}},{{opacity:1,y:0,scale:1,duration:.35,ease:"back.out(1.7)"}},{t:.3f});')
+        self.tw(f'tl.to("#{fid}",{{opacity:0,y:-12,duration:.2}},{hasta:.3f});')
+        return (f'<div class="ficha-wrap" style="top:{top}px"><div class="ficha" id="{fid}" style="opacity:0">'
+                f'<div class="t">{titulo}</div><div class="x">{texto}</div></div></div>')
+
     def gancho_html(self, texto_html, hasta):
         self.tw('tl.fromTo("#gancho",{opacity:0,y:30},{opacity:1,y:0,duration:.3,ease:"power3.out"},0);')
         self.tw(f'tl.to("#gancho",{{opacity:0,duration:.25}},{hasta:.3f});')
@@ -104,7 +118,7 @@ class Video:
 <html lang="es" data-resolution="portrait">
 <head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-<style>{CSS}</style></head>
+<style>{CSS}:root{{{";".join(f"--{k}:{v}" for k, v in self.paleta.items())}}}</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute"><defs>{self.d.render()}</defs></svg>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{self.total}" data-width="1080" data-height="1920">

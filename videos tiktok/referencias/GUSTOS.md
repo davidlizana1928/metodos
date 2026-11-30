@@ -58,3 +58,9 @@ Plantilla:
 - No se pudo descargar (Instagram bloqueado por la red y sin grabación de pantalla); el usuario describió lo que le gusta.
 - Te gusta: el hilo narrativo coherente que, después del gancho de 3 s, mantiene la atención todo el video; y el diseño gráfico coherente: un elemento que se repite entre escenas se ve igual y consistente.
 - Pasa al estilo como: ESTILO §6.2 «Hilo narrativo que retiene» y §7.1 b «Coherencia visual» (v1.0).
+
+## ref04 · 2026-11-30-ref04.mp4 · 30-11-2026
+- Video de 54 s sobre una skill de Claude que hace reels con código: 3 mitos numerados, presentador ilustrado fijo, fichas de interfaz, paleta crema/naranja/azul oscuro, 19 cortes (uno cada 2,8 s), voz continua (2 silencios).
+- Te gusta (aplicado solo a películas): el gancho, la voz continua, la paleta corta acorde, las fichas de interfaz acordes, el ritmo acorde y la coherencia.
+- No se toma: presentador fijo, subtítulos continuos, llamado a comentar a cambio de algo.
+- Pasa al estilo como: ESTILO v1.1 (§4, §5, §6.1 b).

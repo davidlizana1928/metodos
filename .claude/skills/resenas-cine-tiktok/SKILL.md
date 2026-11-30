@@ -234,6 +234,12 @@ GUION VISUAL
 NOTAS DE PRODUCCIÓN
 - Tiempos aproximados, montaje con la voz primero, ritmo, estilo, el Espectador y las reglas de imagen de la sección 3.
 
+PALETA Y RITMO
+- Paleta de la película: acento, oscuro y claro (hex), según tono y género. Ritmo: segundos por cambio visual según ESTILO.md §5.
+
+FICHAS DE INTERFAZ
+- [frase exacta] → TÍTULO / 2 a 6 palabras (un dato de la historia; máx. una cada 10 s).
+
 ELEMENTOS RECURRENTES
 - [Objeto o lugar que se repite]: forma, colores, tamaño y en qué escenas aparece. Se dibuja idéntico cada vez (ESTILO.md §7.1 b).
 
