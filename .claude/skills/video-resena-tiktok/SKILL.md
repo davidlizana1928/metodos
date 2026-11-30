@@ -29,6 +29,7 @@ Meta: **5 videos al día sin saturar el uso**, con la calidad aprobada (Marjorie
    - Escenas de videos anteriores en `motor/proyectos/*/build.py` (ej.: comedor, cocina, terraza, pared de fotos en Marjorie Prime).
    - `ensamble.Video`: `plano`, `banner` (palabra exacta que dice la voz), `gancho_html`, `tarjeta_html`, `tw`.
    Escenario nuevo que sirva para otros videos → agregarlo a `escenarios.py` sin personajes.
+   **Ficha de continuidad** al principio de `build.py`: personajes, objetos recurrentes y lugares definidos una vez y reutilizados idénticos (ESTILO §7.1 b).
 4. **Revisar** (un comando: build + check + fotogramas + validación + hoja):
    `python3 -I "videos tiktok/motor/revisar.py" "videos tiktok/motor/proyectos/<nombre>" --sala 0-<fin sala inicial>,<inicio sala final>-<total>`
    Mirar `revision.jpg` una vez contra §7.1 y el registro de errores de `ESTILO.md`. Corregir y repetir (máx. 2 rondas). Enviar la hoja al usuario y esperar aprobación.

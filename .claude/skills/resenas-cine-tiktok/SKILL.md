@@ -136,6 +136,10 @@ Las palabras por bloque son orientativas; manda el total de la sección 2. Las f
 - Cada frase tiene una imagen literal posible: lo que la voz nombra se puede dibujar en ese momento.
 - Sin raya (—) ni estructuras «no es X, es Y».
 
+### 5.6 c Hilo que retiene
+
+Aplicar `videos tiktok/ESTILO.md` §6.2: una sola línea causal, una pregunta abierta en cada bloque, una escalada cada 10 a 15 s, y un detalle del inicio que vuelve en el clímax. Quitar toda frase que no cambie la historia.
+
 ### 5.7 Control antes de entregar
 
 1. Contar las palabras y los «…», y calcular la duración estimada con la fórmula de la sección 2.
@@ -229,6 +233,9 @@ GUION VISUAL
 
 NOTAS DE PRODUCCIÓN
 - Tiempos aproximados, montaje con la voz primero, ritmo, estilo, el Espectador y las reglas de imagen de la sección 3.
+
+ELEMENTOS RECURRENTES
+- [Objeto o lugar que se repite]: forma, colores, tamaño y en qué escenas aparece. Se dibuja idéntico cada vez (ESTILO.md §7.1 b).
 
 DESCRIPTORES DE PERSONAJES
 - [Rol]: edad adulta, pelo, ropa y rasgos distintivos, sin parecido con el actor. Se repite igual en cada escena para mantener la continuidad.

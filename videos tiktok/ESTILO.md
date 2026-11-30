@@ -1,4 +1,4 @@
-# Estilo de la casa · versión 0.9
+# Estilo de la casa · versión 1.0
 
 Archivo vivo. Cada referencia nueva y cada corrección aprobada lo actualiza. Manda sobre cualquier valor por defecto de HyperFrames o Remotion.
 
@@ -68,6 +68,15 @@ La estructura de §1 y §6 no cambia. Dentro de ella, la historia se explica as�
 6. **Cada frase tiene su imagen literal:** lo que la voz nombra, la pantalla lo muestra en ese momento. Si una frase no se puede dibujar, se reescribe.
 7. **Cambiar de escala para explicar:** personaje → mapa o vista desde arriba → plano general → detalle. El mapa explica dónde y cómo; el detalle, por qué importa.
 
+### 6.2 Hilo narrativo que retiene (ref03)
+
+El gancho atrapa en 3 s; el hilo retiene hasta el final.
+1. **Una sola línea causal:** cada frase nace de la anterior («por eso», «pero», «entonces», «y lo peor es que…»). Nada de hechos sueltos en lista.
+2. **Siempre una pregunta abierta:** cada bloque deja algo sin resolver que el siguiente responde, y abre otra. La última queda abierta en «Si fueras tú, ¿…?».
+3. **Escalada cada 10 a 15 s:** algo empeora o se revela.
+4. **Lo que se presenta, vuelve:** el objeto o detalle mostrado al inicio reaparece en el clímax (ej.: el marco boca abajo en Marjorie Prime).
+5. **Prueba de la frase:** si se quita una frase y la historia no pierde nada, sobra.
+
 ## 7. Lenguaje visual
 
 - **Tipo de video:** ilustrativo. Diseño gráfico 2D o 3D animado en código, no grabación.
@@ -100,6 +109,14 @@ Toda escena cumple estos puntos. Lo que no los cumple se rehace antes de mostrar
 13. **La luz sigue su fuente:** el haz del proyector va del proyector a la pantalla y la ilumina entera; no deja bordes ni líneas marcadas sobre la imagen proyectada.
 14. **Nada ajeno al video dentro del fotograma:** ni etiquetas de prueba, ni rótulos de comparación, ni marcas de agua. Las comparaciones se rotulan fuera de la imagen, en el mensaje.
 
+### 7.1 b Coherencia visual (ref03)
+
+1. **Ficha de continuidad por video:** cada personaje, objeto y lugar que se repite se define **una sola vez** en `build.py` (dict o función) y se reutiliza idéntico: misma ropa, colores, proporciones, peinado y accesorios.
+2. **Mismo lugar, misma composición:** los muebles y ventanas de un lugar quedan en la misma posición en todas sus escenas; solo cambian la luz (día o noche) y la cámara.
+3. **Objeto clave recurrente:** se presenta claro la primera vez y reaparece igual (forma, color y tamaño) cada vez que la historia lo necesita.
+4. **Paleta corta por video:** 5 o 6 colores principales, más la paleta de la marca; cada personaje conserva su color en todo el video.
+5. **Revisión:** en la hoja, comparar cada recurrente entre escenas antes de aprobar.
+
 ### 7.2 Validación por fotograma
 
 Ningún fotograma llega al usuario sin pasar dos filtros:
@@ -125,3 +142,4 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - v0.7 (28-11-2026): Marjorie Prime. Palabras de énfasis exactas y sincronizadas (sin sellos); texto, color y estructura desde el guion; cierre siempre en la sala; personajes con más masa; reglas 15-17; excepción de contraste para la sala.
 - v0.8 (28-11-2026): acabado mixto (fondos pintados realistas + personajes 2D con volumen); integración por luz, sombra y velo; aprendizajes de generación de fondos en el registro de errores.
 - v0.9 (28-11-2026): vuelta al 2D con volumen en código (v2). Fondos con IA descartados por alucinaciones e incoherencias.
+- v1.0 (30-11-2026): ref03 (Instagram, descrita por el usuario). Hilo narrativo que retiene (§6.2) y coherencia visual con ficha de continuidad (§7.1 b).
