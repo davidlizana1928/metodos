@@ -42,8 +42,12 @@ Texto plano, sin formato:
 GUION VISUAL
 [Título en Chile] ([año]) / Duración aprox. m:ss / Género / N escenas
 
-PALETA: acento #hex, oscuro #hex, claro #hex (según tono y género)
+PALETA: acento #hex, oscuro #hex, claro #hex (según tono y género) · PORTAL: 3 colores que nada más usa
 RITMO: un cambio visual cada X s
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- [Rol]: silueta, piel, peinado, ropa (colores hex) y una idea de vestuario propia. Sin parecido con actores ni con personajes de series existentes.
 
 ELEMENTOS RECURRENTES
 - [Personaje, objeto o lugar que se repite]: forma, colores, tamaño y escenas donde aparece. Idéntico cada vez.
@@ -56,13 +60,17 @@ FICHA: TÍTULO / 2 a 6 palabras (solo si aporta un dato; máx. una cada 10 s)
 ETIQUETA: [persona u objeto] → ROL / detalle (al presentarlo; nunca su nombre)
 CABECERA: LUGAR · TIEMPO (solo al cambiar de lugar o saltar en el tiempo)
 FOCO: sí (en escaladas y en el corte en suspenso)
+LUGAR: paleta de 3-5 colores, distinta del lugar anterior
+CORTE: duro o portal (remolino al cambiar de lugar o tiempo)
+MÚSICA: tema | tension | calma | panico | silencio (silencio en la revelación)
+REACCIÓN: primer plano de reacción después de cada imagen absurda
 TRANSICIÓN: a través de un objeto, una ventana o una pantalla
 ```
 
 - **Protagonista ancla:** el «tú» va al centro del cuadro en la mayoría de las escenas, siempre igual; el mundo cambia a su alrededor.
 - **Un solo texto a la vez** por escena: banner, ficha, etiqueta o cabecera.
 - **Identidad del canal:** la escena 1 es la sala de cine con el Espectador de espaldas mirando la pantalla, que ya muestra la historia; la última vuelve a la sala con la tarjeta del título. **El Espectador aparece solo en la sala** (inicio y final).
-- Escenas que se puedan dibujar en 2D con volumen: interiores, exteriores, calles, personas de perfil, sentadas, de pie o arrodilladas, objetos simples. Evitar multitudes, animales, vehículos complejos, primeros planos de rostros y texto dentro de la imagen.
+- Escenas que se puedan dibujar en el estilo Sci-Fi Sitcom Toon (línea gruesa, colores planos): interiores, exteriores, calles, personas en vista 3/4 de pie, sentadas o arrodilladas, objetos simples, criaturas raras. Evitar multitudes, vehículos complejos y texto dentro de la imagen.
 - Nada del desenlace en la imagen.
 
 ## 5. Publicación (`publicacion.txt`)

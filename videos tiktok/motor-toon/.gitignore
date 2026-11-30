@@ -1,0 +1,6 @@
+stills/
+out/
+*.wav
+!voz/voz.wav
+events.json
+revision.jpg

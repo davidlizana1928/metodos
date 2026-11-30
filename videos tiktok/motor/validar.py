@@ -77,7 +77,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         tmp = pathlib.Path(tmp)
         if ruta.is_dir():
-            cuadros, es_video = sorted(ruta.glob("*.png")), False
+            cuadros, es_video = sorted(ruta.glob("*.png")) or sorted(ruta.glob("t_*.jpg")), False
         else:
             es_video = True
             d = duracion(ruta)
@@ -95,7 +95,7 @@ def main():
             if es_video:
                 seg = float(i)
             else:
-                m = re.search(r"at-([0-9.]+)s", c.name)
+                m = re.search(r"at-([0-9.]+)s", c.name) or re.search(r"t_([0-9.]+)\.jpg", c.name)
                 seg = float(m.group(1)) if m else None
             if en_fundido(seg):
                 continue

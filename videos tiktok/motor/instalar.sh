@@ -9,4 +9,5 @@ pip install -q yt-dlp || true
 command -v blender >/dev/null || apt-get install -y -qq blender || true
 # Skills de HyperFrames: el repo ya las trae en .claude/skills. Para refrescarlas:
 #   npx hyperframes skills update
+sh "$(dirname "$0")/../motor-toon/instalar.sh" || true
 echo "Motor listo: HyperFrames, Remotion, ffmpeg, yt-dlp, Blender"
