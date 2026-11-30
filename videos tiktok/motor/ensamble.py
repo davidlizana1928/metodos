@@ -45,6 +45,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0a0608}
 .ficha{background:var(--oscuro,#14202a);border-left:10px solid var(--acento,#e0a526);border-radius:18px;padding:22px 30px 20px;box-shadow:0 14px 40px rgba(0,0,0,.45);max-width:760px}
 .ficha .t{font-family:"Oswald";color:var(--acento,#e0a526);font-size:34px;letter-spacing:.1em;text-transform:uppercase}
 .ficha .x{font-family:"Archivo Black";color:var(--crema);font-size:50px;line-height:1.08;margin-top:6px}
+.cabecera{position:absolute;left:0;right:0;display:flex;justify-content:center}
+.cabecera div{background:var(--acento,#b3172f);color:#fff;font-family:"Oswald";font-size:40px;letter-spacing:.14em;text-transform:uppercase;padding:10px 34px 8px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
 .tarjeta .sub{font-family:"Oswald";color:var(--mostaza);font-size:40px;margin-top:14px;letter-spacing:.08em}
 """
 
@@ -111,6 +113,41 @@ class Video:
         self.tw(f'tl.to("#{fid}",{{opacity:0,y:-12,duration:.2}},{hasta:.3f});')
         return (f'<div class="ficha-wrap" style="top:{top}px"><div class="ficha" id="{fid}" style="opacity:0">'
                 f'<div class="t">{titulo}</div><div class="x">{texto}</div></div></div>')
+
+    def etiqueta(self, eid, titulo, sub, ax, ay, n_frase, palabra_txt, hasta, lado="der"):
+        """Etiqueta anclada (ref05): línea que señala a una persona u objeto en (ax, ay) + rol, nunca nombre propio.
+        Devuelve SVG para meter DENTRO de la escena (se mueve con la cámara)."""
+        t = self.palabra(n_frase, palabra_txt)
+        dx = 70 if lado == "der" else -70
+        bx = ax + dx * 2.2
+        ancho = max(len(titulo) * 25, len(sub) * 15) + 44
+        x0 = bx if lado == "der" else bx - ancho
+        self.tw(f'tl.fromTo("#{eid}",{{opacity:0}},{{opacity:1,duration:.25,ease:"power2.out"}},{t:.3f});')
+        self.tw(f'tl.fromTo("#{eid} .ln",{{strokeDashoffset:300}},{{strokeDashoffset:0,duration:.35,ease:"power2.out"}},{t:.3f});')
+        self.tw(f'tl.to("#{eid}",{{opacity:0,duration:.2}},{hasta:.3f});')
+        acento = self.paleta.get("acento", "#e0a526")
+        oscuro = self.paleta.get("oscuro", "#14202a")
+        return (f'<g id="{eid}" opacity="0"><circle cx="{ax}" cy="{ay}" r="9" fill="{acento}"/>'
+                f'<path class="ln" d="M{ax} {ay} L{ax + dx} {ay - 70} L{bx} {ay - 70}" stroke="{acento}" stroke-width="5" fill="none" stroke-dasharray="300"/>'
+                f'<rect x="{x0}" y="{ay - 132}" width="{ancho}" height="104" rx="14" fill="{oscuro}" opacity=".92"/>'
+                f'<rect x="{x0}" y="{ay - 132}" width="8" height="104" rx="4" fill="{acento}"/>'
+                f'<text x="{x0 + 24}" y="{ay - 90}" font-family="Archivo Black" font-size="38" fill="#f4ead2">{titulo}</text>'
+                f'<text x="{x0 + 24}" y="{ay - 46}" font-family="Oswald" font-size="28" fill="{acento}">{sub}</text></g>')
+
+    def cabecera(self, cid, texto, desde, hasta, top=300):
+        """Cabecera de lugar y tiempo (ref05): banda al cambiar de lugar o saltar en el tiempo. Devuelve HTML."""
+        self.tw(f'tl.fromTo("#{cid}",{{opacity:0,y:-20}},{{opacity:1,y:0,duration:.3,ease:"power2.out"}},{desde:.3f});')
+        self.tw(f'tl.to("#{cid}",{{opacity:0,duration:.2}},{hasta:.3f});')
+        return f'<div class="cabecera" style="top:{top}px"><div id="{cid}" style="opacity:0">{texto}</div></div>'
+
+    def foco(self, fid, x, piso_y, desde, hasta, ancho=520):
+        """Foco teatral (ref05): haz de luz desde arriba sobre el protagonista en escaladas y suspenso. SVG de la escena."""
+        self.tw(f'tl.fromTo("#{fid}",{{opacity:0}},{{opacity:1,duration:.4,ease:"power1.out"}},{desde:.3f});')
+        self.tw(f'tl.to("#{fid}",{{opacity:0,duration:.4}},{hasta:.3f});')
+        g = self.d.lineal("foco", [(0, "#fff3d0", .55), (1, "#fff3d0", .05)])
+        return (f'<g id="{fid}" opacity="0"><rect width="1080" height="1920" fill="#000" opacity=".45"/>'
+                f'<path d="M{x - 40} -20 L{x + 40} -20 L{x + ancho / 2} {piso_y} L{x - ancho / 2} {piso_y} Z" fill="{g}"/>'
+                f'<ellipse cx="{x}" cy="{piso_y}" rx="{ancho / 2}" ry="{ancho / 9}" fill="#fff3d0" opacity=".35"/></g>')
 
     def gancho_html(self, texto_html, hasta):
         self.tw('tl.fromTo("#gancho",{opacity:0,y:30},{opacity:1,y:0,duration:.3,ease:"power3.out"},0);')

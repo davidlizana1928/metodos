@@ -53,9 +53,14 @@ ESCENA n | m:ss-m:ss | [nombre]
 a) ... b) ... (un cambio por cada intervalo de RITMO)
 ESCALA: tamaños relativos (persona 1,75 m, puerta 2 m, mesa 0,75 m…)
 FICHA: TÍTULO / 2 a 6 palabras (solo si aporta un dato; máx. una cada 10 s)
+ETIQUETA: [persona u objeto] → ROL / detalle (al presentarlo; nunca su nombre)
+CABECERA: LUGAR · TIEMPO (solo al cambiar de lugar o saltar en el tiempo)
+FOCO: sí (en escaladas y en el corte en suspenso)
 TRANSICIÓN: a través de un objeto, una ventana o una pantalla
 ```
 
+- **Protagonista ancla:** el «tú» va al centro del cuadro en la mayoría de las escenas, siempre igual; el mundo cambia a su alrededor.
+- **Un solo texto a la vez** por escena: banner, ficha, etiqueta o cabecera.
 - **Identidad del canal:** la escena 1 es la sala de cine con el Espectador de espaldas mirando la pantalla, que ya muestra la historia; la última vuelve a la sala con la tarjeta del título. **El Espectador aparece solo en la sala** (inicio y final).
 - Escenas que se puedan dibujar en 2D con volumen: interiores, exteriores, calles, personas de perfil, sentadas, de pie o arrodilladas, objetos simples. Evitar multitudes, animales, vehículos complejos, primeros planos de rostros y texto dentro de la imagen.
 - Nada del desenlace en la imagen.

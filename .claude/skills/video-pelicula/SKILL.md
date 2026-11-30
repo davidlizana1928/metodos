@@ -27,7 +27,7 @@ Meta: **5 videos al día sin saturar el uso**, con la calidad aprobada (Marjorie
    - `motor/biblioteca/escenarios.py`: living día/noche, exterior de playa, calle con cine.
    - `motor/biblioteca/svgkit.py`: `persona` (de pie, sentada, arrodillada; holograma), `sillon`, `silla`, `mesa`, `lampara_pie`, `planta`, `lluvia`, `espectador_pie`, `sala_cine`.
    - Escenas de videos anteriores en `motor/proyectos/*/build.py` (ej.: comedor, cocina, terraza, pared de fotos en Marjorie Prime).
-   - `ensamble.Video`: `plano`, `banner` (palabra exacta que dice la voz), `gancho_html`, `tarjeta_html`, `tw`.
+   - `ensamble.Video`: `plano`, `banner` (palabra exacta que dice la voz), `ficha`, `etiqueta` (anclada al hombro, con rol), `cabecera` (lugar y tiempo), `foco` (haz sobre el protagonista), `gancho_html`, `tarjeta_html`, `tw`. Protagonista ancla al centro (ESTILO §7.1 c).
    Escenario nuevo que sirva para otros videos → agregarlo a `escenarios.py` sin personajes.
    **Paleta de la película** (3 colores) en `Video(paleta=…)`, **ritmo según el género** (ESTILO §5) y **fichas de interfaz** con `v.ficha()` para los datos clave (máx. una cada 10 s).
    **Ficha de continuidad** al principio de `build.py`: personajes, objetos recurrentes y lugares definidos una vez y reutilizados idénticos (ESTILO §7.1 b).
