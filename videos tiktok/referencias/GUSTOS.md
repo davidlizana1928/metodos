@@ -53,3 +53,8 @@ Plantilla:
   - ESTILO §5: cambio visual cada 1,5 a 2,5 s; barrido con desenfoque; contadores; profundidad de campo.
   - ESTILO §4: subtítulos palabra a palabra **propuestos** (pendiente de tu aprobación).
   - Se toma la técnica, no el dibujo: el acabado sigue siendo el híbrido aprobado.
+
+## ref03 · reel de Instagram (DgT1HL6OosX) · 30-11-2026
+- No se pudo descargar (Instagram bloqueado por la red y sin grabación de pantalla); el usuario describió lo que le gusta.
+- Te gusta: el hilo narrativo coherente que, después del gancho de 3 s, mantiene la atención todo el video; y el diseño gráfico coherente: un elemento que se repite entre escenas se ve igual y consistente.
+- Pasa al estilo como: ESTILO §6.2 «Hilo narrativo que retiene» y §7.1 b «Coherencia visual» (v1.0).
