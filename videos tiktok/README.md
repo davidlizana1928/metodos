@@ -6,4 +6,4 @@
 - 🎨 **ESTILO.md**: el estilo de la casa. Se actualiza con cada referencia y cada corrección.
 - ⚙️ **motor/**: HyperFrames (HeyGen) + Remotion. En un contenedor nuevo: `bash "videos tiktok/motor/instalar.sh"`.
 
-Skill: `video-resena-tiktok` (en `.claude/skills/`).
+Skills (en `.claude/skills/`): `guion-pelicula` (guion) y `video-pelicula` (video).

@@ -2,7 +2,7 @@
 """Crea un video nuevo listo para llenar, en UN comando: voz Alex + proyecto HyperFrames + build.py con la firma.
 
 Uso:
-  python3 -I "videos tiktok/motor/nuevo.py" <AAAA-MM-DD-titulo> <guion-voz.txt> "<TÍTULO EN CHILE>" <año> [--voz carpeta_existente]
+  python3 -I "videos tiktok/motor/nuevo.py" <AAAA-MM-DD-titulo> <guion-voz.txt> "<TÍTULO EN CHILE>" <año> [--genero drama] [--voz carpeta_existente]
 
 Hace:
   1. instrucciones/<nombre>/: copia el guion y genera la voz (voz.py) → voz/voz.wav + voz/tiempos.json.
@@ -33,12 +33,16 @@ from ensamble import Video  # noqa: E402
 from svgkit import (persona, sillon, silla, mesa, lampara_pie, planta, sala_cine, espectador_pie, lluvia, tono)  # noqa: E402,F401
 import escenarios as E  # noqa: E402
 
-v = Video(AQUI, MOTOR.parent / "instrucciones/{nombre}/voz/tiempos.json")
+# Paleta (3 colores del guion visual) y género (fija el ritmo, ESTILO §5)
+PALETA = {{"acento": "#e0a526", "oscuro": "#14202a", "claro": "#f4ead2"}}
+v = Video(AQUI, MOTOR.parent / "instrucciones/{nombre}/voz/tiempos.json", paleta=PALETA, genero="{genero}")
 d, F = v.d, v.F
 E.usar(d, F)
 TITULO, SUB = "{titulo}", "{anio}"
 
-# ---------------------------------------------------------------- personajes (dicts para persona(**X))
+# ---------------------------------------------------------------- FICHA DE CONTINUIDAD (ESTILO §7.1 b)
+# Cada personaje, objeto y lugar que se repite se define aquí una vez y se reutiliza idéntico.
+# Personajes: dicts para persona(**X)
 # PROTA = dict(torso="#1d6f86", piernas="#3b3f4a", pelo="moño_blanco", pelo_color="#f2f2ee", piel="#e8b898")
 
 # ---------------------------------------------------------------- escenas de la historia (devuelven SVG)
@@ -98,7 +102,8 @@ def main():
     # gancho en pantalla: primeras palabras de la frase 1, cortas
     gancho = " ".join(t[0]["texto"].split()[:9]).rstrip(",") + "…"
     historia = ", ".join(f'({n}, relleno, {{"scale": 1.0}}, {{"scale": 1.08}})' for n in range(3, cierre, 2))
-    (proy / "build.py").write_text(PLANTILLA.format(titulo=titulo, anio=anio, nombre=nombre, historia=historia,
+    genero = a[a.index("--genero") + 1] if "--genero" in a else "drama"
+    (proy / "build.py").write_text(PLANTILLA.format(titulo=titulo, anio=anio, nombre=nombre, historia=historia, genero=genero,
                                                    gancho=gancho.replace('"', "'")), encoding="utf-8")
     print(f"listo: {proy}/build.py · {len(t)} frases · cierre en la frase {cierre} · {t[-1]['fin'] + 1:.1f} s")
 
