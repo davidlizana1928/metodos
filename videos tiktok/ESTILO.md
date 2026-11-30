@@ -1,4 +1,4 @@
-# Estilo de la casa · versión 1.1
+# Estilo de la casa · versión 1.2
 
 Archivo vivo. Cada referencia nueva y cada corrección aprobada lo actualiza. Manda sobre cualquier valor por defecto de HyperFrames o Remotion.
 
@@ -38,6 +38,9 @@ Archivo vivo. Cada referencia nueva y cada corrección aprobada lo actualiza. Ma
 - **Sin subtítulos continuos (decisión del usuario).** En pantalla solo aparecen **palabras de énfasis** (banner, sello o número) en los momentos clave. Su entrada se sincroniza con la palabra exacta usando `tiempos.json`.
 - **Fichas de interfaz (ref04):** tarjeta que explica **un dato de la película** (una regla del mundo, una cifra, un lugar, un plazo) en el momento en que la voz lo dice: título corto en mayúsculas + 2 a 6 palabras. Mismo diseño en todo el video, con los colores de la paleta de la película; entra con un pequeño rebote; nunca tapa rostros. Máximo una cada 10 s. Pieza: `Video.ficha()`.
 - **Paleta de la película (ref04):** 3 colores por video, sacados del tono y género de la película: **acento** (fichas, banner, detalles clave), **oscuro** (fondo de fichas) y **claro** (luces). Se definen una vez en `build.py` (`Video(paleta=…)`) junto a la paleta fija de la marca (sala, crema, Archivo Black).
+- **Etiquetas ancladas (ref05):** una línea que sale del **hombro o el torso** (nunca de la cara) hacia una tarjeta con el **rol en vez del nombre** («TU HIJA · no le habla al holograma»). Aparecen cuando la voz presenta a esa persona u objeto y van dentro de la escena, así que se mueven con la cámara. Pieza: `Video.etiqueta()`.
+- **Cabeceras de lugar y tiempo (ref05):** una banda en mayúsculas con el color de acento, al cambiar de lugar o al saltar en el tiempo («LA CASA FRENTE AL MAR · FUTURO CERCANO»). Pieza: `Video.cabecera()`.
+- **Un solo texto a la vez:** banner, ficha, etiqueta o cabecera; nunca dos que compitan.
 - **Zona segura TikTok:** texto entre 288 y 1248 px de alto, y entre 120 y 888 px de ancho.
 
 ## 5. Ritmo y movimiento
@@ -125,6 +128,11 @@ Toda escena cumple estos puntos. Lo que no los cumple se rehace antes de mostrar
 4. **Paleta corta por video:** 5 o 6 colores principales, más la paleta de la marca; cada personaje conserva su color en todo el video.
 5. **Revisión:** en la hoja, comparar cada recurrente entre escenas antes de aprobar.
 
+### 7.1 c Protagonista ancla y foco (ref05)
+
+1. **Protagonista ancla:** el «tú» del guion va al centro del cuadro (x 400-680) en la mayoría de las escenas de la historia, con la misma ficha de continuidad; el mundo cambia a su alrededor.
+2. **Foco teatral:** en las escaladas y en el corte en suspenso, el cuadro se oscurece y cae un haz de luz sobre el protagonista. Pieza: `Video.foco()`.
+
 ### 7.2 Validación por fotograma
 
 Ningún fotograma llega al usuario sin pasar dos filtros:
@@ -152,3 +160,4 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - v0.9 (28-11-2026): vuelta al 2D con volumen en código (v2). Fondos con IA descartados por alucinaciones e incoherencias.
 - v1.0 (30-11-2026): ref03 (Instagram, descrita por el usuario). Hilo narrativo que retiene (§6.2) y coherencia visual con ficha de continuidad (§7.1 b).
 - v1.1 (30-11-2026): ref04. Gancho con la promesa en 10 palabras y voz continua (§6.1 b); fichas de interfaz y paleta de 3 colores por película (§4); ritmo según el género (§5). Del ref04 no se toma: presentador fijo, subtítulos continuos, llamado a comentar.
+- v1.2 (30-11-2026): ref05. Protagonista ancla y foco teatral (§7.1 c); etiquetas ancladas con rol, cabeceras de lugar y tiempo, un solo texto a la vez (§4).

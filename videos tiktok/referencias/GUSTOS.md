@@ -64,3 +64,10 @@ Plantilla:
 - Te gusta (aplicado solo a películas): el gancho, la voz continua, la paleta corta acorde, las fichas de interfaz acordes, el ritmo acorde y la coherencia.
 - No se toma: presentador fijo, subtítulos continuos, llamado a comentar a cambio de algo.
 - Pasa al estilo como: ESTILO v1.1 (§4, §5, §6.1 b).
+
+## ref05 · 2026-11-30-ref05.mp4 · 30-11-2026
+- Historia de 4:52 min de un fabricante de tractores que crea su marca de autos; enganchó al usuario todo el video.
+- Medición: 51 cortes (uno cada 5,7 s), voz continua (1 silencio), protagonista siempre al centro, etiquetas ancladas con nombre y rol, cabeceras de lugar y fecha, número y sello, focos teatrales, callback al objeto del inicio.
+- Aceptado por el usuario: protagonista ancla, etiquetas de rol ancladas, cabeceras de lugar y tiempo, foco teatral.
+- No se toma: duración larga ni subtítulos palabra a palabra.
+- Pasa al estilo como: ESTILO v1.2 (§4 y §7.1 c).
