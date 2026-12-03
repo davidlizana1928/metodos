@@ -1,0 +1,68 @@
+GUION VISUAL
+Sinners (2025) / Duración aprox. 1:28 / Terror sobrenatural y blues / 11 escenas
+
+PALETA: acento #E0A526, oscuro #1B1420, claro #F2E6CE · PORTAL: #C8473B, #2F6F73, #E9C46A
+RITMO: un cambio visual cada 2,5 s (drama con suspenso)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- Tú (ancla): silueta de hombre adulto en vista 3/4, sombrero de ala ancha #1B1420, camisa blanca #F2E6CE, chaleco #2F6F73. Siempre al centro del cuadro.
+- Hermano que construyó el club: silueta igual a la del ancla, pero con chaqueta #C8473B. Sin parecido con ningún actor.
+- Gente del pueblo: siluetas simples de 3/4, ropa de colores planos #E9C46A, #2F6F73, #C8473B. Máximo 3 personas por plano.
+
+ELEMENTOS RECURRENTES
+- Galpón: fachada de madera gris #5A4E46, con letrero de luces amarillas #E0A526. Aparece en escenas 2, 3 y 9. Idéntico cada vez.
+- Llaves: manojo de llaves #E0A526 que el ancla sostiene en escenas 2 y 11.
+- Puerta del galpón: rectángulo #1B1420 con marco #E9C46A. Se abre sola en la escena 10.
+
+ESCALA: persona 1,75 m, puerta 2 m, mesa 0,75 m, guitarra 1 m.
+
+ESCENA 1 | 0:00-0:06 | Sala de cine
+Espectador de espaldas en la sala, mirando una pantalla que muestra el galpón iluminado de noche.
+VOZ: "Imagina que vuelves a tu pueblo después de años lejos, con dinero y una sola idea…"
+a) Cámara entra a la pantalla. b) Letrero del galpón parpadea. FOCO: no. MÚSICA: tema. CORTE: portal.
+
+ESCENA 2 | 0:06-0:14 | Exterior, camino de tierra
+CABECERA: MISSISSIPPI · 1932
+VOZ: "…abrir un club de blues donde todos se sientan en casa. Mississippi, 1932…"
+a) Ancla aparece al centro con las llaves #E0A526. b) Fondo de campos secos en #E9C46A. c) Primer plano de reacción del ancla. MÚSICA: tension. CORTE: duro.
+
+ESCENA 3 | 0:14-0:20 | Galpón, interior en limpieza
+ETIQUETA: Hermano → QUIEN CONSTRUYE EL CLUB / con chaqueta roja
+VOZ: "Tu hermano ya tiene las llaves de un viejo galpón…"
+a) Hermano pinta una pared. b) Escalera de madera (1,5 m). c) Luces amarillas que se encienden una a una. MÚSICA: calma. CORTE: duro.
+
+ESCENA 4 | 0:20-0:26 | Interior del galpón, con luces
+FICHA: LUCES NUEVAS
+VOZ: "…lo llenan de luces que nunca se habían visto en el pueblo."
+a) Plano general del salón vacío. b) Lámparas que caen en secuencia. c) Ancla mira hacia arriba. MÚSICA: calma. CORTE: portal (#2F6F73).
+
+ESCENA 5 | 0:26-0:34 | Calle del pueblo
+VOZ: "La gente empieza a llegar con curiosidad. Algunos traen guitarras, otros traen recuerdos."
+a) Tres siluetas caminan hacia el galpón. b) Una guitarra (1 m) pasa a primer plano. c) Ancla se gira. MÚSICA: tension. CORTE: duro.
+
+ESCENA 6 | 0:34-0:42 | Porche, dos grupos enfrentados
+VOZ: "Hay quienes miran el dinero con desconfianza, y hay quienes recuerdan bien por qué te fuiste."
+a) Dos grupos separados por un poste. b) Siluetas con ojos entornados. c) Ancla da un paso adelante. FOCO: sí. MÚSICA: tension. CORTE: duro.
+
+ESCENA 7 | 0:42-0:50 | Galpón, a media noche
+VOZ: "Tu hermano promete que esta noche será distinta… pero las promesas pesan más en un pueblo donde todo se paga dos veces."
+a) Hermano con chaqueta roja en el centro de la pista. b) Ancla detrás, en la sombra. c) Cuchillo de cocina sobre la mesa (0,3 m), sin amenaza visible. MÚSICA: tension. CORTE: portal (#C8473B).
+
+ESCENA 8 | 0:50-1:00 | Salón lleno, baile
+VOZ: "La música empieza a sonar en las calles. Se bailan los cuerpos cansados…"
+a) Siluetas giran en círculo. b) Guitarra en primer plano con notas que se transforman en líneas. c) Ancla sonríe por primera vez. MÚSICA: tema. CORTE: duro.
+
+ESCENA 9 | 1:00-1:08 | Fachada del galpón desde afuera
+CABECERA: MISSISSIPPI · MEDIANOCHE
+VOZ: "…y lo peor es que no todos están listos para una noche así."
+a) Galpón con el letrero encendido. b) Ventana ilumina la calle. c) Sombra larga cruza el camino. MÚSICA: silencio. CORTE: portal (#2F6F73).
+
+ESCENA 10 | 1:08-1:16 | Puerta del galpón
+VOZ: "Lo que no sabes es que la inauguración también la esperan otros… Tú tienes que decidir."
+a) Puerta #1B1420 en primer plano. b) Ancla mira a cámara, pregunta abierta en pantalla: sin texto. c) Puerta empieza a abrirse. FOCO: sí. MÚSICA: silencio. CORTE: duro.
+
+ESCENA 11 | 1:16-1:28 | Sala de cine, cierre
+TARJETA DEL TÍTULO: SINNERS (Archivo Black, filete #E0A526 sobre #1B1420)
+VOZ: "Y justo cuando el blues llega a su punto más alto… Se trata de Sinners… Si fueras tú, ¿protegerías a tu gente o tu sueño?"
+a) Espectador de espaldas en la sala, pantalla con la puerta abierta. b) Tarjeta del título. c) Ancla con las llaves al centro en la pantalla. MÚSICA: tema. Sin nada del desenlace en la imagen.
