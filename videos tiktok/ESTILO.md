@@ -1,4 +1,4 @@
-# Estilo de la casa · versión 2.1
+# Estilo de la casa · versión 2.2
 
 ## 0. Estilo vigente: Sci-Fi Sitcom Toon (lemo-opuscar) · desde el 30-11-2026
 
@@ -15,7 +15,8 @@ Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volume
 - **Textos:** etiqueta de terminal VT323 escrita letra a letra arriba a la izquierda (cabecera de lugar y tiempo, o un dato); título en letras gruesas Bungee con sombra dura en el color oscuro, que entra a 12 fps en el golpe musical.
 - **Personajes:** siluetas que se leen en negro; cada protagonista con una idea de vestuario propia; nunca copiar personajes, colores ni objetos de series existentes (ni el portal de ninguna).
 - **Personaje icónico** (superhéroes, sagas): nunca su nombre ni su alias en voz ni en pantalla; el gancho lo describe («Imagina que eres un millonario que de noche caza criminales…»). En imagen, figura original de su arquetipo, sin emblema, logotipo, diseño de traje, máscara ni colores del personaje: sin voz ni texto, no se reconoce.
-- **Motor de respaldo (decisión del usuario, 04-12-2026):** `videos tiktok/motor/` (2D con volumen en HyperFrames, §2-§5 y §7), solo si un paso del toon sigue fallando después de 2 intentos; usa el mismo guion y la misma voz.
+- **Motor de respaldo (decisión del usuario, 04-12-2026):** `videos tiktok/motor/` (2D con volumen en HyperFrames, §2-§5 y §7), solo si el toon se cae por una falla técnica (script caído o render sin archivo) después de 2 intentos; usa el mismo guion y la misma voz.
+- **Toon forzado (decisión del usuario, 04-12-2026):** la validación nunca rechaza el toon. Look (contraste, saturación, luminosidad) e imagen quieta son avisos: se corrigen en máx. 2 rondas si se puede y el video se exporta igual. Solo un video de menos de 61 s es falla.
 - **Rendimiento:** revisión en ~5 s (`revisar.py`) y render final en ~1,5 min (`exportar.py`).
 
 
@@ -182,3 +183,4 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - v1.2 (30-11-2026): ref05. Protagonista ancla y foco teatral (§7.1 c); etiquetas ancladas con rol, cabeceras de lugar y tiempo, un solo texto a la vez (§4).
 - v2.0 (30-11-2026): cambio completo al estilo Sci-Fi Sitcom Toon de lemo-opuscar (§0): motor-toon, subtítulos del estilo, música y efectos sintetizados, paleta por lugar, transiciones por corte o portal. Firma, narración, coherencia y ritmo se mantienen. El 2D con volumen de HyperFrames queda archivado.
 - v2.1 (04-12-2026): personaje icónico sin nombre, descrito en el gancho y dibujado como figura original (§0, §6). El 2D con volumen de HyperFrames pasa de archivado a motor de respaldo si falla el toon (§0).
+- v2.2 (04-12-2026): toon forzado; look y quietud pasan a avisos que no rechazan el video (validar.py); el respaldo solo entra por falla técnica (§0).

@@ -10,9 +10,11 @@ Meta: **5 videos al día sin saturar el uso**, con calidad profesional. Los scri
 ## Motores
 
 1. **Sci-Fi Sitcom Toon (predeterminado):** `videos tiktok/motor-toon/` sobre la librería lemo-opuscar. Mandan `ESTILO.md` §0 y `~/lemo-opuscar/styles/scifi-toon/STYLE.md` (invariantes del dibujo).
-2. **2D con volumen en HyperFrames (respaldo):** `videos tiktok/motor/`. Mandan `ESTILO.md` §1-§7. Solo entra si el toon falla.
+2. **2D con volumen en HyperFrames (respaldo):** `videos tiktok/motor/`. Mandan `ESTILO.md` §1-§7. Solo entra si el toon no logra producir el MP4.
 
-**Cuándo pasar al respaldo:** un paso del toon (preparar, crear, revisar o exportar) sigue fallando después de 2 intentos de corrección, sea por error técnico o por validación. Entonces se rehace el video en el respaldo con el mismo guion (la voz ya generada se reutiliza) y el mensaje final dice que se usó el respaldo y por qué. Si el respaldo también falla, la ejecución se detiene y el mensaje final explica el motivo.
+**El toon se fuerza siempre (decisión del usuario, 04-12-2026):** la validación nunca lo rechaza. Los avisos de look (contraste, saturación, luminosidad) y de imagen quieta se corrigen en máx. 2 rondas si se puede; si siguen, se exporta igual y la entrega lleva una línea con el aviso. Las películas oscuras (terror, noche) quedan fuera de rango por diseño y no son motivo de cambio.
+
+**Cuándo pasar al respaldo:** solo por una falla técnica del toon que siga después de 2 intentos: un script que se cae (preparar, crear, revisar o exportar) o un render que no deja archivo. Nunca por validación. Se rehace el video en el respaldo con el mismo guion (la voz ya generada se reutiliza) y el mensaje final dice que se usó el respaldo y por qué. Si el respaldo también falla, la ejecución se detiene y el mensaje final explica el motivo. Un video de menos de 61 s no se entrega: se alargan los planos o el guion y se exporta de nuevo.
 
 ## Presupuesto por video (no superarlo)
 
@@ -39,7 +41,7 @@ Meta: **5 videos al día sin saturar el uso**, con calidad profesional. Los scri
    - Referencia completa: la `pelicula.js` de ejemplo en `motor-toon/plantilla/` y las de `motor-toon/proyectos/*/`.
 5. **Revisar** (≈5 s: eventos + fotogramas + ritmo + look + hoja):
    `python3 -I "videos tiktok/motor-toon/revisar.py" "videos tiktok/motor-toon/proyectos/<nombre>"`
-   Corregir primero todo lo que el script marque; después mirar `revision.jpg` una vez contra ESTILO §0, §7.1 b/c y el registro de errores. Si `revisar.py` pasa, exportar sin esperar aprobación; la hoja queda en el proyecto como respaldo.
+   Los avisos de look y quietud no bloquean: corregir en máx. 2 rondas lo que se pueda (sin cambiar la paleta de la película) y exportar igual. Mirar `revision.jpg` una vez contra ESTILO §0, §7.1 b/c y el registro de errores. Exportar sin esperar aprobación; la hoja queda en el proyecto como respaldo.
 6. **Exportar** (≈1,5 min, en segundo plano; render + mezcla + validación + vista previa):
    `python3 -I "videos tiktok/motor-toon/exportar.py" "videos tiktok/motor-toon/proyectos/<nombre>" <nombre>`
 7. **Entregar** (ver «Entrega»).
@@ -55,8 +57,8 @@ Mismos pasos 0, 1, 2 y 7; cambian del 3 al 6:
    - Escenas de videos anteriores en `motor/proyectos/*/build.py` (ej.: comedor, cocina, terraza, pared de fotos en Marjorie Prime).
    - `ensamble.Video`: `plano`, `banner` (palabra exacta que dice la voz), `gancho_html`, `tarjeta_html`, `tw`, `ficha()` (máx. una cada 10 s).
    Paleta en `Video(paleta=…)`, ritmo con `Video(genero=…)` (ESTILO §5) y ficha de continuidad al principio de `build.py` (ESTILO §7.1 b). Los campos del guion visual propios del toon (PORTAL, MÚSICA, CORTE, REACCIÓN) se ignoran.
-5. **Revisar:** `python3 -I "videos tiktok/motor/revisar.py" "videos tiktok/motor/proyectos/<nombre>" --sala 0-<fin sala inicial>,<inicio sala final>-<total>`. Marca ritmo (huecos mayores al del género, con el plano y el arreglo) y coherencia (personajes sin ficha de continuidad, Espectador fuera de la sala, fichas a menos de 10 s, falta de paleta). Mismo criterio que en el toon: corregir lo marcado, mirar la hoja una vez y exportar si pasa.
-6. **Exportar:** `python3 -I "videos tiktok/motor/exportar.py" "videos tiktok/motor/proyectos/<nombre>" <nombre> --sala ...` (en segundo plano). Si falla solo por quietud en un tramo, subir el movimiento de ese plano y exportar de nuevo.
+5. **Revisar:** `python3 -I "videos tiktok/motor/revisar.py" "videos tiktok/motor/proyectos/<nombre>" --sala 0-<fin sala inicial>,<inicio sala final>-<total>`. Marca ritmo (huecos mayores al del género, con el plano y el arreglo) y coherencia (personajes sin ficha de continuidad, Espectador fuera de la sala, fichas a menos de 10 s, falta de paleta). Mismo criterio que en el toon: corregir lo marcado en máx. 2 rondas, mirar la hoja una vez y exportar aunque queden avisos.
+6. **Exportar:** `python3 -I "videos tiktok/motor/exportar.py" "videos tiktok/motor/proyectos/<nombre>" <nombre> --sala ...` (en segundo plano). Si queda un aviso de quietud en un tramo y aún hay ronda de corrección, subir el movimiento de ese plano y exportar de nuevo.
 
 Problemas técnicos conocidos del respaldo (red y HeyGen, GSAP y transform, svgOrigin, contraste de la sala): `references/notas-tecnicas.md`. Los comandos de HyperFrames van con `NODE_USE_ENV_PROXY=1` (los scripts ya lo ponen).
 
@@ -66,13 +68,13 @@ Problemas técnicos conocidos del respaldo (red y HeyGen, GSAP y transform, svgO
 2. **Texto de descripción:** solo la descripción de `instrucciones/<nombre>/publicacion.txt`, sin hashtags.
 3. **Texto de hashtags:** solo los 5 hashtags de `instrucciones/<nombre>/publicacion.txt`, en una línea.
 
-Si se usó el respaldo, una línea más con el motivo. No copiar a `exportables/`, no hacer commit ni push y no enviar vista previa ni hoja de revisión, salvo que el usuario lo pida.
+Si se usó el respaldo o quedaron avisos de validación, una línea más por cada uno (motivo o qué marcó). No copiar a `exportables/`, no hacer commit ni push y no enviar vista previa ni hoja de revisión, salvo que el usuario lo pida.
 
 ## Reglas que no se negocian
 
 - **Entregable:** solo el video MP4, el texto de descripción y el texto de hashtags (más el aviso de respaldo si aplica).
 - **Sin aprobación:** la skill corre de principio a fin sin pedir confirmación.
-- **Motor:** el toon siempre primero; el respaldo solo según «Cuándo pasar al respaldo». Sin fondos con IA ni pintura digital (descartados por el usuario).
+- **Motor:** el toon siempre, forzado: la validación nunca lo rechaza; el respaldo solo por falla técnica («Cuándo pasar al respaldo»). Sin fondos con IA ni pintura digital (descartados por el usuario).
 - **Firma:** sala de cine al inicio y al final; tarjeta del título en «Se trata de». **El Espectador solo aparece en la sala.**
 - **Duración:** 61 s mínimo, 70-90 s objetivo. **Voz:** Alex (`em_alex`), generada; la del usuario solo si la entrega.
 - **Texto en pantalla:** en el toon, los subtítulos del estilo en todo el video (ESTILO §0); en el respaldo, solo palabras de énfasis (banner) en la palabra exacta, sin subtítulos continuos.

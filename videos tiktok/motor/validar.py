@@ -13,7 +13,9 @@ Opción --fundidos T1,T2,…: segundos donde empieza un fundido entre planos; el
 de ese fundido (0,35 s) queda fuera de la medición de look, porque mezcla dos imágenes.
 Opción --sala INI-FIN[,INI-FIN]: tramos (en segundos) que muestran la sala de cine de la marca;
 ahí el contraste mínimo es CONTRASTE_SALA (la sala es oscura por diseño, ESTILO.md §7.1 punto 8).
-Sale con código 1 si algo falla. La revisión visual de §7.1 (forma humana, escala,
+Look y quietud son AVISOS: se informan para corregir, pero no rechazan el video (decisión del
+usuario, dic-2026: el toon nunca se rechaza por validación; las películas oscuras salen de rango).
+Solo la duración bajo 61 s es FALLA y sale con código 1. La revisión visual de §7.1 (forma humana, escala,
 textos que tapan sujetos) la hace Claude mirando la hoja de contacto: este script no la reemplaza.
 """
 import colorsys
@@ -73,7 +75,7 @@ def main():
 
     def en_sala(seg):
         return seg is not None and any(a <= seg <= b for a, b in salas)
-    fallas = []
+    fallas, avisos = [], []
     with tempfile.TemporaryDirectory() as tmp:
         tmp = pathlib.Path(tmp)
         if ruta.is_dir():
@@ -107,7 +109,7 @@ def main():
                 malo.append(f"luminosidad {luma:.0f}")
             etiqueta = f"{i}s" if es_video else c.name
             if malo:
-                fallas.append(f"{etiqueta}: " + ", ".join(malo))
+                avisos.append(f"{etiqueta}: " + ", ".join(malo))
         if es_video:
             fps = 6
             cuadros = fotogramas_de_video(ruta, fps, tmp / "q" if (tmp / "q").mkdir() is None else tmp)
@@ -118,14 +120,18 @@ def main():
                     dif = ImageStat.Stat(ImageChops.difference(im, prev)).mean[0]
                     quieto = quieto + 1 if dif < UMBRAL_CAMBIO else 0
                     if quieto / fps > QUIETO_MAX_S and quieto % fps == 0:
-                        fallas.append(f"{i / fps:.1f}s: imagen quieta más de {QUIETO_MAX_S:.0f} s")
+                        avisos.append(f"{i / fps:.1f}s: imagen quieta más de {QUIETO_MAX_S:.0f} s")
                 prev = im
+    if avisos:
+        print("AVISOS (no bloquean; corregir si se puede):")
+        for a in avisos:
+            print("  -", a)
     if fallas:
         print("FALLAS:")
         for f in fallas:
             print("  -", f)
         sys.exit(1)
-    print("OK: look, quietud y duración dentro del estilo.")
+    print("OK: duración válida" + (" (con avisos de look o quietud)." if avisos else "; look y quietud dentro del estilo."))
 
 
 if __name__ == "__main__":
