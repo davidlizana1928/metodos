@@ -8,7 +8,7 @@ Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volume
 - **Firma (igual que antes, redibujada):** sala de cine con el Espectador de espaldas y la historia ya en la pantalla → la cámara entra a la pantalla → historia → la cámara sale a la sala → tarjeta del título en «Se trata de» → pregunta final. El Espectador solo aparece en la sala.
 - **Voz:** narrador Alex (`em_alex`), sin diálogos del dúo.
 - **Subtítulos (decisión del usuario, 30-11-2026):** los del estilo, en todo el video: Baloo 2 ExtraBold blanco con contorno negro y la pastilla «NARRADOR» en el color de acento; a 1300 px de alto (sobre la zona de la app).
-  - **Bloques cortos y esenciales (ref06, 04-12-2026):** de 2 a 4 palabras (máx. 18 caracteres, o 23 si así no queda una palabra sola), cortados en la coma o el punto y nunca terminados en artículo, preposición o conjunción. Un bloque nuevo cada ~1 s (ref06: 12 bloques en 12 s; antes, uno cada 1,65 s y hasta 7 palabras).
+  - **Bloques cortos y esenciales (ref06, 04-12-2026):** de 2 a 4 palabras (máx. 18 caracteres, o 23 si así no queda una palabra sola), cortados en la coma o el punto; un artículo, preposición o conjunción al final pasa al bloque siguiente. Un bloque nuevo cada ~1 s (ref06: 12 bloques en 12 s; antes, uno cada 1,65 s y hasta 7 palabras).
   - **Palabra clave:** va en una pastilla del color de acento, con el mismo dibujo de «NARRADOR». Máximo una cada 3 s. Los números se marcan solos; el resto se escribe en `CLAVES` de `pelicula.js`: una cada 6-10 s, la palabra que carga la idea (la regla, el giro o la incógnita), nunca un nombre.
   - Lo arma `motor.js`; por película solo se completa `CLAVES`.
 - **Cambios de escena (ref06):** el plano cambia cuando cambia la idea.
