@@ -93,3 +93,4 @@ Si se usó el respaldo o quedaron avisos de validación, una línea más por cad
   3. Anotar en `referencias/GUSTOS.md` lo que le gusta, lo que no y lo que no se toma; nunca copiar personajes, logos, música ni contenido, solo la técnica.
   4. Llevar la regla medible a `ESTILO.md` §0 (lo visual del toon) o §6.2 (el guion) y subir la versión; si la regla necesita código, cambiar `motor-toon/plantilla/` y probarlo con `revisar.py` en un proyecto de prueba.
 - Error nuevo que marque el usuario: corregirlo en todo el video y sumarlo al registro de errores de `ESTILO.md`.
+- **Skills de la cuenta (claude.ai), en el repositorio:** después de cambiar una skill, `ESTILO.md` o `motor-toon/`, correr `python3 -I "videos tiktok/skills-cuenta/construir.py"` y entregar los .md que salen ACTUALIZADO (`guion-pelicula.md`, `video-pelicula.md`, `motor-toon.md`): un archivo por skill, sin el respaldo 2D.
