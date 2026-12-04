@@ -1,2 +1,5 @@
 work-*/
 .*hf-transaction-*/
+# Los MP4 finales no se suben: llegan por el chat (decisión del usuario, 04-12-2026)
+*.mp4
+*.listo

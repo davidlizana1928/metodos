@@ -6,8 +6,11 @@ cd "$D"
 npm install
 npx hyperframes telemetry disable >/dev/null 2>&1 || true
 pip install -q yt-dlp || true
-# voz Alex (Kokoro) y audio: sin estos paquetes nuevo.py falla al generar la voz
-pip install -q kokoro-onnx soundfile || pip install -q --break-system-packages kokoro-onnx soundfile || true
+# voz Alex (Kokoro em_alex, modelo v1.0, velocidad 1.1, pausas 0,12/0,35 s en voz.py): versiones FIJAS,
+# las mismas con que la voz salió fluida (04-12-2026). No subirlas sin probar la voz antes.
+VOZ_PKGS="kokoro-onnx==0.6.1 soundfile==0.14.0"
+pip install -q $VOZ_PKGS || pip install -q --break-system-packages $VOZ_PKGS || true
+python3 -c "import kokoro_onnx, soundfile" 2>/dev/null && echo "Voz Alex lista (kokoro-onnx 0.6.1)" || echo "AVISO: falta la voz Alex (kokoro-onnx/soundfile)"
 # Blender (3D), instalado para más adelante
 command -v blender >/dev/null || apt-get install -y -qq blender || true
 # Skills de HyperFrames: el repo ya las trae en .claude/skills. Para refrescarlas:
