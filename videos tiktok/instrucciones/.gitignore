@@ -2,3 +2,5 @@ work-*/
 .*hf-transaction-*/
 borrador-*.mp4
 *-liviano.mp4
+# Fragmentos de voz intermedios (se regeneran; inflan el repositorio)
+*/voz/_frases/
