@@ -1,0 +1,89 @@
+GUION VISUAL
+Coco (2017) / Duración aprox. 1:16 / Animación, fantasía familiar / 9 escenas
+
+PALETA: acento #F2A81D, oscuro #2A0E3B, claro #FFF3D6 · PORTAL: #00C2A8, #FF4FA3, #7C5CFF
+RITMO: un cambio visual cada 2,5 s
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- Tú (protagonista ancla): joven adulto, piel morena media, pelo corto negro, camisa azul marino con mangas arremangadas, pantalón gris. Guitarra de cuerpo ámbar (#C77B30). Vestuario propio, sin parecido con actores ni con personajes de películas o cómics. Siempre al centro del cuadro.
+- Familia: mujer mayor de vestido verde (#2E8B57) con chal naranja (#F2A81D), en vista 3/4. Figura de arquetipo, sin rasgos reales.
+- Criatura guía: perro peludo color ocre (#B5651D), sin collar, de pie, de tamaño mediano. Original, sin marcas del personaje de la película.
+- Espectador: de espaldas en la sala de cine, silueta oscura (#2A0E3B), sin rasgos. Aparece solo en la sala.
+
+ELEMENTOS RECURRENTES
+- Altar: mesa de 0,75 m con velas (#F2A81D), flores naranjas y cuatro fotos en marcos claros. Idéntico en escenas 2 y 9.
+- Puente: arco de piedra de 2 m con pétalos de flor que caen. Escenas 5 y 6.
+- Guitarra: idéntica en todas las escenas donde aparece.
+
+VOZ: ver guion-voz.txt
+
+ESCENA 1 | 0:00-0:06 | SALA DE CINE
+a) Espectador de espaldas mirando la pantalla, que muestra al protagonista en su casa.
+b) Plano de la pantalla con el protagonista cantando en silencio.
+ESCALA: espectador 1,75 m, pantalla 2 m
+FICHA: COCO
+MÚSICA: tension
+TRANSICIÓN: a través de la pantalla
+
+ESCENA 2 | 0:06-0:18 | CASA, ALTAR
+a) Tú de pie junto al altar, centrado.
+b) Familia de vestido verde encendiendo velas; tú miras la guitarra escondida.
+c) Primer plano de reacción: tú con la boca apretada.
+ETIQUETA: tú → MÚSICO / talento escondido (al presentarte)
+CABECERA: CASA · DÍA DE MUERTOS
+MÚSICA: calma
+REACCIÓN: primer plano de tu cara
+
+ESCENA 3 | 0:18-0:30 | PLAZA
+a) Tú tocando la guitarra en la plaza, frente a una multitud abstracta de siluetas simples.
+b) Cuerda que se rompe con un chasquido gráfico.
+c) Primer plano de tu cara sorprendida.
+FOCO: sí
+MÚSICA: panico
+CORTE: duro
+
+ESCENA 4 | 0:30-0:42 | CASA, DISCUSIÓN
+a) Familia señalando con el dedo, tú retrocediendo con la guitarra en brazos.
+b) Altar con las fotos volteadas hacia la pared.
+c) Primer plano de tus manos sobre la guitarra.
+ESCALA: puerta 2 m, mesa 0,75 m
+MÚSICA: tension
+TRANSICIÓN: a través de una ventana
+
+ESCENA 5 | 0:42-0:54 | PUENTE
+a) Tú caminando sobre el puente de piedra, pétalos cayendo.
+b) El puente se abre en una luz de colores (#00C2A8, #FF4FA3, #7C5CFF).
+c) Criatura guía de pie en el extremo del puente, mirándote.
+LUGAR: paleta de 3-5 colores: #00C2A8, #FF4FA3, #7C5CFF, #2A0E3B
+CORTE: portal (remolino al cambiar de lugar)
+MÚSICA: silencio (en la revelación de la luz)
+
+ESCENA 6 | 0:54-1:02 | MUNDO DE LOS MUERTOS
+a) Tú de pie, centrado, rodeado de siluetas translúcidas en colores pastel.
+b) Reloj gráfico dibujado sobre el cielo, con el sol bajando.
+ETIQUETA: criatura guía → GUÍA / perro ocre que conoce el camino
+CABECERA: MUNDO DE LOS MUERTOS · NOCHE
+FICHA: UNA SOLA NOCHE
+MÚSICA: tension
+
+ESCENA 7 | 1:02-1:08 | PLAZA DE LOS MUERTOS
+a) Tú y la criatura guía frente a una puerta de piedra de 2 m.
+b) La puerta se cierra; primer plano de tu mano en el pomo.
+FOCO: sí
+MÚSICA: panico
+CORTE: duro
+
+ESCENA 8 | 1:08-1:14 | SALA DE CINE, SALIDA
+a) Espectador de espaldas, de vuelta en la sala.
+b) Tarjeta del título sobre la pantalla: COCO.
+ESCALA: espectador 1,75 m, pantalla 2 m
+FICHA: COCO
+MÚSICA: calma
+TRANSICIÓN: a través de la pantalla
+
+ESCENA 9 | 1:14-1:16 | CIERRE
+a) Tú en el altar, centrado, mirando la pantalla con la última frase.
+b) Logo de cuenta en la esquina superior, sin texto dentro de la imagen.
+MÚSICA: silencio
+REACCIÓN: primer plano de tu cara
