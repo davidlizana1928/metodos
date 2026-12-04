@@ -42,37 +42,88 @@ function remolino(t, tc, half = .2) {
   shape(ell(0, 0, R * .2, R * .2, 24), { fill: '#ffffff' });
 }
 
-// —— subtítulos del estilo (narrador): frases partidas en líneas cortas, abajo pero sobre la zona de la app
+// —— LETRAS ARRIBA (ESTILO §0: ref06 + ref07). Cada bloque es una idea corta en dos líneas: arriba, las palabras que
+//    la preparan (serif blanca, cada una aparece cuando la voz la dice); abajo, el remate en grande (serif cursiva en
+//    color). Bloques de hasta 6 palabras (~30 caracteres), cortados en la puntuación o justo después de una CLAVE.
+const BL_MAX = 30, BL_PAL = 6, REM_MAX = 18, Y1 = 300, Y2 = 408, ALERTA = '#ff5a4e';
+const norm = p => p.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9ñ]/g, '');
+const CLAVES = new Set((PEL.CLAVES || []).map(norm));
+// palabras que no cierran un bloque (artículos, preposiciones, conjunciones): pasan al bloque siguiente
+const DEBIL = new Set(['y', 'e', 'o', 'u', 'ni', 'de', 'del', 'a', 'al', 'en', 'con', 'por', 'para', 'sin', 'sobre', 'entre', 'hasta',
+  'desde', 'que', 'el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas', 'lo', 'le', 'les', 'se', 'me', 'te', 'nos', 'mi', 'mis', 'tu',
+  'tus', 'su', 'sus', 'es', 'muy', 'mas', 'pero', 'si', 'no', 'cuando', 'como', 'donde', 'porque']);
+const CONJ = new Set(['y', 'e', 'o', 'u', 'ni', 'pero', 'que']);
+// palabras que acompañan al remate (determinantes y cuantificadores): «otro lado», «cada día», «más bonita»
+const DET = new Set(['otro', 'otra', 'otros', 'otras', 'algo', 'ese', 'esa', 'esos', 'esas', 'este', 'esta', 'estos', 'estas', 'cada',
+  'mas', 'menos', 'todo', 'toda', 'todos', 'todas', 'mucho', 'mucha', 'muchos', 'muchas', 'poco', 'poca', 'tan', 'tanto', 'tanta']);
 const SUBS = [];
 for (const F of FR) {
-  let cur = [], t0 = null;
-  F.palabras.forEach((w, i) => {
-    if (!cur.length) t0 = w.inicio;
-    cur.push(w.p);
-    const larga = cur.join(' ').length > 24, fin = i === F.palabras.length - 1;
-    if (larga || fin) { SUBS.push({ t0, t1: fin ? F.fin + .25 : F.palabras[i + 1].inicio, text: cur.join(' ') }); cur = []; }
+  const P = F.palabras; let cur = [];
+  P.forEach((w, i) => {
+    cur.push(w);
+    const nx = P[i + 1], largo = cur.map(x => x.p).join(' ').length, cabe = nx && largo + 1 + nx.p.length <= BL_MAX;
+    const pausa = /[,;:…]$/.test(w.p), clave = CLAVES.has(norm(w.p));
+    let corta = !nx || pausa || clave || cur.length >= BL_PAL || (cur.length >= 2 && !cabe);
+    if (corta && nx && !clave && P.length - 1 - i === 1 && cur.length < BL_PAL && largo + 1 + nx.p.length <= BL_MAX + 6) corta = false;
+    if (!corta) return;
+    const lleva = [], firma = () => /^(imagina que|se trata de)$/.test(cur.map(x => norm(x.p)).join(' '));
+    if (nx && !pausa && !clave) while (cur.length > 2 && !firma() && DEBIL.has(norm(cur[cur.length - 1].p))) lleva.unshift(cur.pop());
+    const sig = lleva[0] || nx;
+    SUBS.push({ F, ws: cur.slice(), t0: cur[0].inicio, t1: sig ? sig.inicio : F.fin + .3 });
+    cur = lleva;
   });
 }
-SUBS.forEach((s, i) => { const nx = SUBS[i + 1]; if (nx && s.t1 > nx.t0) s.t1 = nx.t0; s.t1 = Math.max(s.t1, s.t0 + .9); });
+SUBS.forEach((s, i) => {
+  const nx = SUBS[i + 1]; if (nx && s.t1 > nx.t0) s.t1 = nx.t0; s.t1 = Math.max(s.t1, s.t0 + .6);
+  // remate: la última palabra con sus artículos, preposiciones y determinantes (máx. 3 palabras, ~18 caracteres)
+  const n = s.ws.length; let k = n - 1;
+  if (DEBIL.has(norm(s.ws[k].p)) && !/[,;:….?!]$/.test(s.ws[k].p)) k = n;   // «Imagina que», «Se trata de»: sin remate
+  else while (k > 0 && n - k < 3) {
+    const p = s.ws[k - 1].p, m = norm(p);
+    if (/[,;:….?!]$/.test(p) || s.ws.slice(k - 1).map(x => x.p).join(' ').length > REM_MAX || !(DEBIL.has(m) || DET.has(m))) break;
+    k--;
+  }
+  while (k < n - 1 && CONJ.has(norm(s.ws[k].p))) k++;
+  s.k = k; s.text = s.ws.map(x => x.p).join(' ');
+  const p = PL.find(x => s.t0 >= x.t0 && s.t0 < x.t1);
+  s.col = p && /tension|panico/.test(p.musica || '') ? ALERTA : ACENTO;
+});
+if (SUBS.length) SUBS[0].t0 = 0;                                          // firma: texto ya visible en el primer fotograma
+function letra(str, x, y, font, fill, ow, a, sc = 1) {
+  g.save(); g.setTransform(sc, 0, 0, sc, x, y); g.globalAlpha = a;
+  g.font = font; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+  g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 14; g.shadowOffsetY = 4;
+  g.lineWidth = ow; g.strokeStyle = INK; g.strokeText(str, 0, 0);
+  g.shadowColor = 'transparent'; g.fillStyle = fill; g.fillText(str, 0, 0); g.restore();
+}
 function subs(t) {
-  const s = SUBS.find(x => t >= x.t0 && t < x.t1); if (!s) return;
-  const pop_ = back(seg(t, s.t0, s.t0 + .12), 2), y = 1300;
-  g.setTransform(1, 0, 0, 1, 0, 0); g.font = '800 52px "Baloo 2"'; const tw = g.measureText(s.text).width;
-  reset(); push(); translate(W / 2, y); scale(pop_);
-  shape(rr(-tw / 2 - 20, -96, 190, 40, 14), { fill: ACENTO, lw: 5 });
-  text('NARRADOR', -tw / 2 + 75, -76, { font: '800 24px "Baloo 2"', fill: '#fff' });
-  text(s.text, 0, 0, { font: '800 52px "Baloo 2"', fill: '#fff', outlineW: 12 });
-  pop();
+  const s = SUBS.find(x => t >= x.t0 && t < x.t1); if (!s || s.F === fr(nCierre)) return;   // en «Se trata de…» manda la tarjeta del título
+  const sal = 1 - seg(t, s.t1 - .12, s.t1), lead = s.ws.slice(0, s.k), rem = s.ws.slice(s.k);
+  const F1 = '500 50px "Playfair Display"';
+  g.setTransform(1, 0, 0, 1, 0, 0); g.font = F1;
+  const esp = g.measureText(' ').width, an = lead.map(w => g.measureText(w.p).width);
+  let x = W / 2 - (an.reduce((a, b) => a + b, 0) + esp * Math.max(0, an.length - 1)) / 2;
+  lead.forEach((w, i) => {
+    const a = (s === SUBS[0] ? 1 : ss(seg(t, w.inicio - .05, w.inicio + .15))) * sal;
+    if (a > 0) letra(w.p, x + an[i] / 2, Y1 + 12 * (1 - a), F1, '#ffffff', 7, a);
+    x += an[i] + esp;
+  });
+  if (!rem.length) return;
+  const a = ss(seg(t, rem[0].inicio - .05, rem[0].inicio + .18)) * sal; if (a <= 0) return;
+  const txt = rem.map(w => w.p).join(' ');
+  let sz = 104; g.setTransform(1, 0, 0, 1, 0, 0); g.font = `italic 600 ${sz}px "Playfair Display"`;
+  const tw = g.measureText(txt).width; if (tw > 960) sz = Math.floor(sz * 960 / tw);
+  letra(txt, W / 2, lead.length ? Y2 : (Y1 + Y2) / 2, `italic 600 ${sz}px "Playfair Display"`, s.col, 10, a, 1 + .08 * (1 - a));
 }
 // —— etiqueta de terminal (cabecera de lugar/tiempo o dato), escrita letra a letra, arriba a la izquierda
 function etiqueta(t, p) {
   if (!p.tag) return; const a = p.t0 + .25, b = p.t1 - .1; if (t < a || t >= b) return;
   const [cod, desc] = p.tag, n = Math.floor((t - a) * 30), full = `${cod}`, d2 = desc || '';
   reset(); g.setTransform(1, 0, 0, 1, 0, 0);
-  g.fillStyle = PAL.oscuro || '#14202a'; g.fillRect(70, 300, 620, d2 ? 104 : 62);
-  g.fillStyle = ACENTO; g.fillRect(70, 300, 10, d2 ? 104 : 62);
-  g.font = '400 44px VT323'; g.textAlign = 'left'; g.textBaseline = 'top'; g.fillStyle = ACENTO; g.fillText(full.slice(0, n), 96, 308);
-  if (d2) { g.font = '400 36px VT323'; g.fillStyle = '#f4ead2'; g.fillText(d2.slice(0, Math.max(0, n - full.length)), 96, 356); }
+  g.fillStyle = PAL.oscuro || '#14202a'; g.fillRect(70, 500, 620, d2 ? 104 : 62);   // bajo las letras de arriba
+  g.fillStyle = ACENTO; g.fillRect(70, 500, 10, d2 ? 104 : 62);
+  g.font = '400 44px VT323'; g.textAlign = 'left'; g.textBaseline = 'top'; g.fillStyle = ACENTO; g.fillText(full.slice(0, n), 96, 508);
+  if (d2) { g.font = '400 36px VT323'; g.fillStyle = '#f4ead2'; g.fillText(d2.slice(0, Math.max(0, n - full.length)), 96, 556); }
 }
 // —— título (estilo: letras gruesas con sombra dura, entran a 12 fps en un golpe musical)
 function titulo(t) {
@@ -129,8 +180,8 @@ function events() {
   cues.forEach((c, i) => { c.t1 = i + 1 < cues.length ? cues[i + 1].t0 : DUR; ev.push({ type: 'cue', ...c }); });
   return ev.sort((a, b) => a.t - b.t);
 }
-window.render = render; window.DUR = DUR; window.EV = events(); window.SUBS = SUBS;
+window.render = render; window.DUR = DUR; window.EV = events(); window.SUBS = SUBS.map(s => ({ t0: s.t0, t1: s.t1, text: s.text, k: s.k }));
 window.PLANOS = PL.map(p => [p.t0, p.t1, p.escena]);
-for (const f of ['800 50px "Baloo 2"', '400 60px Bungee', '400 40px VT323']) await document.fonts.load(f);
+for (const f of ['800 50px "Baloo 2"', '400 60px Bungee', '400 40px VT323', '500 50px "Playfair Display"', 'italic 600 100px "Playfair Display"']) await document.fonts.load(f);
 render(parseFloat(new URLSearchParams(location.search).get('t') ?? '1'));
 window.READY = true;

@@ -21,6 +21,7 @@ RITMO = {"accion": 1.8, "suspenso": 1.8, "thriller": 1.8, "ciencia ficcion": 2.3
 ESQ = '''// pelicula.js · {titulo} ({anio}) · lo único que se escribe por película (ver la skill video-pelicula)
 import {{ W, H, INK, push, pop, translate, scale, shape, fillOnly, stroke, ell, rr, rect, spline, dot, text }} from './toon.js';
 import {{ persona, sillon, silla, mesa, lampara, ventana, cielo, emisor }} from './gente.js';
+import {{ monitor, flujo, dudas, contador, barra, reloj, luces }} from './vida.js';   // vida de fondo: solo lo que el guion justifica (ESTILO §0)
 
 export const TITULO = '{titulo_js}';
 export const SUB = '{anio}';
@@ -28,6 +29,9 @@ export const GENERO = '{genero}';           // ritmo: un cambio visual cada ~{ri
 // Paleta de la película (3 colores, del guion visual) + colores del portal (lo único que brilla)
 export const PALETA = {{ acento: '#ff7a4d', oscuro: '#1c2b45', claro: '#fff3d6' }};
 export const PORTAL = ['#7cf0ff', '#2a9df4', '#e9fbff'];
+// Letras arriba (ESTILO §0): cada bloque termina en un remate grande. CLAVES fuerza el corte justo después de esa palabra
+// para que salga en grande: una cada 6-10 s, la que carga la idea (regla, giro, incógnita). Nunca un nombre.
+export const CLAVES = [];
 
 // —— FICHA DE CONTINUIDAD: personajes definidos una vez (persona(...PROTA)) y objetos recurrentes
 const PROTA = {{ piel: '#f2c9a0', pelo: '#3a2a22', peinado: 'corto', top: '#3a6fd6', pant: '#4a4f5a' }};

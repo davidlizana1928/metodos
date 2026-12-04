@@ -9,3 +9,5 @@
 - 📦 **skills-cuenta/**: copia en .zip de las skills de la cuenta (iguales a las de `.claude/skills/`).
 
 Skills (en `.claude/skills/`): `guion-pelicula` (guion) y `video-pelicula` (video).
+
+Skills para la cuenta de claude.ai: `skills-cuenta/guion-pelicula.md`, `skills-cuenta/video-pelicula.md` y `skills-cuenta/motor-toon.md` (un archivo por skill). Se regeneran con `python3 -I "videos tiktok/skills-cuenta/construir.py"`.
