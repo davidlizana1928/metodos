@@ -1,6 +1,6 @@
 ---
-name: guion-pelicula
-description: Escribe el guion de un video de TikTok sobre una película: ficha y sinopsis, guion de voz (voz Alex, ritmo según el género), guion visual en .txt y publicación (descripción, 5 hashtags, comentario fijado). Deja todo listo para la skill video-pelicula. Usar al pedir «guion de [título]», «reseña de [título]» o «reseña y video de [título]».
+name: "guion-pelicula"
+description: "Escribe el guion de un video de TikTok sobre una película: ficha y sinopsis, guion de voz (voz Alex, ritmo según el género), guion visual en .txt y publicación (descripción, 5 hashtags, comentario fijado). Deja todo listo para la skill video-pelicula. Usar al pedir «guion de [título]», «reseña de [título]» o «reseña y video de [título]»."
 ---
 
 # Guion película
@@ -16,9 +16,9 @@ Produce el guion de un video para una cuenta personal de TikTok dedicada al cine
 ## 2. Reglas de contenido
 
 1. Nunca nombrar personas reales famosas (actores, directores, figuras públicas). Si la película es una biografía de una de ellas, avisar antes de escribir.
-2. Los nombres de personajes de ficción solo van en la descripción y los hashtags, nunca en la voz ni en pantalla.
+2. Los nombres de personajes de ficción solo van en la descripción y los hashtags, nunca en la voz ni en pantalla. **Incluye a los personajes icónicos** (superhéroes, sagas, personajes que dan nombre a la película): ni su nombre ni su alias en voz o pantalla; se describen (§3).
 3. Ningún material de la película: escenas, tráileres, pósters, música ni logos.
-4. Imágenes: solo personas adultas, sin caras reales ni parecidos con actores, sin armas apuntando a personas.
+4. Imágenes: solo personas adultas, sin caras reales ni parecidos con actores, sin armas apuntando a personas. **Personaje icónico:** figura original de su arquetipo (justiciero nocturno, héroe enmascarado), con vestuario propio y los colores de la paleta; sin emblema, logotipo, diseño o patrón del traje, forma de máscara ni combinación de colores del personaje. **Prueba:** sin voz ni texto, el dibujo no se reconoce como ese personaje.
 5. Sin edades menores de 18 años ni menores ligados a muerte o violencia. Si la historia no se entiende sin decirlo, avisar.
 6. Sin spoilers: nada posterior a la mitad de la historia, ni el final, ni el giro principal.
 7. Nunca pedir interacción a cambio de algo («like si…», «comenta y te mando…»). Solo preguntas abiertas y reales.
@@ -30,9 +30,10 @@ Produce el guion de un video para una cuenta personal de TikTok dedicada al cine
 - **Voz Alex** (`em_alex`), ~3,0 palabras por segundo con pausas → **215 a 280 palabras** para 70-90 s.
 - **Ritmo según el género** (ESTILO §5): acción y suspenso, un cambio visual cada 1,5-2 s; ciencia ficción, 2-2,5 s; drama, 2,5-3 s; terror, lento hasta el susto. El ritmo marca el largo de las frases: más cortas en acción, más respiradas en drama.
 - **Estructura fija** (firma): «Imagina que…» (la promesa completa en las primeras 10 palabras) → mundo normal → «Pero un día…» → «Y lo peor es que…» → «Lo que no sabes es que…» → transformación → «Y justo cuando…» (corte en suspenso) → «Se trata de [Título en Chile]…» → «Si fueras tú, ¿… o …?».
+- **Personaje icónico en el gancho:** prohibido «Imagina que eres [nombre]». Se usa «Imagina que eres [descripción breve]»: quién es y qué lo hace único, en 10 palabras o menos. Ej.: «Imagina que eres un millonario que de noche caza criminales…», «Imagina que eres un estudiante al que una araña le dio poderes…». En el resto del guion, esa descripción (o una parte) reemplaza al nombre.
 - **Hilo que retiene** (ESTILO §6.1 y §6.2): segunda persona y presente; un hecho por frase (≤12 palabras); cada frase nace de la anterior; siempre una pregunta abierta; una escalada cada 10-15 s; el detalle del inicio vuelve en el clímax; reglas del mundo explicadas antes de usarlas; personajes por su rol («tu hija», «el gobierno»), nunca por su nombre.
 - **Voz continua:** pausas «…» solo donde cambia la historia (máx. 8).
-- Revisar antes de entregar: conteo de palabras y duración estimada (palabras ÷ 3,0); prueba de claridad (quién soy, qué quiero, qué me lo impide, qué debo decidir); stop-slop.
+- Revisar antes de entregar: conteo de palabras y duración estimada (palabras ÷ 3,0); prueba de claridad (quién soy, qué quiero, qué me lo impide, qué debo decidir); ningún nombre de personaje ni de actor en el guion de voz; stop-slop.
 
 ## 4. Guion visual (`guion-visual.txt`)
 
@@ -47,7 +48,7 @@ RITMO: un cambio visual cada X s
 ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
 
 PERSONAJES (ficha de continuidad)
-- [Rol]: silueta, piel, peinado, ropa (colores hex) y una idea de vestuario propia. Sin parecido con actores ni con personajes de series existentes.
+- [Rol]: silueta, piel, peinado, ropa (colores hex) y una idea de vestuario propia. Sin parecido con actores ni con personajes de series, películas o cómics.
 
 ELEMENTOS RECURRENTES
 - [Personaje, objeto o lugar que se repite]: forma, colores, tamaño y escenas donde aparece. Idéntico cada vez.
@@ -67,6 +68,8 @@ REACCIÓN: primer plano de reacción después de cada imagen absurda
 TRANSICIÓN: a través de un objeto, una ventana o una pantalla
 ```
 
+- **Un guion para los dos motores:** el toon es el predeterminado. Si `video-pelicula` pasa al respaldo (2D con volumen), usa este mismo guion e ignora los campos propios del toon (PORTAL, MÚSICA, CORTE, REACCIÓN).
+- **Personaje icónico:** su línea en PERSONAJES describe la figura original (arquetipo, vestuario propio, colores) y cumple la prueba de §2, regla 4.
 - **Protagonista ancla:** el «tú» va al centro del cuadro en la mayoría de las escenas, siempre igual; el mundo cambia a su alrededor.
 - **Un solo texto a la vez** por escena: banner, ficha, etiqueta o cabecera.
 - **Identidad del canal:** la escena 1 es la sala de cine con el Espectador de espaldas mirando la pantalla, que ya muestra la historia; la última vuelve a la sala con la tarjeta del título. **El Espectador aparece solo en la sala** (inicio y final).
@@ -81,4 +84,4 @@ TRANSICIÓN: a través de un objeto, una ventana o una pantalla
 
 ## Entrega
 
-Guardar `ficha.txt`, `guion-voz.txt` (una frase por línea, solo lo que se lee), `guion-visual.txt` y `publicacion.txt`. En el chat: ficha breve, guion de voz y conteo. Después seguir con `video-pelicula` (paso 2, `nuevo.py`).
+Guardar `ficha.txt`, `guion-voz.txt` (una frase por línea, solo lo que se lee), `guion-visual.txt` y `publicacion.txt`. En el chat: ficha breve, guion de voz y conteo. Después seguir con `video-pelicula` (paso 3, `nuevo.py`).

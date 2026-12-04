@@ -1,8 +1,8 @@
-# Estilo de la casa · versión 2.0
+# Estilo de la casa · versión 2.1
 
 ## 0. Estilo vigente: Sci-Fi Sitcom Toon (lemo-opuscar) · desde el 30-11-2026
 
-Manda sobre las secciones visuales de abajo (§2-§5 y §7 eran del 2D con volumen de HyperFrames, hoy archivado). Siguen vigentes: la firma (§1), la duración (§1.1), la narración (§6, §6.1, §6.1 b, §6.2), la coherencia (§7.1 b), el protagonista ancla (§7.1 c), el ritmo según el género y el registro de errores.
+Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volumen de HyperFrames, hoy motor de respaldo: solo entra si el toon falla). Siguen vigentes: la firma (§1), la duración (§1.1), la narración (§6, §6.1, §6.1 b, §6.2), la coherencia (§7.1 b), el protagonista ancla (§7.1 c), el ritmo según el género y el registro de errores.
 
 - **Motor:** `videos tiktok/motor-toon/` sobre la librería lemo-opuscar (`~/lemo-opuscar`, estilo `scifi-toon`). Invariantes del estilo: `~/lemo-opuscar/styles/scifi-toon/STYLE.md` (línea gruesa casi negra que "hierve" a 12 fps, colores planos con sombras duras sin degradados, ojos grandes blancos con pupila chica, bocas elásticas, cielos en bandas planas, personajes a 12 fps y cámara a 24 fps, anticipación y squash & stretch).
 - **Firma (igual que antes, redibujada):** sala de cine con el Espectador de espaldas y la historia ya en la pantalla → la cámara entra a la pantalla → historia → la cámara sale a la sala → tarjeta del título en «Se trata de» → pregunta final. El Espectador solo aparece en la sala.
@@ -14,6 +14,8 @@ Manda sobre las secciones visuales de abajo (§2-§5 y §7 eran del 2D con volum
 - **Gramática de cámara:** plano medio de dos, corte duro a primer plano en una interrupción, inserto de objeto para el detalle absurdo, primer plano de reacción después de cada imagen absurda, temblor corto en la palabra clave, empuje muy lento en el silencio.
 - **Textos:** etiqueta de terminal VT323 escrita letra a letra arriba a la izquierda (cabecera de lugar y tiempo, o un dato); título en letras gruesas Bungee con sombra dura en el color oscuro, que entra a 12 fps en el golpe musical.
 - **Personajes:** siluetas que se leen en negro; cada protagonista con una idea de vestuario propia; nunca copiar personajes, colores ni objetos de series existentes (ni el portal de ninguna).
+- **Personaje icónico** (superhéroes, sagas): nunca su nombre ni su alias en voz ni en pantalla; el gancho lo describe («Imagina que eres un millonario que de noche caza criminales…»). En imagen, figura original de su arquetipo, sin emblema, logotipo, diseño de traje, máscara ni colores del personaje: sin voz ni texto, no se reconoce.
+- **Motor de respaldo (decisión del usuario, 04-12-2026):** `videos tiktok/motor/` (2D con volumen en HyperFrames, §2-§5 y §7), solo si un paso del toon sigue fallando después de 2 intentos; usa el mismo guion y la misma voz.
 - **Rendimiento:** revisión en ~5 s (`revisar.py`) y render final en ~1,5 min (`exportar.py`).
 
 
@@ -74,7 +76,7 @@ Archivo vivo. Cada referencia nueva y cada corrección aprobada lo actualiza. Ma
 
 - **Estructura aprobada (ref01):** «Imagina que…» → mundo normal → detonante → escaladas → corte en suspenso → «Se trata de…» → pregunta espejo.
 - **Tono explicativo y narrativo:** la voz cuenta la historia como si el espectador la viviera, y explica las reglas del mundo antes de usarlas.
-- **Sin nombres hasta el final:** ni personajes, ni actores, ni el título. El primer nombre que aparece en voz o pantalla es el título, en «Se trata de…».
+- **Sin nombres hasta el final:** ni personajes, ni actores, ni el título. El primer nombre que aparece en voz o pantalla es el título, en «Se trata de…». Incluye a los personajes icónicos: se describen por quiénes son y lo que los hace únicos (§0).
 - Segunda persona, presente, frases cortas. Español latinoamericano neutro.
 - **Voz: Alex (aprobada)** (Kokoro `em_alex`, español), generada por Claude con `motor/voz.py`, velocidad 1,1. Solo voz generada; la voz del usuario entra únicamente si él lo indica.
 - Todo texto pasa por **stop-slop**: sin muletillas, sin «no es X, es Y», sin rayas, sin frases de póster.
@@ -179,3 +181,4 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - v1.1 (30-11-2026): ref04. Gancho con la promesa en 10 palabras y voz continua (§6.1 b); fichas de interfaz y paleta de 3 colores por película (§4); ritmo según el género (§5). Del ref04 no se toma: presentador fijo, subtítulos continuos, llamado a comentar.
 - v1.2 (30-11-2026): ref05. Protagonista ancla y foco teatral (§7.1 c); etiquetas ancladas con rol, cabeceras de lugar y tiempo, un solo texto a la vez (§4).
 - v2.0 (30-11-2026): cambio completo al estilo Sci-Fi Sitcom Toon de lemo-opuscar (§0): motor-toon, subtítulos del estilo, música y efectos sintetizados, paleta por lugar, transiciones por corte o portal. Firma, narración, coherencia y ritmo se mantienen. El 2D con volumen de HyperFrames queda archivado.
+- v2.1 (04-12-2026): personaje icónico sin nombre, descrito en el gancho y dibujado como figura original (§0, §6). El 2D con volumen de HyperFrames pasa de archivado a motor de respaldo si falla el toon (§0).
