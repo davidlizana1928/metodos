@@ -3,3 +3,6 @@
 @font-face { font-family: 'Titan One'; font-weight: 400; font-display: block; src: url(titanone.woff2) format('woff2'); }
 @font-face { font-family: 'VT323'; font-weight: 400; font-display: block; src: url(vt323.woff2) format('woff2'); }
 @font-face { font-family: 'Bungee'; font-weight: 400; font-display: block; src: url(bungee.woff2) format('woff2'); }
+/* Playfair Display (Claus Eggers Sørensen, SIL OFL 1.1, google/fonts): letras arriba, ESTILO §0 */
+@font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 400 900; font-display: block; src: url(playfair.woff2) format('woff2'); }
+@font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 400 900; font-display: block; src: url(playfair-italic.woff2) format('woff2'); }

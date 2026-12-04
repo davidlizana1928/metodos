@@ -1,4 +1,4 @@
-# Estilo de la casa · versión 2.3
+# Estilo de la casa · versión 2.4
 
 ## 0. Estilo vigente: Sci-Fi Sitcom Toon (lemo-opuscar) · desde el 30-11-2026
 
@@ -7,10 +7,13 @@ Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volume
 - **Motor:** `videos tiktok/motor-toon/` sobre la librería lemo-opuscar (`~/lemo-opuscar`, estilo `scifi-toon`). Invariantes del estilo: `~/lemo-opuscar/styles/scifi-toon/STYLE.md` (línea gruesa casi negra que "hierve" a 12 fps, colores planos con sombras duras sin degradados, ojos grandes blancos con pupila chica, bocas elásticas, cielos en bandas planas, personajes a 12 fps y cámara a 24 fps, anticipación y squash & stretch).
 - **Firma (igual que antes, redibujada):** sala de cine con el Espectador de espaldas y la historia ya en la pantalla → la cámara entra a la pantalla → historia → la cámara sale a la sala → tarjeta del título en «Se trata de» → pregunta final. El Espectador solo aparece en la sala.
 - **Voz:** narrador Alex (`em_alex`), sin diálogos del dúo.
-- **Subtítulos (decisión del usuario, 30-11-2026):** los del estilo, en todo el video: Baloo 2 ExtraBold blanco con contorno negro y la pastilla «NARRADOR» en el color de acento; a 1300 px de alto (sobre la zona de la app).
-  - **Bloques cortos y esenciales (ref06, 04-12-2026):** de 2 a 4 palabras (máx. 18 caracteres, o 23 si así no queda una palabra sola), cortados en la coma o el punto; un artículo, preposición o conjunción al final pasa al bloque siguiente. Un bloque nuevo cada ~1 s (ref06: 12 bloques en 12 s; antes, uno cada 1,65 s y hasta 7 palabras).
-  - **Palabra clave:** va en una pastilla del color de acento, con el mismo dibujo de «NARRADOR». Máximo una cada 3 s. Los números se marcan solos; el resto se escribe en `CLAVES` de `pelicula.js`: una cada 6-10 s, la palabra que carga la idea (la regla, el giro o la incógnita), nunca un nombre.
-  - Lo arma `motor.js`; por película solo se completa `CLAVES`.
+- **Letras arriba (ref07, 04-12-2026; reemplazan a los subtítulos de abajo con la pastilla «NARRADOR»):** toda la voz va escrita arriba, en bloques de dos líneas.
+  - Línea 1 (y = 300 px): las palabras que preparan la idea, en Playfair Display blanca (50 px). Cada una aparece cuando la voz la dice.
+  - Línea 2 (y = 408 px): el **remate** en grande, Playfair Display cursiva (104 px, se achica si no cabe). Color de acento; rojo (#ff5a4e) en los planos de música `tension` o `panico`.
+  - Contorno de tinta y sombra suave en las dos líneas, para que se lean sobre cualquier fondo toon.
+  - **Bloques (ref06 + ref07):** hasta 6 palabras (~30 caracteres), cortados en la coma o el punto; un artículo, preposición o conjunción al final pasa al bloque siguiente. El remate es la última palabra con su artículo o determinante («un holograma», «otro lado», «cada día»), máx. 3 palabras. En ref07, un bloque cada ~2 s, con una palabra nueva cada ~0,25 s.
+  - **Palabra clave:** `CLAVES` en `pelicula.js` corta el bloque justo después de esa palabra, para que salga como remate. Una cada 6-10 s: la palabra que carga la idea (la regla, el giro o la incógnita), nunca un nombre.
+  - En «Se trata de…» no hay letras: manda la tarjeta del título. Lo arma `motor.js`; por película solo se completa `CLAVES`.
 - **Cambios de escena (ref06):** el plano cambia cuando cambia la idea.
   - Cada plano empieza en una frase (`frase` en `PLANOS`). En ref06, 19 de 26 cortes caen al empezar una frase; mediana de 3 s por plano.
   - Cada corte cambia algo que se lee al instante: el lugar, la escala (persona → multitud → detalle) o una sola variable con el mismo encuadre.
@@ -19,11 +22,19 @@ Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volume
 - **Apoyo gráfico de la narración (ref06):** cada dato clave de la voz tiene un elemento gráfico dibujado dentro de la escena, en el estilo toon (línea gruesa, colores planos), que entra con un pop a 12 fps en la palabra exacta.
   - Uno nuevo cada 5 a 8 s (ref06: ~18 en 100 s); máximo 2 a la vez; dentro, solo una cifra, un signo o un ícono, nunca un nombre.
   - Repertorio: insignia con la cifra junto al sujeto (número); «?» sobre lo desconocido y silueta negra para quien no se revela (incógnita); globo con un ícono simple (lo que alguien hace o piensa); reloj o calendario (tiempo); flecha arriba o abajo (sube o cae); foto o marco en la pared (alguien ausente o sospechoso); billete (dinero); grieta o rejas sobre una foto (lo que le pasa a alguien, sin pasar la mitad de la historia); etiqueta de rol sobre la cabeza (quién es quién).
+- **Vida de fondo (ref07):** en cada plano, al menos 2 elementos que se mueven sin parar, además de los personajes: una pantalla con contenido vivo, un flujo por un tubo o manguera, luces que se encienden y apagan, un contador que corre, una barra que se vacía, un reloj. En ref07 ningún cuadro queda quieto más de 0,4 s.
+  - Los personajes secundarios nunca están congelados: si conversan entre ellos, un globito con «?», «!» o «…» sube sobre sus cabezas, se va y vuelve.
+  - Están listos en `plantilla/vida.js`: `monitor` (tipos `onda`, `barras`, `lineas`, `signo`), `flujo`, `dudas`, `contador`, `barra`, `reloj`, `luces`. Mismo trazo toon; nada brilla con el color del portal.
+- **Coherencia de diseño (ref07):** de 3 a 4 lugares en todo el video, cada uno se usa al menos 2 veces (ref07: laboratorio, sala médica, ciudad y mansión; el laboratorio vuelve 4 veces). Cuando la historia cambia, el mismo lugar cambia de luz o de color (ref07: el laboratorio gris pasa a verde tras el descubrimiento) en vez de inventar un lugar nuevo. Los mismos personajes, objetos y letras de principio a fin.
+- **Imágenes de la película (ref07, 04-12-2026):** solo las que entrega el usuario cuando el guion las pide (fotogramas de la primera mitad de la historia, sin menores de edad). Van como foto con borde blanco, contorno de tinta y sombra dura, girada ±2,5°; entra deslizando en la palabra exacta, se acerca despacio y sale en 0,25 s.
+  - De 2 a 4 imágenes por video, de 2,5 a 4 s cada una, nunca dos a la vez ni junto a una etiqueta de terminal. Bajo las letras (centro en y ≈ 760 px) y sin tapar la cara del protagonista.
+  - Se ponen en `IMAGENES` de `pelicula.js` (`archivo`, `frase`, `dt`, `dur`, `y`). Si no hay imágenes, el video va solo con toon.
+  - **Póster:** solo si el usuario lo envía (`imagenes/poster.jpg`). Va en la pantalla del cine en «Se trata de…» y el título baja bajo la pantalla.
 - **Música y efectos:** música sintetizada por tramo (`musica.py`: intro, tema, tensión, calma, pánico, silencio, final; theremín, bajo analógico, arpegio, batería retro) bajo la voz (−7 dB) y efectos sintetizados (portal, whoosh, golpe del título). Master a −14 LUFS. El silencio también es una pista: se usa en la revelación.
 - **Paleta:** una paleta de 3 a 5 colores por lugar, muy distinta del lugar anterior en tono y valor; la línea y el blanco de los ojos nunca cambian. El color del portal es solo del portal (nada más brilla con él). La paleta de la película (acento, oscuro, claro) va en `PALETA` de `pelicula.js`.
 - **Transiciones:** corte duro o remolino del portal (al cambiar de lugar o saltar en el tiempo). Sin fundidos.
 - **Gramática de cámara:** plano medio de dos, corte duro a primer plano en una interrupción, inserto de objeto para el detalle absurdo, primer plano de reacción después de cada imagen absurda, temblor corto en la palabra clave, empuje muy lento en el silencio.
-- **Textos:** etiqueta de terminal VT323 escrita letra a letra arriba a la izquierda (cabecera de lugar y tiempo, o un dato); título en letras gruesas Bungee con sombra dura en el color oscuro, que entra a 12 fps en el golpe musical.
+- **Textos:** etiqueta de terminal VT323 escrita letra a letra a la izquierda, bajo las letras de arriba (y = 500 px; cabecera de lugar y tiempo, o un dato); título en letras gruesas Bungee con sombra dura en el color oscuro, que entra a 12 fps en el golpe musical.
 - **Personajes:** siluetas que se leen en negro; cada protagonista con una idea de vestuario propia; nunca copiar personajes, colores ni objetos de series existentes (ni el portal de ninguna).
 - **Personaje icónico** (superhéroes, sagas): nunca su nombre ni su alias en voz ni en pantalla; el gancho lo describe («Imagina que eres un millonario que de noche caza criminales…»). En imagen, figura original de su arquetipo, sin emblema, logotipo, diseño de traje, máscara ni colores del personaje: sin voz ni texto, no se reconoce.
 - **Motor de respaldo (decisión del usuario, 04-12-2026):** `videos tiktok/motor/` (2D con volumen en HyperFrames, §2-§5 y §7), solo si el toon se cae por una falla técnica (script caído o render sin archivo) después de 2 intentos; usa el mismo guion y la misma voz.
@@ -184,6 +195,7 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - **ref04:** gancho con la promesa en 10 palabras, voz continua (§6.1 b), paleta de 3 colores, fichas de interfaz y ritmo según el género (§4, §5).
 - **ref05:** protagonista ancla, foco teatral, etiquetas de rol y cabeceras de lugar y tiempo (§4, §7.1 c).
 - **ref06:** cambios de escena, subtítulos cortos con palabra clave y apoyos gráficos (§0); reglas del mundo en ráfaga, detonante que repite el gancho, salto de tiempo dicho y recuento antes del corte (§6.2). Del video no se toma su dibujo: el toon no cambia.
+- **ref07:** letras arriba en dos líneas con remate en grande, vida de fondo constante, coherencia de lugares e imágenes de la película que entrega el usuario (§0). Del video no se toman sus personajes: se quedan los del toon.
 
 ## 9. Historial de cambios
 
@@ -204,3 +216,4 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - v2.1 (04-12-2026): personaje icónico sin nombre, descrito en el gancho y dibujado como figura original (§0, §6). El 2D con volumen de HyperFrames pasa de archivado a motor de respaldo si falla el toon (§0).
 - v2.2 (04-12-2026): toon forzado; look y quietud pasan a avisos que no rechazan el video (validar.py); el respaldo solo entra por falla técnica (§0).
 - v2.3 (04-12-2026): ref06. Subtítulos en bloques de 2 a 4 palabras con palabra clave en pastilla, cambios de escena en la frase con ráfaga de repetición y apoyos gráficos de la narración (§0); cuatro reglas de guion (§6.2, puntos 6 a 9). El estilo toon no cambia (dibujo, transiciones, voz y look). `motor.js` arma los bloques y la pastilla; `nuevo.py` agrega `CLAVES` a `pelicula.js`.
+- v2.4 (04-12-2026): ref07. Las letras pasan arriba (Playfair Display, dos líneas con remate en grande) y reemplazan a los subtítulos de abajo; la etiqueta de terminal baja a y = 500 px. Vida de fondo (`vida.js`), coherencia de lugares e imágenes de la película entregadas por el usuario (`IMAGENES`, `POSTER`), todo en §0. Los personajes del toon no cambian.

@@ -38,6 +38,10 @@ Meta: **5 videos al día sin saturar el uso**, con calidad profesional. Los scri
    - **`ESCENAS`:** una función por lugar `(t, u) => { … }` con `cielo`, `ventana`, `sillon`, `silla`, `mesa`, `lampara`, `emisor`, `persona` y las primitivas de `toon.js` (`shape`, `fillOnly`, `stroke`, `ell`, `rr`, `rect`, `spline`, `dot`, `text`). Colores planos con sombra dura; paleta de 3-5 colores por lugar. Acción de los personajes con `window.q(t)` (12 fps).
    - **`PLANOS`:** `{frase, escena, cam: [cx, cy, zoomA, zoomB], wipe, tag: ['LUGAR · TIEMPO', 'dato'], musica, temblor, sfx: [[nombre, dt]]}`. El primer plano empieza en la frase 3 (antes va la sala); la sala final empieza sola en «Se trata de». `wipe: true` = remolino del portal al cambiar de lugar o tiempo; si no, corte duro. Un cambio visual cada ~ritmo del género (ESTILO §5): si un plano dura más, agregar dentro un gesto, un objeto o un movimiento.
    - Gramática del estilo: primer plano de reacción después de cada imagen absurda, `temblor` en la palabra clave, `musica: 'silencio'` en la revelación.
+   - **Vida de fondo (ESTILO §0, ref07):** cada escena lleva al menos 2 elementos que no paran, con `vida.js` (`monitor`, `flujo`, `dudas`, `contador`, `barra`, `reloj`, `luces`) o propios. Los secundarios que conversan llevan `dudas` sobre la cabeza.
+   - **Coherencia:** de 3 a 4 lugares, cada uno usado al menos 2 veces; cuando la historia cambia, el mismo lugar cambia de luz o color (una opción de la función de la escena, p. ej. `{ verde: true }`).
+   - **`CLAVES`:** las palabras del guion visual (campo CLAVE) que deben salir como remate grande en las letras de arriba; una cada 6-10 s, nunca un nombre.
+   - **`IMAGENES` y `POSTER`:** si el usuario entregó imágenes, `nuevo.py` las copia a `imagenes/` y las lista en `pelicula.js`. Se ubican según el campo IMAGEN del guion visual: `{ archivo: 'imagenes/01.jpg', frase, dt, dur: 3, y: 760 }`, de 2 a 4 por video, nunca junto a un `tag` y sin tapar la cara del protagonista. El póster solo va si el usuario lo envió. Sin imágenes, el video va solo con toon.
    - Referencia completa: la `pelicula.js` de ejemplo en `motor-toon/plantilla/` y las de `motor-toon/proyectos/*/`.
 5. **Revisar** (≈5 s: eventos + fotogramas + ritmo + look + hoja):
    `python3 -I "videos tiktok/motor-toon/revisar.py" "videos tiktok/motor-toon/proyectos/<nombre>"`
@@ -56,7 +60,7 @@ Mismos pasos 0, 1, 2 y 7; cambian del 3 al 6:
    - `motor/biblioteca/svgkit.py`: `persona` (de pie, sentada, arrodillada; holograma), `sillon`, `silla`, `mesa`, `lampara_pie`, `planta`, `lluvia`, `espectador_pie`, `sala_cine`.
    - Escenas de videos anteriores en `motor/proyectos/*/build.py` (ej.: comedor, cocina, terraza, pared de fotos en Marjorie Prime).
    - `ensamble.Video`: `plano`, `banner` (palabra exacta que dice la voz), `gancho_html`, `tarjeta_html`, `tw`, `ficha()` (máx. una cada 10 s).
-   Paleta en `Video(paleta=…)`, ritmo con `Video(genero=…)` (ESTILO §5) y ficha de continuidad al principio de `build.py` (ESTILO §7.1 b). Los campos del guion visual propios del toon (PORTAL, MÚSICA, CORTE, REACCIÓN) se ignoran.
+   Paleta en `Video(paleta=…)`, ritmo con `Video(genero=…)` (ESTILO §5) y ficha de continuidad al principio de `build.py` (ESTILO §7.1 b). Los campos del guion visual propios del toon (PORTAL, MÚSICA, CORTE, REACCIÓN, VIDA, CLAVE, IMAGEN) se ignoran.
 5. **Revisar:** `python3 -I "videos tiktok/motor/revisar.py" "videos tiktok/motor/proyectos/<nombre>" --sala 0-<fin sala inicial>,<inicio sala final>-<total>`. Marca ritmo (huecos mayores al del género, con el plano y el arreglo) y coherencia (personajes sin ficha de continuidad, Espectador fuera de la sala, fichas a menos de 10 s, falta de paleta). Mismo criterio que en el toon: corregir lo marcado en máx. 2 rondas, mirar la hoja una vez y exportar aunque queden avisos.
 6. **Exportar:** `python3 -I "videos tiktok/motor/exportar.py" "videos tiktok/motor/proyectos/<nombre>" <nombre> --sala ...` (en segundo plano). Si queda un aviso de quietud en un tramo y aún hay ronda de corrección, subir el movimiento de ese plano y exportar de nuevo.
 
@@ -77,12 +81,16 @@ Si se usó el respaldo o quedaron avisos de validación, una línea más por cad
 - **Motor:** el toon siempre, forzado: la validación nunca lo rechaza; el respaldo solo por falla técnica («Cuándo pasar al respaldo»). Sin fondos con IA ni pintura digital (descartados por el usuario).
 - **Firma:** sala de cine al inicio y al final; tarjeta del título en «Se trata de». **El Espectador solo aparece en la sala.**
 - **Duración:** 61 s mínimo, 70-90 s objetivo. **Voz:** Alex (`em_alex`), generada; la del usuario solo si la entrega.
-- **Texto en pantalla:** en el toon, los subtítulos del estilo en todo el video (ESTILO §0); en el respaldo, solo palabras de énfasis (banner) en la palabra exacta, sin subtítulos continuos.
-- **Contenido:** reglas de la sección 2 de `guion-pelicula` (sin caras reales, sin menores, sin spoilers, sin nombres de personajes ni de actores en voz ni en pantalla).
+- **Texto en pantalla:** en el toon, las letras de arriba en todo el video (ESTILO §0: dos líneas, remate grande en cursiva, las arma `motor.js`); en el respaldo, solo palabras de énfasis (banner) en la palabra exacta, sin subtítulos continuos.
+- **Contenido:** reglas de la sección 2 de `guion-pelicula` (sin caras reales en lo dibujado, sin menores, sin spoilers, sin nombres de personajes ni de actores en voz ni en pantalla). Las únicas imágenes de la película son las que entregó el usuario.
 - **Personaje icónico** (superhéroes, sagas): nunca su nombre ni su alias en subtítulo, banner, ficha, etiqueta o tarjeta; la voz lo describe. Se dibuja como figura original de su arquetipo, con vestuario propio y la paleta de la película, sin emblema, logotipo, diseño de traje, máscara ni colores del personaje. Al mirar `revision.jpg`: si se reconoce sin la voz, rediseñarlo antes de exportar.
 - **Nunca copiar** personajes, colores, frases ni objetos de series o películas existentes.
 
 ## Referencias y estilo
 
-- Referencia nueva: copiarla a `referencias/`, medir con `npx hyperframes measure cuts|look` y una hoja `ffmpeg fps=1/3,tile=5x5`, anotar en `referencias/GUSTOS.md` solo lo que el usuario dijo que le gusta y llevar la regla medible a `ESTILO.md` (subir versión).
+- **Referencia nueva** (pasos completos en `references/notas-tecnicas.md` §5):
+  1. Si no dijo qué le gusta, preguntarlo antes de analizar. Copiarla a `referencias/AAAA-MM-DD-refNN.mp4`.
+  2. Medir: `npx hyperframes measure cuts|look`, silencios (`ffmpeg silencedetect`), una hoja `ffmpeg fps=1,tile` y el texto en pantalla. Si la transcripción no descarga su modelo, leer las letras con OCR (`tesseract -l spa`).
+  3. Anotar en `referencias/GUSTOS.md` lo que le gusta, lo que no y lo que no se toma; nunca copiar personajes, logos, música ni contenido, solo la técnica.
+  4. Llevar la regla medible a `ESTILO.md` §0 (lo visual del toon) o §6.2 (el guion) y subir la versión; si la regla necesita código, cambiar `motor-toon/plantilla/` y probarlo con `revisar.py` en un proyecto de prueba.
 - Error nuevo que marque el usuario: corregirlo en todo el video y sumarlo al registro de errores de `ESTILO.md`.

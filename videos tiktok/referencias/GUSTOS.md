@@ -83,3 +83,17 @@ Plantilla:
   - Voz: 29 pausas de 0,58 s promedio. Look: luminosidad 124, contraste 47,2, saturación 0,23.
 - No se toma: su dibujo plano, el look apagado, los subtítulos arriba y palabra a palabra, las pausas largas de voz, los nombres de personajes y los spoilers (cuenta hasta el final de la historia).
 - Pasa al estilo como: ESTILO v2.3 (§0: subtítulos en bloques con palabra clave, cambios de escena, apoyos gráficos; §6.2, puntos 6 a 9). En código: `motor-toon/plantilla/motor.js` (bloques y pastilla) y `motor-toon/nuevo.py` (`CLAVES`).
+
+## ref07 · 2026-12-04-ref07.mp4 · 04-12-2026
+- Reseña animada de una película en 2D plano, 57 s, 576×1024.
+- Te gusta: la coherencia del diseño de principio a fin; los elementos gráficos que se mueven todo el tiempo (la pantalla con movimiento, el flujo por las mangueras hacia arriba, los signos de pregunta mientras conversan los secundarios); las letras de arriba; que incluya imágenes de la película (el guion debe pedirlas cuando hagan falta). **No te gustan sus personajes: se quedan los del toon.** Se mantiene la firma «Imagina que…» / «Se trata de…».
+- Medición:
+  - Cortes: 8 planos; mediana 7,7 s, mín. 4 s, máx. 12 s. Dentro de cada plano nunca hay quietud: el cuadro más quieto dura 0,4 s y solo el 1 % de los cuadros queda sin movimiento.
+  - Vida de fondo: monitores con onda o signos que laten, partículas que suben por las mangueras, anillo que brilla, luces de ventanas, contador que corre (78.276 → 4.000.000), barra «MIEDO» que baja de 100 % a 0 %, reloj, «?» y «!» sobre personajes secundarios.
+  - Letras arriba: dos líneas centradas a ~15 % y ~21 % de la altura. Arriba, serif blanca chica que aparece palabra por palabra (~0,25 s por palabra); abajo, el remate en serif cursiva grande y de color (verde, naranja o rojo según el tono). Un bloque cada ~2 s.
+  - Imágenes: 4 fotogramas y el póster en 57 s. Foto con borde blanco, girada unos grados, sobre la escena y bajo las letras, de 2 a 4 s, en la palabra que la nombra («cerebro», «escáner», «detenerlo»). El póster va cuando se dice el título.
+  - Coherencia: 4 lugares (laboratorio, sala médica, ciudad, mansión); el laboratorio vuelve 4 veces y cambia de gris a verde tras el descubrimiento.
+  - Voz continua (1 silencio). Look: luminosidad 83, contraste 36,8, saturación 0,31.
+- No se toma: sus personajes, su mascota narradora, su look oscuro ni su cierre con el logo de la app.
+- Cambia lo anotado en ref06: las letras pasan arriba y aparecen palabra por palabra, porque ahora te gustan.
+- Pasa al estilo como: ESTILO v2.4 (§0: letras arriba, vida de fondo, coherencia de diseño, imágenes de la película). En código: `motor-toon/plantilla/motor.js` (letras, fotos, póster), `motor-toon/plantilla/vida.js` (elementos que no paran), `motor-toon/nuevo.py` (copia las imágenes y deja `IMAGENES` y `POSTER`) y las fuentes Playfair Display.
