@@ -71,3 +71,15 @@ Plantilla:
 - Aceptado por el usuario: protagonista ancla, etiquetas de rol ancladas, cabeceras de lugar y tiempo, foco teatral.
 - No se toma: duración larga ni subtítulos palabra a palabra.
 - Pasa al estilo como: ESTILO v1.2 (§4 y §7.1 c).
+
+## ref06 · 2026-12-04-ref06.mp4 · 04-12-2026
+- Reseña animada de una película en 2D plano, 104 s, 576×1024.
+- Te gusta: los cambios de escena; los subtítulos más frecuentes pero esenciales; los elementos gráficos que apoyan la narración; la narrativa del guion. **Condición: el estilo toon no cambia.**
+- Medición:
+  - Cortes: 27 planos; mediana 3,1 s, media 3,9 s, máx. 11,5 s. 19 de 26 cortes caen al empezar una frase. Ráfaga de 3 planos de 0,5 a 0,6 s (s 29-30) para mostrar una rutina: misma puerta, cambia la etiqueta del día. Cada corte cambia lugar, escala o una variable.
+  - Subtítulos: bloques de 2 a 4 palabras (~10-20 caracteres), uno nuevo cada ~1 s (12 en 12 s); palabra clave en pastilla de color (~11 en 100 s: números, días, el verbo del giro, la incógnita «¿quién?»).
+  - Apoyos gráficos: ~18 en 100 s (uno cada 5-6 s): etiquetas sobre la cabeza, reloj en la pared, insignia «7», «?» y silueta negra, globos con íconos, fotos sobre la mesa, flecha de ascenso, billete, grieta de un disparo, retratos con rejas.
+  - Guion (leído de los subtítulos; la transcripción automática no descarga su modelo): gancho con premisa y quiebre en 6 s → título como pregunta → 8 reglas del mundo (s 9-40) → salto de tiempo («Treinta años después») → el detonante repite las palabras del gancho → investigación con un giro cada 5-10 s → recuento en frases de 2 palabras → pregunta abierta («¿pero quién?»).
+  - Voz: 29 pausas de 0,58 s promedio. Look: luminosidad 124, contraste 47,2, saturación 0,23.
+- No se toma: su dibujo plano, el look apagado, los subtítulos arriba y palabra a palabra, las pausas largas de voz, los nombres de personajes y los spoilers (cuenta hasta el final de la historia).
+- Pasa al estilo como: ESTILO v2.3 (§0: subtítulos en bloques con palabra clave, cambios de escena, apoyos gráficos; §6.2, puntos 6 a 9). En código: `motor-toon/plantilla/motor.js` (bloques y pastilla) y `motor-toon/nuevo.py` (`CLAVES`).

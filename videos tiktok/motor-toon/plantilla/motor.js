@@ -42,26 +42,57 @@ function remolino(t, tc, half = .2) {
   shape(ell(0, 0, R * .2, R * .2, 24), { fill: '#ffffff' });
 }
 
-// —— subtítulos del estilo (narrador): frases partidas en líneas cortas, abajo pero sobre la zona de la app
+// —— subtítulos del estilo (narrador), abajo pero sobre la zona de la app. ESTILO §0 (ref06): bloques cortos y
+// esenciales de 2 a 4 palabras (máx. ~18 caracteres), cortados en la puntuación y sin palabra huérfana; la palabra
+// clave (número, o una de PEL.CLAVES) va en una pastilla del color de acento, como máximo una cada 3 s.
+const SUB_MAX = 18, SUB_PAL = 4, CLAVE_CADA = 3;
+const norm = p => p.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9ñ]/g, '');
+const NUMS = new Set(['dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce', 'quince', 'veinte',
+  'treinta', 'cuarenta', 'cincuenta', 'sesenta', 'setenta', 'ochenta', 'noventa', 'cien', 'cientos', 'mil', 'miles', 'millon', 'millones']);
+const CLAVES = new Set((PEL.CLAVES || []).map(norm));
+// palabras que no cierran un bloque (artículos, preposiciones, conjunciones): pasan al bloque siguiente
+const DEBIL = new Set(['y', 'e', 'o', 'u', 'ni', 'de', 'del', 'a', 'al', 'en', 'con', 'por', 'para', 'sin', 'sobre', 'entre', 'hasta',
+  'desde', 'que', 'el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas', 'lo', 'le', 'les', 'se', 'me', 'te', 'nos', 'mi', 'mis', 'tu',
+  'tus', 'su', 'sus', 'es', 'muy', 'mas', 'pero', 'si', 'no', 'cuando', 'como', 'donde', 'porque']);
 const SUBS = [];
 for (const F of FR) {
-  let cur = [], t0 = null;
-  F.palabras.forEach((w, i) => {
-    if (!cur.length) t0 = w.inicio;
-    cur.push(w.p);
-    const larga = cur.join(' ').length > 24, fin = i === F.palabras.length - 1;
-    if (larga || fin) { SUBS.push({ t0, t1: fin ? F.fin + .25 : F.palabras[i + 1].inicio, text: cur.join(' ') }); cur = []; }
+  const P = F.palabras; let cur = [];
+  P.forEach((w, i) => {
+    cur.push(w);
+    const nx = P[i + 1], largo = cur.map(x => x.p).join(' ').length, cabe = nx && largo + 1 + nx.p.length <= SUB_MAX;
+    const pausa = /[,;:…]$/.test(w.p);
+    let corta = !nx || pausa || cur.length >= SUB_PAL || (cur.length >= 2 && !cabe);
+    if (corta && nx && P.length - 1 - i === 1 && cur.length < SUB_PAL && largo + 1 + nx.p.length <= SUB_MAX + 5) corta = false;
+    if (!corta) return;
+    const lleva = [], firma = () => /^(imagina que|se trata de)$/.test(cur.map(x => norm(x.p)).join(' '));
+    if (nx && !pausa) while (cur.length > 2 && !firma() && DEBIL.has(norm(cur[cur.length - 1].p))) lleva.unshift(cur.pop());
+    const ws = cur.map(x => x.p), sig = lleva[0] || nx;
+    SUBS.push({ t0: cur[0].inicio, t1: sig ? sig.inicio : F.fin + .25, w: ws, text: ws.join(' ') });
+    cur = lleva;
   });
 }
-SUBS.forEach((s, i) => { const nx = SUBS[i + 1]; if (nx && s.t1 > nx.t0) s.t1 = nx.t0; s.t1 = Math.max(s.t1, s.t0 + .9); });
+SUBS.forEach((s, i) => { const nx = SUBS[i + 1]; if (nx && s.t1 > nx.t0) s.t1 = nx.t0; s.t1 = Math.max(s.t1, s.t0 + .6); });
+let tClave = -99;
+for (const s of SUBS) {
+  s.k = s.w.findIndex(p => { const n = norm(p); return CLAVES.has(n) || NUMS.has(n) || /\d/.test(n); });
+  if (s.k >= 0 && s.t0 - tClave < CLAVE_CADA) s.k = -1;
+  if (s.k >= 0) tClave = s.t0;
+}
 function subs(t) {
   const s = SUBS.find(x => t >= x.t0 && t < x.t1); if (!s) return;
-  const pop_ = back(seg(t, s.t0, s.t0 + .12), 2), y = 1300;
-  g.setTransform(1, 0, 0, 1, 0, 0); g.font = '800 52px "Baloo 2"'; const tw = g.measureText(s.text).width;
+  const pop_ = back(seg(t, s.t0, s.t0 + .12), 2), y = 1300, FT = '800 52px "Baloo 2"', pad = 16;
+  g.setTransform(1, 0, 0, 1, 0, 0); g.font = FT;
+  const esp = g.measureText(' ').width, an = s.w.map((p, i) => g.measureText(p).width + (i === s.k ? pad * 2 : 0));
+  const tw = an.reduce((a, b) => a + b, 0) + esp * (an.length - 1);
   reset(); push(); translate(W / 2, y); scale(pop_);
   shape(rr(-tw / 2 - 20, -96, 190, 40, 14), { fill: ACENTO, lw: 5 });
   text('NARRADOR', -tw / 2 + 75, -76, { font: '800 24px "Baloo 2"', fill: '#fff' });
-  text(s.text, 0, 0, { font: '800 52px "Baloo 2"', fill: '#fff', outlineW: 12 });
+  let x = -tw / 2;
+  s.w.forEach((p, i) => {
+    if (i === s.k) shape(rr(x, -36, an[i], 72, 18), { fill: ACENTO, lw: 5 });
+    text(p, x + an[i] / 2, 0, { font: FT, fill: '#fff', outlineW: 12 });
+    x += an[i] + esp;
+  });
   pop();
 }
 // —— etiqueta de terminal (cabecera de lugar/tiempo o dato), escrita letra a letra, arriba a la izquierda

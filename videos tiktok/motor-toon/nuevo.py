@@ -28,6 +28,9 @@ export const GENERO = '{genero}';           // ritmo: un cambio visual cada ~{ri
 // Paleta de la película (3 colores, del guion visual) + colores del portal (lo único que brilla)
 export const PALETA = {{ acento: '#ff7a4d', oscuro: '#1c2b45', claro: '#fff3d6' }};
 export const PORTAL = ['#7cf0ff', '#2a9df4', '#e9fbff'];
+// Palabras clave del subtítulo (ESTILO §0, ref06): una cada 6-10 s, la que carga la idea (regla, giro, incógnita).
+// Los números ya se resaltan solos. Nunca un nombre.
+export const CLAVES = [];
 
 // —— FICHA DE CONTINUIDAD: personajes definidos una vez (persona(...PROTA)) y objetos recurrentes
 const PROTA = {{ piel: '#f2c9a0', pelo: '#3a2a22', peinado: 'corto', top: '#3a6fd6', pant: '#4a4f5a' }};
