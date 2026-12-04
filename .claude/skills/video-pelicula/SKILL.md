@@ -1,50 +1,86 @@
 ---
 name: video-pelicula
-description: Crea el video de TikTok de una película (9:16, 70-90 s) en el estilo Sci-Fi Sitcom Toon de la librería lemo-opuscar, con voz Alex, subtítulos y música del estilo y la firma del canal (sala de cine, «Imagina que…», «Se trata de…»). Parte del guion de la skill guion-pelicula, valida ritmo y look de forma automática y exporta a «videos tiktok/exportables». Usar al pedir «video de [título]», «reseña y video de [título]», «analiza esta referencia» o «actualiza el estilo».
+description: Crea el video de TikTok de una película (9:16, 70-90 s) en el estilo Sci-Fi Sitcom Toon (lemo-opuscar) y, solo si ese motor falla, en 2D con volumen con HyperFrames; voz Alex, firma del canal (sala de cine, «Imagina que…», «Se trata de…»), paleta y ritmo según la película. Parte del guion de la skill guion-pelicula, valida ritmo y look de forma automática y exporta a «videos tiktok/exportables». Usar al pedir «video de [título]», «reseña y video de [título]», «analiza esta referencia» o «actualiza el estilo».
 ---
 
-# Video película · Sci-Fi Sitcom Toon · modo eficiente
+# Video película · modo eficiente
 
-Meta: **5 videos al día sin saturar el uso**, con calidad profesional. Los scripts hacen el trabajo pesado; Claude escribe las escenas y decide. Estilo vigente: `videos tiktok/ESTILO.md` §0 (manda) + `~/lemo-opuscar/styles/scifi-toon/STYLE.md` (invariantes del dibujo).
+Meta: **5 videos al día sin saturar el uso**, con calidad profesional. Los scripts hacen el trabajo pesado; Claude escribe las escenas y decide.
+
+## Motores
+
+1. **Sci-Fi Sitcom Toon (predeterminado):** `videos tiktok/motor-toon/` sobre la librería lemo-opuscar. Mandan `ESTILO.md` §0 y `~/lemo-opuscar/styles/scifi-toon/STYLE.md` (invariantes del dibujo).
+2. **2D con volumen en HyperFrames (respaldo):** `videos tiktok/motor/`. Mandan `ESTILO.md` §1-§7. Solo entra si el toon falla.
+
+**Cuándo pasar al respaldo:** un paso del toon (preparar, crear, revisar o exportar) sigue fallando después de 2 intentos de corrección, sea por error técnico o por validación. Entonces se rehace el video en el respaldo con el mismo guion (la voz ya generada se reutiliza) y el mensaje final dice que se usó el respaldo y por qué. Si el respaldo también falla, la ejecución se detiene y el mensaje final explica el motivo.
 
 ## Presupuesto por video (no superarlo)
 
-- **1 lectura** de `ESTILO.md` §0 y de `STYLE.md` por sesión. No leer el resto de la librería (AGENTS, DIRECTOR, demo) salvo que algo falle.
-- **Máx. 3 hojas de revisión** mirada por video (`revision.jpg`, 270×480). Nunca abrir fotogramas a tamaño completo.
-- **Máx. 2 rondas de corrección** antes de pedir aprobación; corregir todo junto.
-- **Un solo render** (≈1,5 min), cuando el usuario aprueba la hoja. Sin borradores.
-- **Respuestas cortas:** resultado, lo que falta y la pregunta (máx. ~12 líneas).
+- **1 lectura** de `ESTILO.md` §0 y de `STYLE.md` por sesión. El resto de `ESTILO.md` y `references/notas-tecnicas.md`, solo al pasar al respaldo. No leer el resto de la librería (AGENTS, DIRECTOR, demo) ni documentación salvo que algo falle.
+- **Máx. 3 hojas de revisión** mirada por video (`revision.jpg`, 270×480). Nunca abrir fotogramas a tamaño completo; si hay una duda puntual, recortar esa zona.
+- **Máx. 2 rondas de corrección** por motor antes de exportar. Corregir todo junto, no error por error.
+- **Sin borradores en video.** Un solo render, al terminar la revisión automática.
+- **Procesos largos** (voz, render) en segundo plano; esperar la notificación, sin bucles de consulta.
+- **Respuestas cortas:** resultado, lo que falta y la pregunta (máx. ~12 líneas). No repetir listas ya entregadas.
 
-## Flujo (5 pasos)
+## Flujo · motor toon (predeterminado)
 
-0. **Sin guion:** usar la skill `guion-pelicula` (deja `ficha.txt`, `guion-voz.txt`, `guion-visual.txt` y `publicacion.txt` en `videos tiktok/instrucciones/<nombre>/`).
-1. **Preparar** (contenedor nuevo): `bash "videos tiktok/motor/instalar.sh"` (instala también el motor toon y la librería).
-2. **Crear el proyecto** (voz Alex + plantilla + `pelicula.js` con la firma armada):
+0. **Sin guion:** usar la skill `guion-pelicula`, que deja `ficha.txt`, `guion-voz.txt`, `guion-visual.txt` y `publicacion.txt` en `videos tiktok/instrucciones/<nombre>/`. Pedido «reseña y video de [título]» = ese paso 0 + este flujo.
+1. **Guion:** si el usuario trae guion de voz y guion visual, revisar solo contra `ESTILO.md` §6.1: «Imagina que…» con la paradoja, un hecho por frase (≤12 palabras), «Se trata de…» + «Si fueras tú, ¿…?», 215-280 palabras y ningún nombre de personaje. Aplicar los cambios directamente y seguir; no esperar visto bueno.
+2. **Preparar** (contenedor nuevo): `bash "videos tiktok/motor/instalar.sh"` (instala los dos motores y la librería).
+3. **Crear el proyecto** (voz Alex + plantilla + `pelicula.js` con la firma armada):
    `python3 -I "videos tiktok/motor-toon/nuevo.py" <nombre> "videos tiktok/instrucciones/<nombre>/guion-voz.txt" "<TÍTULO EN CHILE>" <año> --genero <género>`
-3. **Escribir `motor-toon/proyectos/<nombre>/pelicula.js`** (lo único que se edita por película):
+4. **Escribir `motor-toon/proyectos/<nombre>/pelicula.js`** (lo único que se edita por película):
    - `TITULO` (usar `\n` para partirlo), `SUB` (año), `GENERO`, `PALETA` (3 colores del guion visual) y `PORTAL` (3 colores, solo el portal los usa).
    - **Ficha de continuidad:** cada personaje como un objeto (`const PROTA = {piel, pelo, peinado, top, pant, chal, falda, barba, lentes…}`) usado siempre con `persona({...PROTA, x, y, pose, brazos, look, boca, ceja, lid, blink, temblor, holo})`.
    - **`ESCENAS`:** una función por lugar `(t, u) => { … }` con `cielo`, `ventana`, `sillon`, `silla`, `mesa`, `lampara`, `emisor`, `persona` y las primitivas de `toon.js` (`shape`, `fillOnly`, `stroke`, `ell`, `rr`, `rect`, `spline`, `dot`, `text`). Colores planos con sombra dura; paleta de 3-5 colores por lugar. Acción de los personajes con `window.q(t)` (12 fps).
    - **`PLANOS`:** `{frase, escena, cam: [cx, cy, zoomA, zoomB], wipe, tag: ['LUGAR · TIEMPO', 'dato'], musica, temblor, sfx: [[nombre, dt]]}`. El primer plano empieza en la frase 3 (antes va la sala); la sala final empieza sola en «Se trata de». `wipe: true` = remolino del portal al cambiar de lugar o tiempo; si no, corte duro. Un cambio visual cada ~ritmo del género (ESTILO §5): si un plano dura más, agregar dentro un gesto, un objeto o un movimiento.
    - Gramática del estilo: primer plano de reacción después de cada imagen absurda, `temblor` en la palabra clave, `musica: 'silencio'` en la revelación.
    - Referencia completa: la `pelicula.js` de ejemplo en `motor-toon/plantilla/` y las de `motor-toon/proyectos/*/`.
-4. **Revisar** (≈5 s: eventos + fotogramas + ritmo + look + hoja):
+5. **Revisar** (≈5 s: eventos + fotogramas + ritmo + look + hoja):
    `python3 -I "videos tiktok/motor-toon/revisar.py" "videos tiktok/motor-toon/proyectos/<nombre>"`
-   Corregir primero lo que el script marque; después mirar `revision.jpg` una vez contra ESTILO §0, §7.1 b/c y el registro de errores. Enviar la hoja al usuario y esperar aprobación.
-5. **Exportar** (≈1,5 min; render + mezcla + validación + vista previa):
+   Corregir primero todo lo que el script marque; después mirar `revision.jpg` una vez contra ESTILO §0, §7.1 b/c y el registro de errores. Si `revisar.py` pasa, exportar sin esperar aprobación; la hoja queda en el proyecto como respaldo.
+6. **Exportar** (≈1,5 min, en segundo plano; render + mezcla + validación + vista previa):
    `python3 -I "videos tiktok/motor-toon/exportar.py" "videos tiktok/motor-toon/proyectos/<nombre>" <nombre>`
-   Copiar `instrucciones/<nombre>/publicacion.txt` a `exportables/<nombre>.txt`; commit y push del MP4, el proyecto y las instrucciones; enviar `final-liviano.mp4`.
+7. **Entregar** (ver «Entrega»).
+
+## Flujo · respaldo 2D con volumen (solo si falla el toon)
+
+Mismos pasos 0, 1, 2 y 7; cambian del 3 al 6:
+
+3. **Crear:** `python3 -I "videos tiktok/motor/nuevo.py" <nombre> "videos tiktok/instrucciones/<nombre>/guion-voz.txt" "<TÍTULO EN CHILE>" <año> --genero <género>` y copiar la PALETA del guion visual a `build.py`.
+4. **Escribir las escenas** en `motor/proyectos/<nombre>/build.py`: completar `HISTORIA` (una entrada por escena del guion visual: frase inicial, función, cámara) y los personajes. Reutilizar antes de dibujar:
+   - `motor/biblioteca/escenarios.py`: living día/noche, exterior de playa, calle con cine.
+   - `motor/biblioteca/svgkit.py`: `persona` (de pie, sentada, arrodillada; holograma), `sillon`, `silla`, `mesa`, `lampara_pie`, `planta`, `lluvia`, `espectador_pie`, `sala_cine`.
+   - Escenas de videos anteriores en `motor/proyectos/*/build.py` (ej.: comedor, cocina, terraza, pared de fotos en Marjorie Prime).
+   - `ensamble.Video`: `plano`, `banner` (palabra exacta que dice la voz), `gancho_html`, `tarjeta_html`, `tw`, `ficha()` (máx. una cada 10 s).
+   Paleta en `Video(paleta=…)`, ritmo con `Video(genero=…)` (ESTILO §5) y ficha de continuidad al principio de `build.py` (ESTILO §7.1 b). Los campos del guion visual propios del toon (PORTAL, MÚSICA, CORTE, REACCIÓN) se ignoran.
+5. **Revisar:** `python3 -I "videos tiktok/motor/revisar.py" "videos tiktok/motor/proyectos/<nombre>" --sala 0-<fin sala inicial>,<inicio sala final>-<total>`. Marca ritmo (huecos mayores al del género, con el plano y el arreglo) y coherencia (personajes sin ficha de continuidad, Espectador fuera de la sala, fichas a menos de 10 s, falta de paleta). Mismo criterio que en el toon: corregir lo marcado, mirar la hoja una vez y exportar si pasa.
+6. **Exportar:** `python3 -I "videos tiktok/motor/exportar.py" "videos tiktok/motor/proyectos/<nombre>" <nombre> --sala ...` (en segundo plano). Si falla solo por quietud en un tramo, subir el movimiento de ese plano y exportar de nuevo.
+
+Problemas técnicos conocidos del respaldo (red y HeyGen, GSAP y transform, svgOrigin, contraste de la sala): `references/notas-tecnicas.md`. Los comandos de HyperFrames van con `NODE_USE_ENV_PROXY=1` (los scripts ya lo ponen).
+
+## Entrega (solo tres cosas)
+
+1. **Video:** el MP4 que deja `exportar.py`.
+2. **Texto de descripción:** solo la descripción de `instrucciones/<nombre>/publicacion.txt`, sin hashtags.
+3. **Texto de hashtags:** solo los 5 hashtags de `instrucciones/<nombre>/publicacion.txt`, en una línea.
+
+Si se usó el respaldo, una línea más con el motivo. No copiar a `exportables/`, no hacer commit ni push y no enviar vista previa ni hoja de revisión, salvo que el usuario lo pida.
 
 ## Reglas que no se negocian
 
-- **Estilo:** Sci-Fi Sitcom Toon (ESTILO §0). Nunca copiar personajes, colores, frases ni objetos de series existentes; nunca escribir el nombre de esas series.
-- **Firma:** sala de cine al inicio y al final; el Espectador solo en la sala; título en «Se trata de».
-- **Duración:** 61 s mínimo, 70-90 s objetivo. **Voz:** Alex, generada.
-- **Subtítulos** del estilo en todo el video; **música y efectos** sintetizados.
-- **Contenido:** reglas de `guion-pelicula` §2 (sin caras reales ni nombres de personas reales, sin menores, sin spoilers).
+- **Entregable:** solo el video MP4, el texto de descripción y el texto de hashtags (más el aviso de respaldo si aplica).
+- **Sin aprobación:** la skill corre de principio a fin sin pedir confirmación.
+- **Motor:** el toon siempre primero; el respaldo solo según «Cuándo pasar al respaldo». Sin fondos con IA ni pintura digital (descartados por el usuario).
+- **Firma:** sala de cine al inicio y al final; tarjeta del título en «Se trata de». **El Espectador solo aparece en la sala.**
+- **Duración:** 61 s mínimo, 70-90 s objetivo. **Voz:** Alex (`em_alex`), generada; la del usuario solo si la entrega.
+- **Texto en pantalla:** en el toon, los subtítulos del estilo en todo el video (ESTILO §0); en el respaldo, solo palabras de énfasis (banner) en la palabra exacta, sin subtítulos continuos.
+- **Contenido:** reglas de la sección 2 de `guion-pelicula` (sin caras reales, sin menores, sin spoilers, sin nombres de personajes ni de actores en voz ni en pantalla).
+- **Personaje icónico** (superhéroes, sagas): nunca su nombre ni su alias en subtítulo, banner, ficha, etiqueta o tarjeta; la voz lo describe. Se dibuja como figura original de su arquetipo, con vestuario propio y la paleta de la película, sin emblema, logotipo, diseño de traje, máscara ni colores del personaje. Al mirar `revision.jpg`: si se reconoce sin la voz, rediseñarlo antes de exportar.
+- **Nunca copiar** personajes, colores, frases ni objetos de series o películas existentes.
 
 ## Referencias y estilo
 
-- Referencia nueva: copiarla a `referencias/`, medir con `npx hyperframes measure cuts` y una hoja `ffmpeg fps=…,tile=8x3`, anotar en `referencias/GUSTOS.md` solo lo que el usuario dijo que le gusta y llevarlo a `ESTILO.md` como regla medible.
-- Error nuevo: corregirlo en todo el video y sumarlo al registro de `ESTILO.md`.
-- El motor anterior (2D con volumen en HyperFrames: `videos tiktok/motor/`) queda archivado; solo se usa si el usuario lo pide. Notas técnicas: `references/notas-tecnicas.md`.
+- Referencia nueva: copiarla a `referencias/`, medir con `npx hyperframes measure cuts|look` y una hoja `ffmpeg fps=1/3,tile=5x5`, anotar en `referencias/GUSTOS.md` solo lo que el usuario dijo que le gusta y llevar la regla medible a `ESTILO.md` (subir versión).
+- Error nuevo que marque el usuario: corregirlo en todo el video y sumarlo al registro de errores de `ESTILO.md`.
