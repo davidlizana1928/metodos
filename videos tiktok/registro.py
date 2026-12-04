@@ -119,7 +119,7 @@ def main(a):
         lineas = REG.read_text(encoding="utf-8").splitlines()
         for i, l in enumerate(lineas):
             kk = claves(partir(l)[1]) if l.strip() and not l.lstrip().startswith("#") else set()
-        if k & kk or any(parecidas(x, y) for x in k for y in kk):
+            if k & kk or any(parecidas(x, y) for x in k for y in kk):
                 campos, _ = partir(l)
                 lineas[i] = " | ".join(campos[:3] + [a[2]])
                 REG.write_text("\n".join(lineas) + "\n", encoding="utf-8")

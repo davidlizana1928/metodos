@@ -82,7 +82,8 @@ def main():
     nombre, guion, titulo, anio = a[0], pathlib.Path(a[1]).resolve(), a[2], a[3]
     inst = RAIZ / "instrucciones" / nombre
     inst.mkdir(parents=True, exist_ok=True)
-    shutil.copy(guion, inst / "guion-voz.txt")
+    if guion != (inst / "guion-voz.txt").resolve():
+        shutil.copy(guion, inst / "guion-voz.txt")
     voz = pathlib.Path(a[a.index("--voz") + 1]).resolve() if "--voz" in a else inst / "voz"
     if not (voz / "tiempos.json").exists():
         subprocess.run([sys.executable, "-I", str(MOTOR / "voz.py"), str(inst / "guion-voz.txt"), str(voz)], check=True)
