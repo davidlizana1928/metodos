@@ -115,42 +115,6 @@ function subs(t) {
   const tw = g.measureText(txt).width; if (tw > 960) sz = Math.floor(sz * 960 / tw);
   letra(txt, W / 2, lead.length ? Y2 : (Y1 + Y2) / 2, `italic 600 ${sz}px "Playfair Display"`, s.col, 10, a, 1 + .08 * (1 - a));
 }
-// —— IMÁGENES DE LA PELÍCULA (ESTILO §0, ref07): las entrega el usuario; van como foto con borde blanco y contorno de
-//    tinta, entran deslizando en la palabra exacta y se acercan despacio. PEL.IMAGENES = [{ archivo, frase | t, dt, dur, y, w, rot }]
-const carga = async src => { const im = new Image(); im.src = src; try { await im.decode(); return im; } catch (e) { return null; } };
-const FOTOS = (await Promise.all((PEL.IMAGENES || []).map(async (m, i) => {
-  const im = await carga(m.archivo); if (!im) return null;
-  const t0 = (m.t ?? fr(m.frase).inicio) + (m.dt || 0);
-  return { ...m, im, t0, t1: t0 + (m.dur || 3), rot: m.rot ?? (i % 2 ? 2.5 : -2.5) };
-}))).filter(Boolean);
-const POSTER = PEL.POSTER ? await carga(PEL.POSTER) : null;
-function foto(im, cx, cy, w, h, rot, sc, zoomIn, alpha = 1) {
-  reset(); push(); translate(cx, cy); rotate(rot * Math.PI / 180); scale(sc);
-  const b = 18;
-  fillOnly(rect(-w / 2 - b + 16, -h / 2 - b + 16, w + 2 * b, h + 2 * b), 'rgba(27,20,34,.35)', { boil: 0, alpha });
-  shape(rect(-w / 2 - b, -h / 2 - b, w + 2 * b, h + 2 * b), { fill: '#fbf7ef', lw: 6, alpha });
-  const m = getM(); g.save(); g.setTransform(m[0], m[1], m[2], m[3], m[4], m[5]); g.globalAlpha = alpha;
-  g.beginPath(); g.rect(-w / 2, -h / 2, w, h); g.clip();
-  const k = Math.max(w / im.width, h / im.height) * zoomIn;
-  g.drawImage(im, -im.width * k / 2, -im.height * k / 2, im.width * k, im.height * k);
-  g.restore(); pop();
-}
-function fotos(t) {
-  for (const f of FOTOS) {
-    if (t < f.t0 || t >= f.t1) continue;
-    const e = back(seg(t, f.t0, f.t0 + .35), 1.6), o = ss(seg(t, f.t1 - .25, f.t1));
-    const r = f.im.width / f.im.height, w0 = f.w || (r >= 1 ? 760 : 420), w = Math.min(w0, 600 * r), h = w / r;
-    foto(f.im, 540 + 900 * (1 - e) - 700 * o, f.y || 760, w, h, f.rot + 8 * (1 - e), 1, 1 + .06 * seg(t, f.t0, f.t1), 1 - o);
-  }
-}
-const enPoster = (x0, y0, w, h) => {
-  g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#120a10'; g.fillRect(x0, y0, w, h);
-  const kf = Math.max(w / POSTER.width, h / POSTER.height) * 1.1;            // fondo: el mismo póster, difuminado
-  g.save(); g.beginPath(); g.rect(x0, y0, w, h); g.clip(); g.filter = 'blur(18px) brightness(.75)';
-  g.drawImage(POSTER, x0 + w / 2 - POSTER.width * kf / 2, y0 + h / 2 - POSTER.height * kf / 2, POSTER.width * kf, POSTER.height * kf); g.restore();
-  const k = Math.min(w / POSTER.width, h / POSTER.height) * .64;            // abajo en la pantalla: arriba van las letras
-  g.drawImage(POSTER, x0 + w / 2 - POSTER.width * k / 2, y0 + h * .66 - POSTER.height * k / 2, POSTER.width * k, POSTER.height * k); g.restore();
-};
 // —— etiqueta de terminal (cabecera de lugar/tiempo o dato), escrita letra a letra, arriba a la izquierda
 function etiqueta(t, p) {
   if (!p.tag) return; const a = p.t0 + .25, b = p.t1 - .1; if (t < a || t >= b) return;
@@ -165,7 +129,7 @@ function etiqueta(t, p) {
 function titulo(t) {
   if (t < tTitulo) return;
   const u = seg(q(t), tTitulo, tTitulo + .25), s = u < 1 ? back(u, 2.4) : 1;
-  reset(); translate(W / 2, POSTER ? 1010 : 520); scale(s); rotate(-.04);   // con póster, el título baja bajo la pantalla
+  reset(); translate(W / 2, 520); scale(s); rotate(-.04);
   const L = PEL.TITULO.split('\n'); const sz = L.some(l => l.length > 11) ? 96 : 120;
   L.forEach((l, i) => {
     text(l, 10, 10 + i * sz * 1.05, { font: `400 ${sz}px Bungee`, fill: PAL.oscuro || '#14202a', outlineW: 20, outlineCol: INK });
@@ -194,10 +158,9 @@ function render(t) {
   } else {                                   // sala final: la cámara sale de la pantalla; título en «Se trata de»
     const k = ss(seg(t, tCierre, tCierre + 1.1)), ult = PL[PL.length - 1];
     reset(); translate(W / 2, 550); scale(3.2 - 2.2 * k + .05 * seg(t, tCierre + 1.1, DUR)); translate(-W / 2, -550);
-    sala(t, POSTER && t >= tTitulo ? enPoster : enPantalla(ult.escena, t, ult.encuadre), { polvo: -t * 8 });
+    sala(t, enPantalla(ult.escena, t, ult.encuadre), { polvo: -t * 8 });
     titulo(t);
   }
-  fotos(t);
   for (const p of PL) if (p.wipe) remolino(t, p.t0);
   subs(t);
 }
@@ -218,7 +181,6 @@ function events() {
   return ev.sort((a, b) => a.t - b.t);
 }
 window.render = render; window.DUR = DUR; window.EV = events(); window.SUBS = SUBS.map(s => ({ t0: s.t0, t1: s.t1, text: s.text, k: s.k }));
-window.FOTOS = FOTOS.map(f => [f.t0, f.t1, f.archivo]);
 window.PLANOS = PL.map(p => [p.t0, p.t1, p.escena]);
 for (const f of ['800 50px "Baloo 2"', '400 60px Bungee', '400 40px VT323', '500 50px "Playfair Display"', 'italic 600 100px "Playfair Display"']) await document.fonts.load(f);
 render(parseFloat(new URLSearchParams(location.search).get('t') ?? '1'));

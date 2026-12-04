@@ -86,7 +86,8 @@ Plantilla:
 
 ## ref07 · 2026-12-04-ref07.mp4 · 04-12-2026
 - Reseña animada de una película en 2D plano, 57 s, 576×1024.
-- Te gusta: la coherencia del diseño de principio a fin; los elementos gráficos que se mueven todo el tiempo (la pantalla con movimiento, el flujo por las mangueras hacia arriba, los signos de pregunta mientras conversan los secundarios); las letras de arriba; que incluya imágenes de la película (el guion debe pedirlas cuando hagan falta). **No te gustan sus personajes: se quedan los del toon.** Se mantiene la firma «Imagina que…» / «Se trata de…».
+- Te gusta: la coherencia del diseño de principio a fin; los elementos gráficos que se mueven todo el tiempo (la pantalla con movimiento, el flujo por las mangueras hacia arriba, los signos de pregunta mientras conversan los secundarios); las letras de arriba; que incluya imágenes de la película. **No te gustan sus personajes: se quedan los del toon.**
+- Precisión del usuario: los elementos con vida solo entran si son coherentes con el guion (lo que cuenta, el ambiente y el contexto). Las imágenes nunca en la entrada ni en la salida, y si dan problemas de derechos de autor, se eliminan de raíz: **descartadas** (fotogramas y pósters son obras del estudio). Se mantiene la firma «Imagina que…» / «Se trata de…».
 - Medición:
   - Cortes: 8 planos; mediana 7,7 s, mín. 4 s, máx. 12 s. Dentro de cada plano nunca hay quietud: el cuadro más quieto dura 0,4 s y solo el 1 % de los cuadros queda sin movimiento.
   - Vida de fondo: monitores con onda o signos que laten, partículas que suben por las mangueras, anillo que brilla, luces de ventanas, contador que corre (78.276 → 4.000.000), barra «MIEDO» que baja de 100 % a 0 %, reloj, «?» y «!» sobre personajes secundarios.
@@ -94,6 +95,6 @@ Plantilla:
   - Imágenes: 4 fotogramas y el póster en 57 s. Foto con borde blanco, girada unos grados, sobre la escena y bajo las letras, de 2 a 4 s, en la palabra que la nombra («cerebro», «escáner», «detenerlo»). El póster va cuando se dice el título.
   - Coherencia: 4 lugares (laboratorio, sala médica, ciudad, mansión); el laboratorio vuelve 4 veces y cambia de gris a verde tras el descubrimiento.
   - Voz continua (1 silencio). Look: luminosidad 83, contraste 36,8, saturación 0,31.
-- No se toma: sus personajes, su mascota narradora, su look oscuro ni su cierre con el logo de la app.
+- No se toma: sus personajes, su mascota narradora, sus imágenes de la película, su look oscuro ni su cierre con el logo de la app.
 - Cambia lo anotado en ref06: las letras pasan arriba y aparecen palabra por palabra, porque ahora te gustan.
-- Pasa al estilo como: ESTILO v2.4 (§0: letras arriba, vida de fondo, coherencia de diseño, imágenes de la película). En código: `motor-toon/plantilla/motor.js` (letras, fotos, póster), `motor-toon/plantilla/vida.js` (elementos que no paran), `motor-toon/nuevo.py` (copia las imágenes y deja `IMAGENES` y `POSTER`) y las fuentes Playfair Display.
+- Pasa al estilo como: ESTILO v2.4 (§0: letras arriba, coherencia con el guion, vida de fondo solo si el guion la justifica, sin imágenes de la película). En código: `motor-toon/plantilla/motor.js` (letras), `motor-toon/plantilla/vida.js` (elementos que no paran) y las fuentes Playfair Display.

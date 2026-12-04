@@ -1,4 +1,5 @@
-// vida.js — elementos que se mueven siempre (ESTILO §0, ref07). Se usan dentro de las escenas de pelicula.js:
+// vida.js — elementos que se mueven siempre (ESTILO §0, ref07). Solo entran si salen del guion (lo que dice la voz, el
+// ambiente o el contexto de la escena); nada decorativo. Se usan dentro de las escenas de pelicula.js:
 //   import { monitor, flujo, dudas, contador, barra, reloj, luces } from './vida.js';
 // Coordenadas del mundo (las de la escena) y t = segundo del video. Mismo trazo toon: tinta gruesa y colores planos.
 import { seg, ss, hash, TAU } from '/core/lib.js';
