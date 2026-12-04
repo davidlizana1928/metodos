@@ -1,0 +1,65 @@
+GUION VISUAL
+Mad Max: Furia en la carretera (2015) / Duración aprox. 1:22 / Acción y ciencia ficción / 8 escenas
+
+PALETA: acento #F2A541, oscuro #3B2A1E, claro #F5E3C4 (desierto y polvo) · PORTAL: #1F6F8B, #C2452D, #8FB8A8 (solo para remolinos de transición)
+RITMO: un cambio visual cada 1,5-2 s
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (vagabundo, protagonista ancla): silueta delgada, piel tostada, pelo largo y enredado, chaleco de cuero marrón gastado sobre tela harapienta (#7A5232, #C9B08A), sin máscara ni emblemas. Siempre al centro del cuadro. Sin parecido con actores ni personajes de cómics.
+- TIRANO: figura alta con capa de tela gruesa (#4A4A4A) y un tubo de agua en el pecho; sin rostro detallado.
+- COMANDANTE: mujer de pie firme, brazo metálico gris (#9AA3A8), chaleco negro (#222), pelo corto (#B5651D). Vestuario propio.
+- GUERREROS: siluetas pintadas de blanco (#F5F5F5) con cinturón de cuero, gritando, sin detalles.
+- ESPOSAS: cinco figuras de vestido largo (#8FB8A8, #C2452D), siempre agrupadas.
+
+ELEMENTOS RECURRENTES
+- Auto de guerra: caja larga con tambores laterales (#3B2A1E), ruedas gruesas, tamaño 4 m de largo. Idéntico en cada escena.
+- Tormenta de arena: muro curvo color #F2A541 con remolinos #C2452D.
+
+VOZ: "Imagina que eres un vagabundo del desierto…"
+ESCENA 1 | 0:00-0:08 | Sala de cine
+a) El Espectador de espaldas en la sala oscura, mirando una pantalla que muestra el desierto. b) Acercamiento a la pantalla; el vagabundo encadenado al frente del auto.
+ESCALA: persona 1,75 m, auto 4 m, muro de arena 20 m.
+FICHA: DESIERTO SIN FIN (solo si aporta un dato).
+MÚSICA: tensión.
+REACCIÓN: primer plano del vagabundo al verse atado.
+
+ESCENA 2 | 0:08-0:18 | Auto de guerra, desierto
+a) Tú encadenado al frente, con un tubo de agua en el pecho. b) Tirano arriba, mirándote desde el techo del auto.
+ETIQUETA: TIRANO → dueño del agua.
+CORTE: duro.
+MÚSICA: panico.
+
+ESCENA 3 | 0:18-0:30 | Interior de cuartel, día
+a) Tu cara en primer plano, ojos cerrados. b) Vaso de agua vacío en una mesa de madera.
+CABECERA: CUARTEL · DÍA
+LUGAR: paleta #3B2A1E, #F5E3C4, #C9B08A.
+MÚSICA: calma.
+
+ESCENA 4 | 0:30-0:44 | Llanura del desierto, amanecer
+a) Comandante con brazo metálico llega en un camión. b) Las cinco esposas asomadas por la ventana del camión, con el brazo de la comandante alzado.
+ETIQUETA: COMANDANTE → lleva el convoy.
+FOCO: sí.
+CORTE: portal (remolino al cambiar de lugar).
+MÚSICA: tensión.
+
+ESCENA 5 | 0:44-0:58 | Persecución, mediodía
+a) Guerreros pintados de blanco corriendo tras el camión. b) Tú sacudido en el auto de guerra, con el polvo sobre la cara.
+REACCIÓN: primer plano de tu cara al bache.
+MÚSICA: panico.
+
+ESCENA 6 | 0:58-1:08 | Muro de arena, tarde
+a) Muro de arena #F2A541 avanzando sobre el convoy. b) Comandante gritando órdenes, el camión acelera.
+TRANSICIÓN: a través del polvo.
+MÚSICA: tensión.
+
+ESCENA 7 | 1:08-1:16 | Dentro de la tormenta
+a) Tú sobre el techo, agarrado a una cadena, con viento en la cara. b) Silueta del tirano detrás, con la capa agitada.
+FOCO: sí.
+MÚSICA: silencio (un segundo antes de la pregunta).
+
+ESCENA 8 | 1:16-1:22 | Sala de cine, cierre
+a) El Espectador de espaldas en la sala, mirando la pantalla con una tarjeta: FURIA EN LA CARRETERA. b) Pantalla en negro con el ajuste de la sala.
+FICHA: FURIA EN LA CARRETERA (título sin el nombre del personaje).
+MÚSICA: silencio.
+Nada del desenlace en la imagen.
