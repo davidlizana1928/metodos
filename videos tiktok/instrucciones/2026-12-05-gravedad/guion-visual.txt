@@ -1,0 +1,87 @@
+GUION VISUAL
+Gravedad (2013) / Duración aprox. 1:15 / Ciencia ficción, supervivencia / 9 escenas
+
+PALETA: acento #3ad1ff, oscuro #08121c, claro #dfe9f2 · PORTAL: #b44cff, #ff7a2f, #ffe66b (solo el portal)
+RITMO: un cambio visual cada 2 a 2,5 s (ciencia ficción)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- Protagonista (tú, centro del cuadro): mujer adulta, piel media, pelo recogido en moño bajo, traje naranja brillante (#ff7a2f) con mangas grises (#8a949e) y casco redondo gris transparente. Idea de vestuario: parches de velcro y un cable de seguridad verde (#3fbf7a) siempre enganchado al cinturón.
+- Compañero (no protagonista): hombre adulto mayor, barba canosa, traje plateado (#c9d1d9) con franja azul (#2a5db0), casco abierto. Idea de vestuario: guantes de trabajo amarillos (#e0a526).
+- Espectador (solo en la sala): hombre adulto, chaqueta mostaza con capucha, de espaldas.
+
+ELEMENTOS RECURRENTES
+- Tierra: esfera azul (#2a5db0) con nubes blancas, arriba a la izquierda, mismo tamaño en todas las escenas del espacio.
+- Nave: módulo cilíndrico gris (#8a949e) con paneles solares en cruz, aparece en escenas 3 y 4.
+- Basura: piezas de metal grises con bordes dorados, forma irregular, siempre en grupos de tres.
+- Cable de seguridad: línea verde (#3fbf7a) que une al protagonista con la nave; se corta en escena 4.
+
+VOZ: "Imagina que flotas sola a cientos de kilómetros de la Tierra, sin nada que te sostenga."
+ESCENA 1 | 0:00-0:08 | SALA DE CINE
+a) Plano de la sala de cine vacía, el Espectador de espaldas mirando la pantalla. b) Empuje de cámara hacia la pantalla. c) Portal violeta: la cámara entra a la pantalla.
+CORTE: portal
+MÚSICA: tema
+
+ESCENA 2 | 0:08-0:18 | ESPACIO EXTERIOR · ÓRBITA BAJA
+a) Protagonista en plano medio, flotando con el casco hacia la cámara, cable verde visible. b) Tierra gira abajo a la derecha. c) Estrellas en capas que se mueven a distinta velocidad.
+ETIQUETA: TÚ → ingeniera médica, primera misión (al presentarla en voz)
+CABECERA: ÓRBITA BAJA · AHORA
+FOCO: sí (al presentarla)
+LUGAR: paleta de 3 colores, azul noche (#0b1d3a), gris (#8a949e), crema (#dfe9f2)
+CORTE: duro
+MÚSICA: calma
+REACCIÓN: primer plano del protagonista mirando a cámara, con el casco reflejando la Tierra.
+
+ESCENA 3 | 0:18-0:27 | ESPACIO · JUNTO A LA NAVE
+a) Compañero en vista tres cuartos, saludando con la mano enguantada. b) Nave en segundo plano, paneles solares girando. c) Protagonista detrás, con la Tierra en la visera.
+ETIQUETA: COMPAÑERO → astronauta veterano, bromea por radio
+LUGAR: paleta de 3 colores, gris metálico (#8a949e), azul (#2a5db0), crema
+CORTE: duro
+MÚSICA: tension
+REACCIÓN: plano de reacción del protagonista al oír la broma.
+
+ESCENA 4 | 0:27-0:38 | ESPACIO · ALERTA
+a) Alerta en pantalla de casco, sin texto legible: solo un destello rojo parpadeante. b) Piezas de basura entran en cuadro desde la izquierda, en grupos de tres. c) Cable verde se tensa y luego se corta en un destello.
+FICHA: ALERTA / basura espacial a toda velocidad (al decir «basura espacial»)
+CORTE: portal (remolino para el salto de tiempo de la alerta)
+MÚSICA: panico
+REACCIÓN: primer plano del protagonista abriendo los ojos.
+
+ESCENA 5 | 0:38-0:46 | ESPACIO · LLUVIA DE METAL
+a) Lluvia de basura en diagonal, objetos grandes en primer plano y pequeños al fondo. b) Nave gira y explota en fragmentos. c) Protagonista en plano medio, brazos abiertos, flotando.
+ESCALA: pieza de basura 2 m, nave 20 m
+ETIQUETA: NAVE → destruida en segundos (al decir «la nave explota»)
+LUGAR: paleta de 3 colores, rojo oscuro (#7a1020), naranja (#ff7a2f), negro azul (#08121c)
+CORTE: duro
+MÚSICA: panico
+REACCIÓN: primer plano del protagonista, boca abierta, sin sonido de fondo (silencio breve).
+
+ESCENA 6 | 0:46-0:55 | ESPACIO · GIRO SIN CONTROL
+a) Protagonista girando, Tierra aparece arriba, luego abajo, luego a un lado. b) Cable cortado flota, sin conexión. c) Estrellas en líneas de movimiento.
+CABECERA: ÓRBITA BAJA · SIN CONTROL
+LUGAR: paleta de 3 colores, azul noche (#0b1d3a), azul claro (#2a5db0), crema
+CORTE: portal (remolino al cambiar de escala)
+MÚSICA: tension
+REACCIÓN: primer plano de los ojos del protagonista, pupila grande.
+
+ESCENA 7 | 0:55-1:03 | ESPACIO · COMPAÑERO SE ALEJA
+a) Compañero en el fondo, cada vez más pequeño. b) Protagonista extiende la mano, sin alcanzarlo. c) Foco de luz sobre el protagonista, el resto oscuro.
+FOCO: sí
+MÚSICA: silencio (en la revelación de que está sola)
+TRANSICIÓN: empuje lento de cámara durante el silencio.
+
+ESCENA 8 | 1:03-1:10 | ESPACIO · DESTELLO
+a) Protagonista en plano medio, mirando hacia la izquierda, cable cortado. b) Medidor de aire en el casco, sin números legibles. c) Destello a lo lejos, violeta y crema.
+FICHA: AIRE / cada respiración gasta lo que queda (al decir «cada respiración»)
+LUGAR: paleta de 3 colores, negro (#08121c), violeta (#b44cff), crema
+CORTE: portal
+MÚSICA: tension
+REACCIÓN: primer plano del protagonista, casco reflejando el destello.
+
+ESCENA 9 | 1:10-1:15 | SALA DE CINE
+a) Vuelve la sala de cine. El Espectador de espaldas mirando la pantalla, donde aún se ve el destello. b) Tarjeta del título «GRAVEDAD» en la zona superior, con filete mostaza. c) Luz de la pantalla cambia, polvo en el haz del proyector.
+CABECERA: SALA DE CINE · HOY
+FICHA: GRAVEDAD / título (al decir «Se trata de Gravedad»)
+CORTE: portal (remolino hacia la sala)
+MÚSICA: final
+TRANSICIÓN: la cámara sale de la pantalla hacia la sala.
