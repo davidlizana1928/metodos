@@ -1,0 +1,74 @@
+GUION VISUAL
+Joker (2019) / Duración aprox. 1:20 / Drama, thriller psicológico / 12 escenas
+
+PALETA: acento #E0A526 (mostaza), oscuro #1E2230 (azul noche), claro #E9E3D3 (crema) · PORTAL: #3C5A73, #A9C4D6, #C7553B
+RITMO: un cambio visual cada 2,5 s (drama)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (protagonista ancla): hombre adulto en vista 3/4, delgado, cabello castaño corto, chaqueta gastada color mostaza (#E0A526) y camisa crema (#E9E3D3). Va al centro del cuadro en casi todas las escenas. Sin parecido con actores.
+- MADRE: mujer mayor sentada en un sillón, cabello gris recogido, bata azul noche (#1E2230). Sin parecido con personas reales.
+- JEFE: hombre de traje oscuro, de pie, sin rostro definido (silueta con lentes redondos).
+- ESPECTADOR: silueta de espaldas en la sala de cine, solo al inicio y al final.
+
+ELEMENTOS RECURRENTES
+- Sombrilla rota: objeto de tela amarilla (#E0A526), sin forma de ningún personaje; aparece en las escenas 2 y 9.
+- Pantalla de cine: rectángulo crema, muestra la escena de la ciudad en la escena 1.
+
+ESCENA 1 | 0:00-0:06 | SALA DE CINE
+a) Sala oscura, Espectador de espaldas mirando la pantalla. b) La pantalla muestra una calle lluviosa.
+ESCALA: persona 1,75 m, butaca 1,1 m.
+FOCO: sí.
+CORTE: duro.
+
+ESCENA 2 | 0:06-0:14 | CALLE, CIUDAD
+a) Calle estrecha, basura, Tú con la sombrilla rota. b) Tú sonríe de forma forzada.
+ETIQUETA: Tú → comediante, trabajo disfrazado.
+CABECERA: CIUDAD · DE DÍA
+LUGAR: paleta azul noche y crema.
+CORTE: portal.
+
+ESCENA 3 | 0:14-0:22 | DEPARTAMENTO
+a) Tú y la MADRE en un sillón, paredes con grietas. b) La madre mira a Tú sin decir nada.
+REACCIÓN: primer plano de Tú.
+LUGAR: paleta de tonos cálidos apagados.
+
+ESCENA 4 | 0:22-0:30 | ESCENARIO VACÍO
+a) Tú de pie frente a un micrófono solitario. b) Una luz cenital ilumina el micrófono.
+FOCO: sí.
+
+ESCENA 5 | 0:30-0:38 | CALLE CON JEFE
+a) JEFE en la puerta, Tú con un cartel. b) Tú se encoge; el JEFE le da la espalda.
+ETIQUETA: JEFE → quien decide el despido.
+CORTE: duro.
+
+ESCENA 6 | 0:38-0:46 | DEPARTAMENTO, NOCHE
+a) Tú sentado en la cama, luz de una lámpara. b) La sombrilla rota en la esquina.
+CABECERA: DEPARTAMENTO · NOCHE
+MÚSICA: tension.
+
+ESCENA 7 | 0:46-0:54 | CALLE NOCTURNA
+a) Tú camina solo bajo la lluvia. b) La sombrilla se abre y se cierra sola.
+CORTE: portal.
+LUGAR: paleta azul noche y mostaza.
+
+ESCENA 8 | 0:54-1:02 | MANO CON OBJETO
+a) Una mano entrega un objeto pequeño (no arma; sin apuntar a nadie). b) Tú lo mira en silencio.
+MÚSICA: silencio.
+FOCO: sí.
+
+ESCENA 9 | 1:02-1:10 | DEPARTAMENTO CON MADRE
+a) Tú y la MADRE en la cocina; sombrilla rota en el suelo. b) La madre sonríe débilmente.
+REACCIÓN: primer plano de la madre.
+
+ESCENA 10 | 1:10-1:16 | CALLE CON PUERTA
+a) Tú frente a una puerta cerrada. b) Tú levanta la mano y se queda quieto.
+TRANSICIÓN: a través de una ventana.
+MÚSICA: panico.
+
+ESCENA 11 | 1:16-1:20 | SALA DE CINE, FINAL
+a) Espectador de espaldas; la pantalla muestra la calle lluviosa. b) Tarjeta: ESTA PELÍCULA · 2019 (sin el nombre del personaje).
+CORTE: duro.
+
+ESCALA: tamaños relativos (persona 1,75 m, puerta 2 m, mesa 0,75 m).
+Nada del desenlace en la imagen.
