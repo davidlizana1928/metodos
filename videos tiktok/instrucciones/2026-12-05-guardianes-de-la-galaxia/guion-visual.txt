@@ -1,0 +1,83 @@
+GUION VISUAL
+Guardianes de la Galaxia (2014) / Duración aprox. 1:13 / Ciencia ficción, acción, comedia / 10 escenas
+
+PALETA: acento #F5A623, oscuro #1B1433, claro #F4EFE6 · PORTAL: #7B3FE4, #2EC4B6, #F5A623
+RITMO: un cambio visual cada 2 s
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (protagonista ancla, siempre al centro): ladrón de veintitantos, pelo castaño revuelto #6B4A2B, chaqueta corta marrón #8A5A2B, camiseta crema #F4EFE6, pantalón oscuro #1B1433. Cinta de casete naranja #F5A623 en el bolsillo. Sin parecido con personajes de cine ni de cómic.
+- CAZARRECOMPENSAS: figura alta, traje negro ajustado #2A2A3A, visor oscuro en lugar de rostro, color acento acero #5A6B7B. Silueta original, sin casco ni capa reconocibles.
+- VILLANO: armadura negra con casco de cristal azul #2B6CB0 y guantes grandes #4A4A5A. Sin cuernos ni emblema.
+- GUERRERA: piel verde #3FA34D, pelo negro corto, traje ajustado morado oscuro #3A1F4D, espada corta #C0C8D0. Gesto de brazos cruzados.
+- GIGANTE DE MADERA: cuerpo de tronco marrón #6B4A2B, hojas verdes #3E8E41 en la cabeza, ojos ámbar #F5A623. Dice una sola palabra por escena.
+- MAPACHE CIENTÍFICO: criatura bajita, pelaje gris #8A8F99, cola de anillos oscuros, chaleco verde militar #4E6B3A, gafas de ingeniero #2EC4B6. Mal humor en primer plano.
+- ESPECTADOR: de espaldas en la sala de cine, butaca #7B3FE4, sin rostro visible. Aparece solo en la sala (inicio y final).
+
+ELEMENTOS RECURRENTES
+- ESFERA: orbe violeta brillante #7B3FE4 con anillo claro #F4EFE6, del tamaño de una pelota de básquet. Aparece en las escenas 4, 5, 6 y 9. Idéntica cada vez.
+- PRISIÓN: rejas grises #5A6B7B sobre fondo #1B1433, aparece en las escenas 7 y 8.
+
+ESCALA: persona 1,75 m, puerta 2 m, mesa 0,75 m, esfera 0,25 m, planeta en miniatura 1 m
+
+ESCENA 1 | 0:00-0:05 | Sala de cine
+a) Espectador de espaldas en butaca, pantalla con la historia en #2EC4B6. b) Acercamiento a la pantalla, texto de gancho.
+VOZ: "Imagina que eres un ladrón espacial con una esfera que todos quieren."
+FOCO: sí | CORTE: duro | MÚSICA: tema | REACCIÓN: no
+
+ESCENA 2 | 0:05-0:10 | Mercado de un planeta árido
+a) TÚ vendes botines en una mesa de madera. b) Cliente extraño con antenas, gesto de duda.
+VOZ: "Tu vida normal es vender botines raros en planetas olvidados."
+ETIQUETA: TÚ → LADRÓN / vendedor de botines
+CABECERA: PLANETA ÁRIDO · AHORA
+MÚSICA: calma | REACCIÓN: sí
+
+ESCENA 3 | 0:10-0:14 | Taller del protagonista
+a) TÚ solo, cinta naranja en la mano, sentado. b) La cinta se sale de la mano y cae.
+VOZ: "Nadie te busca. Nadie te extraña. Tu único lujo es una cinta de música de otra época que no sueltas nunca."
+TRANSICIÓN: a través de la cinta
+MÚSICA: calma | REACCIÓN: sí
+
+ESCENA 4 | 0:14-0:20 | Cueva de cristal
+a) TÚ toma la ESFERA, destello #7B3FE4. b) Pantalla en blanco, luego TÚ con la esfera en la mano.
+VOZ: "Pero un día robas una esfera brillante… y todo cambia."
+FICHA: ROBO EN LA CUEVA
+MÚSICA: silencio | REACCIÓN: sí
+
+ESCENA 5 | 0:20-0:28 | Pasillo de naves
+a) Silueta del CAZARRECOMPENSAS al fondo, visor oscuro. b) VILLANO en armadura azul desde el otro lado. c) TÚ corriendo en el centro.
+VOZ: "Ahora te persiguen un cazarrecompensas de mirada fría y un villano que quiere arrasar mundos enteros. Y el cazarrecompensas no se rinde nunca. Ya tiene tu rastro."
+ETIQUETA: CAZARRECOMPENSAS → PERSEGUIDOR / visor oscuro
+FOCO: sí | CORTE: duro | MÚSICA: tension | REACCIÓN: sí
+
+ESCENA 6 | 0:28-0:36 | Laboratorio
+a) ESFERA pulsa en la mesa, anillo #2EC4B6. b) Un planeta en miniatura de 1 m se apaga en la pantalla.
+VOZ: "Lo peor es que la esfera no es un objeto cualquiera. Lo que no sabes es que guarda un poder capaz de borrar planetas."
+ESCALA: planeta en miniatura 1 m
+CABECERA: LABORATORIO · AHORA
+MÚSICA: panico | REACCIÓN: sí
+
+ESCENA 7 | 0:36-0:46 | Prisión
+a) Rejas en primer plano, TÚ tras ellas. b) GUERRERA de brazos cruzados en la celda de al lado. c) GIGANTE DE MADERA sentado en el suelo, dice una palabra. d) MAPACHE golpea la reja.
+VOZ: "Acabas en una prisión llena de criminales que se odian entre sí. Ahí conoces a una guerrera de piel verde que mata sin pestañear. Ahí conoces a un gigante de madera que solo sabe decir una frase. Ahí conoces a un mapache con cerebro de científico y muy mal carácter."
+ETIQUETA: GUERRERA → COMPAÑERA DE CELDA / espada corta
+ETIQUETA: GIGANTE → COMPAÑERO / ojos ámbar
+ETIQUETA: MAPACHE → COMPAÑERO / gafas de ingeniero
+CABECERA: PRISIÓN · AHORA
+MÚSICA: tension | REACCIÓN: sí
+
+ESCENA 8 | 0:46-0:56 | Patio de la prisión
+a) Los cuatro en círculo, TÚ al centro. b) Cada uno mira a TÚ con desconfianza. c) La GUERRERA extiende la mano.
+VOZ: "Nadie quiere ayudarte. Pero tu única salida es unirte a ellos… Cada paso te acerca a un secreto que ya no puedes devolver."
+FOCO: sí | MÚSICA: tension | REACCIÓN: sí
+
+ESCENA 9 | 0:56-1:06 | Muro de la prisión
+a) Muro que explota en primer plano, polvo #F5A623. b) TÚ con la ESFERA en alto, rejas volando. c) Corte en suspenso: pantalla en blanco con una sola línea.
+VOZ: "Y justo cuando decides confiar en ellos, la prisión explota. Se trata de Guardianes de la Galaxia, una película de acción y humor que te obliga a elegir."
+FICHA: PRISIÓN ABIERTA
+FOCO: sí | CORTE: portal | MÚSICA: panico | REACCIÓN: sí
+
+ESCENA 10 | 1:06-1:13 | Sala de cine
+a) Vuelta a la sala, Espectador de espaldas. b) Tarjeta con el título #F4EFE6 sobre #1B1433.
+VOZ: "Si fueras tú, ¿confiarías en tus enemigos para salvar el universo o seguirías huyendo solo?"
+TRANSICIÓN: a través de la pantalla | MÚSICA: silencio (en la última pregunta) | REACCIÓN: no
