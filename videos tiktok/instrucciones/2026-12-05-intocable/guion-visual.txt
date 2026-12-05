@@ -1,0 +1,107 @@
+GUION VISUAL
+Intocable (2011) / Duración aprox. 1:20 / Comedia dramática / 13 escenas
+
+PALETA: acento #e8a33d, oscuro #1b2a3a, claro #f6e7c8 (tono cálido de comedia con sombra de drama) · PORTAL: #7fd6e8, #2d6f86, #0d1f2a (nada más usa estos colores)
+RITMO: un cambio visual cada 2,5 s (drama y comedia)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (millonario en silla): silueta delgada, piel clara, pelo corto gris, camisa azul de cuello alto (#2d6f86), manta de cuadros sobre las piernas (#e8a33d). Ojos grandes, boca cerrada en gesto serio.
+- CUIDADOR (hombre recién salido): silueta ancha, piel morena, rapado, chaqueta de cuero marrón holgada (#7a4a2a) con cuello alzado, pantalón gris, zapatillas blancas, carpeta de papeles en la mano.
+- EMPLEADA (uniforme): silueta media, delantal blanco y vestido negro, moño bajo.
+- ASISTENTE DE LA CASA: silueta alta, traje gris oscuro, corbata verde (#2f8f6f), gesto rígido.
+
+ELEMENTOS RECURRENTES
+- Silla de ruedas: cromada, rueda grande con radios finos, siempre a la izquierda del "tú" en el cuadro.
+- Paracaídas: tela naranja enrollada en el jardín (escena 3) y de fondo en el recuerdo; mismo tamaño y forma.
+- Tocadiscos y disco de vinilo: en la habitación de noche (escenas 8 y 9); la aguja siempre cae en el mismo surco.
+- Carpeta de papeles: la del cuidador, con sellos sin texto legible.
+
+VOZ: "Imagina que eres un millonario paralizado, y el hombre que se presenta a cuidarte acaba de salir de la cárcel."
+ESCENA 1 | 0:00-0:05 | Sala de cine
+a) Espectador de espaldas en butaca carmesí, proyector arriba a la izquierda. b) Pantalla muestra al "tú" en la silla en un salón de mármol. c) Cámara entra a la pantalla.
+FICHA: no
+MÚSICA: intro
+REACCIÓN: primer plano del Espectador inclinándose al frente
+
+VOZ: "Tienes todo el dinero del mundo, pero no puedes mover el cuerpo desde el cuello."
+ESCENA 2 | 0:05-0:10 | Salón de mármol
+a) Plano medio del "tú" en la silla, frente a una ventana gigante. b) Inserto de la mano inmóvil sobre la manta. c) Empuje lento de cámara hacia la cara.
+ETIQUETA: TÚ → millonario, sin movilidad desde el cuello
+ESCALA: silla de ruedas 1,20 m de alto; ventana de 3 m
+MÚSICA: tension
+
+VOZ: "Un accidente te quitó la libertad de moverte, y con ella, las ganas de seguir."
+ESCENA 3 | 0:10-0:15 | Jardín, día
+a) El paracaídas naranja caído sobre el césped. b) Recuerdo en la mitad inferior: el cielo y la cuerda rota. c) Corte duro al "tú" en la silla en el jardín, mirando el paracaídas.
+CABECERA: JARDÍN DE LA MANSIÓN · PASADO RECIENTE
+CORTE: duro
+MÚSICA: tension
+
+VOZ: "Tu casa está llena de empleados, de silencio y de compasión ajena."
+ESCENA 4 | 0:15-0:20 | Pasillo de la mansión
+a) Plano general del pasillo con empleados en fila, sin rostros definidos. b) El "tú" en el centro, siempre el más grande. c) La luz de la ventana cambia de dorada a fría.
+FICHA: CASA LLENA · 3 empleados por turno
+MÚSICA: calma
+
+VOZ: "Cada mañana alguien te levanta, te viste y te da de comer. Y tú ya no quieres eso."
+ESCENA 5 | 0:20-0:26 | Dormitorio, mañana
+a) La empleada levanta al "tú" de la silla con gesto mecánico. b) Plano de reacción del "tú": ojos cerrados. c) Vestidor con camisas colgadas en fila, una cae al suelo.
+ETIQUETA: EMPLEADA → rutina del día, sin conversación
+REACCIÓN: primer plano de la cara del "tú" con los ojos entrecerrados
+MÚSICA: tension
+
+VOZ: "Pero un día llega un hombre sin experiencia, con una carpeta y una sola intención."
+ESCENA 6 | 0:26-0:33 | Puerta de la mansión
+a) Puerta doble que se abre. b) El cuidador entra con la carpeta bajo el brazo, chaqueta de cuero abierta. c) Plano medio de los dos: el "tú" arriba, el cuidador abajo, de frente.
+ETIQUETA: CUIDADOR → candidato, sin experiencia
+ESCALA: puerta 2,4 m; cuidador 1,85 m
+CORTE: duro
+MÚSICA: intro
+
+VOZ: "No busca un trabajo de verdad. Busca una firma que lo deje tranquilo con la ley."
+ESCENA 7 | 0:33-0:40 | Biblioteca
+a) El cuidador deja la carpeta sobre la mesa con gesto desinteresado. b) El "tú" mira el sello sin texto. c) Inserto de la carpeta con el sello y la firma en primer plano.
+FOCO: sí
+ETIQUETA: CUIDADOR → busca firma, no empleo
+MÚSICA: tension
+
+VOZ: "Y lo peor es que lo contratas, porque es el único que no te mira con lástima."
+ESCENA 8 | 0:40-0:47 | Biblioteca, mirada
+a) Plano de dos: el "tú" con la pluma en la mano, el cuidador sonriendo de lado. b) El "tú" firma; la pluma se ve en la hoja. c) Corte duro a la cara del cuidador, sin lástima.
+REACCIÓN: primer plano del cuidador guiñando
+MÚSICA: panico
+FICHA: CONTRATO · un sí que cambia dos vidas
+
+VOZ: "Te dice lo que piensa, se burla de tu silla y de tu pena, y no sabes cómo responder."
+ESCENA 9 | 0:47-0:55 | Habitación, noche
+a) El cuidador junto al tocadiscos, sonriendo, con la silla del "tú" detrás. b) El "tú" con el ceño fruncido, buscando una respuesta. c) Vinilo girando sobre la platina, en primer plano.
+CABECERA: HABITACIÓN DEL "TÚ" · NOCHE
+CORTE: portal
+MÚSICA: calma
+
+VOZ: "Al principio lo odias… pero cada noche, sin querer, empiezas a esperar su voz."
+ESCENA 10 | 0:55-1:02 | Habitación, noche
+a) Plano medio del "tú" en la cama, mirando la puerta. b) La puerta se abre a medias; sale luz del pasillo. c) Empuje lento de cámara sobre la cara del "tú".
+MÚSICA: silencio
+
+VOZ: "¿Puede sentir algo alguien que el mundo ya dio por perdido?"
+ESCENA 11 | 1:02-1:08 | Jardín, amanecer
+a) El "tú" en la silla al aire libre, mirando el paracaídas que el viento mueve. b) Inserto de la mano del "tú" que se mueve un poco. c) Corte al cuidador de pie a su lado.
+FOCO: sí
+MÚSICA: silencio
+
+VOZ: "Lo que no sabes es que la música que él escucha va a despertar algo que creías muerto."
+ESCENA 12 | 1:08-1:14 | Salón, noche
+a) El cuidador baila torpe frente al tocadiscos. b) El "tú" en la silla sonríe por primera vez. c) Plano medio del "tú" con los ojos entrecerrados por la risa.
+REACCIÓN: primer plano de la sonrisa
+MÚSICA: calma
+CORTE: duro
+
+VOZ: "Tu casa se llena de risas, de bailes torpes y de preguntas que nadie se atrevía a hacer."
+ESCENA 13 | 1:14-1:20 | Sala de cine
+a) Cámara sale de la pantalla a la sala. b) Espectador de espaldas, en la misma butaca. c) Tarjeta del título en la pantalla, letras en la zona superior.
+FICHA: TÍTULO · Intocable
+MÚSICA: final
+
+(La voz del cierre: «Pero el pasado… / Y justo cuando… / Se trata de Intocable… / Si fueras tú…» va sobre la escena 13 según el tiempo del tramo; el espacio sobrante se llena con la tarjeta del título y la pregunta.)
