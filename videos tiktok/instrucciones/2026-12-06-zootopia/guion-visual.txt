@@ -1,0 +1,107 @@
+GUION VISUAL
+Zootopia (2016) / Duración aprox. 1:26 / Animación, comedia, policial / 12 escenas
+
+PALETA: acento #F28C28 (naranjo zanahoria), oscuro #16324F (azul noche de ciudad), claro #F4EBD9 (crema) · PORTAL: #2BB673, #F5D547, #E0457B
+RITMO: un cambio visual cada 2 s (comedia policial animada)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (protagonista ancla): coneja adulta antropomorfa, pelaje café canela (#B9875A) con pecho crema (#F4EBD9), orejas largas con punta oscura (#5A3B22), ojos verdes. Al inicio: overol de granja mostaza (#D9A441). Desde la escena 5: uniforme de policía verde oliva (#4E6B3A) con chaleco naranjo (#F28C28) y gorra verde. Diseño original, sin parecido con personajes de películas.
+- ZORRO ESTAFADOR: zorro adulto de pelaje gris plateado (#9AA3AD) con cola de punta blanca, chaleco amarillo mostaza (#E0B13A) sobre camiseta morada (#5B3A7A), sombrero de ala corta. Sonrisa ladeada. Diseño original.
+- JEFE BÚFALO: búfalo enorme de pelaje café oscuro (#4A3424), uniforme azul petróleo (#1F4E5F), cuernos curvos, ceño fruncido. Original.
+- PEREZOSO DE OFICINA: perezoso con camisa celeste y corbata, movimientos lentos. Original.
+- CHOFER: felino grande de pelaje moteado ocre (#C99A3E), gorra de chofer negra. Original.
+- ESPECTADOR: silueta humana de espaldas en la sala de cine, solo al inicio y al final.
+
+ELEMENTOS RECURRENTES
+- Lápiz zanahoria: lápiz naranjo con hojitas verdes que graba voz; escenas 1, 9 y 12. Idéntico cada vez.
+- Placa de policía: escudo dorado simple sin letras; escenas 5, 7 y 8.
+- Reloj de 48 horas: reloj de arena gigante con arena naranja; escenas 8, 10 y 11.
+
+VOZ: "Imagina que eres una coneja de campo… y quieres ser policía en la gran ciudad."
+ESCENA 1 | 0:00-0:05 | SALA DE CINE
+a) Sala oscura, Espectador de espaldas; la pantalla muestra a TÚ en un campo de zanahorias mirando un horizonte de rascacielos. b) Zoom a la pantalla.
+ESCALA: persona 1,75 m, butaca 1,1 m.
+FOCO: sí
+CORTE: portal
+MÚSICA: tema
+
+VOZ: "Todos te dicen que los conejos cultivan zanahorias. Que la policía es cosa de búfalos, rinocerontes y elefantes."
+ESCENA 2 | 0:05-0:12 | GRANJA
+a) TÚ con overol junto a un cajón de zanahorias. b) Burbuja de pensamiento: tres siluetas enormes de policía (búfalo, rinoceronte, elefante) y TÚ diminuta a su lado.
+CABECERA: PUEBLO DE CAMPO
+LUGAR: naranjo, verde hoja y café tierra.
+REACCIÓN: primer plano de TÚ, orejas caídas.
+MÚSICA: calma
+
+VOZ: "Tú entrenas igual, cae tras caída, hasta que te gradúas primera."
+ESCENA 3 | 0:12-0:17 | ACADEMIA
+a) TÚ cae al barro en una pista de obstáculos. b) TÚ salta por encima de un muro. c) Medalla dorada en el pecho.
+FICHA: ACADEMIA / PRIMERA DE SU CLASE
+LUGAR: barro café, arena y azul cielo.
+
+VOZ: "Te subes a un tren y llegas a una ciudad gigante. Ahí leones, ratones y jirafas viven juntos, cada uno en su barrio."
+ESCENA 4 | 0:17-0:26 | TREN Y CIUDAD
+a) TÚ con la cara pegada a la ventana del tren. b) Por la ventana: barrio helado, desierto y selva lado a lado. c) Una jirafa toma café junto a un ratón diminuto.
+CABECERA: LA GRAN CIUDAD
+TRANSICIÓN: a través de la ventana del tren.
+CORTE: portal
+REACCIÓN: primer plano de TÚ, boca abierta.
+LUGAR: azul hielo, arena y verde selva.
+
+VOZ: "Pero un día… tu jefe, un búfalo enorme, te manda a poner multas. Ni un solo caso real."
+ESCENA 5 | 0:26-0:33 | COMISARÍA
+a) El JEFE BÚFALO tras un escritorio altísimo; TÚ apenas asoma. b) Le pasa un talonario de multas. c) TÚ junto a un parquímetro, sola.
+ETIQUETA: búfalo → JEFE DE POLICÍA
+FOCO: sí
+MÚSICA: tension
+LUGAR: azul petróleo, gris y luz blanca.
+
+VOZ: "Y lo peor es que un zorro simpático te engaña en tu primera mañana. Te deja como una novata ingenua frente a toda la calle."
+ESCENA 6 | 0:33-0:43 | CALLE DE LA CIUDAD
+a) El ZORRO ESTAFADOR sonríe con el sombrero en la mano. b) TÚ le paga algo y él le guiña un ojo. c) TÚ queda sola en la calle con las orejas rojas; transeúntes la miran.
+ETIQUETA: zorro → ESTAFADOR / sonrisa de vendedor
+REACCIÓN: primer plano del zorro guiñando.
+CORTE: duro
+
+VOZ: "Entonces haces algo arriesgado. Te ofreces para buscar a un ciudadano que lleva días desaparecido."
+ESCENA 7 | 0:43-0:49 | COMISARÍA
+a) TÚ levanta la mano en una sala llena de policías grandes. b) Afiche de "SE BUSCA" con la silueta de una nutria con chaleco verde.
+FOCO: sí
+
+VOZ: "El jefe acepta, con una condición: tienes cuarenta y ocho horas. Si fallas, entregas tu placa."
+ESCENA 8 | 0:49-0:55 | COMISARÍA
+a) Aparece el reloj de arena gigante. b) El JEFE BÚFALO señala la placa en el pecho de TÚ.
+FICHA: PLAZO / 48 HORAS
+MÚSICA: tension
+
+VOZ: "Lo que no sabes es que la única pista lleva al zorro que te estafó… Así que lo grabas confesando un fraude con tu lápiz zanahoria. Ahora es tu compañero a la fuerza."
+ESCENA 9 | 0:55-1:07 | CALLE Y BANCA
+a) Foto de la pista con la cola gris del zorro al borde. b) El ZORRO cruzado de brazos. c) TÚ muestra el lápiz zanahoria; él abre los ojos. d) Caminan juntos, él de mala gana.
+ETIQUETA: TÚ y zorro → COMPAÑEROS A LA FUERZA
+REACCIÓN: primer plano del zorro, sudando.
+FOCO: sí
+
+VOZ: "Juntos recorren la selva tropical, el barrio helado y una oficina con perezosos lentísimos. Cada pista abre otra puerta más extraña."
+ESCENA 10 | 1:07-1:15 | RECORRIDO
+a) Selva con lluvia. b) Barrio helado con nieve. c) El PEREZOSO DE OFICINA timbra un papel lentísimo; el reloj de arena cae. d) Una puerta se abre a otra puerta.
+CORTE: portal
+REACCIÓN: primer plano de TÚ, desesperada ante el perezoso.
+LUGAR: verde selva, azul hielo, beige de oficina.
+
+VOZ: "Y justo cuando encuentran a un chofer que vio algo… él empieza a cambiar. Sus ojos se ponen raros y deja de hablar como persona."
+ESCENA 11 | 1:15-1:21 | CALLE DE NOCHE
+a) El CHOFER junto a una limusina negra simple, hablando. b) Sus pupilas se achican y se encorva. c) TÚ y el ZORRO retroceden un paso.
+FOCO: sí
+MÚSICA: silencio
+LUGAR: azul noche, faroles verdes.
+REACCIÓN: primer plano de TÚ y el zorro.
+
+VOZ: "Se trata de Zootopia… Si fueras tú, ¿confiarías en el zorro que te engañó, o resolverías el caso sola?"
+ESCENA 12 | 1:21-1:28 | SALA DE CINE, FINAL
+a) Espectador de espaldas; la pantalla muestra el lápiz zanahoria sobre una banca vacía. b) Tarjeta: ZOOTOPIA · 2016.
+CORTE: duro
+MÚSICA: tema
+
+ESCALA: persona 1,75 m, coneja 0,9 m, zorro 1,1 m, búfalo 2,4 m, puerta 2 m, reloj de arena 1,5 m.
+Nada del desenlace en la imagen (sin culpables ni resolución del caso).
