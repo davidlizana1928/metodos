@@ -1,0 +1,114 @@
+GUION VISUAL
+Logan (2017) / Duración aprox. 1:30 / Acción, drama, western de ciencia ficción / 12 escenas
+
+PALETA: acento #D98E2B (ámbar polvo), oscuro #2A1E17 (café noche), claro #EADBC4 (arena) · PORTAL: #7A2E1F, #C9B27A, #4F6A73
+RITMO: un cambio visual cada 2 s (acción con peso de drama)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (protagonista ancla): hombre adulto de unos 60 años, hombros anchos, piel trigueña curtida (#B07A55), pelo canoso desordenado y barba gris corta (#9A9590), ojeras marcadas. Camisa abotonada gris carbón (#3B3B3F) con mangas arremangadas, pantalón negro, botas de trabajo café. Vendaje sucio en el antebrazo. Tres garras metálicas plateadas (#C8CCD0) salen de cada nudillo solo cuando se indica. Diseño original: sin traje, sin máscara, sin colores amarillo y azul, sin parecido con actores.
+- MAESTRO TELÉPATA: anciano calvo de piel clara (#E3C6AE), bata de lana verde musgo (#5C6B48) y manta a cuadros sobre las piernas; anteojos redondos. Original.
+- ENFERMERA: mujer adulta de piel morena (#8C5A3C), uniforme celeste desteñido (#8FB3C2), cardigan café, bolso cruzado. Original.
+- HOMBRE DEL BRAZO DE METAL: adulto rubio de sonrisa ladeada, chaqueta táctica arena (#B9A57E), brazo derecho mecánico cromado. Original. Nunca apunta a nadie.
+- PASAJERA (nunca se dibuja su cuerpo ni su cara): solo se ve a través de objetos: mochila morada (#5E3F7A) con un parche de estrella, zapatillas en la puerta del auto, marcas de garras en una puerta.
+- ESPECTADOR: silueta humana de espaldas en la sala de cine, solo al inicio y al final.
+
+ELEMENTOS RECURRENTES
+- Limusina negra gastada (#151515) con un faro roto; escenas 1, 3, 5, 9 y 11. Idéntica cada vez.
+- Frasco de pastillas naranjo (#E07A2E) con tapa blanca; escenas 3, 4 y 10.
+- Mapa doblado con una cruz roja en el norte; escenas 7, 8 y 11.
+- Tanque de agua oxidado (#8A4B2A) en el desierto; escenas 4 y 5.
+
+VOZ: "Imagina que eres un mutante viejo… con garras de metal que ya no sanan."
+ESCENA 1 | 0:00-0:05 | SALA DE CINE
+a) Sala oscura, Espectador de espaldas; la pantalla muestra a TÚ apoyado en la limusina bajo un cielo naranjo de desierto. b) Zoom a la pantalla; las garras brillan un instante.
+ESCALA: persona 1,75 m, butaca 1,1 m, limusina 1,5 m de alto.
+FOCO: sí
+CORTE: portal
+MÚSICA: tema
+
+VOZ: "Hace siglos que no puedes morir. Pero ahora tus heridas tardan días en cerrar."
+ESCENA 2 | 0:05-0:12 | BAÑO DE MOTEL
+a) TÚ frente a un espejo manchado, se quita el vendaje. b) Primer plano del corte que sigue abierto. c) TÚ suspira, ojos cansados.
+ETIQUETA: tú → INMORTAL / YA NO SANA
+LUGAR: verde baldosa, amarillo foco y gris.
+REACCIÓN: primer plano de TÚ, ceño fruncido.
+MÚSICA: calma
+
+VOZ: "Es el año 2029 y casi no quedan mutantes en el mundo. Tú manejas una limusina en la frontera, de noche, sin hablar con nadie."
+ESCENA 3 | 0:12-0:21 | CARRETERA FRONTERIZA
+a) Limusina por una carretera vacía bajo farolas. b) TÚ al volante, reflejo de luces en la cara. c) Pasajeros de fiesta atrás (siluetas adultas) y TÚ sin mirar.
+CABECERA: FRONTERA · 2029
+LUGAR: azul noche, ámbar farol y negro.
+TRANSICIÓN: a través del espejo retrovisor.
+CORTE: portal
+
+VOZ: "Cada peso que ganas va a un solo lugar. Los remedios de tu viejo maestro, el hombre que leía mentes."
+ESCENA 4 | 0:21-0:28 | FARMACIA Y TANQUE
+a) Billetes arrugados sobre un mostrador. b) Frasco de pastillas naranjo en la mano de TÚ. c) Interior del tanque oxidado: el MAESTRO TELÉPATA en su sillón.
+ETIQUETA: anciano → TU MAESTRO / LEE MENTES
+LUGAR: óxido, crema y verde musgo.
+REACCIÓN: primer plano del maestro, mirada perdida.
+
+VOZ: "Ahora vive escondido en un tanque de agua oxidado, en el desierto. Porque cuando su mente falla… todo a su alrededor tiembla."
+ESCENA 5 | 0:28-0:36 | DESIERTO
+a) Plano general: tanque oxidado volcado junto a una fundición abandonada. b) Ondas violeta salen del tanque; la limusina vibra. c) TÚ se tapa los oídos, arrodillado.
+FOCO: sí
+MÚSICA: tension
+LUGAR: arena, cielo ámbar y violeta.
+
+VOZ: "Pero un día… una enfermera te para en la calle. Te ofrece mucho dinero por un solo viaje. Llevar a una pasajera misteriosa hasta un refugio en el norte."
+ESCENA 6 | 0:36-0:45 | ESTACIONAMIENTO
+a) La ENFERMERA golpea la ventana de la limusina. b) Abre un sobre lleno de billetes. c) Detrás de ella, en el asiento de un auto, solo se ve una mochila morada con parche de estrella.
+ETIQUETA: mujer → ENFERMERA / PIDE AYUDA
+LUGAR: gris cemento, celeste y blanco sol.
+REACCIÓN: primer plano de TÚ, desconfiado.
+MÚSICA: calma
+
+VOZ: "Y lo peor es que un hombre con brazo de metal ya sabe dónde vives. Viene con un ejército privado, y busca a la pasajera."
+ESCENA 7 | 0:45-0:52 | DESIERTO, PUERTA DEL TANQUE
+a) El HOMBRE DEL BRAZO DE METAL sonríe apoyado en la limusina. b) Primer plano del brazo cromado. c) A lo lejos, tres camionetas levantan polvo.
+ETIQUETA: hombre → CAZADOR / BRAZO DE METAL
+FOCO: sí
+MÚSICA: tension
+LUGAR: arena, cromo y rojo óxido.
+
+VOZ: "Lo que no sabes es que ella no es una persona común. Tiene tus mismas garras. Tu misma rabia. Y un mapa con un lugar que, según tú, solo existe en historietas."
+ESCENA 8 | 0:52-1:02 | INTERIOR DEL TANQUE
+a) Puerta de metal con marcas de garras paralelas. b) TÚ mira sus propias garras y luego la puerta. c) Mapa doblado con la cruz roja, sobre una historieta vieja sin texto legible.
+FOCO: sí
+MÚSICA: silencio
+REACCIÓN: primer plano de TÚ, boca entreabierta.
+LUGAR: óxido oscuro, luz blanca de linterna.
+
+VOZ: "Así que subes al auto a tu maestro y a la pasajera. Y empiezas un viaje que juraste que nunca harías."
+ESCENA 9 | 1:02-1:08 | CARRETERA DE DÍA
+a) Limusina por una carretera recta entre cerros. b) TÚ al volante; el maestro dormido al lado; atrás solo la mochila morada. c) Letrero de ruta hacia el norte (flecha, sin texto).
+CABECERA: RUMBO AL NORTE
+CORTE: portal
+LUGAR: amarillo pasto, azul cielo y café.
+MÚSICA: tema
+
+VOZ: "Hoteles baratos, carreteras vacías, una familia que les abre su casa por una noche. Por primera vez en años… alguien te espera en la mesa."
+ESCENA 10 | 1:08-1:17 | CASA DE CAMPO
+a) Letrero de motel parpadeando. b) Mesa de cocina con platos humeantes, un plato servido frente a la silla de TÚ. c) TÚ se sienta, casi sonríe; el frasco naranjo junto al vaso.
+LUGAR: madera miel, mantel rojo y luz cálida.
+REACCIÓN: primer plano de TÚ, mirada blanda.
+MÚSICA: calma
+
+VOZ: "Y justo cuando crees que lograron perderlos… ves unas luces que se acercan por el campo."
+ESCENA 11 | 1:17-1:23 | VENTANA DE LA CASA
+a) TÚ mira por la ventana. b) Por el vidrio: faros de camionetas en el maizal. c) TÚ aprieta el puño; las garras empiezan a salir.
+TRANSICIÓN: a través de la ventana.
+FOCO: sí
+MÚSICA: panico
+LUGAR: negro noche, blanco faro y verde maíz.
+
+VOZ: "Se trata de esta película de 2017, la despedida más dura de un héroe que ya no quiere serlo. Si fueras tú, ¿seguirías escondido para sobrevivir, o arriesgarías lo poco que te queda por alguien más?"
+ESCENA 12 | 1:23-1:33 | SALA DE CINE, FINAL
+a) Espectador de espaldas; la pantalla muestra la limusina sola en la carretera al atardecer. b) Tarjeta: ESTA PELÍCULA · 2017 (sin el nombre del personaje).
+CORTE: duro
+MÚSICA: tema
+
+ESCALA: tamaños relativos (persona 1,75 m, puerta 2 m, mesa 0,75 m, limusina 6 m de largo).
+Nada del desenlace en la imagen.
