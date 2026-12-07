@@ -1,6 +1,6 @@
 ---
 name: "creador-tendencias"
-description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (yt-viral y lo que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe su propio guion y produce el video con su estilo propio «Pantalla Ancha» (HyperFrames, voz Alex), con yt-script, yt-package y yt-seo para gancho y empaque. Entrega el MP4 y el texto de publicación. No usa guion-pelicula, video-pelicula ni motor-toon. Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada «videos YouTube»."
+description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (yt-viral y lo que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe su propio guion y produce el video con su estilo propio «Pantalla Ancha CGI» (personajes y ambientes 3D animados en cada frase, HyperFrames, voz Alex), con yt-script, yt-package y yt-seo para gancho y empaque. Entrega el MP4 y el texto de publicación. No usa guion-pelicula, video-pelicula ni motor-toon. Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada «videos YouTube»."
 ---
 
 # Creador de tendencias
@@ -11,7 +11,7 @@ Hace la producción completa de un video, de punta a punta y con estilo propio: 
 2. Ideas y autoevaluación (§3).
 3. `yt-script`: el gancho que más puntúa (§3 b).
 4. Guion propio (§4).
-5. Video con el estilo «Pantalla Ancha» (§4 a y `estilo/ESTILO.md`).
+5. Video con el estilo «Pantalla Ancha CGI» (§4 a y `estilo/ESTILO.md`).
 6. `yt-package` y `yt-seo`: primera línea, portada, descripción y hashtags (§4 b).
 
 **Modo autónomo:** las skills `yt-*` terminan preguntando «ship it, or change it?». Aquí no se pregunta: se toma la opción que más puntúa y la ejecución sigue sola.
@@ -34,7 +34,7 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
 
 De cada **5 videos**, 4 son fijos y 1 es variable.
 
-- 🔒 **Fijo (80%):** reseña sin spoilers, «Imagina que…» al abrir, «Se trata de…» en la tarjeta del título, pregunta final «Si fueras tú, ¿…?», estilo Pantalla Ancha.
+- 🔒 **Fijo (80%):** reseña sin spoilers, «Imagina que…» al abrir, «Se trata de…» en la tarjeta del título, pregunta final «Si fueras tú, ¿…?», estilo Pantalla Ancha CGI.
 - 🔀 **Variable (20%):** rota entre estos formatos, sin repetir el mismo dos veces seguidas:
   - 🏆 Top 3 de una lista (ej. «3 películas que te dejan sin palabras»).
   - ❓ «¿Qué pasaría si…?» sobre una premisa real de una obra.
@@ -87,17 +87,19 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 2. **Estructura (formato fijo):** «Imagina que…» con el gancho ganador → mundo normal → detonante («Pero un día…») → 2 o 3 escaladas («y lo peor es que…») → «Y justo cuando…» (corte en suspenso, sin spoiler) → «Se trata de <título>, <una línea de por qué verla>.» → «Si fueras tú, ¿…?».
 3. **Escritura:** segunda persona, presente, un hecho por frase de 12 palabras o menos, una sola línea causal (por eso, pero, entonces). **215 a 280 palabras** (70 a 90 s con Alex). Nada del final de la historia.
 4. **Palabra clave por frase:** 1 a 3 palabras en mayúsculas, la imagen de la frase. Un **kicker** cada 3 a 5 frases para marcar el tramo (IMAGINA QUE…, EL PROBLEMA, LO PEOR, SI FUERAS TÚ).
-5. **Paleta y ánimo** según la obra (reglas en `estilo/ESTILO.md`).
-6. Escribe todo en `<carpeta>/guion.json` (esquema en `estilo/construir.py`) y el texto corrido en `<carpeta>/guion.txt`.
-7. Pasa el texto por `stop-slop` si está disponible: sin muletillas ni frases de póster.
+5. **Escena 3D por frase** (`escena`): qué se ve mientras suena la frase. Ambiente, personajes con pose y emoción, y cámara. Cada frase ilustra su acción («sale a jugar» → niña caminando bajo la lluvia). Cambia de cámara en cada frase y de ambiente al cambiar de lugar. Los personajes de la historia tienen ropa y pelo fijos en todo el video (defínelos una vez y repítelos). Opciones en `estilo/ESTILO.md`.
+6. **Paleta y ánimo** según la obra (reglas en `estilo/ESTILO.md`).
+7. Escribe todo en `<carpeta>/guion.json` (esquema en `estilo/construir.py`) y el texto corrido en `<carpeta>/guion.txt`.
+8. Pasa el texto por `stop-slop` si está disponible: sin muletillas ni frases de póster.
 
-## 4 a. Video (estilo Pantalla Ancha)
+## 4 a. Video (estilo Pantalla Ancha CGI)
 
 1. `python3 -I .claude/skills/creador-tendencias/estilo/construir.py <carpeta>` hace voz Alex, música, proyecto, chequeo y render. Deja `<carpeta>/video.mp4`.
 2. Si avisa que la voz dura menos de 61 s, alarga el guion y corre de nuevo.
 3. Para revisar antes del render: `--sin-render`, y luego `npx hyperframes snapshot --at <segundos>` en `<carpeta>/proyecto`.
-4. Si el render falla dos veces por una causa técnica, detente y di en qué paso falló.
-5. Copia el MP4 a `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`. La carpeta `proyecto/` no se sube a git (pesa); sí `guion.json`, `guion.txt` y `evaluacion.md`.
+4. El render tarda ~25-30 min para 80 s (3D por software): lánzalo en segundo plano y espera el aviso.
+5. Si el render falla dos veces por una causa técnica, detente y di en qué paso falló.
+6. Copia el MP4 a `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`. La carpeta `proyecto/` no se sube a git (pesa); sí `guion.json`, `guion.txt` y `evaluacion.md`.
 
 ## 4 b. Empaque con yt-package y yt-seo
 
