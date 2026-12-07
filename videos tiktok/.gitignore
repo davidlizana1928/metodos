@@ -1,0 +1,6 @@
+# creador-tendencias: lo que genera construir.py no se sube (pesa); sí guion.json, guion.txt y evaluacion.md
+instrucciones/*/proyecto/
+instrucciones/*/video.mp4
+instrucciones/*/work-*/
+instrucciones/*/.video.hf-transaction-*/
+instrucciones/*/check.json
