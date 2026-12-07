@@ -1,0 +1,148 @@
+{
+ "titulo": "Prisioneros",
+ "anio": 2013,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#14232e",
+  "b": "#6b7d86",
+  "acento": "#e9b44c"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que tu hija sale a jugar un día de lluvia… y nunca vuelve.",
+   "clave": "NUNCA VUELVE",
+   "kicker": "IMAGINA QUE…",
+   "escena": "calle tarde lluvia | hija:caminar:feliz> | cartel@-0.75 | acercar"
+  },
+  {
+   "texto": "Es el día de Acción de Gracias.",
+   "clave": "DÍA DE FIESTA",
+   "escena": "comedor tarde | padre:hablar:feliz@-0.55, madre:parado:feliz@0.05, hija:parado:feliz@0.55 | | general"
+  },
+  {
+   "texto": "Dos familias vecinas comparten la cena.",
+   "clave": "DOS FAMILIAS",
+   "escena": "comedor tarde | padre:hablar:feliz@-0.55, vecino:hablar:feliz@0.1, vecina:parado:feliz@0.6 | | orbitar"
+  },
+  {
+   "texto": "Las dos hijas menores salen juntas a la calle.",
+   "clave": "DOS NIÑAS",
+   "escena": "calle tarde lluvia | hija:caminar:feliz@-0.35>, amiga:caminar:feliz@0.05> | casa_rodante@0.8 | lateral"
+  },
+  {
+   "texto": "Una hora después, ninguna está en casa.",
+   "clave": "UNA HORA",
+   "kicker": "DESAPARECIDAS",
+   "escena": "sala tarde | padre:buscar:miedo@-0.25, madre:miedo:miedo@0.4 | reloj@0 | acercar"
+  },
+  {
+   "texto": "Solo hay una pista: una casa rodante vieja estacionada en la esquina.",
+   "clave": "UNA PISTA",
+   "escena": "calle tarde lluvia | padre:senalar:decidido@-0.65 | casa_rodante@0.45 | lateral"
+  },
+  {
+   "texto": "La policía encuentra al conductor.",
+   "clave": "UN SOSPECHOSO",
+   "escena": "calle noche lluvia | detective:linterna:decidido@-0.5, sospechoso:miedo:miedo@0.3 | patrulla@0.95 | general"
+  },
+  {
+   "texto": "Pero no tiene pruebas, y lo dejan ir.",
+   "clave": "LIBRE",
+   "escena": "interrogatorio | detective:pensar:enojo@-0.45, sospechoso:sentado:neutral@0.35 | | medio"
+  },
+  {
+   "texto": "Y lo peor es que tú estás seguro de que él sabe algo.",
+   "clave": "ÉL SABE ALGO",
+   "kicker": "TÚ ESTÁS SEGURO",
+   "escena": "calle noche lluvia | padre:pensar:enojo | casa_rodante@0.8 | contrapicado"
+  },
+  {
+   "texto": "Entonces dejas de esperar a la justicia.",
+   "clave": "SIN ESPERAR",
+   "escena": "comisaria | padre:gritar:grito@-0.35, detective:hablar:decidido@0.4 | | orbitar"
+  },
+  {
+   "texto": "Y decides buscar la verdad con tus propias manos.",
+   "clave": "TUS MANOS",
+   "escena": "sotano | padre:pelear:enojo | puerta@0.6 | primer_plano temblor"
+  },
+  {
+   "texto": "La ciudad entera busca en bosques, ríos y casas abandonadas.",
+   "clave": "TODA LA CIUDAD",
+   "escena": "bosque noche | vecino:linterna:miedo@-0.65, padre:linterna:decidido@0.05, vecina:buscar:miedo@0.65 | | general"
+  },
+  {
+   "texto": "Los días pasan y la esperanza se vuelve miedo.",
+   "clave": "MIEDO",
+   "escena": "calle noche lluvia | madre:parado:triste@-0.2 | cartel@0.45 | picado"
+  },
+  {
+   "texto": "Tu esposa ya no sale de la cama.",
+   "clave": "SIN FUERZAS",
+   "escena": "dormitorio noche | madre:acostado:triste@0.05 | cama@0.05 | medio"
+  },
+  {
+   "texto": "Y el otro padre empieza a dudar de lo que estás haciendo.",
+   "clave": "DUDAS",
+   "escena": "sotano | vecino:hablar:miedo@-0.4, padre:parado:enojo@0.4 | | orbitar"
+  },
+  {
+   "texto": "Porque cruzar esa línea tiene un precio, y tú ya no puedes volver atrás.",
+   "clave": "SIN VUELTA",
+   "escena": "sotano | padre:llorar:triste | | contrapicado temblor"
+  },
+  {
+   "texto": "Mientras tanto, un detective que nunca ha fallado un caso sigue otro camino.",
+   "clave": "EL DETECTIVE",
+   "escena": "carretera noche | detective:caminar:decidido | auto@0.75 | acercar"
+  },
+  {
+   "texto": "Cada pista que encuentra abre una pregunta más oscura.",
+   "clave": "MÁS OSCURA",
+   "escena": "comisaria | detective:pensar:decidido | | primer_plano"
+  },
+  {
+   "texto": "Laberintos dibujados. Serpientes. Un sótano que nadie debía ver.",
+   "clave": "LABERINTOS",
+   "kicker": "LAS PISTAS",
+   "escena": "sotano | detective:linterna:sorpresa@-0.45 | laberinto@0.3, serpientes@0.65 | lateral"
+  },
+  {
+   "texto": "Y cada día que pasa, las niñas tienen menos tiempo.",
+   "clave": "MENOS TIEMPO",
+   "escena": "sotano | hija:miedo:miedo@-0.25, amiga:miedo:miedo@0.3 | reloj@0 | acercar temblor"
+  },
+  {
+   "texto": "Y justo cuando crees que tienes al culpable…",
+   "clave": "EL CULPABLE",
+   "escena": "calle noche lluvia | padre:senalar:enojo@-0.5, sospechoso:miedo:miedo@0.4 | | orbitar"
+  },
+  {
+   "texto": "¿Pero quién?",
+   "clave": "¿QUIÉN?",
+   "escena": "calle noche lluvia | detective:sorpresa:sorpresa@-0.15 | sombra@0.5 | medio temblor"
+  },
+  {
+   "texto": "Se trata de Prisioneros, un thriller que no te suelta hasta el último segundo.",
+   "titulo": true,
+   "escena": "calle noche lluvia | padre:parado:decidido | casa_rodante@0.8 | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿hasta dónde llegarías por tu hija?",
+   "clave": "¿HASTA DÓNDE?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "calle noche lluvia | padre:parado:decidido@-0.3, hija:parado:triste@0.35 | | acercar"
+  }
+ ],
+ "reparto": {
+  "padre": "hombre barba pelo=corto colorPelo=castano ropa=#7a3a2e pantalon=#2e3440 gorra=#3a3e46",
+  "madre": "mujer colorPelo=castano ropa=#8a6a8a",
+  "hija": "nina pelo=coletas colorPelo=castano ropa=#c43b3b",
+  "vecino": "hombre piel=#6b432e colorPelo=negro ropa=#3b5a3b",
+  "vecina": "mujer piel=#6b432e colorPelo=negro ropa=#c8a050",
+  "amiga": "nina pelo=mono piel=#6b432e colorPelo=negro ropa=#e3c04a",
+  "detective": "hombre colorPelo=negro ropa=#e9e4d5 saco=#2b2b33 corbata=#5a1a1a placa",
+  "sospechoso": "hombre lentes pelo=largo colorPelo=castano ropa=#8a8a7a"
+ }
+}

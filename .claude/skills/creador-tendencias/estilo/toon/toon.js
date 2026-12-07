@@ -1,0 +1,421 @@
+// toon.js · motor 2D «Toon de cine» de creador-tendencias.
+// Personajes humanos cartoon (trazo grueso, sombreado suave, borde de luz de acento) en lugares
+// dibujados por capas con paralaje, y cámaras de cine. render(t) es puro y determinista.
+const OL = "#15101a";
+export const PISO = 1500;
+const ease = (x) => (x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x));
+const lerp = (a, b, k) => a + (b - a) * k;
+function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+function hx(c) { c = c.replace("#", ""); if (c.length === 3) c = [...c].map((x) => x + x).join(""); return [0, 2, 4].map((i) => parseInt(c.slice(i, i + 2), 16)); }
+function mix(a, b, k) { const A = hx(a), B = hx(b); return "#" + A.map((v, i) => Math.round(lerp(v, B[i], k)).toString(16).padStart(2, "0")).join(""); }
+const osc = (c, k) => mix(c, "#000000", k), cla = (c, k) => mix(c, "#ffffff", k);
+
+// ───────────── piezas SVG ─────────────
+let DEF = [], NID = 0, GLOW = {};
+function grad(stops, horiz = false) {
+  const id = "g" + NID++;
+  DEF.push(`<linearGradient id="${id}" x1="0" y1="0" x2="${horiz ? 1 : 0}" y2="${horiz ? 0 : 1}">${stops.map(([o, c, a = 1]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join("")}</linearGradient>`);
+  return `url(#${id})`;
+}
+function glow(c) {
+  if (!GLOW[c]) { const id = "r" + NID++; DEF.push(`<radialGradient id="${id}"><stop offset="0" stop-color="${c}" stop-opacity=".8"/><stop offset=".35" stop-color="${c}" stop-opacity=".3"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`); GLOW[c] = `url(#${id})`; }
+  return GLOW[c];
+}
+const ol = (w = 6) => `stroke="${OL}" stroke-width="${w}" stroke-linejoin="round"`;
+const R = (x, y, w, h, f, e = "") => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${e}/>`;
+const Ci = (x, y, r, f, e = "") => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`;
+const El = (x, y, rx, ry, f, e = "") => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${f}" ${e}/>`;
+const Pa = (d, f, e = "") => `<path d="${d}" fill="${f}" ${e}/>`;
+const Li = (x1, y1, x2, y2, c, w, e = "") => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" ${e}/>`;
+const luz = (x, y, r, c, op = 1, e = "") => El(x, y, r, r, glow(c), `opacity="${op}" ${e}`);
+const G = (t, s, e = "") => `<g transform="${t}" ${e}>${s}</g>`;
+const anim = (tipo, base, extra = "") => `data-a="${tipo}" data-b="${base}" ${extra}`;
+
+// ───────────── personajes ─────────────
+const PIELES = ["#f3cfb1", "#e5b08a", "#c98d63", "#9a6443", "#6b432e"];
+const PELOS = { negro: "#221815", castano: "#5a3520", rubio: "#e2b862", rojo: "#b4482a", gris: "#b5b5b8", blanco: "#efefef" };
+const limb = (len, w, c) => Li(0, 0, 0, len, OL, w + 12) + Li(0, 0, 0, len, c, w);
+const BOCAS = {
+  feliz: Pa("M-38,-66 Q0,-12 38,-66 Q0,-50 -38,-66Z", "#7a2228", ol(5)) + Pa("M-16,-40 Q0,-30 16,-40 Q0,-48 -16,-40Z", "#e0646a"),
+  neutral: Pa("M-24,-58 Q0,-52 24,-58", "none", `stroke="${OL}" stroke-width="7" stroke-linecap="round"`),
+  triste: Pa("M-28,-44 Q0,-72 28,-44", "none", `stroke="${OL}" stroke-width="7" stroke-linecap="round"`),
+  enojo: Pa("M-30,-50 Q0,-64 30,-50 Q0,-54 -30,-50Z", "#5a1a1e", ol(6)),
+  miedo: Pa("M-24,-40 Q-12,-80 0,-74 Q12,-80 24,-40 Q0,-30 -24,-40Z", "#4a1418", ol(5)),
+  sorpresa: El(0, -52, 22, 30, "#4a1418", ol(5)),
+  decidido: Pa("M-26,-54 Q4,-58 28,-62", "none", `stroke="${OL}" stroke-width="7" stroke-linecap="round"`),
+  grito: El(0, -50, 34, 40, "#3a1014", ol(6)),
+};
+const CEJAS = { neutral: [0, 0], feliz: [-6, -5], triste: [-18, -6], miedo: [-16, -12], enojo: [20, 6], sorpresa: [-4, -18], decidido: [14, 2], grito: [18, 4] };
+
+export function personaje(o, P, sem) {
+  const tipo = o.tipo || "hombre", nino = /^nin/.test(tipo), mujer = /mujer|nina|anciana/.test(tipo), viejo = /ancian/.test(tipo);
+  const piel = o.piel || PIELES[sem % PIELES.length], ropa = o.ropa || "#3b5a7a", pant = o.pantalon || "#2b2b36";
+  const pelo = PELOS[o.colorPelo] || o.colorPelo || (viejo ? PELOS.gris : PELOS.castano), manga = o.saco || ropa;
+  const emo = o.emocion || "neutral", acento = P.acento;
+  const an = mujer ? 60 : 72;
+  const sombraH = grad([[0, "#000", 0], [0.5, "#000", 0], [1, "#000", 0.4]], true);
+  const pierna = (k, x) => `<g class="p${k}" data-b="translate(${x},-235)" transform="translate(${x},-235)">${limb(118, 50, pant)}<g transform="translate(0,118)">${limb(112, 46, pant)}${El(x < 0 ? -8 : 8, 118, 40, 20, o.zapatos || "#221a16", ol(5))}</g></g>`;
+  const lint = `<g class="lint" style="display:none">${Pa("M-16,96 L-190,640 L190,640 L16,96Z", grad([[0, "#fff6c8", 0.55], [1, "#fff6c8", 0]]))}${R(-14, 80, 28, 50, "#2a2a30", ol(4))}</g>`;
+  const tel = `<g class="tel" style="display:none">${R(-14, 70, 28, 56, "#1e1e24", `rx="6" ${ol(4)}`)}${R(-9, 78, 18, 34, cla(acento, 0.4))}</g>`;
+  const brazo = (k, x) => `<g class="h${k}" data-b="translate(${x},-205)" transform="translate(${x},-205)">${limb(100, 38, manga)}<g class="c${k}" data-b="translate(0,100)" transform="translate(0,100)">${limb(92, 34, manga)}${Ci(0, 100, 23, piel, ol(5))}${k === "D" ? lint + tel : ""}</g></g>`;
+  const torsoD = `M${-an + 4},14 C${-an - 6},-80 ${-an - 14},-200 ${-an + 12},-232 Q0,-252 ${an - 12},-232 C${an + 14},-200 ${an + 6},-80 ${an - 4},14 Z`;
+  let ropaExtra = "";
+  if (o.saco) ropaExtra += Pa(`M${-an + 6},12 C${-an - 4},-80 ${-an - 12},-200 ${-an + 14},-232 L-14,-232 L-30,-120 L-20,12Z`, o.saco, ol(5)) + Pa(`M${an - 6},12 C${an + 4},-80 ${an + 12},-200 ${an - 14},-232 L14,-232 L30,-120 L20,12Z`, o.saco, ol(5));
+  if (o.corbata) ropaExtra += Pa("M-12,-228 L12,-228 L16,-90 L0,-70 L-16,-90Z", o.corbata, ol(4));
+  if (o.placa) ropaExtra += Ci(-36, -160, 17, "#e8c35a", ol(4)) + Ci(-36, -160, 7, "#b8902a");
+  if (o.chaleco) ropaExtra += Pa(`M${-an + 4},10 L${-an + 4},-210 L${an - 4},-210 L${an - 4},10Z`, o.chaleco, `opacity=".95" ${ol(5)}`);
+  // cabeza
+  const est = o.pelo || (nino && mujer ? "coletas" : mujer ? "largo" : viejo ? "calvo" : "corto");
+  const capa = "M-112,-112 C-122,-215 -40,-252 10,-246 C80,-244 124,-200 112,-112 C104,-150 90,-176 60,-186 C30,-168 -30,-166 -62,-186 C-92,-172 -106,-146 -112,-112Z";
+  let atras = "", frente = "";
+  if (est === "largo") { atras = Pa("M-120,-140 C-132,-262 132,-262 120,-140 L132,30 C80,56 -80,56 -132,30Z", pelo, ol(6)); frente = Pa(capa, pelo, ol(6)); }
+  else if (est === "coletas") { atras = Ci(-128, -150, 36, pelo, ol(6)) + Ci(128, -150, 36, pelo, ol(6)); frente = Pa(capa, pelo, ol(6)) + Ci(-108, -150, 10, acento) + Ci(108, -150, 10, acento); }
+  else if (est === "mono") frente = Ci(0, -252, 42, pelo, ol(6)) + Pa(capa, pelo, ol(6));
+  else if (est === "rizado") { frente = Pa(capa, pelo, ol(6)); for (let i = 0; i < 9; i++) { const a = Math.PI * (1.05 + i * 0.11); frente += Ci(Math.cos(a) * 104, -130 + Math.sin(a) * 112, 30, pelo, ol(5)); } }
+  else if (est === "calvo") frente = Pa("M-112,-110 C-116,-150 -100,-170 -86,-176 L-80,-130Z", pelo, ol(5)) + Pa("M112,-110 C116,-150 100,-170 86,-176 L80,-130Z", pelo, ol(5));
+  else frente = Pa(capa, pelo, ol(6));
+  if (o.gorro) frente += Pa("M-118,-118 C-124,-262 124,-262 118,-118Z", o.gorro, ol(6)) + R(-120, -142, 240, 36, osc(o.gorro, 0.2), `rx="14" ${ol(5)}`);
+  if (o.gorra) frente += Pa("M-114,-150 C-112,-262 112,-262 114,-150Z", o.gorra, ol(6)) + Pa("M-10,-160 Q80,-176 150,-150 Q80,-140 -10,-146Z", osc(o.gorra, 0.15), ol(5));
+  const barba = o.barba ? Pa("M-104,-118 C-104,-20 -52,14 0,14 C52,14 104,-20 104,-118 C86,-66 54,-46 0,-46 C-54,-46 -86,-66 -104,-118Z", pelo, ol(5)) : "";
+  const [cr, cy] = CEJAS[emo] || [0, 0];
+  const ojo = (k, x) => {
+    const medio = emo === "enojo" || emo === "decidido", caido = emo === "triste";
+    const s = x < 0 ? 1 : -1;
+    const lid = medio ? Pa(`M-32,-36 L32,-36 L32,${-10 + s * 8} L-32,${-10 - s * 8}Z`, piel) + Li(-28, -10 - s * 7, 28, -10 + s * 7, OL, 5)
+      : caido ? Pa(`M-32,-36 L32,-36 L32,${-6 - s * 10} L-32,${-6 + s * 10}Z`, piel) + Li(-28, -6 + s * 9, 28, -6 - s * 9, OL, 5) : "";
+    const pr = emo === "miedo" ? 9 : 14;
+    return `<g class="o${k}" data-b="translate(${x},-122)" transform="translate(${x},-122)">${El(0, 0, 27, 33, "#fff", ol(5))}<g class="pu">${Ci(0, 4, pr, "#1a1210")}${Ci(4, -2, 5, "#fff")}</g>${lid}</g>`;
+  };
+  const cejaC = o.barba || viejo ? pelo : osc(pelo, 0.2);
+  const ceja = (x, s) => G(`translate(${x},${-172 + cy}) rotate(${cr * s})`, Li(-24, 0, 24, 0, cejaC, 13));
+  const lentes = o.lentes ? Ci(-40, -122, 38, "none", ol(6)) + Ci(40, -122, 38, "none", ol(6)) + Li(-4, -124, 4, -124, OL, 6) : "";
+  const casco = o.casco ? El(0, -118, 150, 158, cla(acento, 0.6), `opacity=".22" ${ol(5)}`) + Pa("M-90,-220 Q-40,-262 30,-258", "none", `stroke="#fff" stroke-width="10" opacity=".7" stroke-linecap="round"`) : "";
+  const lagr = `<g class="lagr" style="display:none">${El(-46, -78, 9, 14, "#8fd0ff", ol(3))}${El(46, -78, 9, 14, "#8fd0ff", ol(3))}</g>`;
+  const cabeza = `<g class="cab" data-b="translate(0,-236)" transform="translate(0,-236)">
+    ${R(-24, -40, 48, 52, osc(piel, 0.12), ol(5))}${atras}
+    ${El(-104, -112, 22, 28, piel, ol(5))}${El(104, -112, 22, 28, piel, ol(5))}
+    ${El(0, -118, 108, 118, piel, ol(6))}${El(0, -118, 108, 118, sombraH)}${Pa("M-100,-170 Q-116,-118 -98,-66", "none", `stroke="${acento}" stroke-width="5" opacity=".7" stroke-linecap="round"`)}
+    ${El(-62, -66, 18, 11, "#ff7a7a", 'opacity=".3"')}${El(62, -66, 18, 11, "#ff7a7a", 'opacity=".3"')}
+    ${barba}${ojo("I", -40)}${ojo("D", 40)}${ceja(-40, 1)}${ceja(40, -1)}
+    ${Pa("M-4,-104 Q12,-90 -2,-80", "none", `stroke="${OL}" stroke-width="5" stroke-linecap="round"`)}
+    <g class="boca">${BOCAS[emo] || BOCAS.neutral}</g><g class="bocaA" style="display:none">${El(0, -54, 18, 22, "#4a1418", ol(5))}</g>
+    ${frente}${lentes}${lagr}
+    ${casco}
+  </g>`;
+  const cuerpo = `<g class="tor" data-b="" transform="">
+    ${brazo("I", -an - 4).replace('class="hI"', 'class="hI"')}
+    ${Pa(torsoD, ropa, ol(6))}${ropaExtra}${Pa(torsoD, sombraH)}
+    ${R(-an + 2, -24, 2 * an - 4, 40, pant, `rx="14" ${ol(5)}`)}
+    ${Pa(`M${-an - 4},-30 C${-an - 12},-120 ${-an - 14},-190 ${-an + 10},-228`, "none", `stroke="${acento}" stroke-width="7" opacity=".8" stroke-linecap="round"`)}
+    ${cabeza}${brazo("D", an + 4)}
+  </g>`;
+  return `${El(0, 0, 120, 24, "#000", 'opacity=".35"')}<g class="cad" data-b="" transform="">${pierna("I", -34)}${pierna("D", 34)}<g transform="translate(0,-235)">${cuerpo}</g></g>`;
+}
+
+// ángulos en grados: brazo I (izq. de pantalla) positivo = hacia afuera; brazo D negativo = hacia afuera
+function pose(n, t) {
+  const s = Math.sin;
+  const p = { bob: 0, tor: 0, cab: s(t * 1.1) * 3, hI: 8 + s(t * 1.3) * 2, cI: -6, hD: -8 - s(t * 1.3) * 2, cD: 6, lI: 0, lD: 0, vel: 0, habla: false, lint: false, tel: false, lagr: false, mira: 0, temb: 0 };
+  switch (n) {
+    case "caminar": { const w = s(t * 6.5); Object.assign(p, { bob: -Math.abs(w) * 10, lI: Math.max(0, w), lD: Math.max(0, -w), hI: 10 + w * 14, hD: -10 + w * 14, tor: w * 2, vel: 150 }); break; }
+    case "correr": { const w = s(t * 11); Object.assign(p, { bob: -Math.abs(w) * 22, lI: Math.max(0, w) * 1.3, lD: Math.max(0, -w) * 1.3, hI: 25 + w * 30, cI: -95, hD: -25 + w * 30, cD: 95, tor: w * 3, vel: 420 }); break; }
+    case "sentado": Object.assign(p, { bob: 150, lI: 1.25, lD: 1.25, hI: 14, cI: -40, hD: -14, cD: 40 }); break;
+    case "senalar": Object.assign(p, { hD: -96 + s(t * 2) * 3, cD: 0, cab: 6 }); break;
+    case "sorpresa": Object.assign(p, { hI: 140, cI: -30, hD: -140, cD: 30, temb: 2 }); break;
+    case "miedo": Object.assign(p, { hI: 160, cI: 25, hD: -160, cD: -25, temb: 4, bob: 10 }); break;
+    case "llorar": Object.assign(p, { hI: 150, cI: 75, hD: -150, cD: -75, cab: 8, bob: 16 + s(t * 9) * 4, lagr: true }); break;
+    case "hablar": Object.assign(p, { hD: -30 + s(t * 3) * 14, cD: 70 + s(t * 4) * 22, hI: 12 + s(t * 2.3) * 6, habla: true }); break;
+    case "telefono": Object.assign(p, { hD: -150, cD: -40, cab: -6, tel: true, habla: true }); break;
+    case "pelear": { const j = Math.max(0, s(t * 7)); Object.assign(p, { hI: 30, cI: -150 + j * 40, hD: -30, cD: 150 - Math.max(0, -s(t * 7)) * 40, bob: 12 + Math.abs(s(t * 7)) * 6, lI: 0.15 }); break; }
+    case "agachado": Object.assign(p, { bob: 140, lI: 1.1, lD: 1.1, hD: -24, cD: -10, hI: 20, cab: 10 }); break;
+    case "buscar": Object.assign(p, { hD: -150, cD: -60, cab: s(t * 0.9) * 9, mira: s(t * 0.9) }); break;
+    case "linterna": Object.assign(p, { hD: -88 + s(t * 0.8) * 14, cD: 0, lint: true, mira: 1, cab: s(t * 0.8) * 4 }); break;
+    case "abrazar": Object.assign(p, { hI: -60, cI: -40, hD: 60, cD: 40 }); break;
+    case "pensar": Object.assign(p, { hD: -25, cD: 179, cab: -5, mira: -0.6 }); break;
+    case "gritar": Object.assign(p, { hI: 28, cI: 10, hD: -28, cD: -10, temb: 3, habla: false }); break;
+    case "flotar": Object.assign(p, { bob: -30 + s(t * 1.2) * 18, hI: 60 + s(t) * 10, hD: -60 - s(t) * 10, lI: 0.3, lD: 0.1, tor: s(t * 0.7) * 6 }); break;
+  }
+  return p;
+}
+
+// ───────────── lugares ─────────────
+const cielo = (n, P, tarde) => R(-800, -500, 2700, 2200, grad(n ? [[0, "#04060e"], [1, P.a]] : tarde ? [[0, "#3a2a5a"], [0.6, "#e0785a"], [1, "#ffd08a"]] : [[0, "#5d97d0"], [1, "#f3dcb8"]]));
+const luna = (x, y) => luz(x, y, 260, "#cfe0ff", 0.6) + Ci(x, y, 64, "#f4ecd2", ol(5)) + Ci(x - 18, y - 10, 12, "#e0d6b8") + Ci(x + 16, y + 18, 8, "#e0d6b8");
+const sol = (x, y, c = "#ffe2a0") => luz(x, y, 420, c, 0.8) + Ci(x, y, 90, cla(c, 0.4));
+function estrellas(r, n, y1 = 900) { let s = ""; for (let i = 0; i < n; i++) s += Ci(-800 + r() * 2700, -400 + r() * (y1 + 400), 1.5 + r() * 2.5, "#fff", `opacity="${0.4 + r() * 0.6}"`); return s; }
+function ventanas(x, y, cols, filas, w, h, gx, gy, r, prob, col) {
+  let s = ""; for (let i = 0; i < cols; i++) for (let j = 0; j < filas; j++) { const on = r() < prob; s += R(x + i * gx, y + j * gy, w, h, on ? col : "#1a1f2c", ol(4)); if (on) s += luz(x + i * gx + w / 2, y + j * gy + h / 2, w * 1.4, col, 0.5); } return s;
+}
+function casa(x, base, w, h, col, n, r, acento) {
+  const techo = osc(col, 0.45), y = base - h;
+  return Pa(`M${x - 30},${y + 4} L${x + w / 2},${y - h * 0.55} L${x + w + 30},${y + 4}Z`, techo, ol(6)) + R(x, y, w, h, col, ol(6))
+    + ventanas(x + 40, y + 50, 2, 1, 90, 90, w - 170, 0, r, n ? 0.75 : 0, "#ffcf7a") + R(x + w / 2 - 45, base - 160, 90, 160, osc(col, 0.35), ol(5))
+    + (n ? luz(x + w / 2, base - 180, 120, "#ffcf7a", 0.7) + Ci(x + w / 2, base - 186, 9, "#fff1c4") : "");
+}
+function pino(x, base, h, col) { let s = R(x - 10, base - h * 0.25, 20, h * 0.25, osc(col, 0.5)); for (let i = 0; i < 3; i++) { const w = h * (0.42 - i * 0.1), y = base - h * 0.2 - i * h * 0.24; s += Pa(`M${x - w},${y} L${x},${y - h * 0.42} L${x + w},${y}Z`, col); } return s; }
+function farol(x, base, c) {
+  return Pa(`M${x + 40},${base - 860} L${x - 250},${base} L${x + 330},${base}Z`, grad([[0, c, 0.35], [1, c, 0]])) + R(x - 10, base - 900, 20, 900, "#23262e", ol(5))
+    + R(x - 10, base - 900, 70, 16, "#23262e", ol(4)) + luz(x + 50, base - 868, 160, c, 0.9) + El(x + 50, base - 872, 26, 16, cla(c, 0.5), ol(4));
+}
+const pared = (col, alto = PISO - 140) => R(-800, -500, 2700, alto + 500, grad([[0, osc(col, 0.35)], [1, col]])) + R(-800, alto - 18, 2700, 22, osc(col, 0.5));
+const pisoMadera = (col) => R(-800, PISO - 140, 2700, 1400, grad([[0, osc(col, 0.2)], [1, osc(col, 0.55)]])) + Array.from({ length: 12 }, (_, i) => Li(-800, PISO - 120 + i * 60, 1900, PISO - 120 + i * 60, osc(col, 0.45), 3)).join("");
+function ventana(x, y, w, h, n, P) {
+  return R(x, y, w, h, n ? grad([[0, "#0b1530"], [1, P.a]]) : grad([[0, "#8fc0ea"], [1, "#e8f2ff"]]), ol(8)) + Li(x + w / 2, y, x + w / 2, y + h, OL, 8) + Li(x, y + h / 2, x + w, y + h / 2, OL, 8)
+    + (n ? Ci(x + w * 0.72, y + h * 0.28, 22, "#f4ecd2") : "") + R(x - 20, y + h, w + 40, 18, "#6b5a48", ol(5));
+}
+function lampara(x, y, c) { return Li(x, -500, x, y - 40, "#222", 5) + Pa(`M${x - 60},${y} L${x - 30},${y - 50} L${x + 30},${y - 50} L${x + 60},${y}Z`, "#2a2a30", ol(5)) + luz(x, y + 20, 420, c, 0.75, `data-a="parp" data-b=""`); }
+
+const LUG = {
+  calle(op, P, r) {
+    const n = op.noche, verde = n ? "#1c2a22" : "#4f7a3e";
+    const far = cielo(n, P, op.tarde) + (n ? estrellas(r, 60, 500) + luna(900, 300) : sol(880, 340)) + Array.from({ length: 9 }, (_, i) => R(-700 + i * 300, 1080 - r() * 120, 260, 400, n ? "#0c1220" : "#8aa0b8")).join("");
+    let mid = ""; for (let i = 0; i < 4; i++) mid += casa(-560 + i * 640, PISO - 140, 470, 330, mix(P.b, ["#6a5a4a", "#4a5a6a", "#6a4a4a", "#55604a"][i], 0.5), n, r, P.acento);
+    mid += Array.from({ length: 40 }, (_, i) => R(-760 + i * 66, PISO - 210, 14, 80, n ? "#3a3a40" : "#e8e2d4", ol(3))).join("") + R(-800, PISO - 190, 2700, 12, n ? "#3a3a40" : "#e8e2d4");
+    const main = R(-800, PISO - 140, 2700, 140, verde) + R(-800, PISO - 10, 2700, 90, n ? "#4a4c54" : "#9a9a9a", ol(4)) + R(-800, PISO + 80, 2700, 1000, n ? "#1c1e26" : "#4a4a50")
+      + Array.from({ length: 12 }, (_, i) => R(-760 + i * 230, PISO + 260, 120, 14, "#d8cf8a")).join("")
+      + (op.lluvia ? Array.from({ length: 10 }, (_, i) => R(-700 + i * 260 + r() * 60, PISO + 100, 30, 300 + r() * 200, grad([[0, "#ffcf7a", 0.35], [1, "#ffcf7a", 0]]))).join("") : "");
+    const fore = farol(-260, PISO + 120, n ? "#ffd98a" : "#ffffff") + farol(1340, PISO + 120, n ? "#ffd98a" : "#ffffff") + El(-520, PISO + 180, 260, 140, n ? "#14231a" : "#3e6a34", ol(6)) + El(1620, PISO + 180, 260, 150, n ? "#14231a" : "#3e6a34", ol(6));
+    return { far, mid, main, fore };
+  },
+  sala(op, P, r) {
+    const n = op.noche, w = mix(P.b, "#8a7a68", 0.5);
+    const mid = pared(w) + Array.from({ length: 30 }, (_, i) => R(-780 + i * 90, -500, 30, PISO + 360, osc(w, 0.08), 'opacity=".5"')).join("") + ventana(700, 620, 300, 380, n, P)
+      + R(80, 640, 120, 150, "#7d5a3c", ol(5)) + R(240, 700, 100, 120, "#3c5a7d", ol(5)) + lampara(-120, 820, "#ffcf8a");
+    const main = pisoMadera("#7a5236") + El(540, PISO + 40, 620, 70, osc(P.acento, 0.5), 'opacity=".5"')
+      + R(130, PISO - 380, 820, 220, mix(P.b, "#6a3a2e", 0.5), `rx="40" ${ol(6)}`) + R(110, PISO - 230, 860, 120, osc(mix(P.b, "#6a3a2e", 0.5), 0.15), `rx="30" ${ol(6)}`);
+    return { far: "", mid, main, fore: luz(1200, 900, 600, "#ffcf8a", 0.35) };
+  },
+  comedor(op, P, r) {
+    const n = op.noche, w = mix(P.b, "#7a5a48", 0.55);
+    const mid = pared(w) + ventana(-250, 600, 280, 360, n, P) + ventana(1060, 600, 280, 360, n, P) + R(380, 560, 320, 230, "#6a4a30", ol(6)) + R(400, 580, 280, 190, mix(P.a, "#c8a060", 0.5));
+    const main = pisoMadera("#6a4a30") + lampara(540, 760, "#ffcf8a");
+    let mesa = R(-120, 1300, 1320, 46, "#efe6d6", ol(6)) + R(-100, 1340, 1280, 520, "#e8dcc6", ol(6)) + Array.from({ length: 9 }, (_, i) => Li(-60 + i * 150, 1360, -40 + i * 150, 1850, "#cbbda4", 6)).join("");
+    mesa += El(540, 1290, 150, 80, "#a8612e", ol(6)) + El(500, 1262, 60, 26, "#d08a4a", 'opacity=".7"') + Li(410, 1300, 360, 1280, "#efe6d6", 14) + Li(670, 1300, 720, 1280, "#efe6d6", 14);
+    for (const x of [130, 300, 780, 950]) mesa += El(x, 1302, 70, 20, "#ffffff", ol(5)) + El(x, 1300, 40, 10, "#d06a3a", 'opacity=".7"');
+    for (const x of [-20, 1100]) mesa += R(x - 10, 1180, 20, 110, "#f4ecd8", ol(4)) + El(x, 1172, 9, 16, "#ffd06a", anim("llama", "")) + luz(x, 1170, 120, "#ffb84a", 0.8);
+    return { far: "", mid, main, fore: mesa };
+  },
+  dormitorio(op, P, r) {
+    const w = mix(P.b, "#4a5068", 0.5);
+    const mid = pared(w) + ventana(760, 560, 280, 360, op.noche, P) + R(40, 900, 160, 200, "#5a4030", ol(5)) + lampara(120, 880, "#ffc070");
+    return { far: "", mid, main: pisoMadera("#5a4434"), fore: "" };
+  },
+  comisaria(op, P, r) {
+    const w = mix(P.b, "#4a5560", 0.6);
+    let mid = pared(w);
+    for (const x of [-420, 1180]) { mid += R(x, 500, 320, 420, "#c9d6e2", ol(7)); for (let i = 0; i < 12; i++) mid += R(x, 510 + i * 34, 320, 18, osc(w, 0.2)); mid += Pa(`M${x},${920} L${x - 300},${PISO + 200} L${x + 500},${PISO + 200} L${x + 320},920Z`, grad([[0, "#fff4d8", 0.18], [1, "#fff4d8", 0]])); }
+    mid += pizarra(540, P) + R(-760, 1000, 200, 360, "#5a6470", ol(6)) + R(1640, 1000, 200, 360, "#5a6470", ol(6));
+    const fore = R(-60, 1320, 1200, 60, "#5a4636", ol(6)) + R(-40, 1370, 1160, 500, "#4a3a2c", ol(6)) + R(60, 1270, 160, 50, "#efeadc", ol(4)) + R(820, 1240, 70, 80, "#e8e2d4", ol(4)) + luz(860, 1220, 200, "#ffd890", 0.6);
+    return { far: "", mid, main: R(-800, PISO - 140, 2700, 1400, grad([[0, "#3a3e46"], [1, "#22252c"]])) + Array.from({ length: 4 }, (_, i) => R(-500 + i * 700, -400, 300, 30, "#f4f4ee", 'opacity=".9"') + luz(-350 + i * 700, -380, 300, "#f4f4ee", 0.4)).join(""), fore };
+  },
+  interrogatorio(op, P, r) {
+    const mid = pared("#3a3a3e") + R(-300, 600, 1680, 420, grad([[0, "#1a2028"], [1, "#2a323c"]]), ol(8)) + Pa("M-200,640 L100,1000", "none", `stroke="#fff" stroke-width="16" opacity=".08"`) + lampara(540, 820, "#fff0c8");
+    const fore = R(-40, 1330, 1160, 50, "#4a4a50", ol(6)) + R(0, 1380, 60, 400, "#3a3a40", ol(5)) + R(1020, 1380, 60, 400, "#3a3a40", ol(5)) + R(440, 1290, 200, 40, "#d8d2c4", ol(4));
+    return { far: "", mid, main: R(-800, PISO - 140, 2700, 1400, "#24242a"), fore };
+  },
+  sotano(op, P, r) {
+    let mid = pared("#4a3c34");
+    for (let j = 0; j < 22; j++) for (let i = 0; i < 26; i++) mid += R(-800 + i * 110 + (j % 2) * 55, -480 + j * 82, 104, 76, mix("#5a463a", "#3a2c26", r()), 'opacity=".9"');
+    for (let k = 0; k < 3; k++) mid += Li(-800, 420 + k * 46, 1900, 420 + k * 46, "#6a5a4a", 22) + Li(-800, 420 + k * 46, 1900, 420 + k * 46, "#8a7a6a", 6, 'opacity=".5"');
+    for (let k = 0; k < 3; k++) mid += R(1180, 820 + k * 170, 420, 18, "#5a4030", ol(4)) + Array.from({ length: 4 }, (_, i) => R(1210 + i * 100, 740 + k * 170, 60, 80, ["#6a7a5a", "#8a6a4a", "#5a6a7a", "#7a5a5a"][i], `rx="8" ${ol(4)} opacity=".9"`)).join("");
+    for (let k = 0; k < 7; k++) mid += R(-760 + k * 70, PISO - 160 - k * 110, 300 - k * 10, 30, "#5a4030", ol(4));
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#3a3028"], [1, "#1a1612"]])) + Li(540, -500, 540, 520, "#111", 4) + Ci(540, 545, 22, "#fff1c4", ol(4)) + luz(540, 560, 700, "#ffd890", 0.8, `data-a="parp" data-b=""`);
+    return { far: "", mid, main, fore: "" };
+  },
+  bosque(op, P, r) {
+    const n = op.noche;
+    let far = cielo(n, P) + (n ? estrellas(r, 80, 600) + luna(780, 320) : sol(780, 300));
+    const capas = [[1100, 0.85, "#0e1a22"], [1250, 0.65, "#112018"], [1380, 0.45, "#14281c"]];
+    let mid = "";
+    capas.forEach(([y, k, c], j) => { let s = ""; for (let i = 0; i < 16; i++) s += pino(-760 + i * 175 + r() * 80, y + 60, 420 + r() * 300 + j * 60, n ? mix(c, P.a, 0.3) : mix(c, "#2f6a3a", 0.6)); (j === 0 ? (far += s) : (mid += s)); mid += R(-800, y - 120, 2700, 160, grad([[0, "#c8d8e8", 0], [0.5, "#c8d8e8", 0.12 * k], [1, "#c8d8e8", 0]]), `data-a="niebla" data-b="" data-v="${12 + j * 10}"`); });
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#16221a" : "#3a5a30"], [1, "#0a100c"]])) + Pa("M300,-200 L100,1500 L520,1500 L460,-200Z", grad([[0, "#dfe8ff", 0.12], [1, "#dfe8ff", 0]]));
+    const fore = R(-620, -500, 150, 2400, "#0a0f0b", ol(6)) + R(1560, -500, 170, 2400, "#0a0f0b", ol(6)) + El(-200, PISO + 220, 300, 120, "#0d1a10") + El(1300, PISO + 230, 320, 130, "#0d1a10");
+    return { far, mid, main, fore };
+  },
+  carretera(op, P, r) {
+    const n = op.noche, hz = 1150;
+    const far = cielo(n, P, !n) + (n ? estrellas(r, 70, 900) + luna(300, 360) : sol(540, hz - 60, "#ffb070"))
+      + Pa(`M-800,${hz} L-500,${hz - 180} L-300,${hz - 140} L-100,${hz - 260} L200,${hz - 150} L500,${hz - 220} L800,${hz - 120} L1100,${hz - 280} L1400,${hz - 160} L1900,${hz - 200} L1900,${hz}Z`, n ? "#0f1422" : "#8a4a3a");
+    const main = R(-800, hz, 2700, 1400, n ? "#1a1a20" : "#c89a6a") + Pa(`M520,${hz} L560,${hz} L1500,2400 L-420,2400Z`, n ? "#24242c" : "#4a4a50", ol(5))
+      + Array.from({ length: 8 }, (_, i) => R(536, hz + 20 + i * 140, 8 + i * 4, 60 + i * 10, "#e8d890", anim("carril", "", `data-v="${i}"`))).join("");
+    return { far, mid: "", main, fore: "" };
+  },
+  ciudad(op, P, r) {
+    let far = cielo(true, P) + estrellas(r, 50, 400), mid = "";
+    for (let i = 0; i < 18; i++) { const w = 120 + r() * 140, h = 400 + r() * 700, x = -800 + i * 150; far += R(x, 1300 - h, w, h + 200, "#0c111c"); }
+    for (let i = 0; i < 10; i++) { const w = 200 + r() * 160, h = 500 + r() * 600, x = -760 + i * 270; mid += R(x, 1400 - h, w, h + 300, "#141a28", ol(5)) + ventanas(x + 20, 1440 - h, Math.floor(w / 50), Math.floor(h / 70), 26, 34, 50, 70, r, 0.45, r() < 0.3 ? P.acento : "#ffd28a"); }
+    const main = R(-800, PISO - 120, 2700, 1400, "#1e2230") + R(-800, PISO - 170, 2700, 22, "#3a4050") + Array.from({ length: 30 }, (_, i) => R(-780 + i * 90, PISO - 280, 10, 120, "#3a4050")).join("") + R(-800, PISO - 290, 2700, 14, "#3a4050");
+    return { far, mid, main, fore: "" };
+  },
+  hospital(op, P, r) {
+    const mid = pared("#b8ccc8") + ventana(760, 560, 320, 380, op.noche, P) + R(-300, 700, 300, 260, "#10181c", ol(6)) + Pa("M-280,840 L-220,840 L-200,780 L-170,900 L-140,840 L-20,840", "none", `stroke="#3dff9a" stroke-width="6" ${anim("monitor", "")}`)
+      + R(-760, 400, 300, 1100, "#8fb8b4", ol(6)) + Array.from({ length: 6 }, (_, i) => Li(-720 + i * 48, 420, -720 + i * 48, 1480, "#7aa49f", 6)).join("");
+    return { far: "", mid, main: R(-800, PISO - 140, 2700, 1400, grad([[0, "#c8d4d2"], [1, "#8a9a98"]])) + lampara(540, 600, "#eafaff"), fore: "" };
+  },
+  nave(op, P, r) {
+    const ac = P.acento;
+    let mid = R(-800, -500, 2700, PISO + 400, grad([[0, "#0a0e16"], [1, "#1a2230"]]));
+    for (let i = 0; i < 8; i++) { const x = -760 + i * 340; mid += R(x, 300, 300, 1060, "#1e2838", ol(6)) + R(x + 20, 320, 260, 8, ac) + luz(x + 150, 324, 200, ac, 0.5) + R(x + 40, 900, 220, 120, "#0e1420", ol(4)) + Ci(x + 80, 960, 10, i % 2 ? ac : "#ff5a5a", anim("blink", "", `data-v="${i}"`)); }
+    mid += Ci(540, 640, 220, "#04060c", ol(14)) + estrellas(r, 0) + Ci(600, 600, 70, mix(P.b, ac, 0.4)) + Ci(540, 640, 220, "none", `stroke="${ac}" stroke-width="6" opacity=".7"`);
+    let main = R(-800, PISO - 140, 2700, 1400, "#121822"); for (let i = 0; i < 14; i++) main += Li(540 + (i - 7) * 40, PISO - 140, 540 + (i - 7) * 260, 2400, ac, 3, 'opacity=".35"'); for (let j = 0; j < 6; j++) main += Li(-800, PISO - 100 + j * j * 40, 1900, PISO - 100 + j * j * 40, ac, 3, 'opacity=".3"');
+    return { far: "", mid, main, fore: "" };
+  },
+  espacio(op, P, r) {
+    const far = R(-800, -500, 2700, 2600, grad([[0, "#020309"], [1, "#0a0618"]])) + estrellas(r, 220, 2000) + luz(200, 600, 700, P.acento, 0.35) + luz(900, 1300, 600, P.b, 0.4)
+      + Ci(-100, 1500, 520, mix(P.b, "#4a6a9a", 0.4), ol(8)) + El(-100, 1500, 820, 140, "none", `stroke="${P.acento}" stroke-width="18" opacity=".6"`);
+    return { far, mid: "", main: "", fore: "" };
+  },
+  playa(op, P, r) {
+    const n = op.noche, hz = 1100;
+    const far = cielo(n, P, op.tarde) + (n ? luna(800, 320) : sol(760, hz - 120, "#fff0b0"));
+    const mid = R(-800, hz, 2700, 300, grad([[0, n ? "#0c1a30" : "#2a8ab0"], [1, n ? "#1a2a40" : "#5ab8c8"]])) + Array.from({ length: 6 }, (_, i) => Li(-800, hz + 40 + i * 45, 1900, hz + 40 + i * 45, "#ffffff", 5, `opacity=".35" ${anim("ola", "", `data-v="${i}"`)}`)).join("");
+    const main = R(-800, hz + 280, 2700, 1400, grad([[0, "#e8cf9a"], [1, "#c8a870"]]));
+    const palma = (x, s) => R(x - 16, PISO - 700 * s, 32, 760 * s, "#7a5a3a", ol(5)) + Array.from({ length: 6 }, (_, i) => Pa(`M${x},${PISO - 700 * s} q${Math.cos(i) * 200},-80 ${Math.cos(i * 1.05) * 300},60 q-${Math.cos(i) * 100},-30 -${Math.cos(i * 1.05) * 300},-60Z`, "#2f7a3a", ol(5))).join("");
+    return { far, mid, main, fore: palma(-380, 1.2) + palma(1450, 1.1) };
+  },
+  aula(op, P, r) {
+    const mid = pared(mix(P.b, "#c8b890", 0.5)) + R(140, 520, 800, 400, "#22402e", ol(10)) + Pa("M220,620 q80,-40 160,0 t160,0", "none", `stroke="#e8e8e0" stroke-width="5"`) + ventana(-500, 560, 300, 380, op.noche, P) + reloj(1240, 600);
+    const fore = [-200, 540, 1280].map((x) => R(x - 160, 1360, 320, 40, "#a07a4a", ol(5)) + R(x - 140, 1400, 280, 300, "#8a6a40", ol(5))).join("");
+    return { far: "", mid, main: pisoMadera("#8a6a48"), fore };
+  },
+  bar(op, P, r) {
+    const mid = pared("#3a2420") + Array.from({ length: 3 }, (_, k) => R(-300, 600 + k * 180, 1700, 16, "#5a3a28") + Array.from({ length: 14 }, (_, i) => R(-260 + i * 120, 520 + k * 180, 34, 80, ["#3a7a4a", "#8a5a2a", "#6a2a3a", "#c8a050"][i % 4], `rx="8" ${ol(3)}`)).join("")).join("") + luz(540, 500, 700, P.acento, 0.35);
+    const fore = R(-200, 1320, 1500, 60, "#5a3420", ol(6)) + R(-180, 1380, 1460, 500, "#3a2216", ol(6)) + R(300, 1250, 50, 70, "#d8b060", `opacity=".8" ${ol(4)}`);
+    return { far: "", mid, main: pisoMadera("#3a2a20"), fore };
+  },
+};
+
+// ───────────── objetos de la historia ─────────────
+function pizarra(x, P) {
+  let s = R(x - 260, 560, 520, 340, "#a8784a", ol(7)); const pts = [[-180, 640], [-40, 610], [120, 650], [-120, 790], [60, 800], [190, 770]];
+  pts.forEach(([a, b]) => { s += R(x + a - 40, b - 50, 80, 100, "#f2ede0", ol(4)) + Ci(x + a, b - 10, 18, "#8a8a90") + R(x + a - 22, b + 8, 44, 30, "#8a8a90"); });
+  for (let i = 0; i < pts.length - 1; i++) s += Li(x + pts[i][0], pts[i][1] - 44, x + pts[i + 1][0], pts[i + 1][1] - 44, "#d02a2a", 4);
+  return s;
+}
+function reloj(x, y) {
+  let s = Ci(x, y, 76, "#f4efe4", ol(7)); for (let i = 0; i < 12; i++) { const a = (i * Math.PI) / 6; s += Li(x + Math.cos(a) * 58, y + Math.sin(a) * 58, x + Math.cos(a) * 66, y + Math.sin(a) * 66, OL, 5); }
+  return s + `<g ${anim("aguja", `translate(${x},${y})`, 'data-v="40"')} transform="translate(${x},${y})">${Li(0, 0, 0, -56, "#c02a2a", 5)}</g><g ${anim("aguja", `translate(${x},${y})`, 'data-v="4"')} transform="translate(${x},${y})">${Li(0, 0, 0, -38, OL, 8)}</g>` + Ci(x, y, 7, OL);
+}
+function laberinto(x, y, r, tam = 300) {
+  const N = 7, c = tam / N, vis = Array.from({ length: N }, () => Array(N).fill(false)), muros = new Set();
+  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) { muros.add(`h${i},${j}`); muros.add(`v${i},${j}`); }
+  const pila = [[0, 0]]; vis[0][0] = true;
+  while (pila.length) { const [i, j] = pila[pila.length - 1]; const op = [[1, 0], [-1, 0], [0, 1], [0, -1]].filter(([a, b]) => vis[i + a]?.[j + b] === false); if (!op.length) { pila.pop(); continue; } const [a, b] = op[Math.floor(r() * op.length)]; if (a === 1) muros.delete(`v${i + 1},${j}`); if (a === -1) muros.delete(`v${i},${j}`); if (b === 1) muros.delete(`h${i},${j + 1}`); if (b === -1) muros.delete(`h${i},${j}`); vis[i + a][j + b] = true; pila.push([i + a, j + b]); }
+  let s = R(x - tam / 2 - 20, y - tam / 2 - 20, tam + 40, tam + 40, "#ece4d0", `${ol(5)} transform="rotate(${(r() - 0.5) * 8} ${x} ${y})"`);
+  const x0 = x - tam / 2, y0 = y - tam / 2;
+  for (const m of muros) { const [i, j] = m.slice(1).split(",").map(Number); if (m[0] === "h" && j > 0) s += Li(x0 + i * c, y0 + j * c, x0 + (i + 1) * c, y0 + j * c, "#2a2020", 5); if (m[0] === "v" && i > 0) s += Li(x0 + i * c, y0 + j * c, x0 + i * c, y0 + (j + 1) * c, "#2a2020", 5); }
+  return s + R(x0, y0, tam, tam, "none", `stroke="#2a2020" stroke-width="6"`);
+}
+const PROPS = {
+  casa_rodante: { capa: "main", f: (x) => El(x, PISO + 10, 440, 40, "#000", 'opacity=".35"') + G(`translate(${x},${PISO})`, R(-380, -360, 640, 310, "#d9ccb0", `rx="40" ${ol(7)}`) + R(-380, -230, 640, 44, "#8a5a3a") + R(220, -280, 160, 230, "#cfc0a2", `rx="34" ${ol(7)}`) + R(250, -258, 100, 90, "#2a3542", `rx="12" ${ol(5)}`)
+    + R(-330, -330, 130, 80, "#6a5a30", ol(5)) + R(-170, -330, 130, 80, "#6a5a30", ol(5)) + R(0, -320, 90, 260, "#c4b490", ol(5)) + El(-250, -120, 50, 26, "#8a5a3a", 'opacity=".5"') + El(120, -300, 40, 20, "#8a5a3a", 'opacity=".45"')
+    + Ci(-240, -46, 52, "#1a1a1a", ol(6)) + Ci(-240, -46, 20, "#8a8a8a") + Ci(230, -46, 52, "#1a1a1a", ol(6)) + Ci(230, -46, 20, "#8a8a8a") + luz(380, -110, 160, "#fff0b0", 0.7)) },
+  patrulla: { capa: "main", f: (x) => El(x, PISO + 10, 380, 36, "#000", 'opacity=".35"') + G(`translate(${x},${PISO})`, Pa("M-360,-60 L-360,-170 Q-340,-200 -220,-210 L-140,-300 L160,-300 L250,-210 Q350,-200 370,-170 L370,-60Z", "#f2f2f2", ol(7)) + R(-360, -150, 730, 60, "#1a1e2a")
+    + Pa("M-120,-286 L-20,-286 L-20,-214 L-190,-214Z", "#2a3a4a", ol(4)) + Pa("M10,-286 L140,-286 L210,-214 L10,-214Z", "#2a3a4a", ol(4)) + R(-70, -330, 140, 30, "#222", ol(4))
+    + R(-64, -326, 60, 22, "#ff3040", anim("sirena", "", 'data-v="0"')) + R(4, -326, 60, 22, "#3060ff", anim("sirena", "", 'data-v="1"')) + luz(-34, -315, 340, "#ff3040", 0.8, anim("sirena", "", 'data-v="0"')) + luz(34, -315, 340, "#3060ff", 0.8, anim("sirena", "", 'data-v="1"'))
+    + Ci(-220, -50, 56, "#151515", ol(6)) + Ci(-220, -50, 22, "#9a9a9a") + Ci(230, -50, 56, "#151515", ol(6)) + Ci(230, -50, 22, "#9a9a9a")) },
+  auto: { capa: "main", f: (x, P) => El(x, PISO + 10, 380, 36, "#000", 'opacity=".35"') + G(`translate(${x},${PISO})`, Pa("M-360,-60 L-360,-170 Q-340,-200 -220,-210 L-140,-300 L160,-300 L250,-210 Q350,-200 370,-170 L370,-60Z", mix(P.b, "#8a2a2a", 0.4), ol(7))
+    + Pa("M-120,-286 L-20,-286 L-20,-214 L-190,-214Z", "#2a3a4a", ol(4)) + Pa("M10,-286 L140,-286 L210,-214 L10,-214Z", "#2a3a4a", ol(4)) + luz(370, -140, 220, "#fff4c0", 0.7) + Ci(-220, -50, 56, "#151515", ol(6)) + Ci(230, -50, 56, "#151515", ol(6))) },
+  cama: { capa: "main", f: (x, P) => R(x - 470, PISO - 480, 50, 420, "#6a4a32", ol(6)) + R(x - 440, PISO - 320, 900, 110, "#f2ede4", `rx="20" ${ol(6)}`) + R(x - 440, PISO - 210, 900, 30, "#6a4a32", ol(5)) + El(x - 360, PISO - 330, 90, 40, "#ffffff", ol(5)),
+    sobre: (x, P) => Pa(`M${x - 225},${PISO - 470} Q${x + 100},${PISO - 520} ${x + 460},${PISO - 440} L${x + 470},${PISO - 300} L${x - 235},${PISO - 300}Z`, mix(P.b, "#5a6a9a", 0.4), ol(6)) + Pa(`M${x - 100},${PISO - 420} q140,-20 300,10 M${x + 60},${PISO - 360} q140,-10 300,20`, "none", `stroke="${OL}" stroke-width="4" opacity=".4"`) },
+  mesa: { capa: "fore", f: (x) => R(x - 420, 1320, 840, 46, "#6a4a32", ol(6)) + R(x - 400, 1366, 40, 500, "#5a3a26", ol(5)) + R(x + 360, 1366, 40, 500, "#5a3a26", ol(5)) },
+  laberinto: { capa: "mid", f: (x, P, r) => laberinto(x - 150, 700, r, 240) + laberinto(x + 170, 760, r, 200) + laberinto(x, 980, r, 160) },
+  serpientes: { capa: "main", f: (x) => { let s = R(x - 150, PISO - 160, 300, 160, "#8a6a40", ol(6)) + Li(x - 150, PISO - 100, x + 150, PISO - 100, "#6a4a2a", 6); [-80, 0, 80].forEach((d, i) => { s += `<g ${anim("serp", `translate(${x + d},${PISO - 150})`, `data-v="${i}"`)} transform="translate(${x + d},${PISO - 150})">${Pa("M0,0 C-30,-60 30,-100 0,-160 C-20,-190 10,-220 0,-230", "none", `stroke="${OL}" stroke-width="34" stroke-linecap="round"`)}${Pa("M0,0 C-30,-60 30,-100 0,-160 C-20,-190 10,-220 0,-230", "none", `stroke="#4a8a3a" stroke-width="22" stroke-linecap="round"`)}${El(0, -236, 20, 16, "#4a8a3a", ol(5))}${Ci(-7, -240, 4, "#ffd83a")}${Ci(7, -240, 4, "#ffd83a")}</g>`; }); return s; } },
+  reloj: { capa: "mid", f: (x) => reloj(x, 560) },
+  cartel: { capa: "mid", f: (x) => G(`rotate(-3 ${x} 820)`, R(x - 100, 680, 200, 270, "#f1ead8", ol(5)) + `<text x="${x}" y="726" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="34" fill="#b02020">SE BUSCA</text>` + R(x - 60, 744, 120, 130, "#b8b0a0", ol(3)) + Ci(x, 790, 28, "#6a6258") + R(x - 40, 820, 80, 54, "#6a6258") + R(x - 70, 890, 140, 10, "#6a6258") + R(x - 70, 910, 100, 10, "#6a6258")) },
+  pizarra: { capa: "mid", f: (x, P) => pizarra(x, P) },
+  puerta: { capa: "mid", f: (x) => R(x - 130, PISO - 520, 260, 400, "#2a1e18", ol(7)) + Pa(`M${x - 120},${PISO - 510} L${x + 40},${PISO - 470} L${x + 40},${PISO - 150} L${x - 120},${PISO - 130}Z`, "#fff0c8", 'opacity=".85"') + luz(x - 40, PISO - 300, 380, "#ffe0a0", 0.6) },
+  sombra: { capa: "main", f: (x, P) => G(`translate(${x},${PISO}) scale(1.05)`, El(0, -590, 108, 118, "#050408") + Pa("M-76,-470 C-90,-300 -80,-120 -60,0 L60,0 C80,-120 90,-300 76,-470Z", "#050408") + Ci(-36, -600, 10, P.acento, anim("blink", "", 'data-v="9"')) + Ci(36, -600, 10, P.acento, anim("blink", "", 'data-v="9"')), 'opacity=".95"') },
+  arbol: { capa: "fore", f: (x) => pino(x, PISO + 200, 1300, "#0e1a12") },
+  fogata: { capa: "main", f: (x) => luz(x, PISO - 80, 500, "#ff9a3a", 0.8, 'data-a="parp" data-b=""') + Pa(`M${x - 60},${PISO} Q${x},${PISO - 220} ${x + 60},${PISO}Z`, "#ffb03a", anim("llama", "")) + Li(x - 80, PISO, x + 80, PISO - 20, "#5a3a20", 22) },
+};
+
+// ───────────── cámaras ─────────────
+// k ∈ [0,1]; F = {x, y (cara), gx (centro del grupo)}; devuelve punto mirado y zoom
+const CAMARAS = {
+  general: (k, F) => ({ x: lerp(540, F.gx, 0.5), y: 1010 - k * 20, z: lerp(1, 1.08, k) }),
+  medio: (k, F) => ({ x: F.x, y: F.y + 210, z: lerp(1.6, 1.78, k) }),
+  primer_plano: (k, F) => ({ x: F.x, y: F.y + 70, z: lerp(2.6, 2.85, k) }),
+  acercar: (k, F) => ({ x: lerp(F.gx, F.x, k), y: lerp(1010, F.y + 100, k), z: lerp(1.02, 2.45, k) }),
+  orbitar: (k, F) => ({ x: F.gx + lerp(-170, 170, k), y: F.y + 280, z: 1.45 }),
+  lateral: (k, F) => ({ x: F.gx + lerp(-280, 280, k), y: 1040, z: 1.3 }),
+  picado: (k, F) => ({ x: F.gx, y: lerp(F.y - 260, F.y + 320, k), z: lerp(1.25, 1.42, k) }),
+  contrapicado: (k, F) => ({ x: F.x, y: lerp(PISO - 160, F.y + 150, k), z: 1.62 }),
+  aerea: (k, F) => ({ x: lerp(380, 700, k), y: 900, z: lerp(0.98, 1.08, k) }),
+};
+const CAPAS = [["far", 0.3], ["mid", 0.68], ["main", 1], ["fore", 1.3]];
+
+// ───────────── mundo ─────────────
+export function crearToon(svg, spec) {
+  DEF = []; GLOW = {}; NID = 0;
+  const P = spec.paleta, W = spec.W, H = spec.H, x0 = (v) => 540 + (v ?? 0) * 430;
+  const planos = spec.planos.map((pl, i) => {
+    const e = pl.escena, r = rng(1000 + i * 97 + (spec.semilla || 0));
+    const L = (LUG[e.lugar] || LUG.calle)(e, P, r);
+    const extra = { far: "", mid: "", main: "", fore: "", sobre: "" };
+    (e.props || []).forEach((p) => { const D = PROPS[p.nombre]; if (!D) return; const x = x0(p.x); extra[D.capa] += D.f(x, P, r); if (D.sobre) extra.sobre += D.sobre(x, P, r); });
+    const pjs = (e.personajes || []).map((o, k) => {
+      const n = e.personajes.length, x = o.x !== undefined ? x0(o.x) : x0(n === 1 ? 0 : (k - (n - 1) / 2) * (n > 2 ? 0.75 : 0.95));
+      const sc = (/^nin/.test(o.tipo) ? 0.7 : /ancian/.test(o.tipo) ? 0.94 : 1) * (o.escala || 1);
+      return { o, x, sc, id: `pl${i}pj${k}`, svg: personaje(o, P, i * 7 + k + (o.semilla || 0)) };
+    });
+    const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? pjs.map((p) => `<g id="${p.id}">${p.svg}</g>`).join("") + extra.sobre : ""}</g>`;
+    const lluvia = e.lluvia ? `<g class="lluvia" data-a="lluvia" data-b="">${(() => { let s = ""; const rr = rng(77 + i); for (let k = 0; k < 170; k++) { const x = rr() * 1300 - 100, y = rr() * 1920; s += Li(x, y, x - 14, y + 60, "#b8c8e8", 3, 'opacity=".5"') + Li(x, y - 1920, x - 14, y - 1860, "#b8c8e8", 3, 'opacity=".5"'); } return s; })()}</g>` : "";
+    const tinte = e.noche && !["sotano", "interrogatorio", "nave", "espacio"].includes(e.lugar) ? R(0, 0, W, H, P.a, 'opacity=".18"') : "";
+    return { pl, e, pjs, html: `<g class="plano" id="pl${i}" style="display:none">${CAPAS.map(([c]) => capa(c)).join("")}<g class="pant">${lluvia}${tinte}</g></g>` };
+  });
+  svg.innerHTML = `<defs>${DEF.join("")}</defs>${planos.map((p) => p.html).join("")}`;
+  for (const [i, p] of planos.entries()) {
+    p.el = document.getElementById("pl" + i);
+    p.capas = [...p.el.querySelectorAll(".capa")];
+    p.anims = [...p.el.querySelectorAll("[data-a]")];
+    for (const q of p.pjs) { const g = document.getElementById(q.id); q.g = g; q.q = {}; for (const c of ["cad", "tor", "cab", "hI", "cI", "hD", "cD", "pI", "pD", "oI", "oD", "boca", "bocaA", "lint", "tel", "lagr"]) q.q[c] = g.querySelector("." + c); q.pu = [...g.querySelectorAll(".pu")]; }
+  }
+  let activo = null;
+  const set = (el, base, extra) => { if (el) el.setAttribute("transform", (el.dataset.b || base || "") + " " + extra); };
+  function render(t) {
+    let idx = planos.findIndex((p) => t >= p.pl.a && t < p.pl.a + p.pl.d);
+    if (idx < 0) idx = t < planos[0].pl.a ? 0 : planos.length - 1;
+    const p = planos[idx], lt = t - p.pl.a, k = ease(Math.min(1, Math.max(0, lt / p.pl.d)));
+    if (activo !== p) { if (activo) activo.el.style.display = "none"; p.el.style.display = ""; activo = p; }
+    let F = { x: 540, y: 900, gx: 540 };
+    p.pjs.forEach((q, n) => {
+      const o = q.o, ps = pose(o.pose === "acostado" ? "parado" : o.pose, lt + n * 0.7);
+      const dir = o.dir === "<" ? -1 : 1, avance = o.dir && ps.vel ? (lt - p.pl.d / 2) * ps.vel * 0.5 * dir : 0;
+      const x = q.x + avance + (ps.temb ? Math.sin(lt * 40) * ps.temb : 0);
+      if (o.pose === "acostado") q.g.setAttribute("transform", `translate(${x + 300},${PISO - 385}) rotate(-90) scale(${q.sc})`);
+      else q.g.setAttribute("transform", `translate(${x},${PISO}) scale(${q.sc * dir},${q.sc})`);
+      const Q = q.q;
+      set(Q.cad, "", `translate(0,${ps.bob})`); set(Q.tor, "", `rotate(${ps.tor})`); set(Q.cab, "", `rotate(${ps.cab})`);
+      set(Q.hI, "", `rotate(${ps.hI})`); set(Q.cI, "", `rotate(${ps.cI})`); set(Q.hD, "", `rotate(${ps.hD})`); set(Q.cD, "", `rotate(${ps.cD})`);
+      set(Q.pI, "", `scale(1,${1 - 0.42 * Math.min(1.3, ps.lI)})`); set(Q.pD, "", `scale(1,${1 - 0.42 * Math.min(1.3, ps.lD)})`);
+      const parp = ((lt + n * 1.3) % 3.4) < 0.12 ? 0.12 : 1; set(Q.oI, "", `scale(1,${parp})`); set(Q.oD, "", `scale(1,${parp})`);
+      const mx = (ps.mira || Math.sin(lt * 0.6 + n) * 0.25) * 9; for (const u of q.pu) u.setAttribute("transform", `translate(${mx},0)`);
+      const abre = ps.habla && Math.sin(lt * 17) > 0; if (Q.boca) Q.boca.style.display = abre ? "none" : ""; if (Q.bocaA) Q.bocaA.style.display = abre ? "" : "none";
+      if (Q.lint) Q.lint.style.display = ps.lint ? "" : "none"; if (Q.tel) Q.tel.style.display = ps.tel ? "" : "none";
+      if (Q.lagr) { Q.lagr.style.display = ps.lagr ? "" : "none"; Q.lagr.setAttribute("transform", `translate(0,${(lt * 90) % 70})`); }
+      const cara = o.pose === "acostado" ? PISO - 385 : PISO + ps.bob * q.sc - 590 * q.sc;
+      if (n === 0) F = { x: o.pose === "acostado" ? x - 290 : x, y: cara, gx: x };
+    });
+    if (p.pjs.length > 1) F.gx = p.pjs.reduce((s, q) => s + q.x, 0) / p.pjs.length;
+    const c = (CAMARAS[p.e.camara] || CAMARAS.medio)(k, F);
+    if (p.e.temblor) { c.x += Math.sin(lt * 31) * 6; c.y += Math.sin(lt * 23) * 6; }
+    p.capas.forEach((g, j) => { const f = CAPAS[j][1], z = 1 + (c.z - 1) * f, cx = 540 + (c.x - 540) * f, cy = 960 + (c.y - 960) * f; g.setAttribute("transform", `translate(540,960) scale(${z}) translate(${-cx},${-cy})`); });
+    for (const el of p.anims) {
+      const a = el.dataset.a, v = +(el.dataset.v || 0);
+      if (a === "lluvia") el.setAttribute("transform", `translate(${(lt * 220) % 14},${(lt * 1700) % 1920})`);
+      else if (a === "parp") el.setAttribute("opacity", (0.72 + 0.2 * Math.sin(lt * 23) * Math.sin(lt * 7.3)).toFixed(3));
+      else if (a === "sirena") el.setAttribute("opacity", Math.sin(lt * 9 + v * Math.PI) > 0 ? 0.95 : 0.1);
+      else if (a === "blink") el.setAttribute("opacity", Math.sin(lt * 3 + v) > -0.3 ? 1 : 0.2);
+      else if (a === "aguja") el.setAttribute("transform", `${el.dataset.b} rotate(${lt * v * 6})`);
+      else if (a === "serp") el.setAttribute("transform", `${el.dataset.b} rotate(${Math.sin(lt * 2 + v) * 10})`);
+      else if (a === "niebla") el.setAttribute("transform", `translate(${Math.sin(lt * 0.3) * v * 4},0)`);
+      else if (a === "ola") el.setAttribute("transform", `translate(${Math.sin(lt + v) * 30},0)`);
+      else if (a === "llama") el.setAttribute("transform", `translate(0,${Math.sin(lt * 15) * 2})`);
+      else if (a === "carril") el.setAttribute("opacity", "1");
+      else if (a === "monitor") el.setAttribute("transform", `translate(${(lt * 120) % 60 - 30},0)`);
+    }
+  }
+  render(0);
+  return { render };
+}
