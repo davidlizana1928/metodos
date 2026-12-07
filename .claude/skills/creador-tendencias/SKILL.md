@@ -20,7 +20,10 @@ Trabaja en `videos tiktok/`. Las reglas de estilo viven en `videos tiktok/ESTILO
 ## 0. Reglas que no se negocian
 
 - 🎬 **Películas y series.** Una serie se trata igual que una película: se toma la sinopsis de la serie (temporada 1 o la más conocida) y se reseña tal cual, con el mismo formato.
-- 🚫 **No repetir.** Ninguna película ni serie que ya esté en `historial.md`, ni el mismo ángulo en los últimos 30 días.
+- 🚫 **No repetir.** Ninguna película ni serie de `videos tiktok/peliculas-usadas.txt` (registro común con todas las reseñas ya hechas), ni otra entrega de la misma saga, ni el mismo ángulo de `historial.md` en los últimos 30 días.
+  - Antes de puntuar, descarta las usadas: `python3 -I "videos tiktok/registro.py" libre "<Título en Chile>" "<Título original>"`.
+  - Al elegir, reserva de inmediato: `python3 -I "videos tiktok/registro.py" reservar "<Título en Chile> | <Título original> | <Año>" "<AAAA-MM-DD HH:MM>"`, y haz commit y push solo de ese archivo antes del guion.
+  - Al terminar: `python3 -I "videos tiktok/registro.py" estado "<Título en Chile>" "video ok <AAAA-MM-DD HH:MM>"` (o «sin video: <motivo>»).
 - 🧑 **Protagonistas humanos.** Nada de animales, mascotas ni criaturas como personajes principales. Un personaje icónico se describe sin nombre ni logo (regla de guion-pelicula).
 - 🎞️ **Sin material de las obras.** Todo se dibuja, sin escenas, pósters ni música reales.
 - 🧾 **Sin personas famosas reales.**
@@ -44,7 +47,8 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
 
 1. Lee `videos tiktok/tendencias/` (lo más reciente manda; lo de más de 14 días está vencido).
 2. **yt-viral (lo que funciona en el nicho):**
-   - Arma la lista con `python3 .claude/skills/creador-tendencias/viral.py videos\ tiktok/instrucciones/AAAA-MM-DD-titulo/viral.json` (unos 30 s). Usa los canales de `tendencias/canales.txt`; si no hay, los descubre con las búsquedas de `tendencias/busquedas.txt` o las que trae el script. Solo listados públicos de YouTube, nunca con sesión iniciada.
+   - Arma la lista con `python3 -I .claude/skills/creador-tendencias/viral.py <carpeta>/viral.json` (1 a 2 min). Suma los canales fijos de `tendencias/canales.txt` y los que descubren las búsquedas de `tendencias/busquedas.txt` (con sus filtros: short, 4k, this week, allintitle). Solo listados públicos de YouTube, nunca con sesión iniciada.
+   - Descarta del top lo que no es cine ni series de imagen real (deportes, animación infantil, videojuegos): no sirve de referencia.
    - Si el usuario dejó listas propias en `tendencias/*.json` (formato de `swipe.py`: `channel`, `title`, `views`, `url`, `duration`), súmalas.
    - Corre `python3 .claude/skills/yt-viral/swipe.py <lista>.json --min 2.0 --json`.
    - El nombre de fórmula suele salir «Unclassified» con títulos en español: lo que importa es el múltiplo y el título. La estructura común la decides tú leyendo los 5 primeros.
