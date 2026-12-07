@@ -1,17 +1,25 @@
 ---
 name: "creador-tendencias"
-description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (las que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe el guion y llama a guion-pelicula y video-pelicula para entregar el MP4 y el texto de publicación. Corre 2 veces al día (6:00 y 7:00). Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada."
+description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (las que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe el guion y llama a yt-viral, yt-script, yt-package, yt-seo, guion-pelicula y video-pelicula para entregar el MP4 y el texto de publicación. Corre 2 veces al día (6:00 y 7:00). Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada."
 ---
 
 # Creador de tendencias
 
-Orquesta la producción completa de un video: elegir, evaluar, escribir y producir. No escribe guiones ni renderiza por su cuenta: llama a `guion-pelicula` (guion) y a `video-pelicula` (video, con `motor-toon`).
+Orquesta la producción completa de un video: elegir, evaluar, escribir, producir y empaquetar. No escribe guiones ni renderiza por su cuenta. Orden de llamadas:
+
+1. `yt-viral`: qué está funcionando (§2).
+2. `yt-script`: el gancho que más puntúa (§3 b).
+3. `guion-pelicula`: el guion (§4).
+4. `video-pelicula`: el MP4, con `motor-toon` (§4).
+5. `yt-package` y `yt-seo`: portada, primera línea, descripción y hashtags (§4 b).
+
+**Modo autónomo:** las skills `yt-*` terminan preguntando «ship it, or change it?». Aquí no se pregunta: se toma la opción que más puntúa y la ejecución sigue sola.
 
 Trabaja en `videos tiktok/`. Las reglas de estilo viven en `videos tiktok/ESTILO.md`; si hay contradicción, manda ESTILO.
 
 ## 0. Reglas que no se negocian
 
-- 🎬 **Películas y series.** Nunca solo películas.
+- 🎬 **Películas y series.** Una serie se trata igual que una película: se toma la sinopsis de la serie (temporada 1 o la más conocida) y se reseña tal cual, con el mismo formato.
 - 🚫 **No repetir.** Ninguna película ni serie que ya esté en `historial.md`, ni el mismo ángulo en los últimos 30 días.
 - 🧑 **Protagonistas humanos.** Nada de animales, mascotas ni criaturas como personajes principales. Un personaje icónico se describe sin nombre ni logo (regla de guion-pelicula).
 - 🎞️ **Sin material de las obras.** Todo se dibuja, sin escenas, pósters ni música reales.
@@ -35,8 +43,14 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
 ## 2. Lectura de tendencias
 
 1. Lee `videos tiktok/tendencias/` (lo más reciente manda; lo de más de 14 días está vencido).
-2. Si no hay nada nuevo, usa tu criterio de creador y dilo en la entrega: «sin tendencias nuevas, lote con criterio propio».
-3. Anota en el guion qué tendencia se usó y por qué.
+2. **yt-viral (lo que funciona en el nicho):**
+   - Fuente: listas de videos en `tendencias/*.json` con el formato de `swipe.py` (`channel`, `title`, `views`, `url`, `duration`), mínimo 4 videos por canal.
+   - Si `tendencias/canales.txt` trae URLs de canales y la red lo permite, genera esa lista con `yt-dlp --flat-playlist -J <url>`. Solo listados públicos, nunca con sesión iniciada.
+   - Corre `python3 .claude/skills/yt-viral/swipe.py <lista>.json --min 2.0 --json`.
+   - Toma los 5 de mayor múltiplo y la estructura que comparten. Eso alimenta las ideas y el criterio «Encaje con una tendencia real».
+   - Si no hay lista ni red, sigue sin este paso y dilo en la entrega.
+3. Si no hay nada nuevo, usa tu criterio de creador y dilo en la entrega: «sin tendencias nuevas, lote con criterio propio».
+4. Anota en `evaluacion.md` qué tendencia se usó y por qué.
 
 ## 3. Generar y autoevaluar ideas
 
@@ -63,16 +77,27 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
 
 ## 4. Guion y producción
 
-1. Llama a **guion-pelicula** con la idea elegida. Si es una serie, pásale el tipo «serie» y la temporada o el episodio. Si la skill aún no lo admite, detente y dilo en la entrega; no conviertas una serie en película.
+1. Llama a **guion-pelicula** con la idea elegida. Si es una serie, pásale su ficha (título, año de estreno, género, plataforma) y la sinopsis de la serie como si fuera una película. El formato no cambia.
 2. Revisa que el guion cumpla la regla de personajes humanos y el formato del día.
 3. Llama a **video-pelicula** con el guion aprobado. Ese paso instala el motor y exporta el MP4.
 4. Si el motor falla dos veces por una causa técnica, detente y di en qué paso falló. No cambies de motor sin avisar.
+
+## 4 b. Empaque con yt-package y yt-seo
+
+En TikTok, el «título» es la **primera línea de la descripción** y la «miniatura» es el **texto de la portada**.
+
+1. **yt-package:** escribe 10 primeras líneas y córrelas con `python3 .claude/skills/yt-package/title.py <archivo>.txt --thumb "<texto de portada>"`. Se queda la que más puntúa.
+   - La portada lleva el título de la obra en el cartel (firma del canal) y no debe repetir palabras de la primera línea.
+   - Ni nombres de personajes ni de personas reales en la primera línea; solo el título de la obra.
+2. **yt-seo:** escribe las 3 búsquedas que este video debería ganar (ej. «película de suspenso en Netflix», «serie parecida a…»). La primera línea y la segunda de la descripción deben contener sus palabras.
+3. **Hashtags:** siguen siendo 5 (regla de guion-pelicula). yt-seo solo ayuda a elegir los que la gente escribe de verdad, sin relleno.
+4. Reescribe con esto la descripción del `.txt` de `exportables/` y guarda el ranking en `evaluacion.md`.
 
 ## 5. Entrega
 
 Para cada video:
 
-- 🎬 El MP4 en `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`.
+- 🎬 El MP4 en `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`, enviado por el chat (los MP4 no se suben a git).
 - 📝 El texto de publicación en `videos tiktok/exportables/AAAA-MM-DD-titulo.txt` (descripción, 5 hashtags, comentario fijado).
 - 🧾 Una línea nueva en `videos tiktok/historial.md`.
 - 📌 Un resumen de 3 líneas: qué se publicó, por qué (puntaje y tendencia) y qué avisos quedaron.
@@ -83,6 +108,8 @@ Para cada video:
 - Si no hay tendencias nuevas, la ejecución sigue con criterio propio y lo dice.
 - Si el lote no llega a 80 puntos después de 3 rondas, la ejecución no se detiene: publica la mejor idea y escribe la advertencia.
 - No publica en TikTok. Deja los archivos listos para que el usuario los suba.
+- Al terminar: envía el MP4 y el `.txt` por el chat, y hace commit y push de `historial.md`, el `.txt` y la carpeta de `instrucciones/` en la rama de trabajo.
+- Zona horaria: America/Santiago (Chile).
 
 ## 7. Pedir conexiones
 
