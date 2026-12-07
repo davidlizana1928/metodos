@@ -12,5 +12,6 @@ Skills (en `.claude/skills/`): `creador-tendencias` (orquesta el lote de 2 video
 
 - 📈 **tendencias/**: lo que tú dejas para el análisis (capturas, hashtags, enlaces). Ver `tendencias/README.md`.
 - 🧾 **historial.md**: lo ya publicado. La skill lo lee para no repetir películas, series ni ángulos.
+- 🎙️ **voz-alex.md**: perfil de voz del narrador Alex para las skills `yt-*` (lo usa `yt-script` sin pedir videos).
 
 Skills para la cuenta de claude.ai: `skills-cuenta/guion-pelicula.md`, `skills-cuenta/video-pelicula.md` y `skills-cuenta/motor-toon.md` (un archivo por skill). Se regeneran con `python3 -I "videos tiktok/skills-cuenta/construir.py"`.
