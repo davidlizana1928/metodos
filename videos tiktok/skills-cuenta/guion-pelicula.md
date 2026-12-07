@@ -18,7 +18,7 @@ Produce el guion de un video para una cuenta personal de TikTok dedicada al cine
 ## 2. Reglas de contenido
 
 1. Nunca nombrar personas reales famosas (actores, directores, figuras públicas). Si la película es una biografía de una de ellas, avisar antes de escribir.
-2. Los nombres de personajes de ficción solo van en la descripción y los hashtags, nunca en la voz ni en pantalla. **Incluye a los personajes icónicos** (superhéroes, sagas, personajes que dan nombre a la película): ni su nombre ni su alias en voz o pantalla; se describen (§3).
+2. Los nombres de personajes de ficción solo van en la descripción, nunca en la voz ni en pantalla. **Incluye a los personajes icónicos** (superhéroes, sagas, personajes que dan nombre a la película): ni su nombre ni su alias en voz o pantalla; se describen (§3).
 3. Ningún material de la película: escenas, fotogramas, tráileres, pósters, música ni logos, aunque los entregue el usuario (derechos de autor; decisión del usuario, 04-12-2026). Todo se dibuja.
 4. Imágenes: solo personas adultas, sin caras reales ni parecidos con actores, sin armas apuntando a personas. **Personaje icónico:** figura original de su arquetipo (justiciero nocturno, héroe enmascarado), con vestuario propio y los colores de la paleta; sin emblema, logotipo, diseño o patrón del traje, forma de máscara ni combinación de colores del personaje. **Prueba:** sin voz ni texto, el dibujo no se reconoce como ese personaje.
 5. Sin edades menores de 18 años ni menores ligados a muerte o violencia. Si la historia no se entiende sin decirlo, avisar.
@@ -62,7 +62,6 @@ IMAGEN: lo que dice la frase, dibujado literal (o DETALLE: manos, objeto o panta
 ÍCONO: calendario N | burbuja con [cerebro, ?, …] | cerebro | ? | ! | flecha arriba/abajo | corazón | bombilla | candado | billete | tv → en la palabra «…» (solo si la frase trae un dato; si no, «ninguno»)
 ESCALA: tamaños relativos (persona 1,75 m, puerta 2 m, mesa 0,75 m…)
 FICHA: TÍTULO / 2 a 6 palabras (solo si aporta un dato; máx. una cada 10 s)
-ETIQUETA: [persona u objeto] → ROL / detalle (al presentarlo; nunca su nombre)
 CABECERA: LUGAR · TIEMPO (solo al cambiar de lugar o saltar en el tiempo)
 FOCO: sí (en escaladas y en el corte en suspenso)
 LUGAR: paleta de 3-5 colores, distinta del lugar anterior
@@ -77,8 +76,8 @@ TRANSICIÓN: a través de un objeto, una ventana o una pantalla
 - **Un guion para los dos motores:** el toon es el predeterminado. Si `video-pelicula` pasa al respaldo (2D con volumen), usa este mismo guion e ignora los campos propios del toon (PORTAL, MÚSICA, CORTE, REACCIÓN, VIDA, CLAVE).
 - **Personaje icónico:** su línea en PERSONAJES describe la figura original (arquetipo, vestuario propio, colores) y cumple la prueba de §2, regla 4.
 - **Protagonista ancla:** el «tú» va al centro del cuadro en la mayoría de las escenas, siempre igual; el mundo cambia a su alrededor. En el gancho se asoma desde abajo en la pantalla del cine y mira a la sala (ref08); su ficha en PERSONAJES va primero, marcada «PROTA».
-- **Etiquetas con rol (ref08):** «TU PADRE · el científico», «FERRY · 2 AÑOS DESPUÉS», «LA MÁQUINA». Cada lugar con un fondo plano de color distinto.
-- **Un solo texto a la vez** por escena: banner, ficha, etiqueta o cabecera.
+- **Sin etiquetas con rol:** la voz presenta a cada persona u objeto; la pantalla no le pone rótulo. Cada lugar con un fondo plano de color distinto.
+- **Un solo texto a la vez** por escena: banner, ficha o cabecera.
 - **Identidad del canal:** la escena 1 es la sala de cine con el Espectador de espaldas mirando la pantalla, que ya muestra la historia; la última vuelve a la sala con la tarjeta del título. **El Espectador aparece solo en la sala** (inicio y final).
 - **Coherencia con el guion (ESTILO §0, ref07):** cada lugar, objeto y movimiento sigue al guion: lo que cuenta la voz, el ambiente de la escena y el contexto de la historia (época, lugar, tono); nada decorativo. De 3 a 4 lugares en todo el video, cada uno usado al menos 2 veces; cuando la historia cambia, el mismo lugar cambia de luz o de color.
 - Escenas que se puedan dibujar en el estilo Sci-Fi Sitcom Toon (línea gruesa, colores planos): interiores, exteriores, calles, personas en vista 3/4 de pie, sentadas o arrodilladas, objetos simples, criaturas raras. Evitar multitudes, vehículos complejos y texto dentro de la imagen.
@@ -87,7 +86,7 @@ TRANSICIÓN: a través de un objeto, una ventana o una pantalla
 ## 5. Publicación (`publicacion.txt`)
 
 - **Descripción breve:** «[Título en Chile] ([año]) | [premisa en una línea] | reseña sin spoilers».
-- **5 hashtags virales:** #[TítuloSinEspacios] + 4 de alto alcance en cine y en el género (ej.: #peliculas #recomendaciones #cine #[genero]); la plataforma si está confirmada.
+- **5 hashtags fijos y virales (iguales en todos los videos):** #fyp #peliculas #recomendaciones #movie #recommendations. No se cambian por título ni por género.
 - **Comentario fijado:** una pregunta abierta y real.
 
 ## Entrega
@@ -111,7 +110,7 @@ Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volume
   - **Una palabra clave por frase** (`CLAVES`): sale como remate grande, cursiva y en color.
   - **Planos de detalle:** manos, objetos o una pantalla en primer plano (zoom 2 a 3 de la cámara) cada 4 o 5 planos.
   - **Gancho:** el protagonista (`PROTA` de `pelicula.js`) se asoma desde el borde de abajo de la pantalla del cine y mira a la sala; lo hace `motor.js`.
-  - **Etiquetas de terminal con rol:** «TU PADRE · el científico», «FERRY · 2 AÑOS DESPUÉS», «LA MÁQUINA».
+  - **Sin etiquetas con rol:** la voz presenta a cada persona u objeto; la pantalla no le pone rótulo.
   - **Un fondo plano de color distinto por lugar;** remolino del portal en caramelo (`#ffc46b`, `#e07a3c`, `#fff0cf`) salvo que el guion pida otro.
   - **Cierre:** en «Se trata de» la pantalla del cine se vuelve un televisor con estática y el título entra dentro; la pregunta final se escribe arriba, sobre el televisor.
 - **Cambios de escena (ref06):** el plano cambia cuando cambia la idea.

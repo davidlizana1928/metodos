@@ -1,4 +1,4 @@
-# Estilo de la casa · versión 2.5
+# Estilo de la casa · versión 2.7
 
 ## 0. Estilo vigente: Sci-Fi Sitcom Toon (lemo-opuscar) · desde el 30-11-2026
 
@@ -13,7 +13,6 @@ Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volume
   - **Una palabra clave por frase** (`CLAVES`): sale como remate grande, cursiva y en color.
   - **Planos de detalle:** manos, objetos o una pantalla en primer plano (zoom 2 a 3 de la cámara) cada 4 o 5 planos.
   - **Gancho:** el protagonista (`PROTA` de `pelicula.js`) se asoma desde el borde de abajo de la pantalla del cine y mira a la sala; lo hace `motor.js`.
-  - **Etiquetas de terminal con rol:** «TU PADRE · el científico», «FERRY · 2 AÑOS DESPUÉS», «LA MÁQUINA».
   - **Un fondo plano de color distinto por lugar;** remolino del portal en caramelo (`#ffc46b`, `#e07a3c`, `#fff0cf`) salvo que el guion pida otro.
   - **Cierre:** en «Se trata de» la pantalla del cine se vuelve un televisor con estática y el título entra dentro; la pregunta final se escribe arriba, sobre el televisor.
 - **Letras arriba (ref07, 04-12-2026; reemplazan a los subtítulos de abajo con la pastilla «NARRADOR»):** toda la voz va escrita arriba, en bloques de dos líneas.
@@ -89,9 +88,9 @@ Archivo vivo. Cada referencia nueva y cada corrección aprobada lo actualiza. Ma
 - **Sin subtítulos continuos (decisión del usuario).** En pantalla solo aparecen **palabras de énfasis** (banner, sello o número) en los momentos clave. Su entrada se sincroniza con la palabra exacta usando `tiempos.json`.
 - **Fichas de interfaz (ref04):** tarjeta que explica **un dato de la película** (una regla del mundo, una cifra, un lugar, un plazo) en el momento en que la voz lo dice: título corto en mayúsculas + 2 a 6 palabras. Mismo diseño en todo el video, con los colores de la paleta de la película; entra con un pequeño rebote; nunca tapa rostros. Máximo una cada 10 s. Pieza: `Video.ficha()`.
 - **Paleta de la película (ref04):** 3 colores por video, sacados del tono y género de la película: **acento** (fichas, banner, detalles clave), **oscuro** (fondo de fichas) y **claro** (luces). Se definen una vez en `build.py` (`Video(paleta=…)`) junto a la paleta fija de la marca (sala, crema, Archivo Black).
-- **Etiquetas ancladas (ref05):** una línea que sale del **hombro o el torso** (nunca de la cara) hacia una tarjeta con el **rol en vez del nombre** («TU HIJA · no le habla al holograma»). Aparecen cuando la voz presenta a esa persona u objeto y van dentro de la escena, así que se mueven con la cámara. Pieza: `Video.etiqueta()`.
+- **Sin etiquetas de rol (v2.6):** ningún rótulo sobre personas ni objetos, ni líneas que salen del cuerpo. La voz los presenta; la pantalla no.
 - **Cabeceras de lugar y tiempo (ref05):** una banda en mayúsculas con el color de acento, al cambiar de lugar o al saltar en el tiempo («LA CASA FRENTE AL MAR · FUTURO CERCANO»). Pieza: `Video.cabecera()`.
-- **Un solo texto a la vez:** banner, ficha, etiqueta o cabecera; nunca dos que compitan.
+- **Un solo texto a la vez:** banner, ficha o cabecera; nunca dos que compitan.
 - **Zona segura TikTok:** texto entre 288 y 1248 px de alto, y entre 120 y 888 px de ancho.
 
 ## 5. Ritmo y movimiento
@@ -228,3 +227,5 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - v2.3 (04-12-2026): ref06. Subtítulos en bloques de 2 a 4 palabras con palabra clave en pastilla, cambios de escena en la frase con ráfaga de repetición y apoyos gráficos de la narración (§0); cuatro reglas de guion (§6.2, puntos 6 a 9). El estilo toon no cambia (dibujo, transiciones, voz y look). `motor.js` arma los bloques y la pastilla; `nuevo.py` agrega `CLAVES` a `pelicula.js`.
 - v2.4 (04-12-2026): ref07. Las letras pasan arriba (Playfair Display, dos líneas con remate en grande) y reemplazan a los subtítulos de abajo; la etiqueta de terminal baja a y = 500 px. Coherencia con el guion y vida de fondo (`vida.js`) solo cuando el guion la justifica (§0). Las imágenes de la película se descartaron de raíz por derechos de autor. Los personajes del toon no cambian.
 - v2.5 (07-12-2026): ref08, el formato con más vistas. Una imagen literal y una palabra clave por frase (30-35 planos), íconos del dato en la palabra exacta (`iconos.js`), planos de detalle, protagonista asomado en la pantalla del cine en el gancho, cierre con el título en un televisor con estática y remolino caramelo (§0). `revisar.py` avisa de frases sin plano o sin clave; `nuevo.py` arma un plano por frase.
+- v2.6 (07-12-2026): sin etiquetas con rol (p. ej. «EL CHIP · divide la memoria», «TU PADRE · el científico») sobre personas u objetos. Se quitan del guion (ETIQUETA), de la ficha de estilo y de los planos: `tag` queda solo para la cabecera de lugar y tiempo. Motor sin cambios.
+- v2.7 (07-12-2026): hashtags fijos y virales en todos los videos: #fyp #peliculas #recomendaciones #movie #recommendations. El hashtag del título y el de plataforma/género salen.
