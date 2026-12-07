@@ -9,3 +9,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 2026-12-07 · 06:02 · fijo · Búsqueda implacable (2008) · padre con 96 horas para rescatar a su hija · padre arriesga todo por su hija (×4,45)
 2026-12-07 · 07:02 · fijo · Identidad desconocida (2002) · despiertas sin memoria y todos te quieren muerto · espías/CIA (×6,33) + historia completa
 2026-12-07 · 15:52 · fijo · Beetlejuice (1988) · mueres y extraños ocupan tu casa por 125 años · gótico Burton/Merlina (×15,13) + más allá (×6,00)
+2026-12-07 · 16:42 · fijo · Un trabajo en Italia (2003) · robas 35 millones en oro y tu socio te traiciona · The Italian Job (×2,31) + historias de golpes (×4,64)
