@@ -1,0 +1,139 @@
+{
+ "ganador": {
+  "gancho": "Imagina que cinco mil cámaras te graban hace treinta años, y nadie te dice por qué.",
+  "ingles": "Imagine 5,000 hidden cameras have filmed you for 30 years, and nobody tells you why.",
+  "puntaje": 55,
+  "banda": "WORKABLE",
+  "formula": "Contrarian Flip",
+  "puntaje_es": 34,
+  "propiedades": {
+   "SPECIFICITY": 78,
+   "ADDRESS": 66,
+   "STAKES": 36,
+   "CURIOSITY": 58,
+   "BREVITY": 100
+  }
+ },
+ "ranking": [
+  {
+   "gancho": "Imagina que cinco mil cámaras te graban hace treinta años, y nadie te dice por qué.",
+   "ingles": "Imagine 5,000 hidden cameras have filmed you for 30 years, and nobody tells you why.",
+   "puntaje": 55,
+   "banda": "WORKABLE",
+   "formula": "Contrarian Flip",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 66,
+    "STAKES": 36,
+    "CURIOSITY": 58,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que tu vida es un programa en vivo, y nunca te dejan salir de tu ciudad.",
+   "ingles": "Imagine your life is a live TV show, but they never let you leave your town.",
+   "puntaje": 55,
+   "banda": "WORKABLE",
+   "formula": "The Impossible Claim",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 40,
+    "ADDRESS": 100,
+    "STAKES": 48,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que millones te miran dormir hace treinta años, y nunca te lo dijeron.",
+   "ingles": "Imagine millions of people have watched you sleep for 30 years, but nobody ever told you.",
+   "puntaje": 52,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 66,
+    "STAKES": 36,
+    "CURIOSITY": 58,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que millones de personas te miran dormir cada noche, y nadie te lo dice.",
+   "ingles": "Imagine millions of people watch you sleep every night, and nobody tells you.",
+   "puntaje": 44,
+   "banda": "WEAK",
+   "formula": "Contrarian Flip",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que toda tu vida es un programa de televisión en vivo.",
+   "ingles": "Imagine your whole life is a live TV show, and millions watch it every day without you knowing.",
+   "puntaje": 43,
+   "banda": "WEAK",
+   "formula": "The Impossible Claim",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 40,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que el error más grande de tu vida es creer que eres libre.",
+   "ingles": "Imagine the biggest mistake of your life is believing you are free.",
+   "puntaje": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que cinco mil cámaras te graban desde que naciste, y tú no lo sabes.",
+   "ingles": "Imagine five thousand hidden cameras have filmed you since the day you were born, and you have no idea.",
+   "puntaje": 41,
+   "banda": "WEAK",
+   "formula": "The Insider",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 86,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que tu esposa, tu mejor amigo y tu ciudad son actores pagados.",
+   "ingles": "Imagine your wife, your best friend and your whole town are paid actors, and you are the only one who does not know.",
+   "puntaje": 39,
+   "banda": "WEAK",
+   "formula": "The Superlative",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 18,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}

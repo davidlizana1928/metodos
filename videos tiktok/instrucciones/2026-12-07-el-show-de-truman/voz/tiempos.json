@@ -1,0 +1,1724 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que cinco mil cámaras te graban desde hace treinta años, y nadie te dice por qué.",
+    "inicio": 0.0,
+    "fin": 4.971,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.493
+      },
+      {
+        "p": "que",
+        "inicio": 0.493,
+        "fin": 0.714
+      },
+      {
+        "p": "cinco",
+        "inicio": 0.714,
+        "fin": 1.046
+      },
+      {
+        "p": "mil",
+        "inicio": 1.046,
+        "fin": 1.268
+      },
+      {
+        "p": "cámaras",
+        "inicio": 1.268,
+        "fin": 1.71
+      },
+      {
+        "p": "te",
+        "inicio": 1.71,
+        "fin": 1.877
+      },
+      {
+        "p": "graban",
+        "inicio": 1.877,
+        "fin": 2.264
+      },
+      {
+        "p": "desde",
+        "inicio": 2.264,
+        "fin": 2.596
+      },
+      {
+        "p": "hace",
+        "inicio": 2.596,
+        "fin": 2.873
+      },
+      {
+        "p": "treinta",
+        "inicio": 2.873,
+        "fin": 3.316
+      },
+      {
+        "p": "años,",
+        "inicio": 3.316,
+        "fin": 3.592
+      },
+      {
+        "p": "y",
+        "inicio": 3.592,
+        "fin": 3.703
+      },
+      {
+        "p": "nadie",
+        "inicio": 3.703,
+        "fin": 4.035
+      },
+      {
+        "p": "te",
+        "inicio": 4.035,
+        "fin": 4.201
+      },
+      {
+        "p": "dice",
+        "inicio": 4.201,
+        "fin": 4.478
+      },
+      {
+        "p": "por",
+        "inicio": 4.478,
+        "fin": 4.699
+      },
+      {
+        "p": "qué.",
+        "inicio": 4.699,
+        "fin": 4.921
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Vives en una isla perfecta, de casas blancas.",
+    "inicio": 5.091,
+    "fin": 7.8,
+    "palabras": [
+      {
+        "p": "Vives",
+        "inicio": 5.141,
+        "fin": 5.496
+      },
+      {
+        "p": "en",
+        "inicio": 5.496,
+        "fin": 5.674
+      },
+      {
+        "p": "una",
+        "inicio": 5.674,
+        "fin": 5.912
+      },
+      {
+        "p": "isla",
+        "inicio": 5.912,
+        "fin": 6.208
+      },
+      {
+        "p": "perfecta,",
+        "inicio": 6.208,
+        "fin": 6.742
+      },
+      {
+        "p": "de",
+        "inicio": 6.742,
+        "fin": 6.92
+      },
+      {
+        "p": "casas",
+        "inicio": 6.92,
+        "fin": 7.276
+      },
+      {
+        "p": "blancas.",
+        "inicio": 7.276,
+        "fin": 7.75
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Cada mañana saludas a tus vecinos con la misma frase.",
+    "inicio": 7.92,
+    "fin": 11.099,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 7.97,
+        "fin": 8.26
+      },
+      {
+        "p": "mañana",
+        "inicio": 8.26,
+        "fin": 8.667
+      },
+      {
+        "p": "saludas",
+        "inicio": 8.667,
+        "fin": 9.132
+      },
+      {
+        "p": "a",
+        "inicio": 9.132,
+        "fin": 9.248
+      },
+      {
+        "p": "tus",
+        "inicio": 9.248,
+        "fin": 9.48
+      },
+      {
+        "p": "vecinos",
+        "inicio": 9.48,
+        "fin": 9.945
+      },
+      {
+        "p": "con",
+        "inicio": 9.945,
+        "fin": 10.177
+      },
+      {
+        "p": "la",
+        "inicio": 10.177,
+        "fin": 10.352
+      },
+      {
+        "p": "misma",
+        "inicio": 10.352,
+        "fin": 10.7
+      },
+      {
+        "p": "frase.",
+        "inicio": 10.7,
+        "fin": 11.049
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Vendes seguros en una oficina donde todos sonríen.",
+    "inicio": 11.219,
+    "fin": 14.184,
+    "palabras": [
+      {
+        "p": "Vendes",
+        "inicio": 11.269,
+        "fin": 11.67
+      },
+      {
+        "p": "seguros",
+        "inicio": 11.67,
+        "fin": 12.128
+      },
+      {
+        "p": "en",
+        "inicio": 12.128,
+        "fin": 12.3
+      },
+      {
+        "p": "una",
+        "inicio": 12.3,
+        "fin": 12.529
+      },
+      {
+        "p": "oficina",
+        "inicio": 12.529,
+        "fin": 12.988
+      },
+      {
+        "p": "donde",
+        "inicio": 12.988,
+        "fin": 13.332
+      },
+      {
+        "p": "todos",
+        "inicio": 13.332,
+        "fin": 13.676
+      },
+      {
+        "p": "sonríen.",
+        "inicio": 13.676,
+        "fin": 14.134
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Tu esposa te muestra productos, como en un comercial.",
+    "inicio": 14.304,
+    "fin": 17.163,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 14.354,
+        "fin": 14.513
+      },
+      {
+        "p": "esposa",
+        "inicio": 14.513,
+        "fin": 14.885
+      },
+      {
+        "p": "te",
+        "inicio": 14.885,
+        "fin": 15.044
+      },
+      {
+        "p": "muestra",
+        "inicio": 15.044,
+        "fin": 15.468
+      },
+      {
+        "p": "productos,",
+        "inicio": 15.468,
+        "fin": 15.999
+      },
+      {
+        "p": "como",
+        "inicio": 15.999,
+        "fin": 16.264
+      },
+      {
+        "p": "en",
+        "inicio": 16.264,
+        "fin": 16.423
+      },
+      {
+        "p": "un",
+        "inicio": 16.423,
+        "fin": 16.582
+      },
+      {
+        "p": "comercial.",
+        "inicio": 16.582,
+        "fin": 17.113
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Tu mejor amigo siempre trae una lata en la mano.",
+    "inicio": 17.283,
+    "fin": 19.907,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 17.333,
+        "fin": 17.49
+      },
+      {
+        "p": "mejor",
+        "inicio": 17.49,
+        "fin": 17.806
+      },
+      {
+        "p": "amigo",
+        "inicio": 17.806,
+        "fin": 18.121
+      },
+      {
+        "p": "siempre",
+        "inicio": 18.121,
+        "fin": 18.542
+      },
+      {
+        "p": "trae",
+        "inicio": 18.542,
+        "fin": 18.805
+      },
+      {
+        "p": "una",
+        "inicio": 18.805,
+        "fin": 19.015
+      },
+      {
+        "p": "lata",
+        "inicio": 19.015,
+        "fin": 19.278
+      },
+      {
+        "p": "en",
+        "inicio": 19.278,
+        "fin": 19.436
+      },
+      {
+        "p": "la",
+        "inicio": 19.436,
+        "fin": 19.594
+      },
+      {
+        "p": "mano.",
+        "inicio": 19.594,
+        "fin": 19.857
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Pero tu mundo tiene reglas que nadie te explicó.",
+    "inicio": 20.027,
+    "fin": 22.715,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 20.077,
+        "fin": 20.346
+      },
+      {
+        "p": "tu",
+        "inicio": 20.346,
+        "fin": 20.508
+      },
+      {
+        "p": "mundo",
+        "inicio": 20.508,
+        "fin": 20.832
+      },
+      {
+        "p": "tiene",
+        "inicio": 20.832,
+        "fin": 21.155
+      },
+      {
+        "p": "reglas",
+        "inicio": 21.155,
+        "fin": 21.532
+      },
+      {
+        "p": "que",
+        "inicio": 21.532,
+        "fin": 21.748
+      },
+      {
+        "p": "nadie",
+        "inicio": 21.748,
+        "fin": 22.072
+      },
+      {
+        "p": "te",
+        "inicio": 22.072,
+        "fin": 22.233
+      },
+      {
+        "p": "explicó.",
+        "inicio": 22.233,
+        "fin": 22.665
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Le tienes pánico al agua desde que tu padre se ahogó.",
+    "inicio": 22.835,
+    "fin": 25.757,
+    "palabras": [
+      {
+        "p": "Le",
+        "inicio": 22.885,
+        "fin": 23.044
+      },
+      {
+        "p": "tienes",
+        "inicio": 23.044,
+        "fin": 23.417
+      },
+      {
+        "p": "pánico",
+        "inicio": 23.417,
+        "fin": 23.79
+      },
+      {
+        "p": "al",
+        "inicio": 23.79,
+        "fin": 23.95
+      },
+      {
+        "p": "agua",
+        "inicio": 23.95,
+        "fin": 24.216
+      },
+      {
+        "p": "desde",
+        "inicio": 24.216,
+        "fin": 24.536
+      },
+      {
+        "p": "que",
+        "inicio": 24.536,
+        "fin": 24.749
+      },
+      {
+        "p": "tu",
+        "inicio": 24.749,
+        "fin": 24.908
+      },
+      {
+        "p": "padre",
+        "inicio": 24.908,
+        "fin": 25.228
+      },
+      {
+        "p": "se",
+        "inicio": 25.228,
+        "fin": 25.388
+      },
+      {
+        "p": "ahogó.",
+        "inicio": 25.388,
+        "fin": 25.707
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "En la agencia, un póster muestra un avión partido por un rayo.",
+    "inicio": 25.877,
+    "fin": 29.184,
+    "palabras": [
+      {
+        "p": "En",
+        "inicio": 25.927,
+        "fin": 26.085
+      },
+      {
+        "p": "la",
+        "inicio": 26.085,
+        "fin": 26.243
+      },
+      {
+        "p": "agencia,",
+        "inicio": 26.243,
+        "fin": 26.663
+      },
+      {
+        "p": "un",
+        "inicio": 26.663,
+        "fin": 26.821
+      },
+      {
+        "p": "póster",
+        "inicio": 26.821,
+        "fin": 27.189
+      },
+      {
+        "p": "muestra",
+        "inicio": 27.189,
+        "fin": 27.61
+      },
+      {
+        "p": "un",
+        "inicio": 27.61,
+        "fin": 27.767
+      },
+      {
+        "p": "avión",
+        "inicio": 27.767,
+        "fin": 28.083
+      },
+      {
+        "p": "partido",
+        "inicio": 28.083,
+        "fin": 28.503
+      },
+      {
+        "p": "por",
+        "inicio": 28.503,
+        "fin": 28.713
+      },
+      {
+        "p": "un",
+        "inicio": 28.713,
+        "fin": 28.871
+      },
+      {
+        "p": "rayo.",
+        "inicio": 28.871,
+        "fin": 29.134
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Cada vez que intentas irte, algo falla.",
+    "inicio": 29.304,
+    "fin": 31.565,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 29.354,
+        "fin": 29.638
+      },
+      {
+        "p": "vez",
+        "inicio": 29.638,
+        "fin": 29.866
+      },
+      {
+        "p": "que",
+        "inicio": 29.866,
+        "fin": 30.093
+      },
+      {
+        "p": "intentas",
+        "inicio": 30.093,
+        "fin": 30.605
+      },
+      {
+        "p": "irte,",
+        "inicio": 30.605,
+        "fin": 30.89
+      },
+      {
+        "p": "algo",
+        "inicio": 30.89,
+        "fin": 31.174
+      },
+      {
+        "p": "falla.",
+        "inicio": 31.174,
+        "fin": 31.515
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Y la mujer que quiso advertirte desapareció esa noche.",
+    "inicio": 31.685,
+    "fin": 34.757,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 31.735,
+        "fin": 31.845
+      },
+      {
+        "p": "la",
+        "inicio": 31.845,
+        "fin": 32.011
+      },
+      {
+        "p": "mujer",
+        "inicio": 32.011,
+        "fin": 32.341
+      },
+      {
+        "p": "que",
+        "inicio": 32.341,
+        "fin": 32.561
+      },
+      {
+        "p": "quiso",
+        "inicio": 32.561,
+        "fin": 32.891
+      },
+      {
+        "p": "advertirte",
+        "inicio": 32.891,
+        "fin": 33.497
+      },
+      {
+        "p": "desapareció",
+        "inicio": 33.497,
+        "fin": 34.157
+      },
+      {
+        "p": "esa",
+        "inicio": 34.157,
+        "fin": 34.377
+      },
+      {
+        "p": "noche.",
+        "inicio": 34.377,
+        "fin": 34.707
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Pero un día, un foco cae del cielo frente a tu casa.",
+    "inicio": 34.877,
+    "fin": 37.8,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 34.927,
+        "fin": 35.204
+      },
+      {
+        "p": "un",
+        "inicio": 35.204,
+        "fin": 35.37
+      },
+      {
+        "p": "día,",
+        "inicio": 35.37,
+        "fin": 35.591
+      },
+      {
+        "p": "un",
+        "inicio": 35.591,
+        "fin": 35.758
+      },
+      {
+        "p": "foco",
+        "inicio": 35.758,
+        "fin": 36.034
+      },
+      {
+        "p": "cae",
+        "inicio": 36.034,
+        "fin": 36.256
+      },
+      {
+        "p": "del",
+        "inicio": 36.256,
+        "fin": 36.477
+      },
+      {
+        "p": "cielo",
+        "inicio": 36.477,
+        "fin": 36.809
+      },
+      {
+        "p": "frente",
+        "inicio": 36.809,
+        "fin": 37.197
+      },
+      {
+        "p": "a",
+        "inicio": 37.197,
+        "fin": 37.307
+      },
+      {
+        "p": "tu",
+        "inicio": 37.307,
+        "fin": 37.473
+      },
+      {
+        "p": "casa.",
+        "inicio": 37.473,
+        "fin": 37.75
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Tiene escrito el nombre de una estrella.",
+    "inicio": 37.92,
+    "fin": 39.968,
+    "palabras": [
+      {
+        "p": "Tiene",
+        "inicio": 37.97,
+        "fin": 38.262
+      },
+      {
+        "p": "escrito",
+        "inicio": 38.262,
+        "fin": 38.652
+      },
+      {
+        "p": "el",
+        "inicio": 38.652,
+        "fin": 38.798
+      },
+      {
+        "p": "nombre",
+        "inicio": 38.798,
+        "fin": 39.139
+      },
+      {
+        "p": "de",
+        "inicio": 39.139,
+        "fin": 39.285
+      },
+      {
+        "p": "una",
+        "inicio": 39.285,
+        "fin": 39.48
+      },
+      {
+        "p": "estrella.",
+        "inicio": 39.48,
+        "fin": 39.918
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Y lo peor es que la radio del auto narra cada paso que das.",
+    "inicio": 40.088,
+    "fin": 43.373,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 40.138,
+        "fin": 40.246
+      },
+      {
+        "p": "lo",
+        "inicio": 40.246,
+        "fin": 40.408
+      },
+      {
+        "p": "peor",
+        "inicio": 40.408,
+        "fin": 40.678
+      },
+      {
+        "p": "es",
+        "inicio": 40.678,
+        "fin": 40.84
+      },
+      {
+        "p": "que",
+        "inicio": 40.84,
+        "fin": 41.056
+      },
+      {
+        "p": "la",
+        "inicio": 41.056,
+        "fin": 41.218
+      },
+      {
+        "p": "radio",
+        "inicio": 41.218,
+        "fin": 41.542
+      },
+      {
+        "p": "del",
+        "inicio": 41.542,
+        "fin": 41.758
+      },
+      {
+        "p": "auto",
+        "inicio": 41.758,
+        "fin": 42.028
+      },
+      {
+        "p": "narra",
+        "inicio": 42.028,
+        "fin": 42.352
+      },
+      {
+        "p": "cada",
+        "inicio": 42.352,
+        "fin": 42.621
+      },
+      {
+        "p": "paso",
+        "inicio": 42.621,
+        "fin": 42.891
+      },
+      {
+        "p": "que",
+        "inicio": 42.891,
+        "fin": 43.107
+      },
+      {
+        "p": "das.",
+        "inicio": 43.107,
+        "fin": 43.323
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Doblas a la izquierda, y la radio lo dice primero.",
+    "inicio": 43.493,
+    "fin": 46.16,
+    "palabras": [
+      {
+        "p": "Doblas",
+        "inicio": 43.543,
+        "fin": 43.91
+      },
+      {
+        "p": "a",
+        "inicio": 43.91,
+        "fin": 44.015
+      },
+      {
+        "p": "la",
+        "inicio": 44.015,
+        "fin": 44.172
+      },
+      {
+        "p": "izquierda,",
+        "inicio": 44.172,
+        "fin": 44.696
+      },
+      {
+        "p": "y",
+        "inicio": 44.696,
+        "fin": 44.8
+      },
+      {
+        "p": "la",
+        "inicio": 44.8,
+        "fin": 44.958
+      },
+      {
+        "p": "radio",
+        "inicio": 44.958,
+        "fin": 45.272
+      },
+      {
+        "p": "lo",
+        "inicio": 45.272,
+        "fin": 45.429
+      },
+      {
+        "p": "dice",
+        "inicio": 45.429,
+        "fin": 45.691
+      },
+      {
+        "p": "primero.",
+        "inicio": 45.691,
+        "fin": 46.11
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Lo que no sabes es que eres el programa más visto.",
+    "inicio": 46.28,
+    "fin": 49.203,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 46.33,
+        "fin": 46.499
+      },
+      {
+        "p": "que",
+        "inicio": 46.499,
+        "fin": 46.725
+      },
+      {
+        "p": "no",
+        "inicio": 46.725,
+        "fin": 46.895
+      },
+      {
+        "p": "sabes",
+        "inicio": 46.895,
+        "fin": 47.233
+      },
+      {
+        "p": "es",
+        "inicio": 47.233,
+        "fin": 47.403
+      },
+      {
+        "p": "que",
+        "inicio": 47.403,
+        "fin": 47.628
+      },
+      {
+        "p": "eres",
+        "inicio": 47.628,
+        "fin": 47.911
+      },
+      {
+        "p": "el",
+        "inicio": 47.911,
+        "fin": 48.08
+      },
+      {
+        "p": "programa",
+        "inicio": 48.08,
+        "fin": 48.588
+      },
+      {
+        "p": "más",
+        "inicio": 48.588,
+        "fin": 48.814
+      },
+      {
+        "p": "visto.",
+        "inicio": 48.814,
+        "fin": 49.153
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Millones te miran comer, trabajar y dormir.",
+    "inicio": 49.323,
+    "fin": 51.883,
+    "palabras": [
+      {
+        "p": "Millones",
+        "inicio": 49.373,
+        "fin": 49.9
+      },
+      {
+        "p": "te",
+        "inicio": 49.9,
+        "fin": 50.076
+      },
+      {
+        "p": "miran",
+        "inicio": 50.076,
+        "fin": 50.427
+      },
+      {
+        "p": "comer,",
+        "inicio": 50.427,
+        "fin": 50.778
+      },
+      {
+        "p": "trabajar",
+        "inicio": 50.778,
+        "fin": 51.306
+      },
+      {
+        "p": "y",
+        "inicio": 51.306,
+        "fin": 51.423
+      },
+      {
+        "p": "dormir.",
+        "inicio": 51.423,
+        "fin": 51.833
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "La lluvia y hasta el sol se manejan desde una sala.",
+    "inicio": 52.003,
+    "fin": 54.755,
+    "palabras": [
+      {
+        "p": "La",
+        "inicio": 52.053,
+        "fin": 52.209
+      },
+      {
+        "p": "lluvia",
+        "inicio": 52.209,
+        "fin": 52.573
+      },
+      {
+        "p": "y",
+        "inicio": 52.573,
+        "fin": 52.677
+      },
+      {
+        "p": "hasta",
+        "inicio": 52.677,
+        "fin": 52.989
+      },
+      {
+        "p": "el",
+        "inicio": 52.989,
+        "fin": 53.145
+      },
+      {
+        "p": "sol",
+        "inicio": 53.145,
+        "fin": 53.353
+      },
+      {
+        "p": "se",
+        "inicio": 53.353,
+        "fin": 53.509
+      },
+      {
+        "p": "manejan",
+        "inicio": 53.509,
+        "fin": 53.925
+      },
+      {
+        "p": "desde",
+        "inicio": 53.925,
+        "fin": 54.237
+      },
+      {
+        "p": "una",
+        "inicio": 54.237,
+        "fin": 54.445
+      },
+      {
+        "p": "sala.",
+        "inicio": 54.445,
+        "fin": 54.705
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Y el creador te observa desde una luna falsa.",
+    "inicio": 54.875,
+    "fin": 57.456,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 54.925,
+        "fin": 55.035
+      },
+      {
+        "p": "el",
+        "inicio": 55.035,
+        "fin": 55.2
+      },
+      {
+        "p": "creador",
+        "inicio": 55.2,
+        "fin": 55.641
+      },
+      {
+        "p": "te",
+        "inicio": 55.641,
+        "fin": 55.807
+      },
+      {
+        "p": "observa",
+        "inicio": 55.807,
+        "fin": 56.248
+      },
+      {
+        "p": "desde",
+        "inicio": 56.248,
+        "fin": 56.579
+      },
+      {
+        "p": "una",
+        "inicio": 56.579,
+        "fin": 56.799
+      },
+      {
+        "p": "luna",
+        "inicio": 56.799,
+        "fin": 57.075
+      },
+      {
+        "p": "falsa.",
+        "inicio": 57.075,
+        "fin": 57.406
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "texto": "Entonces empiezas a probar.",
+    "inicio": 57.576,
+    "fin": 59.432,
+    "palabras": [
+      {
+        "p": "Entonces",
+        "inicio": 57.626,
+        "fin": 58.211
+      },
+      {
+        "p": "empiezas",
+        "inicio": 58.211,
+        "fin": 58.797
+      },
+      {
+        "p": "a",
+        "inicio": 58.797,
+        "fin": 58.927
+      },
+      {
+        "p": "probar.",
+        "inicio": 58.927,
+        "fin": 59.382
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "texto": "Cambias tu ruta, y el tráfico aparece de golpe.",
+    "inicio": 59.552,
+    "fin": 62.283,
+    "palabras": [
+      {
+        "p": "Cambias",
+        "inicio": 59.602,
+        "fin": 60.06
+      },
+      {
+        "p": "tu",
+        "inicio": 60.06,
+        "fin": 60.231
+      },
+      {
+        "p": "ruta,",
+        "inicio": 60.231,
+        "fin": 60.517
+      },
+      {
+        "p": "y",
+        "inicio": 60.517,
+        "fin": 60.631
+      },
+      {
+        "p": "el",
+        "inicio": 60.631,
+        "fin": 60.803
+      },
+      {
+        "p": "tráfico",
+        "inicio": 60.803,
+        "fin": 61.26
+      },
+      {
+        "p": "aparece",
+        "inicio": 61.26,
+        "fin": 61.718
+      },
+      {
+        "p": "de",
+        "inicio": 61.718,
+        "fin": 61.89
+      },
+      {
+        "p": "golpe.",
+        "inicio": 61.89,
+        "fin": 62.233
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "texto": "Detrás de un ascensor, hay gente con audífonos comiendo.",
+    "inicio": 62.403,
+    "fin": 65.475,
+    "palabras": [
+      {
+        "p": "Detrás",
+        "inicio": 62.453,
+        "fin": 62.831
+      },
+      {
+        "p": "de",
+        "inicio": 62.831,
+        "fin": 62.993
+      },
+      {
+        "p": "un",
+        "inicio": 62.993,
+        "fin": 63.155
+      },
+      {
+        "p": "ascensor,",
+        "inicio": 63.155,
+        "fin": 63.641
+      },
+      {
+        "p": "hay",
+        "inicio": 63.641,
+        "fin": 63.858
+      },
+      {
+        "p": "gente",
+        "inicio": 63.858,
+        "fin": 64.182
+      },
+      {
+        "p": "con",
+        "inicio": 64.182,
+        "fin": 64.398
+      },
+      {
+        "p": "audífonos",
+        "inicio": 64.398,
+        "fin": 64.938
+      },
+      {
+        "p": "comiendo.",
+        "inicio": 64.938,
+        "fin": 65.425
+      }
+    ]
+  },
+  {
+    "n": 23,
+    "texto": "Tu esposa te ofrece cacao…",
+    "inicio": 65.595,
+    "fin": 67.472,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 65.645,
+        "fin": 65.85
+      },
+      {
+        "p": "esposa",
+        "inicio": 65.85,
+        "fin": 66.328
+      },
+      {
+        "p": "te",
+        "inicio": 66.328,
+        "fin": 66.533
+      },
+      {
+        "p": "ofrece",
+        "inicio": 66.533,
+        "fin": 67.012
+      },
+      {
+        "p": "cacao…",
+        "inicio": 67.012,
+        "fin": 67.422
+      }
+    ]
+  },
+  {
+    "n": 24,
+    "texto": "mirando a una cámara.",
+    "inicio": 67.822,
+    "fin": 69.123,
+    "palabras": [
+      {
+        "p": "mirando",
+        "inicio": 67.872,
+        "fin": 68.33
+      },
+      {
+        "p": "a",
+        "inicio": 68.33,
+        "fin": 68.444
+      },
+      {
+        "p": "una",
+        "inicio": 68.444,
+        "fin": 68.673
+      },
+      {
+        "p": "cámara.",
+        "inicio": 68.673,
+        "fin": 69.073
+      }
+    ]
+  },
+  {
+    "n": 25,
+    "texto": "En la calle, un vagabundo tiene la cara de tu padre.",
+    "inicio": 69.243,
+    "fin": 71.974,
+    "palabras": [
+      {
+        "p": "En",
+        "inicio": 69.293,
+        "fin": 69.448
+      },
+      {
+        "p": "la",
+        "inicio": 69.448,
+        "fin": 69.603
+      },
+      {
+        "p": "calle,",
+        "inicio": 69.603,
+        "fin": 69.912
+      },
+      {
+        "p": "un",
+        "inicio": 69.912,
+        "fin": 70.067
+      },
+      {
+        "p": "vagabundo",
+        "inicio": 70.067,
+        "fin": 70.583
+      },
+      {
+        "p": "tiene",
+        "inicio": 70.583,
+        "fin": 70.892
+      },
+      {
+        "p": "la",
+        "inicio": 70.892,
+        "fin": 71.047
+      },
+      {
+        "p": "cara",
+        "inicio": 71.047,
+        "fin": 71.305
+      },
+      {
+        "p": "de",
+        "inicio": 71.305,
+        "fin": 71.46
+      },
+      {
+        "p": "tu",
+        "inicio": 71.46,
+        "fin": 71.615
+      },
+      {
+        "p": "padre.",
+        "inicio": 71.615,
+        "fin": 71.924
+      }
+    ]
+  },
+  {
+    "n": 26,
+    "texto": "Dos hombres se lo llevan antes del abrazo.",
+    "inicio": 72.094,
+    "fin": 74.462,
+    "palabras": [
+      {
+        "p": "Dos",
+        "inicio": 72.144,
+        "fin": 72.36
+      },
+      {
+        "p": "hombres",
+        "inicio": 72.36,
+        "fin": 72.792
+      },
+      {
+        "p": "se",
+        "inicio": 72.792,
+        "fin": 72.954
+      },
+      {
+        "p": "lo",
+        "inicio": 72.954,
+        "fin": 73.116
+      },
+      {
+        "p": "llevan",
+        "inicio": 73.116,
+        "fin": 73.494
+      },
+      {
+        "p": "antes",
+        "inicio": 73.494,
+        "fin": 73.818
+      },
+      {
+        "p": "del",
+        "inicio": 73.818,
+        "fin": 74.034
+      },
+      {
+        "p": "abrazo.",
+        "inicio": 74.034,
+        "fin": 74.412
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "texto": "Tu esposa, nerviosa.",
+    "inicio": 74.582,
+    "fin": 76.011,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 74.632,
+        "fin": 74.842
+      },
+      {
+        "p": "esposa,",
+        "inicio": 74.842,
+        "fin": 75.332
+      },
+      {
+        "p": "nerviosa.",
+        "inicio": 75.332,
+        "fin": 75.961
+      }
+    ]
+  },
+  {
+    "n": 28,
+    "texto": "Tu amigo, con un discurso ensayado.",
+    "inicio": 76.131,
+    "fin": 78.137,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 76.181,
+        "fin": 76.349
+      },
+      {
+        "p": "amigo,",
+        "inicio": 76.349,
+        "fin": 76.686
+      },
+      {
+        "p": "con",
+        "inicio": 76.686,
+        "fin": 76.91
+      },
+      {
+        "p": "un",
+        "inicio": 76.91,
+        "fin": 77.078
+      },
+      {
+        "p": "discurso",
+        "inicio": 77.078,
+        "fin": 77.582
+      },
+      {
+        "p": "ensayado.",
+        "inicio": 77.582,
+        "fin": 78.087
+      }
+    ]
+  },
+  {
+    "n": 29,
+    "texto": "La sala de control, sin dormir.",
+    "inicio": 78.257,
+    "fin": 80.049,
+    "palabras": [
+      {
+        "p": "La",
+        "inicio": 78.307,
+        "fin": 78.476
+      },
+      {
+        "p": "sala",
+        "inicio": 78.476,
+        "fin": 78.758
+      },
+      {
+        "p": "de",
+        "inicio": 78.758,
+        "fin": 78.927
+      },
+      {
+        "p": "control,",
+        "inicio": 78.927,
+        "fin": 79.378
+      },
+      {
+        "p": "sin",
+        "inicio": 79.378,
+        "fin": 79.604
+      },
+      {
+        "p": "dormir.",
+        "inicio": 79.604,
+        "fin": 79.999
+      }
+    ]
+  },
+  {
+    "n": 30,
+    "texto": "Y justo cuando juras que esta vez te vas…",
+    "inicio": 80.169,
+    "fin": 82.473,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 80.219,
+        "fin": 80.326
+      },
+      {
+        "p": "justo",
+        "inicio": 80.326,
+        "fin": 80.649
+      },
+      {
+        "p": "cuando",
+        "inicio": 80.649,
+        "fin": 81.025
+      },
+      {
+        "p": "juras",
+        "inicio": 81.025,
+        "fin": 81.348
+      },
+      {
+        "p": "que",
+        "inicio": 81.348,
+        "fin": 81.563
+      },
+      {
+        "p": "esta",
+        "inicio": 81.563,
+        "fin": 81.831
+      },
+      {
+        "p": "vez",
+        "inicio": 81.831,
+        "fin": 82.046
+      },
+      {
+        "p": "te",
+        "inicio": 82.046,
+        "fin": 82.208
+      },
+      {
+        "p": "vas…",
+        "inicio": 82.208,
+        "fin": 82.423
+      }
+    ]
+  },
+  {
+    "n": 31,
+    "texto": "¿Quién te va a dejar?",
+    "inicio": 82.823,
+    "fin": 84.06,
+    "palabras": [
+      {
+        "p": "¿Quién",
+        "inicio": 82.873,
+        "fin": 83.214
+      },
+      {
+        "p": "te",
+        "inicio": 83.214,
+        "fin": 83.384
+      },
+      {
+        "p": "va",
+        "inicio": 83.384,
+        "fin": 83.555
+      },
+      {
+        "p": "a",
+        "inicio": 83.555,
+        "fin": 83.669
+      },
+      {
+        "p": "dejar?",
+        "inicio": 83.669,
+        "fin": 84.01
+      }
+    ]
+  },
+  {
+    "n": 32,
+    "texto": "Se trata de El show de Truman.",
+    "inicio": 84.18,
+    "fin": 85.844,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 84.23,
+        "fin": 84.386
+      },
+      {
+        "p": "trata",
+        "inicio": 84.386,
+        "fin": 84.699
+      },
+      {
+        "p": "de",
+        "inicio": 84.699,
+        "fin": 84.856
+      },
+      {
+        "p": "El",
+        "inicio": 84.856,
+        "fin": 85.012
+      },
+      {
+        "p": "show",
+        "inicio": 85.012,
+        "fin": 85.273
+      },
+      {
+        "p": "de",
+        "inicio": 85.273,
+        "fin": 85.429
+      },
+      {
+        "p": "Truman.",
+        "inicio": 85.429,
+        "fin": 85.794
+      }
+    ]
+  },
+  {
+    "n": 33,
+    "texto": "Si fueras tú, ¿te quedarías en una vida perfecta…",
+    "inicio": 85.964,
+    "fin": 88.588,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 86.014,
+        "fin": 86.175
+      },
+      {
+        "p": "fueras",
+        "inicio": 86.175,
+        "fin": 86.551
+      },
+      {
+        "p": "tú,",
+        "inicio": 86.551,
+        "fin": 86.712
+      },
+      {
+        "p": "¿te",
+        "inicio": 86.712,
+        "fin": 86.873
+      },
+      {
+        "p": "quedarías",
+        "inicio": 86.873,
+        "fin": 87.41
+      },
+      {
+        "p": "en",
+        "inicio": 87.41,
+        "fin": 87.571
+      },
+      {
+        "p": "una",
+        "inicio": 87.571,
+        "fin": 87.786
+      },
+      {
+        "p": "vida",
+        "inicio": 87.786,
+        "fin": 88.055
+      },
+      {
+        "p": "perfecta…",
+        "inicio": 88.055,
+        "fin": 88.538
+      }
+    ]
+  },
+  {
+    "n": 34,
+    "texto": "o buscarías la verdad?",
+    "inicio": 88.938,
+    "fin": 90.389,
+    "palabras": [
+      {
+        "p": "o",
+        "inicio": 88.988,
+        "fin": 89.111
+      },
+      {
+        "p": "buscarías",
+        "inicio": 89.111,
+        "fin": 89.725
+      },
+      {
+        "p": "la",
+        "inicio": 89.725,
+        "fin": 89.909
+      },
+      {
+        "p": "verdad?",
+        "inicio": 89.909,
+        "fin": 90.339
+      }
+    ]
+  }
+]

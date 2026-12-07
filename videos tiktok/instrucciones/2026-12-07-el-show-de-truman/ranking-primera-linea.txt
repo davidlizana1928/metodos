@@ -1,0 +1,71 @@
+
+  "El show de Truman: 5.000 cámaras y él no lo sabe"
+  48 chars   score 98/100
+    x  mobile       a mobile feed shows about "El show de Truman: 5.000 cámaras y él..." - check the subject survives
+    ok              48 characters, inside the 60-character desktop cut
+    ok              carries a concrete figure (5.000)
+    ok              thumbnail and title carry different words
+
+  "Película de 1998 que hoy da más miedo: El show de Truman"
+  56 chars   score 98/100
+    x  mobile       a mobile feed shows about "Película de 1998 que hoy da más miedo:..." - check the subject survives
+    ok              56 characters, inside the 60-character desktop cut
+    ok              carries a concrete figure (1998)
+    ok              thumbnail and title carry different words
+
+  "El show de Truman explicada sin spoilers en 90 segundos"
+  55 chars   score 98/100
+    x  mobile       a mobile feed shows about "El show de Truman explicada sin..." - check the subject survives
+    ok              55 characters, inside the 60-character desktop cut
+    ok              carries a concrete figure (90)
+    ok              thumbnail and title carry different words
+
+  "El show de Truman: 30 años grabado sin saberlo"
+  46 chars   score 98/100
+    x  mobile       a mobile feed shows about "El show de Truman: 30 años grabado sin..." - check the subject survives
+    ok              46 characters, inside the 60-character desktop cut
+    ok              carries a concrete figure (30)
+    ok              thumbnail and title carry different words
+
+  "El show de Truman: todos actúan menos él"
+  40 chars   score 94/100
+    x  no-number    no number, date or name - the most reliable single fix
+    ok              40 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "El show de Truman: ¿y si tu vida fuera un reality?"
+  50 chars   score 84/100
+    x  mobile       a mobile feed shows about "El show de Truman: ¿y si tu vida fuera..." - check the subject survives
+    x  no-number    no number, date or name - the most reliable single fix
+    ok              50 characters, inside the 60-character desktop cut
+    ok              open question in the title
+    ok              thumbnail and title carry different words
+
+  "El show de Truman: la película que predijo tu vida en redes"
+  59 chars   score 80/100
+    x  mobile       a mobile feed shows about "El show de Truman: la película que..." - check the subject survives
+    x  no-number    no number, date or name - the most reliable single fix
+    ok              59 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Película para ver hoy: El show de Truman, sin spoilers"
+  54 chars   score 80/100
+    x  mobile       a mobile feed shows about "Película para ver hoy: El show de..." - check the subject survives
+    x  no-number    no number, date or name - the most reliable single fix
+    ok              54 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Por qué El show de Truman sigue siendo perturbadora"
+  51 chars   score 80/100
+    x  mobile       a mobile feed shows about "Por qué El show de Truman sigue siendo..." - check the subject survives
+    x  no-number    no number, date or name - the most reliable single fix
+    ok              51 characters, inside the 60-character desktop cut
+    ok              thumbnail and title carry different words
+
+  "Si te gustan los giros, mira El show de Truman"
+  46 chars   score 62/100
+    x  mobile       a mobile feed shows about "Si te gustan los giros, mira El show de..." - check the subject survives
+    x  no-number    no number, date or name - the most reliable single fix
+    x  duplicate    thumbnail repeats the title on te - the thumbnail should say what the title does not
+    ok              46 characters, inside the 60-character desktop cut
+

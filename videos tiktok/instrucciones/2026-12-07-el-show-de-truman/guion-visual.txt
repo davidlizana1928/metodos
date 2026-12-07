@@ -1,0 +1,54 @@
+GUION VISUAL
+El show de Truman (1998) / Duración aprox. 1:31 / Comedia dramática y ciencia ficción / 30 planos + sala
+
+PALETA: acento #ff6f5e, oscuro #13204a, claro #fff4dc · PORTAL: caramelo (#ffc46b, #e07a3c, #fff0cf)
+RITMO: un cambio visual cada 2,3 s
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad; código en motor-toon/proyectos/2026-12-07-el-show-de-truman/pelicula.js)
+- PROTA (tú): piel #f2c9a0, pelo castaño oscuro con flequillo, suéter verde azulado #2f9e8f, pantalón gris.
+- TU ESPOSA: pelo rubio ondulado, vestido rosado #ff8fb1; sonrisa de comercial.
+- TU MEJOR AMIGO: polera roja #e24b3b, siempre con una lata gris.
+- TU PADRE (vagabundo): barba y pelo grises, abrigo café.
+- EL CREADOR: calvo, barba blanca, lentes, ropa negra; en el corte final, silueta negra.
+- HOMBRES DE GRIS y OPERADOR (camisa azul).
+- ELLA (la que quiso advertirte): silueta negra sin rostro.
+
+ELEMENTOS RECURRENTES
+- Cámara oculta: caja gris con lente negra y luz roja que parpadea (calle frase 3, casa 5-6 y 23-27). Vuelve en «mirando a una cámara».
+- El foco con una estrella (frases 12-13).
+- El agua: orilla del mar (frases 8, 28, 30).
+
+LUGARES (4): calle de la isla (día, noche, orilla) · casa (cocina menta) · oficina/agencia (amarillo) · sala de control (azul noche; rojo en el cierre)
+
+PLANOS (frase → imagen literal · ícono · clave)
+3 calle: saludas a la vecina · burbuja corazón · misma
+4 oficina: escritorio y compañeros sonriendo · billete · sonríen
+5 casa: la esposa alza un producto · tv · comercial
+6 casa DETALLE: la lata en la mano del amigo · ! · lata
+7 calle: candado y ? · reglas
+8 orilla: retrocedes del agua, temblando · ! y burbuja corazón · agua
+9 agencia DETALLE: póster del avión partido por un rayo · flecha abajo · rayo
+10 calle ráfaga: el bus, el auto con humo, el pasaje roto · ! · falla
+11 calle noche: silueta que se desvanece · ? · desapareció
+12 calle: el foco cae, temblor y golpe · ! · cielo
+13 calle DETALLE: el foco con la estrella · estrella
+14 auto: radio con onda · burbuja ! · narra
+15 calle: el auto dobla, flecha a la izquierda · ! · primero
+16 control: muro de monitores con tu cara · tv y flecha arriba · visto (silencio)
+17 control: contador de millones · cerebro · dormir
+18 control: operador maneja sol y lluvia · flecha abajo · sala
+19 control: el creador frente a la luna falsa · ? · falsa
+20 calle: bombilla · probar
+21 calle: cuatro autos aparecen de golpe · ! · golpe
+22 edificio: se abre el ascensor, gente con audífonos comiendo · ! · audífonos
+23 casa: la esposa ofrece cacao · burbuja corazón · cacao
+24 casa DETALLE: la esposa mira la cámara oculta · ! · cámara
+25 calle: el vagabundo con la cara de tu padre · corazón · padre
+26 calle: dos hombres de gris se lo llevan · flecha abajo · abrazo
+27 casa: la esposa nerviosa, sudor · ! · nerviosa
+28 orilla noche DETALLE: el amigo habla con audífono en la oreja · burbuja ! · ensayado
+29 control: operadores con ojeras y reloj · control
+30 orilla noche: FOCO teatral sobre ti · vas
+31 control rojo: silueta del creador · ? · dejar (silencio)
+32-34 sala: título en el televisor con estática y pregunta final
