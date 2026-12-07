@@ -1,0 +1,139 @@
+{
+ "ganador": {
+  "gancho": "Imagina que todos te quieren muerto… y tú no recuerdas por qué.",
+  "ingles": "Imagine everyone wants you dead… and you can't remember why.",
+  "puntaje": 52,
+  "banda": "WEAK",
+  "formula": "Unclassified",
+  "puntaje_es": 34,
+  "propiedades": {
+   "SPECIFICITY": 34,
+   "ADDRESS": 96,
+   "STAKES": 48,
+   "CURIOSITY": 41,
+   "BREVITY": 100
+  }
+ },
+ "ranking": [
+  {
+   "gancho": "Imagina que todos te quieren muerto… y tú no recuerdas por qué.",
+   "ingles": "Imagine everyone wants you dead… and you can't remember why.",
+   "puntaje": 52,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 48,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que todos te quieren muerto, pero tú ni siquiera sabes tu nombre.",
+   "ingles": "Imagine everyone wants you dead, but you don't even know your own name.",
+   "puntaje": 52,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 48,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que no sabes quién eres, pero sabes pelear como un asesino.",
+   "ingles": "Imagine you don't know who you are, but you fight like a trained killer.",
+   "puntaje": 44,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 29,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que la CIA te entrenó para matar… y tú lo olvidaste todo.",
+   "ingles": "Imagine the CIA trained you to kill… and you forgot everything.",
+   "puntaje": 43,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 40,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que despiertas en el mar con dos balas en la espalda… y sin recordar tu nombre.",
+   "ingles": "Imagine you wake up at sea with two bullets in your back… and no memory of your name.",
+   "puntaje": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que abres tu caja fuerte y encuentras seis pasaportes con tu cara.",
+   "ingles": "Imagine you open your safe and find six passports with your face.",
+   "puntaje": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que despiertas sin memoria y tres asesinos ya vienen por ti.",
+   "ingles": "Imagine you wake up with no memory and three assassins are already coming for you.",
+   "puntaje": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que en tu cadera llevas escondido el número de una cuenta secreta en Suiza.",
+   "ingles": "Imagine a secret Swiss bank account number is hidden inside your hip.",
+   "puntaje": 35,
+   "banda": "WEAK",
+   "formula": "The Insider",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 24,
+    "ADDRESS": 46,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}
