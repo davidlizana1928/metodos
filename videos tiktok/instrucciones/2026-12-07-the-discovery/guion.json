@@ -1,0 +1,130 @@
+{
+ "titulo": "The Discovery",
+ "anio": 2017,
+ "tipo": "película",
+ "animo": "misterio",
+ "paleta": {
+  "a": "#120e1c",
+  "b": "#3a4a6a",
+  "acento": "#f2a65a"
+ },
+ "reparto": {
+  "tu": "hombre barba pelo=corto colorPelo=castano ropa=#4a6a3a saco=#4a6a3a panuelo=#b8862a pantalon=#2a2a36 piel=#f0c6a4",
+  "padre": "anciano barba lentes colorPelo=blanco ropa=#e8e4da saco=#2a2a36 pantalon=#2a2a36 piel=#f2cdb2",
+  "mujer": "mujer pelo=corto colorPelo=rubio ropa=#2a2a36 pantalon=#3a3a42 piel=#f3d0b4",
+  "hermano": "hombre pelo=corto colorPelo=castano ropa=#7a8a9a pantalon=#7a8a9a piel=#f0c6a4",
+  "seguidora": "mujer pelo=largo colorPelo=negro ropa=#7a8a9a pantalon=#7a8a9a piel=#d8a47e"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que tu padre construye una máquina que graba lo que ves al morir.",
+   "clave": "LA MÁQUINA",
+   "kicker": "IMAGINA QUE…",
+   "escena": "nave noche | tu:parado:sorpresa@-0.35, padre:parado:decidido@0.35 | | general temblor"
+  },
+  {
+   "texto": "Hace dos años, él demostró que existe vida después de la muerte.",
+   "clave": "EL DESCUBRIMIENTO",
+   "inserto": "titular EXISTE VIDA DESPUÉS DE LA MUERTE",
+   "escena": "aula dia | padre:hablar:decidido@-0.3 | pizarra@-0.95 | medio"
+  },
+  {
+   "texto": "Desde entonces, cuatro millones de personas deciden irse antes de tiempo.",
+   "clave": "4 MILLONES",
+   "inserto": "dato 4 millones",
+   "escena": "ciudad noche | tu:caminar:triste@-0.4> | sombra@-0.95 | lateral"
+  },
+  {
+   "texto": "Tú eres neurólogo, y culpas a tu padre por cada una de esas vidas.",
+   "clave": "LA CULPA",
+   "kicker": "EL PROBLEMA",
+   "escena": "hospital dia | tu:pensar:triste@-0.2 | | primer_plano"
+  },
+  {
+   "texto": "Pero un día tomas un ferry desde el puerto hasta la isla donde él se esconde.",
+   "clave": "LA ISLA",
+   "inserto": "mapa Puerto>Isla",
+   "escena": "playa dia | tu:parado:decidido@-0.15, mujer:parado:triste@-0.6 | | general"
+  },
+  {
+   "texto": "A bordo conoces a una mujer misteriosa que parece no tener a nadie.",
+   "clave": "ELLA",
+   "escena": "playa dia | mujer:parado:triste@0.35<, tu:hablar:neutral@-0.35> | | general"
+  },
+  {
+   "texto": "En la isla, tu padre vive rodeado de seguidores vestidos todos iguales.",
+   "clave": "SEGUIDORES",
+   "escena": "sala dia | padre:parado:neutral@0, seguidora:parado:neutral@-0.55, tu:parado:sorpresa@0.55< | | general"
+  },
+  {
+   "texto": "Pero a él no le basta con probarlo: quiere ver qué hay del otro lado.",
+   "clave": "EL OTRO LADO",
+   "escena": "nave noche | padre:senalar:decidido@-0.2 | | contrapicado"
+  },
+  {
+   "texto": "Ahí descubres que su máquina lee el cerebro de un cuerpo que acaba de morir.",
+   "clave": "EL CEREBRO",
+   "inserto": "pulso",
+   "escena": "nave noche | padre:parado:decidido@-0.15, tu:parado:miedo@-0.6 | | general"
+  },
+  {
+   "texto": "Y lo peor es que necesita un cuerpo para probarla.",
+   "clave": "UN CUERPO",
+   "kicker": "LO PEOR",
+   "escena": "hospital noche | tu:miedo:miedo@-0.35, hermano:linterna:miedo@0.35 | | picado temblor"
+  },
+  {
+   "texto": "Esa noche, tú y tu hermano sacan uno de la morgue a escondidas.",
+   "clave": "LA MORGUE",
+   "inserto": "documento MORGUE",
+   "escena": "hospital noche | tu:linterna:miedo@-0.15, hermano:parado:miedo@-0.6 | | general"
+  },
+  {
+   "texto": "Lo conectan a la máquina, y la pantalla se queda en negro.",
+   "clave": "EN NEGRO",
+   "escena": "nave noche | tu:parado:miedo@-0.35, padre:parado:triste@0.35 | | general"
+  },
+  {
+   "texto": "Tu padre se rinde, pero tú vuelves solo al laboratorio.",
+   "clave": "SOLO",
+   "escena": "nave noche | tu:buscar:sorpresa@-0.2 | | orbitar"
+  },
+  {
+   "texto": "Revisas la grabación y aparece una imagen que no debería existir.",
+   "clave": "LA IMAGEN",
+   "inserto": "foto LA IMAGEN",
+   "escena": "nave noche | tu:sorpresa:sorpresa@-0.3 | | primer_plano"
+  },
+  {
+   "texto": "Es un recuerdo, pero no pertenece a la vida del muerto.",
+   "clave": "UN RECUERDO",
+   "escena": "espacio noche | tu:flotar:sorpresa | | general"
+  },
+  {
+   "texto": "Mientras tanto, la mujer del ferry se acerca a ti, y guarda un secreto.",
+   "clave": "UN SECRETO",
+   "escena": "playa noche | mujer:parado:triste@-0.35>, tu:parado:neutral@0.35< | | lateral"
+  },
+  {
+   "texto": "Entonces entiendes que el más allá podría no ser lo que todos creen.",
+   "clave": "NO ES LO QUE CREES",
+   "escena": "espacio noche | tu:pensar:sorpresa@-0.2 | | contrapicado"
+  },
+  {
+   "texto": "Y justo cuando reconoces a la persona de ese recuerdo…",
+   "clave": "¿QUIÉN ES?",
+   "escena": "nave noche | tu:sorpresa:sorpresa@-0.1 | | acercar temblor"
+  },
+  {
+   "texto": "Se trata de The Discovery, una película de ciencia ficción que te deja pensando por días.",
+   "titulo": true,
+   "escena": "espacio noche | tu:parado:decidido | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿querrías saber qué hay después de la muerte?",
+   "clave": "¿QUERRÍAS SABER?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "playa noche | tu:pensar:decidido@-0.2, mujer:parado:neutral@0.4 | | acercar"
+  }
+ ]
+}
