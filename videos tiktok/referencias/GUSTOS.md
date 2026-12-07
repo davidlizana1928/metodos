@@ -110,3 +110,18 @@ Plantilla:
   - **Un fondo plano de color distinto por lugar**; remolino del portal en colores caramelo.
   - **Cierre:** título en un televisor con estática y la pregunta final en la sala.
 - Pasa al estilo como: ESTILO v2.5 (§0, «Formato ref08»). En código: `motor-toon/plantilla/iconos.js` (íconos), `motor.js` (protagonista asomado, televisor con estática, portal caramelo, `T(frase, palabra)`), `nuevo.py` (un plano por frase) y `revisar.py` (frases sin plano o sin clave).
+
+## ref09 · 2026-12-07-ref09.mp4 · 07-12-2026
+- Te gusta: **pendiente** (falta que indiques qué te gusta de este video).
+- Medición: 431 s (7 min 11 s), 576×1022, con audio. Es un video largo; no se midió nada más todavía.
+- Pasa al estilo como: **pendiente** de confirmar.
+
+## ref10 · 2026-12-07-ref10.mp4 · 07-12-2026
+- Te gusta: **pendiente** (falta que indiques qué te gusta de este video).
+- Medición: 74,8 s, 576×1024 (9:16), con audio.
+- Pasa al estilo como: **pendiente** de confirmar.
+
+## Contexto de capturas · 07-12-2026 (no son referencias de video)
+- **Popularidad de búsqueda de «películas»:** 18,5 mil, global, últimos 7 días (curva entre 5.500 y 22 mil). Hay 1.215 creadores que también publicaron sobre el tema.
+- **Consejo que da TikTok a creadores:** elige un tema que te interese; empieza con una introducción que muestre tu estilo único; elige títulos y miniaturas que representen fielmente tu contenido.
+- **Canal de referencia (@rec_peliseries, «Series y películas»):** 65 siguiendo, 3 seguidores, 360 me gusta. Bio: «Reseñas de películas sin spoilers · Imagina que… · Cine narrado con IA». Sus videos son miniaturas de la sala de cine con el título en un cartel: *El juego del calamar*, *El renacido*, *Logan*, *Bohemian Rhapsody*, *Perdida*, *Gravedad*, *Sueño de fuga*, *Intocable*, *The Discovery*. Las vistas visibles van de 27 a 365.
