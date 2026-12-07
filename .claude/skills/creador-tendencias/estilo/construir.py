@@ -177,11 +177,52 @@ def parse_pj(desc):
     return o
 
 
+# Personajes ficticios (juguetes, héroes, mutantes, criaturas, animales): aluden al original sin copiarlo,
+# pero con rasgos suficientes para no confundirse con una persona común.
+DISTINTIVOS = {"capa", "antifaz", "mascara", "emblema", "forma", "armadura", "reactor", "aura", "brillo", "guantes", "botas",
+               "cinturon", "sombrero", "panuelo", "estampado", "juguete", "robot", "alas", "cola", "orejas", "hocico",
+               "bigotes", "cuernos", "colmillos", "un_ojo", "antena", "capucha", "cicatriz", "arma", "panel", "pelaje", "casco"}
+FANTASIA = DISTINTIVOS - {"guantes", "botas", "cinturon", "sombrero", "panuelo", "estampado", "cicatriz", "casco", "capucha"}
+MIN_RASGOS = 4
+
+
+def rasgos(o):
+    r = {k for k in o if k in DISTINTIVOS}
+    if piel_no_humana(o.get("piel")):
+        r.add("piel")  # verde, azul, gris...
+    return r
+
+
+def piel_no_humana(c):
+    c = str(c or "")
+    if not re.fullmatch(r"#[0-9a-fA-F]{6}", c):
+        return False
+    r, g, b = (int(c[k:k + 2], 16) for k in (1, 3, 5))
+    return not (r > g > b and r - b > 25)  # los tonos de piel humanos van de rojo a amarillo
+
+
+def ficticio(o):
+    return bool(o.get("ficticio") or FANTASIA & set(o))
+
+
+def revisar_reparto(g):
+    """Error si un personaje ficticio tiene menos de 4 rasgos distintivos."""
+    err = []
+    for rol, d in (g.get("reparto") or {}).items():
+        o = parse_pj(d)
+        if o["tipo"] not in TIPOS:
+            err.append(f"reparto «{rol}»: tipo «{o['tipo']}» no existe")
+        if ficticio(o) and len(rasgos(o)) < MIN_RASGOS:
+            err.append(f"reparto «{rol}»: personaje ficticio poco detallado ({len(rasgos(o))} rasgos: "
+                       f"{', '.join(sorted(rasgos(o))) or 'ninguno'}; mínimo {MIN_RASGOS} de silueta, colores, accesorio y rostro)")
+    return err
+
+
 def escenas(g):
     """Convierte 'lugar flags | pj:pose:emoción@x>, ... | prop@x, ... | cámara [temblor]' en dicts.
     Devuelve (escenas, errores). Si una frase no trae escena, repite la anterior con otra cámara."""
     reparto = {k: parse_pj(v) for k, v in (g.get("reparto") or {}).items()}
-    out, errores, previa = [], [], None
+    out, errores, previa = [], revisar_reparto(g), None
     for i, f in enumerate(g["frases"]):
         txt = f.get("escena")
         if not txt:
@@ -266,6 +307,12 @@ REGLAS = [
     (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",), roles=("hijo", "nino")), "el hijo o un niño en escena"),
     (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
     (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
+    (r"juguete", lambda e: _tiene(e, attr="juguete"), "un personaje juguete (atributo juguete)"),
+    (r"\brobot|androide|cyborg|máquina", lambda e: _tiene(e, attr="robot") or _tiene(e, attr="reactor"), "un robot (atributo robot)"),
+    (r"superh[eé]roe|poderes?\b|\bh[eé]roes?\b", lambda e: any(o.get(a) for o in e["personajes"] for a in ("capa", "antifaz", "mascara", "armadura", "aura", "brillo")), "un héroe con capa, antifaz, máscara, armadura, aura o brillo"),
+    (r"mutante", lambda e: any(o.get("aura") or o.get("brillo") or o.get("arma") == "garras" or piel_no_humana(o.get("piel")) for o in e["personajes"]), "un mutante con aura, brillo, garras o piel de color"),
+    (r"monstruo|criatura|bestia|alien", lambda e: any(o.get(a) for o in e["personajes"] for a in ("cuernos", "colmillos", "un_ojo", "cola", "antena")), "una criatura con cuernos, colmillos, un ojo, cola o antenas"),
+    (r"\b(perr|gat|conej|zorr|ratón|oso\b|osa\b|lobo)", lambda e: any(o.get("orejas") or o.get("hocico") for o in e["personajes"]), "el animal (orejas u hocico)"),
     (r"noche", lambda e: e["noche"], "de noche"),
     (r"llor", lambda e: _tiene(e, pose="llorar"), "alguien llorando"),
     (r"tel[eé]fono|llamada", lambda e: _tiene(e, pose="telefono"), "alguien al teléfono"),
