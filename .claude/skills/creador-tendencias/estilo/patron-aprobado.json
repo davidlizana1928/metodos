@@ -1,0 +1,146 @@
+{
+ "titulo": "Beetlejuice",
+ "anio": 1988,
+ "tipo": "película",
+ "animo": "comedia",
+ "paleta": {
+  "a": "#140f1e",
+  "b": "#4a3a6a",
+  "acento": "#9be15a"
+ },
+ "reparto": {
+  "esposo_vivo": "hombre pelo=corto colorPelo=castano ropa=#7a8a5a pantalon=#4a4a52 piel=#f0c6a4",
+  "esposa_viva": "mujer pelo=largo colorPelo=castano ropa=#c8a46a pantalon=#5a4a3a piel=#f3d0b4",
+  "esposo": "hombre ficticio cola=#cfe2ea aura=#8fe8ff brillo=#bff6ff piel=#cfe2ea ropa=#7a8a5a pantalon=#4a4a52",
+  "esposa": "mujer ficticio cola=#d8dcee aura=#c8a8ff brillo=#e8d8ff piel=#d8dcee ropa=#c8a46a pantalon=#5a4a3a",
+  "exorcista": "hombre ficticio estampado=rayas estampadoColor=#1a1a1a ropa=#f2f2ea pantalon=#2a2a2a pelo=rizado colorPelo=#9ab84a piel=#dfe6c8 colmillos cicatriz brillo=#c8ff5a",
+  "funcionaria": "anciana ficticio piel=#c8d4c0 cicatriz aura=#9aa89a brillo=#e8f0d0 saco=#3a3a42 ropa=#6a6a72 colorPelo=rojo",
+  "padre": "hombre lentes colorPelo=negro ropa=#e8e4da saco=#2a2a36 pantalon=#2a2a36 piel=#f2cdb2",
+  "madre": "mujer pelo=largo colorPelo=rojo ropa=#c42828 pantalon=#1a1a1a piel=#f3d0b4",
+  "chica": "mujer escala=0.9 pelo=corto colorPelo=negro ropa=#1a1a1a pantalon=#1a1a1a piel=#f4e0d4"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que mueres y tu castigo es 125 años con extraños en tu casa.",
+   "clave": "125 AÑOS",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "dato 125 años",
+   "escena": "sala noche | esposo:flotar:miedo@-0.45 | puerta@-0.95 | general temblor"
+  },
+  {
+   "texto": "Vives con tu esposa en una vieja mansión sobre la colina del pueblo.",
+   "clave": "TU CASA",
+   "escena": "calle dia | esposo_vivo:caminar:feliz@-0.35>, esposa_viva:caminar:feliz@0.3> | | general"
+  },
+  {
+   "texto": "Pero un día, por esquivar a un animal, tu auto cae al río.",
+   "clave": "AL RÍO",
+   "inserto": "titular AUTO CAE AL RÍO",
+   "escena": "carretera tarde | esposo_vivo:parado:miedo@-0.15, esposa_viva:miedo:miedo@-0.6 | auto@-0.9 | general temblor"
+  },
+  {
+   "texto": "Despiertas en tu sala, empapado, y descubres que nadie en el pueblo te ve.",
+   "clave": "NADIE TE VE",
+   "escena": "sala noche | esposo:parado:sorpresa@-0.4, esposa:parado:miedo@0.4 | | general"
+  },
+  {
+   "texto": "Sobre la mesa aparece un libro: el manual para los recién fallecidos.",
+   "clave": "EL MANUAL",
+   "inserto": "documento FALLECIDOS",
+   "escena": "sala noche | esposo:pensar:sorpresa@-0.3 | | orbitar"
+  },
+  {
+   "texto": "Ahora estás muerto, y tu esposa también.",
+   "clave": "MUERTOS",
+   "kicker": "EL PROBLEMA",
+   "escena": "dormitorio noche | esposo:parado:triste@-0.4, esposa:llorar:triste@0.4 | | general"
+  },
+  {
+   "texto": "Intentas salir por la puerta, pero afuera hay un desierto de otro mundo.",
+   "clave": "OTRO MUNDO",
+   "escena": "espacio noche | esposo:miedo:miedo | sombra@0.7 | contrapicado temblor"
+  },
+  {
+   "texto": "Entonces una familia ruidosa de la ciudad se muda a tu mansión.",
+   "clave": "INVASORES",
+   "inserto": "mapa Ciudad>Mansión",
+   "escena": "sala dia | esposo:parado:sorpresa@-0.4, madre:senalar:feliz@0.15 | | general"
+  },
+  {
+   "texto": "La dueña nueva quiere convertir tu hogar en una galería rara.",
+   "clave": "TU HOGAR",
+   "escena": "sala dia | madre:senalar:feliz@-0.5>, padre:parado:neutral@0.05, esposo:gritar:enojo@0.55< | | general"
+  },
+  {
+   "texto": "Por eso vas a una oficina del más allá a pedir ayuda.",
+   "clave": "MÁS ALLÁ",
+   "escena": "comisaria noche | esposo:caminar:decidido@-0.35>, funcionaria:parado:neutral@0.4< | pizarra@0.8 | lateral"
+  },
+  {
+   "texto": "La funcionaria es clara: no salir, asustar a los vivos y esperar.",
+   "clave": "LAS REGLAS",
+   "inserto": "lista no salir;asustar;esperar",
+   "escena": "comisaria noche | esposo:sentado:miedo@-0.1, funcionaria:hablar:enojo@-0.55 | | general"
+  },
+  {
+   "texto": "Esa noche te pones una sábana y aúllas en el pasillo.",
+   "clave": "LA SÁBANA",
+   "escena": "dormitorio noche | esposo:sorpresa:grito@-0.2 | puerta@0.6 | acercar"
+  },
+  {
+   "texto": "Pero la única que te ve es la chica de negro que vive arriba.",
+   "clave": "ELLA TE VE",
+   "inserto": "foto LA CHICA DE NEGRO",
+   "escena": "dormitorio noche | esposo:parado:sorpresa@-0.1, chica:parado:neutral@-0.55> | | general"
+  },
+  {
+   "texto": "Ella encontró tu manual y quiere ser tu amiga.",
+   "clave": "TU AMIGA",
+   "escena": "dormitorio noche | chica:hablar:feliz@0.3<, esposo:pensar:sorpresa@-0.3> | | picado"
+  },
+  {
+   "texto": "En la cena, haces que todos bailen poseídos por una canción.",
+   "clave": "POSEÍDOS",
+   "escena": "comedor noche | esposo:flotar:feliz@0, padre:flotar:sorpresa@-0.62, madre:flotar:grito@0.62 | mesa@0 | general"
+  },
+  {
+   "texto": "Lo peor: en vez de huir, quieren venderte como atracción turística.",
+   "clave": "ATRACCIÓN",
+   "kicker": "LO PEOR",
+   "inserto": "titular VENDEN ATRACCIÓN TURÍSTICA",
+   "escena": "sala dia | esposo:parado:miedo@-0.1, padre:hablar:feliz@-0.55> | | general"
+  },
+  {
+   "texto": "Entonces ves el anuncio de un exorcista que echa a los vivos.",
+   "clave": "EL EXORCISTA",
+   "escena": "sotano noche | exorcista:hablar:feliz@0.3<, esposo:pensar:sorpresa@-0.35> | | orbitar"
+  },
+  {
+   "texto": "Para llamarlo, solo debes decir su nombre tres veces.",
+   "clave": "TRES VECES",
+   "inserto": "dato 3 veces",
+   "escena": "sotano noche | esposo:hablar:miedo@-0.3 | sombra@-0.9 | primer_plano"
+  },
+  {
+   "texto": "Tu esposa te ruega que no lo hagas: es un demonio sin control.",
+   "clave": "UN DEMONIO",
+   "escena": "sotano noche | esposa:miedo:miedo@0.3<, esposo:pensar:decidido@-0.3> | | medio"
+  },
+  {
+   "texto": "Y justo cuando su nombre sale por tercera vez de tu boca…",
+   "clave": "TERCERA VEZ",
+   "escena": "sotano noche | exorcista:parado:feliz@0.4<, esposo:miedo:miedo@-0.4> | sombra@0.9 | acercar temblor"
+  },
+  {
+   "texto": "Se trata de Beetlejuice, una comedia de terror tan rara como genial.",
+   "titulo": true,
+   "escena": "calle noche | esposo:parado:decidido@-0.3, esposa:parado:feliz@0.3 | arbol@0.8 | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿llamarías al demonio para recuperar tu hogar?",
+   "clave": "¿LO LLAMARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sala noche | esposo:pensar:decidido@-0.2, exorcista:parado:feliz@0.4 | | acercar"
+  }
+ ]
+}

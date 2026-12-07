@@ -21,7 +21,7 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
 ## 0. Reglas que no se negocian
 
 - 🎬 **Películas y series.** Una serie se reseña igual que una película: con su sinopsis general (temporada 1 o la más conocida).
-- 🚫 **No repetir.** Ninguna película ni serie de `videos tiktok/peliculas-usadas.txt` (registro común con todas las reseñas ya hechas), ni otra entrega de la misma saga, ni el mismo ángulo de `historial.md` en los últimos 30 días.
+- 🚫 **No repetir.** Ninguna película ni serie ya hecha, ni otra entrega de la misma saga, ni el mismo ángulo de `historial.md` en los últimos 30 días. Las ya hechas están en `videos tiktok/peliculas-usadas.txt` (registro común: lista del usuario, publicadas en el canal y reservas de las tareas) y en las carpetas de `videos tiktok/instrucciones/` y `exportables/`; `registro.py` revisa las tres fuentes.
   - Antes de puntuar, descarta las usadas: `python3 -I "videos tiktok/registro.py" libre "<Título en Chile>" "<Título original>"`.
   - Al elegir, reserva de inmediato: `python3 -I "videos tiktok/registro.py" reservar "<Título en Chile> | <Título original> | <Año>" "<AAAA-MM-DD HH:MM>"`, y haz commit y push solo de ese archivo antes del guion.
   - Al terminar: `python3 -I "videos tiktok/registro.py" estado "<Título en Chile>" "video ok <AAAA-MM-DD HH:MM>"` (o «sin video: <motivo>»).
@@ -29,6 +29,20 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
 - 🎞️ **Sin material de las obras** (derechos de autor): ni escenas, ni pósters, ni logos, ni música de la película. El video es tipografía, luz y sonido propios.
 - 🧾 **Sin nombres de personas reales** (actores, directores) ni de personajes en la voz o en pantalla; un personaje icónico se describe. Los nombres de personajes solo pueden ir en la descripción.
 - ⏱️ **Duración:** 70–90 s, 9:16. Un video de menos de 61 s no se entrega.
+
+## 0 b. Estilo aprobado y gustos del usuario
+
+- 🏆 **Video patrón: *Beetlejuice* (07-12-2026), aprobado por el usuario como «el resultado que busco».** Su guion está en `estilo/patron-aprobado.json`. Cada video nuevo sigue ese nivel: «Imagina que…» con cifra concreta, hilo de causa y efecto, una escena por frase con cambio de cámara, 8 insertos ligados, personajes ficticios detallados, título completo, 75-85 s. Las referencias **suman detalles, no cambian el estilo**.
+- 📂 **Referencias:** `videos tiktok/referencias/` (videos que sube el usuario) y `referencias/GUSTOS.md` (qué le gusta de cada uno). Léelo antes de las ideas. Lo que ya se aplica en este estilo:
+  - Estructura «Imagina que…» → «Se trata de…», sin nombres de personajes, sin spoilers (ref01, ref06).
+  - Explicar con la paradoja o el resultado primero y luego el porqué, un hecho por frase con giros en «pero» (ref02).
+  - Una imagen literal por frase y apoyos gráficos que explican: insertos con cifras, reloj, ruta, documento (ref02, ref06, ref08).
+  - Colores vivos en la paleta y el acento (ref02); un lugar con su color propio y coherente en todo el video (ref03, ref08).
+  - Hilo que retiene después del gancho y un mismo personaje siempre igual: protagonista ancla (ref03, ref05, ref08).
+  - Voz continua, sin silencios largos (ref01, ref04, ref05); cambio de escena en cada frase (ref06).
+  - Sin imágenes, pósters ni logos de la película (ref07).
+- 🆕 **Referencias nuevas:** al empezar corre `python3 -I .claude/skills/creador-tendencias/referencias.py`. Si lista `NUEVA` o `PENDIENTE`, sigue con el estilo aprobado y pide en la entrega, en una línea, qué le gusta de esa referencia. Nunca cambies el estilo por una referencia sin que el usuario diga qué le gusta.
+- ✍️ **Cuando el usuario diga qué le gusta:** agrega la entrada en `GUSTOS.md` (plantilla del archivo) y aplica solo lo compatible con el Toon de cine; el cambio a la skill va por pull request a `main`.
 
 ## 1. Formato: 80% fijo, 20% variable
 
@@ -139,6 +153,7 @@ Para cada video:
 - 📝 El texto de publicación en `videos tiktok/exportables/AAAA-MM-DD-titulo.txt`.
 - 🧾 Una línea nueva en `videos tiktok/historial.md`.
 - 📌 Un resumen de 3 líneas: qué se publicó, por qué (puntaje y tendencia) y qué avisos quedaron.
+- 🆕 Si `referencias.py` listó referencias nuevas o pendientes, una línea: «¿Qué te gusta de <archivo>?».
 
 ## 6. Ejecución programada («2 Videos YouTube»: 5:42 y 6:42, hora de Chile)
 
