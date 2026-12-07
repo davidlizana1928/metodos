@@ -8,6 +8,9 @@
 - ⚙️ **motor/**: HyperFrames (HeyGen) + Remotion, 2D con volumen. Motor de respaldo: solo si el toon se cae por una falla técnica (nunca por validación). En un contenedor nuevo, `bash "videos tiktok/motor/instalar.sh"` instala los dos.
 - 📦 **skills-cuenta/**: las skills de la cuenta de claude.ai, un .md por skill (ver abajo).
 
-Skills (en `.claude/skills/`): `guion-pelicula` (guion) y `video-pelicula` (video).
+Skills (en `.claude/skills/`): `creador-tendencias` (orquesta el lote de 2 videos al día: ideas, evaluación, guion y video), `guion-pelicula` (guion) y `video-pelicula` (video).
+
+- 📈 **tendencias/**: lo que tú dejas para el análisis (capturas, hashtags, enlaces). Ver `tendencias/README.md`.
+- 🧾 **historial.md**: lo ya publicado. La skill lo lee para no repetir películas, series ni ángulos.
 
 Skills para la cuenta de claude.ai: `skills-cuenta/guion-pelicula.md`, `skills-cuenta/video-pelicula.md` y `skills-cuenta/motor-toon.md` (un archivo por skill). Se regeneran con `python3 -I "videos tiktok/skills-cuenta/construir.py"`.
