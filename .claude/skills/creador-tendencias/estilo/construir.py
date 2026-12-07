@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""construir.py - estilo «Pantalla Ancha» de creador-tendencias: guion.json -> MP4 9:16.
+"""construir.py - estilo «Pantalla Ancha CGI» de creador-tendencias: guion.json -> MP4 9:16.
 
     python3 construir.py <carpeta>            # lee <carpeta>/guion.json, deja <carpeta>/video.mp4
     python3 construir.py <carpeta> --sin-render   # arma el proyecto y corre check, sin render
 
-Pasos: voz Alex por frase (Kokoro em_alex) -> música propia (numpy) -> proyecto HyperFrames
-(franja de cine 2,39:1 sobre negro, palabra clave por frase, subtítulos palabra a palabra,
-grano, destellos, barra de progreso, tarjeta del título) -> check -> render.
+Pasos: voz Alex por frase (Kokoro em_alex) -> música propia (numpy) -> proyecto HyperFrames:
+cada frase es un plano 3D animado (personajes caricaturescos en su ambiente, cámara de cine; motor
+propio cgi/mundo.js sobre Three.js) a pantalla completa, con palabra clave, subtítulos palabra a
+palabra, grano, destellos, barra de progreso y tarjeta del título encima -> check -> render.
+Render: ~20 s de proceso por segundo de video (software GL); un video de 80 s tarda ~25-30 min.
 
 guion.json:
 {
@@ -14,7 +16,9 @@ guion.json:
  "animo": "suspenso" | "drama" | "accion" | "misterio" | "emocion" | "terror" | "comedia",
  "paleta": {"a": "#0e3a52", "b": "#c8783c", "acento": "#ffb347"},
  "frases": [
-   {"texto": "Imagina que tu esposa desaparece el día de tu aniversario.", "clave": "DESAPARECE", "kicker": "IMAGINA QUE…"},
+   {"texto": "Imagina que tu esposa desaparece el día de tu aniversario.", "clave": "DESAPARECE", "kicker": "IMAGINA QUE…",
+    "escena": {"ambiente": "casa", "hora": "noche", "camara": "acercar",
+               "personajes": [{"tipo": "hombre", "ropa": "#3b5a7a", "pose": "buscar", "emocion": "miedo"}]}},
    ...,
    {"texto": "Se trata de Perdida.", "titulo": true},
    {"texto": "Si fueras tú, ¿le creerías?", "clave": "¿LE CREERÍAS?"}
@@ -140,13 +144,32 @@ def e(s):
     return html.escape(str(s), quote=True)
 
 
+CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
+
+
+def escenas(frases):
+    """Cada frase lleva su escena 3D; si falta, repite la anterior con otra cámara."""
+    out, previa = [], {"ambiente": "calle", "personajes": [{"tipo": "hombre", "pose": "parado"}]}
+    for i, f in enumerate(frases):
+        esc = f.get("escena")
+        if esc:
+            previa = dict(esc)
+        else:
+            esc = dict(previa)
+            esc["camara"] = CAMS[i % len(CAMS)]
+        esc.setdefault("camara", CAMS[i % len(CAMS)])
+        out.append(esc)
+    return out
+
+
 def construir_html(g, tiempos, total):
     P = g["paleta"]
     rnd = random.Random(g["titulo"])
     frases = g["frases"]
-    clips, js, audio = [], [], []
+    clips, js, audio, planos = [], [], [], []
     idx_titulo = next((i for i, f in enumerate(frases) if f.get("titulo")), len(frases) - 1)
     ini = [x["inicio"] for x in tiempos]
+    esc = escenas(frases)
 
     def tramo(i):
         a = 0.0 if i == 0 else ini[i] - 0.06
@@ -155,34 +178,27 @@ def construir_html(g, tiempos, total):
 
     for i, f in enumerate(frases):
         a, dd = tramo(i)
-        gx, gy = rnd.randint(18, 82), rnd.randint(20, 80)
-        hx = 100 - gx
+        planos.append({"a": a, "d": dd, "escena": esc[i]})
         if f.get("titulo"):
             letras = "".join(f'<span class="letra">{e(c) if c != " " else "&nbsp;"}</span>' for c in g["titulo"].upper())
-            cuerpo = (f'<div class="titulo">{letras}</div>'
-                      f'<div class="ficha">{e(g.get("anio", ""))} · {e(g.get("tipo", "película")).upper()} · RESEÑA SIN SPOILERS</div>')
+            clips.append(f'<div id="p{i}" class="clip tarjeta" data-start="{a}" data-duration="{dd}" data-track-index="1">'
+                         f'<div class="velo"></div><div class="titulo">{letras}</div>'
+                         f'<div class="ficha">{e(g.get("anio", ""))} · {e(g.get("tipo", "película")).upper()} · RESEÑA SIN SPOILERS</div></div>')
+            js.append(f'tl.from("#p{i} .velo", {{opacity: 0, duration: .35}}, {a});')
             js.append(f'tl.from("#p{i} .letra", {{yPercent: 110, opacity: 0, duration: .5, stagger: .035, ease: "power4.out"}}, {a + .1});')
             js.append(f'tl.from("#p{i} .ficha", {{opacity: 0, y: 14, duration: .4, ease: "power2.out"}}, {a + .6});')
-        else:
-            clave = f.get("clave", "")
+        elif f.get("clave"):
+            clave = f["clave"]
             larga = max((len(x) for x in clave.split()), default=1)
-            fs = min(150, int(620 / (0.45 * max(larga, 1))))
-            cuerpo = f'<div class="clave" style="font-size:{fs}px">{e(clave)}</div>'
+            fs = min(140, int(700 / (0.45 * max(larga, 1))))
+            clips.append(f'<div id="p{i}" class="clip clavebox" data-start="{a}" data-duration="{dd}" data-track-index="1">'
+                         f'<div class="clave" style="font-size:{fs}px">{e(clave)}</div></div>')
             if i > 0:
                 js.append(f'tl.fromTo("#p{i} .clave", {{scale: 1.5, opacity: 0, filter: "blur(14px)"}}, {{scale: 1, opacity: 1, filter: "blur(0px)", duration: .28, ease: "expo.out"}}, {a + .04});')
-        clips.append(
-            f'<div id="p{i}" class="clip plano" data-start="{a}" data-duration="{dd}" data-track-index="1">'
-            f'<div class="fondo" style="background:radial-gradient(ellipse 70% 120% at {gx}% {gy}%, {P["b"]}cc, transparent 62%),'
-            f'radial-gradient(ellipse 90% 140% at {hx}% {100 - gy}%, {P["a"]}, #050505 75%)"></div>'
-            f'<div class="destello"></div>{cuerpo}</div>')
-        js.append(f'tl.fromTo("#p{i} .fondo", {{scale: 1.14, xPercent: {rnd.choice([-3, 3])}}}, {{scale: 1, xPercent: 0, duration: {dd}, ease: "none"}}, {a});')
-        js.append(f'tl.fromTo("#p{i} .destello", {{xPercent: -120}}, {{xPercent: 120, duration: {max(.8, dd)}, ease: "none"}}, {a});')
-        # kicker
         if f.get("kicker"):
             clips.append(f'<div id="k{i}" class="clip kicker" data-start="{a}" data-duration="{dd}" data-track-index="2"><span>{e(f["kicker"])}</span></div>')
             if i > 0:
                 js.append(f'tl.from("#k{i} span", {{opacity: 0, y: -16, duration: .45, ease: "power3.out"}}, {a});')
-        # subtítulos palabra a palabra (grupos de hasta 4)
         ws = palabras(f["texto"], tiempos[i]["inicio"], tiempos[i]["fin"])
         for gi in range(0, len(ws), 4):
             grupo = ws[gi:gi + 4]
@@ -196,54 +212,59 @@ def construir_html(g, tiempos, total):
                 js.append(f'tl.fromTo("#{gid}_{k} i", {{scaleX: 0, opacity: 0}}, {{scaleX: 1, opacity: 1, duration: .1, ease: "power2.out"}}, {wa:.3f});')
                 js.append(f'tl.to("#{gid}_{k} i", {{opacity: 0, duration: .08}}, {wb:.3f});')
             js.append(f'tl.from("#{gid} .w", {{y: 18, opacity: 0, duration: .14, stagger: .03, ease: "power2.out"}}, {ga});')
-        # corte: flash breve + golpe de sonido cada 3 frases y en el título
-        if i > 0 and (i % 3 == 0 or i == idx_titulo):
-            js.append(f'tl.fromTo("#flash", {{opacity: .55}}, {{opacity: 0, duration: .22, ease: "power2.out"}}, {a});')
-            audio.append((f"sw{i}", "whoosh-cinematic.mp3", max(0, a - .25), .55))
+        # corte de escena: destello + whoosh cuando cambia el ambiente, cada 3 frases y en el título
+        cambia = i > 0 and esc[i].get("ambiente") != esc[i - 1].get("ambiente")
+        if i > 0 and (cambia or i % 3 == 0 or i == idx_titulo):
+            js.append(f'tl.fromTo("#flash", {{opacity: .5}}, {{opacity: 0, duration: .22, ease: "power2.out"}}, {a});')
+            audio.append((f"sw{i}", "whoosh-cinematic.mp3", max(0, a - .25), .5))
     t_tit = tramo(idx_titulo)[0]
     audio.append(("impacto", "impact-bass-1.mp3", t_tit, .7))
-    # grano: posiciones deterministas cada 2 cuadros
     for k in range(int(total * 15)):
         js.append(f'tl.set("#grano", {{x: {rnd.randint(-40, 40)}, y: {rnd.randint(-40, 40)}}}, {k / 15:.3f});')
     js.append(f'tl.fromTo("#barra", {{scaleX: 0}}, {{scaleX: 1, duration: {total}, ease: "none"}}, 0);')
     for nombre, at in (("leak1", 0.0), ("leak2", t_tit - .3)):
-        js.append(f'tl.fromTo("#{nombre} .lk", {{opacity: 0, xPercent: -25}}, {{opacity: .85, xPercent: 0, duration: .5, ease: "sine.out"}}, {at + .05});')
+        js.append(f'tl.fromTo("#{nombre} .lk", {{opacity: 0, xPercent: -25}}, {{opacity: .7, xPercent: 0, duration: .5, ease: "sine.out"}}, {at + .05});')
         js.append(f'tl.to("#{nombre} .lk", {{opacity: 0, xPercent: 25, duration: .9, ease: "sine.in"}}, {at + .6});')
-    aud = "".join(f'<audio id="{n}" class="clip" src="assets/{a}" data-start="{s:.3f}" data-duration="{dur_a}" data-volume="{v}"></audio>'
-                  for n, a, s, v, dur_a in [(n, a, s, v, 1.6) for n, a, s, v in audio])
+    aud = "".join(f'<audio id="{n}" class="clip" src="assets/{a}" data-start="{s:.3f}" data-duration="1.6" data-volume="{v}"></audio>'
+                  for n, a, s, v in audio)
+    spec = json.dumps({"W": W, "H": H, "paleta": P, "semilla": sum(map(ord, g["titulo"])), "planos": planos}, ensure_ascii=False)
     return f"""<!doctype html>
 <html lang="es" data-composition-variables='[{{"id":"color-acento","type":"color","label":"Acento","default":"{P["acento"]}"}}]'>
 <head><meta charset="UTF-8" /><meta name="viewport" content="width={W}, height={H}" />
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
 <style>
-:root {{ --acento: {P["acento"]}; --a: {P["a"]}; --b: {P["b"]}; }}
+:root {{ --acento: {P["acento"]}; }}
 * {{ margin: 0; padding: 0; box-sizing: border-box; }}
 html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #050505; }}
 #root {{ position: relative; width: {W}px; height: {H}px; background: #050505; overflow: hidden; }}
-.plano {{ position: absolute; left: 0; top: {PANEL_Y}px; width: {W}px; height: {PANEL_H}px; overflow: hidden; }}
-.fondo {{ position: absolute; inset: -8%; }}
-.destello {{ position: absolute; left: 0; top: 46%; width: 100%; height: 3px; background: linear-gradient(90deg, transparent, {P["acento"]}aa 45%, #fff 50%, {P["acento"]}aa 55%, transparent); filter: blur(1px); opacity: .55; }}
-.clave {{ position: absolute; left: 120px; width: 660px; top: 0; height: {PANEL_H}px; display: flex; align-items: center; justify-content: center; text-align: center;
-  font-family: "League Gothic"; font-size: 150px; line-height: .92; color: #fff; text-transform: uppercase; letter-spacing: .01em; text-shadow: 0 10px 40px rgba(0,0,0,.55); }}
-.titulo {{ position: absolute; left: 120px; width: 660px; top: 120px; text-align: center; font-family: "League Gothic"; font-size: 168px; line-height: .9; color: var(--acento); overflow: hidden; white-space: nowrap; }}
+#mundo {{ position: absolute; inset: 0; width: {W}px; height: {H}px; }}
+.sombra {{ position: absolute; left: 0; width: {W}px; pointer-events: none; }}
+.clavebox, .tarjeta {{ position: absolute; inset: 0; }}
+.clave {{ position: absolute; left: 120px; width: 768px; top: 370px; height: 230px; display: flex; align-items: center; justify-content: center; text-align: center;
+  font-family: "League Gothic"; line-height: .92; color: #fff; text-transform: uppercase; letter-spacing: .01em; text-shadow: 0 6px 0 rgba(0,0,0,.35), 0 10px 40px rgba(0,0,0,.7); }}
+.velo {{ position: absolute; inset: 0; background: radial-gradient(ellipse 80% 40% at 50% 46%, rgba(0,0,0,.25), rgba(0,0,0,.78)); }}
+.titulo {{ position: absolute; left: 120px; width: 768px; top: 760px; text-align: center; font-family: "League Gothic"; font-size: 168px; line-height: .9; color: var(--acento); overflow: hidden; white-space: nowrap; text-shadow: 0 10px 40px rgba(0,0,0,.6); }}
 .letra {{ display: inline-block; }}
-.ficha {{ position: absolute; left: 120px; width: 660px; top: 296px; text-align: center; white-space: nowrap; font-family: "Oswald"; font-weight: 500; font-size: 24px; letter-spacing: .16em; color: #fff; opacity: .85; }}
-.marco {{ position: absolute; left: 0; width: {W}px; height: 2px; background: {P["acento"]}; opacity: .5; }}
+.ficha {{ position: absolute; left: 120px; width: 768px; top: 936px; text-align: center; white-space: nowrap; font-family: "Oswald"; font-weight: 500; font-size: 24px; letter-spacing: .16em; color: #fff; opacity: .9; }}
 .kicker span {{ display: inline-block; }}
-.kicker {{ position: absolute; left: 120px; width: 768px; top: 330px; text-align: center; font-family: "Oswald"; font-weight: 600; font-size: 40px; letter-spacing: .32em; color: var(--acento); }}
-.sub {{ position: absolute; left: 120px; width: 768px; top: 470px; height: 230px; display: flex; flex-wrap: wrap; align-content: flex-end; justify-content: center; gap: 6px 12px; }}
+.kicker {{ position: absolute; left: 120px; width: 768px; top: 300px; text-align: center; font-family: "Oswald"; font-weight: 600; font-size: 40px; letter-spacing: .32em; color: var(--acento); text-shadow: 0 3px 12px rgba(0,0,0,.8); }}
+.sub {{ position: absolute; left: 120px; width: 768px; top: 1010px; height: 230px; display: flex; flex-wrap: wrap; align-content: flex-end; justify-content: center; gap: 6px 12px; }}
 .w {{ position: relative; display: inline-block; padding: 4px 12px 6px; }}
 .w i {{ position: absolute; inset: 0; background: var(--acento); border-radius: 8px; transform-origin: 0 50%; opacity: 0; }}
-.w b {{ position: relative; font-family: "Montserrat"; font-weight: 800; font-size: 62px; line-height: 1.05; color: #fff; text-shadow: 0 4px 14px rgba(0,0,0,.5); }}
-#barra {{ position: absolute; left: 0; top: {PANEL_Y + PANEL_H + 6}px; width: {W}px; height: 6px; background: var(--acento); transform-origin: 0 50%; }}
-#flash {{ position: absolute; left: 0; top: {PANEL_Y}px; width: {W}px; height: {PANEL_H}px; background: #fff; opacity: 0; }}
-#grano {{ position: absolute; inset: -60px; opacity: .13; pointer-events: none; background: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }}
-.leak {{ position: absolute; left: 0; top: {PANEL_Y}px; width: {W}px; height: {PANEL_H}px; overflow: hidden; mix-blend-mode: screen; }}
-.lk {{ position: absolute; inset: -20%; opacity: 0; background: radial-gradient(ellipse 50% 110% at 20% 55%, rgb(255 236 190 / 85%), transparent 50%), radial-gradient(ellipse 60% 100% at 75% 40%, rgb(255 90 60 / 60%), transparent 70%); filter: blur(24px); }}
+.w b {{ position: relative; font-family: "Montserrat"; font-weight: 800; font-size: 62px; line-height: 1.05; color: #fff; text-shadow: 0 4px 0 rgba(0,0,0,.45), 0 4px 18px rgba(0,0,0,.8); }}
+#barra {{ position: absolute; left: 0; top: 0; width: {W}px; height: 8px; background: var(--acento); transform-origin: 0 50%; }}
+#flash {{ position: absolute; inset: 0; background: #fff; opacity: 0; }}
+#grano {{ position: absolute; inset: -60px; opacity: .1; pointer-events: none; background: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }}
+#vineta {{ position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 75% 60% at 50% 50%, transparent 55%, rgba(0,0,0,.55)); }}
+.leak {{ position: absolute; inset: 0; overflow: hidden; mix-blend-mode: screen; }}
+.lk {{ position: absolute; inset: -20%; opacity: 0; background: radial-gradient(ellipse 50% 60% at 20% 45%, rgb(255 236 190 / 85%), transparent 50%), radial-gradient(ellipse 60% 50% at 75% 60%, rgb(255 90 60 / 60%), transparent 70%); filter: blur(30px); }}
 </style></head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{total:.3f}" data-width="{W}" data-height="{H}" data-fps="30" data-layout-allow-overflow data-layout-allow-overlap>
-<div class="marco" style="top:{PANEL_Y - 2}px"></div><div class="marco" style="top:{PANEL_Y + PANEL_H}px"></div>
+<canvas id="mundo" width="{W}" height="{H}"></canvas>
+<div id="vineta"></div>
+<div class="sombra" style="top:0;height:700px;background:linear-gradient(rgba(0,0,0,.72),transparent)"></div>
+<div class="sombra" style="top:880px;height:1040px;background:linear-gradient(transparent,rgba(0,0,0,.78) 45%)"></div>
 {''.join(clips)}
 <div id="flash"></div>
 <div id="leak1" class="clip leak" data-start="0" data-duration="1.6" data-track-index="4"><div class="lk"></div></div>
@@ -262,6 +283,19 @@ tl.set("#flash", {{ opacity: 0 }}, 0);
 tl.to({{}}, {{ duration: {total:.3f} }}, 0);
 window.__timelines["main"] = tl;
 tl.seek(0);
+</script>
+<script type="module">
+import {{ crearMundo }} from "./cgi/mundo.js";
+const SPEC = {spec};
+window.__hf = window.__hf || {{}}; window.__hf.buildReady = window.__hf.buildReady || {{}};
+let mundo = null, cola = Promise.resolve();
+const listo = crearMundo(document.getElementById("mundo"), SPEC).then(m => {{ mundo = m; }});
+window.__hf.buildReady["mundo3d"] = listo;
+window.addEventListener("hf-seek", ev => {{
+  const t = ev.detail.time;
+  cola = cola.then(async () => {{ if (!mundo) await listo; mundo.render(t); }});
+  ev.detail.waitUntil(cola);
+}});
 </script>
 </body></html>
 """
@@ -283,6 +317,7 @@ def main():
     musica(g.get("animo", "suspenso"), total, tiempos[idx_t]["inicio"], proy)
     for s in ("whoosh-cinematic.mp3", "impact-bass-1.mp3"):
         shutil.copy(SFX / s, proy / "assets" / s)
+    shutil.copytree(AQUI / "cgi", proy / "cgi", dirs_exist_ok=True)
     (proy / "index.html").write_text(construir_html(g, tiempos, total), encoding="utf-8")
     print(f"voz {fin_voz:.1f} s · video {total:.1f} s · {sum(len(f['texto'].split()) for f in g['frases'])} palabras")
     if fin_voz < 61:
