@@ -2,15 +2,20 @@
 // Coordenadas del mundo: lienzo 1080x1920, y hacia abajo. t = segundo del video, u = avance del plano (0..1).
 import { W, H, INK, push, pop, translate, scale, shape, fillOnly, stroke, ell, rr, rect, spline, dot, text } from './toon.js';
 import { persona, sillon, silla, mesa, lampara, ventana, cielo, emisor } from './gente.js';
+import { icono } from './iconos.js';   // un ícono por dato de la frase, en la palabra exacta: T(frase, palabra)
 
 export const TITULO = 'MARJORIE\nPRIME';
 export const SUB = '2017';
 // Paleta de la película (3 colores) + el color del portal (solo el portal brilla con él)
 export const PALETA = { acento: '#ff7a4d', oscuro: '#1c2b45', claro: '#fff3d6' };
-export const PORTAL = ['#7cf0ff', '#2a9df4', '#e9fbff'];
+export const PORTAL = ['#ffc46b', '#e07a3c', '#fff0cf'];   // caramelo (ref08)
+// Palabra clave de cada frase: sale en grande, cursiva y en color (ESTILO §0)
+export const CLAVES = ['holograma', 'recuerdos', 'mentira'];
 
 // —— FICHA DE CONTINUIDAD: cada personaje se define una vez y se reutiliza idéntico
 const ANCIANA = { piel: '#f2c9a0', pelo: '#f4f1ea', peinado: 'moño', top: '#1d6f86', chal: '#cfd2d6', falda: '#1d6f86', pant: '#1d6f86', zap: '#3a2a20', lid: .45 };
+// Protagonista ancla: se asoma en la pantalla del cine en el gancho (motor.js) y va al centro en la historia
+export const PROTA = ANCIANA;
 const ESPOSO = { piel: '#f0bf94', pelo: '#b0844f', peinado: 'ondulado', top: '#253a8a', pant: '#6b6f78', zap: '#2a2228', lid: .15 };
 
 // —— ESCENAS (una función por lugar)
@@ -32,6 +37,7 @@ export const ESCENAS = {
     sillon(250, 1700, 1, '#d24a2e');
     persona({ t, x: 250, y: 1700, s: 1.05, pose: 'sentada', ...ANCIANA, brazos: 'regazo', look: [.8, 0], boca: { sm: .3 } });
     emisor(560, 1690, t);
+    icono('burbuja', 380, 980, t, window.T(7, 'memoria'), { dentro: 'cerebro', cola: -1 });
     sillon(840, 1700, 1, '#d24a2e', -1);
     persona({ t, x: 840, y: 1700, s: 1.1, face: -1, pose: 'sentada', ...ESPOSO, brazos: 'adelante', look: [.6, 0], boca: { sm: .6, o: Math.abs(Math.sin(window.q(t) * 9)) * .4 }, holo: '#7fe8ff' });
   },

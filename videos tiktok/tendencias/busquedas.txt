@@ -1,0 +1,22 @@
+# Búsquedas para yt-viral. Una por línea. Filtros tras comas: short, 4k, this week (y today, this month, long, hd).
+
+# 1. CLIPS Y ESCENAS
+movie clips #shorts, short, this week
+series moments #shorts, short, this week
+coldest moments in cinema, short, this week
+plot twist scene 4k, 4k, this week
+underrated movies #shorts, short, this week
+iconic scene 4k, 4k, this week
+twixtor, short, this week
+
+# 2. RESÚMENES Y ANÁLISIS
+movie recap, this week
+resumen de peliculas, this week
+ending explained, this week
+final explicado, this week
+movie details you missed, this week
+is a masterpiece, this week
+hidden details in, this week
+
+# 3. COMANDOS DE FILTRADO
+allintitle:"movie recap", this week
