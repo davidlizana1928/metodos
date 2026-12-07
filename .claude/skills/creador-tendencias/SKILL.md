@@ -52,6 +52,15 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
 4. Si después de 3 rondas nada llega a 80, elige la mejor y escribe en la entrega cuál es su punto débil.
 5. Guarda la evaluación en `videos tiktok/instrucciones/AAAA-MM-DD-titulo/evaluacion.md` (todas las ideas, puntajes y la elegida).
 
+## 3 b. Gancho con yt-script (se queda el que más puntúa)
+
+1. **Voz:** copia `videos tiktok/voz-alex.md` a `~/.claude/youtube/voice.md` (crea la carpeta si falta). Así `yt-script` no pide tres videos: el resultado final siempre va en voz Alex.
+2. **Cinco ganchos** para la idea elegida, con las 21 fórmulas de `.claude/skills/yt-script/hooks.json`. En formato fijo, todos empiezan con «Imagina que…» y traen la promesa en las primeras 10 palabras (ESTILO §6.1 b).
+3. Escribe cada gancho en `ganchos.txt` como `español | traducción fiel al inglés`. La traducción es necesaria porque `hookscore.py` solo lee inglés.
+4. Corre `python3 .claude/skills/creador-tendencias/ganchos.py --json ganchos.txt`.
+5. **Se usa solo el ganador** (el de mayor puntaje). No se muestran dos opciones ni se pregunta «ship it, or change it?»: la ejecución sigue sola.
+6. Guarda el ranking en `evaluacion.md` y pasa el gancho ganador, palabra por palabra, a `guion-pelicula` como primera frase del guion.
+
 ## 4. Guion y producción
 
 1. Llama a **guion-pelicula** con la idea elegida. Si es una serie, pásale el tipo «serie» y la temporada o el episodio. Si la skill aún no lo admite, detente y dilo en la entrega; no conviertas una serie en película.
