@@ -7,3 +7,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 ## Publicados
 
 2026-12-07 · 06:02 · fijo · Búsqueda implacable (2008) · padre con 96 horas para rescatar a su hija · padre arriesga todo por su hija (×4,45)
+2026-12-07 · 07:02 · fijo · Identidad desconocida (2002) · despiertas sin memoria y todos te quieren muerto · espías/CIA (×6,33) + historia completa
