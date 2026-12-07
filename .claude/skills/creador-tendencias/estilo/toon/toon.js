@@ -332,15 +332,17 @@ const PROPS = {
 
 // ───────────── cámaras ─────────────
 // k ∈ [0,1]; F = {x, y (cara), gx (centro del grupo)}; devuelve punto mirado y zoom
+// La cara queda en la franja libre entre la palabra clave (y 370-600) y los subtítulos (y 1010-1240): y ≈ 800.
+const CARA = 850, ojo = (F, z, ys = CARA) => F.y + (960 - ys) / z;
 const CAMARAS = {
   general: (k, F) => ({ x: lerp(540, F.gx, 0.5), y: 1010 - k * 20, z: lerp(1, 1.08, k) }),
-  medio: (k, F) => ({ x: F.x, y: F.y + 210, z: lerp(1.6, 1.78, k) }),
-  primer_plano: (k, F) => ({ x: F.x, y: F.y + 70, z: lerp(2.6, 2.85, k) }),
-  acercar: (k, F) => ({ x: lerp(F.gx, F.x, k), y: lerp(1010, F.y + 100, k), z: lerp(1.02, 2.45, k) }),
-  orbitar: (k, F) => ({ x: F.gx + lerp(-170, 170, k), y: F.y + 280, z: 1.45 }),
-  lateral: (k, F) => ({ x: F.gx + lerp(-280, 280, k), y: 1040, z: 1.3 }),
-  picado: (k, F) => ({ x: F.gx, y: lerp(F.y - 260, F.y + 320, k), z: lerp(1.25, 1.42, k) }),
-  contrapicado: (k, F) => ({ x: F.x, y: lerp(PISO - 160, F.y + 150, k), z: 1.62 }),
+  medio: (k, F) => { const z = lerp(1.55, 1.7, k); return { x: F.x, y: ojo(F, z), z }; },
+  primer_plano: (k, F) => { const z = lerp(2.05, 2.25, k); return { x: F.x, y: ojo(F, z, 860), z }; },
+  acercar: (k, F) => { const z = lerp(1.02, 2.1, k); return { x: lerp(F.gx, F.x, k), y: lerp(1010, ojo(F, z), k), z }; },
+  orbitar: (k, F) => ({ x: F.gx + lerp(-170, 170, k), y: ojo(F, 1.45), z: 1.45 }),
+  lateral: (k, F) => ({ x: F.gx + lerp(-280, 280, k), y: ojo(F, 1.3), z: 1.3 }),
+  picado: (k, F) => { const z = lerp(1.25, 1.42, k); return { x: F.gx, y: lerp(ojo(F, z, 980), ojo(F, z, 840), k), z }; },
+  contrapicado: (k, F) => ({ x: F.x, y: lerp(ojo(F, 1.62, 700), ojo(F, 1.62), k), z: 1.62 }),
   aerea: (k, F) => ({ x: lerp(380, 700, k), y: 900, z: lerp(0.98, 1.08, k) }),
 };
 const CAPAS = [["far", 0.3], ["mid", 0.68], ["main", 1], ["fore", 1.3]];
@@ -399,6 +401,7 @@ export function crearToon(svg, spec) {
     });
     if (p.pjs.length > 1) F.gx = p.pjs.reduce((s, q) => s + q.x, 0) / p.pjs.length;
     const c = (CAMARAS[p.e.camara] || CAMARAS.medio)(k, F);
+    if (p.pl.ins) c.x += 260 / c.z;  // con inserto, el personaje va al tercio izquierdo y la tarjeta a la derecha
     if (p.e.temblor) { c.x += Math.sin(lt * 31) * 6; c.y += Math.sin(lt * 23) * 6; }
     p.capas.forEach((g, j) => { const f = CAPAS[j][1], z = 1 + (c.z - 1) * f, cx = 540 + (c.x - 540) * f, cy = 960 + (c.y - 960) * f; g.setAttribute("transform", `translate(540,960) scale(${z}) translate(${-cx},${-cy})`); });
     for (const el of p.anims) {
