@@ -25,7 +25,7 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   - Antes de puntuar, descarta las usadas: `python3 -I "videos tiktok/registro.py" libre "<Título en Chile>" "<Título original>"`.
   - Al elegir, reserva de inmediato: `python3 -I "videos tiktok/registro.py" reservar "<Título en Chile> | <Título original> | <Año>" "<AAAA-MM-DD HH:MM>"`, y haz commit y push solo de ese archivo antes del guion.
   - Al terminar: `python3 -I "videos tiktok/registro.py" estado "<Título en Chile>" "video ok <AAAA-MM-DD HH:MM>"` (o «sin video: <motivo>»).
-- 🧑 **Protagonistas humanos.** Nada de animales, mascotas ni criaturas como personajes principales.
+- 🦸 **Todo tipo de personaje** (humanos, juguetes, superhéroes, mutantes, robots, criaturas, animales). Los ficticios van con **arquetipo detallado**: al menos 4 rasgos entre silueta, colores, accesorio y rostro, para que no parezcan una persona común. **Aluden sin copiar:** nunca logos, nombres ni diseños exactos del original.
 - 🎞️ **Sin material de las obras** (derechos de autor): ni escenas, ni pósters, ni logos, ni música de la película. El video es tipografía, luz y sonido propios.
 - 🧾 **Sin nombres de personas reales** (actores, directores) ni de personajes en la voz o en pantalla; un personaje icónico se describe. Los nombres de personajes solo pueden ir en la descripción.
 - ⏱️ **Duración:** 70–90 s, 9:16. Un video de menos de 61 s no se entrega.
@@ -64,7 +64,7 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
    - 🪝 Gancho en 2 s (0–25)
    - 📈 Encaje con una tendencia real (0–20)
    - 🆕 Novedad frente al historial (0–20)
-   - 🧑 Protagonista humano y sin spoilers (0–15)
+   - 🦸 Personajes dibujables (ficticios con arquetipo detallado) y sin spoilers (0–15)
    - 🔁 Encaje con el formato del día (0–10)
    - 💬 Probabilidad de comentario o guardado (0–10)
 3. **Umbral: 80 puntos.** Si ninguna llega, reescribe las 3 mejores y vuelve a puntuar. Máximo 3 rondas.
@@ -89,6 +89,7 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 4. **Escritura:** segunda persona, presente, un hecho por frase de 12 palabras o menos, una sola línea causal (por eso, pero, entonces, mientras). Cada frase avanza la historia: nada se dice dos veces, ninguna frase arranca igual que la anterior y no hay preguntas sueltas antes de la final. **215 a 280 palabras** (70 a 90 s con Alex). Nada del final de la historia.
 5. **Palabra clave por frase:** 1 a 3 palabras en mayúsculas, la imagen de la frase. Un **kicker** cada 3 a 5 frases para marcar el tramo (IMAGINA QUE…, EL PROBLEMA, LO PEOR, SI FUERAS TÚ).
 6. **Reparto y escenas (coherencia con la sinopsis):** define una vez el `reparto` con los personajes reales de la historia (edad, sexo, rasgos: barba, lentes, placa de policía…). Cada frase lleva una `escena` de una línea que muestra **su lugar, su acción y su objeto clave** («comparten la cena» → `comedor`; «una casa rodante» → `casa_rodante`). Cambia de cámara en cada frase. Formato y opciones en `estilo/ESTILO.md`; ejemplo completo en `estilo/ejemplo-guion.json`.
+   - **Ficha de personajes ficticios:** antes del reparto, anota en `evaluacion.md` cada personaje no humano con sus rasgos de firma (silueta, colores dominantes, accesorio, rostro) y el atributo que lo dibuja (`juguete`, `capa=`, `mascara=`, `armadura=`, `orejas=`, `un_ojo`…). Usa `ficticio` en su descriptor. `construir.py` se detiene si tiene menos de 4 rasgos.
 7. **Insertos (peso a la trama):** marca con `"inserto": "<tipo> <dato>"` las 5 a 10 frases que mueven el hilo (detonante, pistas, escaladas): el reloj que corre, la ruta del viaje, el expediente, el titular, la llamada. El dato sale de la frase: si muestra una cifra o palabras, la frase las dice. Tipos y reglas en `estilo/ESTILO.md` § Insertos. En esas escenas, el protagonista va primero y con un solo acompañante a su izquierda.
 8. **Paleta y ánimo** según la obra (reglas en `estilo/ESTILO.md`).
 9. Escribe todo en `<carpeta>/guion.json` (esquema en `estilo/construir.py`) y el texto corrido en `<carpeta>/guion.txt`.
@@ -111,6 +112,7 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
    - ¿Se lee completo el título de la obra y cada palabra clave?
    - ¿El lugar, los personajes y el objeto son los que dice la frase? ¿El mismo personaje se ve igual en todo el video?
    - ¿El inserto muestra lo que se narra y se entiende?
+   - ¿Cada personaje ficticio se distingue de un humano a primera vista y recuerda al original sin copiarlo?
    - ¿Alguna cara tapada, cortada o personaje fuera de cuadro?
    - Si algo falla, corrige y vuelve al paso 3. Escribe «revisión visual: ok» cuando no quede nada.
 6. Recién entonces, el render: `construir.py <carpeta>` (repite la validación y renderiza).

@@ -47,23 +47,85 @@ const BOCAS = {
 };
 const CEJAS = { neutral: [0, 0], feliz: [-6, -5], triste: [-18, -6], miedo: [-16, -12], enojo: [20, 6], sorpresa: [-4, -18], decidido: [14, 2], grito: [18, 4] };
 
+// ───────────── rasgos de personajes ficticios (arquetipos detallados, sin copiar diseños) ─────────────
+function patron(tipo, c, fondo) {
+  const id = "pt" + NID++, f = fondo ? R(0, 0, 200, 200, fondo) : "";
+  const t = {
+    manchas: [120, `${f}${Pa("M14,20 C40,4 70,18 62,42 C56,64 22,60 12,44Z", c)}${Pa("M74,78 C98,66 118,84 108,104 C96,120 70,112 70,96Z", c)}`],
+    cuadros: [44, `${f}${R(0, 0, 44, 14, c, 'opacity=".55"')}${R(0, 0, 14, 44, c, 'opacity=".55"')}${Li(0, 30, 44, 30, c, 3, 'opacity=".7"')}${Li(30, 0, 30, 44, c, 3, 'opacity=".7"')}`],
+    rayas: [36, `${f}${R(0, 0, 36, 14, c)}`],
+    telarana: [70, `${f}${Li(0, 0, 70, 70, c, 3)}${Li(70, 0, 0, 70, c, 3)}${Li(35, 0, 35, 70, c, 3)}${Li(0, 35, 70, 35, c, 3)}${Pa("M10,35 Q35,20 60,35 M35,10 Q50,35 35,60", "none", `stroke="${c}" stroke-width="3"`)}`],
+    escamas: [40, `${f}${Pa("M0,20 Q10,4 20,20 Q30,4 40,20 M-10,40 Q0,24 10,40 Q20,24 30,40 Q40,24 50,40", "none", `stroke="${c}" stroke-width="4"`)}`],
+    estrellas: [80, `${f}${Pa("M20,8 L24,18 L35,18 L26,25 L30,36 L20,29 L10,36 L14,25 L5,18 L16,18Z", c)}${Pa("M60,48 L64,58 L75,58 L66,65 L70,76 L60,69 L50,76 L54,65 L45,58 L56,58Z", c)}`],
+  }[tipo] || [36, `${f}${R(0, 0, 36, 14, c)}`];
+  DEF.push(`<pattern id="${id}" width="${t[0]}" height="${t[0]}" patternUnits="userSpaceOnUse">${t[1]}</pattern>`);
+  return `url(#${id})`;
+}
+const FORMAS = {
+  estrella: "M0,-34 L9,-10 L34,-10 L14,5 L21,30 L0,15 L-21,30 L-14,5 L-34,-10 L-9,-10Z",
+  rayo: "M8,-36 L-16,4 L-2,4 L-10,36 L18,-6 L3,-6Z",
+  circulo: "M-26,0 A26,26 0 1,0 26,0 A26,26 0 1,0 -26,0Z",
+  triangulo: "M0,-30 L28,22 L-28,22Z",
+  diamante: "M0,-34 L26,0 L0,34 L-26,0Z",
+  arana: "M-6,-22 L6,-22 L8,14 L-8,14Z M-6,-14 L-30,-28 M6,-14 L30,-28 M-7,-4 L-34,-6 M7,-4 L34,-6 M-7,6 L-30,22 M7,6 L30,22",
+  murcielago: "M-36,-4 Q-24,-16 -16,-6 Q-8,-18 0,-8 Q8,-18 16,-6 Q24,-16 36,-4 Q20,6 12,18 Q0,8 -12,18 Q-20,6 -36,-4Z",
+};
+function emblema(forma, c, x, y, s = 1) {
+  const d = FORMAS[forma] || FORMAS.estrella, linea = forma === "arana";
+  return G(`translate(${x},${y}) scale(${s})`, linea ? Pa(d, c, `stroke="${c}" stroke-width="5" stroke-linecap="round"`) : Pa(d, c, ol(3)));
+}
+function arma(tipo, c) {
+  const m = c || "#c9d2dc";
+  return {
+    martillo: Li(0, 90, 0, 200, "#6a4a32", 14) + R(-46, 188, 92, 54, m, `rx="8" ${ol(5)}`) + R(-46, 206, 92, 10, osc(m, 0.3)),
+    espada: R(-28, 118, 56, 12, "#8a6a2a", ol(4)) + Pa("M-9,130 L9,130 L7,300 L0,322 L-7,300Z", m, ol(4)) + Li(0, 136, 0, 300, "#fff", 3, 'opacity=".6"'),
+    escudo: Ci(0, 100, 78, m, ol(6)) + Ci(0, 100, 58, "#f2efe6", ol(3)) + Ci(0, 100, 40, m) + emblema("estrella", "#f2efe6", 0, 100, 0.75),
+    baston: Li(0, -60, 0, 270, "#6a4a32", 12) + Ci(0, -64, 16, m, ol(4)),
+    varita: Li(0, 90, 0, 190, "#3a2418", 8) + Ci(0, 196, 22, glow(m)) + Ci(0, 194, 7, "#fff"),
+    garras: [-14, 0, 14].map((x) => Pa(`M${x - 4},112 L${x + 4},112 L${x * 1.3 + 1},220 Z`, m, ol(3))).join(""),
+    pistola: R(-12, 96, 24, 50, "#2a2a30", ol(4)) + R(-12, 130, 24, 90, "#3a3a42", ol(4)),
+  }[tipo] || "";
+}
+function orejas(tipo, c, dentro) {
+  const par = (f) => f(-1) + f(1);
+  return {
+    gato: par((k) => Pa(`M${k * 50},-200 L${k * 96},-280 L${k * 104},-176Z`, c, ol(6)) + Pa(`M${k * 64},-198 L${k * 92},-252 L${k * 96},-188Z`, dentro)),
+    conejo: par((k) => El(k * 46, -300, 26, 92, c, `transform="rotate(${k * 10} ${k * 46} -300)" ${ol(6)}`) + El(k * 46, -296, 12, 70, dentro, `transform="rotate(${k * 10} ${k * 46} -300)"`)),
+    perro: par((k) => El(k * 112, -112, 34, 74, c, `transform="rotate(${k * -14} ${k * 112} -150)" ${ol(6)}`)),
+    oso: par((k) => Ci(k * 82, -212, 36, c, ol(6)) + Ci(k * 82, -212, 18, dentro)),
+    raton: par((k) => Ci(k * 98, -206, 58, c, ol(6)) + Ci(k * 98, -206, 36, dentro)),
+    zorro: par((k) => Pa(`M${k * 40},-206 L${k * 100},-300 L${k * 110},-170Z`, c, ol(6)) + Pa(`M${k * 58},-204 L${k * 96},-270 L${k * 100},-182Z`, dentro)),
+    punta: par((k) => Pa(`M${k * 100},-140 L${k * 176},-196 L${k * 104},-84Z`, c, ol(5))),
+  }[tipo] || "";
+}
+
 export function personaje(o, P, sem) {
   const tipo = o.tipo || "hombre", nino = /^nin/.test(tipo), mujer = /mujer|nina|anciana/.test(tipo), viejo = /ancian/.test(tipo);
-  const piel = o.piel || PIELES[sem % PIELES.length], ropa = o.ropa || "#3b5a7a", pant = o.pantalon || "#2b2b36";
+  const robot = !!o.robot, juguete = !!o.juguete;
+  const piel = o.piel || o.pelaje || (robot ? "#b9c2cc" : PIELES[sem % PIELES.length]), ropa = o.ropa || "#3b5a7a", pant = o.pantalon || "#2b2b36";
   const pelo = PELOS[o.colorPelo] || o.colorPelo || (viejo ? PELOS.gris : PELOS.castano), manga = o.saco || ropa;
   const emo = o.emocion || "neutral", acento = P.acento;
   const an = mujer ? 60 : 72;
   const sombraH = grad([[0, "#000", 0], [0.5, "#000", 0], [1, "#000", 0.4]], true);
-  const pierna = (k, x) => `<g class="p${k}" data-b="translate(${x},-235)" transform="translate(${x},-235)">${limb(118, 50, pant)}<g transform="translate(0,118)">${limb(112, 46, pant)}${El(x < 0 ? -8 : 8, 118, 40, 20, o.zapatos || "#221a16", ol(5))}</g></g>`;
+  const pierna = (k, x) => `<g class="p${k}" data-b="translate(${x},-235)" transform="translate(${x},-235)">${limb(118, 50, pant)}<g transform="translate(0,118)">${limb(112, 46, o.botas || pant)}${o.botas ? R(-26, 50, 52, 12, osc(o.botas, 0.3)) : ""}${El(x < 0 ? -8 : 8, 118, 40, 20, o.zapatos || "#221a16", ol(5))}</g></g>`;
   const lint = `<g class="lint" style="display:none">${Pa("M-16,96 L-190,640 L190,640 L16,96Z", grad([[0, "#fff6c8", 0.55], [1, "#fff6c8", 0]]))}${R(-14, 80, 28, 50, "#2a2a30", ol(4))}</g>`;
   const tel = `<g class="tel" style="display:none">${R(-14, 70, 28, 56, "#1e1e24", `rx="6" ${ol(4)}`)}${R(-9, 78, 18, 34, cla(acento, 0.4))}</g>`;
-  const brazo = (k, x) => `<g class="h${k}" data-b="translate(${x},-205)" transform="translate(${x},-205)">${limb(100, 38, manga)}<g class="c${k}" data-b="translate(0,100)" transform="translate(0,100)">${limb(92, 34, manga)}${Ci(0, 100, 23, piel, ol(5))}${k === "D" ? lint + tel : ""}</g></g>`;
+  const brazo = (k, x) => `<g class="h${k}" data-b="translate(${x},-205)" transform="translate(${x},-205)">${limb(100, 38, manga)}<g class="c${k}" data-b="translate(0,100)" transform="translate(0,100)">${limb(92, 34, manga)}${o.aura ? Ci(0, 100, 62, glow(o.aura)) : ""}${Ci(0, 100, 23, o.guantes || piel, ol(5))}${o.arma && ((k === "D") !== (o.arma === "escudo") || o.arma === "garras") ? arma(o.arma, o.armaColor) : ""}${k === "D" ? lint + tel : ""}</g></g>`;
   const torsoD = `M${-an + 4},14 C${-an - 6},-80 ${-an - 14},-200 ${-an + 12},-232 Q0,-252 ${an - 12},-232 C${an + 14},-200 ${an + 6},-80 ${an - 4},14 Z`;
   let ropaExtra = "";
   if (o.saco) ropaExtra += Pa(`M${-an + 6},12 C${-an - 4},-80 ${-an - 12},-200 ${-an + 14},-232 L-14,-232 L-30,-120 L-20,12Z`, o.saco, ol(5)) + Pa(`M${an - 6},12 C${an + 4},-80 ${an + 12},-200 ${an - 14},-232 L14,-232 L30,-120 L20,12Z`, o.saco, ol(5));
   if (o.corbata) ropaExtra += Pa("M-12,-228 L12,-228 L16,-90 L0,-70 L-16,-90Z", o.corbata, ol(4));
   if (o.placa) ropaExtra += Ci(-36, -160, 17, "#e8c35a", ol(4)) + Ci(-36, -160, 7, "#b8902a");
-  if (o.chaleco) ropaExtra += Pa(`M${-an + 4},10 L${-an + 4},-210 L${an - 4},-210 L${an - 4},10Z`, o.chaleco, `opacity=".95" ${ol(5)}`);
+  if (o.estampado && !o.chaleco) ropaExtra += Pa(torsoD, patron(o.estampado, o.estampadoColor || osc(ropa, 0.45)));
+  if (o.armadura) ropaExtra += Pa(`M${-an + 10},-60 C${-an},-140 ${-an + 4},-200 ${-an + 24},-226 L${an - 24},-226 C${an - 4},-200 ${an},-140 ${an - 10},-60 Q0,-30 ${-an + 10},-60Z`, o.armadura, ol(5)) + El(-an + 2, -214, 30, 22, osc(o.armadura, 0.15), ol(5)) + El(an - 2, -214, 30, 22, osc(o.armadura, 0.15), ol(5)) + Li(-30, -96, 30, -96, osc(o.armadura, 0.35), 4) + Li(-26, -74, 26, -74, osc(o.armadura, 0.35), 4) + El(-an * 0.4, -180, 12, 34, "#fff", 'opacity=".3"');
+  if (o.reactor) ropaExtra += Ci(0, -168, 46, glow(o.reactor)) + Ci(0, -168, 20, "#ffffff", ol(4)) + Ci(0, -168, 26, "none", `stroke="${o.reactor}" stroke-width="6"`);
+  if (o.panel) ropaExtra += R(-34, -196, 68, 56, osc(o.panel, 0.2), `rx="8" ${ol(4)}`) + Ci(-16, -178, 8, "#e23b3b") + Ci(0, -178, 8, "#3ac25a") + Ci(16, -178, 8, "#3a8ae2") + R(-22, -158, 44, 8, o.panel);
+  if (o.emblema) ropaExtra += Ci(0, -150, 40, osc(o.emblema, 0.55), ol(5)) + emblema(o.forma || "estrella", o.emblema, 0, -150, 0.95);
+  if (o.cinturon) ropaExtra += R(-an + 2, -44, 2 * an - 4, 24, o.cinturon, `rx="6" ${ol(4)}`) + R(-16, -46, 32, 28, "#e8c35a", `rx="4" ${ol(3)}`);
+  if (o.panuelo) ropaExtra += Pa("M-34,-234 L34,-234 L0,-190Z", o.panuelo, ol(4));
+  if (juguete) ropaExtra += Ci(-an + 6, -214, 12, osc(ropa, 0.3), ol(4)) + Ci(an - 6, -214, 12, osc(ropa, 0.3), ol(4)) + Li(-an + 10, -26, an - 10, -26, osc(pant, 0.35), 5) + El(-an * 0.45, -170, 14, 40, "#fff", 'opacity=".28"');
+  if (robot) ropaExtra += R(-34, -190, 68, 70, osc(ropa, 0.25), `rx="8" ${ol(4)}`) + Ci(-14, -166, 7, acento) + Ci(14, -166, 7, "#ffd23f") + Li(-24, -138, 24, -138, acento, 5);
+  if (o.chaleco) { const ch = (k) => Pa(`M${k * (an - 4)},10 L${k * (an - 4)},-214 L${k * 20},-214 L${k * 34},10Z`, o.chaleco, ol(5)); ropaExtra += ch(-1) + ch(1); if (o.estampado) { const pt = patron(o.estampado, o.estampadoColor || "#1a1a1a"); ropaExtra += Pa(`M${-an + 4},10 L${-an + 4},-214 L-20,-214 L-34,10Z`, pt) + Pa(`M${an - 4},10 L${an - 4},-214 L20,-214 L34,10Z`, pt); } }
   // cabeza
   const est = o.pelo || (nino && mujer ? "coletas" : mujer ? "largo" : viejo ? "calvo" : "corto");
   const capa = "M-112,-112 C-122,-215 -40,-252 10,-246 C80,-244 124,-200 112,-112 C104,-150 90,-176 60,-186 C30,-168 -30,-166 -62,-186 C-92,-172 -106,-146 -112,-112Z";
@@ -72,10 +134,23 @@ export function personaje(o, P, sem) {
   else if (est === "coletas") { atras = Ci(-128, -150, 36, pelo, ol(6)) + Ci(128, -150, 36, pelo, ol(6)); frente = Pa(capa, pelo, ol(6)) + Ci(-108, -150, 10, acento) + Ci(108, -150, 10, acento); }
   else if (est === "mono") frente = Ci(0, -252, 42, pelo, ol(6)) + Pa(capa, pelo, ol(6));
   else if (est === "rizado") { frente = Pa(capa, pelo, ol(6)); for (let i = 0; i < 9; i++) { const a = Math.PI * (1.05 + i * 0.11); frente += Ci(Math.cos(a) * 104, -130 + Math.sin(a) * 112, 30, pelo, ol(5)); } }
+  else if (est === "ninguno") frente = "";
   else if (est === "calvo") frente = Pa("M-112,-110 C-116,-150 -100,-170 -86,-176 L-80,-130Z", pelo, ol(5)) + Pa("M112,-110 C116,-150 100,-170 86,-176 L80,-130Z", pelo, ol(5));
   else frente = Pa(capa, pelo, ol(6));
   if (o.gorro) frente += Pa("M-118,-118 C-124,-262 124,-262 118,-118Z", o.gorro, ol(6)) + R(-120, -142, 240, 36, osc(o.gorro, 0.2), `rx="14" ${ol(5)}`);
   if (o.gorra) frente += Pa("M-114,-150 C-112,-262 112,-262 114,-150Z", o.gorra, ol(6)) + Pa("M-10,-160 Q80,-176 150,-150 Q80,-140 -10,-146Z", osc(o.gorra, 0.15), ol(5));
+  if (o.capucha) { atras = Pa("M-140,-90 C-150,-290 150,-290 140,-90 L120,10 L-120,10Z", o.capucha, ol(6)) + atras; frente += Pa("M-128,-110 C-130,-262 130,-262 128,-110 C112,-220 -112,-220 -128,-110Z", o.capucha, ol(5)); }
+  if (o.orejas) atras = orejas(o.orejas, o.orejasColor || piel, cla(o.orejasColor || piel, 0.45)) + atras;
+  if (o.cuernos) atras += [-1, 1].map((k) => Pa(`M${k * 50},-214 Q${k * 92},-268 ${k * 132},-300 Q${k * 106},-246 ${k * 84},-196Z`, o.cuernos, ol(5))).join("");
+  if (o.antena) frente += [-1, 1].map((k) => Li(k * 30, -228, k * 64, -318, OL, 6) + Ci(k * 64, -322, 16, o.antena, ol(4))).join("");
+  if (o.sombrero) frente += El(0, -196, 168, 30, o.sombrero, ol(6)) + Pa("M-86,-200 C-90,-290 -40,-300 0,-282 C40,-300 90,-290 86,-200Z", o.sombrero, ol(6)) + R(-84, -214, 168, 16, osc(o.sombrero, 0.3));
+  if (robot) frente += Li(0, -236, 0, -300, OL, 7) + Ci(0, -306, 14, acento, ol(4)) + Ci(-92, -150, 6, osc(piel, 0.3)) + Ci(92, -150, 6, osc(piel, 0.3)) + Ci(-92, -86, 6, osc(piel, 0.3)) + Ci(92, -86, 6, osc(piel, 0.3));
+  if (juguete) frente += El(-50, -196, 30, 14, "#fff", 'opacity=".35"') + Li(-104, -118, -112, -118, osc(piel, 0.25), 4) + Li(104, -118, 112, -118, osc(piel, 0.25), 4);
+  let rostro = "";
+  if (o.hocico) rostro += El(0, -70, 56, 42, cla(piel, 0.3), ol(5)) + El(0, -96, 18, 12, "#2a1a1a");
+  if (o.bigotes) rostro += [-1, 1].map((k) => Li(k * 36, -78, k * 104, -92, OL, 3) + Li(k * 36, -70, k * 106, -68, OL, 3)).join("");
+  if (o.colmillos) rostro += Pa("M-20,-60 L-10,-60 L-15,-38Z", "#fff", ol(3)) + Pa("M10,-60 L20,-60 L15,-38Z", "#fff", ol(3));
+  if (o.cicatriz) rostro += Li(30, -170, 58, -70, "#a04040", 6) + [0, 1, 2].map((j) => Li(34 + j * 9, -150 + j * 28, 52 + j * 9, -156 + j * 28, "#a04040", 4)).join("");
   const barba = o.barba ? Pa("M-104,-118 C-104,-20 -52,14 0,14 C52,14 104,-20 104,-118 C86,-66 54,-46 0,-46 C-54,-46 -86,-66 -104,-118Z", pelo, ol(5)) : "";
   const [cr, cy] = CEJAS[emo] || [0, 0];
   const ojo = (k, x) => {
@@ -84,6 +159,7 @@ export function personaje(o, P, sem) {
     const lid = medio ? Pa(`M-32,-36 L32,-36 L32,${-10 + s * 8} L-32,${-10 - s * 8}Z`, piel) + Li(-28, -10 - s * 7, 28, -10 + s * 7, OL, 5)
       : caido ? Pa(`M-32,-36 L32,-36 L32,${-6 - s * 10} L-32,${-6 + s * 10}Z`, piel) + Li(-28, -6 + s * 9, 28, -6 - s * 9, OL, 5) : "";
     const pr = emo === "miedo" ? 9 : 14;
+    if (o.brillo || robot) { const c = o.brillo || acento; return `<g class="o${k}" data-b="translate(${x},-122)" transform="translate(${x},-122)">${Ci(0, 0, 46, glow(c))}${El(0, 0, 27, robot ? 22 : 33, c, ol(5))}<g class="pu">${Ci(0, 0, 8, "#fff")}</g>${lid}</g>`; }
     return `<g class="o${k}" data-b="translate(${x},-122)" transform="translate(${x},-122)">${El(0, 0, 27, 33, "#fff", ol(5))}<g class="pu">${Ci(0, 4, pr, "#1a1210")}${Ci(4, -2, 5, "#fff")}</g>${lid}</g>`;
   };
   const cejaC = o.barba || viejo ? pelo : osc(pelo, 0.2);
@@ -96,9 +172,10 @@ export function personaje(o, P, sem) {
     ${El(-104, -112, 22, 28, piel, ol(5))}${El(104, -112, 22, 28, piel, ol(5))}
     ${El(0, -118, 108, 118, piel, ol(6))}${El(0, -118, 108, 118, sombraH)}${Pa("M-100,-170 Q-116,-118 -98,-66", "none", `stroke="${acento}" stroke-width="5" opacity=".7" stroke-linecap="round"`)}
     ${El(-62, -66, 18, 11, "#ff7a7a", 'opacity=".3"')}${El(62, -66, 18, 11, "#ff7a7a", 'opacity=".3"')}
-    ${barba}${ojo("I", -40)}${ojo("D", 40)}${ceja(-40, 1)}${ceja(40, -1)}
+    ${o.mascara ? El(0, -118, 108, 118, o.mascara) + (o.estampado ? El(0, -118, 108, 118, patron(o.estampado, o.estampadoColor || "#1a1a1a")) : "") + [-1, 1].map((k) => Pa(`M${k * 10},-140 Q${k * 70},-196 ${k * 86},-118 Q${k * 60},-96 ${k * 14},-112Z`, "#f4f6f8", ol(6))).join("") : ""}
+    ${barba}${o.antifaz ? Pa("M-100,-150 Q0,-176 100,-150 L104,-98 Q50,-86 0,-104 Q-50,-86 -104,-98Z", o.antifaz, ol(5)) : ""}${o.mascara ? "" : o.un_ojo ? G("translate(0,0) scale(1.6) translate(0,46)", ojo("I", 0)) + ceja(0, 1) : ojo("I", -40) + ojo("D", 40) + ceja(-40, 1) + ceja(40, -1)}
     ${Pa("M-4,-104 Q12,-90 -2,-80", "none", `stroke="${OL}" stroke-width="5" stroke-linecap="round"`)}
-    <g class="boca">${BOCAS[emo] || BOCAS.neutral}</g><g class="bocaA" style="display:none">${El(0, -54, 18, 22, "#4a1418", ol(5))}</g>
+    ${rostro}<g class="boca"${o.mascara ? ' style="opacity:0"' : ""}>${robot ? R(-30, -66, 60, 22, "#2a2f38", `rx="6" ${ol(4)}`) + [-15, 0, 15].map((x) => Li(x, -64, x, -46, "#6a7380", 3)).join("") : BOCAS[emo] || BOCAS.neutral}</g><g class="bocaA" style="display:none">${El(0, -54, 18, 22, "#4a1418", ol(5))}</g>
     ${frente}${lentes}${lagr}
     ${casco}
   </g>`;
@@ -109,7 +186,11 @@ export function personaje(o, P, sem) {
     ${Pa(`M${-an - 4},-30 C${-an - 12},-120 ${-an - 14},-190 ${-an + 10},-228`, "none", `stroke="${acento}" stroke-width="7" opacity=".8" stroke-linecap="round"`)}
     ${cabeza}${brazo("D", an + 4)}
   </g>`;
-  return `${El(0, 0, 120, 24, "#000", 'opacity=".35"')}<g class="cad" data-b="" transform="">${pierna("I", -34)}${pierna("D", 34)}<g transform="translate(0,-235)">${cuerpo}</g></g>`;
+  const capaSVG = o.capa ? Pa(`M${-an - 4},-462 Q0,-476 ${an + 4},-462 L${an + 70},-30 Q${an * 0.4},-6 0,-24 Q${-an * 0.4},-6 ${-an - 70},-30Z`, o.capa, ol(6)) + Pa(`M${-an + 10},-440 L${-an - 40},-40`, "none", `stroke="${osc(o.capa, 0.3)}" stroke-width="6"`) : "";
+  const alasSVG = o.alas ? [-1, 1].map((k) => Pa(`M${k * 30},-420 L${k * (an + 190)},-470 L${k * (an + 200)},-400 L${k * (an + 120)},-330 L${k * 30},-340Z`, o.alas, ol(6)) + Li(k * (an + 40), -430, k * (an + 160), -450, osc(o.alas, 0.3), 5) + Ci(k * (an + 175), -440, 10, o.alasLuz || "#e23b3b", ol(3))).join("") : "";
+  const colaSVG = o.cola ? Pa("M30,-250 C150,-250 200,-160 170,-60", "none", `stroke="${OL}" stroke-width="40" stroke-linecap="round"`) + Pa("M30,-250 C150,-250 200,-160 170,-60", "none", `stroke="${o.cola}" stroke-width="28" stroke-linecap="round"`) : "";
+  const auraSVG = o.aura ? El(0, -300, 230, 360, glow(o.aura)) : "";
+  return `${auraSVG}${El(0, 0, 120, 24, "#000", 'opacity=".35"')}<g class="cad" data-b="" transform="">${capaSVG}${alasSVG}${colaSVG}${pierna("I", -34)}${pierna("D", 34)}<g transform="translate(0,-235)">${cuerpo}</g></g>`;
 }
 
 // ángulos en grados: brazo I (izq. de pantalla) positivo = hacia afuera; brazo D negativo = hacia afuera
