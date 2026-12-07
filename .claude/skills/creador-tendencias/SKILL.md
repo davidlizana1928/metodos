@@ -1,39 +1,40 @@
 ---
 name: "creador-tendencias"
-description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (las que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe el guion y llama a yt-viral, yt-script, yt-package, yt-seo, guion-pelicula y video-pelicula para entregar el MP4 y el texto de publicación. Corre 2 veces al día (6:00 y 7:00). Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada."
+description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (yt-viral y lo que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe su propio guion y produce el video con su estilo propio «Toon de cine» (animación 2D cartoon con los personajes y lugares de la historia en cada frase, HyperFrames, voz Alex), con yt-script, yt-package y yt-seo para gancho y empaque. Entrega el MP4 y el texto de publicación. No usa guion-pelicula, video-pelicula ni motor-toon. Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada «2 Videos YouTube»."
 ---
 
 # Creador de tendencias
 
-Orquesta la producción completa de un video: elegir, evaluar, escribir, producir y empaquetar. No escribe guiones ni renderiza por su cuenta. Orden de llamadas:
+Hace la producción completa de un video, de punta a punta y con estilo propio: elegir, evaluar, escribir, producir y empaquetar. **No usa `guion-pelicula`, `video-pelicula` ni `motor-toon`** (decisión del usuario, 07-12-2026). Orden:
 
 1. `yt-viral`: qué está funcionando (§2).
-2. `yt-script`: el gancho que más puntúa (§3 b).
-3. `guion-pelicula`: el guion (§4).
-4. `video-pelicula`: el MP4, con `motor-toon` (§4).
-5. `yt-package` y `yt-seo`: portada, primera línea, descripción y hashtags (§4 b).
+2. Ideas y autoevaluación (§3).
+3. `yt-script`: el gancho que más puntúa (§3 b).
+4. Guion propio con hilo único, validado por `validar_guion.py` (§4 y §4 a).
+5. Video con el estilo «Toon de cine» (§4 b y `estilo/ESTILO.md`).
+6. `yt-package` y `yt-seo`: primera línea, portada, descripción y hashtags (§4 c).
 
 **Modo autónomo:** las skills `yt-*` terminan preguntando «ship it, or change it?». Aquí no se pregunta: se toma la opción que más puntúa y la ejecución sigue sola.
 
-Trabaja en `videos tiktok/`. Las reglas de estilo viven en `videos tiktok/ESTILO.md`; si hay contradicción, manda ESTILO.
+Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/creador-tendencias/estilo/ESTILO.md`.
 
 ## 0. Reglas que no se negocian
 
-- 🎬 **Películas y series.** Una serie se trata igual que una película: se toma la sinopsis de la serie (temporada 1 o la más conocida) y se reseña tal cual, con el mismo formato.
+- 🎬 **Películas y series.** Una serie se reseña igual que una película: con su sinopsis general (temporada 1 o la más conocida).
 - 🚫 **No repetir.** Ninguna película ni serie de `videos tiktok/peliculas-usadas.txt` (registro común con todas las reseñas ya hechas), ni otra entrega de la misma saga, ni el mismo ángulo de `historial.md` en los últimos 30 días.
   - Antes de puntuar, descarta las usadas: `python3 -I "videos tiktok/registro.py" libre "<Título en Chile>" "<Título original>"`.
   - Al elegir, reserva de inmediato: `python3 -I "videos tiktok/registro.py" reservar "<Título en Chile> | <Título original> | <Año>" "<AAAA-MM-DD HH:MM>"`, y haz commit y push solo de ese archivo antes del guion.
   - Al terminar: `python3 -I "videos tiktok/registro.py" estado "<Título en Chile>" "video ok <AAAA-MM-DD HH:MM>"` (o «sin video: <motivo>»).
-- 🧑 **Protagonistas humanos.** Nada de animales, mascotas ni criaturas como personajes principales. Un personaje icónico se describe sin nombre ni logo (regla de guion-pelicula).
-- 🎞️ **Sin material de las obras.** Todo se dibuja, sin escenas, pósters ni música reales.
-- 🧾 **Sin personas famosas reales.**
+- 🧑 **Protagonistas humanos.** Nada de animales, mascotas ni criaturas como personajes principales.
+- 🎞️ **Sin material de las obras** (derechos de autor): ni escenas, ni pósters, ni logos, ni música de la película. El video es tipografía, luz y sonido propios.
+- 🧾 **Sin nombres de personas reales** (actores, directores) ni de personajes en la voz o en pantalla; un personaje icónico se describe. Los nombres de personajes solo pueden ir en la descripción.
 - ⏱️ **Duración:** 70–90 s, 9:16. Un video de menos de 61 s no se entrega.
 
 ## 1. Formato: 80% fijo, 20% variable
 
 De cada **5 videos**, 4 son fijos y 1 es variable.
 
-- 🔒 **Fijo (80%):** la firma del canal. Reseña sin spoilers, «Imagina que…» al abrir, «Se trata de…» en la tarjeta del título, pregunta final para comentar, toon.
+- 🔒 **Fijo (80%):** reseña sin spoilers, «Imagina que…» al abrir, «Se trata de…» en la tarjeta del título, pregunta final «Si fueras tú, ¿…?», estilo Toon de cine.
 - 🔀 **Variable (20%):** rota entre estos formatos, sin repetir el mismo dos veces seguidas:
   - 🏆 Top 3 de una lista (ej. «3 películas que te dejan sin palabras»).
   - ❓ «¿Qué pasaría si…?» sobre una premisa real de una obra.
@@ -48,11 +49,10 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
 1. Lee `videos tiktok/tendencias/` (lo más reciente manda; lo de más de 14 días está vencido).
 2. **yt-viral (lo que funciona en el nicho):**
    - Arma la lista con `python3 -I .claude/skills/creador-tendencias/viral.py <carpeta>/viral.json` (1 a 2 min). Suma los canales fijos de `tendencias/canales.txt` y los que descubren las búsquedas de `tendencias/busquedas.txt` (con sus filtros: short, 4k, this week, allintitle). Solo listados públicos de YouTube, nunca con sesión iniciada.
-   - Descarta del top lo que no es cine ni series de imagen real (deportes, animación infantil, videojuegos): no sirve de referencia.
    - Si el usuario dejó listas propias en `tendencias/*.json` (formato de `swipe.py`: `channel`, `title`, `views`, `url`, `duration`), súmalas.
    - Corre `python3 .claude/skills/yt-viral/swipe.py <lista>.json --min 2.0 --json`.
-   - El nombre de fórmula suele salir «Unclassified» con títulos en español: lo que importa es el múltiplo y el título. La estructura común la decides tú leyendo los 5 primeros.
-   - Toma los 5 de mayor múltiplo y la estructura que comparten. Eso alimenta las ideas y el criterio «Encaje con una tendencia real».
+   - Descarta del top lo que no es cine ni series de imagen real (deportes, animación infantil, videojuegos).
+   - El nombre de fórmula suele salir «Unclassified» con títulos en español: importan el múltiplo y el título. Toma los 5 de mayor múltiplo y la estructura que comparten; eso alimenta las ideas y el criterio «Encaje con una tendencia real».
    - Si no hay lista ni red, sigue sin este paso y dilo en la entrega.
 3. Si no hay nada nuevo, usa tu criterio de creador y dilo en la entrega: «sin tendencias nuevas, lote con criterio propio».
 4. Anota en `evaluacion.md` qué tendencia se usó y por qué.
@@ -74,48 +74,70 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
 ## 3 b. Gancho con yt-script (se queda el que más puntúa)
 
 1. **Voz:** copia `videos tiktok/voz-alex.md` a `~/.claude/youtube/voice.md` (crea la carpeta si falta). Así `yt-script` no pide tres videos: el resultado final siempre va en voz Alex.
-2. **Cinco ganchos** para la idea elegida, con las 21 fórmulas de `.claude/skills/yt-script/hooks.json`. En formato fijo, todos empiezan con «Imagina que…» y traen la promesa en las primeras 10 palabras (ESTILO §6.1 b).
+2. **Cinco ganchos** para la idea elegida, con las 21 fórmulas de `.claude/skills/yt-script/hooks.json`. En formato fijo, todos empiezan con «Imagina que…» y traen la promesa completa en las primeras 10 palabras.
 3. Escribe cada gancho en `ganchos.txt` como `español | traducción fiel al inglés`. La traducción es necesaria porque `hookscore.py` solo lee inglés.
 4. Corre `python3 .claude/skills/creador-tendencias/ganchos.py --json ganchos.txt`.
-5. **Se usa solo el ganador** (el de mayor puntaje). No se muestran dos opciones ni se pregunta «ship it, or change it?»: la ejecución sigue sola.
-6. Guarda el ranking en `evaluacion.md` y pasa el gancho ganador, palabra por palabra, a `guion-pelicula` como primera frase del guion.
+5. **Se usa solo el ganador** (el de mayor puntaje), palabra por palabra, como primera frase del guion. Guarda el ranking en `evaluacion.md`.
 
-## 4. Guion y producción
+## 4. Guion propio
 
-1. Llama a **guion-pelicula** con la idea elegida. Si es una serie, pásale su ficha (título, año de estreno, género, plataforma) y la sinopsis de la serie como si fuera una película. El formato no cambia.
-2. Revisa que el guion cumpla la regla de personajes humanos y el formato del día.
-3. Llama a **video-pelicula** con el guion aprobado. Ese paso instala el motor y exporta el MP4.
-4. Si el motor falla dos veces por una causa técnica, detente y di en qué paso falló. No cambies de motor sin avisar.
+Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpeta>`).
 
-## 4 b. Empaque con yt-package y yt-seo
+1. **Ficha:** título en Chile (o el original si no hay), título original, año, tipo (película o serie), género. Basta una fuente confiable por dato; máx. 6 búsquedas web.
+2. **Hilo primero:** antes de redactar, escribe en `evaluacion.md` el hilo en 6 a 8 pasos de causa y efecto (uno por línea: «porque pasa A, el protagonista hace B»). Todas las frases salen de ese hilo, en ese orden. Una sola historia, un solo protagonista (el «tú»); los demás personajes entran solo si mueven ese hilo.
+3. **Estructura (formato fijo):** «Imagina que…» con el gancho ganador → mundo normal → detonante («Pero un día…») → 2 o 3 escaladas («y lo peor es que…») → «Y justo cuando…» (corte en suspenso, sin spoiler) → «Se trata de <título>, <una línea de por qué verla>.» → «Si fueras tú, ¿…?».
+4. **Escritura:** segunda persona, presente, un hecho por frase de 12 palabras o menos, una sola línea causal (por eso, pero, entonces, mientras). Cada frase avanza la historia: nada se dice dos veces, ninguna frase arranca igual que la anterior y no hay preguntas sueltas antes de la final. **215 a 280 palabras** (70 a 90 s con Alex). Nada del final de la historia.
+5. **Palabra clave por frase:** 1 a 3 palabras en mayúsculas, la imagen de la frase. Un **kicker** cada 3 a 5 frases para marcar el tramo (IMAGINA QUE…, EL PROBLEMA, LO PEOR, SI FUERAS TÚ).
+6. **Reparto y escenas (coherencia con la sinopsis):** define una vez el `reparto` con los personajes reales de la historia (edad, sexo, rasgos: barba, lentes, placa de policía…). Cada frase lleva una `escena` de una línea que muestra **su lugar, su acción y su objeto clave** («comparten la cena» → `comedor`; «una casa rodante» → `casa_rodante`). Cambia de cámara en cada frase. Formato y opciones en `estilo/ESTILO.md`; ejemplo completo en `estilo/ejemplo-guion.json`.
+7. **Paleta y ánimo** según la obra (reglas en `estilo/ESTILO.md`).
+8. Escribe todo en `<carpeta>/guion.json` (esquema en `estilo/construir.py`) y el texto corrido en `<carpeta>/guion.txt`.
+9. Pasa el texto por `stop-slop` si está disponible: sin muletillas ni frases de póster.
+
+## 4 a. Validar el guion (obligatorio, antes del video)
+
+1. `python3 -I .claude/skills/creador-tendencias/validar_guion.py <carpeta>/guion.json`
+2. Revisa estructura y orden del formato fijo, largo (215-280 palabras, frases de 16 palabras o menos), repeticiones (frases parecidas, arranques iguales, palabras repetidas, claves o kickers repetidos) e hilo (el «tú» no desaparece más de 3 frases, conectores, personajes del reparto, sin preguntas sueltas ni spoilers).
+3. Corrige y vuelve a correr hasta que diga `guion ok` (0 errores y 2 avisos como máximo). Al corregir, reescribe la frase desde el hilo; no la parches con sinónimos.
+4. `construir.py` corre el mismo validador y se detiene si el guion no pasa.
+
+## 4 b. Video (estilo Toon de cine)
+
+1. `python3 -I .claude/skills/creador-tendencias/estilo/construir.py <carpeta>` hace voz Alex, música, proyecto, chequeo y render. Deja `<carpeta>/video.mp4`.
+2. Si avisa que la voz dura menos de 61 s, alarga el guion y corre de nuevo.
+3. Para revisar antes del render: `--sin-render`, y luego `npx hyperframes snapshot --at <segundos>` en `<carpeta>/proyecto`.
+4. Si `construir.py` muestra `COHERENCIA:` o `ERROR:`, corrige esas escenas en `guion.json` y corre de nuevo (no uses `--forzar` salvo que el aviso sea falso). Revisa 4 capturas (`snapshot`) antes del render, no más.
+5. Si el render falla dos veces por una causa técnica, detente y di en qué paso falló.
+6. Copia el MP4 a `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`. La carpeta `proyecto/` no se sube a git (pesa); sí `guion.json`, `guion.txt` y `evaluacion.md`.
+
+## 4 c. Empaque con yt-package y yt-seo
 
 En TikTok, el «título» es la **primera línea de la descripción** y la «miniatura» es el **texto de la portada**.
 
 1. **yt-package:** escribe 10 primeras líneas y córrelas con `python3 .claude/skills/yt-package/title.py <archivo>.txt --thumb "<texto de portada>"`. Se queda la que más puntúa.
-   - La portada lleva el título de la obra en el cartel (firma del canal) y no debe repetir palabras de la primera línea.
+   - La portada es el título de la obra y no debe repetir palabras de la primera línea.
    - Ni nombres de personajes ni de personas reales en la primera línea; solo el título de la obra.
-2. **yt-seo:** escribe las 3 búsquedas que este video debería ganar (ej. «película de suspenso en Netflix», «serie parecida a…»). La primera línea y la segunda de la descripción deben contener sus palabras.
-3. **Hashtags:** siguen siendo 5 (regla de guion-pelicula). yt-seo solo ayuda a elegir los que la gente escribe de verdad, sin relleno.
-4. Reescribe con esto la descripción del `.txt` de `exportables/` y guarda el ranking en `evaluacion.md`.
+2. **yt-seo:** escribe las 3 búsquedas que este video debería ganar (ej. «película de suspenso en Netflix», «serie parecida a…»). Las dos primeras líneas de la descripción deben contener sus palabras.
+3. **Hashtags:** 5 exactos: el título sin espacios, 2 de nicho (#reseñadepeliculas, #peliculasrecomendadas o #seriesrecomendadas), el género y la plataforma en Chile si está confirmada (si no, otro de género).
+4. **Comentario fijado:** una pregunta corta que invite a responder (ej. «¿Qué película o serie reseño ahora?»).
+5. Escribe `videos tiktok/exportables/AAAA-MM-DD-titulo.txt` con DESCRIPCIÓN, HASHTAGS (5) y COMENTARIO FIJADO, y guarda el ranking en `evaluacion.md`.
 
 ## 5. Entrega
 
 Para cada video:
 
 - 🎬 El MP4 en `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`, enviado por el chat (los MP4 no se suben a git).
-- 📝 El texto de publicación en `videos tiktok/exportables/AAAA-MM-DD-titulo.txt` (descripción, 5 hashtags, comentario fijado).
+- 📝 El texto de publicación en `videos tiktok/exportables/AAAA-MM-DD-titulo.txt`.
 - 🧾 Una línea nueva en `videos tiktok/historial.md`.
 - 📌 Un resumen de 3 líneas: qué se publicó, por qué (puntaje y tendencia) y qué avisos quedaron.
 
-## 6. Ejecución programada (6:00 y 7:00)
+## 6. Ejecución programada («2 Videos YouTube»: 5:42 y 6:42, hora de Chile)
 
-- Cada ejecución produce **un video**. Dos ejecuciones al día son dos videos.
+- Cada ejecución produce **un video**.
 - Si no hay tendencias nuevas, la ejecución sigue con criterio propio y lo dice.
-- Si el lote no llega a 80 puntos después de 3 rondas, la ejecución no se detiene: publica la mejor idea y escribe la advertencia.
+- Si el lote no llega a 80 puntos después de 3 rondas, la ejecución no se detiene: usa la mejor idea y escribe la advertencia.
 - No publica en TikTok. Deja los archivos listos para que el usuario los suba.
-- Al terminar: envía el MP4 y el `.txt` por el chat, y hace commit y push de `historial.md`, el `.txt` y la carpeta de `instrucciones/` en la rama de trabajo.
-- Zona horaria: America/Santiago (Chile).
+- Al terminar: envía el MP4 y el `.txt` por el chat, y hace commit y push de `peliculas-usadas.txt`, `historial.md`, el `.txt` y la carpeta de `instrucciones/` (sin `proyecto/`) en la rama de trabajo.
 
 ## 7. Pedir conexiones
 
-Si necesitas algo que no tienes (una fuente de tendencias, acceso a un servicio, un hashtag de un mercado específico), pídelo en la entrega con una línea concreta. No inventes datos de tendencias.
+Si necesitas algo que no tienes (una fuente de tendencias, imágenes, acceso a un servicio), pídelo en la entrega con una línea concreta. No inventes datos de tendencias.
