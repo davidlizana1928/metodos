@@ -31,6 +31,22 @@ GRUPOS = [  # palabra en el texto -> debe existir un rol del reparto de ese grup
 ]
 
 
+PREVIOS = {"", "le", "les", "te", "me", "se", "que", "no", "y", "ya", "nunca", "también", "entonces", "ahora", "solo",
+           "cuando", "si", "tú", "pero", "mientras", "aunque", "porque", "así", "eso"}
+
+
+def en_segunda(t):
+    """True si la frase habla al espectador: pronombre de tú o verbo en 2.ª persona (-as/-es/-ís tras inicio o nexo)."""
+    if SEGUNDA.search(t):
+        return True
+    toks = re.findall(r"[a-záéíóúüñ]+|,", t.lower())
+    for i, w in enumerate(toks):
+        prev = toks[i - 1] if i else ""
+        if len(w) >= 4 and re.search(r"(as|es|ís)$", w) and (prev in PREVIOS or prev == ","):
+            return True
+    return False
+
+
 def sin_tildes(s):
     return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
 
@@ -139,7 +155,7 @@ def validar(g):
         if fr[i].get("titulo"):
             racha = 0
             continue
-        racha = 0 if SEGUNDA.search(t) else racha + 1
+        racha = 0 if en_segunda(t) else racha + 1
         if racha > peor[0]:
             peor = (racha, i + 1)
     if peor[0] > 3:

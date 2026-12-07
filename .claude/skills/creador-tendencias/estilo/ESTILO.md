@@ -10,7 +10,7 @@ Estilo propio de `creador-tendencias`. Cada frase del guion es un **plano de ani
 
 1. **Reparto fiel a la sinopsis.** Cada personaje de la historia se define una vez en `reparto`, con edad, sexo y rasgos reales de la obra (barba, lentes, gorra, traje con placa si es policía…). Sin nombres en pantalla.
 2. **Cada frase muestra su acción y su lugar.** «Comparten la cena» → comedor con mesa servida. «Una casa rodante» → la casa rodante en la calle. «Tu esposa no sale de la cama» → la esposa acostada en su cama.
-3. **Mismo personaje = mismo aspecto** en todo el video (lo garantiza el reparto).
+3. **Mismo personaje = mismo aspecto** en todo el video (lo garantiza el reparto). Define siempre `piel=` en el reparto: una familia comparte tono y cada personaje respeta el de la obra.
 4. **Lugares de la obra:** si la obra pasa en una ciudad lluviosa de noche, las escenas exteriores llevan `noche lluvia`.
 5. `construir.py` revisa la coherencia antes de gastar tiempo: si la frase nombra lluvia, cena, casa rodante, policía, detective, sótano, bosque, cama, serpientes, laberintos, hospital, carretera, playa, aula, bar, reloj o tiempo, hija, hijo, esposa, padre, noche, llanto o teléfono y la escena no lo muestra, **se detiene** y dice qué falta.
 
