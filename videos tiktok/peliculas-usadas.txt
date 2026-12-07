@@ -47,4 +47,6 @@ El show de Truman | The Truman Show | 1998 | video ok 2026-12-07 03:05
 Los juegos del hambre: En llamas | The Hunger Games: Catching Fire | 2013 | descartada: protagonista menor ligada a violencia (guion-pelicula §2.5)
 Misión Imposible: Nación secreta | Mission: Impossible - Rogue Nation | 2015 | video ok 2026-12-07 06:32
 Toy Story 4 | Toy Story 4 | 2019 | video ok 2026-12-07 07:38
-Oppenheimer | Oppenheimer | 2023 | reservada 2026-12-07 08:38
+Oppenheimer | Oppenheimer | 2023 | descartada: biografía de persona real (guion-pelicula §2.1)
+Un lugar en silencio | A Quiet Place | 2018 | descartada: menores ligados a muerte (guion-pelicula §2.5)
+Ex Machina | Ex Machina | 2014 | reservada 2026-12-07 08:38
