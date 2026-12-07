@@ -76,7 +76,15 @@ Escena = `lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], … | o
 - **Lugares:** calle (barrio con casas, faroles), sala, comedor (mesa servida con pavo y velas), dormitorio, comisaria (persianas, pizarra de pistas, escritorio), interrogatorio, sotano, bosque, carretera, ciudad, hospital, nave (sci-fi), espacio, playa, aula, bar.
 - **Personajes:**
   - Tipo: hombre, mujer, nino, nina, anciano, anciana.
-  - Rasgos: `ropa=`, `pantalon=`, `saco=`, `corbata=`, `chaleco=`, `zapatos=`, `piel=`, `colorPelo=` (negro, castano, rubio, rojo, gris, blanco o #color), `pelo=` (corto, largo, coletas, mono, rizado, calvo), `gorra=`, `gorro=`, `barba`, `lentes`, `placa`, `casco` (sci-fi).
+  - Rasgos: `ropa=`, `pantalon=`, `saco=`, `corbata=`, `chaleco=`, `zapatos=`, `piel=`, `colorPelo=` (negro, castano, rubio, rojo, gris, blanco o #color), `pelo=` (corto, largo, coletas, mono, rizado, calvo, ninguno), `gorra=`, `gorro=`, `barba`, `lentes`, `placa`, `casco` (sci-fi), `escala=` (0.8 bajo, 1.25 gigante).
+  - **Ficticios** (marca `ficticio`; mínimo 4 rasgos distintivos o `construir.py` se detiene):
+    - Cuerpo: `juguete` (articulaciones y brillo plástico), `robot` (piel metálica, remaches), `pelaje=`, `piel=` de color no humano, `armadura=`, `reactor=` (luz en el pecho), `panel=` (botones), `estampado=` (manchas, cuadros, rayas, telarana, escamas, estrellas) con `estampadoColor=`, `emblema=` con `forma=` (estrella, rayo, circulo, triangulo, diamante, arana, murcielago), `cinturon=`, `panuelo=`, `guantes=`, `botas=`, `capa=`, `alas=` (`alasLuz=`), `cola=`.
+    - Cabeza: `antifaz=`, `mascara=` (cabeza completa con lentes blancos), `capucha=`, `sombrero=`, `orejas=` (gato, conejo, perro, oso, raton, zorro, punta; `orejasColor=`), `cuernos=`, `antena=`.
+    - Rostro: `hocico`, `bigotes`, `colmillos`, `cicatriz`, `un_ojo`.
+    - Efectos y manos: `aura=`, `brillo=` (ojos que brillan), `arma=` (martillo, espada, escudo, baston, varita, garras, pistola; `armaColor=`).
+    - **Aluden, no copian:** colores y silueta del original, nunca su logo, nombre ni diseño exacto.
+    - Ejemplo: `"vaquero": "hombre ficticio juguete sombrero=#8a5a2a chaleco=#f4f1ea estampado=manchas panuelo=#c43b3b botas=#6a4a32"`.
+    - Coherencia: si la frase dice juguete, robot, héroe, mutante, criatura o un animal, la escena muestra ese rasgo.
 - **Poses:** parado, caminar, correr, sentado, senalar, sorpresa, miedo, llorar, hablar, telefono, pelear, agachado, acostado (va con el objeto cama), buscar, linterna, abrazar, pensar, gritar, flotar.
 - **Emociones:** neutral, feliz, triste, miedo, enojo, sorpresa, decidido, grito.
 - **Objetos:** casa_rodante, patrulla (sirena), auto, cama, mesa, laberinto (dibujos en la pared), serpientes, reloj (agujas que corren), cartel («SE BUSCA»), pizarra (fotos e hilo rojo), puerta (luz que se cuela), sombra (silueta que acecha), arbol, fogata.
