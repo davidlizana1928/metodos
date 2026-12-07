@@ -1,0 +1,9 @@
+# Canales fijos para yt-viral (una URL por línea). Salieron de busquedas.txt el 07-12-2026.
+# Se dejaron fuera los de anime y animales (el canal usa protagonistas humanos).
+https://www.youtube.com/channel/UCDx1FOwKmZNG2wlF2WqHGBQ  # ENMINUTOS
+https://www.youtube.com/channel/UCqthcVBC6dm3RSDLWG4EGGQ  # Un Rockstar Resume
+https://www.youtube.com/channel/UCPBwGBLHTD_ysBeLXB_IoPg  # ALL MEDIA
+https://www.youtube.com/channel/UCQZPO0jW96yFFDgHbud1R1g  # Wyunye Twixtor
+https://www.youtube.com/channel/UC6LDwTYRfjQwkakw5R95OyA  # JoBlo Movie Clips
+https://www.youtube.com/channel/UCyXD1jAZBdZ4u0K-GLYC77Q  # Movie Recaps
+https://www.youtube.com/channel/UCVyiARUTctLsWNqDGrCSZZQ  # AS Explaining
