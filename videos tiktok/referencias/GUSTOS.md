@@ -71,3 +71,16 @@ Plantilla:
 - Aceptado por el usuario: protagonista ancla, etiquetas de rol ancladas, cabeceras de lugar y tiempo, foco teatral.
 - No se toma: duración larga ni subtítulos palabra a palabra.
 - Pasa al estilo como: ESTILO v1.2 (§4 y §7.1 c).
+
+## ref06 · 2026-12-07-ref06.mp4 · 07-12-2026
+- Video de 91 s sobre «The Discovery» en un estilo toon muy cercano al nuestro. **Impactó directo en las vistas de TikTok**: es la referencia principal del formato.
+- Medición: 37 cortes (uno cada 2,5 s), voz continua (2 silencios).
+- Te gusta (todo el formato):
+  - **Una imagen literal por frase**, con íconos que explican (calendario con número, burbujas, monitor cardíaco, cerebros, reloj).
+  - **Subtítulos editoriales arriba**, palabra por palabra en letra con remates; la **palabra clave grande, en cursiva y en color**; sin pastilla.
+  - **Protagonista ancla** (barba, chaqueta verde, bufanda) asomado en la pantalla del cine desde el gancho.
+  - **Etiquetas de terminal con rol** («TU PADRE · el científico», «FERRY · 2 AÑOS DESPUÉS», «LA MÁQUINA»).
+  - **Planos de detalle** de manos u objetos.
+  - **Un fondo plano de color distinto por lugar**; remolino del portal en colores caramelo.
+  - **Cierre:** título en un televisor con estática y la pregunta final en la sala.
+- Pasa al estilo como: pendiente de aprobar los cambios a guion-pelicula, video-pelicula y motor toon.
