@@ -1,31 +1,34 @@
 #!/usr/bin/env python3
-"""construir.py - estilo «Pantalla Ancha CGI» de creador-tendencias: guion.json -> MP4 9:16.
+"""construir.py - estilo «Toon de cine» de creador-tendencias: guion.json -> MP4 9:16.
 
-    python3 construir.py <carpeta>            # lee <carpeta>/guion.json, deja <carpeta>/video.mp4
-    python3 construir.py <carpeta> --sin-render   # arma el proyecto y corre check, sin render
+    python3 construir.py <carpeta>                 # lee <carpeta>/guion.json, deja <carpeta>/video.mp4
+    python3 construir.py <carpeta> --sin-render    # valida, arma el proyecto y corre check, sin render
+    --forzar                                       # renderiza aunque haya avisos de coherencia
 
-Pasos: voz Alex por frase (Kokoro em_alex) -> música propia (numpy) -> proyecto HyperFrames:
-cada frase es un plano 3D animado (personajes caricaturescos en su ambiente, cámara de cine; motor
-propio cgi/mundo.js sobre Three.js) a pantalla completa, con palabra clave, subtítulos palabra a
-palabra, grano, destellos, barra de progreso y tarjeta del título encima -> check -> render.
-Render: ~20 s de proceso por segundo de video (software GL); un video de 80 s tarda ~25-30 min.
+Pasos: valida escenas y coherencia -> voz Alex por frase (Kokoro em_alex) -> música propia (numpy)
+-> proyecto HyperFrames: cada frase es un plano toon 2D (motor propio toon/toon.js: personajes
+cartoon con pose y emoción, lugares por capas con paralaje, objetos de la historia, cámara de cine)
+con palabra clave, subtítulos palabra a palabra, grano, destellos, barra y tarjeta del título -> render.
 
-guion.json:
+guion.json (el reparto se define una vez; cada escena es una línea):
 {
  "titulo": "Perdida", "anio": 2014, "tipo": "película" | "serie",
  "animo": "suspenso" | "drama" | "accion" | "misterio" | "emocion" | "terror" | "comedia",
  "paleta": {"a": "#0e3a52", "b": "#c8783c", "acento": "#ffb347"},
+ "reparto": {"marido": "hombre pelo=corto colorPelo=castano ropa=#3b5a7a",
+             "esposa": "mujer colorPelo=rubio ropa=#c8c0b0"},
  "frases": [
-   {"texto": "Imagina que tu esposa desaparece el día de tu aniversario.", "clave": "DESAPARECE", "kicker": "IMAGINA QUE…",
-    "escena": {"ambiente": "casa", "hora": "noche", "camara": "acercar",
-               "personajes": [{"tipo": "hombre", "ropa": "#3b5a7a", "pose": "buscar", "emocion": "miedo"}]}},
+   {"texto": "Imagina que tu esposa desaparece el día de tu aniversario.", "clave": "DESAPARECE",
+    "kicker": "IMAGINA QUE…", "escena": "sala noche | marido:buscar:miedo | cartel@0.7 | acercar"},
    ...,
-   {"texto": "Se trata de Perdida.", "titulo": true},
-   {"texto": "Si fueras tú, ¿le creerías?", "clave": "¿LE CREERÍAS?"}
+   {"texto": "Se trata de Perdida.", "titulo": true, "escena": "sala noche | esposa:parado:neutral | | general"},
+   {"texto": "Si fueras tú, ¿le creerías?", "clave": "¿LE CREERÍAS?", "escena": "..."}
  ]
 }
+Escena: "lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], ... | objeto[@x], ... | cámara [temblor]"
+(x de -1 a 1; < o > = mira y camina hacia ese lado). Opciones en ESTILO.md.
 """
-import html, json, math, os, pathlib, random, shutil, subprocess, sys
+import html, json, math, os, pathlib, random, re, shutil, subprocess, sys
 
 import numpy as np
 import soundfile as sf
@@ -145,21 +148,125 @@ def e(s):
 
 
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
+LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
+           "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar"}
+POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
+         "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
+EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
+PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
+         "puerta", "sombra", "arbol", "fogata"}
+TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana"}
+PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+))?([<>])?$")
 
 
-def escenas(frases):
-    """Cada frase lleva su escena 3D; si falta, repite la anterior con otra cámara."""
-    out, previa = [], {"ambiente": "calle", "personajes": [{"tipo": "hombre", "pose": "parado"}]}
-    for i, f in enumerate(frases):
-        esc = f.get("escena")
-        if esc:
-            previa = dict(esc)
-        else:
-            esc = dict(previa)
-            esc["camara"] = CAMS[i % len(CAMS)]
-        esc.setdefault("camara", CAMS[i % len(CAMS)])
-        out.append(esc)
-    return out
+def parse_pj(desc):
+    """'hombre barba ropa=#5a4632' -> {'tipo': 'hombre', 'barba': True, 'ropa': '#5a4632'}"""
+    t = desc.split()
+    o = {"tipo": t[0]}
+    for x in t[1:]:
+        k, _, v = x.partition("=")
+        o[k] = v if v else True
+    return o
+
+
+def escenas(g):
+    """Convierte 'lugar flags | pj:pose:emoción@x>, ... | prop@x, ... | cámara [temblor]' en dicts.
+    Devuelve (escenas, errores). Si una frase no trae escena, repite la anterior con otra cámara."""
+    reparto = {k: parse_pj(v) for k, v in (g.get("reparto") or {}).items()}
+    out, errores, previa = [], [], None
+    for i, f in enumerate(g["frases"]):
+        txt = f.get("escena")
+        if not txt:
+            if previa is None:
+                errores.append(f"frase {i + 1}: falta la escena")
+                previa = {"lugar": "calle", "noche": True, "personajes": [], "props": [], "camara": "general"}
+            e = dict(previa, camara=CAMS[i % len(CAMS)], temblor=False)
+            out.append(e)
+            continue
+        partes = [x.strip() for x in txt.split("|")] + [""] * 4
+        lug = partes[0].split()
+        e = {"lugar": lug[0] if lug else "calle", "noche": not ({"dia", "tarde"} & set(lug)), "tarde": "tarde" in lug,
+             "lluvia": "lluvia" in lug, "personajes": [], "props": [], "camara": "", "temblor": False}
+        if e["lugar"] not in LUGARES:
+            errores.append(f"frase {i + 1}: lugar «{e['lugar']}» no existe")
+        for tok in [x.strip() for x in partes[1].split(",") if x.strip()]:
+            m = PJ_RE.match(tok)
+            if not m:
+                errores.append(f"frase {i + 1}: personaje mal escrito «{tok}»")
+                continue
+            nombre, pose, emo, x, d = m.groups()
+            base = reparto.get(nombre) or ({"tipo": nombre} if nombre in TIPOS else None)
+            if base is None:
+                errores.append(f"frase {i + 1}: «{nombre}» no está en el reparto")
+                continue
+            o = dict(base, pose=pose or "parado", emocion=emo or "neutral", rol=nombre)
+            if x is not None:
+                o["x"] = float(x)
+            if d:
+                o["dir"] = d
+            if o["pose"] not in POSES:
+                errores.append(f"frase {i + 1}: pose «{o['pose']}» no existe")
+            if o["emocion"] not in EMOS:
+                errores.append(f"frase {i + 1}: emoción «{o['emocion']}» no existe")
+            e["personajes"].append(o)
+        for tok in [x.strip() for x in partes[2].split(",") if x.strip()]:
+            n, _, x = tok.partition("@")
+            if n not in PROPS:
+                errores.append(f"frase {i + 1}: objeto «{n}» no existe")
+            e["props"].append({"nombre": n, **({"x": float(x)} if x else {})})
+        cam = partes[3].split()
+        e["camara"] = cam[0] if cam and cam[0] in CAMS + ["aerea"] else CAMS[i % len(CAMS)]
+        e["temblor"] = "temblor" in cam
+        out.append(e)
+        previa = e
+    return out, errores
+
+
+# Coherencia: si la frase nombra algo, la escena debe mostrarlo.
+def _tiene(e, lugares=(), props=(), tipos=(), attr=None, pose=None):
+    return (e["lugar"] in lugares or any(p["nombre"] in props for p in e["props"])
+            or any(o["tipo"] in tipos for o in e["personajes"])
+            or (attr and any(o.get(attr) for o in e["personajes"])) or (pose and any(o["pose"] == pose for o in e["personajes"])))
+
+
+REGLAS = [
+    (r"lluvi|llueve", lambda e: e["lluvia"], "lluvia en el lugar (flag lluvia)"),
+    (r"\bcena|acción de gracias|almuerzo", lambda e: _tiene(e, ("comedor",), ("mesa",)), "comedor o mesa"),
+    (r"casa rodante|caravana|motorhome", lambda e: _tiene(e, props=("casa_rodante",)), "casa_rodante"),
+    (r"polic[ií]a|patrulla|comisar", lambda e: _tiene(e, ("comisaria", "interrogatorio"), ("patrulla",), attr="placa"), "comisaria, patrulla o alguien con placa"),
+    (r"detective|inspector", lambda e: _tiene(e, attr="placa") or _tiene(e, attr="saco"), "personaje con placa o saco"),
+    (r"sótano", lambda e: _tiene(e, ("sotano",)), "sotano"),
+    (r"bosque", lambda e: _tiene(e, ("bosque",)), "bosque"),
+    (r"\bcama\b", lambda e: _tiene(e, ("hospital",), ("cama",)), "cama"),
+    (r"serpiente", lambda e: _tiene(e, props=("serpientes",)), "serpientes"),
+    (r"laberint", lambda e: _tiene(e, props=("laberinto",)), "laberinto"),
+    (r"hospital", lambda e: _tiene(e, ("hospital",)), "hospital"),
+    (r"carretera|autopista", lambda e: _tiene(e, ("carretera",)), "carretera"),
+    (r"\bnave\b|espacial", lambda e: _tiene(e, ("nave", "espacio")), "nave o espacio"),
+    (r"playa", lambda e: _tiene(e, ("playa",)), "playa"),
+    (r"escuela|colegio|clase\b", lambda e: _tiene(e, ("aula",)), "aula"),
+    (r"\bbar\b|cantina", lambda e: _tiene(e, ("bar",)), "bar"),
+    (r"tiempo|reloj|horas?\b", lambda e: _tiene(e, props=("reloj",)) or e["camara"] in ("aerea",), "reloj"),
+    (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",)), "una niña en escena"),
+    (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",)), "un niño en escena"),
+    (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
+    (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
+    (r"noche", lambda e: e["noche"], "de noche"),
+    (r"llor", lambda e: _tiene(e, pose="llorar"), "alguien llorando"),
+    (r"tel[eé]fono|llamada", lambda e: _tiene(e, pose="telefono"), "alguien al teléfono"),
+]
+
+
+def coherencia(g, esc):
+    avisos = []
+    for i, (f, e) in enumerate(zip(g["frases"], esc)):
+        if f.get("titulo"):
+            continue
+        t = f["texto"].lower()
+        for patron, ok, falta in REGLAS:
+            if re.search(patron, t) and not ok(e):
+                avisos.append(f"frase {i + 1} («{f['texto'][:40]}…»): la escena no muestra {falta}")
+    return avisos
 
 
 def construir_html(g, tiempos, total):
@@ -169,7 +276,7 @@ def construir_html(g, tiempos, total):
     clips, js, audio, planos = [], [], [], []
     idx_titulo = next((i for i, f in enumerate(frases) if f.get("titulo")), len(frases) - 1)
     ini = [x["inicio"] for x in tiempos]
-    esc = escenas(frases)
+    esc = g["_escenas"]
 
     def tramo(i):
         a = 0.0 if i == 0 else ini[i] - 0.06
@@ -213,7 +320,7 @@ def construir_html(g, tiempos, total):
                 js.append(f'tl.to("#{gid}_{k} i", {{opacity: 0, duration: .08}}, {wb:.3f});')
             js.append(f'tl.from("#{gid} .w", {{y: 18, opacity: 0, duration: .14, stagger: .03, ease: "power2.out"}}, {ga});')
         # corte de escena: destello + whoosh cuando cambia el ambiente, cada 3 frases y en el título
-        cambia = i > 0 and esc[i].get("ambiente") != esc[i - 1].get("ambiente")
+        cambia = i > 0 and esc[i]["lugar"] != esc[i - 1]["lugar"]
         if i > 0 and (cambia or i % 3 == 0 or i == idx_titulo):
             js.append(f'tl.fromTo("#flash", {{opacity: .5}}, {{opacity: 0, duration: .22, ease: "power2.out"}}, {a});')
             audio.append((f"sw{i}", "whoosh-cinematic.mp3", max(0, a - .25), .5))
@@ -237,7 +344,7 @@ def construir_html(g, tiempos, total):
 * {{ margin: 0; padding: 0; box-sizing: border-box; }}
 html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #050505; }}
 #root {{ position: relative; width: {W}px; height: {H}px; background: #050505; overflow: hidden; }}
-#mundo {{ position: absolute; inset: 0; width: {W}px; height: {H}px; }}
+#mundo {{ position: absolute; inset: 0; width: {W}px; height: {H}px; overflow: hidden; }}
 .sombra {{ position: absolute; left: 0; width: {W}px; pointer-events: none; }}
 .clavebox, .tarjeta {{ position: absolute; inset: 0; }}
 .clave {{ position: absolute; left: 120px; width: 768px; top: 370px; height: 230px; display: flex; align-items: center; justify-content: center; text-align: center;
@@ -261,7 +368,7 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #050505
 </style></head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{total:.3f}" data-width="{W}" data-height="{H}" data-fps="30" data-layout-allow-overflow data-layout-allow-overlap>
-<canvas id="mundo" width="{W}" height="{H}"></canvas>
+<svg id="mundo" viewBox="0 0 {W} {H}" width="{W}" height="{H}" xmlns="http://www.w3.org/2000/svg"></svg>
 <div id="vineta"></div>
 <div class="sombra" style="top:0;height:700px;background:linear-gradient(rgba(0,0,0,.72),transparent)"></div>
 <div class="sombra" style="top:880px;height:1040px;background:linear-gradient(transparent,rgba(0,0,0,.78) 45%)"></div>
@@ -285,16 +392,15 @@ window.__timelines["main"] = tl;
 tl.seek(0);
 </script>
 <script type="module">
-import {{ crearMundo }} from "./cgi/mundo.js";
+import {{ crearToon }} from "./toon/toon.js";
 const SPEC = {spec};
 window.__hf = window.__hf || {{}}; window.__hf.buildReady = window.__hf.buildReady || {{}};
-let mundo = null, cola = Promise.resolve();
-const listo = crearMundo(document.getElementById("mundo"), SPEC).then(m => {{ mundo = m; }});
-window.__hf.buildReady["mundo3d"] = listo;
+let mundo = null;
+const listo = document.fonts.ready.then(() => {{ mundo = crearToon(document.getElementById("mundo"), SPEC); }});
+window.__hf.buildReady["toon"] = listo;
 window.addEventListener("hf-seek", ev => {{
   const t = ev.detail.time;
-  cola = cola.then(async () => {{ if (!mundo) await listo; mundo.render(t); }});
-  ev.detail.waitUntil(cola);
+  if (mundo) mundo.render(t); else ev.detail.waitUntil(listo.then(() => mundo.render(t)));
 }});
 </script>
 </body></html>
@@ -307,9 +413,16 @@ def main():
         sys.exit(__doc__)
     d = pathlib.Path(a[0]).resolve()
     g = json.loads((d / "guion.json").read_text(encoding="utf-8"))
+    esc, errores = escenas(g)
+    avisos = coherencia(g, esc)
+    for x in errores + avisos:
+        print("COHERENCIA:" if x in avisos else "ERROR:", x)
+    if (errores or avisos) and "--forzar" not in a:
+        sys.exit("Corrige las escenas de guion.json (o usa --forzar) y vuelve a correr.")
+    g["_escenas"] = esc
     proy = d / "proyecto"
-    if not proy.exists():
-        shutil.copytree(PLANTILLA, proy, ignore=shutil.ignore_patterns("index.html", "renders", "snapshots", ".hyperframes", ".gitignore"))
+    shutil.copytree(PLANTILLA, proy, dirs_exist_ok=True,
+                    ignore=shutil.ignore_patterns("index.html", "renders", "snapshots", ".hyperframes", ".gitignore"))
     (proy / "assets").mkdir(exist_ok=True)
     tiempos, fin_voz = voz(g["frases"], proy)
     total = round(fin_voz + COLA, 3)
@@ -317,7 +430,7 @@ def main():
     musica(g.get("animo", "suspenso"), total, tiempos[idx_t]["inicio"], proy)
     for s in ("whoosh-cinematic.mp3", "impact-bass-1.mp3"):
         shutil.copy(SFX / s, proy / "assets" / s)
-    shutil.copytree(AQUI / "cgi", proy / "cgi", dirs_exist_ok=True)
+    shutil.copytree(AQUI / "toon", proy / "toon", dirs_exist_ok=True)
     (proy / "index.html").write_text(construir_html(g, tiempos, total), encoding="utf-8")
     print(f"voz {fin_voz:.1f} s · video {total:.1f} s · {sum(len(f['texto'].split()) for f in g['frases'])} palabras")
     if fin_voz < 61:
