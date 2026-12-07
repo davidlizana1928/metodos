@@ -1,0 +1,1659 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que eres un juguete vaquero que nadie elige para jugar.",
+    "inicio": 0.0,
+    "fin": 3.435,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.473
+      },
+      {
+        "p": "que",
+        "inicio": 0.473,
+        "fin": 0.685
+      },
+      {
+        "p": "eres",
+        "inicio": 0.685,
+        "fin": 0.95
+      },
+      {
+        "p": "un",
+        "inicio": 0.95,
+        "fin": 1.109
+      },
+      {
+        "p": "juguete",
+        "inicio": 1.109,
+        "fin": 1.532
+      },
+      {
+        "p": "vaquero",
+        "inicio": 1.532,
+        "fin": 1.956
+      },
+      {
+        "p": "que",
+        "inicio": 1.956,
+        "fin": 2.167
+      },
+      {
+        "p": "nadie",
+        "inicio": 2.167,
+        "fin": 2.485
+      },
+      {
+        "p": "elige",
+        "inicio": 2.485,
+        "fin": 2.802
+      },
+      {
+        "p": "para",
+        "inicio": 2.802,
+        "fin": 3.067
+      },
+      {
+        "p": "jugar.",
+        "inicio": 3.067,
+        "fin": 3.385
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Cada mañana, tu dueña abre el armario.",
+    "inicio": 3.555,
+    "fin": 5.731,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 3.605,
+        "fin": 3.885
+      },
+      {
+        "p": "mañana,",
+        "inicio": 3.885,
+        "fin": 4.278
+      },
+      {
+        "p": "tu",
+        "inicio": 4.278,
+        "fin": 4.446
+      },
+      {
+        "p": "dueña",
+        "inicio": 4.446,
+        "fin": 4.783
+      },
+      {
+        "p": "abre",
+        "inicio": 4.783,
+        "fin": 5.063
+      },
+      {
+        "p": "el",
+        "inicio": 5.063,
+        "fin": 5.232
+      },
+      {
+        "p": "armario.",
+        "inicio": 5.232,
+        "fin": 5.681
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Elige a todos tus amigos, menos a ti.",
+    "inicio": 5.851,
+    "fin": 7.984,
+    "palabras": [
+      {
+        "p": "Elige",
+        "inicio": 5.901,
+        "fin": 6.24
+      },
+      {
+        "p": "a",
+        "inicio": 6.24,
+        "fin": 6.353
+      },
+      {
+        "p": "todos",
+        "inicio": 6.353,
+        "fin": 6.691
+      },
+      {
+        "p": "tus",
+        "inicio": 6.691,
+        "fin": 6.917
+      },
+      {
+        "p": "amigos,",
+        "inicio": 6.917,
+        "fin": 7.313
+      },
+      {
+        "p": "menos",
+        "inicio": 7.313,
+        "fin": 7.652
+      },
+      {
+        "p": "a",
+        "inicio": 7.652,
+        "fin": 7.765
+      },
+      {
+        "p": "ti.",
+        "inicio": 7.765,
+        "fin": 7.934
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Antes eras el favorito de otra casa.",
+    "inicio": 8.104,
+    "fin": 10.429,
+    "palabras": [
+      {
+        "p": "Antes",
+        "inicio": 8.154,
+        "fin": 8.525
+      },
+      {
+        "p": "eras",
+        "inicio": 8.525,
+        "fin": 8.834
+      },
+      {
+        "p": "el",
+        "inicio": 8.834,
+        "fin": 9.019
+      },
+      {
+        "p": "favorito",
+        "inicio": 9.019,
+        "fin": 9.576
+      },
+      {
+        "p": "de",
+        "inicio": 9.576,
+        "fin": 9.761
+      },
+      {
+        "p": "otra",
+        "inicio": 9.761,
+        "fin": 10.07
+      },
+      {
+        "p": "casa.",
+        "inicio": 10.07,
+        "fin": 10.379
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Ahora juntas polvo al fondo del clóset.",
+    "inicio": 10.549,
+    "fin": 12.725,
+    "palabras": [
+      {
+        "p": "Ahora",
+        "inicio": 10.599,
+        "fin": 10.919
+      },
+      {
+        "p": "juntas",
+        "inicio": 10.919,
+        "fin": 11.291
+      },
+      {
+        "p": "polvo",
+        "inicio": 11.291,
+        "fin": 11.611
+      },
+      {
+        "p": "al",
+        "inicio": 11.611,
+        "fin": 11.77
+      },
+      {
+        "p": "fondo",
+        "inicio": 11.77,
+        "fin": 12.09
+      },
+      {
+        "p": "del",
+        "inicio": 12.09,
+        "fin": 12.303
+      },
+      {
+        "p": "clóset.",
+        "inicio": 12.303,
+        "fin": 12.675
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Pero aún te queda una regla sagrada.",
+    "inicio": 12.845,
+    "fin": 15.0,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 12.895,
+        "fin": 13.181
+      },
+      {
+        "p": "aún",
+        "inicio": 13.181,
+        "fin": 13.409
+      },
+      {
+        "p": "te",
+        "inicio": 13.409,
+        "fin": 13.58
+      },
+      {
+        "p": "queda",
+        "inicio": 13.58,
+        "fin": 13.923
+      },
+      {
+        "p": "una",
+        "inicio": 13.923,
+        "fin": 14.151
+      },
+      {
+        "p": "regla",
+        "inicio": 14.151,
+        "fin": 14.493
+      },
+      {
+        "p": "sagrada.",
+        "inicio": 14.493,
+        "fin": 14.95
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Un juguete existe para cuidar a su dueña.",
+    "inicio": 15.12,
+    "fin": 17.381,
+    "palabras": [
+      {
+        "p": "Un",
+        "inicio": 15.17,
+        "fin": 15.328
+      },
+      {
+        "p": "juguete",
+        "inicio": 15.328,
+        "fin": 15.75
+      },
+      {
+        "p": "existe",
+        "inicio": 15.75,
+        "fin": 16.119
+      },
+      {
+        "p": "para",
+        "inicio": 16.119,
+        "fin": 16.382
+      },
+      {
+        "p": "cuidar",
+        "inicio": 16.382,
+        "fin": 16.751
+      },
+      {
+        "p": "a",
+        "inicio": 16.751,
+        "fin": 16.857
+      },
+      {
+        "p": "su",
+        "inicio": 16.857,
+        "fin": 17.015
+      },
+      {
+        "p": "dueña.",
+        "inicio": 17.015,
+        "fin": 17.331
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Pero un día…",
+    "inicio": 17.501,
+    "fin": 18.312,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 17.551,
+        "fin": 17.847
+      },
+      {
+        "p": "un",
+        "inicio": 17.847,
+        "fin": 18.025
+      },
+      {
+        "p": "día…",
+        "inicio": 18.025,
+        "fin": 18.262
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "ella vuelve con algo nuevo en la mano.",
+    "inicio": 18.662,
+    "fin": 20.795,
+    "palabras": [
+      {
+        "p": "ella",
+        "inicio": 18.712,
+        "fin": 18.98
+      },
+      {
+        "p": "vuelve",
+        "inicio": 18.98,
+        "fin": 19.354
+      },
+      {
+        "p": "con",
+        "inicio": 19.354,
+        "fin": 19.568
+      },
+      {
+        "p": "algo",
+        "inicio": 19.568,
+        "fin": 19.836
+      },
+      {
+        "p": "nuevo",
+        "inicio": 19.836,
+        "fin": 20.157
+      },
+      {
+        "p": "en",
+        "inicio": 20.157,
+        "fin": 20.317
+      },
+      {
+        "p": "la",
+        "inicio": 20.317,
+        "fin": 20.478
+      },
+      {
+        "p": "mano.",
+        "inicio": 20.478,
+        "fin": 20.745
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Un tenedor de plástico con ojos pegados.",
+    "inicio": 20.915,
+    "fin": 23.262,
+    "palabras": [
+      {
+        "p": "Un",
+        "inicio": 20.965,
+        "fin": 21.134
+      },
+      {
+        "p": "tenedor",
+        "inicio": 21.134,
+        "fin": 21.583
+      },
+      {
+        "p": "de",
+        "inicio": 21.583,
+        "fin": 21.752
+      },
+      {
+        "p": "plástico",
+        "inicio": 21.752,
+        "fin": 22.257
+      },
+      {
+        "p": "con",
+        "inicio": 22.257,
+        "fin": 22.482
+      },
+      {
+        "p": "ojos",
+        "inicio": 22.482,
+        "fin": 22.763
+      },
+      {
+        "p": "pegados.",
+        "inicio": 22.763,
+        "fin": 23.212
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Y ese tenedor…",
+    "inicio": 23.382,
+    "fin": 24.427,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 23.432,
+        "fin": 23.567
+      },
+      {
+        "p": "ese",
+        "inicio": 23.567,
+        "fin": 23.837
+      },
+      {
+        "p": "tenedor…",
+        "inicio": 23.837,
+        "fin": 24.377
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "se pone a caminar.",
+    "inicio": 24.777,
+    "fin": 25.972,
+    "palabras": [
+      {
+        "p": "se",
+        "inicio": 24.827,
+        "fin": 25.01
+      },
+      {
+        "p": "pone",
+        "inicio": 25.01,
+        "fin": 25.314
+      },
+      {
+        "p": "a",
+        "inicio": 25.314,
+        "fin": 25.435
+      },
+      {
+        "p": "caminar.",
+        "inicio": 25.435,
+        "fin": 25.922
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Ahora es su juguete favorito.",
+    "inicio": 26.092,
+    "fin": 27.777,
+    "palabras": [
+      {
+        "p": "Ahora",
+        "inicio": 26.142,
+        "fin": 26.47
+      },
+      {
+        "p": "es",
+        "inicio": 26.47,
+        "fin": 26.634
+      },
+      {
+        "p": "su",
+        "inicio": 26.634,
+        "fin": 26.798
+      },
+      {
+        "p": "juguete",
+        "inicio": 26.798,
+        "fin": 27.235
+      },
+      {
+        "p": "favorito.",
+        "inicio": 27.235,
+        "fin": 27.727
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Y lo peor es que él no quiere ser juguete.",
+    "inicio": 27.897,
+    "fin": 30.159,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 27.947,
+        "fin": 28.05
+      },
+      {
+        "p": "lo",
+        "inicio": 28.05,
+        "fin": 28.205
+      },
+      {
+        "p": "peor",
+        "inicio": 28.205,
+        "fin": 28.462
+      },
+      {
+        "p": "es",
+        "inicio": 28.462,
+        "fin": 28.616
+      },
+      {
+        "p": "que",
+        "inicio": 28.616,
+        "fin": 28.822
+      },
+      {
+        "p": "él",
+        "inicio": 28.822,
+        "fin": 28.977
+      },
+      {
+        "p": "no",
+        "inicio": 28.977,
+        "fin": 29.131
+      },
+      {
+        "p": "quiere",
+        "inicio": 29.131,
+        "fin": 29.491
+      },
+      {
+        "p": "ser",
+        "inicio": 29.491,
+        "fin": 29.697
+      },
+      {
+        "p": "juguete.",
+        "inicio": 29.697,
+        "fin": 30.109
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Se cree basura, y salta a cada basurero que ve.",
+    "inicio": 30.279,
+    "fin": 33.052,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 30.329,
+        "fin": 30.503
+      },
+      {
+        "p": "cree",
+        "inicio": 30.503,
+        "fin": 30.794
+      },
+      {
+        "p": "basura,",
+        "inicio": 30.794,
+        "fin": 31.2
+      },
+      {
+        "p": "y",
+        "inicio": 31.2,
+        "fin": 31.317
+      },
+      {
+        "p": "salta",
+        "inicio": 31.317,
+        "fin": 31.665
+      },
+      {
+        "p": "a",
+        "inicio": 31.665,
+        "fin": 31.782
+      },
+      {
+        "p": "cada",
+        "inicio": 31.782,
+        "fin": 32.072
+      },
+      {
+        "p": "basurero",
+        "inicio": 32.072,
+        "fin": 32.595
+      },
+      {
+        "p": "que",
+        "inicio": 32.595,
+        "fin": 32.828
+      },
+      {
+        "p": "ve.",
+        "inicio": 32.828,
+        "fin": 33.002
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Tú lo rescatas una vez, y otra, y otra.",
+    "inicio": 33.172,
+    "fin": 35.348,
+    "palabras": [
+      {
+        "p": "Tú",
+        "inicio": 33.222,
+        "fin": 33.39
+      },
+      {
+        "p": "lo",
+        "inicio": 33.39,
+        "fin": 33.559
+      },
+      {
+        "p": "rescatas",
+        "inicio": 33.559,
+        "fin": 34.064
+      },
+      {
+        "p": "una",
+        "inicio": 34.064,
+        "fin": 34.288
+      },
+      {
+        "p": "vez,",
+        "inicio": 34.288,
+        "fin": 34.512
+      },
+      {
+        "p": "y",
+        "inicio": 34.512,
+        "fin": 34.625
+      },
+      {
+        "p": "otra,",
+        "inicio": 34.625,
+        "fin": 34.905
+      },
+      {
+        "p": "y",
+        "inicio": 34.905,
+        "fin": 35.017
+      },
+      {
+        "p": "otra.",
+        "inicio": 35.017,
+        "fin": 35.298
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "En vacaciones, la familia sale en una casa rodante.",
+    "inicio": 35.468,
+    "fin": 38.476,
+    "palabras": [
+      {
+        "p": "En",
+        "inicio": 35.518,
+        "fin": 35.692
+      },
+      {
+        "p": "vacaciones,",
+        "inicio": 35.692,
+        "fin": 36.332
+      },
+      {
+        "p": "la",
+        "inicio": 36.332,
+        "fin": 36.507
+      },
+      {
+        "p": "familia",
+        "inicio": 36.507,
+        "fin": 36.972
+      },
+      {
+        "p": "sale",
+        "inicio": 36.972,
+        "fin": 37.263
+      },
+      {
+        "p": "en",
+        "inicio": 37.263,
+        "fin": 37.437
+      },
+      {
+        "p": "una",
+        "inicio": 37.437,
+        "fin": 37.67
+      },
+      {
+        "p": "casa",
+        "inicio": 37.67,
+        "fin": 37.961
+      },
+      {
+        "p": "rodante.",
+        "inicio": 37.961,
+        "fin": 38.426
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "De noche, el tenedor salta por la ventana.",
+    "inicio": 38.596,
+    "fin": 41.007,
+    "palabras": [
+      {
+        "p": "De",
+        "inicio": 38.646,
+        "fin": 38.815
+      },
+      {
+        "p": "noche,",
+        "inicio": 38.815,
+        "fin": 39.153
+      },
+      {
+        "p": "el",
+        "inicio": 39.153,
+        "fin": 39.322
+      },
+      {
+        "p": "tenedor",
+        "inicio": 39.322,
+        "fin": 39.773
+      },
+      {
+        "p": "salta",
+        "inicio": 39.773,
+        "fin": 40.111
+      },
+      {
+        "p": "por",
+        "inicio": 40.111,
+        "fin": 40.337
+      },
+      {
+        "p": "la",
+        "inicio": 40.337,
+        "fin": 40.506
+      },
+      {
+        "p": "ventana.",
+        "inicio": 40.506,
+        "fin": 40.957
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Tú saltas detrás, a la carretera oscura.",
+    "inicio": 41.127,
+    "fin": 43.409,
+    "palabras": [
+      {
+        "p": "Tú",
+        "inicio": 41.177,
+        "fin": 41.345
+      },
+      {
+        "p": "saltas",
+        "inicio": 41.345,
+        "fin": 41.736
+      },
+      {
+        "p": "detrás,",
+        "inicio": 41.736,
+        "fin": 42.128
+      },
+      {
+        "p": "a",
+        "inicio": 42.128,
+        "fin": 42.24
+      },
+      {
+        "p": "la",
+        "inicio": 42.24,
+        "fin": 42.408
+      },
+      {
+        "p": "carretera",
+        "inicio": 42.408,
+        "fin": 42.968
+      },
+      {
+        "p": "oscura.",
+        "inicio": 42.968,
+        "fin": 43.359
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "texto": "Lo que no sabes es que el pueblo siguiente guarda tu pasado.",
+    "inicio": 43.529,
+    "fin": 46.836,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 43.579,
+        "fin": 43.74
+      },
+      {
+        "p": "que",
+        "inicio": 43.74,
+        "fin": 43.953
+      },
+      {
+        "p": "no",
+        "inicio": 43.953,
+        "fin": 44.114
+      },
+      {
+        "p": "sabes",
+        "inicio": 44.114,
+        "fin": 44.434
+      },
+      {
+        "p": "es",
+        "inicio": 44.434,
+        "fin": 44.595
+      },
+      {
+        "p": "que",
+        "inicio": 44.595,
+        "fin": 44.809
+      },
+      {
+        "p": "el",
+        "inicio": 44.809,
+        "fin": 44.969
+      },
+      {
+        "p": "pueblo",
+        "inicio": 44.969,
+        "fin": 45.343
+      },
+      {
+        "p": "siguiente",
+        "inicio": 45.343,
+        "fin": 45.877
+      },
+      {
+        "p": "guarda",
+        "inicio": 45.877,
+        "fin": 46.252
+      },
+      {
+        "p": "tu",
+        "inicio": 46.252,
+        "fin": 46.412
+      },
+      {
+        "p": "pasado.",
+        "inicio": 46.412,
+        "fin": 46.786
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "texto": "En la vitrina de una tienda de antigüedades ves una lámpara.",
+    "inicio": 46.956,
+    "fin": 50.156,
+    "palabras": [
+      {
+        "p": "En",
+        "inicio": 47.006,
+        "fin": 47.161
+      },
+      {
+        "p": "la",
+        "inicio": 47.161,
+        "fin": 47.316
+      },
+      {
+        "p": "vitrina",
+        "inicio": 47.316,
+        "fin": 47.729
+      },
+      {
+        "p": "de",
+        "inicio": 47.729,
+        "fin": 47.884
+      },
+      {
+        "p": "una",
+        "inicio": 47.884,
+        "fin": 48.091
+      },
+      {
+        "p": "tienda",
+        "inicio": 48.091,
+        "fin": 48.453
+      },
+      {
+        "p": "de",
+        "inicio": 48.453,
+        "fin": 48.608
+      },
+      {
+        "p": "antigüedades",
+        "inicio": 48.608,
+        "fin": 49.279
+      },
+      {
+        "p": "ves",
+        "inicio": 49.279,
+        "fin": 49.486
+      },
+      {
+        "p": "una",
+        "inicio": 49.486,
+        "fin": 49.693
+      },
+      {
+        "p": "lámpara.",
+        "inicio": 49.693,
+        "fin": 50.106
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "texto": "Es la lámpara de una amiga que perdiste hace nueve años.",
+    "inicio": 50.276,
+    "fin": 53.305,
+    "palabras": [
+      {
+        "p": "Es",
+        "inicio": 50.326,
+        "fin": 50.483
+      },
+      {
+        "p": "la",
+        "inicio": 50.483,
+        "fin": 50.64
+      },
+      {
+        "p": "lámpara",
+        "inicio": 50.64,
+        "fin": 51.058
+      },
+      {
+        "p": "de",
+        "inicio": 51.058,
+        "fin": 51.215
+      },
+      {
+        "p": "una",
+        "inicio": 51.215,
+        "fin": 51.424
+      },
+      {
+        "p": "amiga",
+        "inicio": 51.424,
+        "fin": 51.738
+      },
+      {
+        "p": "que",
+        "inicio": 51.738,
+        "fin": 51.948
+      },
+      {
+        "p": "perdiste",
+        "inicio": 51.948,
+        "fin": 52.418
+      },
+      {
+        "p": "hace",
+        "inicio": 52.418,
+        "fin": 52.68
+      },
+      {
+        "p": "nueve",
+        "inicio": 52.68,
+        "fin": 52.994
+      },
+      {
+        "p": "años.",
+        "inicio": 52.994,
+        "fin": 53.255
+      }
+    ]
+  },
+  {
+    "n": 23,
+    "texto": "Entras a buscarla con el tenedor.",
+    "inicio": 53.425,
+    "fin": 55.367,
+    "palabras": [
+      {
+        "p": "Entras",
+        "inicio": 53.475,
+        "fin": 53.866
+      },
+      {
+        "p": "a",
+        "inicio": 53.866,
+        "fin": 53.978
+      },
+      {
+        "p": "buscarla",
+        "inicio": 53.978,
+        "fin": 54.48
+      },
+      {
+        "p": "con",
+        "inicio": 54.48,
+        "fin": 54.703
+      },
+      {
+        "p": "el",
+        "inicio": 54.703,
+        "fin": 54.87
+      },
+      {
+        "p": "tenedor.",
+        "inicio": 54.87,
+        "fin": 55.317
+      }
+    ]
+  },
+  {
+    "n": 24,
+    "texto": "Adentro, una muñeca antigua te recibe con una sonrisa.",
+    "inicio": 55.487,
+    "fin": 58.516,
+    "palabras": [
+      {
+        "p": "Adentro,",
+        "inicio": 55.537,
+        "fin": 55.979
+      },
+      {
+        "p": "una",
+        "inicio": 55.979,
+        "fin": 56.2
+      },
+      {
+        "p": "muñeca",
+        "inicio": 56.2,
+        "fin": 56.587
+      },
+      {
+        "p": "antigua",
+        "inicio": 56.587,
+        "fin": 57.029
+      },
+      {
+        "p": "te",
+        "inicio": 57.029,
+        "fin": 57.195
+      },
+      {
+        "p": "recibe",
+        "inicio": 57.195,
+        "fin": 57.582
+      },
+      {
+        "p": "con",
+        "inicio": 57.582,
+        "fin": 57.803
+      },
+      {
+        "p": "una",
+        "inicio": 57.803,
+        "fin": 58.024
+      },
+      {
+        "p": "sonrisa.",
+        "inicio": 58.024,
+        "fin": 58.466
+      }
+    ]
+  },
+  {
+    "n": 25,
+    "texto": "Su caja de voz viene rota de fábrica.",
+    "inicio": 58.636,
+    "fin": 61.025,
+    "palabras": [
+      {
+        "p": "Su",
+        "inicio": 58.686,
+        "fin": 58.872
+      },
+      {
+        "p": "caja",
+        "inicio": 58.872,
+        "fin": 59.181
+      },
+      {
+        "p": "de",
+        "inicio": 59.181,
+        "fin": 59.367
+      },
+      {
+        "p": "voz",
+        "inicio": 59.367,
+        "fin": 59.614
+      },
+      {
+        "p": "viene",
+        "inicio": 59.614,
+        "fin": 59.985
+      },
+      {
+        "p": "rota",
+        "inicio": 59.985,
+        "fin": 60.295
+      },
+      {
+        "p": "de",
+        "inicio": 60.295,
+        "fin": 60.48
+      },
+      {
+        "p": "fábrica.",
+        "inicio": 60.48,
+        "fin": 60.975
+      }
+    ]
+  },
+  {
+    "n": 26,
+    "texto": "Y la tuya funciona perfecto.",
+    "inicio": 61.145,
+    "fin": 62.852,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 61.195,
+        "fin": 61.31
+      },
+      {
+        "p": "la",
+        "inicio": 61.31,
+        "fin": 61.482
+      },
+      {
+        "p": "tuya",
+        "inicio": 61.482,
+        "fin": 61.769
+      },
+      {
+        "p": "funciona",
+        "inicio": 61.769,
+        "fin": 62.286
+      },
+      {
+        "p": "perfecto.",
+        "inicio": 62.286,
+        "fin": 62.802
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "texto": "Detrás de ella aparecen cuatro muñecos de ventrílocuo.",
+    "inicio": 62.972,
+    "fin": 66.044,
+    "palabras": [
+      {
+        "p": "Detrás",
+        "inicio": 63.022,
+        "fin": 63.407
+      },
+      {
+        "p": "de",
+        "inicio": 63.407,
+        "fin": 63.572
+      },
+      {
+        "p": "ella",
+        "inicio": 63.572,
+        "fin": 63.848
+      },
+      {
+        "p": "aparecen",
+        "inicio": 63.848,
+        "fin": 64.343
+      },
+      {
+        "p": "cuatro",
+        "inicio": 64.343,
+        "fin": 64.728
+      },
+      {
+        "p": "muñecos",
+        "inicio": 64.728,
+        "fin": 65.168
+      },
+      {
+        "p": "de",
+        "inicio": 65.168,
+        "fin": 65.334
+      },
+      {
+        "p": "ventrílocuo.",
+        "inicio": 65.334,
+        "fin": 65.994
+      }
+    ]
+  },
+  {
+    "n": 28,
+    "texto": "Escapas, pero el tenedor se queda atrapado adentro.",
+    "inicio": 66.164,
+    "fin": 68.916,
+    "palabras": [
+      {
+        "p": "Escapas,",
+        "inicio": 66.214,
+        "fin": 66.638
+      },
+      {
+        "p": "pero",
+        "inicio": 66.638,
+        "fin": 66.904
+      },
+      {
+        "p": "el",
+        "inicio": 66.904,
+        "fin": 67.063
+      },
+      {
+        "p": "tenedor",
+        "inicio": 67.063,
+        "fin": 67.487
+      },
+      {
+        "p": "se",
+        "inicio": 67.487,
+        "fin": 67.646
+      },
+      {
+        "p": "queda",
+        "inicio": 67.646,
+        "fin": 67.964
+      },
+      {
+        "p": "atrapado",
+        "inicio": 67.964,
+        "fin": 68.442
+      },
+      {
+        "p": "adentro.",
+        "inicio": 68.442,
+        "fin": 68.866
+      }
+    ]
+  },
+  {
+    "n": 29,
+    "texto": "Afuera encuentras a tu amiga perdida, libre y sin dueño.",
+    "inicio": 69.036,
+    "fin": 72.215,
+    "palabras": [
+      {
+        "p": "Afuera",
+        "inicio": 69.086,
+        "fin": 69.478
+      },
+      {
+        "p": "encuentras",
+        "inicio": 69.478,
+        "fin": 70.094
+      },
+      {
+        "p": "a",
+        "inicio": 70.094,
+        "fin": 70.206
+      },
+      {
+        "p": "tu",
+        "inicio": 70.206,
+        "fin": 70.373
+      },
+      {
+        "p": "amiga",
+        "inicio": 70.373,
+        "fin": 70.709
+      },
+      {
+        "p": "perdida,",
+        "inicio": 70.709,
+        "fin": 71.157
+      },
+      {
+        "p": "libre",
+        "inicio": 71.157,
+        "fin": 71.493
+      },
+      {
+        "p": "y",
+        "inicio": 71.493,
+        "fin": 71.605
+      },
+      {
+        "p": "sin",
+        "inicio": 71.605,
+        "fin": 71.829
+      },
+      {
+        "p": "dueño.",
+        "inicio": 71.829,
+        "fin": 72.165
+      }
+    ]
+  },
+  {
+    "n": 30,
+    "texto": "Ella te enseña que un juguete puede vivir sin nadie.",
+    "inicio": 72.335,
+    "fin": 75.129,
+    "palabras": [
+      {
+        "p": "Ella",
+        "inicio": 72.385,
+        "fin": 72.644
+      },
+      {
+        "p": "te",
+        "inicio": 72.644,
+        "fin": 72.799
+      },
+      {
+        "p": "enseña",
+        "inicio": 72.799,
+        "fin": 73.162
+      },
+      {
+        "p": "que",
+        "inicio": 73.162,
+        "fin": 73.369
+      },
+      {
+        "p": "un",
+        "inicio": 73.369,
+        "fin": 73.525
+      },
+      {
+        "p": "juguete",
+        "inicio": 73.525,
+        "fin": 73.939
+      },
+      {
+        "p": "puede",
+        "inicio": 73.939,
+        "fin": 74.25
+      },
+      {
+        "p": "vivir",
+        "inicio": 74.25,
+        "fin": 74.561
+      },
+      {
+        "p": "sin",
+        "inicio": 74.561,
+        "fin": 74.768
+      },
+      {
+        "p": "nadie.",
+        "inicio": 74.768,
+        "fin": 75.079
+      }
+    ]
+  },
+  {
+    "n": 31,
+    "texto": "Y justo cuando vuelves por el tenedor…",
+    "inicio": 75.249,
+    "fin": 77.383,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 75.299,
+        "fin": 75.406
+      },
+      {
+        "p": "justo",
+        "inicio": 75.406,
+        "fin": 75.727
+      },
+      {
+        "p": "cuando",
+        "inicio": 75.727,
+        "fin": 76.102
+      },
+      {
+        "p": "vuelves",
+        "inicio": 76.102,
+        "fin": 76.53
+      },
+      {
+        "p": "por",
+        "inicio": 76.53,
+        "fin": 76.744
+      },
+      {
+        "p": "el",
+        "inicio": 76.744,
+        "fin": 76.905
+      },
+      {
+        "p": "tenedor…",
+        "inicio": 76.905,
+        "fin": 77.333
+      }
+    ]
+  },
+  {
+    "n": 32,
+    "texto": "la muñeca te espera con una oferta.",
+    "inicio": 77.733,
+    "fin": 79.717,
+    "palabras": [
+      {
+        "p": "la",
+        "inicio": 77.783,
+        "fin": 77.944
+      },
+      {
+        "p": "muñeca",
+        "inicio": 77.944,
+        "fin": 78.321
+      },
+      {
+        "p": "te",
+        "inicio": 78.321,
+        "fin": 78.482
+      },
+      {
+        "p": "espera",
+        "inicio": 78.482,
+        "fin": 78.859
+      },
+      {
+        "p": "con",
+        "inicio": 78.859,
+        "fin": 79.075
+      },
+      {
+        "p": "una",
+        "inicio": 79.075,
+        "fin": 79.29
+      },
+      {
+        "p": "oferta.",
+        "inicio": 79.29,
+        "fin": 79.667
+      }
+    ]
+  },
+  {
+    "n": 33,
+    "texto": "Se trata de Toy Story 4, de 2019.",
+    "inicio": 79.837,
+    "fin": 82.738,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 79.887,
+        "fin": 80.149
+      },
+      {
+        "p": "trata",
+        "inicio": 80.149,
+        "fin": 80.675
+      },
+      {
+        "p": "de",
+        "inicio": 80.675,
+        "fin": 80.937
+      },
+      {
+        "p": "Toy",
+        "inicio": 80.937,
+        "fin": 81.287
+      },
+      {
+        "p": "Story",
+        "inicio": 81.287,
+        "fin": 81.813
+      },
+      {
+        "p": "4,",
+        "inicio": 81.813,
+        "fin": 81.988
+      },
+      {
+        "p": "de",
+        "inicio": 81.988,
+        "fin": 82.25
+      },
+      {
+        "p": "2019.",
+        "inicio": 82.25,
+        "fin": 82.688
+      }
+    ]
+  },
+  {
+    "n": 34,
+    "texto": "Si fueras tú, ¿darías tu voz por el juguete de tu dueña, o te irías libre con tu amiga?",
+    "inicio": 82.858,
+    "fin": 87.487,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 82.908,
+        "fin": 83.07
+      },
+      {
+        "p": "fueras",
+        "inicio": 83.07,
+        "fin": 83.447
+      },
+      {
+        "p": "tú,",
+        "inicio": 83.447,
+        "fin": 83.609
+      },
+      {
+        "p": "¿darías",
+        "inicio": 83.609,
+        "fin": 83.986
+      },
+      {
+        "p": "tu",
+        "inicio": 83.986,
+        "fin": 84.148
+      },
+      {
+        "p": "voz",
+        "inicio": 84.148,
+        "fin": 84.364
+      },
+      {
+        "p": "por",
+        "inicio": 84.364,
+        "fin": 84.58
+      },
+      {
+        "p": "el",
+        "inicio": 84.58,
+        "fin": 84.741
+      },
+      {
+        "p": "juguete",
+        "inicio": 84.741,
+        "fin": 85.173
+      },
+      {
+        "p": "de",
+        "inicio": 85.173,
+        "fin": 85.334
+      },
+      {
+        "p": "tu",
+        "inicio": 85.334,
+        "fin": 85.496
+      },
+      {
+        "p": "dueña,",
+        "inicio": 85.496,
+        "fin": 85.82
+      },
+      {
+        "p": "o",
+        "inicio": 85.82,
+        "fin": 85.928
+      },
+      {
+        "p": "te",
+        "inicio": 85.928,
+        "fin": 86.089
+      },
+      {
+        "p": "irías",
+        "inicio": 86.089,
+        "fin": 86.413
+      },
+      {
+        "p": "libre",
+        "inicio": 86.413,
+        "fin": 86.736
+      },
+      {
+        "p": "con",
+        "inicio": 86.736,
+        "fin": 86.952
+      },
+      {
+        "p": "tu",
+        "inicio": 86.952,
+        "fin": 87.114
+      },
+      {
+        "p": "amiga?",
+        "inicio": 87.114,
+        "fin": 87.437
+      }
+    ]
+  }
+]
