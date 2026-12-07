@@ -227,7 +227,7 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #050505
   font-family: "League Gothic"; font-size: 150px; line-height: .92; color: #fff; text-transform: uppercase; letter-spacing: .01em; text-shadow: 0 10px 40px rgba(0,0,0,.55); }}
 .titulo {{ position: absolute; left: 120px; width: 660px; top: 120px; text-align: center; font-family: "League Gothic"; font-size: 168px; line-height: .9; color: var(--acento); overflow: hidden; white-space: nowrap; }}
 .letra {{ display: inline-block; }}
-.ficha {{ position: absolute; left: 120px; width: 660px; top: 300px; text-align: center; font-family: "Oswald"; font-weight: 500; font-size: 28px; letter-spacing: .28em; color: #fff; opacity: .85; }}
+.ficha {{ position: absolute; left: 120px; width: 660px; top: 296px; text-align: center; white-space: nowrap; font-family: "Oswald"; font-weight: 500; font-size: 24px; letter-spacing: .16em; color: #fff; opacity: .85; }}
 .marco {{ position: absolute; left: 0; width: {W}px; height: 2px; background: {P["acento"]}; opacity: .5; }}
 .kicker span {{ display: inline-block; }}
 .kicker {{ position: absolute; left: 120px; width: 768px; top: 330px; text-align: center; font-family: "Oswald"; font-weight: 600; font-size: 40px; letter-spacing: .32em; color: var(--acento); }}
@@ -293,7 +293,7 @@ def main():
     if "--sin-render" in a:
         return
     salida = d / "video.mp4"
-    run(["node", str(CLI), "render", "-o", str(salida), "--quality", "delivery", "--skill=hyperframes"], cwd=proy)
+    run(["node", str(CLI), "render", "-o", str(salida), "--crf", "20", "--skill=hyperframes"], cwd=proy)
     print(f"listo: {salida} ({dur(salida):.1f} s)")
 
 
