@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""validar_guion.py - revisa que el guion tenga un solo hilo coherente antes de producir el video.
+
+    python3 validar_guion.py <carpeta>/guion.json        # informe; sale con 1 si hay errores
+    python3 validar_guion.py <carpeta>/guion.json --json
+
+Revisa:
+1. Estructura del formato fijo y en orden: «Imagina que…» → detonante → escalada → «Y justo cuando…» →
+   «Se trata de <título>» → «Si fueras tú, ¿…?».
+2. Largo: 215-280 palabras; frases de 16 palabras o menos.
+3. Repeticiones: frases casi iguales, misma palabra de arranque seguida, palabras de contenido
+   repetidas, palabras clave o kickers repetidos.
+4. Hilo: el «tú» no se pierde más de 3 frases seguidas, hay conectores de causa y tiempo, cada
+   personaje nombrado está en el reparto, sin preguntas sueltas a mitad del relato, sin spoilers.
+ERROR bloquea la producción; AVISO se corrige si se puede (máximo 2 avisos para seguir).
+"""
+import json, re, sys, unicodedata
+
+STOP = set("""a al algo alguien ante antes aquí así aun aunque bien cada como con contra cual cuando de del desde donde dos
+el ella ellas ello ellos en entre era es esa ese eso esta este esto estos estas está están fue fueron ha hace hacia han hasta hay
+la las le les lo los más me mi mis muy nada ni no nos nunca o otra otro para pero poco por porque que qué quien se sea ser si
+sí sin sobre solo son su sus también te ti tiene tienen todo todos tras tu tú tus un una uno unos unas ya y yo él ese esa
+va van vez ver puede hacer cree crees está estás eres""".split())
+SEGUNDA = re.compile(r"\b(tú|tu|tus|te|ti|contigo|imagina|fueras|eres|estás|tienes|sabes|puedes|decides|dejas|crees|cruzas|recuerdas|cenas|ves|oyes|buscas|llegarías)\b")
+CONECTORES = re.compile(r"\b(pero|por eso|entonces|porque|así que|cuando|mientras|hasta que|después|luego|ahora|de pronto|sin embargo|aunque|lo peor|y justo|en cambio|al final del día)\b")
+SPOILER = re.compile(r"\b(al final (descubre|resulta|muere)|resulta que|era el culpable|el asesino es|muere al final|final feliz|todo era)\b")
+GRUPOS = [  # palabra en el texto -> debe existir un rol del reparto de ese grupo
+    {"padre", "papá", "esposo", "marido"}, {"madre", "mamá", "esposa", "mujer"}, {"hija", "niña", "hijas", "niñas"},
+    {"hijo", "niño"}, {"detective", "inspector", "policía", "agente", "oficial"}, {"vecino", "vecina", "vecinos"},
+    {"sospechoso", "conductor", "culpable", "secuestrador"}, {"abuelo", "abuela"}, {"hermano", "hermana"},
+]
+
+
+def sin_tildes(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+
+
+def palabras(t):
+    return re.findall(r"[a-záéíóúüñ]+", t.lower())
+
+
+def raiz(w):
+    w = sin_tildes(w)
+    for suf in ("es", "s"):
+        if len(w) > 4 and w.endswith(suf):
+            w = w[: -len(suf)]
+            break
+    return w[:6]
+
+
+def validar(g):
+    E, A = [], []
+    fr = g.get("frases") or []
+    if not fr:
+        return ["el guion no tiene frases"], []
+    tx = [f.get("texto", "").strip() for f in fr]
+    low = [t.lower() for t in tx]
+    n = len(fr)
+    tit = [i for i, f in enumerate(fr) if f.get("titulo")]
+    roles = set((g.get("reparto") or {}).keys())
+    titulo_pal = set(raiz(w) for w in palabras(g.get("titulo", "")))
+
+    # 1. estructura
+    if not low[0].startswith("imagina que"):
+        E.append("la frase 1 debe empezar con «Imagina que…»")
+    if len(tit) != 1:
+        E.append("debe haber exactamente una frase con \"titulo\": true")
+    else:
+        t = tit[0]
+        if not low[t].startswith("se trata de"):
+            E.append(f"la frase del título ({t + 1}) debe empezar con «Se trata de…»")
+        if t != n - 2:
+            E.append("la frase del título debe ser la penúltima")
+    if not (low[-1].startswith("si fueras tú") and low[-1].endswith("?")):
+        E.append("la última frase debe ser «Si fueras tú, ¿…?»")
+    corte = [i for i, t in enumerate(low) if "justo cuando" in t]
+    if not corte:
+        E.append("falta el corte en suspenso «Y justo cuando…»")
+    elif tit and corte[-1] != tit[0] - 1:
+        E.append("«Y justo cuando…» debe ir justo antes del título")
+    elif not tx[corte[-1]].endswith("…"):
+        A.append("«Y justo cuando…» debe terminar en «…»")
+    if not any(re.search(r"\b(pero|un día|de pronto|hasta que|nunca vuelve|desaparec)", t) for t in low[: max(3, n // 3)]):
+        A.append("no hay detonante en el primer tercio («Pero un día…», «de pronto…»)")
+    if not any("lo peor" in t for t in low):
+        A.append("falta la escalada «Lo peor es que…»")
+
+    # 2. largo
+    total = sum(len(palabras(t)) for t in tx)
+    if not 215 <= total <= 280:
+        E.append(f"el guion tiene {total} palabras; debe tener 215-280")
+    for i, t in enumerate(tx):
+        k = len(palabras(t))
+        if k > 18:
+            E.append(f"frase {i + 1} tiene {k} palabras (máx. 16): parte la idea en dos")
+        elif k > 16:
+            A.append(f"frase {i + 1} tiene {k} palabras (máx. 16)")
+
+    # 3. repeticiones
+    conj = [set(raiz(w) for w in palabras(t) if w not in STOP) for t in tx]
+    for i in range(n):
+        for j in range(i + 1, n):
+            a, b = conj[i], conj[j]
+            if a and b and len(a & b) / len(a | b) >= 0.55:
+                E.append(f"frases {i + 1} y {j + 1} dicen casi lo mismo")
+    arr = [palabras(t)[0] if palabras(t) else "" for t in tx]
+    for i in range(1, n):
+        if arr[i] and arr[i] == arr[i - 1]:
+            E.append(f"frases {i} y {i + 1} empiezan igual («{arr[i]}»)")
+    for w in set(arr):
+        if w and arr.count(w) > 3:
+            A.append(f"{arr.count(w)} frases empiezan con «{w}»: varía el arranque")
+    excluir = set(raiz(w) for gr in GRUPOS for w in gr) | {raiz(r) for r in roles} | titulo_pal
+    cuenta = {}
+    for i, t in enumerate(tx):
+        if fr[i].get("titulo"):
+            continue
+        for w in set(palabras(t)):
+            if w in STOP or len(w) < 4:
+                continue
+            r = raiz(w)
+            if r in excluir:
+                continue
+            cuenta.setdefault(r, []).append(i + 1)
+    for r, donde in cuenta.items():
+        if len(donde) > 4:
+            E.append(f"«{r}…» se repite {len(donde)} veces (frases {donde}): usa otra palabra")
+        elif len(donde) > 3:
+            A.append(f"«{r}…» se repite {len(donde)} veces (frases {donde})")
+    for campo in ("clave", "kicker"):
+        vals = [f.get(campo, "").strip().upper() for f in fr if f.get(campo)]
+        for v in set(vals):
+            if vals.count(v) > 1:
+                E.append(f"{campo} «{v}» repetido")
+
+    # 4. hilo
+    racha, peor = 0, (0, 0)
+    for i, t in enumerate(low):
+        if fr[i].get("titulo"):
+            racha = 0
+            continue
+        racha = 0 if SEGUNDA.search(t) else racha + 1
+        if racha > peor[0]:
+            peor = (racha, i + 1)
+    if peor[0] > 3:
+        E.append(f"{peor[0]} frases seguidas sin «tú» (hasta la {peor[1]}): el espectador pierde su lugar en la historia")
+    elif peor[0] == 3:
+        A.append(f"3 frases seguidas sin «tú» (hasta la {peor[1]})")
+    con = sum(1 for t in low if CONECTORES.search(t))
+    if con < n * 0.3:
+        A.append(f"solo {con} de {n} frases tienen conectores (pero, por eso, entonces, mientras…): las ideas quedan sueltas")
+    for i, t in enumerate(low[:-1]):
+        if "?" in t and not fr[i].get("titulo"):
+            E.append(f"frase {i + 1} es una pregunta suelta a mitad del relato: rompe el hilo (solo la última pregunta)")
+    for i, t in enumerate(low):
+        if SPOILER.search(t):
+            E.append(f"frase {i + 1} adelanta el final (spoiler)")
+    if roles:
+        txt = " ".join(low)
+        for gr in GRUPOS:
+            usados = [w for w in gr if re.search(rf"\b{w}\b", txt)]
+            if usados and not (gr & set(roles)) and not any(raiz(r) in {raiz(w) for w in gr} for r in roles):
+                A.append(f"el texto nombra «{usados[0]}» pero el reparto no tiene ese personaje")
+    return E, A
+
+
+def main():
+    a = sys.argv[1:]
+    if not a:
+        sys.exit(__doc__)
+    g = json.load(open(a[0], encoding="utf-8"))
+    E, A = validar(g)
+    if "--json" in a:
+        print(json.dumps({"errores": E, "avisos": A}, ensure_ascii=False, indent=1))
+    else:
+        for x in E:
+            print("ERROR GUION:", x)
+        for x in A:
+            print("AVISO GUION:", x)
+        print("guion ok" if not E and len(A) <= 2 else f"guion con {len(E)} errores y {len(A)} avisos")
+    sys.exit(1 if E or len(A) > 2 else 0)
+
+
+if __name__ == "__main__":
+    main()

@@ -5,7 +5,7 @@
     python3 construir.py <carpeta> --sin-render    # valida, arma el proyecto y corre check, sin render
     --forzar                                       # renderiza aunque haya avisos de coherencia
 
-Pasos: valida escenas y coherencia -> voz Alex por frase (Kokoro em_alex) -> música propia (numpy)
+Pasos: valida el guion (validar_guion.py: estructura, repeticiones, hilo) y la coherencia de escenas -> voz Alex por frase (Kokoro em_alex) -> música propia (numpy)
 -> proyecto HyperFrames: cada frase es un plano toon 2D (motor propio toon/toon.js: personajes
 cartoon con pose y emoción, lugares por capas con paralaje, objetos de la historia, cámara de cine)
 con palabra clave, subtítulos palabra a palabra, grano, destellos, barra y tarjeta del título -> render.
@@ -246,7 +246,7 @@ REGLAS = [
     (r"playa", lambda e: _tiene(e, ("playa",)), "playa"),
     (r"escuela|colegio|clase\b", lambda e: _tiene(e, ("aula",)), "aula"),
     (r"\bbar\b|cantina", lambda e: _tiene(e, ("bar",)), "bar"),
-    (r"tiempo|reloj|horas?\b", lambda e: _tiene(e, props=("reloj",)) or e["camara"] in ("aerea",), "reloj"),
+    (r"reloj|(menos|sin|poco|contra el) tiempo|tiempo se (acaba|agota)|\bhoras?\b", lambda e: _tiene(e, props=("reloj",)) or e["camara"] in ("aerea",), "reloj"),
     (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",)), "una niña en escena"),
     (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",)), "un niño en escena"),
     (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
@@ -413,6 +413,15 @@ def main():
         sys.exit(__doc__)
     d = pathlib.Path(a[0]).resolve()
     g = json.loads((d / "guion.json").read_text(encoding="utf-8"))
+    sys.path.insert(0, str(AQUI.parent))
+    from validar_guion import validar
+    eg, ag = validar(g)
+    for x in eg:
+        print("ERROR GUION:", x)
+    for x in ag:
+        print("AVISO GUION:", x)
+    if (eg or len(ag) > 2) and "--forzar" not in a:
+        sys.exit("Corrige el guion (python3 validar_guion.py guion.json) y vuelve a correr.")
     esc, errores = escenas(g)
     avisos = coherencia(g, esc)
     for x in errores + avisos:

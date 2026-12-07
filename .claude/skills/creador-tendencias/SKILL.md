@@ -1,6 +1,6 @@
 ---
 name: "creador-tendencias"
-description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (yt-viral y lo que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe su propio guion y produce el video con su estilo propio «Toon de cine» (animación 2D cartoon con los personajes y lugares de la historia en cada frase, HyperFrames, voz Alex), con yt-script, yt-package y yt-seo para gancho y empaque. Entrega el MP4 y el texto de publicación. No usa guion-pelicula, video-pelicula ni motor-toon. Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada «videos YouTube»."
+description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (yt-viral y lo que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe su propio guion y produce el video con su estilo propio «Toon de cine» (animación 2D cartoon con los personajes y lugares de la historia en cada frase, HyperFrames, voz Alex), con yt-script, yt-package y yt-seo para gancho y empaque. Entrega el MP4 y el texto de publicación. No usa guion-pelicula, video-pelicula ni motor-toon. Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada «2 Videos YouTube»."
 ---
 
 # Creador de tendencias
@@ -10,9 +10,9 @@ Hace la producción completa de un video, de punta a punta y con estilo propio: 
 1. `yt-viral`: qué está funcionando (§2).
 2. Ideas y autoevaluación (§3).
 3. `yt-script`: el gancho que más puntúa (§3 b).
-4. Guion propio (§4).
-5. Video con el estilo «Toon de cine» (§4 a y `estilo/ESTILO.md`).
-6. `yt-package` y `yt-seo`: primera línea, portada, descripción y hashtags (§4 b).
+4. Guion propio con hilo único, validado por `validar_guion.py` (§4 y §4 a).
+5. Video con el estilo «Toon de cine» (§4 b y `estilo/ESTILO.md`).
+6. `yt-package` y `yt-seo`: primera línea, portada, descripción y hashtags (§4 c).
 
 **Modo autónomo:** las skills `yt-*` terminan preguntando «ship it, or change it?». Aquí no se pregunta: se toma la opción que más puntúa y la ejecución sigue sola.
 
@@ -84,15 +84,23 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
 Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpeta>`).
 
 1. **Ficha:** título en Chile (o el original si no hay), título original, año, tipo (película o serie), género. Basta una fuente confiable por dato; máx. 6 búsquedas web.
-2. **Estructura (formato fijo):** «Imagina que…» con el gancho ganador → mundo normal → detonante («Pero un día…») → 2 o 3 escaladas («y lo peor es que…») → «Y justo cuando…» (corte en suspenso, sin spoiler) → «Se trata de <título>, <una línea de por qué verla>.» → «Si fueras tú, ¿…?».
-3. **Escritura:** segunda persona, presente, un hecho por frase de 12 palabras o menos, una sola línea causal (por eso, pero, entonces). **215 a 280 palabras** (70 a 90 s con Alex). Nada del final de la historia.
-4. **Palabra clave por frase:** 1 a 3 palabras en mayúsculas, la imagen de la frase. Un **kicker** cada 3 a 5 frases para marcar el tramo (IMAGINA QUE…, EL PROBLEMA, LO PEOR, SI FUERAS TÚ).
-5. **Reparto y escenas (coherencia con la sinopsis):** define una vez el `reparto` con los personajes reales de la historia (edad, sexo, rasgos: barba, lentes, placa de policía…). Cada frase lleva una `escena` de una línea que muestra **su lugar, su acción y su objeto clave** («comparten la cena» → `comedor`; «una casa rodante» → `casa_rodante`). Cambia de cámara en cada frase. Formato y opciones en `estilo/ESTILO.md`; ejemplo completo en `estilo/ejemplo-guion.json`.
-6. **Paleta y ánimo** según la obra (reglas en `estilo/ESTILO.md`).
-7. Escribe todo en `<carpeta>/guion.json` (esquema en `estilo/construir.py`) y el texto corrido en `<carpeta>/guion.txt`.
-8. Pasa el texto por `stop-slop` si está disponible: sin muletillas ni frases de póster.
+2. **Hilo primero:** antes de redactar, escribe en `evaluacion.md` el hilo en 6 a 8 pasos de causa y efecto (uno por línea: «porque pasa A, el protagonista hace B»). Todas las frases salen de ese hilo, en ese orden. Una sola historia, un solo protagonista (el «tú»); los demás personajes entran solo si mueven ese hilo.
+3. **Estructura (formato fijo):** «Imagina que…» con el gancho ganador → mundo normal → detonante («Pero un día…») → 2 o 3 escaladas («y lo peor es que…») → «Y justo cuando…» (corte en suspenso, sin spoiler) → «Se trata de <título>, <una línea de por qué verla>.» → «Si fueras tú, ¿…?».
+4. **Escritura:** segunda persona, presente, un hecho por frase de 12 palabras o menos, una sola línea causal (por eso, pero, entonces, mientras). Cada frase avanza la historia: nada se dice dos veces, ninguna frase arranca igual que la anterior y no hay preguntas sueltas antes de la final. **215 a 280 palabras** (70 a 90 s con Alex). Nada del final de la historia.
+5. **Palabra clave por frase:** 1 a 3 palabras en mayúsculas, la imagen de la frase. Un **kicker** cada 3 a 5 frases para marcar el tramo (IMAGINA QUE…, EL PROBLEMA, LO PEOR, SI FUERAS TÚ).
+6. **Reparto y escenas (coherencia con la sinopsis):** define una vez el `reparto` con los personajes reales de la historia (edad, sexo, rasgos: barba, lentes, placa de policía…). Cada frase lleva una `escena` de una línea que muestra **su lugar, su acción y su objeto clave** («comparten la cena» → `comedor`; «una casa rodante» → `casa_rodante`). Cambia de cámara en cada frase. Formato y opciones en `estilo/ESTILO.md`; ejemplo completo en `estilo/ejemplo-guion.json`.
+7. **Paleta y ánimo** según la obra (reglas en `estilo/ESTILO.md`).
+8. Escribe todo en `<carpeta>/guion.json` (esquema en `estilo/construir.py`) y el texto corrido en `<carpeta>/guion.txt`.
+9. Pasa el texto por `stop-slop` si está disponible: sin muletillas ni frases de póster.
 
-## 4 a. Video (estilo Toon de cine)
+## 4 a. Validar el guion (obligatorio, antes del video)
+
+1. `python3 -I .claude/skills/creador-tendencias/validar_guion.py <carpeta>/guion.json`
+2. Revisa estructura y orden del formato fijo, largo (215-280 palabras, frases de 16 palabras o menos), repeticiones (frases parecidas, arranques iguales, palabras repetidas, claves o kickers repetidos) e hilo (el «tú» no desaparece más de 3 frases, conectores, personajes del reparto, sin preguntas sueltas ni spoilers).
+3. Corrige y vuelve a correr hasta que diga `guion ok` (0 errores y 2 avisos como máximo). Al corregir, reescribe la frase desde el hilo; no la parches con sinónimos.
+4. `construir.py` corre el mismo validador y se detiene si el guion no pasa.
+
+## 4 b. Video (estilo Toon de cine)
 
 1. `python3 -I .claude/skills/creador-tendencias/estilo/construir.py <carpeta>` hace voz Alex, música, proyecto, chequeo y render. Deja `<carpeta>/video.mp4`.
 2. Si avisa que la voz dura menos de 61 s, alarga el guion y corre de nuevo.
@@ -101,7 +109,7 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 5. Si el render falla dos veces por una causa técnica, detente y di en qué paso falló.
 6. Copia el MP4 a `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`. La carpeta `proyecto/` no se sube a git (pesa); sí `guion.json`, `guion.txt` y `evaluacion.md`.
 
-## 4 b. Empaque con yt-package y yt-seo
+## 4 c. Empaque con yt-package y yt-seo
 
 En TikTok, el «título» es la **primera línea de la descripción** y la «miniatura» es el **texto de la portada**.
 
@@ -122,7 +130,7 @@ Para cada video:
 - 🧾 Una línea nueva en `videos tiktok/historial.md`.
 - 📌 Un resumen de 3 líneas: qué se publicó, por qué (puntaje y tendencia) y qué avisos quedaron.
 
-## 6. Ejecución programada («videos YouTube»: 5:42 y 6:42, hora de Chile)
+## 6. Ejecución programada («2 Videos YouTube»: 5:42 y 6:42, hora de Chile)
 
 - Cada ejecución produce **un video**.
 - Si no hay tendencias nuevas, la ejecución sigue con criterio propio y lo dice.
