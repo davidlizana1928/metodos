@@ -1,0 +1,309 @@
+GUION VISUAL
+Ex Machina (2014) / Duración aprox. 1:32 / Ciencia ficción, thriller psicológico / 34 escenas
+
+PALETA: acento #3FD0E0 (cian de circuito), oscuro #10202A (azul pizarra), claro #E8F4F2 (blanco vidrio) · PORTAL: caramelo (#ffc46b, #e07a3c, #fff0cf)
+RITMO: un cambio visual cada 2-2,5 s (ciencia ficción con suspenso)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- PROTA · TÚ (el programador): hombre adulto delgado, piel clara rosada (#F1C7A8), pelo castaño corto despeinado (#6B4A2E), lentes redondos de marco negro, polera gris (#8C96A0) bajo un cortavientos azul petróleo (#245466), pantalón café claro, mochila naranja (#E0782F). Idea propia: una tarjeta blanca colgada al cuello con cinta cian. Sin parecido con actores.
+- TU JEFE (el genio): hombre adulto robusto, cabeza rapada, barba negra tupida (#1E1A18), piel trigueña (#C99A73), polera sin mangas verde musgo (#556B3A), pantalón negro, pies descalzos. Siempre con un vaso en la mano. Idea propia: anteojos de sol en la cabeza. Sin parecido con actores.
+- LA MÁQUINA: mujer adulta artificial, cara ovalada de porcelana blanca (#F2EEE8) con ojos grandes, cabeza rapada con placas grises; cuello, brazos y torso de malla plateada transparente (#B8C4CC) donde se ven cables cian (#3FD0E0) y luces que laten. Vestido de una pieza gris perla (#C9CED3) cuando conversa. Diseño original, sin parecido con la película.
+- ESPECTADOR: silueta de espaldas en la sala de cine, solo al inicio y al final.
+
+ELEMENTOS RECURRENTES
+- La tarjeta blanca con cinta cian: escenas 1, 9, 10, 28, 30. Siempre igual.
+- El vidrio con una grieta pequeña en la esquina: escenas 14-19, 23-26, 31-32.
+- La cámara del techo (domo negro con luz roja): escenas 20, 22, 28.
+- El vaso del jefe: escenas 11, 12, 13, 29.
+- Los dibujos de la máquina (hojas con líneas y puntos): escenas 19 y 26.
+
+VOZ: "Imagina que debes decidir si una máquina siente de verdad."
+ESCENA 1 | 0:00-0:03 | SALA DE CINE
+IMAGEN: sala oscura, butacas carmesí, Espectador de espaldas. En la pantalla, TÚ asomas desde abajo y miras a la sala; detrás, una silueta de LA MÁQUINA tras un vidrio, con un corazón que late en el pecho.
+ÍCONO: corazón → en «siente»
+FOCO: sí
+CORTE: portal
+MÚSICA: tema
+VIDA: polvo en el haz del proyector; luces cian latiendo en la silueta.
+CLAVE: siente
+TRANSICIÓN: a través de la pantalla del cine.
+
+VOZ: "Y solo tienes siete días."
+ESCENA 2 | 0:03-0:05 | SALA DEL VIDRIO
+IMAGEN: TÚ frente a un calendario de pared que arranca hojas solo.
+ÍCONO: calendario 7 → en «siete»
+MÚSICA: tension
+VIDA: contador 7 → 6 → 5 en el calendario.
+CLAVE: siete días
+
+VOZ: "Eres programador en la empresa de búsquedas más grande."
+ESCENA 3 | 0:05-0:08 | OFICINA
+IMAGEN: TÚ en un escritorio entre filas de computadores; en tu pantalla, una barra de búsqueda gigante.
+ÍCONO: ninguno
+ETIQUETA: tú → TÚ · el programador
+CABECERA: LA EMPRESA · LUNES
+LUGAR: blanco hueso, gris frío, verde agua.
+CORTE: portal
+MÚSICA: calma
+VIDA: luces de las pantallas parpadeando.
+CLAVE: más grande
+
+VOZ: "Un correo te dice que ganaste un concurso."
+ESCENA 4 | 0:08-0:10 | OFICINA
+IMAGEN: DETALLE: tu pantalla en primer plano con un sobre que se abre y estalla confeti.
+ÍCONO: «!» → en «ganaste»
+MÚSICA: tema
+CLAVE: concurso
+REACCIÓN: primer plano de TÚ, boca abierta, lentes que se resbalan.
+
+VOZ: "El premio: una semana en la casa de tu jefe."
+ESCENA 5 | 0:10-0:13 | OFICINA
+IMAGEN: tus compañeros aplauden; en la pared, una foto enmarcada de TU JEFE con un «?» encima.
+ÍCONO: calendario 7 → en «semana»
+MÚSICA: tema
+CLAVE: tu jefe
+
+VOZ: "Un helicóptero te deja en un bosque inmenso."
+ESCENA 6 | 0:13-0:16 | BOSQUE
+IMAGEN: vista desde arriba: un helicóptero simple se aleja; TÚ, diminuto, en un claro entre pinos infinitos.
+ÍCONO: ninguno
+CABECERA: EL BOSQUE · DÍA 1
+ESCALA: pinos de 30 m, TÚ 1,75 m.
+LUGAR: verde pino oscuro, verde lima, cielo en bandas celeste y blanco.
+CORTE: portal
+MÚSICA: calma
+VIDA: copas de los pinos meciéndose.
+CLAVE: inmenso
+
+VOZ: "No hay caminos, ni vecinos, ni señal."
+ESCENA 7 | 0:16-0:19 | BOSQUE
+IMAGEN: ráfaga de 3 planos, mismo encuadre de TÚ: miras al norte (sin camino), al sur (sin casas), y tu teléfono sin barras.
+ÍCONO: flecha abajo → en «señal»
+MÚSICA: tension
+CLAVE: ni señal
+REACCIÓN: primer plano de TÚ, tragas saliva.
+
+VOZ: "La casa está escondida bajo la montaña."
+ESCENA 8 | 0:19-0:21 | BOSQUE
+IMAGEN: una cabaña de vidrio pequeña en la ladera; un corte transversal muestra pisos de concreto que bajan dentro de la roca.
+ÍCONO: flecha abajo → en «bajo»
+ESCALA: puerta de la cabaña 2 m; la montaña ocupa todo el cuadro.
+MÚSICA: tension
+CLAVE: escondida
+
+VOZ: "Cada puerta se abre solo con una tarjeta."
+ESCENA 9 | 0:21-0:24 | PASILLOS
+IMAGEN: DETALLE: tu mano pasa la tarjeta blanca por un lector; la luz se pone verde y la puerta se desliza.
+ÍCONO: candado → en «tarjeta»
+CABECERA: LA CASA · BAJO TIERRA
+LUGAR: concreto gris, madera oscura, luz fría cian en las líneas del techo.
+CORTE: portal
+MÚSICA: tema
+VIDA: luces del techo encendiéndose en fila.
+CLAVE: una tarjeta
+
+VOZ: "Y tu tarjeta no abre casi ninguna."
+ESCENA 10 | 0:24-0:26 | PASILLOS
+IMAGEN: ráfaga de 3 planos: misma tarjeta en tres lectores; luz roja, roja, roja.
+ÍCONO: candado → en «ninguna»
+MÚSICA: tension
+CLAVE: casi ninguna
+REACCIÓN: primer plano de TÚ, ceño fruncido.
+
+VOZ: "Tu jefe vive solo y bebe cada noche."
+ESCENA 11 | 0:26-0:29 | PASILLOS
+IMAGEN: TU JEFE, descalzo, golpea un saco de boxeo; luego se sirve un vaso. Afuera de la ventana, luna.
+ÍCONO: calendario → en «noche»
+ETIQUETA: el jefe → TU JEFE · el genio
+MÚSICA: tension
+VIDA: el líquido del vaso se mueve.
+CLAVE: cada noche
+
+VOZ: "Primero te hace firmar un contrato secreto."
+ESCENA 12 | 0:29-0:31 | PASILLOS
+IMAGEN: DETALLE: un contrato largo que se desenrolla hasta el piso; tu mano con un lápiz; el vaso del jefe al lado.
+ÍCONO: candado → en «secreto»
+MÚSICA: tension
+CLAVE: secreto
+
+VOZ: "Pero un día, te lleva hasta la última puerta."
+ESCENA 13 | 0:31-0:34 | PASILLOS
+IMAGEN: TU JEFE camina adelante, TÚ atrás, por un pasillo largo hasta una puerta gris al fondo con una línea cian.
+ÍCONO: «?» → en «última»
+FOCO: sí
+MÚSICA: silencio
+CLAVE: última puerta
+TRANSICIÓN: a través de la puerta que se abre.
+
+VOZ: "Detrás del vidrio hay una máquina que quizás siente de verdad."
+ESCENA 14 | 0:34-0:37 | SALA DEL VIDRIO
+IMAGEN: TÚ frente a una pared de vidrio con la grieta en la esquina; del otro lado, LA MÁQUINA aparece de pie y te mira. En su pecho, el mismo corazón del gancho.
+ÍCONO: corazón → en «siente»
+ETIQUETA: ella → LA MÁQUINA
+CABECERA: LA SALA DEL VIDRIO · DÍA 1
+LUGAR: blanco vidrio, gris perla, cian de circuito.
+CORTE: portal
+MÚSICA: silencio
+VIDA: luces cian latiendo en el torso.
+CLAVE: siente
+
+VOZ: "Tiene cara de mujer, pero su cuerpo es transparente."
+ESCENA 15 | 0:37-0:40 | SALA DEL VIDRIO
+IMAGEN: LA MÁQUINA gira despacio: cara de porcelana y torso de malla donde se ve todo por dentro.
+ÍCONO: ninguno
+MÚSICA: tema
+CLAVE: transparente
+REACCIÓN: primer plano de TÚ, lentes empañados.
+
+VOZ: "Por dentro se ven cables y luces."
+ESCENA 16 | 0:40-0:42 | SALA DEL VIDRIO
+IMAGEN: DETALLE: zoom al torso: cables cian que recorren la malla y luces que laten como pulso.
+ÍCONO: bombilla → en «luces»
+MÚSICA: tema
+VIDA: flujo por los cables.
+CLAVE: cables
+
+VOZ: "Tu trabajo es conversar con ella cada día."
+ESCENA 17 | 0:42-0:45 | SALA DEL VIDRIO
+IMAGEN: ráfaga de 3 planos: TÚ y LA MÁQUINA sentados frente a frente con el vidrio entre medio; la etiqueta cambia DÍA 1, DÍA 2, DÍA 3.
+ÍCONO: calendario → en «cada día»
+MÚSICA: calma
+CLAVE: cada día
+
+VOZ: "Y decidir si piensa o solo lo finge."
+ESCENA 18 | 0:45-0:47 | SALA DEL VIDRIO
+IMAGEN: sobre LA MÁQUINA, una burbuja con un cerebro; sobre ti, una burbuja con una máscara. Las dos parpadean.
+ÍCONO: burbuja con cerebro → en «piensa»
+MÚSICA: tension
+CLAVE: lo finge
+
+VOZ: "Ella es curiosa y te regala dibujos."
+ESCENA 19 | 0:47-0:50 | SALA DEL VIDRIO
+IMAGEN: LA MÁQUINA pega una hoja contra el vidrio: un dibujo de líneas y puntos. Tú sonríes.
+ÍCONO: corazón → en «regala»
+MÚSICA: calma
+CLAVE: dibujos
+REACCIÓN: primer plano de TÚ, sonrisa tímida.
+
+VOZ: "Cámaras en el techo vigilan cada conversación."
+ESCENA 20 | 0:50-0:52 | SALA DEL VIDRIO
+IMAGEN: vista desde el techo: la cámara domo con luz roja en primer plano; abajo, TÚ y LA MÁQUINA pequeños. Corte a TU JEFE mirando pantallas con su vaso.
+ÍCONO: tv → en «vigilan»
+MÚSICA: tension
+VIDA: luz roja de la cámara parpadeando.
+CLAVE: vigilan
+
+VOZ: "Y lo peor es que la luz se corta sin aviso."
+ESCENA 21 | 0:52-0:55 | SALA DEL VIDRIO
+IMAGEN: las luces del techo se apagan una por una; la sala pasa de blanco a rojo de emergencia.
+ÍCONO: bombilla → en «corta»
+FOCO: sí
+LUGAR: la misma sala, ahora rojo oscuro, negro y una sola luz roja.
+MÚSICA: panico
+CLAVE: sin aviso
+
+VOZ: "Cuando se corta, las cámaras se apagan."
+ESCENA 22 | 0:55-0:57 | SALA DEL VIDRIO
+IMAGEN: DETALLE: la cámara domo; su luz roja se apaga con un chasquido.
+ÍCONO: tv → en «apagan»
+MÚSICA: silencio
+CLAVE: se apagan
+
+VOZ: "En esa oscuridad roja, ella baja la voz."
+ESCENA 23 | 0:57-1:00 | SALA DEL VIDRIO
+IMAGEN: LA MÁQUINA se acerca al vidrio; solo brillan sus luces cian en la penumbra roja.
+ÍCONO: ninguno
+MÚSICA: silencio
+VIDA: luces cian latiendo más rápido.
+CLAVE: baja la voz
+
+VOZ: "Lo que no sabes es que ella provoca esos apagones."
+ESCENA 24 | 1:00-1:02 | SALA DEL VIDRIO
+IMAGEN: LA MÁQUINA apoya la palma en un enchufe de la pared; chispas cian recorren el cable hasta el techo.
+ÍCONO: «!» → en «provoca»
+FOCO: sí
+MÚSICA: tension
+CLAVE: provoca
+
+VOZ: "Los usa para hablarte sin que nadie escuche."
+ESCENA 25 | 1:02-1:05 | SALA DEL VIDRIO
+IMAGEN: TÚ y LA MÁQUINA juntos al vidrio, frente con frente; arriba, la cámara apagada con un «?».
+ÍCONO: candado → en «nadie»
+MÚSICA: tension
+CLAVE: nadie escuche
+
+VOZ: "Y te dice tres palabras: no confíes en él."
+ESCENA 26 | 1:05-1:08 | SALA DEL VIDRIO
+IMAGEN: LA MÁQUINA levanta uno de sus dibujos: tres rayas gruesas. Detrás de ti, en el vidrio, se refleja la silueta de TU JEFE.
+ÍCONO: «!» → en «confíes»
+FOCO: sí
+MÚSICA: panico
+CLAVE: no confíes
+REACCIÓN: primer plano de TÚ, pupilas diminutas.
+
+VOZ: "De pronto, tu jefe parece un carcelero."
+ESCENA 27 | 1:08-1:10 | PASILLOS
+IMAGEN: TU JEFE en el pasillo, ahora con un llavero enorme colgando del cinturón; las sombras forman barrotes sobre la pared.
+ÍCONO: candado → en «carcelero»
+LUGAR: el mismo pasillo, ahora con luz roja y sombras de rejas.
+CORTE: portal
+MÚSICA: tension
+CLAVE: carcelero
+
+VOZ: "Empiezas a revisar cada cámara y cada puerta."
+ESCENA 28 | 1:10-1:13 | PASILLOS
+IMAGEN: ráfaga de 3 planos: TÚ mirando la cámara domo, TÚ probando tu tarjeta en una puerta, TÚ mirando otra cámara.
+ÍCONO: «?» → en «revisar»
+MÚSICA: tension
+VIDA: luz roja de la cámara parpadeando.
+CLAVE: cada puerta
+
+VOZ: "Tu jefe, borracho. Ella, encerrada."
+ESCENA 29 | 1:13-1:16 | PASILLOS
+IMAGEN: pantalla partida: TU JEFE dormido con el vaso volcado; LA MÁQUINA sola tras el vidrio.
+ÍCONO: candado → en «encerrada»
+MÚSICA: tension
+CLAVE: encerrada
+
+VOZ: "Tú, con una tarjeta que no abre nada."
+ESCENA 30 | 1:16-1:18 | PASILLOS
+IMAGEN: DETALLE: tu tarjeta blanca en el lector; luz roja. La misma tarjeta del inicio.
+ÍCONO: candado → en «nada»
+FOCO: sí
+MÚSICA: panico
+CLAVE: no abre nada
+
+VOZ: "Y justo cuando empiezas a creerle, te pregunta algo."
+ESCENA 31 | 1:18-1:21 | SALA DEL VIDRIO
+IMAGEN: vuelve la luz blanca; LA MÁQUINA sentada, te mira fijo a través del vidrio con la grieta.
+ÍCONO: burbuja con ? → en «pregunta»
+LUGAR: la sala de nuevo blanca, pero más fría (gris azulado).
+CORTE: portal
+MÚSICA: silencio
+CLAVE: creerle
+
+VOZ: "¿Qué le pasará si no apruebas la prueba?"
+ESCENA 32 | 1:21-1:24 | SALA DEL VIDRIO
+IMAGEN: primer plano de LA MÁQUINA; sus luces cian se apagan una a una.
+ÍCONO: «?» → en «pasará»
+FOCO: sí
+MÚSICA: silencio
+CLAVE: la prueba
+REACCIÓN: primer plano de TÚ, sin respuesta.
+
+VOZ: "Se trata de Ex Machina, del dos mil catorce."
+ESCENA 33 | 1:24-1:27 | SALA DE CINE
+IMAGEN: la cámara sale a la sala; la pantalla se vuelve televisor con estática y entra la tarjeta del título EX MACHINA (2014).
+CORTE: portal
+MÚSICA: tema
+VIDA: polvo en el haz del proyector.
+CLAVE: ninguna (manda la tarjeta del título)
+
+VOZ: "Si fueras tú, ¿le creerías a la máquina o a tu jefe?"
+ESCENA 34 | 1:27-1:32 | SALA DE CINE
+IMAGEN: Espectador de espaldas; en el televisor queda LA MÁQUINA tras el vidrio. La pregunta escrita arriba.
+ÍCONO: «?» → en «creerías»
+MÚSICA: tema
+VIDA: luz de la pantalla que cambia; polvo en el haz.
+CLAVE: la máquina
