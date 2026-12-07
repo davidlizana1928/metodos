@@ -44,9 +44,10 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
 
 1. Lee `videos tiktok/tendencias/` (lo más reciente manda; lo de más de 14 días está vencido).
 2. **yt-viral (lo que funciona en el nicho):**
-   - Fuente: listas de videos en `tendencias/*.json` con el formato de `swipe.py` (`channel`, `title`, `views`, `url`, `duration`), mínimo 4 videos por canal.
-   - Si `tendencias/canales.txt` trae URLs de canales y la red lo permite, genera esa lista con `yt-dlp --flat-playlist -J <url>`. Solo listados públicos, nunca con sesión iniciada.
+   - Arma la lista con `python3 .claude/skills/creador-tendencias/viral.py videos\ tiktok/instrucciones/AAAA-MM-DD-titulo/viral.json` (unos 30 s). Usa los canales de `tendencias/canales.txt`; si no hay, los descubre con las búsquedas de `tendencias/busquedas.txt` o las que trae el script. Solo listados públicos de YouTube, nunca con sesión iniciada.
+   - Si el usuario dejó listas propias en `tendencias/*.json` (formato de `swipe.py`: `channel`, `title`, `views`, `url`, `duration`), súmalas.
    - Corre `python3 .claude/skills/yt-viral/swipe.py <lista>.json --min 2.0 --json`.
+   - El nombre de fórmula suele salir «Unclassified» con títulos en español: lo que importa es el múltiplo y el título. La estructura común la decides tú leyendo los 5 primeros.
    - Toma los 5 de mayor múltiplo y la estructura que comparten. Eso alimenta las ideas y el criterio «Encaje con una tendencia real».
    - Si no hay lista ni red, sigue sin este paso y dilo en la entrega.
 3. Si no hay nada nuevo, usa tu criterio de creador y dilo en la entrega: «sin tendencias nuevas, lote con criterio propio».
