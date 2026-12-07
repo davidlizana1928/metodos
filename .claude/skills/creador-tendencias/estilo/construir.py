@@ -4,11 +4,14 @@
     python3 construir.py <carpeta>                 # lee <carpeta>/guion.json, deja <carpeta>/video.mp4
     python3 construir.py <carpeta> --sin-render    # valida, arma el proyecto y corre check, sin render
     --forzar                                       # renderiza aunque haya avisos de coherencia
+    --sin-frames                                   # no corre validar_frames.mjs (no recomendado)
 
 Pasos: valida el guion (validar_guion.py: estructura, repeticiones, hilo) y la coherencia de escenas -> voz Alex por frase (Kokoro em_alex) -> música propia (numpy)
 -> proyecto HyperFrames: cada frase es un plano toon 2D (motor propio toon/toon.js: personajes
 cartoon con pose y emoción, lugares por capas con paralaje, objetos de la historia, cámara de cine)
-con palabra clave, subtítulos palabra a palabra, grano, destellos, barra y tarjeta del título -> render.
+con palabra clave, subtítulos palabra a palabra, insertos ligados al guion (insertos.py), grano, destellos,
+barra y tarjeta del título -> validar_frames.mjs (texto cortado, fuera de zona segura, caras tapadas,
+personajes fuera de cuadro, hoja de contactos) -> render.
 
 guion.json (el reparto se define una vez; cada escena es una línea):
 {
@@ -19,7 +22,8 @@ guion.json (el reparto se define una vez; cada escena es una línea):
              "esposa": "mujer colorPelo=rubio ropa=#c8c0b0"},
  "frases": [
    {"texto": "Imagina que tu esposa desaparece el día de tu aniversario.", "clave": "DESAPARECE",
-    "kicker": "IMAGINA QUE…", "escena": "sala noche | marido:buscar:miedo | cartel@0.7 | acercar"},
+    "kicker": "IMAGINA QUE…", "escena": "sala noche | marido:buscar:miedo | cartel@0.7 | acercar",
+    "inserto": "titular Desaparece en su aniversario"},
    ...,
    {"texto": "Se trata de Perdida.", "titulo": true, "escena": "sala noche | esposa:parado:neutral | | general"},
    {"texto": "Si fueras tú, ¿le creerías?", "clave": "¿LE CREERÍAS?", "escena": "..."}
@@ -27,6 +31,8 @@ guion.json (el reparto se define una vez; cada escena es una línea):
 }
 Escena: "lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], ... | objeto[@x], ... | cámara [temblor]"
 (x de -1 a 1; < o > = mira y camina hacia ese lado). Opciones en ESTILO.md.
+Inserto (opcional, uno por frase): "<tipo> <dato>", tipos en insertos.py (contador, mapa, documento, titular,
+telefono, mensaje, numero, pasaportes, foto, pulso, dato, lista, mira).
 """
 import html, json, math, os, pathlib, random, re, shutil, subprocess, sys
 
@@ -34,6 +40,8 @@ import numpy as np
 import soundfile as sf
 
 AQUI = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+import insertos  # noqa: E402
 PLANTILLA = AQUI / "plantilla"
 SFX = AQUI.parent.parent / "media-use" / "audio" / "assets" / "sfx"
 HF_VOZ = "hyperframes@0.9.104"          # versión con la que la voz Alex salió fluida (04-12-2026)
@@ -181,6 +189,10 @@ def escenas(g):
                 errores.append(f"frase {i + 1}: falta la escena")
                 previa = {"lugar": "calle", "noche": True, "personajes": [], "props": [], "camara": "general"}
             e = dict(previa, camara=CAMS[i % len(CAMS)], temblor=False)
+            e.pop("inserto", None)
+            if f.get("inserto") and not f.get("titulo"):
+                e["inserto"] = f["inserto"]
+                errores += [f"frase {i + 1}: inserto {x}" for x in insertos.errores(f["inserto"])]
             out.append(e)
             continue
         partes = [x.strip() for x in txt.split("|")] + [""] * 4
@@ -217,6 +229,9 @@ def escenas(g):
         cam = partes[3].split()
         e["camara"] = cam[0] if cam and cam[0] in CAMS + ["aerea"] else CAMS[i % len(CAMS)]
         e["temblor"] = "temblor" in cam
+        if f.get("inserto") and not f.get("titulo"):
+            e["inserto"] = f["inserto"]
+            errores += [f"frase {i + 1}: inserto {x}" for x in insertos.errores(f["inserto"])]
         out.append(e)
         previa = e
     return out, errores
@@ -269,6 +284,15 @@ def coherencia(g, esc):
     return avisos
 
 
+def lineas_titulo(t):
+    """Parte el título en 1 o 2 líneas parejas (más de 12 letras -> 2 líneas)."""
+    w = t.split()
+    if len(t) <= 12 or len(w) < 2:
+        return [t]
+    mejor = min(range(1, len(w)), key=lambda k: max(len(" ".join(w[:k])), len(" ".join(w[k:]))))
+    return [" ".join(w[:mejor]), " ".join(w[mejor:])]
+
+
 def construir_html(g, tiempos, total):
     P = g["paleta"]
     rnd = random.Random(g["titulo"])
@@ -285,12 +309,17 @@ def construir_html(g, tiempos, total):
 
     for i, f in enumerate(frases):
         a, dd = tramo(i)
-        planos.append({"a": a, "d": dd, "escena": esc[i]})
+        planos.append({"a": a, "d": dd, "escena": esc[i], "ins": bool(esc[i].get("inserto")), "texto": f["texto"], "titulo": bool(f.get("titulo"))})
+        if esc[i].get("inserto"):
+            h_ins, j_ins = insertos.construir(esc[i]["inserto"], i, a, dd, P)
+            clips.append(h_ins)
+            js.extend(j_ins)
         if f.get("titulo"):
-            letras = "".join(f'<span class="letra">{e(c) if c != " " else "&nbsp;"}</span>' for c in g["titulo"].upper())
+            lineas = "".join('<div class="linea">' + "".join(f'<span class="letra">{e(c) if c != " " else "&nbsp;"}</span>' for c in ln) + "</div>"
+                             for ln in lineas_titulo(g["titulo"].upper()))
             clips.append(f'<div id="p{i}" class="clip tarjeta" data-start="{a}" data-duration="{dd}" data-track-index="1">'
-                         f'<div class="velo"></div><div class="titulo">{letras}</div>'
-                         f'<div class="ficha">{e(g.get("anio", ""))} · {e(g.get("tipo", "película")).upper()} · RESEÑA SIN SPOILERS</div></div>')
+                         f'<div class="velo"></div><div class="tbox"><div class="titulo ajustar" data-max="168">{lineas}</div>'
+                         f'<div class="ficha">{e(g.get("anio", ""))} · {e(g.get("tipo", "película")).upper()} · RESEÑA SIN SPOILERS</div></div></div>')
             js.append(f'tl.from("#p{i} .velo", {{opacity: 0, duration: .35}}, {a});')
             js.append(f'tl.from("#p{i} .letra", {{yPercent: 110, opacity: 0, duration: .5, stagger: .035, ease: "power4.out"}}, {a + .1});')
             js.append(f'tl.from("#p{i} .ficha", {{opacity: 0, y: 14, duration: .4, ease: "power2.out"}}, {a + .6});')
@@ -299,7 +328,7 @@ def construir_html(g, tiempos, total):
             larga = max((len(x) for x in clave.split()), default=1)
             fs = min(140, int(700 / (0.45 * max(larga, 1))))
             clips.append(f'<div id="p{i}" class="clip clavebox" data-start="{a}" data-duration="{dd}" data-track-index="1">'
-                         f'<div class="clave" style="font-size:{fs}px">{e(clave)}</div></div>')
+                         f'<div class="clave ajustar" data-max="{fs}" style="font-size:{fs}px">{e(clave)}</div></div>')
             if i > 0:
                 js.append(f'tl.fromTo("#p{i} .clave", {{scale: 1.5, opacity: 0, filter: "blur(14px)"}}, {{scale: 1, opacity: 1, filter: "blur(0px)", duration: .28, ease: "expo.out"}}, {a + .04});')
         if f.get("kicker"):
@@ -350,9 +379,13 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #050505
 .clave {{ position: absolute; left: 120px; width: 768px; top: 370px; height: 230px; display: flex; align-items: center; justify-content: center; text-align: center;
   font-family: "League Gothic"; line-height: .92; color: #fff; text-transform: uppercase; letter-spacing: .01em; text-shadow: 0 6px 0 rgba(0,0,0,.35), 0 10px 40px rgba(0,0,0,.7); }}
 .velo {{ position: absolute; inset: 0; background: radial-gradient(ellipse 80% 40% at 50% 46%, rgba(0,0,0,.25), rgba(0,0,0,.78)); }}
-.titulo {{ position: absolute; left: 120px; width: 768px; top: 760px; text-align: center; font-family: "League Gothic"; font-size: 168px; line-height: .9; color: var(--acento); overflow: hidden; white-space: nowrap; text-shadow: 0 10px 40px rgba(0,0,0,.6); }}
+.tbox {{ position: absolute; left: 120px; width: 768px; top: 560px; height: 560px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; }}
+.titulo {{ width: 768px; text-align: center; font-family: "League Gothic"; font-size: 168px; line-height: .92; color: var(--acento); text-shadow: 0 10px 40px rgba(0,0,0,.6); }}
+.linea {{ display: block; white-space: nowrap; overflow: hidden; padding: 0 4px; }}
 .letra {{ display: inline-block; }}
-.ficha {{ position: absolute; left: 120px; width: 768px; top: 936px; text-align: center; white-space: nowrap; font-family: "Oswald"; font-weight: 500; font-size: 24px; letter-spacing: .16em; color: #fff; opacity: .9; }}
+.ficha {{ text-align: center; white-space: nowrap; font-family: "Oswald"; font-weight: 500; font-size: 24px; letter-spacing: .16em; color: #fff; opacity: .9; }}
+.ins {{ position: absolute; left: 520px; top: 615px; width: {insertos.DW}px; height: {insertos.DH}px; filter: drop-shadow(0 16px 26px rgba(0,0,0,.65)); }}
+.ins svg {{ display: block; overflow: visible; }}
 .kicker span {{ display: inline-block; }}
 .kicker {{ position: absolute; left: 120px; width: 768px; top: 300px; text-align: center; font-family: "Oswald"; font-weight: 600; font-size: 40px; letter-spacing: .32em; color: var(--acento); text-shadow: 0 3px 12px rgba(0,0,0,.8); }}
 .sub {{ position: absolute; left: 120px; width: 768px; top: 1010px; height: 230px; display: flex; flex-wrap: wrap; align-content: flex-end; justify-content: center; gap: 6px 12px; }}
@@ -394,9 +427,23 @@ tl.seek(0);
 <script type="module">
 import {{ crearToon }} from "./toon/toon.js";
 const SPEC = {spec};
+window.__SPEC = SPEC;
 window.__hf = window.__hf || {{}}; window.__hf.buildReady = window.__hf.buildReady || {{}};
 let mundo = null;
-const listo = document.fonts.ready.then(() => {{ mundo = crearToon(document.getElementById("mundo"), SPEC); }});
+// el texto nunca se corta: achica cada .ajustar hasta que quepa en su caja (ancho y alto)
+function ajustar() {{
+  for (const el of document.querySelectorAll(".ajustar")) {{
+    let fs = +el.dataset.max;
+    el.style.fontSize = fs + "px";
+    const lim = el.classList.contains("clave") ? el.clientHeight : 9999;
+    for (let k = 0; k < 40; k++) {{
+      const ancho = Math.max(el.scrollWidth, ...[...el.querySelectorAll(".linea")].map((l) => l.scrollWidth));
+      if (ancho <= 768 && el.scrollHeight <= lim + 1) break;
+      fs = Math.floor(fs * 0.95); el.style.fontSize = fs + "px";
+    }}
+  }}
+}}
+const listo = document.fonts.ready.then(() => {{ ajustar(); mundo = crearToon(document.getElementById("mundo"), SPEC); }});
 window.__hf.buildReady["toon"] = listo;
 window.addEventListener("hf-seek", ev => {{
   const t = ev.detail.time;
@@ -447,6 +494,11 @@ def main():
     chk = subprocess.run(["node", str(CLI), "check", "--json"], cwd=proy, capture_output=True, text=True)
     (d / "check.json").write_text(chk.stdout or chk.stderr, encoding="utf-8")
     print("check:", "ok" if chk.returncode == 0 else f"con avisos/errores (ver {d / 'check.json'})")
+    if "--sin-frames" not in a:
+        fr = subprocess.run(["node", str(AQUI / "validar_frames.mjs"), str(proy), str(d / "frames")], capture_output=True, text=True)
+        print((fr.stdout or "").strip() or fr.stderr.strip()[-800:])
+        if fr.returncode != 0 and "--forzar" not in a:
+            sys.exit("Corrige los cuadros (ver frames/informe.json y frames/contactos.jpg) y vuelve a correr.")
     if "--sin-render" in a:
         return
     salida = d / "video.mp4"

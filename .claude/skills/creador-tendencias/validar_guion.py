@@ -12,9 +12,14 @@ Revisa:
    repetidas, palabras clave o kickers repetidos.
 4. Hilo: el «tú» no se pierde más de 3 frases seguidas, hay conectores de causa y tiempo, cada
    personaje nombrado está en el reparto, sin preguntas sueltas a mitad del relato, sin spoilers.
+5. Insertos (elementos gráficos de la trama): entre 5 y la mitad de las frases, ligados a lo que dice
+   su frase (cifras y palabras de la frase o de la vecina), sin repetir tipo en frases seguidas.
 ERROR bloquea la producción; AVISO se corrige si se puede (máximo 2 avisos para seguir).
 """
-import json, re, sys, unicodedata
+import json, pathlib, re, sys, unicodedata
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "estilo"))
+import insertos as INS  # noqa: E402
 
 STOP = set("""a al algo alguien ante antes aquí así aun aunque bien cada como con contra cual cuando de del desde donde dos
 el ella ellas ello ellos en entre era es esa ese eso esta este esto estos estas está están fue fueron ha hace hacia han hasta hay
@@ -45,6 +50,26 @@ def en_segunda(t):
         if len(w) >= 4 and re.search(r"(as|es|ís)$", w) and (prev in PREVIOS or prev == ","):
             return True
     return False
+
+
+NUM = {"cero": 0, "un": 1, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8,
+       "nueve": 9, "diez": 10, "once": 11, "doce": 12, "quince": 15, "veinte": 20, "veinticuatro": 24, "treinta": 30,
+       "cuarenta": 40, "cincuenta": 50, "sesenta": 60, "setenta": 70, "ochenta": 80, "noventa": 90, "cien": 100, "mil": 1000}
+
+
+def numeros(t):
+    """Cifras que dice el texto, en dígitos o en palabras («noventa y seis» -> 96)."""
+    out = {int(x) for x in re.findall(r"\d+", t)}
+    if re.search(r"\b(no|ningun[ao]?|ningún|sin|nada|cero)\b", t.lower()):
+        out.add(0)  # «no hay pruebas» -> 0
+    w = re.findall(r"[a-záéíóúüñ]+", t.lower())
+    for i, x in enumerate(w):
+        if x in NUM:
+            n = NUM[x]
+            out.add(n)
+            if i + 2 < len(w) and w[i + 1] == "y" and w[i + 2] in NUM and NUM[w[i + 2]] < 10:
+                out.add(n + NUM[w[i + 2]])
+    return out
 
 
 def sin_tildes(s):
@@ -177,6 +202,44 @@ def validar(g):
             usados = [w for w in gr if re.search(rf"\b{w}\b", txt)]
             if usados and not (gr & set(roles)) and not any(raiz(r) in {raiz(w) for w in gr} for r in roles):
                 A.append(f"el texto nombra «{usados[0]}» pero el reparto no tiene ese personaje")
+    # 5. insertos
+    ins = [(i, f["inserto"]) for i, f in enumerate(fr) if f.get("inserto")]
+    minimo = 5 if n >= 18 else 4
+    if len(ins) < minimo:
+        E.append(f"hay {len(ins)} insertos; pon al menos {minimo} (el reloj, la ruta, el expediente, el titular… lo que dice la frase)")
+    elif len(ins) > n // 2:
+        A.append(f"{len(ins)} insertos en {n} frases: demasiados, deja solo los que mueven la trama")
+    tipos_prev = None
+    for i, txt in ins:
+        tipo, dato = INS.parse(txt)
+        for x in INS.errores(txt):
+            E.append(f"frase {i + 1}: inserto {x}")
+        if fr[i].get("titulo") or i == n - 1:
+            E.append(f"frase {i + 1}: sin inserto en el título ni en la pregunta final")
+        if tipos_prev and tipos_prev[0] == i - 1 and tipos_prev[1] == tipo:
+            E.append(f"frases {i} y {i + 1}: el mismo tipo de inserto («{tipo}») seguido")
+        tipos_prev = (i, tipo)
+        vecino = " ".join(low[max(0, i - 1): i + 2])
+        cifras = {int(x) for x in re.findall(r"\d+", dato)}
+        if tipo == "contador":
+            m = re.match(r"(\d+):", dato)
+            cifras = {int(m[1])} if m else cifras
+        if tipo in ("contador", "pasaportes", "dato", "pulso") and cifras and not (cifras & numeros(vecino)):
+            E.append(f"frase {i + 1}: el inserto «{txt}» muestra {sorted(cifras)} y la frase no dice esa cifra")
+        if tipo == "numero" and not re.search(r"cuenta|número|codigo|código|clave|patente|teléfono|celular|placa|combinaci", vecino):
+            E.append(f"frase {i + 1}: el inserto «{txt}» muestra un número que la frase no menciona")
+        if tipo == "mapa":
+            o, _, d = dato.partition(">")
+            todo = sin_tildes(" ".join(low))
+            if sin_tildes(d.strip().lower()) not in sin_tildes(vecino) or sin_tildes(o.strip().lower()) not in todo:
+                E.append(f"frase {i + 1}: el mapa «{dato}» debe unir lugares que nombra el guion (el destino, en esta frase o la vecina)")
+        if tipo in ("titular", "telefono", "mensaje", "foto", "documento", "lista", "mira", "dato", "numero"):
+            pal = [w for w in palabras(dato.replace(";", " ")) if w not in STOP and len(w) >= 4]
+            if tipo in ("dato", "numero"):
+                pal = [w for w in pal if not w.isdigit()]
+            raices_v = {raiz(w) for w in palabras(vecino)}
+            if pal and not any(raiz(w) in raices_v for w in pal):
+                E.append(f"frase {i + 1}: el inserto «{txt}» no comparte ninguna palabra con su frase: debe mostrar lo que se narra")
     return E, A
 
 
