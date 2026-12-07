@@ -1,9 +1,11 @@
-# Estilo «Toon de cine» · v3 (07-12-2026)
+# Estilo «Toon de cine» · v4 (07-12-2026)
 
 Estilo propio de `creador-tendencias`. Cada frase del guion es un **plano de animación 2D cartoon** que muestra lo que narra Alex: los personajes de la historia, en el lugar de la historia, con los objetos clave de la trama. Encima va la palabra clave, los subtítulos palabra a palabra y la tarjeta del título (sin cambios desde v1: funcionan). Sin material de las películas ni caras de actores: todo se dibuja en código.
 
 - **Motor:** `toon/toon.js` (SVG). Personajes de trazo grueso, ojos grandes, sombreado suave y un borde de luz del color de acento. Lugares en 4 capas con paralaje (fondo, medio, principal, primer plano) para que la cámara tenga profundidad.
 - **Video:** HyperFrames (`construir.py`), dibujado con `hf-seek`, determinista.
+- **Insertos:** tarjetas gráficas ligadas a lo que narra la frase (el reloj que corre, la ruta del viaje, el expediente sellado, el titular). Dan peso a la trama sin quitar los cambios de escena ni los movimientos de cámara.
+- **Validación de cuadros:** `validar_frames.mjs` revisa cada frase antes del render: nada cortado, nada fuera de la zona segura, ninguna cara tapada.
 - **Descartado:** el 3D de v2 (Three.js) no gustó; no volver a él.
 
 ## Coherencia con el relato (obligatoria)
@@ -13,6 +15,48 @@ Estilo propio de `creador-tendencias`. Cada frase del guion es un **plano de ani
 3. **Mismo personaje = mismo aspecto** en todo el video (lo garantiza el reparto). Define siempre `piel=` en el reparto: una familia comparte tono y cada personaje respeta el de la obra.
 4. **Lugares de la obra:** si la obra pasa en una ciudad lluviosa de noche, las escenas exteriores llevan `noche lluvia`.
 5. `construir.py` revisa la coherencia antes de gastar tiempo: si la frase nombra lluvia, cena, casa rodante, policía, detective, sótano, bosque, cama, serpientes, laberintos, hospital, carretera, playa, aula, bar, reloj o tiempo, hija, hijo, esposa, padre, noche, llanto o teléfono y la escena no lo muestra, **se detiene** y dice qué falta.
+
+## Insertos (elementos de la trama)
+
+Una tarjeta animada a la derecha del cuadro (x 520-892, y 615-1015) que muestra **el dato que la frase narra**. Mientras dura, la cámara corre al protagonista al tercio izquierdo.
+
+```json
+{"texto": "Por eso viajas a Suiza, buscando respuestas en esa cuenta.", "inserto": "mapa Mar>Suiza", ...}
+```
+
+- **Tipos** (`"inserto": "<tipo> <dato>"`):
+  - `contador 96:00:00` (o `96 horas`): reloj digital que descuenta.
+  - `mapa Origen>Destino`: ruta que se dibuja entre dos lugares.
+  - `documento SELLO`: expediente con foto y un sello que golpea (máx. 14 letras).
+  - `titular <texto>`: portada de diario «ÚLTIMA HORA» (máx. 44 letras).
+  - `telefono <quién>`: llamada entrante con onda de voz.
+  - `mensaje <texto>`: chat en un teléfono.
+  - `numero <cifras> [etiqueta]`: cifras que se escriben una a una (cuenta, código, patente).
+  - `pasaportes <n>`: n pasaportes en abanico (1 a 8).
+  - `foto <pie>`: polaroid con un círculo rojo.
+  - `pulso [bpm]`: electrocardiograma que se dibuja.
+  - `dato <cifra> <etiqueta>`: cifra grande (ej. `dato 2 balas`).
+  - `lista a;b;c`: lista con ticks (hasta 4).
+  - `mira [etiqueta]`: silueta en la mira.
+- **Reglas** (las revisa `validar_guion.py`):
+  1. Entre 5 y la mitad de las frases (4 si el guion es corto). Nunca en el título ni en la pregunta final.
+  2. **Ligado al guion:** la cifra del inserto la dice la frase (o la vecina), en dígitos o palabras («noventa y seis» = 96, «no hay» = 0). Las palabras del inserto salen de la frase. El destino del mapa está en la frase y el origen, en el guion.
+  3. Nunca el mismo tipo en dos frases seguidas.
+  4. En la escena de una frase con inserto, el protagonista va primero y máximo 2 personajes, el segundo a la izquierda (x ≤ 0,2): la tarjeta ocupa la derecha.
+- Se usan en los momentos que mueven la trama: el detonante, cada pista, cada escalada. No decoran.
+
+## Encuadre
+
+- La cara del protagonista del plano queda en la franja libre entre la palabra clave (y 370-600) y los subtítulos (y 1010-1240): las cámaras la apuntan a y ≈ 850.
+- El título de la obra se parte en dos líneas si pasa de 12 letras y se achica hasta caber en 768 px: nunca sale cortado. La palabra clave también se achica sola.
+
+## Validación de cuadros (`validar_frames.mjs`)
+
+Corre sola dentro de `construir.py`, después del chequeo y antes del render (unos 10 s). Abre el video con las mismas fuentes, se para en cada frase y en la tarjeta del título, y mide:
+
+- **ERROR (detiene el render):** texto cortado (título, clave, subtítulos de más de 3 líneas, texto del inserto fuera de su tarjeta), texto fuera de la zona segura, clave y subtítulos que se pisan, inserto sobre la cara del protagonista o sobre el texto, cara del protagonista fuera de cuadro.
+- **AVISO:** clave o subtítulos sobre más del 30 % de la cara, inserto sobre otro personaje, personaje secundario fuera de cuadro en un plano abierto, cabeza de más de 720 px.
+- Deja `<carpeta>/frames/`: una captura por frase con su texto (`fNN.png`), `contactos.jpg` (hoja de contactos) e `informe.json`.
 
 ## Formato compacto (ahorra tokens)
 
@@ -69,4 +113,4 @@ Escena = `lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], … | o
 
 ## Ampliar el motor
 
-Si una obra necesita un lugar u objeto que no existe, se agrega en `toon/toon.js` (`LUG`, `PROPS`), se suma a las listas de `construir.py` (y a `REGLAS` si tiene palabra clave) y se anota aquí.
+Si una obra necesita un lugar u objeto que no existe, se agrega en `toon/toon.js` (`LUG`, `PROPS`), se suma a las listas de `construir.py` (y a `REGLAS` si tiene palabra clave) y se anota aquí. Un inserto nuevo se agrega en `insertos.py` (`TIPOS` y su dibujo) y en la lista de arriba.

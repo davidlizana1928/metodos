@@ -13,7 +13,8 @@
    "texto": "Imagina que tu hija sale a jugar un día de lluvia… y nunca vuelve.",
    "clave": "NUNCA VUELVE",
    "kicker": "IMAGINA QUE…",
-   "escena": "calle tarde lluvia | hija:caminar:feliz> | cartel@-0.75 | acercar"
+   "escena": "calle tarde lluvia | hija:caminar:feliz> | cartel@-0.75 | acercar",
+   "inserto": "foto Nunca vuelve"
   },
   {
    "texto": "Es Acción de Gracias y cenas con tu familia en casa de tus vecinos.",
@@ -34,12 +35,14 @@
    "texto": "Una hora después, ninguna de las dos ha vuelto.",
    "clave": "UNA HORA",
    "kicker": "DESAPARECIDAS",
-   "escena": "sala tarde | padre:buscar:miedo@-0.25, madre:miedo:miedo@0.4 | reloj@0 | acercar"
+   "escena": "sala tarde | padre:buscar:miedo@-0.25, madre:miedo:miedo@0.4 | reloj@0 | acercar",
+   "inserto": "contador 01:00:00"
   },
   {
    "texto": "Solo recuerdas una casa rodante vieja estacionada en la esquina.",
    "clave": "LA CASA RODANTE",
-   "escena": "calle tarde lluvia | padre:pensar:miedo@-0.65 | casa_rodante@0.45 | lateral"
+   "escena": "calle tarde lluvia | padre:pensar:miedo@-0.65 | casa_rodante@0.45 | lateral",
+   "inserto": "documento CASA RODANTE"
   },
   {
    "texto": "Esa noche, la policía detiene a su conductor.",
@@ -49,7 +52,8 @@
   {
    "texto": "Pero no hay pruebas, así que lo dejan libre.",
    "clave": "LIBRE",
-   "escena": "interrogatorio | detective:pensar:enojo@-0.45, sospechoso:sentado:neutral@0.35 | | medio"
+   "escena": "interrogatorio | detective:pensar:enojo@-0.45, sospechoso:sentado:neutral@0.35 | | medio",
+   "inserto": "dato 0 pruebas"
   },
   {
    "texto": "Lo peor es que tú lo oyes decir algo que te hiela la sangre.",
@@ -70,7 +74,8 @@
   {
    "texto": "Tu vecino descubre lo que haces y empieza a dudar de ti.",
    "clave": "DUDAS",
-   "escena": "sotano | vecino:hablar:miedo@-0.4, padre:parado:enojo@0.4 | | orbitar"
+   "escena": "sotano | vecino:hablar:miedo@-0.4, padre:parado:enojo@0.4 | | orbitar",
+   "inserto": "mensaje Vecino: ¿qué haces?"
   },
   {
    "texto": "En casa, tu esposa, rota por el miedo, ya no sale de la cama.",
@@ -80,7 +85,8 @@
   {
    "texto": "Afuera, todo el pueblo te ayuda a buscar en bosques y ríos.",
    "clave": "TODO EL PUEBLO",
-   "escena": "bosque noche | vecino:linterna:miedo@-0.65, padre:linterna:decidido@0.05, vecina:buscar:miedo@0.65 | | general"
+   "escena": "bosque noche | vecino:linterna:miedo@-0.65, padre:linterna:decidido@0.05, vecina:buscar:miedo@0.65 | | general",
+   "inserto": "lista bosques;ríos;calles"
   },
   {
    "texto": "Cada noche que pasa, tu hija tiene menos tiempo.",
@@ -91,13 +97,15 @@
   {
    "texto": "Al mismo tiempo, un detective que nunca falla sigue su propio camino.",
    "clave": "EL DETECTIVE",
-   "escena": "carretera noche | detective:caminar:decidido | patrulla@0.75 | acercar"
+   "escena": "carretera noche | detective:caminar:decidido | patrulla@0.75 | acercar",
+   "inserto": "documento DETECTIVE"
   },
   {
    "texto": "Sus pistas lo llevan a laberintos dibujados, serpientes y un sótano escondido.",
    "clave": "LABERINTOS",
    "kicker": "LAS PISTAS",
-   "escena": "sotano | detective:linterna:sorpresa@-0.45 | laberinto@0.3, serpientes@0.65 | lateral"
+   "escena": "sotano | detective:linterna:sorpresa@-0.45 | laberinto@0.3, serpientes@0.65 | lateral",
+   "inserto": "lista laberintos;serpientes;sótano"
   },
   {
    "texto": "Cada respuesta que encuentra lo aleja de lo que tú crees.",

@@ -1,6 +1,6 @@
 ---
 name: "creador-tendencias"
-description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (yt-viral y lo que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe su propio guion y produce el video con su estilo propio «Toon de cine» (animación 2D cartoon con los personajes y lugares de la historia en cada frase, HyperFrames, voz Alex), con yt-script, yt-package y yt-seo para gancho y empaque. Entrega el MP4 y el texto de publicación. No usa guion-pelicula, video-pelicula ni motor-toon. Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada «2 Videos YouTube»."
+description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (yt-viral y lo que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe su propio guion y produce el video con su estilo propio «Toon de cine» (animación 2D cartoon con los personajes y lugares de la historia en cada frase, insertos gráficos ligados al guion y validación de cada cuadro antes del render, HyperFrames, voz Alex), con yt-script, yt-package y yt-seo para gancho y empaque. Entrega el MP4 y el texto de publicación. No usa guion-pelicula, video-pelicula ni motor-toon. Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada «2 Videos YouTube»."
 ---
 
 # Creador de tendencias
@@ -11,7 +11,7 @@ Hace la producción completa de un video, de punta a punta y con estilo propio: 
 2. Ideas y autoevaluación (§3).
 3. `yt-script`: el gancho que más puntúa (§3 b).
 4. Guion propio con hilo único, validado por `validar_guion.py` (§4 y §4 a).
-5. Video con el estilo «Toon de cine» (§4 b y `estilo/ESTILO.md`).
+5. Video con el estilo «Toon de cine», con insertos ligados al guion y cuadros validados por `validar_frames.mjs` (§4 b y `estilo/ESTILO.md`).
 6. `yt-package` y `yt-seo`: primera línea, portada, descripción y hashtags (§4 c).
 
 **Modo autónomo:** las skills `yt-*` terminan preguntando «ship it, or change it?». Aquí no se pregunta: se toma la opción que más puntúa y la ejecución sigue sola.
@@ -89,14 +89,15 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 4. **Escritura:** segunda persona, presente, un hecho por frase de 12 palabras o menos, una sola línea causal (por eso, pero, entonces, mientras). Cada frase avanza la historia: nada se dice dos veces, ninguna frase arranca igual que la anterior y no hay preguntas sueltas antes de la final. **215 a 280 palabras** (70 a 90 s con Alex). Nada del final de la historia.
 5. **Palabra clave por frase:** 1 a 3 palabras en mayúsculas, la imagen de la frase. Un **kicker** cada 3 a 5 frases para marcar el tramo (IMAGINA QUE…, EL PROBLEMA, LO PEOR, SI FUERAS TÚ).
 6. **Reparto y escenas (coherencia con la sinopsis):** define una vez el `reparto` con los personajes reales de la historia (edad, sexo, rasgos: barba, lentes, placa de policía…). Cada frase lleva una `escena` de una línea que muestra **su lugar, su acción y su objeto clave** («comparten la cena» → `comedor`; «una casa rodante» → `casa_rodante`). Cambia de cámara en cada frase. Formato y opciones en `estilo/ESTILO.md`; ejemplo completo en `estilo/ejemplo-guion.json`.
-7. **Paleta y ánimo** según la obra (reglas en `estilo/ESTILO.md`).
-8. Escribe todo en `<carpeta>/guion.json` (esquema en `estilo/construir.py`) y el texto corrido en `<carpeta>/guion.txt`.
-9. Pasa el texto por `stop-slop` si está disponible: sin muletillas ni frases de póster.
+7. **Insertos (peso a la trama):** marca con `"inserto": "<tipo> <dato>"` las 5 a 10 frases que mueven el hilo (detonante, pistas, escaladas): el reloj que corre, la ruta del viaje, el expediente, el titular, la llamada. El dato sale de la frase: si muestra una cifra o palabras, la frase las dice. Tipos y reglas en `estilo/ESTILO.md` § Insertos. En esas escenas, el protagonista va primero y con un solo acompañante a su izquierda.
+8. **Paleta y ánimo** según la obra (reglas en `estilo/ESTILO.md`).
+9. Escribe todo en `<carpeta>/guion.json` (esquema en `estilo/construir.py`) y el texto corrido en `<carpeta>/guion.txt`.
+10. Pasa el texto por `stop-slop` si está disponible: sin muletillas ni frases de póster.
 
 ## 4 a. Validar el guion (obligatorio, antes del video)
 
 1. `python3 -I .claude/skills/creador-tendencias/validar_guion.py <carpeta>/guion.json`
-2. Revisa estructura y orden del formato fijo, largo (215-280 palabras, frases de 16 palabras o menos), repeticiones (frases parecidas, arranques iguales, palabras repetidas, claves o kickers repetidos) e hilo (el «tú» no desaparece más de 3 frases, conectores, personajes del reparto, sin preguntas sueltas ni spoilers).
+2. Revisa estructura y orden del formato fijo, largo (215-280 palabras, frases de 16 palabras o menos), repeticiones (frases parecidas, arranques iguales, palabras repetidas, claves o kickers repetidos), hilo (el «tú» no desaparece más de 3 frases, conectores, personajes del reparto, sin preguntas sueltas ni spoilers) e insertos (cantidad, ligados a su frase, sin tipo repetido seguido).
 3. Corrige y vuelve a correr hasta que diga `guion ok` (0 errores y 2 avisos como máximo). Al corregir, reescribe la frase desde el hilo; no la parches con sinónimos.
 4. `construir.py` corre el mismo validador y se detiene si el guion no pasa.
 
@@ -104,10 +105,17 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 
 1. `python3 -I .claude/skills/creador-tendencias/estilo/construir.py <carpeta>` hace voz Alex, música, proyecto, chequeo y render. Deja `<carpeta>/video.mp4`.
 2. Si avisa que la voz dura menos de 61 s, alarga el guion y corre de nuevo.
-3. Para revisar antes del render: `--sin-render`, y luego `npx hyperframes snapshot --at <segundos>` en `<carpeta>/proyecto`.
-4. Si `construir.py` muestra `COHERENCIA:` o `ERROR:`, corrige esas escenas en `guion.json` y corre de nuevo (no uses `--forzar` salvo que el aviso sea falso). Revisa 4 capturas (`snapshot`) antes del render, no más.
-5. Si el render falla dos veces por una causa técnica, detente y di en qué paso falló.
-6. Copia el MP4 a `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`. La carpeta `proyecto/` no se sube a git (pesa); sí `guion.json`, `guion.txt` y `evaluacion.md`.
+3. **Primero sin render:** `construir.py <carpeta> --sin-render`. Arma el proyecto y corre `estilo/validar_frames.mjs`, que se para en cada frase y en la tarjeta del título y deja `<carpeta>/frames/` (una captura por frase, `contactos.jpg` e `informe.json`).
+4. Si sale `COHERENCIA:`, `ERROR:` o `ERROR CUADRO:`, corrige `guion.json` (escena, cámara, posición `@x`, largo de la clave o del inserto) y corre de nuevo. No uses `--forzar` salvo que el aviso sea falso. Los `AVISO CUADRO:` se corrigen si tocan al protagonista.
+5. **Revisión visual obligatoria:** mira `frames/contactos.jpg` (una sola imagen) y responde en `evaluacion.md`, frase por frase, solo lo que falle:
+   - ¿Se lee completo el título de la obra y cada palabra clave?
+   - ¿El lugar, los personajes y el objeto son los que dice la frase? ¿El mismo personaje se ve igual en todo el video?
+   - ¿El inserto muestra lo que se narra y se entiende?
+   - ¿Alguna cara tapada, cortada o personaje fuera de cuadro?
+   - Si algo falla, corrige y vuelve al paso 3. Escribe «revisión visual: ok» cuando no quede nada.
+6. Recién entonces, el render: `construir.py <carpeta>` (repite la validación y renderiza).
+7. Si el render falla dos veces por una causa técnica, detente y di en qué paso falló.
+8. Copia el MP4 a `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`. Las carpetas `proyecto/` y `frames/` no se suben a git (pesan); sí `guion.json`, `guion.txt` y `evaluacion.md`.
 
 ## 4 c. Empaque con yt-package y yt-seo
 
@@ -117,7 +125,7 @@ En TikTok, el «título» es la **primera línea de la descripción** y la «min
    - La portada es el título de la obra y no debe repetir palabras de la primera línea.
    - Ni nombres de personajes ni de personas reales en la primera línea; solo el título de la obra.
 2. **yt-seo:** escribe las 3 búsquedas que este video debería ganar (ej. «película de suspenso en Netflix», «serie parecida a…»). Las dos primeras líneas de la descripción deben contener sus palabras.
-3. **Hashtags:** 5 fijos y virales, iguales en todos los videos: #fyp #peliculas #recomendaciones #movie #recommendations. No se cambian por título, género ni plataforma.
+3. **Hashtags:** 5 exactos: el título sin espacios, 2 de nicho (#reseñadepeliculas, #peliculasrecomendadas o #seriesrecomendadas), el género y la plataforma en Chile si está confirmada (si no, otro de género).
 4. **Comentario fijado:** una pregunta corta que invite a responder (ej. «¿Qué película o serie reseño ahora?»).
 5. Escribe `videos tiktok/exportables/AAAA-MM-DD-titulo.txt` con DESCRIPCIÓN, HASHTAGS (5) y COMENTARIO FIJADO, y guarda el ranking en `evaluacion.md`.
 
