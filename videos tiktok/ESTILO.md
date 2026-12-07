@@ -1,4 +1,4 @@
-# Estilo de la casa · versión 2.6
+# Estilo de la casa · versión 2.7
 
 ## 0. Estilo vigente: Sci-Fi Sitcom Toon (lemo-opuscar) · desde el 30-11-2026
 
@@ -228,3 +228,4 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - v2.4 (04-12-2026): ref07. Las letras pasan arriba (Playfair Display, dos líneas con remate en grande) y reemplazan a los subtítulos de abajo; la etiqueta de terminal baja a y = 500 px. Coherencia con el guion y vida de fondo (`vida.js`) solo cuando el guion la justifica (§0). Las imágenes de la película se descartaron de raíz por derechos de autor. Los personajes del toon no cambian.
 - v2.5 (07-12-2026): ref08, el formato con más vistas. Una imagen literal y una palabra clave por frase (30-35 planos), íconos del dato en la palabra exacta (`iconos.js`), planos de detalle, protagonista asomado en la pantalla del cine en el gancho, cierre con el título en un televisor con estática y remolino caramelo (§0). `revisar.py` avisa de frases sin plano o sin clave; `nuevo.py` arma un plano por frase.
 - v2.6 (07-12-2026): sin etiquetas con rol (p. ej. «EL CHIP · divide la memoria», «TU PADRE · el científico») sobre personas u objetos. Se quitan del guion (ETIQUETA), de la ficha de estilo y de los planos: `tag` queda solo para la cabecera de lugar y tiempo. Motor sin cambios.
+- v2.7 (07-12-2026): hashtags fijos y virales en todos los videos: #fyp #peliculas #recomendaciones #movie #recommendations. El hashtag del título y el de plataforma/género salen.
