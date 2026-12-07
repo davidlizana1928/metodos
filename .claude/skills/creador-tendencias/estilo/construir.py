@@ -308,7 +308,7 @@ REGLAS = [
     (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
     (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
     (r"juguete", lambda e: _tiene(e, attr="juguete"), "un personaje juguete (atributo juguete)"),
-    (r"\brobot|androide|cyborg|máquina", lambda e: _tiene(e, attr="robot") or _tiene(e, attr="reactor"), "un robot (atributo robot)"),
+    (r"\brobot|androide|cyborg", lambda e: _tiene(e, attr="robot") or _tiene(e, attr="reactor"), "un robot (atributo robot)"),
     (r"superh[eé]roe|poderes?\b|\bh[eé]roes?\b", lambda e: any(o.get(a) for o in e["personajes"] for a in ("capa", "antifaz", "mascara", "armadura", "aura", "brillo")), "un héroe con capa, antifaz, máscara, armadura, aura o brillo"),
     (r"mutante", lambda e: any(o.get("aura") or o.get("brillo") or o.get("arma") == "garras" or piel_no_humana(o.get("piel")) for o in e["personajes"]), "un mutante con aura, brillo, garras o piel de color"),
     (r"monstruo|criatura|bestia|alien", lambda e: any(o.get(a) for o in e["personajes"] for a in ("cuernos", "colmillos", "un_ojo", "cola", "antena")), "una criatura con cuernos, colmillos, un ojo, cola o antenas"),
