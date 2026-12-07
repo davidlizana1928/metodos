@@ -357,7 +357,7 @@ export function crearToon(svg, spec) {
     const pjs = (e.personajes || []).map((o, k) => {
       const n = e.personajes.length, x = o.x !== undefined ? x0(o.x) : x0(n === 1 ? 0 : (k - (n - 1) / 2) * (n > 2 ? 0.75 : 0.95));
       const sc = (/^nin/.test(o.tipo) ? 0.7 : /ancian/.test(o.tipo) ? 0.94 : 1) * (o.escala || 1);
-      return { o, x, sc, id: `pl${i}pj${k}`, svg: personaje(o, P, i * 7 + k + (o.semilla || 0)) };
+      return { o, x, sc, id: `pl${i}pj${k}`, svg: personaje(o, P, o.rol ? [...o.rol].reduce((h, c) => h * 31 + c.charCodeAt(0), 7) % 997 : i * 7 + k + (o.semilla || 0)) };  // mismo rol = mismo tono de piel en todo el video
     });
     const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? pjs.map((p) => `<g id="${p.id}">${p.svg}</g>`).join("") + extra.sobre : ""}</g>`;
     const lluvia = e.lluvia ? `<g class="lluvia" data-a="lluvia" data-b="">${(() => { let s = ""; const rr = rng(77 + i); for (let k = 0; k < 170; k++) { const x = rr() * 1300 - 100, y = rr() * 1920; s += Li(x, y, x - 14, y + 60, "#b8c8e8", 3, 'opacity=".5"') + Li(x, y - 1920, x - 14, y - 1860, "#b8c8e8", 3, 'opacity=".5"'); } return s; })()}</g>` : "";

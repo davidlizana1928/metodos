@@ -1,0 +1,130 @@
+{
+ "titulo": "Búsqueda implacable",
+ "anio": 2008,
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#121a24",
+  "b": "#5a6a7a",
+  "acento": "#ff5a36"
+ },
+ "reparto": {
+  "padre": "hombre pelo=corto colorPelo=gris ropa=#3a3a40 saco=#2a2a30 piel=#f1c8a8",
+  "hija": "mujer escala=0.9 pelo=largo colorPelo=castano ropa=#e86a9a piel=#f3cfb1",
+  "amiga": "mujer escala=0.9 pelo=coletas colorPelo=rubio ropa=#6a9ac8 piel=#f6d6bc",
+  "secuestrador": "hombre barba pelo=corto colorPelo=negro ropa=#2a2a2a chaleco=#4a3a2a piel=#d9a882",
+  "policia": "hombre colorPelo=castano ropa=#e9e4d5 saco=#3a3f4a corbata=#2a3a5a placa piel=#e5b08a"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que tienes noventa y seis horas antes de perder a tu hija para siempre.",
+   "clave": "96 HORAS",
+   "kicker": "IMAGINA QUE…",
+   "escena": "sotano | hija:miedo:miedo@-0.25 | reloj@0.35, sombra@0.9 | acercar"
+  },
+  {
+   "texto": "Pasaste la vida como agente secreto, lejos de tu familia.",
+   "clave": "EXAGENTE",
+   "escena": "sala noche | padre:pensar:triste | | medio"
+  },
+  {
+   "texto": "Ahora estás retirado y solo quieres recuperar el tiempo perdido con ella.",
+   "clave": "TIEMPO PERDIDO",
+   "escena": "calle dia | padre:hablar:feliz@-0.3, hija:parado:feliz@0.35 | | lateral"
+  },
+  {
+   "texto": "Por eso, aunque no te convence, la dejas viajar a París con una amiga.",
+   "clave": "PARÍS",
+   "escena": "calle tarde | hija:caminar:feliz@-0.2>, amiga:caminar:feliz@0.3> | auto@-0.85 | general"
+  },
+  {
+   "texto": "Pero apenas llegan, unos hombres entran al departamento donde se quedan.",
+   "clave": "UNOS HOMBRES",
+   "kicker": "EL PROBLEMA",
+   "escena": "sala noche | secuestrador:caminar:enojo@0.3<, amiga:miedo:miedo@-0.5 | puerta@0.75 | contrapicado temblor"
+  },
+  {
+   "texto": "Tu hija se esconde junto a la cama y te llama en voz baja.",
+   "clave": "ESCONDIDA",
+   "escena": "dormitorio noche | hija:telefono:miedo@-0.3 | cama@0.4 | primer_plano"
+  },
+  {
+   "texto": "Le pides que grite todo lo que vea, porque se la van a llevar.",
+   "clave": "QUE GRITE",
+   "escena": "sala noche | padre:telefono:miedo | | acercar temblor"
+  },
+  {
+   "texto": "Lo último que escuchas es la voz tranquila de uno de ellos.",
+   "clave": "SILENCIO",
+   "escena": "dormitorio noche | secuestrador:telefono:decidido | cama@0.6 | primer_plano"
+  },
+  {
+   "texto": "Entonces le haces una promesa: lo vas a encontrar.",
+   "clave": "TE VOY A ENCONTRAR",
+   "kicker": "LA PROMESA",
+   "escena": "sala noche | padre:telefono:decidido | | contrapicado"
+  },
+  {
+   "texto": "Así que viajas solo a París, sin permiso y sin ayuda.",
+   "clave": "SOLO",
+   "escena": "ciudad | padre:caminar:decidido | | general"
+  },
+  {
+   "texto": "Llegas al departamento vacío y encuentras su celular roto en el suelo.",
+   "clave": "VACÍO",
+   "escena": "sala noche | padre:agachado:triste | puerta@0.7 | picado"
+  },
+  {
+   "texto": "La policía local te pide que no te metas.",
+   "clave": "NO TE METAS",
+   "escena": "comisaria | policia:hablar:enojo@0.35, padre:parado:enojo@-0.35 | | medio"
+  },
+  {
+   "texto": "Lo peor es que cada pista te hunde más en una red criminal.",
+   "clave": "RED CRIMINAL",
+   "kicker": "LO PEOR",
+   "escena": "bar | padre:buscar:decidido@-0.3, secuestrador:sentado:neutral@0.4 | | lateral"
+  },
+  {
+   "texto": "Y para avanzar, usas todo lo que aprendiste como espía.",
+   "clave": "TUS HABILIDADES",
+   "escena": "interrogatorio | padre:pelear:enojo@-0.3, secuestrador:miedo:miedo@0.4 | | orbitar temblor"
+  },
+  {
+   "texto": "No duermes, no comes y no confías en nadie.",
+   "clave": "SIN DESCANSO",
+   "escena": "calle noche lluvia | padre:caminar:decidido | | lateral"
+  },
+  {
+   "texto": "Mientras tanto, el reloj sigue corriendo y ella está cada vez más lejos.",
+   "clave": "EL RELOJ",
+   "escena": "sotano | hija:llorar:triste | reloj@0.4 | acercar"
+  },
+  {
+   "texto": "Persigues autos, entras a fiestas privadas y enfrentas a hombres armados.",
+   "clave": "SIN FRENO",
+   "escena": "carretera noche | padre:correr:decidido> | auto@0.6 | lateral temblor"
+  },
+  {
+   "texto": "Cada golpe te acerca a ella, pero también te convierte en otro.",
+   "clave": "OTRO HOMBRE",
+   "escena": "calle noche lluvia | padre:parado:enojo | | contrapicado"
+  },
+  {
+   "texto": "Y justo cuando por fin encuentras su rastro…",
+   "clave": "SU RASTRO",
+   "escena": "sotano | padre:linterna:sorpresa | puerta@0.6 | primer_plano temblor"
+  },
+  {
+   "texto": "Se trata de Búsqueda implacable, el thriller que convirtió a un padre en leyenda.",
+   "titulo": true,
+   "escena": "ciudad | padre:parado:decidido | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿cruzarías cualquier límite por tu hija?",
+   "clave": "¿CUALQUIER LÍMITE?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "calle noche | padre:parado:decidido@-0.3, hija:parado:triste@0.35 | | acercar"
+  }
+ ]
+}

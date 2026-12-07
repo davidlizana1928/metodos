@@ -223,8 +223,8 @@ def escenas(g):
 
 
 # Coherencia: si la frase nombra algo, la escena debe mostrarlo.
-def _tiene(e, lugares=(), props=(), tipos=(), attr=None, pose=None):
-    return (e["lugar"] in lugares or any(p["nombre"] in props for p in e["props"])
+def _tiene(e, lugares=(), props=(), tipos=(), attr=None, pose=None, roles=()):
+    return (e["lugar"] in lugares or any(o.get("rol") in roles for o in e["personajes"]) or any(p["nombre"] in props for p in e["props"])
             or any(o["tipo"] in tipos for o in e["personajes"])
             or (attr and any(o.get(attr) for o in e["personajes"])) or (pose and any(o["pose"] == pose for o in e["personajes"])))
 
@@ -247,8 +247,8 @@ REGLAS = [
     (r"escuela|colegio|clase\b", lambda e: _tiene(e, ("aula",)), "aula"),
     (r"\bbar\b|cantina", lambda e: _tiene(e, ("bar",)), "bar"),
     (r"reloj|(menos|sin|poco|contra el) tiempo|tiempo se (acaba|agota)|\bhoras?\b", lambda e: _tiene(e, props=("reloj",)) or e["camara"] in ("aerea",), "reloj"),
-    (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",)), "una niña en escena"),
-    (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",)), "un niño en escena"),
+    (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",), roles=("hija", "nina", "hijas")), "la hija o una niña en escena"),
+    (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",), roles=("hijo", "nino")), "el hijo o un niño en escena"),
     (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
     (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
     (r"noche", lambda e: e["noche"], "de noche"),
