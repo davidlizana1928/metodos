@@ -317,7 +317,7 @@ const PROPS = {
   auto: { capa: "main", f: (x, P) => El(x, PISO + 10, 380, 36, "#000", 'opacity=".35"') + G(`translate(${x},${PISO})`, Pa("M-360,-60 L-360,-170 Q-340,-200 -220,-210 L-140,-300 L160,-300 L250,-210 Q350,-200 370,-170 L370,-60Z", mix(P.b, "#8a2a2a", 0.4), ol(7))
     + Pa("M-120,-286 L-20,-286 L-20,-214 L-190,-214Z", "#2a3a4a", ol(4)) + Pa("M10,-286 L140,-286 L210,-214 L10,-214Z", "#2a3a4a", ol(4)) + luz(370, -140, 220, "#fff4c0", 0.7) + Ci(-220, -50, 56, "#151515", ol(6)) + Ci(230, -50, 56, "#151515", ol(6))) },
   cama: { capa: "main", f: (x, P) => R(x - 470, PISO - 480, 50, 420, "#6a4a32", ol(6)) + R(x - 440, PISO - 320, 900, 110, "#f2ede4", `rx="20" ${ol(6)}`) + R(x - 440, PISO - 210, 900, 30, "#6a4a32", ol(5)) + El(x - 360, PISO - 330, 90, 40, "#ffffff", ol(5)),
-    fore: (x, P) => Pa(`M${x - 230},${PISO - 360} Q${x + 100},${PISO - 420} ${x + 460},${PISO - 340} L${x + 470},${PISO - 190} L${x - 240},${PISO - 190}Z`, mix(P.b, "#5a6a9a", 0.4), ol(6)) + Pa(`M${x - 100},${PISO - 300} q140,-20 300,10 M${x + 60},${PISO - 250} q140,-10 300,20`, "none", `stroke="${OL}" stroke-width="4" opacity=".4"`) },
+    sobre: (x, P) => Pa(`M${x - 225},${PISO - 470} Q${x + 100},${PISO - 520} ${x + 460},${PISO - 440} L${x + 470},${PISO - 300} L${x - 235},${PISO - 300}Z`, mix(P.b, "#5a6a9a", 0.4), ol(6)) + Pa(`M${x - 100},${PISO - 420} q140,-20 300,10 M${x + 60},${PISO - 360} q140,-10 300,20`, "none", `stroke="${OL}" stroke-width="4" opacity=".4"`) },
   mesa: { capa: "fore", f: (x) => R(x - 420, 1320, 840, 46, "#6a4a32", ol(6)) + R(x - 400, 1366, 40, 500, "#5a3a26", ol(5)) + R(x + 360, 1366, 40, 500, "#5a3a26", ol(5)) },
   laberinto: { capa: "mid", f: (x, P, r) => laberinto(x - 150, 700, r, 240) + laberinto(x + 170, 760, r, 200) + laberinto(x, 980, r, 160) },
   serpientes: { capa: "main", f: (x) => { let s = R(x - 150, PISO - 160, 300, 160, "#8a6a40", ol(6)) + Li(x - 150, PISO - 100, x + 150, PISO - 100, "#6a4a2a", 6); [-80, 0, 80].forEach((d, i) => { s += `<g ${anim("serp", `translate(${x + d},${PISO - 150})`, `data-v="${i}"`)} transform="translate(${x + d},${PISO - 150})">${Pa("M0,0 C-30,-60 30,-100 0,-160 C-20,-190 10,-220 0,-230", "none", `stroke="${OL}" stroke-width="34" stroke-linecap="round"`)}${Pa("M0,0 C-30,-60 30,-100 0,-160 C-20,-190 10,-220 0,-230", "none", `stroke="#4a8a3a" stroke-width="22" stroke-linecap="round"`)}${El(0, -236, 20, 16, "#4a8a3a", ol(5))}${Ci(-7, -240, 4, "#ffd83a")}${Ci(7, -240, 4, "#ffd83a")}</g>`; }); return s; } },
@@ -352,14 +352,14 @@ export function crearToon(svg, spec) {
   const planos = spec.planos.map((pl, i) => {
     const e = pl.escena, r = rng(1000 + i * 97 + (spec.semilla || 0));
     const L = (LUG[e.lugar] || LUG.calle)(e, P, r);
-    const extra = { far: "", mid: "", main: "", fore: "" };
-    (e.props || []).forEach((p) => { const D = PROPS[p.nombre]; if (!D) return; const x = x0(p.x); extra[D.capa] += D.f(x, P, r); if (D.fore) extra.fore += D.fore(x, P, r); });
+    const extra = { far: "", mid: "", main: "", fore: "", sobre: "" };
+    (e.props || []).forEach((p) => { const D = PROPS[p.nombre]; if (!D) return; const x = x0(p.x); extra[D.capa] += D.f(x, P, r); if (D.sobre) extra.sobre += D.sobre(x, P, r); });
     const pjs = (e.personajes || []).map((o, k) => {
       const n = e.personajes.length, x = o.x !== undefined ? x0(o.x) : x0(n === 1 ? 0 : (k - (n - 1) / 2) * (n > 2 ? 0.75 : 0.95));
       const sc = (/^nin/.test(o.tipo) ? 0.7 : /ancian/.test(o.tipo) ? 0.94 : 1) * (o.escala || 1);
       return { o, x, sc, id: `pl${i}pj${k}`, svg: personaje(o, P, i * 7 + k + (o.semilla || 0)) };
     });
-    const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? pjs.map((p) => `<g id="${p.id}">${p.svg}</g>`).join("") : ""}</g>`;
+    const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? pjs.map((p) => `<g id="${p.id}">${p.svg}</g>`).join("") + extra.sobre : ""}</g>`;
     const lluvia = e.lluvia ? `<g class="lluvia" data-a="lluvia" data-b="">${(() => { let s = ""; const rr = rng(77 + i); for (let k = 0; k < 170; k++) { const x = rr() * 1300 - 100, y = rr() * 1920; s += Li(x, y, x - 14, y + 60, "#b8c8e8", 3, 'opacity=".5"') + Li(x, y - 1920, x - 14, y - 1860, "#b8c8e8", 3, 'opacity=".5"'); } return s; })()}</g>` : "";
     const tinte = e.noche && !["sotano", "interrogatorio", "nave", "espacio"].includes(e.lugar) ? R(0, 0, W, H, P.a, 'opacity=".18"') : "";
     return { pl, e, pjs, html: `<g class="plano" id="pl${i}" style="display:none">${CAPAS.map(([c]) => capa(c)).join("")}<g class="pant">${lluvia}${tinte}</g></g>` };
@@ -383,7 +383,7 @@ export function crearToon(svg, spec) {
       const o = q.o, ps = pose(o.pose === "acostado" ? "parado" : o.pose, lt + n * 0.7);
       const dir = o.dir === "<" ? -1 : 1, avance = o.dir && ps.vel ? (lt - p.pl.d / 2) * ps.vel * 0.5 * dir : 0;
       const x = q.x + avance + (ps.temb ? Math.sin(lt * 40) * ps.temb : 0);
-      if (o.pose === "acostado") q.g.setAttribute("transform", `translate(${x + 380},${PISO - 250}) rotate(-90) scale(${q.sc})`);
+      if (o.pose === "acostado") q.g.setAttribute("transform", `translate(${x + 300},${PISO - 385}) rotate(-90) scale(${q.sc})`);
       else q.g.setAttribute("transform", `translate(${x},${PISO}) scale(${q.sc * dir},${q.sc})`);
       const Q = q.q;
       set(Q.cad, "", `translate(0,${ps.bob})`); set(Q.tor, "", `rotate(${ps.tor})`); set(Q.cab, "", `rotate(${ps.cab})`);
@@ -394,8 +394,8 @@ export function crearToon(svg, spec) {
       const abre = ps.habla && Math.sin(lt * 17) > 0; if (Q.boca) Q.boca.style.display = abre ? "none" : ""; if (Q.bocaA) Q.bocaA.style.display = abre ? "" : "none";
       if (Q.lint) Q.lint.style.display = ps.lint ? "" : "none"; if (Q.tel) Q.tel.style.display = ps.tel ? "" : "none";
       if (Q.lagr) { Q.lagr.style.display = ps.lagr ? "" : "none"; Q.lagr.setAttribute("transform", `translate(0,${(lt * 90) % 70})`); }
-      const cara = o.pose === "acostado" ? PISO - 250 - 100 : PISO + ps.bob * q.sc - 590 * q.sc;
-      if (n === 0) F = { x: o.pose === "acostado" ? x - 220 : x, y: cara, gx: x };
+      const cara = o.pose === "acostado" ? PISO - 385 : PISO + ps.bob * q.sc - 590 * q.sc;
+      if (n === 0) F = { x: o.pose === "acostado" ? x - 290 : x, y: cara, gx: x };
     });
     if (p.pjs.length > 1) F.gx = p.pjs.reduce((s, q) => s + q.x, 0) / p.pjs.length;
     const c = (CAMARAS[p.e.camara] || CAMARAS.medio)(k, F);
