@@ -1,0 +1,77 @@
+GUION VISUAL
+Avatar: Fuego y cenizas (2025) / Duración aprox. 1:20 / Ciencia ficción y aventura / 13 escenas
+
+PALETA: acento #F28C28, oscuro #0D2B3A, claro #E9F6EE · PORTAL: #5FD3C1, #2A6F97, #F4A261
+RITMO: un cambio visual cada 2,5 s (ciencia ficción y aventura)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+NOTA: ningún personaje usa piel azul ni colores de la película. Las siluetas son originales.
+
+PERSONAJES (ficha de continuidad)
+- Tú (ancla): adulto de espaldas o en 3/4, pelo largo recogido, camiseta #0D2B3A con cinturón ancho #F28C28. Siempre al centro del cuadro.
+- Familia: tres siluetas de 3/4 con ropa #E9F6EE, #F28C28 y #5FD3C1. Máximo 4 personas por plano.
+- Pueblo de la ceniza: siluetas grises #6B6B73 con polvo gris en los hombros. Máximo 3 personas por plano.
+
+ELEMENTOS RECURRENTES
+- Árbol brillante: tronco #0D2B3A con nervios luminosos #5FD3C1, altura 6 m. Aparece en escenas 1 y 2. Idéntico cada vez.
+- Corales altos: torres de #F4A261 y #2A6F97, de 3 m. Aparecen en escenas 4 y 5.
+- Ceniza: polvo gris #6B6B73 que cae en diagonal. Aparece en escenas 6, 7, 11 y 13.
+
+ESCALA: persona 1,75 m, árbol 6 m, coral 3 m, mesa 0,75 m, puerta 2 m.
+
+ESCENA 1 | 0:00-0:06 | Sala de cine → bosque
+Espectador de espaldas en la sala, mirando una pantalla con un bosque brillante y una columna de humo.
+VOZ: "Imagina que tu familia llora una pérdida enorme y, aun así, debe huir para proteger a otro ser querido."
+a) Cámara entra a la pantalla. b) Árbol brillante pulsa. c) Humo sube en diagonal. MÚSICA: tema. CORTE: portal (#5FD3C1).
+
+ESCENA 2 | 0:06-0:11 | Bosque al atardecer
+CABECERA: BOSQUE · ATARDECER
+VOZ: "Vives en un mundo de bosques brillantes, donde cada clan cuida su territorio como si fuera sagrado."
+a) Ancla de espaldas al centro con mirada hacia el árbol. b) Hojas que se mueven con la brisa. c) Plano de reacción del ancla. MÚSICA: tema. CORTE: duro.
+
+ESCENA 3 | 0:11-0:17 | Sendero hacia el arrecife
+VOZ: "Ahora tu familia debe refugiarse con un pueblo que vive entre arrecifes, muy lejos del bosque que conocías."
+a) Familia (tres siluetas) camina por el sendero, 4 personas en total con el ancla. b) El árbol brillante queda atrás, fuera de foco. c) Ancla se gira hacia el mar. MÚSICA: tension. CORTE: duro.
+
+ESCENA 4 | 0:17-0:26 | Arrecife, agua turquesa
+ETIQUETA: ANCLA → TU FAMILIA / carga lo que queda del hogar
+VOZ: "Allí todo es distinto: el mar manda, y cada paso exige aprender a moverse otra vez." / "Cada noche aprendes algo nuevo sobre su forma de vivir y de cuidarse."
+a) Plano general del arrecife con corales #F4A261 y #2A6F97. b) Olas que avanzan a 8 cm por cuadro. c) Ancla mira la superficie. MÚSICA: calma. CORTE: portal (#2A6F97).
+
+ESCENA 5 | 0:26-0:32 | Niños en corales altos
+VOZ: "Los niños aprenden a nadar entre corales altos, mientras tú solo recuerdas lo que perdiste."
+a) Dos niños nadan entre las torres de coral (3 m). b) Ancla en primer plano con la mirada baja. c) Burbujas suben por el cuadro. MÚSICA: calma. CORTE: duro.
+
+ESCENA 6 | 0:32-0:41 | Refugio de noche, con lluvia de ceniza
+CABECERA: REFUGIO · NOCHE
+VOZ: "Pero el dolor no se queda en la orilla: te acompaña en cada silencio de la noche." / "Y lo peor es que tu familia no puede esconderse para siempre."
+a) Ancla sentado en una banca de madera (silla bajo él). b) Ceniza gris cae en diagonal sobre el refugio. c) Luz de una lámpara parpadea. FOCO: sí en "lo peor es que". MÚSICA: silencio. CORTE: duro.
+
+ESCENA 7 | 0:41-0:51 | Ladera del pueblo de la ceniza
+VOZ: "Lo que no sabes es que tu viaje te pone frente a un pueblo de la ceniza." / "Ese clan también carga su propio dolor, su historia y una ira que no piensa callarse."
+a) Tres siluetas grises en la ladera, con polvo en los hombros. b) Ceniza cae sobre la hierba. c) Ancla de espaldas frente a ellas. MÚSICA: tension. CORTE: portal (#F4A261).
+
+ESCENA 8 | 0:51-0:55 | Plano doble, ancla y pueblo de la ceniza
+VOZ: "Entiendes sus razones, y eso hace que la decisión pese todavía más."
+a) Ancla y líder de la ceniza, plano medio doble. b) Mano del ancla que se aprieta sobre el cinturón. c) Ceniza entre los dos. MÚSICA: tension. CORTE: duro.
+
+ESCENA 9 | 0:55-1:00 | Ancla en el centro, en pausa
+VOZ: "¿Cómo proteges a los tuyos sin cerrarle la puerta a quien sufre igual que tú?"
+a) Foco teatral sobre el ancla, el cuadro se oscurece. b) Empuje lento de cámara. c) Haz de luz sobre el ancla. FOCO: sí. MÚSICA: silencio. CORTE: duro.
+
+ESCENA 10 | 1:00-1:04 | Dos grupos frente a frente
+VOZ: "Cada lado tiene un motivo, y ninguno quiere ceder ni un paso."
+a) Dos grupos separados por una línea de arena. b) Un bastón cae al suelo. c) Ancla da un paso adelante. MÚSICA: tension. CORTE: duro.
+
+ESCENA 11 | 1:04-1:10 | Mar al atardecer con ceniza
+CABECERA: ARRECIFE · ATARDECER
+VOZ: "Y justo cuando crees que encontraste refugio, la ceniza vuelve a caer sobre el mar."
+a) Mar con reflejos naranjas #F28C28. b) Ceniza que cae sobre la superficie y deja anillos. c) Corales al fondo. MÚSICA: pánico. CORTE: portal (#5FD3C1).
+
+ESCENA 12 | 1:10-1:15 | Sala de cine, tarjeta del título
+TARJETA DEL TÍTULO: AVATAR: FUEGO Y CENIZAS (Archivo Black, filete #F28C28 sobre #0D2B3A)
+VOZ: "Se trata de Avatar: Fuego y cenizas, una historia de familia, pérdida y choques entre pueblos."
+a) Espectador de espaldas en la sala, pantalla con el mar y la ceniza. b) Tarjeta del título entra con fundido de 0,4 s. c) Luz de la pantalla cambia. MÚSICA: tema. Sin nada del desenlace en la imagen.
+
+ESCENA 13 | 1:15-1:20 | Sala de cine, cierre
+VOZ: "Si fueras tú, ¿protegerías a tu familia o a quien llega pidiendo un lugar?"
+a) Espectador de espaldas, pantalla con el ancla de espaldas al mar. b) Polvo en el haz del proyector. c) Luz de la pantalla baja poco a poco. MÚSICA: silencio. Pregunta abierta sin texto en pantalla.

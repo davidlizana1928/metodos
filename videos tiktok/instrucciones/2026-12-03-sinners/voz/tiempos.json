@@ -1,0 +1,1469 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que vuelves a tu pueblo después de años lejos, con dinero y una sola idea: abrir un club de blues donde todos se sientan en casa.",
+    "inicio": 0.0,
+    "fin": 7.403,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.483
+      },
+      {
+        "p": "que",
+        "inicio": 0.483,
+        "fin": 0.699
+      },
+      {
+        "p": "vuelves",
+        "inicio": 0.699,
+        "fin": 1.132
+      },
+      {
+        "p": "a",
+        "inicio": 1.132,
+        "fin": 1.24
+      },
+      {
+        "p": "tu",
+        "inicio": 1.24,
+        "fin": 1.402
+      },
+      {
+        "p": "pueblo",
+        "inicio": 1.402,
+        "fin": 1.781
+      },
+      {
+        "p": "después",
+        "inicio": 1.781,
+        "fin": 2.214
+      },
+      {
+        "p": "de",
+        "inicio": 2.214,
+        "fin": 2.376
+      },
+      {
+        "p": "años",
+        "inicio": 2.376,
+        "fin": 2.647
+      },
+      {
+        "p": "lejos,",
+        "inicio": 2.647,
+        "fin": 2.971
+      },
+      {
+        "p": "con",
+        "inicio": 2.971,
+        "fin": 3.187
+      },
+      {
+        "p": "dinero",
+        "inicio": 3.187,
+        "fin": 3.566
+      },
+      {
+        "p": "y",
+        "inicio": 3.566,
+        "fin": 3.674
+      },
+      {
+        "p": "una",
+        "inicio": 3.674,
+        "fin": 3.891
+      },
+      {
+        "p": "sola",
+        "inicio": 3.891,
+        "fin": 4.161
+      },
+      {
+        "p": "idea:",
+        "inicio": 4.161,
+        "fin": 4.432
+      },
+      {
+        "p": "abrir",
+        "inicio": 4.432,
+        "fin": 4.756
+      },
+      {
+        "p": "un",
+        "inicio": 4.756,
+        "fin": 4.918
+      },
+      {
+        "p": "club",
+        "inicio": 4.918,
+        "fin": 5.189
+      },
+      {
+        "p": "de",
+        "inicio": 5.189,
+        "fin": 5.351
+      },
+      {
+        "p": "blues",
+        "inicio": 5.351,
+        "fin": 5.676
+      },
+      {
+        "p": "donde",
+        "inicio": 5.676,
+        "fin": 6.0
+      },
+      {
+        "p": "todos",
+        "inicio": 6.0,
+        "fin": 6.325
+      },
+      {
+        "p": "se",
+        "inicio": 6.325,
+        "fin": 6.487
+      },
+      {
+        "p": "sientan",
+        "inicio": 6.487,
+        "fin": 6.92
+      },
+      {
+        "p": "en",
+        "inicio": 6.92,
+        "fin": 7.082
+      },
+      {
+        "p": "casa.",
+        "inicio": 7.082,
+        "fin": 7.353
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Mississippi, 1932.",
+    "inicio": 7.523,
+    "fin": 9.869,
+    "palabras": [
+      {
+        "p": "Mississippi,",
+        "inicio": 7.573,
+        "fin": 9.159
+      },
+      {
+        "p": "1932.",
+        "inicio": 9.159,
+        "fin": 9.819
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Aquí cada paso se paga caro, y tu familia lo sabe mejor que nadie.",
+    "inicio": 9.989,
+    "fin": 13.808,
+    "palabras": [
+      {
+        "p": "Aquí",
+        "inicio": 10.039,
+        "fin": 10.325
+      },
+      {
+        "p": "cada",
+        "inicio": 10.325,
+        "fin": 10.611
+      },
+      {
+        "p": "paso",
+        "inicio": 10.611,
+        "fin": 10.897
+      },
+      {
+        "p": "se",
+        "inicio": 10.897,
+        "fin": 11.069
+      },
+      {
+        "p": "paga",
+        "inicio": 11.069,
+        "fin": 11.355
+      },
+      {
+        "p": "caro,",
+        "inicio": 11.355,
+        "fin": 11.641
+      },
+      {
+        "p": "y",
+        "inicio": 11.641,
+        "fin": 11.756
+      },
+      {
+        "p": "tu",
+        "inicio": 11.756,
+        "fin": 11.927
+      },
+      {
+        "p": "familia",
+        "inicio": 11.927,
+        "fin": 12.385
+      },
+      {
+        "p": "lo",
+        "inicio": 12.385,
+        "fin": 12.557
+      },
+      {
+        "p": "sabe",
+        "inicio": 12.557,
+        "fin": 12.843
+      },
+      {
+        "p": "mejor",
+        "inicio": 12.843,
+        "fin": 13.186
+      },
+      {
+        "p": "que",
+        "inicio": 13.186,
+        "fin": 13.415
+      },
+      {
+        "p": "nadie.",
+        "inicio": 13.415,
+        "fin": 13.758
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Tu hermano ya tiene las llaves de un viejo galpón junto al camino de tierra.",
+    "inicio": 13.928,
+    "fin": 18.003,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 13.978,
+        "fin": 14.135
+      },
+      {
+        "p": "hermano",
+        "inicio": 14.135,
+        "fin": 14.553
+      },
+      {
+        "p": "ya",
+        "inicio": 14.553,
+        "fin": 14.71
+      },
+      {
+        "p": "tiene",
+        "inicio": 14.71,
+        "fin": 15.024
+      },
+      {
+        "p": "las",
+        "inicio": 15.024,
+        "fin": 15.233
+      },
+      {
+        "p": "llaves",
+        "inicio": 15.233,
+        "fin": 15.599
+      },
+      {
+        "p": "de",
+        "inicio": 15.599,
+        "fin": 15.756
+      },
+      {
+        "p": "un",
+        "inicio": 15.756,
+        "fin": 15.913
+      },
+      {
+        "p": "viejo",
+        "inicio": 15.913,
+        "fin": 16.227
+      },
+      {
+        "p": "galpón",
+        "inicio": 16.227,
+        "fin": 16.593
+      },
+      {
+        "p": "junto",
+        "inicio": 16.593,
+        "fin": 16.907
+      },
+      {
+        "p": "al",
+        "inicio": 16.907,
+        "fin": 17.064
+      },
+      {
+        "p": "camino",
+        "inicio": 17.064,
+        "fin": 17.43
+      },
+      {
+        "p": "de",
+        "inicio": 17.43,
+        "fin": 17.587
+      },
+      {
+        "p": "tierra.",
+        "inicio": 17.587,
+        "fin": 17.953
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Lo limpian, lo pintan, lo llenan de luces que nunca se habían visto en el pueblo.",
+    "inicio": 18.123,
+    "fin": 22.389,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 18.173,
+        "fin": 18.331
+      },
+      {
+        "p": "limpian,",
+        "inicio": 18.331,
+        "fin": 18.753
+      },
+      {
+        "p": "lo",
+        "inicio": 18.753,
+        "fin": 18.911
+      },
+      {
+        "p": "pintan,",
+        "inicio": 18.911,
+        "fin": 19.28
+      },
+      {
+        "p": "lo",
+        "inicio": 19.28,
+        "fin": 19.438
+      },
+      {
+        "p": "llenan",
+        "inicio": 19.438,
+        "fin": 19.808
+      },
+      {
+        "p": "de",
+        "inicio": 19.808,
+        "fin": 19.966
+      },
+      {
+        "p": "luces",
+        "inicio": 19.966,
+        "fin": 20.282
+      },
+      {
+        "p": "que",
+        "inicio": 20.282,
+        "fin": 20.493
+      },
+      {
+        "p": "nunca",
+        "inicio": 20.493,
+        "fin": 20.81
+      },
+      {
+        "p": "se",
+        "inicio": 20.81,
+        "fin": 20.968
+      },
+      {
+        "p": "habían",
+        "inicio": 20.968,
+        "fin": 21.337
+      },
+      {
+        "p": "visto",
+        "inicio": 21.337,
+        "fin": 21.654
+      },
+      {
+        "p": "en",
+        "inicio": 21.654,
+        "fin": 21.812
+      },
+      {
+        "p": "el",
+        "inicio": 21.812,
+        "fin": 21.97
+      },
+      {
+        "p": "pueblo.",
+        "inicio": 21.97,
+        "fin": 22.339
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "La gente empieza a llegar con curiosidad.",
+    "inicio": 22.509,
+    "fin": 25.069,
+    "palabras": [
+      {
+        "p": "La",
+        "inicio": 22.559,
+        "fin": 22.739
+      },
+      {
+        "p": "gente",
+        "inicio": 22.739,
+        "fin": 23.099
+      },
+      {
+        "p": "empieza",
+        "inicio": 23.099,
+        "fin": 23.579
+      },
+      {
+        "p": "a",
+        "inicio": 23.579,
+        "fin": 23.699
+      },
+      {
+        "p": "llegar",
+        "inicio": 23.699,
+        "fin": 24.119
+      },
+      {
+        "p": "con",
+        "inicio": 24.119,
+        "fin": 24.359
+      },
+      {
+        "p": "curiosidad.",
+        "inicio": 24.359,
+        "fin": 25.019
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Algunos traen guitarras, otros traen recuerdos.",
+    "inicio": 25.189,
+    "fin": 27.899,
+    "palabras": [
+      {
+        "p": "Algunos",
+        "inicio": 25.239,
+        "fin": 25.693
+      },
+      {
+        "p": "traen",
+        "inicio": 25.693,
+        "fin": 26.033
+      },
+      {
+        "p": "guitarras,",
+        "inicio": 26.033,
+        "fin": 26.601
+      },
+      {
+        "p": "otros",
+        "inicio": 26.601,
+        "fin": 26.941
+      },
+      {
+        "p": "traen",
+        "inicio": 26.941,
+        "fin": 27.281
+      },
+      {
+        "p": "recuerdos.",
+        "inicio": 27.281,
+        "fin": 27.849
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Hay quienes miran el dinero con desconfianza, y hay quienes recuerdan bien por qué te fuiste.",
+    "inicio": 28.019,
+    "fin": 32.819,
+    "palabras": [
+      {
+        "p": "Hay",
+        "inicio": 28.069,
+        "fin": 28.273
+      },
+      {
+        "p": "quienes",
+        "inicio": 28.273,
+        "fin": 28.682
+      },
+      {
+        "p": "miran",
+        "inicio": 28.682,
+        "fin": 28.988
+      },
+      {
+        "p": "el",
+        "inicio": 28.988,
+        "fin": 29.141
+      },
+      {
+        "p": "dinero",
+        "inicio": 29.141,
+        "fin": 29.499
+      },
+      {
+        "p": "con",
+        "inicio": 29.499,
+        "fin": 29.703
+      },
+      {
+        "p": "desconfianza,",
+        "inicio": 29.703,
+        "fin": 30.368
+      },
+      {
+        "p": "y",
+        "inicio": 30.368,
+        "fin": 30.47
+      },
+      {
+        "p": "hay",
+        "inicio": 30.47,
+        "fin": 30.674
+      },
+      {
+        "p": "quienes",
+        "inicio": 30.674,
+        "fin": 31.083
+      },
+      {
+        "p": "recuerdan",
+        "inicio": 31.083,
+        "fin": 31.594
+      },
+      {
+        "p": "bien",
+        "inicio": 31.594,
+        "fin": 31.849
+      },
+      {
+        "p": "por",
+        "inicio": 31.849,
+        "fin": 32.053
+      },
+      {
+        "p": "qué",
+        "inicio": 32.053,
+        "fin": 32.258
+      },
+      {
+        "p": "te",
+        "inicio": 32.258,
+        "fin": 32.411
+      },
+      {
+        "p": "fuiste.",
+        "inicio": 32.411,
+        "fin": 32.769
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Tu hermano promete que esta noche será distinta, que nadie tendrá que bajar la cabeza al entrar.",
+    "inicio": 32.939,
+    "fin": 38.336,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 32.989,
+        "fin": 33.156
+      },
+      {
+        "p": "hermano",
+        "inicio": 33.156,
+        "fin": 33.602
+      },
+      {
+        "p": "promete",
+        "inicio": 33.602,
+        "fin": 34.048
+      },
+      {
+        "p": "que",
+        "inicio": 34.048,
+        "fin": 34.271
+      },
+      {
+        "p": "esta",
+        "inicio": 34.271,
+        "fin": 34.55
+      },
+      {
+        "p": "noche",
+        "inicio": 34.55,
+        "fin": 34.885
+      },
+      {
+        "p": "será",
+        "inicio": 34.885,
+        "fin": 35.163
+      },
+      {
+        "p": "distinta,",
+        "inicio": 35.163,
+        "fin": 35.665
+      },
+      {
+        "p": "que",
+        "inicio": 35.665,
+        "fin": 35.888
+      },
+      {
+        "p": "nadie",
+        "inicio": 35.888,
+        "fin": 36.223
+      },
+      {
+        "p": "tendrá",
+        "inicio": 36.223,
+        "fin": 36.613
+      },
+      {
+        "p": "que",
+        "inicio": 36.613,
+        "fin": 36.836
+      },
+      {
+        "p": "bajar",
+        "inicio": 36.836,
+        "fin": 37.171
+      },
+      {
+        "p": "la",
+        "inicio": 37.171,
+        "fin": 37.338
+      },
+      {
+        "p": "cabeza",
+        "inicio": 37.338,
+        "fin": 37.728
+      },
+      {
+        "p": "al",
+        "inicio": 37.728,
+        "fin": 37.896
+      },
+      {
+        "p": "entrar.",
+        "inicio": 37.896,
+        "fin": 38.286
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Pero las promesas pesan más en un pueblo donde todo se paga dos veces.",
+    "inicio": 38.456,
+    "fin": 42.424,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 38.506,
+        "fin": 38.782
+      },
+      {
+        "p": "las",
+        "inicio": 38.782,
+        "fin": 39.003
+      },
+      {
+        "p": "promesas",
+        "inicio": 39.003,
+        "fin": 39.501
+      },
+      {
+        "p": "pesan",
+        "inicio": 39.501,
+        "fin": 39.832
+      },
+      {
+        "p": "más",
+        "inicio": 39.832,
+        "fin": 40.053
+      },
+      {
+        "p": "en",
+        "inicio": 40.053,
+        "fin": 40.219
+      },
+      {
+        "p": "un",
+        "inicio": 40.219,
+        "fin": 40.385
+      },
+      {
+        "p": "pueblo",
+        "inicio": 40.385,
+        "fin": 40.772
+      },
+      {
+        "p": "donde",
+        "inicio": 40.772,
+        "fin": 41.103
+      },
+      {
+        "p": "todo",
+        "inicio": 41.103,
+        "fin": 41.379
+      },
+      {
+        "p": "se",
+        "inicio": 41.379,
+        "fin": 41.545
+      },
+      {
+        "p": "paga",
+        "inicio": 41.545,
+        "fin": 41.821
+      },
+      {
+        "p": "dos",
+        "inicio": 41.821,
+        "fin": 42.042
+      },
+      {
+        "p": "veces.",
+        "inicio": 42.042,
+        "fin": 42.374
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "La música empieza a sonar en las calles.",
+    "inicio": 42.544,
+    "fin": 44.827,
+    "palabras": [
+      {
+        "p": "La",
+        "inicio": 42.594,
+        "fin": 42.758
+      },
+      {
+        "p": "música",
+        "inicio": 42.758,
+        "fin": 43.14
+      },
+      {
+        "p": "empieza",
+        "inicio": 43.14,
+        "fin": 43.576
+      },
+      {
+        "p": "a",
+        "inicio": 43.576,
+        "fin": 43.685
+      },
+      {
+        "p": "sonar",
+        "inicio": 43.685,
+        "fin": 44.013
+      },
+      {
+        "p": "en",
+        "inicio": 44.013,
+        "fin": 44.176
+      },
+      {
+        "p": "las",
+        "inicio": 44.176,
+        "fin": 44.395
+      },
+      {
+        "p": "calles.",
+        "inicio": 44.395,
+        "fin": 44.777
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Se bailan los cuerpos cansados y se olvidan por un rato la cosecha y el miedo.",
+    "inicio": 44.947,
+    "fin": 49.171,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 44.997,
+        "fin": 45.155
+      },
+      {
+        "p": "bailan",
+        "inicio": 45.155,
+        "fin": 45.525
+      },
+      {
+        "p": "los",
+        "inicio": 45.525,
+        "fin": 45.737
+      },
+      {
+        "p": "cuerpos",
+        "inicio": 45.737,
+        "fin": 46.16
+      },
+      {
+        "p": "cansados",
+        "inicio": 46.16,
+        "fin": 46.636
+      },
+      {
+        "p": "y",
+        "inicio": 46.636,
+        "fin": 46.741
+      },
+      {
+        "p": "se",
+        "inicio": 46.741,
+        "fin": 46.9
+      },
+      {
+        "p": "olvidan",
+        "inicio": 46.9,
+        "fin": 47.323
+      },
+      {
+        "p": "por",
+        "inicio": 47.323,
+        "fin": 47.535
+      },
+      {
+        "p": "un",
+        "inicio": 47.535,
+        "fin": 47.693
+      },
+      {
+        "p": "rato",
+        "inicio": 47.693,
+        "fin": 47.957
+      },
+      {
+        "p": "la",
+        "inicio": 47.957,
+        "fin": 48.116
+      },
+      {
+        "p": "cosecha",
+        "inicio": 48.116,
+        "fin": 48.539
+      },
+      {
+        "p": "y",
+        "inicio": 48.539,
+        "fin": 48.645
+      },
+      {
+        "p": "el",
+        "inicio": 48.645,
+        "fin": 48.803
+      },
+      {
+        "p": "miedo.",
+        "inicio": 48.803,
+        "fin": 49.121
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Y lo peor es que no todos están listos para una noche así.",
+    "inicio": 49.291,
+    "fin": 52.32,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 49.341,
+        "fin": 49.442
+      },
+      {
+        "p": "lo",
+        "inicio": 49.442,
+        "fin": 49.593
+      },
+      {
+        "p": "peor",
+        "inicio": 49.593,
+        "fin": 49.846
+      },
+      {
+        "p": "es",
+        "inicio": 49.846,
+        "fin": 49.997
+      },
+      {
+        "p": "que",
+        "inicio": 49.997,
+        "fin": 50.199
+      },
+      {
+        "p": "no",
+        "inicio": 50.199,
+        "fin": 50.351
+      },
+      {
+        "p": "todos",
+        "inicio": 50.351,
+        "fin": 50.654
+      },
+      {
+        "p": "están",
+        "inicio": 50.654,
+        "fin": 50.957
+      },
+      {
+        "p": "listos",
+        "inicio": 50.957,
+        "fin": 51.31
+      },
+      {
+        "p": "para",
+        "inicio": 51.31,
+        "fin": 51.563
+      },
+      {
+        "p": "una",
+        "inicio": 51.563,
+        "fin": 51.765
+      },
+      {
+        "p": "noche",
+        "inicio": 51.765,
+        "fin": 52.068
+      },
+      {
+        "p": "así.",
+        "inicio": 52.068,
+        "fin": 52.27
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Lo que no sabes es que la inauguración también la esperan otros.",
+    "inicio": 52.44,
+    "fin": 55.768,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 52.49,
+        "fin": 52.641
+      },
+      {
+        "p": "que",
+        "inicio": 52.641,
+        "fin": 52.843
+      },
+      {
+        "p": "no",
+        "inicio": 52.843,
+        "fin": 52.994
+      },
+      {
+        "p": "sabes",
+        "inicio": 52.994,
+        "fin": 53.297
+      },
+      {
+        "p": "es",
+        "inicio": 53.297,
+        "fin": 53.448
+      },
+      {
+        "p": "que",
+        "inicio": 53.448,
+        "fin": 53.65
+      },
+      {
+        "p": "la",
+        "inicio": 53.65,
+        "fin": 53.801
+      },
+      {
+        "p": "inauguración",
+        "inicio": 53.801,
+        "fin": 54.457
+      },
+      {
+        "p": "también",
+        "inicio": 54.457,
+        "fin": 54.861
+      },
+      {
+        "p": "la",
+        "inicio": 54.861,
+        "fin": 55.012
+      },
+      {
+        "p": "esperan",
+        "inicio": 55.012,
+        "fin": 55.415
+      },
+      {
+        "p": "otros.",
+        "inicio": 55.415,
+        "fin": 55.718
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Algo se acerca desde afuera de la noche, y nadie del pueblo sabe todavía lo que trae.",
+    "inicio": 55.888,
+    "fin": 60.496,
+    "palabras": [
+      {
+        "p": "Algo",
+        "inicio": 55.938,
+        "fin": 56.206
+      },
+      {
+        "p": "se",
+        "inicio": 56.206,
+        "fin": 56.367
+      },
+      {
+        "p": "acerca",
+        "inicio": 56.367,
+        "fin": 56.743
+      },
+      {
+        "p": "desde",
+        "inicio": 56.743,
+        "fin": 57.065
+      },
+      {
+        "p": "afuera",
+        "inicio": 57.065,
+        "fin": 57.441
+      },
+      {
+        "p": "de",
+        "inicio": 57.441,
+        "fin": 57.602
+      },
+      {
+        "p": "la",
+        "inicio": 57.602,
+        "fin": 57.763
+      },
+      {
+        "p": "noche,",
+        "inicio": 57.763,
+        "fin": 58.085
+      },
+      {
+        "p": "y",
+        "inicio": 58.085,
+        "fin": 58.192
+      },
+      {
+        "p": "nadie",
+        "inicio": 58.192,
+        "fin": 58.514
+      },
+      {
+        "p": "del",
+        "inicio": 58.514,
+        "fin": 58.729
+      },
+      {
+        "p": "pueblo",
+        "inicio": 58.729,
+        "fin": 59.104
+      },
+      {
+        "p": "sabe",
+        "inicio": 59.104,
+        "fin": 59.373
+      },
+      {
+        "p": "todavía",
+        "inicio": 59.373,
+        "fin": 59.802
+      },
+      {
+        "p": "lo",
+        "inicio": 59.802,
+        "fin": 59.963
+      },
+      {
+        "p": "que",
+        "inicio": 59.963,
+        "fin": 60.178
+      },
+      {
+        "p": "trae.",
+        "inicio": 60.178,
+        "fin": 60.446
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Tú tienes que decidir: ¿cierras la puerta para proteger a los tuyos, o la abres para no perder tu sueño?",
+    "inicio": 60.616,
+    "fin": 66.163,
+    "palabras": [
+      {
+        "p": "Tú",
+        "inicio": 60.666,
+        "fin": 60.828
+      },
+      {
+        "p": "tienes",
+        "inicio": 60.828,
+        "fin": 61.205
+      },
+      {
+        "p": "que",
+        "inicio": 61.205,
+        "fin": 61.421
+      },
+      {
+        "p": "decidir:",
+        "inicio": 61.421,
+        "fin": 61.852
+      },
+      {
+        "p": "¿cierras",
+        "inicio": 61.852,
+        "fin": 62.284
+      },
+      {
+        "p": "la",
+        "inicio": 62.284,
+        "fin": 62.446
+      },
+      {
+        "p": "puerta",
+        "inicio": 62.446,
+        "fin": 62.823
+      },
+      {
+        "p": "para",
+        "inicio": 62.823,
+        "fin": 63.093
+      },
+      {
+        "p": "proteger",
+        "inicio": 63.093,
+        "fin": 63.578
+      },
+      {
+        "p": "a",
+        "inicio": 63.578,
+        "fin": 63.686
+      },
+      {
+        "p": "los",
+        "inicio": 63.686,
+        "fin": 63.902
+      },
+      {
+        "p": "tuyos,",
+        "inicio": 63.902,
+        "fin": 64.225
+      },
+      {
+        "p": "o",
+        "inicio": 64.225,
+        "fin": 64.333
+      },
+      {
+        "p": "la",
+        "inicio": 64.333,
+        "fin": 64.495
+      },
+      {
+        "p": "abres",
+        "inicio": 64.495,
+        "fin": 64.818
+      },
+      {
+        "p": "para",
+        "inicio": 64.818,
+        "fin": 65.088
+      },
+      {
+        "p": "no",
+        "inicio": 65.088,
+        "fin": 65.25
+      },
+      {
+        "p": "perder",
+        "inicio": 65.25,
+        "fin": 65.627
+      },
+      {
+        "p": "tu",
+        "inicio": 65.627,
+        "fin": 65.789
+      },
+      {
+        "p": "sueño?",
+        "inicio": 65.789,
+        "fin": 66.113
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Y justo cuando el blues llega a su punto más alto, la puerta empieza a abrirse sola.",
+    "inicio": 66.283,
+    "fin": 70.827,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 66.333,
+        "fin": 66.44
+      },
+      {
+        "p": "justo",
+        "inicio": 66.44,
+        "fin": 66.761
+      },
+      {
+        "p": "cuando",
+        "inicio": 66.761,
+        "fin": 67.136
+      },
+      {
+        "p": "el",
+        "inicio": 67.136,
+        "fin": 67.296
+      },
+      {
+        "p": "blues",
+        "inicio": 67.296,
+        "fin": 67.618
+      },
+      {
+        "p": "llega",
+        "inicio": 67.618,
+        "fin": 67.939
+      },
+      {
+        "p": "a",
+        "inicio": 67.939,
+        "fin": 68.046
+      },
+      {
+        "p": "su",
+        "inicio": 68.046,
+        "fin": 68.207
+      },
+      {
+        "p": "punto",
+        "inicio": 68.207,
+        "fin": 68.528
+      },
+      {
+        "p": "más",
+        "inicio": 68.528,
+        "fin": 68.742
+      },
+      {
+        "p": "alto,",
+        "inicio": 68.742,
+        "fin": 69.01
+      },
+      {
+        "p": "la",
+        "inicio": 69.01,
+        "fin": 69.17
+      },
+      {
+        "p": "puerta",
+        "inicio": 69.17,
+        "fin": 69.545
+      },
+      {
+        "p": "empieza",
+        "inicio": 69.545,
+        "fin": 69.974
+      },
+      {
+        "p": "a",
+        "inicio": 69.974,
+        "fin": 70.081
+      },
+      {
+        "p": "abrirse",
+        "inicio": 70.081,
+        "fin": 70.509
+      },
+      {
+        "p": "sola.",
+        "inicio": 70.509,
+        "fin": 70.777
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "Se trata de Sinners, una historia de blues, hermandad y terror en el Mississippi de 1932.",
+    "inicio": 70.947,
+    "fin": 76.685,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 70.997,
+        "fin": 71.191
+      },
+      {
+        "p": "trata",
+        "inicio": 71.191,
+        "fin": 71.58
+      },
+      {
+        "p": "de",
+        "inicio": 71.58,
+        "fin": 71.774
+      },
+      {
+        "p": "Sinners,",
+        "inicio": 71.774,
+        "fin": 72.293
+      },
+      {
+        "p": "una",
+        "inicio": 72.293,
+        "fin": 72.552
+      },
+      {
+        "p": "historia",
+        "inicio": 72.552,
+        "fin": 73.135
+      },
+      {
+        "p": "de",
+        "inicio": 73.135,
+        "fin": 73.33
+      },
+      {
+        "p": "blues,",
+        "inicio": 73.33,
+        "fin": 73.719
+      },
+      {
+        "p": "hermandad",
+        "inicio": 73.719,
+        "fin": 74.367
+      },
+      {
+        "p": "y",
+        "inicio": 74.367,
+        "fin": 74.497
+      },
+      {
+        "p": "terror",
+        "inicio": 74.497,
+        "fin": 74.95
+      },
+      {
+        "p": "en",
+        "inicio": 74.95,
+        "fin": 75.145
+      },
+      {
+        "p": "el",
+        "inicio": 75.145,
+        "fin": 75.339
+      },
+      {
+        "p": "Mississippi",
+        "inicio": 75.339,
+        "fin": 76.117
+      },
+      {
+        "p": "de",
+        "inicio": 76.117,
+        "fin": 76.311
+      },
+      {
+        "p": "1932.",
+        "inicio": 76.311,
+        "fin": 76.635
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Si fueras tú, ¿protegerías a tu gente o tu sueño?",
+    "inicio": 76.805,
+    "fin": 79.557,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 76.855,
+        "fin": 77.025
+      },
+      {
+        "p": "fueras",
+        "inicio": 77.025,
+        "fin": 77.42
+      },
+      {
+        "p": "tú,",
+        "inicio": 77.42,
+        "fin": 77.589
+      },
+      {
+        "p": "¿protegerías",
+        "inicio": 77.589,
+        "fin": 78.266
+      },
+      {
+        "p": "a",
+        "inicio": 78.266,
+        "fin": 78.379
+      },
+      {
+        "p": "tu",
+        "inicio": 78.379,
+        "fin": 78.548
+      },
+      {
+        "p": "gente",
+        "inicio": 78.548,
+        "fin": 78.887
+      },
+      {
+        "p": "o",
+        "inicio": 78.887,
+        "fin": 79.0
+      },
+      {
+        "p": "tu",
+        "inicio": 79.0,
+        "fin": 79.169
+      },
+      {
+        "p": "sueño?",
+        "inicio": 79.169,
+        "fin": 79.507
+      }
+    ]
+  }
+]

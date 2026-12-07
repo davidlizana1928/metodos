@@ -1,0 +1,1354 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que tu única salida es un mundo virtual donde nadie sabe quién eres.",
+    "inicio": 0.0,
+    "fin": 4.352,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.498
+      },
+      {
+        "p": "que",
+        "inicio": 0.498,
+        "fin": 0.721
+      },
+      {
+        "p": "tu",
+        "inicio": 0.721,
+        "fin": 0.889
+      },
+      {
+        "p": "única",
+        "inicio": 0.889,
+        "fin": 1.225
+      },
+      {
+        "p": "salida",
+        "inicio": 1.225,
+        "fin": 1.617
+      },
+      {
+        "p": "es",
+        "inicio": 1.617,
+        "fin": 1.784
+      },
+      {
+        "p": "un",
+        "inicio": 1.784,
+        "fin": 1.952
+      },
+      {
+        "p": "mundo",
+        "inicio": 1.952,
+        "fin": 2.288
+      },
+      {
+        "p": "virtual",
+        "inicio": 2.288,
+        "fin": 2.735
+      },
+      {
+        "p": "donde",
+        "inicio": 2.735,
+        "fin": 3.071
+      },
+      {
+        "p": "nadie",
+        "inicio": 3.071,
+        "fin": 3.407
+      },
+      {
+        "p": "sabe",
+        "inicio": 3.407,
+        "fin": 3.687
+      },
+      {
+        "p": "quién",
+        "inicio": 3.687,
+        "fin": 4.022
+      },
+      {
+        "p": "eres.",
+        "inicio": 4.022,
+        "fin": 4.302
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "En el año 2045, el mundo real está en ruinas.",
+    "inicio": 4.472,
+    "fin": 8.056,
+    "palabras": [
+      {
+        "p": "En",
+        "inicio": 4.522,
+        "fin": 4.76
+      },
+      {
+        "p": "el",
+        "inicio": 4.76,
+        "fin": 4.997
+      },
+      {
+        "p": "año",
+        "inicio": 4.997,
+        "fin": 5.314
+      },
+      {
+        "p": "2045,",
+        "inicio": 5.314,
+        "fin": 5.71
+      },
+      {
+        "p": "el",
+        "inicio": 5.71,
+        "fin": 5.947
+      },
+      {
+        "p": "mundo",
+        "inicio": 5.947,
+        "fin": 6.422
+      },
+      {
+        "p": "real",
+        "inicio": 6.422,
+        "fin": 6.818
+      },
+      {
+        "p": "está",
+        "inicio": 6.818,
+        "fin": 7.214
+      },
+      {
+        "p": "en",
+        "inicio": 7.214,
+        "fin": 7.452
+      },
+      {
+        "p": "ruinas.",
+        "inicio": 7.452,
+        "fin": 8.006
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Tú vives apilado en una torre de casas rodantes, en una ciudad vieja.",
+    "inicio": 8.176,
+    "fin": 11.952,
+    "palabras": [
+      {
+        "p": "Tú",
+        "inicio": 8.226,
+        "fin": 8.388
+      },
+      {
+        "p": "vives",
+        "inicio": 8.388,
+        "fin": 8.713
+      },
+      {
+        "p": "apilado",
+        "inicio": 8.713,
+        "fin": 9.145
+      },
+      {
+        "p": "en",
+        "inicio": 9.145,
+        "fin": 9.307
+      },
+      {
+        "p": "una",
+        "inicio": 9.307,
+        "fin": 9.523
+      },
+      {
+        "p": "torre",
+        "inicio": 9.523,
+        "fin": 9.848
+      },
+      {
+        "p": "de",
+        "inicio": 9.848,
+        "fin": 10.01
+      },
+      {
+        "p": "casas",
+        "inicio": 10.01,
+        "fin": 10.334
+      },
+      {
+        "p": "rodantes,",
+        "inicio": 10.334,
+        "fin": 10.821
+      },
+      {
+        "p": "en",
+        "inicio": 10.821,
+        "fin": 10.983
+      },
+      {
+        "p": "una",
+        "inicio": 10.983,
+        "fin": 11.199
+      },
+      {
+        "p": "ciudad",
+        "inicio": 11.199,
+        "fin": 11.578
+      },
+      {
+        "p": "vieja.",
+        "inicio": 11.578,
+        "fin": 11.902
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Casi todo el mundo pasa sus días conectado a OASIS, un universo de juegos sin fin.",
+    "inicio": 12.072,
+    "fin": 16.851,
+    "palabras": [
+      {
+        "p": "Casi",
+        "inicio": 12.122,
+        "fin": 12.411
+      },
+      {
+        "p": "todo",
+        "inicio": 12.411,
+        "fin": 12.7
+      },
+      {
+        "p": "el",
+        "inicio": 12.7,
+        "fin": 12.873
+      },
+      {
+        "p": "mundo",
+        "inicio": 12.873,
+        "fin": 13.219
+      },
+      {
+        "p": "pasa",
+        "inicio": 13.219,
+        "fin": 13.508
+      },
+      {
+        "p": "sus",
+        "inicio": 13.508,
+        "fin": 13.739
+      },
+      {
+        "p": "días",
+        "inicio": 13.739,
+        "fin": 14.028
+      },
+      {
+        "p": "conectado",
+        "inicio": 14.028,
+        "fin": 14.606
+      },
+      {
+        "p": "a",
+        "inicio": 14.606,
+        "fin": 14.721
+      },
+      {
+        "p": "OASIS,",
+        "inicio": 14.721,
+        "fin": 15.068
+      },
+      {
+        "p": "un",
+        "inicio": 15.068,
+        "fin": 15.241
+      },
+      {
+        "p": "universo",
+        "inicio": 15.241,
+        "fin": 15.761
+      },
+      {
+        "p": "de",
+        "inicio": 15.761,
+        "fin": 15.934
+      },
+      {
+        "p": "juegos",
+        "inicio": 15.934,
+        "fin": 16.339
+      },
+      {
+        "p": "sin",
+        "inicio": 16.339,
+        "fin": 16.57
+      },
+      {
+        "p": "fin.",
+        "inicio": 16.57,
+        "fin": 16.801
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Su creador murió, y dejó un desafío extraño: un premio escondido dentro del sistema.",
+    "inicio": 16.971,
+    "fin": 21.792,
+    "palabras": [
+      {
+        "p": "Su",
+        "inicio": 17.021,
+        "fin": 17.193
+      },
+      {
+        "p": "creador",
+        "inicio": 17.193,
+        "fin": 17.654
+      },
+      {
+        "p": "murió,",
+        "inicio": 17.654,
+        "fin": 17.999
+      },
+      {
+        "p": "y",
+        "inicio": 17.999,
+        "fin": 18.115
+      },
+      {
+        "p": "dejó",
+        "inicio": 18.115,
+        "fin": 18.403
+      },
+      {
+        "p": "un",
+        "inicio": 18.403,
+        "fin": 18.575
+      },
+      {
+        "p": "desafío",
+        "inicio": 18.575,
+        "fin": 19.036
+      },
+      {
+        "p": "extraño:",
+        "inicio": 19.036,
+        "fin": 19.496
+      },
+      {
+        "p": "un",
+        "inicio": 19.496,
+        "fin": 19.669
+      },
+      {
+        "p": "premio",
+        "inicio": 19.669,
+        "fin": 20.072
+      },
+      {
+        "p": "escondido",
+        "inicio": 20.072,
+        "fin": 20.648
+      },
+      {
+        "p": "dentro",
+        "inicio": 20.648,
+        "fin": 21.051
+      },
+      {
+        "p": "del",
+        "inicio": 21.051,
+        "fin": 21.281
+      },
+      {
+        "p": "sistema.",
+        "inicio": 21.281,
+        "fin": 21.742
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Quien lo encuentre se queda con el control de OASIS.",
+    "inicio": 21.912,
+    "fin": 24.621,
+    "palabras": [
+      {
+        "p": "Quien",
+        "inicio": 21.962,
+        "fin": 22.263
+      },
+      {
+        "p": "lo",
+        "inicio": 22.263,
+        "fin": 22.414
+      },
+      {
+        "p": "encuentre",
+        "inicio": 22.414,
+        "fin": 22.915
+      },
+      {
+        "p": "se",
+        "inicio": 22.915,
+        "fin": 23.066
+      },
+      {
+        "p": "queda",
+        "inicio": 23.066,
+        "fin": 23.367
+      },
+      {
+        "p": "con",
+        "inicio": 23.367,
+        "fin": 23.568
+      },
+      {
+        "p": "el",
+        "inicio": 23.568,
+        "fin": 23.718
+      },
+      {
+        "p": "control",
+        "inicio": 23.718,
+        "fin": 24.12
+      },
+      {
+        "p": "de",
+        "inicio": 24.12,
+        "fin": 24.27
+      },
+      {
+        "p": "OASIS.",
+        "inicio": 24.27,
+        "fin": 24.571
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Pero el premio está detrás de tres llaves, y cada llave está escondida en un juego.",
+    "inicio": 24.741,
+    "fin": 29.008,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 24.791,
+        "fin": 25.045
+      },
+      {
+        "p": "el",
+        "inicio": 25.045,
+        "fin": 25.198
+      },
+      {
+        "p": "premio",
+        "inicio": 25.198,
+        "fin": 25.554
+      },
+      {
+        "p": "está",
+        "inicio": 25.554,
+        "fin": 25.808
+      },
+      {
+        "p": "detrás",
+        "inicio": 25.808,
+        "fin": 26.163
+      },
+      {
+        "p": "de",
+        "inicio": 26.163,
+        "fin": 26.316
+      },
+      {
+        "p": "tres",
+        "inicio": 26.316,
+        "fin": 26.57
+      },
+      {
+        "p": "llaves,",
+        "inicio": 26.57,
+        "fin": 26.925
+      },
+      {
+        "p": "y",
+        "inicio": 26.925,
+        "fin": 27.027
+      },
+      {
+        "p": "cada",
+        "inicio": 27.027,
+        "fin": 27.281
+      },
+      {
+        "p": "llave",
+        "inicio": 27.281,
+        "fin": 27.586
+      },
+      {
+        "p": "está",
+        "inicio": 27.586,
+        "fin": 27.84
+      },
+      {
+        "p": "escondida",
+        "inicio": 27.84,
+        "fin": 28.348
+      },
+      {
+        "p": "en",
+        "inicio": 28.348,
+        "fin": 28.501
+      },
+      {
+        "p": "un",
+        "inicio": 28.501,
+        "fin": 28.653
+      },
+      {
+        "p": "juego.",
+        "inicio": 28.653,
+        "fin": 28.958
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Las pistas están metidas en películas, canciones y videojuegos de los años ochenta.",
+    "inicio": 29.128,
+    "fin": 33.907,
+    "palabras": [
+      {
+        "p": "Las",
+        "inicio": 29.178,
+        "fin": 29.406
+      },
+      {
+        "p": "pistas",
+        "inicio": 29.406,
+        "fin": 29.806
+      },
+      {
+        "p": "están",
+        "inicio": 29.806,
+        "fin": 30.148
+      },
+      {
+        "p": "metidas",
+        "inicio": 30.148,
+        "fin": 30.604
+      },
+      {
+        "p": "en",
+        "inicio": 30.604,
+        "fin": 30.776
+      },
+      {
+        "p": "películas,",
+        "inicio": 30.776,
+        "fin": 31.346
+      },
+      {
+        "p": "canciones",
+        "inicio": 31.346,
+        "fin": 31.917
+      },
+      {
+        "p": "y",
+        "inicio": 31.917,
+        "fin": 32.031
+      },
+      {
+        "p": "videojuegos",
+        "inicio": 32.031,
+        "fin": 32.716
+      },
+      {
+        "p": "de",
+        "inicio": 32.716,
+        "fin": 32.887
+      },
+      {
+        "p": "los",
+        "inicio": 32.887,
+        "fin": 33.115
+      },
+      {
+        "p": "años",
+        "inicio": 33.115,
+        "fin": 33.4
+      },
+      {
+        "p": "ochenta.",
+        "inicio": 33.4,
+        "fin": 33.857
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Y lo peor es que una gran empresa quiere ese premio más que nadie.",
+    "inicio": 34.027,
+    "fin": 37.504,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 34.077,
+        "fin": 34.179
+      },
+      {
+        "p": "lo",
+        "inicio": 34.179,
+        "fin": 34.333
+      },
+      {
+        "p": "peor",
+        "inicio": 34.333,
+        "fin": 34.588
+      },
+      {
+        "p": "es",
+        "inicio": 34.588,
+        "fin": 34.742
+      },
+      {
+        "p": "que",
+        "inicio": 34.742,
+        "fin": 34.947
+      },
+      {
+        "p": "una",
+        "inicio": 34.947,
+        "fin": 35.151
+      },
+      {
+        "p": "gran",
+        "inicio": 35.151,
+        "fin": 35.407
+      },
+      {
+        "p": "empresa",
+        "inicio": 35.407,
+        "fin": 35.817
+      },
+      {
+        "p": "quiere",
+        "inicio": 35.817,
+        "fin": 36.175
+      },
+      {
+        "p": "ese",
+        "inicio": 36.175,
+        "fin": 36.379
+      },
+      {
+        "p": "premio",
+        "inicio": 36.379,
+        "fin": 36.738
+      },
+      {
+        "p": "más",
+        "inicio": 36.738,
+        "fin": 36.942
+      },
+      {
+        "p": "que",
+        "inicio": 36.942,
+        "fin": 37.147
+      },
+      {
+        "p": "nadie.",
+        "inicio": 37.147,
+        "fin": 37.454
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Tiene ejércitos de avatares, dinero sin fondo y ningún escrúpulo.",
+    "inicio": 37.624,
+    "fin": 41.229,
+    "palabras": [
+      {
+        "p": "Tiene",
+        "inicio": 37.674,
+        "fin": 38.003
+      },
+      {
+        "p": "ejércitos",
+        "inicio": 38.003,
+        "fin": 38.55
+      },
+      {
+        "p": "de",
+        "inicio": 38.55,
+        "fin": 38.715
+      },
+      {
+        "p": "avatares,",
+        "inicio": 38.715,
+        "fin": 39.208
+      },
+      {
+        "p": "dinero",
+        "inicio": 39.208,
+        "fin": 39.591
+      },
+      {
+        "p": "sin",
+        "inicio": 39.591,
+        "fin": 39.81
+      },
+      {
+        "p": "fondo",
+        "inicio": 39.81,
+        "fin": 40.139
+      },
+      {
+        "p": "y",
+        "inicio": 40.139,
+        "fin": 40.248
+      },
+      {
+        "p": "ningún",
+        "inicio": 40.248,
+        "fin": 40.632
+      },
+      {
+        "p": "escrúpulo.",
+        "inicio": 40.632,
+        "fin": 41.179
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Lo que no sabes es que la cultura de los ochenta será tu mejor arma.",
+    "inicio": 41.349,
+    "fin": 45.125,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 41.399,
+        "fin": 41.562
+      },
+      {
+        "p": "que",
+        "inicio": 41.562,
+        "fin": 41.778
+      },
+      {
+        "p": "no",
+        "inicio": 41.778,
+        "fin": 41.94
+      },
+      {
+        "p": "sabes",
+        "inicio": 41.94,
+        "fin": 42.264
+      },
+      {
+        "p": "es",
+        "inicio": 42.264,
+        "fin": 42.426
+      },
+      {
+        "p": "que",
+        "inicio": 42.426,
+        "fin": 42.643
+      },
+      {
+        "p": "la",
+        "inicio": 42.643,
+        "fin": 42.805
+      },
+      {
+        "p": "cultura",
+        "inicio": 42.805,
+        "fin": 43.237
+      },
+      {
+        "p": "de",
+        "inicio": 43.237,
+        "fin": 43.4
+      },
+      {
+        "p": "los",
+        "inicio": 43.4,
+        "fin": 43.616
+      },
+      {
+        "p": "ochenta",
+        "inicio": 43.616,
+        "fin": 44.048
+      },
+      {
+        "p": "será",
+        "inicio": 44.048,
+        "fin": 44.319
+      },
+      {
+        "p": "tu",
+        "inicio": 44.319,
+        "fin": 44.481
+      },
+      {
+        "p": "mejor",
+        "inicio": 44.481,
+        "fin": 44.805
+      },
+      {
+        "p": "arma.",
+        "inicio": 44.805,
+        "fin": 45.075
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Cada pista te obliga a recordar una canción, una escena, una regla de un juego viejo.",
+    "inicio": 45.245,
+    "fin": 49.96,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 45.295,
+        "fin": 45.573
+      },
+      {
+        "p": "pista",
+        "inicio": 45.573,
+        "fin": 45.907
+      },
+      {
+        "p": "te",
+        "inicio": 45.907,
+        "fin": 46.074
+      },
+      {
+        "p": "obliga",
+        "inicio": 46.074,
+        "fin": 46.463
+      },
+      {
+        "p": "a",
+        "inicio": 46.463,
+        "fin": 46.574
+      },
+      {
+        "p": "recordar",
+        "inicio": 46.574,
+        "fin": 47.074
+      },
+      {
+        "p": "una",
+        "inicio": 47.074,
+        "fin": 47.297
+      },
+      {
+        "p": "canción,",
+        "inicio": 47.297,
+        "fin": 47.742
+      },
+      {
+        "p": "una",
+        "inicio": 47.742,
+        "fin": 47.964
+      },
+      {
+        "p": "escena,",
+        "inicio": 47.964,
+        "fin": 48.353
+      },
+      {
+        "p": "una",
+        "inicio": 48.353,
+        "fin": 48.576
+      },
+      {
+        "p": "regla",
+        "inicio": 48.576,
+        "fin": 48.909
+      },
+      {
+        "p": "de",
+        "inicio": 48.909,
+        "fin": 49.076
+      },
+      {
+        "p": "un",
+        "inicio": 49.076,
+        "fin": 49.243
+      },
+      {
+        "p": "juego",
+        "inicio": 49.243,
+        "fin": 49.576
+      },
+      {
+        "p": "viejo.",
+        "inicio": 49.576,
+        "fin": 49.91
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Entonces conoces a otros cazadores, y ya no juegas solo.",
+    "inicio": 50.08,
+    "fin": 53.429,
+    "palabras": [
+      {
+        "p": "Entonces",
+        "inicio": 50.13,
+        "fin": 50.662
+      },
+      {
+        "p": "conoces",
+        "inicio": 50.662,
+        "fin": 51.134
+      },
+      {
+        "p": "a",
+        "inicio": 51.134,
+        "fin": 51.252
+      },
+      {
+        "p": "otros",
+        "inicio": 51.252,
+        "fin": 51.607
+      },
+      {
+        "p": "cazadores,",
+        "inicio": 51.607,
+        "fin": 52.198
+      },
+      {
+        "p": "y",
+        "inicio": 52.198,
+        "fin": 52.316
+      },
+      {
+        "p": "ya",
+        "inicio": 52.316,
+        "fin": 52.493
+      },
+      {
+        "p": "no",
+        "inicio": 52.493,
+        "fin": 52.67
+      },
+      {
+        "p": "juegas",
+        "inicio": 52.67,
+        "fin": 53.084
+      },
+      {
+        "p": "solo.",
+        "inicio": 53.084,
+        "fin": 53.379
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Cada paso te acerca al premio, y también atrae a quien quiere robártelo.",
+    "inicio": 53.549,
+    "fin": 57.496,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 53.599,
+        "fin": 53.87
+      },
+      {
+        "p": "paso",
+        "inicio": 53.87,
+        "fin": 54.141
+      },
+      {
+        "p": "te",
+        "inicio": 54.141,
+        "fin": 54.304
+      },
+      {
+        "p": "acerca",
+        "inicio": 54.304,
+        "fin": 54.683
+      },
+      {
+        "p": "al",
+        "inicio": 54.683,
+        "fin": 54.845
+      },
+      {
+        "p": "premio,",
+        "inicio": 54.845,
+        "fin": 55.225
+      },
+      {
+        "p": "y",
+        "inicio": 55.225,
+        "fin": 55.333
+      },
+      {
+        "p": "también",
+        "inicio": 55.333,
+        "fin": 55.766
+      },
+      {
+        "p": "atrae",
+        "inicio": 55.766,
+        "fin": 56.092
+      },
+      {
+        "p": "a",
+        "inicio": 56.092,
+        "fin": 56.2
+      },
+      {
+        "p": "quien",
+        "inicio": 56.2,
+        "fin": 56.525
+      },
+      {
+        "p": "quiere",
+        "inicio": 56.525,
+        "fin": 56.904
+      },
+      {
+        "p": "robártelo.",
+        "inicio": 56.904,
+        "fin": 57.446
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Tu única ventaja es que conoces cada detalle de ese universo.",
+    "inicio": 57.616,
+    "fin": 61.136,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 57.666,
+        "fin": 57.834
+      },
+      {
+        "p": "única",
+        "inicio": 57.834,
+        "fin": 58.171
+      },
+      {
+        "p": "ventaja",
+        "inicio": 58.171,
+        "fin": 58.619
+      },
+      {
+        "p": "es",
+        "inicio": 58.619,
+        "fin": 58.787
+      },
+      {
+        "p": "que",
+        "inicio": 58.787,
+        "fin": 59.012
+      },
+      {
+        "p": "conoces",
+        "inicio": 59.012,
+        "fin": 59.46
+      },
+      {
+        "p": "cada",
+        "inicio": 59.46,
+        "fin": 59.74
+      },
+      {
+        "p": "detalle",
+        "inicio": 59.74,
+        "fin": 60.189
+      },
+      {
+        "p": "de",
+        "inicio": 60.189,
+        "fin": 60.357
+      },
+      {
+        "p": "ese",
+        "inicio": 60.357,
+        "fin": 60.581
+      },
+      {
+        "p": "universo.",
+        "inicio": 60.581,
+        "fin": 61.086
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Y justo cuando crees que llevas ventaja…",
+    "inicio": 61.256,
+    "fin": 63.581,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 61.306,
+        "fin": 61.417
+      },
+      {
+        "p": "justo",
+        "inicio": 61.417,
+        "fin": 61.751
+      },
+      {
+        "p": "cuando",
+        "inicio": 61.751,
+        "fin": 62.14
+      },
+      {
+        "p": "crees",
+        "inicio": 62.14,
+        "fin": 62.474
+      },
+      {
+        "p": "que",
+        "inicio": 62.474,
+        "fin": 62.697
+      },
+      {
+        "p": "llevas",
+        "inicio": 62.697,
+        "fin": 63.086
+      },
+      {
+        "p": "ventaja…",
+        "inicio": 63.086,
+        "fin": 63.531
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "alguien del mundo real sabe tu nombre.",
+    "inicio": 63.931,
+    "fin": 66.129,
+    "palabras": [
+      {
+        "p": "alguien",
+        "inicio": 63.981,
+        "fin": 64.423
+      },
+      {
+        "p": "del",
+        "inicio": 64.423,
+        "fin": 64.644
+      },
+      {
+        "p": "mundo",
+        "inicio": 64.644,
+        "fin": 64.975
+      },
+      {
+        "p": "real",
+        "inicio": 64.975,
+        "fin": 65.251
+      },
+      {
+        "p": "sabe",
+        "inicio": 65.251,
+        "fin": 65.527
+      },
+      {
+        "p": "tu",
+        "inicio": 65.527,
+        "fin": 65.692
+      },
+      {
+        "p": "nombre.",
+        "inicio": 65.692,
+        "fin": 66.079
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "Se trata de Ready Player One, una carrera por el mayor tesoro de un mundo digital.",
+    "inicio": 66.249,
+    "fin": 70.729,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 66.299,
+        "fin": 66.461
+      },
+      {
+        "p": "trata",
+        "inicio": 66.461,
+        "fin": 66.785
+      },
+      {
+        "p": "de",
+        "inicio": 66.785,
+        "fin": 66.948
+      },
+      {
+        "p": "Ready",
+        "inicio": 66.948,
+        "fin": 67.272
+      },
+      {
+        "p": "Player",
+        "inicio": 67.272,
+        "fin": 67.651
+      },
+      {
+        "p": "One,",
+        "inicio": 67.651,
+        "fin": 67.867
+      },
+      {
+        "p": "una",
+        "inicio": 67.867,
+        "fin": 68.083
+      },
+      {
+        "p": "carrera",
+        "inicio": 68.083,
+        "fin": 68.516
+      },
+      {
+        "p": "por",
+        "inicio": 68.516,
+        "fin": 68.732
+      },
+      {
+        "p": "el",
+        "inicio": 68.732,
+        "fin": 68.894
+      },
+      {
+        "p": "mayor",
+        "inicio": 68.894,
+        "fin": 69.219
+      },
+      {
+        "p": "tesoro",
+        "inicio": 69.219,
+        "fin": 69.597
+      },
+      {
+        "p": "de",
+        "inicio": 69.597,
+        "fin": 69.759
+      },
+      {
+        "p": "un",
+        "inicio": 69.759,
+        "fin": 69.922
+      },
+      {
+        "p": "mundo",
+        "inicio": 69.922,
+        "fin": 70.246
+      },
+      {
+        "p": "digital.",
+        "inicio": 70.246,
+        "fin": 70.679
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Si fueras tú, ¿te quedarías en el mundo real o entrarías a buscar el tesoro?",
+    "inicio": 70.849,
+    "fin": 74.945,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 70.899,
+        "fin": 71.061
+      },
+      {
+        "p": "fueras",
+        "inicio": 71.061,
+        "fin": 71.439
+      },
+      {
+        "p": "tú,",
+        "inicio": 71.439,
+        "fin": 71.601
+      },
+      {
+        "p": "¿te",
+        "inicio": 71.601,
+        "fin": 71.763
+      },
+      {
+        "p": "quedarías",
+        "inicio": 71.763,
+        "fin": 72.303
+      },
+      {
+        "p": "en",
+        "inicio": 72.303,
+        "fin": 72.465
+      },
+      {
+        "p": "el",
+        "inicio": 72.465,
+        "fin": 72.627
+      },
+      {
+        "p": "mundo",
+        "inicio": 72.627,
+        "fin": 72.951
+      },
+      {
+        "p": "real",
+        "inicio": 72.951,
+        "fin": 73.221
+      },
+      {
+        "p": "o",
+        "inicio": 73.221,
+        "fin": 73.329
+      },
+      {
+        "p": "entrarías",
+        "inicio": 73.329,
+        "fin": 73.869
+      },
+      {
+        "p": "a",
+        "inicio": 73.869,
+        "fin": 73.977
+      },
+      {
+        "p": "buscar",
+        "inicio": 73.977,
+        "fin": 74.355
+      },
+      {
+        "p": "el",
+        "inicio": 74.355,
+        "fin": 74.517
+      },
+      {
+        "p": "tesoro?",
+        "inicio": 74.517,
+        "fin": 74.895
+      }
+    ]
+  }
+]

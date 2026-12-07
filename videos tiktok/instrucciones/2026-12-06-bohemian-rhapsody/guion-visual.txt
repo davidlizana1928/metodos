@@ -1,0 +1,103 @@
+GUION VISUAL
+Bohemian Rhapsody (2018) / Duración aprox. 1:30 / Drama biográfico, musical / 12 escenas
+
+PALETA: acento #E8B53A (dorado escenario), oscuro #1B1530 (morado noche), claro #F2E9DC (marfil) · PORTAL: #C0392B, #F5D06F, #2E86AB
+RITMO: un cambio visual cada 2,5 s (drama musical)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (protagonista ancla): hombre adulto de 25 años, delgado, piel morena clara, pelo negro ondulado hasta el cuello, dientes de adelante grandes al sonreír. Al inicio: overol azul de aeropuerto (#2E5C8A). Desde la escena 7: chaqueta blanca entallada (#F2E9DC) con una franja dorada (#E8B53A) en el pecho, pelo más corto. Sin parecido con el cantante real ni con actores.
+- PADRE: hombre mayor de pie, bigote gris, chaleco marrón (#6B4A2B), gesto serio. Sin parecido con personas reales.
+- GUITARRISTA: hombre alto, pelo castaño muy esponjado, camisa verde oliva (#5E6B2F). Original.
+- BATERISTA: hombre rubio de pelo liso a los hombros, camiseta roja (#C0392B). Original.
+- BAJISTA: hombre de pelo corto castaño, camisa celeste (#8FB8D8), tranquilo. Original.
+- JEFE DE LA DISQUERA: hombre de traje gris (#5A5A66), corbata ancha, sentado tras un escritorio. Original.
+- ESPECTADOR: silueta de espaldas en la sala de cine, solo al inicio y al final.
+
+ELEMENTOS RECURRENTES
+- Cuaderno de canciones: cuaderno de tapa morada (#1B1530) con hojas marfil; escenas 2, 3, 10 y 11. Idéntico cada vez.
+- Camioneta vieja: furgón celeste con óxido, sin logos; escenas 5 y 6.
+- Micrófono con pie corto: plateado, medio pie (sin base); escenas 4, 7 y 8.
+
+VOZ: "Imagina que eres un joven que carga maletas en un aeropuerto… y sueña con cantar para miles."
+ESCENA 1 | 0:00-0:06 | SALA DE CINE
+a) Sala oscura, Espectador de espaldas; la pantalla muestra a TÚ con maletas en una pista de aeropuerto. b) Zoom a la pantalla.
+ESCALA: persona 1,75 m, butaca 1,1 m.
+FOCO: sí
+CORTE: portal
+MÚSICA: tema
+
+VOZ: "Tu padre te pide una vida tranquila… Tú quieres algo más ruidoso."
+ESCENA 2 | 0:06-0:15 | CASA FAMILIAR
+a) TÚ entra con el overol; el PADRE en la puerta, brazos cruzados. b) TÚ aprieta el cuaderno contra el pecho. c) Primer plano del cuaderno.
+CABECERA: LONDRES · AÑOS 70
+LUGAR: paleta marrón cálido, marfil y verde apagado.
+REACCIÓN: primer plano del PADRE.
+MÚSICA: calma
+
+VOZ: "Cada noche escribes canciones en un cuaderno escondido."
+ESCENA 3 | 0:15-0:19 | DORMITORIO
+a) TÚ en la cama con una lámpara, escribe en el cuaderno. b) Notas musicales dibujadas flotan sobre la hoja.
+LUGAR: morado noche y dorado de lámpara.
+
+VOZ: "Una noche escuchas a una banda pequeña en un bar… Tu voz sube a notas que nadie esperaba."
+ESCENA 4 | 0:19-0:34 | BAR Y ESTACIONAMIENTO
+a) Escenario chico del bar: GUITARRISTA, BATERISTA y BAJISTA tocan. b) Corte al estacionamiento de noche: los tres junto a la camioneta, cabizbajos. c) TÚ aparece y canta; ondas doradas salen de su boca. d) Los tres abren los ojos.
+ETIQUETA: los tres → BANDA SIN CANTANTE
+CABECERA: ESTACIONAMIENTO · NOCHE
+CORTE: duro
+REACCIÓN: primer plano de los tres, boca abierta.
+
+VOZ: "Tienes los dientes de adelante muy grandes, y ellos se ríen. Pero te dicen que sí."
+ESCENA 5 | 0:34-0:40 | ESTACIONAMIENTO
+a) TÚ sonríe grande; el BATERISTA se ríe. b) El GUITARRISTA le da la mano a TÚ.
+
+VOZ: "Pero un día… la banda se queda sin dinero… venden su vieja camioneta para pagar un estudio."
+ESCENA 6 | 0:40-0:50 | CALLE Y ESTUDIO
+a) La camioneta se aleja con un cartel "VENDIDA". b) Bolsillos vacíos, monedas que caen. c) Puerta de un estudio de grabación.
+FOCO: sí
+MÚSICA: tension
+CORTE: portal
+
+VOZ: "Lo que no sabes es que alguien importante escucha desde la cabina."
+ESCENA 7 | 0:50-0:55 | ESTUDIO DE GRABACIÓN
+a) La banda graba; tras el vidrio, una silueta de traje con audífonos. b) La silueta levanta el pulgar.
+LUGAR: gris azulado, luces rojas de "grabando".
+TRANSICIÓN: a través del vidrio de la cabina.
+
+VOZ: "De pronto tienen contrato, giras y estadios llenos… Te cambias el apellido, el pelo… Eres alguien que convierte cada concierto en una ópera."
+ESCENA 8 | 0:55-1:09 | ESCENARIO DE ESTADIO
+a) Contrato firmado sobre una mesa. b) TÚ con la chaqueta blanca levanta el micrófono de pie corto. c) Luces doradas y miles de puntos de luz al fondo (sin rostros). d) Un overol azul queda colgado en un perchero, vacío.
+ETIQUETA: TÚ → VOZ DE LA BANDA
+FOCO: sí
+MÚSICA: tema
+LUGAR: morado noche, dorado y blanco.
+
+VOZ: "Para el siguiente disco, se encierran en una granja. Golpean baldes, tiran monedas sobre un tambor…"
+ESCENA 9 | 1:09-1:17 | GRANJA
+a) Granero con instrumentos entre la paja. b) El BATERISTA tira monedas sobre un tambor. c) Una gallina mira y pestañea.
+CABECERA: GRANJA · SEMANAS DE ENCIERRO
+REACCIÓN: primer plano de la gallina.
+CORTE: portal
+LUGAR: verde campo, madera y amarillo paja.
+
+VOZ: "Del cuaderno sale una canción de seis minutos que mezcla balada, ópera y rock."
+ESCENA 10 | 1:17-1:22 | GRANJA, PIANO
+a) TÚ al piano con el cuaderno abierto. b) Tres burbujas sobre el piano: un corazón, una máscara de ópera, una guitarra eléctrica.
+FICHA: CANCIÓN / 6 MINUTOS
+
+VOZ: "Y justo cuando la llevas a la disquera… el jefe dice que es demasiado larga para la radio. Y te pide que elijas otra."
+ESCENA 11 | 1:22-1:30 | OFICINA DE LA DISQUERA
+a) El JEFE DE LA DISQUERA tras el escritorio, una radio vieja a su lado. b) Empuja el cuaderno de vuelta hacia TÚ. c) TÚ y la banda se miran en silencio.
+FOCO: sí
+MÚSICA: silencio
+REACCIÓN: primer plano de TÚ.
+
+VOZ: "Se trata de Bohemian Rhapsody… Si fueras tú, ¿cortarías tu canción para sonar en la radio, o lo arriesgarías todo por ella?"
+ESCENA 12 | 1:30-1:38 | SALA DE CINE, FINAL
+a) Espectador de espaldas; la pantalla muestra el escenario dorado vacío. b) Tarjeta: BOHEMIAN RHAPSODY · 2018.
+CORTE: duro
+MÚSICA: tema
+
+ESCALA: persona 1,75 m, puerta 2 m, piano 1 m de alto, tambor 0,6 m, camioneta 2,2 m de alto.
+Nada del desenlace en la imagen (sin concierto final ni enfermedad).

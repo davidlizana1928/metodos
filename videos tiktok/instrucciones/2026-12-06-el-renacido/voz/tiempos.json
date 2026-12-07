@@ -1,0 +1,1601 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que te ataca un oso…",
+    "inicio": 0.0,
+    "fin": 1.856,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.552
+      },
+      {
+        "p": "que",
+        "inicio": 0.552,
+        "fin": 0.803
+      },
+      {
+        "p": "te",
+        "inicio": 0.803,
+        "fin": 0.991
+      },
+      {
+        "p": "ataca",
+        "inicio": 0.991,
+        "fin": 1.367
+      },
+      {
+        "p": "un",
+        "inicio": 1.367,
+        "fin": 1.555
+      },
+      {
+        "p": "oso…",
+        "inicio": 1.555,
+        "fin": 1.806
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "y tus compañeros te dejan por muerto.",
+    "inicio": 2.206,
+    "fin": 4.531,
+    "palabras": [
+      {
+        "p": "y",
+        "inicio": 2.256,
+        "fin": 2.376
+      },
+      {
+        "p": "tus",
+        "inicio": 2.376,
+        "fin": 2.617
+      },
+      {
+        "p": "compañeros",
+        "inicio": 2.617,
+        "fin": 3.278
+      },
+      {
+        "p": "te",
+        "inicio": 3.278,
+        "fin": 3.459
+      },
+      {
+        "p": "dejan",
+        "inicio": 3.459,
+        "fin": 3.82
+      },
+      {
+        "p": "por",
+        "inicio": 3.82,
+        "fin": 4.06
+      },
+      {
+        "p": "muerto.",
+        "inicio": 4.06,
+        "fin": 4.481
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Es el invierno de mil ochocientos veintitrés.",
+    "inicio": 4.651,
+    "fin": 7.361,
+    "palabras": [
+      {
+        "p": "Es",
+        "inicio": 4.701,
+        "fin": 4.875
+      },
+      {
+        "p": "el",
+        "inicio": 4.875,
+        "fin": 5.049
+      },
+      {
+        "p": "invierno",
+        "inicio": 5.049,
+        "fin": 5.571
+      },
+      {
+        "p": "de",
+        "inicio": 5.571,
+        "fin": 5.745
+      },
+      {
+        "p": "mil",
+        "inicio": 5.745,
+        "fin": 5.977
+      },
+      {
+        "p": "ochocientos",
+        "inicio": 5.977,
+        "fin": 6.673
+      },
+      {
+        "p": "veintitrés.",
+        "inicio": 6.673,
+        "fin": 7.311
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Eres el guía de un grupo de cazadores de pieles.",
+    "inicio": 7.481,
+    "fin": 10.126,
+    "palabras": [
+      {
+        "p": "Eres",
+        "inicio": 7.531,
+        "fin": 7.796
+      },
+      {
+        "p": "el",
+        "inicio": 7.796,
+        "fin": 7.955
+      },
+      {
+        "p": "guía",
+        "inicio": 7.955,
+        "fin": 8.22
+      },
+      {
+        "p": "de",
+        "inicio": 8.22,
+        "fin": 8.379
+      },
+      {
+        "p": "un",
+        "inicio": 8.379,
+        "fin": 8.538
+      },
+      {
+        "p": "grupo",
+        "inicio": 8.538,
+        "fin": 8.856
+      },
+      {
+        "p": "de",
+        "inicio": 8.856,
+        "fin": 9.015
+      },
+      {
+        "p": "cazadores",
+        "inicio": 9.015,
+        "fin": 9.546
+      },
+      {
+        "p": "de",
+        "inicio": 9.546,
+        "fin": 9.705
+      },
+      {
+        "p": "pieles.",
+        "inicio": 9.705,
+        "fin": 10.076
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Conoces el bosque mejor que nadie.",
+    "inicio": 10.246,
+    "fin": 12.294,
+    "palabras": [
+      {
+        "p": "Conoces",
+        "inicio": 10.296,
+        "fin": 10.754
+      },
+      {
+        "p": "el",
+        "inicio": 10.754,
+        "fin": 10.926
+      },
+      {
+        "p": "bosque",
+        "inicio": 10.926,
+        "fin": 11.327
+      },
+      {
+        "p": "mejor",
+        "inicio": 11.327,
+        "fin": 11.671
+      },
+      {
+        "p": "que",
+        "inicio": 11.671,
+        "fin": 11.9
+      },
+      {
+        "p": "nadie.",
+        "inicio": 11.9,
+        "fin": 12.244
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Sabes leer la nieve, el río y el silencio.",
+    "inicio": 12.414,
+    "fin": 14.803,
+    "palabras": [
+      {
+        "p": "Sabes",
+        "inicio": 12.464,
+        "fin": 12.799
+      },
+      {
+        "p": "leer",
+        "inicio": 12.799,
+        "fin": 13.078
+      },
+      {
+        "p": "la",
+        "inicio": 13.078,
+        "fin": 13.246
+      },
+      {
+        "p": "nieve,",
+        "inicio": 13.246,
+        "fin": 13.581
+      },
+      {
+        "p": "el",
+        "inicio": 13.581,
+        "fin": 13.748
+      },
+      {
+        "p": "río",
+        "inicio": 13.748,
+        "fin": 13.972
+      },
+      {
+        "p": "y",
+        "inicio": 13.972,
+        "fin": 14.083
+      },
+      {
+        "p": "el",
+        "inicio": 14.083,
+        "fin": 14.251
+      },
+      {
+        "p": "silencio.",
+        "inicio": 14.251,
+        "fin": 14.753
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Una mañana, flechas salen de entre los árboles.",
+    "inicio": 14.923,
+    "fin": 17.419,
+    "palabras": [
+      {
+        "p": "Una",
+        "inicio": 14.973,
+        "fin": 15.182
+      },
+      {
+        "p": "mañana,",
+        "inicio": 15.182,
+        "fin": 15.546
+      },
+      {
+        "p": "flechas",
+        "inicio": 15.546,
+        "fin": 15.963
+      },
+      {
+        "p": "salen",
+        "inicio": 15.963,
+        "fin": 16.276
+      },
+      {
+        "p": "de",
+        "inicio": 16.276,
+        "fin": 16.432
+      },
+      {
+        "p": "entre",
+        "inicio": 16.432,
+        "fin": 16.744
+      },
+      {
+        "p": "los",
+        "inicio": 16.744,
+        "fin": 16.953
+      },
+      {
+        "p": "árboles.",
+        "inicio": 16.953,
+        "fin": 17.369
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Tu grupo pierde casi todo y huye hacia la montaña.",
+    "inicio": 17.539,
+    "fin": 20.441,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 17.589,
+        "fin": 17.757
+      },
+      {
+        "p": "grupo",
+        "inicio": 17.757,
+        "fin": 18.094
+      },
+      {
+        "p": "pierde",
+        "inicio": 18.094,
+        "fin": 18.486
+      },
+      {
+        "p": "casi",
+        "inicio": 18.486,
+        "fin": 18.766
+      },
+      {
+        "p": "todo",
+        "inicio": 18.766,
+        "fin": 19.046
+      },
+      {
+        "p": "y",
+        "inicio": 19.046,
+        "fin": 19.158
+      },
+      {
+        "p": "huye",
+        "inicio": 19.158,
+        "fin": 19.438
+      },
+      {
+        "p": "hacia",
+        "inicio": 19.438,
+        "fin": 19.774
+      },
+      {
+        "p": "la",
+        "inicio": 19.774,
+        "fin": 19.942
+      },
+      {
+        "p": "montaña.",
+        "inicio": 19.942,
+        "fin": 20.391
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Pero un día…",
+    "inicio": 20.561,
+    "fin": 21.371,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 20.611,
+        "fin": 20.907
+      },
+      {
+        "p": "un",
+        "inicio": 20.907,
+        "fin": 21.084
+      },
+      {
+        "p": "día…",
+        "inicio": 21.084,
+        "fin": 21.321
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "te alejas solo para buscar comida.",
+    "inicio": 21.721,
+    "fin": 23.769,
+    "palabras": [
+      {
+        "p": "te",
+        "inicio": 21.771,
+        "fin": 21.943
+      },
+      {
+        "p": "alejas",
+        "inicio": 21.943,
+        "fin": 22.344
+      },
+      {
+        "p": "solo",
+        "inicio": 22.344,
+        "fin": 22.631
+      },
+      {
+        "p": "para",
+        "inicio": 22.631,
+        "fin": 22.917
+      },
+      {
+        "p": "buscar",
+        "inicio": 22.917,
+        "fin": 23.318
+      },
+      {
+        "p": "comida.",
+        "inicio": 23.318,
+        "fin": 23.719
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Y una osa enorme sale del bosque a defender a sus crías.",
+    "inicio": 23.889,
+    "fin": 26.919,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 23.939,
+        "fin": 24.044
+      },
+      {
+        "p": "una",
+        "inicio": 24.044,
+        "fin": 24.253
+      },
+      {
+        "p": "osa",
+        "inicio": 24.253,
+        "fin": 24.462
+      },
+      {
+        "p": "enorme",
+        "inicio": 24.462,
+        "fin": 24.829
+      },
+      {
+        "p": "sale",
+        "inicio": 24.829,
+        "fin": 25.09
+      },
+      {
+        "p": "del",
+        "inicio": 25.09,
+        "fin": 25.299
+      },
+      {
+        "p": "bosque",
+        "inicio": 25.299,
+        "fin": 25.666
+      },
+      {
+        "p": "a",
+        "inicio": 25.666,
+        "fin": 25.77
+      },
+      {
+        "p": "defender",
+        "inicio": 25.77,
+        "fin": 26.241
+      },
+      {
+        "p": "a",
+        "inicio": 26.241,
+        "fin": 26.346
+      },
+      {
+        "p": "sus",
+        "inicio": 26.346,
+        "fin": 26.555
+      },
+      {
+        "p": "crías.",
+        "inicio": 26.555,
+        "fin": 26.869
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Te deja con la espalda abierta y una pierna rota.",
+    "inicio": 27.039,
+    "fin": 29.833,
+    "palabras": [
+      {
+        "p": "Te",
+        "inicio": 27.089,
+        "fin": 27.254
+      },
+      {
+        "p": "deja",
+        "inicio": 27.254,
+        "fin": 27.529
+      },
+      {
+        "p": "con",
+        "inicio": 27.529,
+        "fin": 27.749
+      },
+      {
+        "p": "la",
+        "inicio": 27.749,
+        "fin": 27.914
+      },
+      {
+        "p": "espalda",
+        "inicio": 27.914,
+        "fin": 28.354
+      },
+      {
+        "p": "abierta",
+        "inicio": 28.354,
+        "fin": 28.793
+      },
+      {
+        "p": "y",
+        "inicio": 28.793,
+        "fin": 28.903
+      },
+      {
+        "p": "una",
+        "inicio": 28.903,
+        "fin": 29.123
+      },
+      {
+        "p": "pierna",
+        "inicio": 29.123,
+        "fin": 29.508
+      },
+      {
+        "p": "rota.",
+        "inicio": 29.508,
+        "fin": 29.783
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Tus compañeros te cargan en una camilla por la nieve.",
+    "inicio": 29.953,
+    "fin": 32.961,
+    "palabras": [
+      {
+        "p": "Tus",
+        "inicio": 30.003,
+        "fin": 30.223
+      },
+      {
+        "p": "compañeros",
+        "inicio": 30.223,
+        "fin": 30.826
+      },
+      {
+        "p": "te",
+        "inicio": 30.826,
+        "fin": 30.991
+      },
+      {
+        "p": "cargan",
+        "inicio": 30.991,
+        "fin": 31.375
+      },
+      {
+        "p": "en",
+        "inicio": 31.375,
+        "fin": 31.54
+      },
+      {
+        "p": "una",
+        "inicio": 31.54,
+        "fin": 31.759
+      },
+      {
+        "p": "camilla",
+        "inicio": 31.759,
+        "fin": 32.198
+      },
+      {
+        "p": "por",
+        "inicio": 32.198,
+        "fin": 32.418
+      },
+      {
+        "p": "la",
+        "inicio": 32.418,
+        "fin": 32.582
+      },
+      {
+        "p": "nieve.",
+        "inicio": 32.582,
+        "fin": 32.911
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Pero pesas demasiado, y el invierno no espera.",
+    "inicio": 33.081,
+    "fin": 35.663,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 33.131,
+        "fin": 33.407
+      },
+      {
+        "p": "pesas",
+        "inicio": 33.407,
+        "fin": 33.738
+      },
+      {
+        "p": "demasiado,",
+        "inicio": 33.738,
+        "fin": 34.289
+      },
+      {
+        "p": "y",
+        "inicio": 34.289,
+        "fin": 34.4
+      },
+      {
+        "p": "el",
+        "inicio": 34.4,
+        "fin": 34.565
+      },
+      {
+        "p": "invierno",
+        "inicio": 34.565,
+        "fin": 35.061
+      },
+      {
+        "p": "no",
+        "inicio": 35.061,
+        "fin": 35.227
+      },
+      {
+        "p": "espera.",
+        "inicio": 35.227,
+        "fin": 35.613
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Y lo peor es que el capitán paga a dos hombres para que se queden contigo.",
+    "inicio": 35.783,
+    "fin": 39.431,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 35.833,
+        "fin": 35.929
+      },
+      {
+        "p": "lo",
+        "inicio": 35.929,
+        "fin": 36.072
+      },
+      {
+        "p": "peor",
+        "inicio": 36.072,
+        "fin": 36.312
+      },
+      {
+        "p": "es",
+        "inicio": 36.312,
+        "fin": 36.456
+      },
+      {
+        "p": "que",
+        "inicio": 36.456,
+        "fin": 36.648
+      },
+      {
+        "p": "el",
+        "inicio": 36.648,
+        "fin": 36.792
+      },
+      {
+        "p": "capitán",
+        "inicio": 36.792,
+        "fin": 37.175
+      },
+      {
+        "p": "paga",
+        "inicio": 37.175,
+        "fin": 37.415
+      },
+      {
+        "p": "a",
+        "inicio": 37.415,
+        "fin": 37.511
+      },
+      {
+        "p": "dos",
+        "inicio": 37.511,
+        "fin": 37.703
+      },
+      {
+        "p": "hombres",
+        "inicio": 37.703,
+        "fin": 38.086
+      },
+      {
+        "p": "para",
+        "inicio": 38.086,
+        "fin": 38.326
+      },
+      {
+        "p": "que",
+        "inicio": 38.326,
+        "fin": 38.518
+      },
+      {
+        "p": "se",
+        "inicio": 38.518,
+        "fin": 38.661
+      },
+      {
+        "p": "queden",
+        "inicio": 38.661,
+        "fin": 38.997
+      },
+      {
+        "p": "contigo.",
+        "inicio": 38.997,
+        "fin": 39.381
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Deben cuidarte hasta que mueras…",
+    "inicio": 39.551,
+    "fin": 41.492,
+    "palabras": [
+      {
+        "p": "Deben",
+        "inicio": 39.601,
+        "fin": 39.946
+      },
+      {
+        "p": "cuidarte",
+        "inicio": 39.946,
+        "fin": 40.464
+      },
+      {
+        "p": "hasta",
+        "inicio": 40.464,
+        "fin": 40.809
+      },
+      {
+        "p": "que",
+        "inicio": 40.809,
+        "fin": 41.039
+      },
+      {
+        "p": "mueras…",
+        "inicio": 41.039,
+        "fin": 41.442
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "y enterrarte como corresponde.",
+    "inicio": 41.842,
+    "fin": 43.655,
+    "palabras": [
+      {
+        "p": "y",
+        "inicio": 41.892,
+        "fin": 42.006
+      },
+      {
+        "p": "enterrarte",
+        "inicio": 42.006,
+        "fin": 42.634
+      },
+      {
+        "p": "como",
+        "inicio": 42.634,
+        "fin": 42.92
+      },
+      {
+        "p": "corresponde.",
+        "inicio": 42.92,
+        "fin": 43.605
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "Uno de ellos no quiere esperar.",
+    "inicio": 43.775,
+    "fin": 45.674,
+    "palabras": [
+      {
+        "p": "Uno",
+        "inicio": 43.825,
+        "fin": 44.057
+      },
+      {
+        "p": "de",
+        "inicio": 44.057,
+        "fin": 44.231
+      },
+      {
+        "p": "ellos",
+        "inicio": 44.231,
+        "fin": 44.58
+      },
+      {
+        "p": "no",
+        "inicio": 44.58,
+        "fin": 44.754
+      },
+      {
+        "p": "quiere",
+        "inicio": 44.754,
+        "fin": 45.16
+      },
+      {
+        "p": "esperar.",
+        "inicio": 45.16,
+        "fin": 45.624
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Te quita lo que más quieres, frente a tus ojos.",
+    "inicio": 45.794,
+    "fin": 48.247,
+    "palabras": [
+      {
+        "p": "Te",
+        "inicio": 45.844,
+        "fin": 45.997
+      },
+      {
+        "p": "quita",
+        "inicio": 45.997,
+        "fin": 46.304
+      },
+      {
+        "p": "lo",
+        "inicio": 46.304,
+        "fin": 46.458
+      },
+      {
+        "p": "que",
+        "inicio": 46.458,
+        "fin": 46.663
+      },
+      {
+        "p": "más",
+        "inicio": 46.663,
+        "fin": 46.867
+      },
+      {
+        "p": "quieres,",
+        "inicio": 46.867,
+        "fin": 47.276
+      },
+      {
+        "p": "frente",
+        "inicio": 47.276,
+        "fin": 47.635
+      },
+      {
+        "p": "a",
+        "inicio": 47.635,
+        "fin": 47.737
+      },
+      {
+        "p": "tus",
+        "inicio": 47.737,
+        "fin": 47.942
+      },
+      {
+        "p": "ojos.",
+        "inicio": 47.942,
+        "fin": 48.197
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "texto": "Y te cubre con tierra mientras sigues respirando.",
+    "inicio": 48.367,
+    "fin": 51.119,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 48.417,
+        "fin": 48.526
+      },
+      {
+        "p": "te",
+        "inicio": 48.526,
+        "fin": 48.688
+      },
+      {
+        "p": "cubre",
+        "inicio": 48.688,
+        "fin": 49.013
+      },
+      {
+        "p": "con",
+        "inicio": 49.013,
+        "fin": 49.229
+      },
+      {
+        "p": "tierra",
+        "inicio": 49.229,
+        "fin": 49.608
+      },
+      {
+        "p": "mientras",
+        "inicio": 49.608,
+        "fin": 50.095
+      },
+      {
+        "p": "sigues",
+        "inicio": 50.095,
+        "fin": 50.474
+      },
+      {
+        "p": "respirando.",
+        "inicio": 50.474,
+        "fin": 51.069
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "texto": "Lo que no sabes es que tu cuerpo todavía no se rinde.",
+    "inicio": 51.239,
+    "fin": 54.333,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 51.289,
+        "fin": 51.459
+      },
+      {
+        "p": "que",
+        "inicio": 51.459,
+        "fin": 51.685
+      },
+      {
+        "p": "no",
+        "inicio": 51.685,
+        "fin": 51.854
+      },
+      {
+        "p": "sabes",
+        "inicio": 51.854,
+        "fin": 52.193
+      },
+      {
+        "p": "es",
+        "inicio": 52.193,
+        "fin": 52.362
+      },
+      {
+        "p": "que",
+        "inicio": 52.362,
+        "fin": 52.588
+      },
+      {
+        "p": "tu",
+        "inicio": 52.588,
+        "fin": 52.758
+      },
+      {
+        "p": "cuerpo",
+        "inicio": 52.758,
+        "fin": 53.153
+      },
+      {
+        "p": "todavía",
+        "inicio": 53.153,
+        "fin": 53.605
+      },
+      {
+        "p": "no",
+        "inicio": 53.605,
+        "fin": 53.774
+      },
+      {
+        "p": "se",
+        "inicio": 53.774,
+        "fin": 53.944
+      },
+      {
+        "p": "rinde.",
+        "inicio": 53.944,
+        "fin": 54.283
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "texto": "No puedes caminar.",
+    "inicio": 54.453,
+    "fin": 55.669,
+    "palabras": [
+      {
+        "p": "No",
+        "inicio": 54.503,
+        "fin": 54.689
+      },
+      {
+        "p": "puedes",
+        "inicio": 54.689,
+        "fin": 55.123
+      },
+      {
+        "p": "caminar.",
+        "inicio": 55.123,
+        "fin": 55.619
+      }
+    ]
+  },
+  {
+    "n": 23,
+    "texto": "Casi no puedes hablar.",
+    "inicio": 55.789,
+    "fin": 57.303,
+    "palabras": [
+      {
+        "p": "Casi",
+        "inicio": 55.839,
+        "fin": 56.16
+      },
+      {
+        "p": "no",
+        "inicio": 56.16,
+        "fin": 56.353
+      },
+      {
+        "p": "puedes",
+        "inicio": 56.353,
+        "fin": 56.803
+      },
+      {
+        "p": "hablar.",
+        "inicio": 56.803,
+        "fin": 57.253
+      }
+    ]
+  },
+  {
+    "n": 24,
+    "texto": "Así que te arrastras.",
+    "inicio": 57.423,
+    "fin": 58.725,
+    "palabras": [
+      {
+        "p": "Así",
+        "inicio": 57.473,
+        "fin": 57.702
+      },
+      {
+        "p": "que",
+        "inicio": 57.702,
+        "fin": 57.931
+      },
+      {
+        "p": "te",
+        "inicio": 57.931,
+        "fin": 58.103
+      },
+      {
+        "p": "arrastras.",
+        "inicio": 58.103,
+        "fin": 58.675
+      }
+    ]
+  },
+  {
+    "n": 25,
+    "texto": "Metro a metro, por la nieve, durante días.",
+    "inicio": 58.845,
+    "fin": 61.234,
+    "palabras": [
+      {
+        "p": "Metro",
+        "inicio": 58.895,
+        "fin": 59.238
+      },
+      {
+        "p": "a",
+        "inicio": 59.238,
+        "fin": 59.353
+      },
+      {
+        "p": "metro,",
+        "inicio": 59.353,
+        "fin": 59.696
+      },
+      {
+        "p": "por",
+        "inicio": 59.696,
+        "fin": 59.925
+      },
+      {
+        "p": "la",
+        "inicio": 59.925,
+        "fin": 60.097
+      },
+      {
+        "p": "nieve,",
+        "inicio": 60.097,
+        "fin": 60.44
+      },
+      {
+        "p": "durante",
+        "inicio": 60.44,
+        "fin": 60.898
+      },
+      {
+        "p": "días.",
+        "inicio": 60.898,
+        "fin": 61.184
+      }
+    ]
+  },
+  {
+    "n": 26,
+    "texto": "Comes raíces, huesos y pescado crudo.",
+    "inicio": 61.354,
+    "fin": 63.679,
+    "palabras": [
+      {
+        "p": "Comes",
+        "inicio": 61.404,
+        "fin": 61.775
+      },
+      {
+        "p": "raíces,",
+        "inicio": 61.775,
+        "fin": 62.208
+      },
+      {
+        "p": "huesos",
+        "inicio": 62.208,
+        "fin": 62.64
+      },
+      {
+        "p": "y",
+        "inicio": 62.64,
+        "fin": 62.764
+      },
+      {
+        "p": "pescado",
+        "inicio": 62.764,
+        "fin": 63.258
+      },
+      {
+        "p": "crudo.",
+        "inicio": 63.258,
+        "fin": 63.629
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "texto": "Duermes junto al fuego que apenas logras encender.",
+    "inicio": 63.799,
+    "fin": 66.679,
+    "palabras": [
+      {
+        "p": "Duermes",
+        "inicio": 63.849,
+        "fin": 64.294
+      },
+      {
+        "p": "junto",
+        "inicio": 64.294,
+        "fin": 64.628
+      },
+      {
+        "p": "al",
+        "inicio": 64.628,
+        "fin": 64.795
+      },
+      {
+        "p": "fuego",
+        "inicio": 64.795,
+        "fin": 65.128
+      },
+      {
+        "p": "que",
+        "inicio": 65.128,
+        "fin": 65.351
+      },
+      {
+        "p": "apenas",
+        "inicio": 65.351,
+        "fin": 65.74
+      },
+      {
+        "p": "logras",
+        "inicio": 65.74,
+        "fin": 66.129
+      },
+      {
+        "p": "encender.",
+        "inicio": 66.129,
+        "fin": 66.629
+      }
+    ]
+  },
+  {
+    "n": 28,
+    "texto": "Cada metro tiene un solo motor: encontrar al hombre que te enterró.",
+    "inicio": 66.799,
+    "fin": 70.405,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 66.849,
+        "fin": 67.115
+      },
+      {
+        "p": "metro",
+        "inicio": 67.115,
+        "fin": 67.434
+      },
+      {
+        "p": "tiene",
+        "inicio": 67.434,
+        "fin": 67.752
+      },
+      {
+        "p": "un",
+        "inicio": 67.752,
+        "fin": 67.912
+      },
+      {
+        "p": "solo",
+        "inicio": 67.912,
+        "fin": 68.177
+      },
+      {
+        "p": "motor:",
+        "inicio": 68.177,
+        "fin": 68.496
+      },
+      {
+        "p": "encontrar",
+        "inicio": 68.496,
+        "fin": 69.027
+      },
+      {
+        "p": "al",
+        "inicio": 69.027,
+        "fin": 69.186
+      },
+      {
+        "p": "hombre",
+        "inicio": 69.186,
+        "fin": 69.558
+      },
+      {
+        "p": "que",
+        "inicio": 69.558,
+        "fin": 69.77
+      },
+      {
+        "p": "te",
+        "inicio": 69.77,
+        "fin": 69.93
+      },
+      {
+        "p": "enterró.",
+        "inicio": 69.93,
+        "fin": 70.355
+      }
+    ]
+  },
+  {
+    "n": 29,
+    "texto": "Y justo cuando logras ponerte de pie…",
+    "inicio": 70.525,
+    "fin": 72.637,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 70.575,
+        "fin": 70.683
+      },
+      {
+        "p": "justo",
+        "inicio": 70.683,
+        "fin": 71.01
+      },
+      {
+        "p": "cuando",
+        "inicio": 71.01,
+        "fin": 71.39
+      },
+      {
+        "p": "logras",
+        "inicio": 71.39,
+        "fin": 71.771
+      },
+      {
+        "p": "ponerte",
+        "inicio": 71.771,
+        "fin": 72.206
+      },
+      {
+        "p": "de",
+        "inicio": 72.206,
+        "fin": 72.369
+      },
+      {
+        "p": "pie…",
+        "inicio": 72.369,
+        "fin": 72.587
+      }
+    ]
+  },
+  {
+    "n": 30,
+    "texto": "escuchas caballos detrás de ti.",
+    "inicio": 72.987,
+    "fin": 75.035,
+    "palabras": [
+      {
+        "p": "escuchas",
+        "inicio": 73.037,
+        "fin": 73.602
+      },
+      {
+        "p": "caballos",
+        "inicio": 73.602,
+        "fin": 74.168
+      },
+      {
+        "p": "detrás",
+        "inicio": 74.168,
+        "fin": 74.608
+      },
+      {
+        "p": "de",
+        "inicio": 74.608,
+        "fin": 74.796
+      },
+      {
+        "p": "ti.",
+        "inicio": 74.796,
+        "fin": 74.985
+      }
+    ]
+  },
+  {
+    "n": 31,
+    "texto": "Son los mismos que lanzaron las flechas aquella mañana.",
+    "inicio": 75.155,
+    "fin": 78.099,
+    "palabras": [
+      {
+        "p": "Son",
+        "inicio": 75.205,
+        "fin": 75.411
+      },
+      {
+        "p": "los",
+        "inicio": 75.411,
+        "fin": 75.618
+      },
+      {
+        "p": "mismos",
+        "inicio": 75.618,
+        "fin": 75.98
+      },
+      {
+        "p": "que",
+        "inicio": 75.98,
+        "fin": 76.187
+      },
+      {
+        "p": "lanzaron",
+        "inicio": 76.187,
+        "fin": 76.653
+      },
+      {
+        "p": "las",
+        "inicio": 76.653,
+        "fin": 76.859
+      },
+      {
+        "p": "flechas",
+        "inicio": 76.859,
+        "fin": 77.273
+      },
+      {
+        "p": "aquella",
+        "inicio": 77.273,
+        "fin": 77.687
+      },
+      {
+        "p": "mañana.",
+        "inicio": 77.687,
+        "fin": 78.049
+      }
+    ]
+  },
+  {
+    "n": 32,
+    "texto": "Se trata de El renacido, una historia de supervivencia basada en hechos reales.",
+    "inicio": 78.219,
+    "fin": 82.571,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 78.269,
+        "fin": 78.432
+      },
+      {
+        "p": "trata",
+        "inicio": 78.432,
+        "fin": 78.759
+      },
+      {
+        "p": "de",
+        "inicio": 78.759,
+        "fin": 78.923
+      },
+      {
+        "p": "El",
+        "inicio": 78.923,
+        "fin": 79.086
+      },
+      {
+        "p": "renacido,",
+        "inicio": 79.086,
+        "fin": 79.577
+      },
+      {
+        "p": "una",
+        "inicio": 79.577,
+        "fin": 79.795
+      },
+      {
+        "p": "historia",
+        "inicio": 79.795,
+        "fin": 80.286
+      },
+      {
+        "p": "de",
+        "inicio": 80.286,
+        "fin": 80.449
+      },
+      {
+        "p": "supervivencia",
+        "inicio": 80.449,
+        "fin": 81.212
+      },
+      {
+        "p": "basada",
+        "inicio": 81.212,
+        "fin": 81.594
+      },
+      {
+        "p": "en",
+        "inicio": 81.594,
+        "fin": 81.757
+      },
+      {
+        "p": "hechos",
+        "inicio": 81.757,
+        "fin": 82.139
+      },
+      {
+        "p": "reales.",
+        "inicio": 82.139,
+        "fin": 82.521
+      }
+    ]
+  },
+  {
+    "n": 33,
+    "texto": "Si fueras tú, ¿usarías tus últimas fuerzas para volver a casa, o para hacer justicia?",
+    "inicio": 82.691,
+    "fin": 87.32,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 82.741,
+        "fin": 82.906
+      },
+      {
+        "p": "fueras",
+        "inicio": 82.906,
+        "fin": 83.293
+      },
+      {
+        "p": "tú,",
+        "inicio": 83.293,
+        "fin": 83.459
+      },
+      {
+        "p": "¿usarías",
+        "inicio": 83.459,
+        "fin": 83.901
+      },
+      {
+        "p": "tus",
+        "inicio": 83.901,
+        "fin": 84.122
+      },
+      {
+        "p": "últimas",
+        "inicio": 84.122,
+        "fin": 84.563
+      },
+      {
+        "p": "fuerzas",
+        "inicio": 84.563,
+        "fin": 85.005
+      },
+      {
+        "p": "para",
+        "inicio": 85.005,
+        "fin": 85.282
+      },
+      {
+        "p": "volver",
+        "inicio": 85.282,
+        "fin": 85.668
+      },
+      {
+        "p": "a",
+        "inicio": 85.668,
+        "fin": 85.779
+      },
+      {
+        "p": "casa,",
+        "inicio": 85.779,
+        "fin": 86.055
+      },
+      {
+        "p": "o",
+        "inicio": 86.055,
+        "fin": 86.165
+      },
+      {
+        "p": "para",
+        "inicio": 86.165,
+        "fin": 86.441
+      },
+      {
+        "p": "hacer",
+        "inicio": 86.441,
+        "fin": 86.773
+      },
+      {
+        "p": "justicia?",
+        "inicio": 86.773,
+        "fin": 87.27
+      }
+    ]
+  }
+]

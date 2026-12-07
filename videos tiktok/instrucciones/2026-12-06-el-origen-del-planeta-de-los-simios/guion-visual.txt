@@ -1,0 +1,111 @@
+GUION VISUAL
+El origen del planeta de los simios (2011) / Duración aprox. 1:31 / Ciencia ficción, acción, drama / 13 escenas
+
+PALETA: acento #E08A2E (ámbar de ojos de chimpancé), oscuro #1E2B2A (verde bosque nocturno), claro #EDE6D6 (marfil de laboratorio) · PORTAL: #7FD1B9, #F2C14E, #9B7FD1
+RITMO: un cambio visual cada 2,2 s (ciencia ficción con drama)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (protagonista ancla): chimpancé de pelaje café oscuro (#3E2A1E), cara y manos color piel clara (#C9A27E), ojos ámbar brillantes (#E08A2E) muy expresivos. Cría pequeña en escenas 2-4; joven adulto desde la escena 5. Desde la escena 5 usa un suéter de lana verde musgo (#5E7A4A) con un bolsillo; en el refugio (escenas 10-12) sin suéter. Diseño original, sin parecido con personajes de otras películas.
+- CIENTÍFICO: hombre adulto de unos 35 años, piel clara (#E6C3A3), pelo castaño corto despeinado, barba de pocos días, bata blanca sobre camisa celeste (#8FB7D6), lentes de marco fino. Original.
+- ABUELO: hombre adulto de unos 70 años, piel clara, pelo blanco ralo, cárdigan mostaza (#C9A23A), pantalón gris. Original.
+- VECINO: hombre adulto de unos 45 años, piel clara rojiza, calvo, polera azul marino (#2A3A5C), ceño fruncido. Original.
+- GUARDIA: hombre adulto joven, piel clara, pelo negro con gel, uniforme gris (#6E7470), sostiene una manguera (nunca apunta a una persona). Original.
+- ORANGUTÁN: orangután viejo, pelaje naranja rojizo (#B5562A), cara ancha y calmada, ojos pequeños y sabios. Original.
+- ESPECTADOR: silueta humana de espaldas en la sala de cine, solo al inicio y al final.
+
+ELEMENTOS RECURRENTES
+- Ventana redonda del ático: ventana circular con marco de madera blanca, vista a un árbol grande; escenas 5, 6, 8 y 12 (en la 12, una ventana alta con barrotes recuerda su forma). Idéntica cada vez.
+- Frasco del remedio: frasco de vidrio con líquido ámbar (#E08A2E) y tapa blanca; escenas 2, 3 y 7.
+- Piano vertical café: escenas 7 y 8.
+
+VOZ: "Imagina que eres un chimpancé… que piensa mejor que cualquier humano."
+ESCENA 1 | 0:00-0:05 | SALA DE CINE
+a) Sala oscura, Espectador de espaldas; la pantalla muestra a TÚ en primer plano, ojos ámbar brillando. b) Zoom a la pantalla.
+ESCALA: persona 1,75 m, butaca 1,1 m.
+FOCO: sí
+CORTE: portal
+MÚSICA: tema
+
+VOZ: "Naciste en un laboratorio de San Francisco. Ahí prueban un remedio nuevo contra el Alzheimer."
+ESCENA 2 | 0:05-0:12 | LABORATORIO
+a) Pasillo blanco con jaulas limpias y luces frías. b) TÚ, cría pequeña, envuelto en una manta celeste dentro de una incubadora. c) Frasco del remedio en una bandeja.
+CABECERA: SAN FRANCISCO · LABORATORIO
+LUGAR: marfil, celeste frío y gris acero.
+MÚSICA: calma
+
+VOZ: "Tu madre lo recibió antes de que nacieras. Por eso el remedio ya está en tu cerebro."
+ESCENA 3 | 0:12-0:18 | CEREBRO
+a) Chimpancé hembra adulta en una jaula, mirando con ternura. b) Silueta de la cabeza de TÚ con un cerebro dibujado que se ilumina en ámbar.
+FICHA: REMEDIO / YA ESTÁ EN TI
+LUGAR: marfil y ámbar.
+
+VOZ: "Pero un día… el ensayo se cancela y ordenan sacrificar a todos los chimpancés. Un científico no lo soporta y te esconde en una caja."
+ESCENA 4 | 0:18-0:27 | LABORATORIO DE NOCHE
+a) Un timbre rojo y una luz de alarma en el techo. b) Jaulas vacías con las puertas abiertas. c) El CIENTÍFICO mete a TÚ (cría) en una caja de cartón con agujeros. d) El CIENTÍFICO sale por una puerta trasera, abrazando la caja.
+ETIQUETA: hombre de bata → CIENTÍFICO / EL QUE TE SALVA
+FOCO: sí
+MÚSICA: tension
+REACCIÓN: primer plano de TÚ asomando los ojos por un agujero de la caja.
+
+VOZ: "Te lleva a su casa, con su padre enfermo. Ahí creces como uno más de la familia."
+ESCENA 5 | 0:27-0:33 | CASA
+a) Casa de madera de dos pisos con un árbol enorme al lado. b) El ABUELO te mira con una sonrisa confundida. c) TÚ, ya joven con suéter verde, frente a la ventana redonda del ático.
+CABECERA: CASA FAMILIAR · AÑOS DESPUÉS
+ETIQUETA: hombre de cárdigan → ABUELO / ALZHEIMER
+CORTE: portal
+LUGAR: mostaza, verde musgo y madera café.
+MÚSICA: calma
+
+VOZ: "Aprendes señas, resuelves juegos y comes en la mesa. A los tres años, resuelves acertijos que muchos adultos no resuelven."
+ESCENA 6 | 0:33-0:42 | COCINA Y ÁTICO
+a) TÚ hace señas con las manos al CIENTÍFICO. b) TÚ arma en segundos una torre de bloques de colores. c) TÚ sentado a la mesa con una cuchara, junto al ABUELO. d) El CIENTÍFICO con la boca abierta.
+REACCIÓN: primer plano del CIENTÍFICO, sorprendido.
+
+VOZ: "Y el científico hace algo prohibido. Le da el mismo remedio a su padre. El abuelo vuelve a tocar el piano. Vuelve a recordar tu nombre."
+ESCENA 7 | 0:42-0:51 | SALA
+a) El CIENTÍFICO llena una jeringa del frasco del remedio. b) El ABUELO, de noche, mira un vaso de agua. c) Por la mañana, el ABUELO toca el piano vertical. d) El ABUELO te señala y sonríe; TÚ lo abrazas.
+FICHA: RESULTADO / LA MEMORIA VUELVE
+LUGAR: ámbar cálido, café y verde musgo.
+MÚSICA: tema
+
+VOZ: "Y lo peor es que la enfermedad regresa, más fuerte que antes. Una mañana, el abuelo confundido sube al auto del vecino."
+ESCENA 8 | 0:51-0:59 | CALLE
+a) El piano cerrado, con polvo. b) El ABUELO en pijama, en la calle, mirando a todos lados. c) El ABUELO sentado al volante de un auto rojo estacionado.
+FOCO: sí
+MÚSICA: tension
+LUGAR: gris asfalto, rojo auto y verde césped.
+
+VOZ: "El vecino le grita y lo empuja. Tú lo ves desde la ventana… y saltas a defenderlo."
+ESCENA 9 | 0:59-1:06 | VENTANA
+a) El VECINO grita y sacude un dedo frente al ABUELO. b) TÚ, detrás de la ventana redonda del ático, aprieta las manos contra el vidrio. c) TÚ salta desde el techo hacia la calle (silueta en el aire).
+FOCO: sí
+MÚSICA: panico
+REACCIÓN: primer plano de TÚ, ojos ámbar muy abiertos.
+
+VOZ: "Lo que no sabes es que una sola mordida cambia todo. Un juez te encierra en un refugio para primates."
+ESCENA 10 | 1:06-1:13 | REFUGIO
+a) Corte a negro con un grito. b) Una camioneta blanca se aleja por la carretera. c) Puerta metálica del refugio que se cierra con un golpe.
+CABECERA: REFUGIO DE PRIMATES · CERRADO
+CORTE: portal
+MÚSICA: silencio
+LUGAR: gris cemento, verde oscuro y blanco sucio.
+
+VOZ: "Jaulas de cemento, un guardia cruel y una manguera de agua helada. Los otros simios no te quieren. No saben hablar. No saben quién eres."
+ESCENA 11 | 1:13-1:23 | JAULAS
+a) Pasillo de jaulas de cemento bajo luces de tubo. b) El GUARDIA abre una llave de agua; el chorro golpea el suelo junto a TÚ. c) Varios chimpancés te miran desde el fondo de la jaula, de brazos cruzados. d) TÚ, sin suéter, sentado solo en una esquina.
+ETIQUETA: hombre de uniforme → GUARDIA / CRUEL
+REACCIÓN: primer plano de TÚ, temblando.
+
+VOZ: "Así que observas en silencio. Descubres quién manda y quién obedece. Y justo cuando crees que estás solo… un orangután viejo te responde con señas."
+ESCENA 12 | 1:23-1:33 | PATIO DEL REFUGIO
+a) TÚ mira por una ventana alta con barrotes. b) Un chimpancé grande come primero; los demás esperan. c) El ORANGUTÁN en la jaula de al lado levanta la mano. d) El ORANGUTÁN hace una seña; TÚ abre los ojos de golpe.
+ETIQUETA: orangután → EL ÚNICO QUE TE ENTIENDE
+FOCO: sí
+MÚSICA: tension
+
+VOZ: "Se trata de El origen del planeta de los simios, la película que muestra cómo empezó todo. Si fueras tú, ¿volverías a casa con quienes te criaron… o te quedarías con los tuyos?"
+ESCENA 13 | 1:33-1:43 | SALA DE CINE
+a) La pantalla se funde en ámbar. b) Sala oscura, Espectador de espaldas; tarjeta de título EL ORIGEN DEL PLANETA DE LOS SIMIOS (2011).
+CORTE: portal
+MÚSICA: tema

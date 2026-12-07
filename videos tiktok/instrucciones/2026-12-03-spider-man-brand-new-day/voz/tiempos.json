@@ -1,0 +1,1337 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que eres el héroe que protege Nueva York, pero nadie sabe que eres tú.",
+    "inicio": 0.0,
+    "fin": 4.203,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.476
+      },
+      {
+        "p": "que",
+        "inicio": 0.476,
+        "fin": 0.689
+      },
+      {
+        "p": "eres",
+        "inicio": 0.689,
+        "fin": 0.956
+      },
+      {
+        "p": "el",
+        "inicio": 0.956,
+        "fin": 1.116
+      },
+      {
+        "p": "héroe",
+        "inicio": 1.116,
+        "fin": 1.435
+      },
+      {
+        "p": "que",
+        "inicio": 1.435,
+        "fin": 1.648
+      },
+      {
+        "p": "protege",
+        "inicio": 1.648,
+        "fin": 2.075
+      },
+      {
+        "p": "Nueva",
+        "inicio": 2.075,
+        "fin": 2.394
+      },
+      {
+        "p": "York,",
+        "inicio": 2.394,
+        "fin": 2.661
+      },
+      {
+        "p": "pero",
+        "inicio": 2.661,
+        "fin": 2.927
+      },
+      {
+        "p": "nadie",
+        "inicio": 2.927,
+        "fin": 3.247
+      },
+      {
+        "p": "sabe",
+        "inicio": 3.247,
+        "fin": 3.513
+      },
+      {
+        "p": "que",
+        "inicio": 3.513,
+        "fin": 3.726
+      },
+      {
+        "p": "eres",
+        "inicio": 3.726,
+        "fin": 3.993
+      },
+      {
+        "p": "tú.",
+        "inicio": 3.993,
+        "fin": 4.153
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Tus seres queridos ya no te recuerdan.",
+    "inicio": 4.323,
+    "fin": 6.627,
+    "palabras": [
+      {
+        "p": "Tus",
+        "inicio": 4.373,
+        "fin": 4.605
+      },
+      {
+        "p": "seres",
+        "inicio": 4.605,
+        "fin": 4.953
+      },
+      {
+        "p": "queridos",
+        "inicio": 4.953,
+        "fin": 5.475
+      },
+      {
+        "p": "ya",
+        "inicio": 5.475,
+        "fin": 5.649
+      },
+      {
+        "p": "no",
+        "inicio": 5.649,
+        "fin": 5.823
+      },
+      {
+        "p": "te",
+        "inicio": 5.823,
+        "fin": 5.997
+      },
+      {
+        "p": "recuerdan.",
+        "inicio": 5.997,
+        "fin": 6.577
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Viven sin ti, y tú sin ellos.",
+    "inicio": 6.747,
+    "fin": 8.453,
+    "palabras": [
+      {
+        "p": "Viven",
+        "inicio": 6.797,
+        "fin": 7.141
+      },
+      {
+        "p": "sin",
+        "inicio": 7.141,
+        "fin": 7.37
+      },
+      {
+        "p": "ti,",
+        "inicio": 7.37,
+        "fin": 7.543
+      },
+      {
+        "p": "y",
+        "inicio": 7.543,
+        "fin": 7.657
+      },
+      {
+        "p": "tú",
+        "inicio": 7.657,
+        "fin": 7.83
+      },
+      {
+        "p": "sin",
+        "inicio": 7.83,
+        "fin": 8.059
+      },
+      {
+        "p": "ellos.",
+        "inicio": 8.059,
+        "fin": 8.403
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Lo hiciste para salvar al mundo.",
+    "inicio": 8.573,
+    "fin": 10.493,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 8.623,
+        "fin": 8.794
+      },
+      {
+        "p": "hiciste",
+        "inicio": 8.794,
+        "fin": 9.249
+      },
+      {
+        "p": "para",
+        "inicio": 9.249,
+        "fin": 9.533
+      },
+      {
+        "p": "salvar",
+        "inicio": 9.533,
+        "fin": 9.931
+      },
+      {
+        "p": "al",
+        "inicio": 9.931,
+        "fin": 10.102
+      },
+      {
+        "p": "mundo.",
+        "inicio": 10.102,
+        "fin": 10.443
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Y el precio fue tu propia historia.",
+    "inicio": 10.613,
+    "fin": 12.619,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 10.663,
+        "fin": 10.772
+      },
+      {
+        "p": "el",
+        "inicio": 10.772,
+        "fin": 10.936
+      },
+      {
+        "p": "precio",
+        "inicio": 10.936,
+        "fin": 11.317
+      },
+      {
+        "p": "fue",
+        "inicio": 11.317,
+        "fin": 11.534
+      },
+      {
+        "p": "tu",
+        "inicio": 11.534,
+        "fin": 11.698
+      },
+      {
+        "p": "propia",
+        "inicio": 11.698,
+        "fin": 12.079
+      },
+      {
+        "p": "historia.",
+        "inicio": 12.079,
+        "fin": 12.569
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Cada noche sales a la calle.",
+    "inicio": 12.739,
+    "fin": 14.488,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 12.789,
+        "fin": 13.083
+      },
+      {
+        "p": "noche",
+        "inicio": 13.083,
+        "fin": 13.437
+      },
+      {
+        "p": "sales",
+        "inicio": 13.437,
+        "fin": 13.79
+      },
+      {
+        "p": "a",
+        "inicio": 13.79,
+        "fin": 13.908
+      },
+      {
+        "p": "la",
+        "inicio": 13.908,
+        "fin": 14.085
+      },
+      {
+        "p": "calle.",
+        "inicio": 14.085,
+        "fin": 14.438
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "La ciudad te admira…",
+    "inicio": 14.608,
+    "fin": 15.973,
+    "palabras": [
+      {
+        "p": "La",
+        "inicio": 14.658,
+        "fin": 14.848
+      },
+      {
+        "p": "ciudad",
+        "inicio": 14.848,
+        "fin": 15.291
+      },
+      {
+        "p": "te",
+        "inicio": 15.291,
+        "fin": 15.48
+      },
+      {
+        "p": "admira…",
+        "inicio": 15.48,
+        "fin": 15.923
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "sin saber quién eres.",
+    "inicio": 16.323,
+    "fin": 17.646,
+    "palabras": [
+      {
+        "p": "sin",
+        "inicio": 16.373,
+        "fin": 16.606
+      },
+      {
+        "p": "saber",
+        "inicio": 16.606,
+        "fin": 16.956
+      },
+      {
+        "p": "quién",
+        "inicio": 16.956,
+        "fin": 17.305
+      },
+      {
+        "p": "eres.",
+        "inicio": 17.305,
+        "fin": 17.596
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "La gente aplaude al héroe, pero nadie siente lo mismo por ti.",
+    "inicio": 17.766,
+    "fin": 21.051,
+    "palabras": [
+      {
+        "p": "La",
+        "inicio": 17.816,
+        "fin": 17.975
+      },
+      {
+        "p": "gente",
+        "inicio": 17.975,
+        "fin": 18.294
+      },
+      {
+        "p": "aplaude",
+        "inicio": 18.294,
+        "fin": 18.719
+      },
+      {
+        "p": "al",
+        "inicio": 18.719,
+        "fin": 18.878
+      },
+      {
+        "p": "héroe,",
+        "inicio": 18.878,
+        "fin": 19.196
+      },
+      {
+        "p": "pero",
+        "inicio": 19.196,
+        "fin": 19.462
+      },
+      {
+        "p": "nadie",
+        "inicio": 19.462,
+        "fin": 19.78
+      },
+      {
+        "p": "siente",
+        "inicio": 19.78,
+        "fin": 20.152
+      },
+      {
+        "p": "lo",
+        "inicio": 20.152,
+        "fin": 20.311
+      },
+      {
+        "p": "mismo",
+        "inicio": 20.311,
+        "fin": 20.63
+      },
+      {
+        "p": "por",
+        "inicio": 20.63,
+        "fin": 20.842
+      },
+      {
+        "p": "ti.",
+        "inicio": 20.842,
+        "fin": 21.001
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Eres el héroe de todos.",
+    "inicio": 21.171,
+    "fin": 22.643,
+    "palabras": [
+      {
+        "p": "Eres",
+        "inicio": 21.221,
+        "fin": 21.52
+      },
+      {
+        "p": "el",
+        "inicio": 21.52,
+        "fin": 21.699
+      },
+      {
+        "p": "héroe",
+        "inicio": 21.699,
+        "fin": 22.056
+      },
+      {
+        "p": "de",
+        "inicio": 22.056,
+        "fin": 22.235
+      },
+      {
+        "p": "todos.",
+        "inicio": 22.235,
+        "fin": 22.593
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Y, al mismo tiempo, un extraño para todos.",
+    "inicio": 22.763,
+    "fin": 25.174,
+    "palabras": [
+      {
+        "p": "Y,",
+        "inicio": 22.813,
+        "fin": 22.929
+      },
+      {
+        "p": "al",
+        "inicio": 22.929,
+        "fin": 23.102
+      },
+      {
+        "p": "mismo",
+        "inicio": 23.102,
+        "fin": 23.449
+      },
+      {
+        "p": "tiempo,",
+        "inicio": 23.449,
+        "fin": 23.853
+      },
+      {
+        "p": "un",
+        "inicio": 23.853,
+        "fin": 24.026
+      },
+      {
+        "p": "extraño",
+        "inicio": 24.026,
+        "fin": 24.489
+      },
+      {
+        "p": "para",
+        "inicio": 24.489,
+        "fin": 24.777
+      },
+      {
+        "p": "todos.",
+        "inicio": 24.777,
+        "fin": 25.124
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Pero un día aparece un enemigo que nadie logra entender.",
+    "inicio": 25.294,
+    "fin": 28.281,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 25.344,
+        "fin": 25.602
+      },
+      {
+        "p": "un",
+        "inicio": 25.602,
+        "fin": 25.756
+      },
+      {
+        "p": "día",
+        "inicio": 25.756,
+        "fin": 25.963
+      },
+      {
+        "p": "aparece",
+        "inicio": 25.963,
+        "fin": 26.375
+      },
+      {
+        "p": "un",
+        "inicio": 26.375,
+        "fin": 26.53
+      },
+      {
+        "p": "enemigo",
+        "inicio": 26.53,
+        "fin": 26.942
+      },
+      {
+        "p": "que",
+        "inicio": 26.942,
+        "fin": 27.148
+      },
+      {
+        "p": "nadie",
+        "inicio": 27.148,
+        "fin": 27.457
+      },
+      {
+        "p": "logra",
+        "inicio": 27.457,
+        "fin": 27.767
+      },
+      {
+        "p": "entender.",
+        "inicio": 27.767,
+        "fin": 28.231
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Ataca a la organización que se encarga de los desastres que dejan los superhéroes.",
+    "inicio": 28.401,
+    "fin": 32.795,
+    "palabras": [
+      {
+        "p": "Ataca",
+        "inicio": 28.451,
+        "fin": 28.765
+      },
+      {
+        "p": "a",
+        "inicio": 28.765,
+        "fin": 28.87
+      },
+      {
+        "p": "la",
+        "inicio": 28.87,
+        "fin": 29.027
+      },
+      {
+        "p": "organización",
+        "inicio": 29.027,
+        "fin": 29.708
+      },
+      {
+        "p": "que",
+        "inicio": 29.708,
+        "fin": 29.917
+      },
+      {
+        "p": "se",
+        "inicio": 29.917,
+        "fin": 30.074
+      },
+      {
+        "p": "encarga",
+        "inicio": 30.074,
+        "fin": 30.493
+      },
+      {
+        "p": "de",
+        "inicio": 30.493,
+        "fin": 30.65
+      },
+      {
+        "p": "los",
+        "inicio": 30.65,
+        "fin": 30.86
+      },
+      {
+        "p": "desastres",
+        "inicio": 30.86,
+        "fin": 31.384
+      },
+      {
+        "p": "que",
+        "inicio": 31.384,
+        "fin": 31.593
+      },
+      {
+        "p": "dejan",
+        "inicio": 31.593,
+        "fin": 31.907
+      },
+      {
+        "p": "los",
+        "inicio": 31.907,
+        "fin": 32.117
+      },
+      {
+        "p": "superhéroes.",
+        "inicio": 32.117,
+        "fin": 32.745
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Y lo peor es que tu propio cuerpo empieza a cambiar.",
+    "inicio": 32.915,
+    "fin": 35.71,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 32.965,
+        "fin": 33.069
+      },
+      {
+        "p": "lo",
+        "inicio": 33.069,
+        "fin": 33.224
+      },
+      {
+        "p": "peor",
+        "inicio": 33.224,
+        "fin": 33.484
+      },
+      {
+        "p": "es",
+        "inicio": 33.484,
+        "fin": 33.639
+      },
+      {
+        "p": "que",
+        "inicio": 33.639,
+        "fin": 33.846
+      },
+      {
+        "p": "tu",
+        "inicio": 33.846,
+        "fin": 34.002
+      },
+      {
+        "p": "propio",
+        "inicio": 34.002,
+        "fin": 34.364
+      },
+      {
+        "p": "cuerpo",
+        "inicio": 34.364,
+        "fin": 34.727
+      },
+      {
+        "p": "empieza",
+        "inicio": 34.727,
+        "fin": 35.142
+      },
+      {
+        "p": "a",
+        "inicio": 35.142,
+        "fin": 35.245
+      },
+      {
+        "p": "cambiar.",
+        "inicio": 35.245,
+        "fin": 35.66
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Algo dentro de ti evoluciona.",
+    "inicio": 35.83,
+    "fin": 37.643,
+    "palabras": [
+      {
+        "p": "Algo",
+        "inicio": 35.88,
+        "fin": 36.175
+      },
+      {
+        "p": "dentro",
+        "inicio": 36.175,
+        "fin": 36.589
+      },
+      {
+        "p": "de",
+        "inicio": 36.589,
+        "fin": 36.766
+      },
+      {
+        "p": "ti",
+        "inicio": 36.766,
+        "fin": 36.943
+      },
+      {
+        "p": "evoluciona.",
+        "inicio": 36.943,
+        "fin": 37.593
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Y no sabes hasta dónde va a llegar.",
+    "inicio": 37.763,
+    "fin": 39.875,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 37.813,
+        "fin": 37.928
+      },
+      {
+        "p": "no",
+        "inicio": 37.928,
+        "fin": 38.101
+      },
+      {
+        "p": "sabes",
+        "inicio": 38.101,
+        "fin": 38.446
+      },
+      {
+        "p": "hasta",
+        "inicio": 38.446,
+        "fin": 38.791
+      },
+      {
+        "p": "dónde",
+        "inicio": 38.791,
+        "fin": 39.136
+      },
+      {
+        "p": "va",
+        "inicio": 39.136,
+        "fin": 39.308
+      },
+      {
+        "p": "a",
+        "inicio": 39.308,
+        "fin": 39.423
+      },
+      {
+        "p": "llegar.",
+        "inicio": 39.423,
+        "fin": 39.825
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Nadie a tu alrededor lo nota.",
+    "inicio": 39.995,
+    "fin": 41.702,
+    "palabras": [
+      {
+        "p": "Nadie",
+        "inicio": 40.045,
+        "fin": 40.378
+      },
+      {
+        "p": "a",
+        "inicio": 40.378,
+        "fin": 40.489
+      },
+      {
+        "p": "tu",
+        "inicio": 40.489,
+        "fin": 40.655
+      },
+      {
+        "p": "alrededor",
+        "inicio": 40.655,
+        "fin": 41.209
+      },
+      {
+        "p": "lo",
+        "inicio": 41.209,
+        "fin": 41.375
+      },
+      {
+        "p": "nota.",
+        "inicio": 41.375,
+        "fin": 41.652
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "Tú sí.",
+    "inicio": 41.822,
+    "fin": 42.462,
+    "palabras": [
+      {
+        "p": "Tú",
+        "inicio": 41.872,
+        "fin": 42.142
+      },
+      {
+        "p": "sí.",
+        "inicio": 42.142,
+        "fin": 42.412
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Nadie te lo explica.",
+    "inicio": 42.582,
+    "fin": 43.862,
+    "palabras": [
+      {
+        "p": "Nadie",
+        "inicio": 42.632,
+        "fin": 42.986
+      },
+      {
+        "p": "te",
+        "inicio": 42.986,
+        "fin": 43.163
+      },
+      {
+        "p": "lo",
+        "inicio": 43.163,
+        "fin": 43.34
+      },
+      {
+        "p": "explica.",
+        "inicio": 43.34,
+        "fin": 43.812
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "texto": "Tienes que descubrirlo tú solo.",
+    "inicio": 43.982,
+    "fin": 45.731,
+    "palabras": [
+      {
+        "p": "Tienes",
+        "inicio": 44.032,
+        "fin": 44.404
+      },
+      {
+        "p": "que",
+        "inicio": 44.404,
+        "fin": 44.617
+      },
+      {
+        "p": "descubrirlo",
+        "inicio": 44.617,
+        "fin": 45.256
+      },
+      {
+        "p": "tú",
+        "inicio": 45.256,
+        "fin": 45.415
+      },
+      {
+        "p": "solo.",
+        "inicio": 45.415,
+        "fin": 45.681
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "texto": "Cada pelea te cuesta más.",
+    "inicio": 45.851,
+    "fin": 47.494,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 45.901,
+        "fin": 46.21
+      },
+      {
+        "p": "pelea",
+        "inicio": 46.21,
+        "fin": 46.58
+      },
+      {
+        "p": "te",
+        "inicio": 46.58,
+        "fin": 46.765
+      },
+      {
+        "p": "cuesta",
+        "inicio": 46.765,
+        "fin": 47.197
+      },
+      {
+        "p": "más.",
+        "inicio": 47.197,
+        "fin": 47.444
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "texto": "Cada victoria te deja más solo.",
+    "inicio": 47.614,
+    "fin": 49.555,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 47.664,
+        "fin": 47.961
+      },
+      {
+        "p": "victoria",
+        "inicio": 47.961,
+        "fin": 48.496
+      },
+      {
+        "p": "te",
+        "inicio": 48.496,
+        "fin": 48.674
+      },
+      {
+        "p": "deja",
+        "inicio": 48.674,
+        "fin": 48.971
+      },
+      {
+        "p": "más",
+        "inicio": 48.971,
+        "fin": 49.208
+      },
+      {
+        "p": "solo.",
+        "inicio": 49.208,
+        "fin": 49.505
+      }
+    ]
+  },
+  {
+    "n": 23,
+    "texto": "Lo que no sabes es que este enemigo no se parece a ninguno que hayas enfrentado.",
+    "inicio": 49.675,
+    "fin": 54.027,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 49.725,
+        "fin": 49.885
+      },
+      {
+        "p": "que",
+        "inicio": 49.885,
+        "fin": 50.097
+      },
+      {
+        "p": "no",
+        "inicio": 50.097,
+        "fin": 50.257
+      },
+      {
+        "p": "sabes",
+        "inicio": 50.257,
+        "fin": 50.576
+      },
+      {
+        "p": "es",
+        "inicio": 50.576,
+        "fin": 50.735
+      },
+      {
+        "p": "que",
+        "inicio": 50.735,
+        "fin": 50.948
+      },
+      {
+        "p": "este",
+        "inicio": 50.948,
+        "fin": 51.214
+      },
+      {
+        "p": "enemigo",
+        "inicio": 51.214,
+        "fin": 51.639
+      },
+      {
+        "p": "no",
+        "inicio": 51.639,
+        "fin": 51.798
+      },
+      {
+        "p": "se",
+        "inicio": 51.798,
+        "fin": 51.958
+      },
+      {
+        "p": "parece",
+        "inicio": 51.958,
+        "fin": 52.33
+      },
+      {
+        "p": "a",
+        "inicio": 52.33,
+        "fin": 52.436
+      },
+      {
+        "p": "ninguno",
+        "inicio": 52.436,
+        "fin": 52.861
+      },
+      {
+        "p": "que",
+        "inicio": 52.861,
+        "fin": 53.074
+      },
+      {
+        "p": "hayas",
+        "inicio": 53.074,
+        "fin": 53.393
+      },
+      {
+        "p": "enfrentado.",
+        "inicio": 53.393,
+        "fin": 53.977
+      }
+    ]
+  },
+  {
+    "n": 24,
+    "texto": "Tienes que decidir cuánto de ti estás dispuesto a perder.",
+    "inicio": 54.147,
+    "fin": 57.39,
+    "palabras": [
+      {
+        "p": "Tienes",
+        "inicio": 54.197,
+        "fin": 54.583
+      },
+      {
+        "p": "que",
+        "inicio": 54.583,
+        "fin": 54.804
+      },
+      {
+        "p": "decidir",
+        "inicio": 54.804,
+        "fin": 55.245
+      },
+      {
+        "p": "cuánto",
+        "inicio": 55.245,
+        "fin": 55.631
+      },
+      {
+        "p": "de",
+        "inicio": 55.631,
+        "fin": 55.796
+      },
+      {
+        "p": "ti",
+        "inicio": 55.796,
+        "fin": 55.962
+      },
+      {
+        "p": "estás",
+        "inicio": 55.962,
+        "fin": 56.292
+      },
+      {
+        "p": "dispuesto",
+        "inicio": 56.292,
+        "fin": 56.844
+      },
+      {
+        "p": "a",
+        "inicio": 56.844,
+        "fin": 56.954
+      },
+      {
+        "p": "perder.",
+        "inicio": 56.954,
+        "fin": 57.34
+      }
+    ]
+  },
+  {
+    "n": 25,
+    "texto": "Y cada decisión cuenta.",
+    "inicio": 57.51,
+    "fin": 59.046,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 57.56,
+        "fin": 57.685
+      },
+      {
+        "p": "cada",
+        "inicio": 57.685,
+        "fin": 57.997
+      },
+      {
+        "p": "decisión",
+        "inicio": 57.997,
+        "fin": 58.559
+      },
+      {
+        "p": "cuenta.",
+        "inicio": 58.559,
+        "fin": 58.996
+      }
+    ]
+  },
+  {
+    "n": 26,
+    "texto": "Y justo cuando crees tener el control…",
+    "inicio": 59.166,
+    "fin": 61.363,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 59.216,
+        "fin": 59.326
+      },
+      {
+        "p": "justo",
+        "inicio": 59.326,
+        "fin": 59.658
+      },
+      {
+        "p": "cuando",
+        "inicio": 59.658,
+        "fin": 60.044
+      },
+      {
+        "p": "crees",
+        "inicio": 60.044,
+        "fin": 60.375
+      },
+      {
+        "p": "tener",
+        "inicio": 60.375,
+        "fin": 60.706
+      },
+      {
+        "p": "el",
+        "inicio": 60.706,
+        "fin": 60.872
+      },
+      {
+        "p": "control…",
+        "inicio": 60.872,
+        "fin": 61.313
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "texto": "algo cambia para siempre.",
+    "inicio": 61.713,
+    "fin": 63.228,
+    "palabras": [
+      {
+        "p": "algo",
+        "inicio": 61.763,
+        "fin": 62.046
+      },
+      {
+        "p": "cambia",
+        "inicio": 62.046,
+        "fin": 62.442
+      },
+      {
+        "p": "para",
+        "inicio": 62.442,
+        "fin": 62.725
+      },
+      {
+        "p": "siempre.",
+        "inicio": 62.725,
+        "fin": 63.178
+      }
+    ]
+  },
+  {
+    "n": 28,
+    "texto": "Se trata de Spider-Man: Un nuevo día.",
+    "inicio": 63.348,
+    "fin": 65.524,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 63.398,
+        "fin": 63.576
+      },
+      {
+        "p": "trata",
+        "inicio": 63.576,
+        "fin": 63.932
+      },
+      {
+        "p": "de",
+        "inicio": 63.932,
+        "fin": 64.11
+      },
+      {
+        "p": "Spider-Man:",
+        "inicio": 64.11,
+        "fin": 64.703
+      },
+      {
+        "p": "Un",
+        "inicio": 64.703,
+        "fin": 64.881
+      },
+      {
+        "p": "nuevo",
+        "inicio": 64.881,
+        "fin": 65.237
+      },
+      {
+        "p": "día.",
+        "inicio": 65.237,
+        "fin": 65.474
+      }
+    ]
+  },
+  {
+    "n": 29,
+    "texto": "Si fueras tú, ¿seguirías siendo el héroe…",
+    "inicio": 65.644,
+    "fin": 67.692,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 65.694,
+        "fin": 65.844
+      },
+      {
+        "p": "fueras",
+        "inicio": 65.844,
+        "fin": 66.193
+      },
+      {
+        "p": "tú,",
+        "inicio": 66.193,
+        "fin": 66.343
+      },
+      {
+        "p": "¿seguirías",
+        "inicio": 66.343,
+        "fin": 66.843
+      },
+      {
+        "p": "siendo",
+        "inicio": 66.843,
+        "fin": 67.192
+      },
+      {
+        "p": "el",
+        "inicio": 67.192,
+        "fin": 67.342
+      },
+      {
+        "p": "héroe…",
+        "inicio": 67.342,
+        "fin": 67.642
+      }
+    ]
+  },
+  {
+    "n": 30,
+    "texto": "o volverías a ser solo una persona?",
+    "inicio": 68.042,
+    "fin": 70.154,
+    "palabras": [
+      {
+        "p": "o",
+        "inicio": 68.092,
+        "fin": 68.207
+      },
+      {
+        "p": "volverías",
+        "inicio": 68.207,
+        "fin": 68.782
+      },
+      {
+        "p": "a",
+        "inicio": 68.782,
+        "fin": 68.897
+      },
+      {
+        "p": "ser",
+        "inicio": 68.897,
+        "fin": 69.127
+      },
+      {
+        "p": "solo",
+        "inicio": 69.127,
+        "fin": 69.414
+      },
+      {
+        "p": "una",
+        "inicio": 69.414,
+        "fin": 69.644
+      },
+      {
+        "p": "persona?",
+        "inicio": 69.644,
+        "fin": 70.104
+      }
+    ]
+  }
+]

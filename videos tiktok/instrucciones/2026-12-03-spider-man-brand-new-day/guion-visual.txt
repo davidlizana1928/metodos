@@ -1,0 +1,93 @@
+GUION VISUAL
+Spider-Man: Un nuevo día (2026) / Duración aprox. 1:13 / Superhéroes, acción y drama / 9 escenas
+
+PALETA: acento #c8102e, oscuro #14213d, claro #f4f1de · PORTAL: #00e5ff, #ff2e9a, #ffd60a
+RITMO: un cambio visual cada 2 s (drama con tensión; cambios más rápidos en las peleas)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ, héroe ancla: silueta de pie o en cuclillas, siempre al centro del cuadro. Traje azul marino #1d3557 con placa roja #c8102e en forma de rayo en el pecho, sin emblema de araña, cinturón gris #6b7280. Piel canela, peinado corto oscuro. Ojos blancos grandes con pupila chica. Capa corta de la misma tela azul.
+- TÍA, rol de familia: silueta mayor, bata verde musgo #3d6b4f, pelo gris recogido, taza de café. Mira por la ventana sin reconocer al héroe.
+- EL EXTRAÑO, enemigo nuevo: silueta alta y delgada, capa de bandas violeta #5b2a86 y gris humo, contorno de luz violeta. Sin rostro visible, solo ojos amarillos #ffd60a.
+- ESPECTADOR, firma del canal: hombre adulto, chaqueta mostaza con capucha, siempre de espaldas o de perfil. Solo en la sala.
+
+ELEMENTOS RECURRENTES
+- Rayo rojo en el pecho del héroe: mismo tamaño y forma en todas las escenas; se enciende en las peleas.
+- Edificio de oficinas grises con ventanas cuadradas: aparece en la escena de la agencia y en el cierre de la ciudad. Idéntico cada vez.
+- Pantalla de cine: marco blanco y haz de luz desde el proyector arriba a la izquierda.
+
+VOZ: "Imagina que eres el héroe que protege Nueva York, pero nadie sabe que eres tú."
+
+ESCENA 1 | 0:00-0:07 | SALA DE CINE
+a) Plano medio del Espectador de espaldas en butaca carmesí, mirando la pantalla. b) Empuje de cámara lento hacia la pantalla; el portal se abre en el marco.
+ESCALA: butaca 0,9 m, persona 1,75 m, pantalla 3 m de ancho.
+FICHA: HÉROE NOCTURNO · 2 a 6 palabras (solo si aporta dato)
+MÚSICA: intro
+CORTE: portal
+TRANSICIÓN: a través de la pantalla
+
+ESCENA 2 | 0:07-0:14 | AZOTEA · NUEVA YORK
+a) Héroe de pie en el borde de una azotea, plano medio, capa ondeando. b) Vista de la ciudad en bandas de cielo violeta; el rayo rojo late. c) Primer plano de reacción del héroe al escuchar un ruido.
+CABECERA: NUEVA YORK · PRESENTE
+LUGAR: paleta azul noche #0b1d3a, #1d3557, #5b2a86, #f4f1de
+FOCO: no
+MÚSICA: tema
+CORTE: duro
+
+ESCENA 3 | 0:14-0:21 | CASA, VENTANA CÁLIDA
+a) La Tía de pie junto a la ventana, con taza de café; mira la calle sin reconocer a nadie. b) Plano medio de dos: el héroe afuera, al otro lado del vidrio, con la capa quieta. c) Inserto de la taza: el café deja de humear.
+ETIQUETA: TU TÍA → no te reconoce
+LUGAR: paleta naranja #d9822b, #7a4a2b, #f4f1de
+MÚSICA: calma
+CORTE: duro
+REACCIÓN: primer plano del héroe con la mirada baja
+
+ESCENA 4 | 0:21-0:29 | CALLE, MULTITUD
+a) Multitud de siluetas simples aplaudiendo, desde vista 3/4 de pie, sin detalles de rostro. b) El héroe pasa en el centro, plano medio, mirando al suelo. c) Temblor corto cuando el aplauso se vuelve ruido.
+FICHA: AMADO POR TODOS · la gente admira al héroe, no a ti
+LUGAR: paleta gris asfalto #3a3f4b, #6b7280, #f4f1de
+MÚSICA: tensión
+CORTE: duro
+FOCO: sí (en el héroe)
+
+ESCENA 5 | 0:29-0:37 | TÚNEL DEL PORTAL
+a) Remolino del portal en colores #00e5ff y #ff2e9a; el héroe cae y gira sin perder el centro del cuadro. b) Salida del remolino a una calle distinta. Sin texto en la imagen.
+LUGAR: paleta magenta #2a0a2e, #ff2e9a, #00e5ff
+MÚSICA: tensión
+CORTE: portal
+
+ESCENA 6 | 0:37-0:46 | EDIFICIO DE OFICINAS · EL EXTRAÑO
+a) Edificio de oficinas gris con ventanas cuadradas; de la puerta sale EL EXTRAÑO en silueta de capa violeta. b) Ojos amarillos encendidos; el héroe, en primer plano, retrocede un paso. c) Inserto del letrero de la agencia, sin texto legible en la imagen.
+CABECERA: CIUDAD · NOCHE SIGUIENTE
+ETIQUETA: EL EXTRAÑO → enemigo nuevo, patrón de crímenes raro
+LUGAR: paleta violeta #2b1a4a, #5b2a86, #ffd60a
+MÚSICA: pánico
+CORTE: duro
+REACCIÓN: primer plano de los ojos amarillos
+
+ESCENA 7 | 0:46-0:55 | PELEA EN LA AZOTEA
+a) Golpe de capa violeta contra el héroe; se ve el rayo rojo encendido. b) El héroe cae sobre una cornisa; squash y stretch en la caída. c) Temblor de la cámara en el impacto de la palabra "cuesta".
+FICHA: CADA PELEA · más costosa que la anterior
+LUGAR: paleta azul noche #0b1d3a, #c8102e, #5b2a86
+MÚSICA: pánico
+CORTE: duro
+FOCO: sí (en la escalada)
+
+ESCENA 8 | 0:55-1:03 | CUERPO QUE CAMBIA
+a) Primer plano del héroe; sus dedos se estiran y la piel se llena de bandas de luz violeta. b) Inserto de la placa roja que parpadea. c) El héroe mira sus manos en silencio.
+ESCALA: héroe 1,75 m, placa 12 cm
+MÚSICA: silencio (en la revelación del cambio)
+LUGAR: paleta oscura #14213d, #5b2a86, #c8102e
+CORTE: duro
+REACCIÓN: primer plano de las manos
+
+ESCENA 9 | 1:03-1:13 | SALA DE CINE (CIERRE)
+a) Regreso a la sala: el Espectador de espaldas, mirando la pantalla. b) En la pantalla, el héroe en la azotea mirando la ciudad, sin el Espectador dentro. c) Tarjeta del título entra en el marco: SPIDER-MAN: UN NUEVO DÍA. d) Pregunta final en voz: "Si fueras tú…"
+TARJETA DEL TÍTULO: banda oscura #14213d al 72 %, filete rojo #c8102e arriba, zona superior.
+LUGAR: paleta oscura #14213d, #f4f1de, #c8102e
+MÚSICA: final
+CORTE: portal (salida hacia la sala)
+TRANSICIÓN: a través de la pantalla
+SILENCIO: sí, último segundo con avance lento del haz del proyector
+
+NADA DEL DESENLACE en la imagen. Ninguna escena muestra la resolución del conflicto.

@@ -1,0 +1,53 @@
+GUION VISUAL
+Dunkerque (2017) / Duración aprox. 1:22 / Bélica, drama / 10 escenas
+
+PALETA: acento #c8a24a, oscuro #1b2a33, claro #e9e4d4 · PORTAL: #3ad0c8, #ff4fa3, #9b6bff
+RITMO: un cambio visual cada 2 s
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (soldado, protagonista ancla): uniforme caqui #7b7158, casco de acero #4b4f52, piel #c68f67, pelo corto oscuro, vendaje gris en el brazo izquierdo. Siempre al centro del cuadro.
+- PILOTO: casco de cuero #2e2a26, gafas redondas, chaqueta marrón #6b4a2e. Aparece en cielo y en un plano de cabina.
+- CIVIL DEL BOTE: sombrero de paja #d8c08a, camisa azul desgastada #3c6e91, botas negras. Aparece solo en el mar.
+- ENEMIGO (fuera de cuadro o sombra): silueta en gris #5a5f66, sin rostro visible.
+
+ELEMENTOS RECURRENTES
+- Reloj de bolsillo de latón #b08d57: aparece al presentar cada reloj (semana, día, hora). Mismo tamaño, misma tapa abierta.
+- Muelle de madera largo: fondo de escenas 2 a 4, con postes y tablones claros.
+- Fila de soldados de espaldas: siempre detrás de ti, tres cabezas con casco, sin rostros.
+
+VOZ: "Imagina que eres un soldado atrapado en una playa, con el mar a tu espalda."
+ESCENA 1 | 0:00-0:08 | Sala de cine
+a) Sala vacía, butacas carmesí. Espectador de espaldas mirando la pantalla. b) Pantalla muestra la playa al amanecer. c) Cámara entra a la pantalla (portal). FICHA: no. FOCO: no.
+
+ESCENA 2 | 0:08-0:16 | Playa de Dunkerque
+a) TÚ de frente, el mar a la espalda, en plano medio. b) Empuje lento de cámara. c) Enemigo en la sombra al fondo. ETIQUETA: TÚ → SOLDADO ATRAPADO. CABECERA: PLAYA DEL NORTE DE FRANCIA · 1940. CORTE: portal.
+
+ESCENA 3 | 0:16-0:24 | Playa, fila de soldados
+a) Plano general de la fila. b) TÚ mira hacia adelante, la fila no avanza. c) Pájaro de cielo gris. VOZ: "Pero el mar es poco profundo…" (banner "POCO PROFUNDO", sin sujetos tapados). LUGAR: paleta de 4 colores de arena y bruma.
+
+ESCENA 4 | 0:24-0:32 | Orilla con barcos lejanos
+a) Barcos grandes lejos, sin llegar a la orilla. b) Inserto de la arena y del agua poco profunda. c) TÚ se gira hacia el mar. MÚSICA: tension.
+
+ESCENA 5 | 0:32-0:40 | Muelle
+a) Muelle largo, TÚ sentado en la tabla con el casco en la mano. b) Reloj de bolsillo en primer plano, tapa abierta. c) Cabecera de tiempo. ETIQUETA: RELOJ UNO → UNA SEMANA DE ESPERA. CABECERA: EL MUELLE · UNA SEMANA. CORTE: duro.
+
+ESCENA 6 | 0:40-0:48 | Mar, bote civil
+a) CIVIL DEL BOTE al timón de un bote pequeño. b) Olas en primer plano. c) TÚ en el agua, con la mano hacia el bote. ETIQUETA: CIVIL → BOTE PROPIO. CABECERA: EL MAR · UN DÍA. FICHA: UN DÍA EN EL MAR (una sola).
+
+ESCENA 7 | 0:48-0:56 | Cielo, piloto
+a) PILOTO en cabina, mirando el horizonte, en plano medio. b) Inserto del reloj de bolsillo marcando la hora. c) Caza en la distancia, en vuelo recto. ETIQUETA: PILOTO → CUIDA EL CIELO. CABECERA: EL CIELO · UNA HORA. CORTE: portal.
+
+ESCENA 8 | 0:56-1:04 | Playa, bombardeo
+a) TÚ tirado en la arena, el casco caído. b) Temblor corto en la palabra clave. c) Primer plano de reacción. FOCO: sí (haz sobre TÚ). BANNER: "CIELO". MÚSICA: panico.
+
+ESCENA 9 | 1:04-1:12 | Mar, silencio
+a) TÚ de pie en el agua, el bote lejos. b) Empuje muy lento de cámara. c) Silencio, solo el sonido del agua. MÚSICA: silencio. CABECERA: EL MAR · AHORA.
+
+ESCENA 10 | 1:12-1:22 | Sala de cine (cierre)
+a) Vuelta a la sala: Espectador de espaldas mirando la pantalla, que ya no muestra el mar. b) Tarjeta del título sobre la pantalla: DUNKERQUE. c) Pregunta final en el banner. MÚSICA: final. CORTE: portal de salida.
+
+ESCALA: persona 1,75 m, casco 0,3 m, bote 3 m, muelle 2 m de ancho, reloj 5 cm.
+FICHA: UNA SEMANA DE ESPERA / solo en escena 5 (máx. una cada 10 s).
+REACCIÓN: primer plano de reacción después de cada impacto (escena 8).
+TRANSICIÓN: a través de una ventana del bote o de la pantalla del cine.

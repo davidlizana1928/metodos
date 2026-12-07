@@ -1,0 +1,106 @@
+GUION VISUAL
+Ready Player One (2018) / Duración aprox. 1:15 / Ciencia ficción, aventura / 12 escenas
+
+PALETA: acento #ff2e88, oscuro #0b0b2b, claro #7ef0ff · PORTAL: #b8ff3c (lima), #ffffff, #5a2dff (solo del portal)
+RITMO: un cambio visual cada 2 s
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (protagonista ancla): adolescente delgado de pie, de tres cuartos, piel morena clara #c68a5b, pelo corto y revuelto #1c1c1c, chaqueta de cuero gastada #3a2a1e con parche rojo #d0202a, jeans #2f3f6b. Va al centro del cuadro en casi todas las escenas.
+- AVATAR: figura de cuerpo completo, casco cromado con visor en forma de rectángulo, traje liso color #7ef0ff; idea de vestuario: placas de cuero suave, guantes con anillos.
+- EJECUTIVO: hombre adulto de traje gris #55575e, corbata #8b0000, sonrisa fría, anteojos sin marco; sin parecido con actores.
+- CAZADORA: adolescente con capucha amarilla #f2c200, bufanda de lana #2c7a4b, mochila con parches; de perfil.
+- ESPECTADOR (solo sala): hombre adulto de espaldas, chaqueta mostaza #e0a526 con capucha, pelo castaño visible.
+
+ELEMENTOS RECURRENTES
+- Torre de casas rodantes: apiladas, 7 módulos de metal oxidado #6b5b4a, antenas y cables; la misma silueta en las escenas 2 y 3.
+- Visor de OASIS: rectángulo cian #7ef0ff con borde blanco, aparece en la escena 4 y en el corte final.
+- Llave dorada: forma de llave clásica, #f2c200, tamaño de la mano; aparece en la escena 7 y en la 10.
+
+ESCALA: persona 1,75 m, puerta 2 m, mesa 0,75 m, trailer de 3 m de alto
+
+ESCENA 1 | 0:00-0:06 | Sala de cine (inicio)
+VOZ: "Imagina que tu única salida es un mundo virtual donde nadie sabe quién eres."
+a) Espectador de espaldas en la sala, butacas carmesí, proyector arriba a la izquierda. b) La cámara entra a la pantalla: torre de casas rodantes bajo cielo gris.
+FICHA: READY PLAYER ONE / 2018 · ciencia ficción
+MÚSICA: tema
+CORTE: portal
+REACCIÓN: no
+
+ESCENA 2 | 0:06-0:12 | Ciudad en ruinas, año 2045
+VOZ: "En el año 2045, el mundo real está en ruinas."
+a) Calle vacía con tráilers apilados y cables; sol naranja. b) TÚ de pie en un balcón, mirando el horizonte.
+CABECERA: COLUMBUS, OHIO · 2045
+MÚSICA: tension
+CORTE: duro
+
+ESCENA 3 | 0:12-0:18 | Torre de casas rodantes
+VOZ: "Tú vives apilado en una torre de casas rodantes, en una ciudad vieja."
+a) Plano medio de TÚ en el pasillo de la torre, cables colgando. b) Insert de la torre desde abajo, siete módulos oxidados.
+ETIQUETA: TÚ → protagonista · vive en la torre
+MÚSICA: tension
+TRANSICIÓN: a través de una ventana
+
+ESCENA 4 | 0:18-0:25 | OASIS
+VOZ: "Casi todo el mundo pasa sus días conectado a OASIS, un universo de juegos sin fin."
+a) TÚ con visor cian en la cara, rodeado de avatares de colores planos. b) Paisaje de mundos infinitos que se pliegan al fondo.
+FICHA: OASIS / universo virtual de juegos
+MÚSICA: calma
+CORTE: portal
+
+ESCENA 5 | 0:25-0:33 | El desafío
+VOZ: "Su creador murió, y dejó un desafío extraño: un premio escondido dentro del sistema."
+a) Pantalla gigante con una moneda dorada girando. b) Plano de TÚ de perfil con la moneda reflejada en el visor.
+REACCIÓN: primer plano de reacción después de la moneda
+MÚSICA: tema
+TRANSICIÓN: portal
+
+ESCENA 6 | 0:33-0:40 | El premio
+VOZ: "Quien lo encuentre se queda con el control de OASIS."
+a) Trono de cristal en un palacio flotante. b) TÚ extiende la mano hacia el trono, la cámara empuja despacio.
+FOCO: sí
+MÚSICA: silencio
+CORTE: duro
+
+ESCENA 7 | 0:40-0:48 | Las tres llaves
+VOZ: "Pero el premio está detrás de tres llaves, y cada llave está escondida en un juego."
+a) Tres cofres en fila sobre un tablero de pixeles. b) Insert de la llave dorada, tamaño de la mano.
+ESCALA: cofre 0,5 m, llave 0,15 m
+ETIQUETA: LLAVE DORADA → primera pista
+MÚSICA: tension
+TRANSICIÓN: a través de una pantalla
+
+ESCENA 8 | 0:48-0:56 | Cultura de los ochenta
+VOZ: "Las pistas están metidas en películas, canciones y videojuegos de los años ochenta."
+a) Cinta de casete girando en una consola de cuero. b) TÚ de pie frente a una máquina recreativa antigua, con luz de neón.
+FICHA: AÑOS OCHENTA / la pista vive en la cultura pop
+MÚSICA: calma
+CORTE: portal
+
+ESCENA 9 | 0:56-1:04 | La empresa
+VOZ: "Y lo peor es que una gran empresa quiere ese premio más que nadie."
+a) EJECUTIVO en una oficina de cristal, mirando una pantalla con el logo tapado. b) Ejércitos de AVATAR en filas, todos iguales.
+ETIQUETA: EJECUTIVO → rival · quiere el premio
+MÚSICA: panico
+CORTE: duro
+
+ESCENA 10 | 1:04-1:11 | Otros cazadores
+VOZ: "Entonces conoces a otros cazadores, y ya no juegas solo."
+a) CAZADORA se acerca a TÚ con la mochila llena de parches. b) Los dos comparten la misma llave dorada.
+REACCIÓN: primer plano de sorpresa de TÚ
+MÚSICA: tema
+TRANSICIÓN: remolino del portal
+
+ESCENA 11 | 1:11-1:17 | Un nombre real
+VOZ: "Y justo cuando crees que llevas ventaja… alguien del mundo real sabe tu nombre."
+a) TÚ de pie en la torre, el visor reflejado en un vidrio roto. b) Silueta de EJECUTIVO detrás de la ventana, sin rostro, solo el traje gris.
+FOCO: sí
+MÚSICA: silencio
+CORTE: duro
+
+ESCENA 12 | 1:17-1:25 | Sala de cine (cierre)
+VOZ: "Se trata de Ready Player One, una carrera por el mayor tesoro de un mundo digital. Si fueras tú, ¿te quedarías en el mundo real o entrarías a buscar el tesoro?"
+a) La cámara sale de la pantalla a la sala. Espectador de espaldas mirando la pantalla, que ya no muestra la escena. b) Tarjeta del título en la pantalla, con filete mostaza y banda oscura.
+FICHA: READY PLAYER ONE / ¿mundo real o tesoro?
+MÚSICA: final
+CORTE: portal

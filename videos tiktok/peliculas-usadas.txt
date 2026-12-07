@@ -1,0 +1,44 @@
+# Películas ya reseñadas o reservadas: NINGUNA se repite, tampoco otra entrega de la misma saga.
+# Formato: Título en Chile | Título original | Año | Estado
+# Varios nombres para la misma película van separados por " / ". "-" = dato sin confirmar.
+# La tarea programada agrega la película elegida ANTES de escribir el guion (registro.py reservar).
+
+# Lista entregada por el usuario (4-dic-2026)
+Baby: El aprendiz del crimen | Baby Driver | 2017 | reseñada
+Marjorie Prime | Marjorie Prime | 2017 | reseñada
+Top Gun: Maverick | Top Gun: Maverick | 2022 | reseñada
+Nada es lo que parece | Now You See Me | 2013 | reseñada
+Whiplash | Whiplash | 2014 | reseñada
+El Gran Hotel Budapest / Gran Hotel Budapest | The Grand Budapest Hotel | 2014 | reseñada
+Cuestión de tiempo | About Time | 2013 | reseñada
+Klaus | Klaus | 2019 | reseñada
+Obsesión | - | - | reseñada
+La La Land: Una historia de amor | La La Land | 2016 | reseñada
+Contratiempo | Contratiempo / The Invisible Guest | 2016 | reseñada
+Glass Onion: Un misterio de Knives Out | Glass Onion: A Knives Out Mystery | 2022 | reseñada
+Parásitos | Parasite / Gisaengchung | 2019 | reseñada
+La Odisea | The Odyssey | 2026 | reseñada
+Project Hail Mary / Proyecto Hail Mary | Project Hail Mary | 2026 | reseñada
+
+# Ejecuciones anteriores de la tarea (carpetas en instrucciones/)
+Dune: Parte dos | Dune: Part Two | 2024 | guion sin video (2026-12-02)
+Avatar: Fuego y cenizas | Avatar: Fire and Ash | 2025 | guion sin video (2026-12-03)
+Sinners / Pecadores | Sinners | 2025 | video ok (prueba, toon) 2026-12-04 01:47
+Spider-Man: Un nuevo día | Spider-Man: Brand New Day | 2026 | video ok (2026-12-03)
+
+# Reservas automáticas (no editar a mano debajo de esta línea)
+El lobo de Wall Street | The Wolf of Wall Street | 2013 | video ok 2026-12-04 07:38
+Ready Player One | Ready Player One | 2018 | video ok 2026-12-04 08:38
+Dunkerque | Dunkirk | 2017 | video ok 2026-12-04 09:38
+Mad Max: Furia en la carretera | Mad Max: Fury Road | 2015 | video ok 2026-12-04 10:38
+Coco | Coco | 2017 | video ok 2026-12-04 11:38
+Guardianes de la Galaxia | Guardians of the Galaxy | 2014 | video ok 2026-12-05 07:38
+Intocable | The Intouchables | 2011 | video ok 2026-12-05 08:38
+Gravedad | Gravity | 2013 | video ok 2026-12-05 09:38
+Perdida | Gone Girl | 2014 | video ok 2026-12-05 10:38
+Joker | Joker | 2019 | video ok 2026-12-05 11:38
+Bohemian Rhapsody | Bohemian Rhapsody | 2018 | video ok 2026-12-06 07:38
+Zootopia | Zootopia | 2016 | video ok 2026-12-06 08:37
+Logan | Logan | 2017 | video ok 2026-12-06 09:38
+El renacido | The Revenant | 2015 | video ok 2026-12-06 10:38
+El origen del planeta de los simios | Rise of the Planet of the Apes | 2011 | video ok 2026-12-06 11:38

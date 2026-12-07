@@ -1,0 +1,1350 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que tu familia llora una pérdida enorme y, aun así, debe huir para proteger a otro ser querido.",
+    "inicio": 0.0,
+    "fin": 5.568,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.483
+      },
+      {
+        "p": "que",
+        "inicio": 0.483,
+        "fin": 0.7
+      },
+      {
+        "p": "tu",
+        "inicio": 0.7,
+        "fin": 0.862
+      },
+      {
+        "p": "familia",
+        "inicio": 0.862,
+        "fin": 1.295
+      },
+      {
+        "p": "llora",
+        "inicio": 1.295,
+        "fin": 1.62
+      },
+      {
+        "p": "una",
+        "inicio": 1.62,
+        "fin": 1.837
+      },
+      {
+        "p": "pérdida",
+        "inicio": 1.837,
+        "fin": 2.27
+      },
+      {
+        "p": "enorme",
+        "inicio": 2.27,
+        "fin": 2.649
+      },
+      {
+        "p": "y,",
+        "inicio": 2.649,
+        "fin": 2.757
+      },
+      {
+        "p": "aun",
+        "inicio": 2.757,
+        "fin": 2.973
+      },
+      {
+        "p": "así,",
+        "inicio": 2.973,
+        "fin": 3.19
+      },
+      {
+        "p": "debe",
+        "inicio": 3.19,
+        "fin": 3.461
+      },
+      {
+        "p": "huir",
+        "inicio": 3.461,
+        "fin": 3.731
+      },
+      {
+        "p": "para",
+        "inicio": 3.731,
+        "fin": 4.002
+      },
+      {
+        "p": "proteger",
+        "inicio": 4.002,
+        "fin": 4.489
+      },
+      {
+        "p": "a",
+        "inicio": 4.489,
+        "fin": 4.598
+      },
+      {
+        "p": "otro",
+        "inicio": 4.598,
+        "fin": 4.868
+      },
+      {
+        "p": "ser",
+        "inicio": 4.868,
+        "fin": 5.085
+      },
+      {
+        "p": "querido.",
+        "inicio": 5.085,
+        "fin": 5.518
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Vives en un mundo de bosques brillantes, donde cada clan cuida su territorio como si fuera sagrado.",
+    "inicio": 5.688,
+    "fin": 11.043,
+    "palabras": [
+      {
+        "p": "Vives",
+        "inicio": 5.738,
+        "fin": 6.06
+      },
+      {
+        "p": "en",
+        "inicio": 6.06,
+        "fin": 6.221
+      },
+      {
+        "p": "un",
+        "inicio": 6.221,
+        "fin": 6.381
+      },
+      {
+        "p": "mundo",
+        "inicio": 6.381,
+        "fin": 6.703
+      },
+      {
+        "p": "de",
+        "inicio": 6.703,
+        "fin": 6.864
+      },
+      {
+        "p": "bosques",
+        "inicio": 6.864,
+        "fin": 7.293
+      },
+      {
+        "p": "brillantes,",
+        "inicio": 7.293,
+        "fin": 7.883
+      },
+      {
+        "p": "donde",
+        "inicio": 7.883,
+        "fin": 8.204
+      },
+      {
+        "p": "cada",
+        "inicio": 8.204,
+        "fin": 8.473
+      },
+      {
+        "p": "clan",
+        "inicio": 8.473,
+        "fin": 8.741
+      },
+      {
+        "p": "cuida",
+        "inicio": 8.741,
+        "fin": 9.062
+      },
+      {
+        "p": "su",
+        "inicio": 9.062,
+        "fin": 9.223
+      },
+      {
+        "p": "territorio",
+        "inicio": 9.223,
+        "fin": 9.813
+      },
+      {
+        "p": "como",
+        "inicio": 9.813,
+        "fin": 10.081
+      },
+      {
+        "p": "si",
+        "inicio": 10.081,
+        "fin": 10.242
+      },
+      {
+        "p": "fuera",
+        "inicio": 10.242,
+        "fin": 10.564
+      },
+      {
+        "p": "sagrado.",
+        "inicio": 10.564,
+        "fin": 10.993
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Ahora tu familia debe refugiarse con un pueblo que vive entre arrecifes, muy lejos del bosque que conocías.",
+    "inicio": 11.163,
+    "fin": 17.093,
+    "palabras": [
+      {
+        "p": "Ahora",
+        "inicio": 11.213,
+        "fin": 11.543
+      },
+      {
+        "p": "tu",
+        "inicio": 11.543,
+        "fin": 11.708
+      },
+      {
+        "p": "familia",
+        "inicio": 11.708,
+        "fin": 12.148
+      },
+      {
+        "p": "debe",
+        "inicio": 12.148,
+        "fin": 12.423
+      },
+      {
+        "p": "refugiarse",
+        "inicio": 12.423,
+        "fin": 13.028
+      },
+      {
+        "p": "con",
+        "inicio": 13.028,
+        "fin": 13.248
+      },
+      {
+        "p": "un",
+        "inicio": 13.248,
+        "fin": 13.413
+      },
+      {
+        "p": "pueblo",
+        "inicio": 13.413,
+        "fin": 13.798
+      },
+      {
+        "p": "que",
+        "inicio": 13.798,
+        "fin": 14.018
+      },
+      {
+        "p": "vive",
+        "inicio": 14.018,
+        "fin": 14.293
+      },
+      {
+        "p": "entre",
+        "inicio": 14.293,
+        "fin": 14.623
+      },
+      {
+        "p": "arrecifes,",
+        "inicio": 14.623,
+        "fin": 15.173
+      },
+      {
+        "p": "muy",
+        "inicio": 15.173,
+        "fin": 15.393
+      },
+      {
+        "p": "lejos",
+        "inicio": 15.393,
+        "fin": 15.723
+      },
+      {
+        "p": "del",
+        "inicio": 15.723,
+        "fin": 15.943
+      },
+      {
+        "p": "bosque",
+        "inicio": 15.943,
+        "fin": 16.328
+      },
+      {
+        "p": "que",
+        "inicio": 16.328,
+        "fin": 16.548
+      },
+      {
+        "p": "conocías.",
+        "inicio": 16.548,
+        "fin": 17.043
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Allí todo es distinto: el mar manda, y cada paso exige aprender a moverse otra vez.",
+    "inicio": 17.213,
+    "fin": 22.013,
+    "palabras": [
+      {
+        "p": "Allí",
+        "inicio": 17.263,
+        "fin": 17.553
+      },
+      {
+        "p": "todo",
+        "inicio": 17.553,
+        "fin": 17.844
+      },
+      {
+        "p": "es",
+        "inicio": 17.844,
+        "fin": 18.018
+      },
+      {
+        "p": "distinto:",
+        "inicio": 18.018,
+        "fin": 18.54
+      },
+      {
+        "p": "el",
+        "inicio": 18.54,
+        "fin": 18.714
+      },
+      {
+        "p": "mar",
+        "inicio": 18.714,
+        "fin": 18.946
+      },
+      {
+        "p": "manda,",
+        "inicio": 18.946,
+        "fin": 19.294
+      },
+      {
+        "p": "y",
+        "inicio": 19.294,
+        "fin": 19.41
+      },
+      {
+        "p": "cada",
+        "inicio": 19.41,
+        "fin": 19.7
+      },
+      {
+        "p": "paso",
+        "inicio": 19.7,
+        "fin": 19.99
+      },
+      {
+        "p": "exige",
+        "inicio": 19.99,
+        "fin": 20.339
+      },
+      {
+        "p": "aprender",
+        "inicio": 20.339,
+        "fin": 20.861
+      },
+      {
+        "p": "a",
+        "inicio": 20.861,
+        "fin": 20.977
+      },
+      {
+        "p": "moverse",
+        "inicio": 20.977,
+        "fin": 21.441
+      },
+      {
+        "p": "otra",
+        "inicio": 21.441,
+        "fin": 21.731
+      },
+      {
+        "p": "vez.",
+        "inicio": 21.731,
+        "fin": 21.963
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Cada noche aprendes algo nuevo sobre su forma de vivir y de cuidarse.",
+    "inicio": 22.133,
+    "fin": 26.016,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 22.183,
+        "fin": 22.457
+      },
+      {
+        "p": "noche",
+        "inicio": 22.457,
+        "fin": 22.786
+      },
+      {
+        "p": "aprendes",
+        "inicio": 22.786,
+        "fin": 23.28
+      },
+      {
+        "p": "algo",
+        "inicio": 23.28,
+        "fin": 23.554
+      },
+      {
+        "p": "nuevo",
+        "inicio": 23.554,
+        "fin": 23.883
+      },
+      {
+        "p": "sobre",
+        "inicio": 23.883,
+        "fin": 24.212
+      },
+      {
+        "p": "su",
+        "inicio": 24.212,
+        "fin": 24.376
+      },
+      {
+        "p": "forma",
+        "inicio": 24.376,
+        "fin": 24.705
+      },
+      {
+        "p": "de",
+        "inicio": 24.705,
+        "fin": 24.87
+      },
+      {
+        "p": "vivir",
+        "inicio": 24.87,
+        "fin": 25.199
+      },
+      {
+        "p": "y",
+        "inicio": 25.199,
+        "fin": 25.308
+      },
+      {
+        "p": "de",
+        "inicio": 25.308,
+        "fin": 25.473
+      },
+      {
+        "p": "cuidarse.",
+        "inicio": 25.473,
+        "fin": 25.966
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Los niños aprenden a nadar entre corales altos, mientras tú solo recuerdas lo que perdiste.",
+    "inicio": 26.136,
+    "fin": 31.192,
+    "palabras": [
+      {
+        "p": "Los",
+        "inicio": 26.186,
+        "fin": 26.406
+      },
+      {
+        "p": "niños",
+        "inicio": 26.406,
+        "fin": 26.737
+      },
+      {
+        "p": "aprenden",
+        "inicio": 26.737,
+        "fin": 27.232
+      },
+      {
+        "p": "a",
+        "inicio": 27.232,
+        "fin": 27.342
+      },
+      {
+        "p": "nadar",
+        "inicio": 27.342,
+        "fin": 27.673
+      },
+      {
+        "p": "entre",
+        "inicio": 27.673,
+        "fin": 28.003
+      },
+      {
+        "p": "corales",
+        "inicio": 28.003,
+        "fin": 28.444
+      },
+      {
+        "p": "altos,",
+        "inicio": 28.444,
+        "fin": 28.774
+      },
+      {
+        "p": "mientras",
+        "inicio": 28.774,
+        "fin": 29.27
+      },
+      {
+        "p": "tú",
+        "inicio": 29.27,
+        "fin": 29.435
+      },
+      {
+        "p": "solo",
+        "inicio": 29.435,
+        "fin": 29.71
+      },
+      {
+        "p": "recuerdas",
+        "inicio": 29.71,
+        "fin": 30.261
+      },
+      {
+        "p": "lo",
+        "inicio": 30.261,
+        "fin": 30.426
+      },
+      {
+        "p": "que",
+        "inicio": 30.426,
+        "fin": 30.646
+      },
+      {
+        "p": "perdiste.",
+        "inicio": 30.646,
+        "fin": 31.142
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Pero el dolor no se queda en la orilla: te acompaña en cada silencio de la noche.",
+    "inicio": 31.312,
+    "fin": 35.621,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 31.362,
+        "fin": 31.625
+      },
+      {
+        "p": "el",
+        "inicio": 31.625,
+        "fin": 31.783
+      },
+      {
+        "p": "dolor",
+        "inicio": 31.783,
+        "fin": 32.099
+      },
+      {
+        "p": "no",
+        "inicio": 32.099,
+        "fin": 32.256
+      },
+      {
+        "p": "se",
+        "inicio": 32.256,
+        "fin": 32.414
+      },
+      {
+        "p": "queda",
+        "inicio": 32.414,
+        "fin": 32.73
+      },
+      {
+        "p": "en",
+        "inicio": 32.73,
+        "fin": 32.888
+      },
+      {
+        "p": "la",
+        "inicio": 32.888,
+        "fin": 33.046
+      },
+      {
+        "p": "orilla:",
+        "inicio": 33.046,
+        "fin": 33.414
+      },
+      {
+        "p": "te",
+        "inicio": 33.414,
+        "fin": 33.572
+      },
+      {
+        "p": "acompaña",
+        "inicio": 33.572,
+        "fin": 34.045
+      },
+      {
+        "p": "en",
+        "inicio": 34.045,
+        "fin": 34.203
+      },
+      {
+        "p": "cada",
+        "inicio": 34.203,
+        "fin": 34.466
+      },
+      {
+        "p": "silencio",
+        "inicio": 34.466,
+        "fin": 34.94
+      },
+      {
+        "p": "de",
+        "inicio": 34.94,
+        "fin": 35.098
+      },
+      {
+        "p": "la",
+        "inicio": 35.098,
+        "fin": 35.256
+      },
+      {
+        "p": "noche.",
+        "inicio": 35.256,
+        "fin": 35.571
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Y lo peor es que tu familia no puede esconderse para siempre.",
+    "inicio": 35.741,
+    "fin": 38.92,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 35.791,
+        "fin": 35.892
+      },
+      {
+        "p": "lo",
+        "inicio": 35.892,
+        "fin": 36.044
+      },
+      {
+        "p": "peor",
+        "inicio": 36.044,
+        "fin": 36.296
+      },
+      {
+        "p": "es",
+        "inicio": 36.296,
+        "fin": 36.447
+      },
+      {
+        "p": "que",
+        "inicio": 36.447,
+        "fin": 36.649
+      },
+      {
+        "p": "tu",
+        "inicio": 36.649,
+        "fin": 36.801
+      },
+      {
+        "p": "familia",
+        "inicio": 36.801,
+        "fin": 37.204
+      },
+      {
+        "p": "no",
+        "inicio": 37.204,
+        "fin": 37.356
+      },
+      {
+        "p": "puede",
+        "inicio": 37.356,
+        "fin": 37.659
+      },
+      {
+        "p": "esconderse",
+        "inicio": 37.659,
+        "fin": 38.214
+      },
+      {
+        "p": "para",
+        "inicio": 38.214,
+        "fin": 38.466
+      },
+      {
+        "p": "siempre.",
+        "inicio": 38.466,
+        "fin": 38.87
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Lo que no sabes es que tu viaje te pone frente a un pueblo de la ceniza.",
+    "inicio": 39.04,
+    "fin": 43.051,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 39.09,
+        "fin": 39.253
+      },
+      {
+        "p": "que",
+        "inicio": 39.253,
+        "fin": 39.47
+      },
+      {
+        "p": "no",
+        "inicio": 39.47,
+        "fin": 39.633
+      },
+      {
+        "p": "sabes",
+        "inicio": 39.633,
+        "fin": 39.959
+      },
+      {
+        "p": "es",
+        "inicio": 39.959,
+        "fin": 40.122
+      },
+      {
+        "p": "que",
+        "inicio": 40.122,
+        "fin": 40.339
+      },
+      {
+        "p": "tu",
+        "inicio": 40.339,
+        "fin": 40.502
+      },
+      {
+        "p": "viaje",
+        "inicio": 40.502,
+        "fin": 40.828
+      },
+      {
+        "p": "te",
+        "inicio": 40.828,
+        "fin": 40.991
+      },
+      {
+        "p": "pone",
+        "inicio": 40.991,
+        "fin": 41.263
+      },
+      {
+        "p": "frente",
+        "inicio": 41.263,
+        "fin": 41.643
+      },
+      {
+        "p": "a",
+        "inicio": 41.643,
+        "fin": 41.751
+      },
+      {
+        "p": "un",
+        "inicio": 41.751,
+        "fin": 41.914
+      },
+      {
+        "p": "pueblo",
+        "inicio": 41.914,
+        "fin": 42.295
+      },
+      {
+        "p": "de",
+        "inicio": 42.295,
+        "fin": 42.458
+      },
+      {
+        "p": "la",
+        "inicio": 42.458,
+        "fin": 42.62
+      },
+      {
+        "p": "ceniza.",
+        "inicio": 42.62,
+        "fin": 43.001
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Ese clan también carga su propio dolor, su historia y una ira que no piensa callarse.",
+    "inicio": 43.171,
+    "fin": 47.971,
+    "palabras": [
+      {
+        "p": "Ese",
+        "inicio": 43.221,
+        "fin": 43.444
+      },
+      {
+        "p": "clan",
+        "inicio": 43.444,
+        "fin": 43.724
+      },
+      {
+        "p": "también",
+        "inicio": 43.724,
+        "fin": 44.172
+      },
+      {
+        "p": "carga",
+        "inicio": 44.172,
+        "fin": 44.508
+      },
+      {
+        "p": "su",
+        "inicio": 44.508,
+        "fin": 44.675
+      },
+      {
+        "p": "propio",
+        "inicio": 44.675,
+        "fin": 45.067
+      },
+      {
+        "p": "dolor,",
+        "inicio": 45.067,
+        "fin": 45.403
+      },
+      {
+        "p": "su",
+        "inicio": 45.403,
+        "fin": 45.571
+      },
+      {
+        "p": "historia",
+        "inicio": 45.571,
+        "fin": 46.074
+      },
+      {
+        "p": "y",
+        "inicio": 46.074,
+        "fin": 46.186
+      },
+      {
+        "p": "una",
+        "inicio": 46.186,
+        "fin": 46.41
+      },
+      {
+        "p": "ira",
+        "inicio": 46.41,
+        "fin": 46.634
+      },
+      {
+        "p": "que",
+        "inicio": 46.634,
+        "fin": 46.858
+      },
+      {
+        "p": "no",
+        "inicio": 46.858,
+        "fin": 47.025
+      },
+      {
+        "p": "piensa",
+        "inicio": 47.025,
+        "fin": 47.417
+      },
+      {
+        "p": "callarse.",
+        "inicio": 47.417,
+        "fin": 47.921
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Entiendes sus razones, y eso hace que la decisión pese todavía más.",
+    "inicio": 48.091,
+    "fin": 51.931,
+    "palabras": [
+      {
+        "p": "Entiendes",
+        "inicio": 48.141,
+        "fin": 48.707
+      },
+      {
+        "p": "sus",
+        "inicio": 48.707,
+        "fin": 48.934
+      },
+      {
+        "p": "razones,",
+        "inicio": 48.934,
+        "fin": 49.387
+      },
+      {
+        "p": "y",
+        "inicio": 49.387,
+        "fin": 49.501
+      },
+      {
+        "p": "eso",
+        "inicio": 49.501,
+        "fin": 49.727
+      },
+      {
+        "p": "hace",
+        "inicio": 49.727,
+        "fin": 50.011
+      },
+      {
+        "p": "que",
+        "inicio": 50.011,
+        "fin": 50.237
+      },
+      {
+        "p": "la",
+        "inicio": 50.237,
+        "fin": 50.407
+      },
+      {
+        "p": "decisión",
+        "inicio": 50.407,
+        "fin": 50.917
+      },
+      {
+        "p": "pese",
+        "inicio": 50.917,
+        "fin": 51.201
+      },
+      {
+        "p": "todavía",
+        "inicio": 51.201,
+        "fin": 51.654
+      },
+      {
+        "p": "más.",
+        "inicio": 51.654,
+        "fin": 51.881
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "¿Cómo proteges a los tuyos sin cerrarle la puerta a quien sufre igual que tú?",
+    "inicio": 52.051,
+    "fin": 56.232,
+    "palabras": [
+      {
+        "p": "¿Cómo",
+        "inicio": 52.101,
+        "fin": 52.369
+      },
+      {
+        "p": "proteges",
+        "inicio": 52.369,
+        "fin": 52.852
+      },
+      {
+        "p": "a",
+        "inicio": 52.852,
+        "fin": 52.96
+      },
+      {
+        "p": "los",
+        "inicio": 52.96,
+        "fin": 53.175
+      },
+      {
+        "p": "tuyos",
+        "inicio": 53.175,
+        "fin": 53.497
+      },
+      {
+        "p": "sin",
+        "inicio": 53.497,
+        "fin": 53.712
+      },
+      {
+        "p": "cerrarle",
+        "inicio": 53.712,
+        "fin": 54.195
+      },
+      {
+        "p": "la",
+        "inicio": 54.195,
+        "fin": 54.356
+      },
+      {
+        "p": "puerta",
+        "inicio": 54.356,
+        "fin": 54.732
+      },
+      {
+        "p": "a",
+        "inicio": 54.732,
+        "fin": 54.839
+      },
+      {
+        "p": "quien",
+        "inicio": 54.839,
+        "fin": 55.162
+      },
+      {
+        "p": "sufre",
+        "inicio": 55.162,
+        "fin": 55.484
+      },
+      {
+        "p": "igual",
+        "inicio": 55.484,
+        "fin": 55.806
+      },
+      {
+        "p": "que",
+        "inicio": 55.806,
+        "fin": 56.021
+      },
+      {
+        "p": "tú?",
+        "inicio": 56.021,
+        "fin": 56.182
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Cada lado tiene un motivo, y ninguno quiere ceder ni un paso.",
+    "inicio": 56.352,
+    "fin": 59.637,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 56.402,
+        "fin": 56.667
+      },
+      {
+        "p": "lado",
+        "inicio": 56.667,
+        "fin": 56.933
+      },
+      {
+        "p": "tiene",
+        "inicio": 56.933,
+        "fin": 57.251
+      },
+      {
+        "p": "un",
+        "inicio": 57.251,
+        "fin": 57.411
+      },
+      {
+        "p": "motivo,",
+        "inicio": 57.411,
+        "fin": 57.782
+      },
+      {
+        "p": "y",
+        "inicio": 57.782,
+        "fin": 57.888
+      },
+      {
+        "p": "ninguno",
+        "inicio": 57.888,
+        "fin": 58.313
+      },
+      {
+        "p": "quiere",
+        "inicio": 58.313,
+        "fin": 58.685
+      },
+      {
+        "p": "ceder",
+        "inicio": 58.685,
+        "fin": 59.003
+      },
+      {
+        "p": "ni",
+        "inicio": 59.003,
+        "fin": 59.163
+      },
+      {
+        "p": "un",
+        "inicio": 59.163,
+        "fin": 59.322
+      },
+      {
+        "p": "paso.",
+        "inicio": 59.322,
+        "fin": 59.587
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Y justo cuando crees que encontraste refugio, la ceniza vuelve a caer sobre el mar.",
+    "inicio": 59.757,
+    "fin": 64.365,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 59.807,
+        "fin": 59.917
+      },
+      {
+        "p": "justo",
+        "inicio": 59.917,
+        "fin": 60.247
+      },
+      {
+        "p": "cuando",
+        "inicio": 60.247,
+        "fin": 60.632
+      },
+      {
+        "p": "crees",
+        "inicio": 60.632,
+        "fin": 60.962
+      },
+      {
+        "p": "que",
+        "inicio": 60.962,
+        "fin": 61.182
+      },
+      {
+        "p": "encontraste",
+        "inicio": 61.182,
+        "fin": 61.841
+      },
+      {
+        "p": "refugio,",
+        "inicio": 61.841,
+        "fin": 62.281
+      },
+      {
+        "p": "la",
+        "inicio": 62.281,
+        "fin": 62.446
+      },
+      {
+        "p": "ceniza",
+        "inicio": 62.446,
+        "fin": 62.831
+      },
+      {
+        "p": "vuelve",
+        "inicio": 62.831,
+        "fin": 63.216
+      },
+      {
+        "p": "a",
+        "inicio": 63.216,
+        "fin": 63.326
+      },
+      {
+        "p": "caer",
+        "inicio": 63.326,
+        "fin": 63.601
+      },
+      {
+        "p": "sobre",
+        "inicio": 63.601,
+        "fin": 63.931
+      },
+      {
+        "p": "el",
+        "inicio": 63.931,
+        "fin": 64.095
+      },
+      {
+        "p": "mar.",
+        "inicio": 64.095,
+        "fin": 64.315
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Se trata de Avatar: Fuego y cenizas, una historia de familia, pérdida y choques entre pueblos.",
+    "inicio": 64.485,
+    "fin": 69.477,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 64.535,
+        "fin": 64.697
+      },
+      {
+        "p": "trata",
+        "inicio": 64.697,
+        "fin": 65.019
+      },
+      {
+        "p": "de",
+        "inicio": 65.019,
+        "fin": 65.18
+      },
+      {
+        "p": "Avatar:",
+        "inicio": 65.18,
+        "fin": 65.557
+      },
+      {
+        "p": "Fuego",
+        "inicio": 65.557,
+        "fin": 65.879
+      },
+      {
+        "p": "y",
+        "inicio": 65.879,
+        "fin": 65.987
+      },
+      {
+        "p": "cenizas,",
+        "inicio": 65.987,
+        "fin": 66.417
+      },
+      {
+        "p": "una",
+        "inicio": 66.417,
+        "fin": 66.632
+      },
+      {
+        "p": "historia",
+        "inicio": 66.632,
+        "fin": 67.116
+      },
+      {
+        "p": "de",
+        "inicio": 67.116,
+        "fin": 67.277
+      },
+      {
+        "p": "familia,",
+        "inicio": 67.277,
+        "fin": 67.707
+      },
+      {
+        "p": "pérdida",
+        "inicio": 67.707,
+        "fin": 68.137
+      },
+      {
+        "p": "y",
+        "inicio": 68.137,
+        "fin": 68.245
+      },
+      {
+        "p": "choques",
+        "inicio": 68.245,
+        "fin": 68.675
+      },
+      {
+        "p": "entre",
+        "inicio": 68.675,
+        "fin": 68.997
+      },
+      {
+        "p": "pueblos.",
+        "inicio": 68.997,
+        "fin": 69.427
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Si fueras tú, ¿protegerías a tu familia o a quien llega pidiendo un lugar?",
+    "inicio": 69.597,
+    "fin": 73.544,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 69.647,
+        "fin": 69.808
+      },
+      {
+        "p": "fueras",
+        "inicio": 69.808,
+        "fin": 70.182
+      },
+      {
+        "p": "tú,",
+        "inicio": 70.182,
+        "fin": 70.342
+      },
+      {
+        "p": "¿protegerías",
+        "inicio": 70.342,
+        "fin": 70.983
+      },
+      {
+        "p": "a",
+        "inicio": 70.983,
+        "fin": 71.09
+      },
+      {
+        "p": "tu",
+        "inicio": 71.09,
+        "fin": 71.25
+      },
+      {
+        "p": "familia",
+        "inicio": 71.25,
+        "fin": 71.678
+      },
+      {
+        "p": "o",
+        "inicio": 71.678,
+        "fin": 71.784
+      },
+      {
+        "p": "a",
+        "inicio": 71.784,
+        "fin": 71.891
+      },
+      {
+        "p": "quien",
+        "inicio": 71.891,
+        "fin": 72.212
+      },
+      {
+        "p": "llega",
+        "inicio": 72.212,
+        "fin": 72.532
+      },
+      {
+        "p": "pidiendo",
+        "inicio": 72.532,
+        "fin": 73.013
+      },
+      {
+        "p": "un",
+        "inicio": 73.013,
+        "fin": 73.173
+      },
+      {
+        "p": "lugar?",
+        "inicio": 73.173,
+        "fin": 73.494
+      }
+    ]
+  }
+]

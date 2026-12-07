@@ -1,0 +1,106 @@
+GUION VISUAL
+El renacido (2015) / Duración aprox. 1:29 / Drama, aventura, supervivencia / 13 escenas
+
+PALETA: acento #C8562E (brasa de fogata), oscuro #1B2430 (azul noche de invierno), claro #E9EEF2 (nieve) · PORTAL: #7FB8D9, #F2B84B, #5E8C61
+RITMO: un cambio visual cada 2,5 s (drama de supervivencia)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (protagonista ancla): hombre adulto de unos 40 años, piel trigueña clara (#C99B78), pelo largo castaño oscuro (#3B2A1E) y barba tupida, abrigo de piel café (#6B4A2F) con cinturón de cuero, bufanda de lana roja óxido (#C8562E), botas altas. Desde la escena 6: abrigo rasgado, venda en el cuello, barba con escarcha. Diseño original, sin parecido con actores.
+- COMPAÑERO TRAIDOR: hombre adulto delgado, piel pálida (#E2C4A8), pelo rubio sucio corto, gorro de piel gris (#7A7A72), chaqueta azul gastada (#2F4A63), mirada desconfiada. Original.
+- CAPITÁN: hombre adulto alto, piel clara, bigote castaño, chaqueta militar verde oscuro (#33452F) con botones dorados. Original.
+- OSA: osa parda enorme (#5A3A22), hocico claro, el doble de alto que TÚ al pararse. Sin sangre.
+- JINETES: siluetas lejanas a caballo en la cresta de una colina, a contraluz, sin rostro ni armas visibles.
+- ESPECTADOR: silueta humana de espaldas en la sala de cine, solo al inicio y al final.
+
+ELEMENTOS RECURRENTES
+- Bufanda roja óxido: siempre en el cuello de TÚ; escenas 1, 3, 6, 9, 11 y 12. Idéntica cada vez.
+- Fogata pequeña: tres troncos y llama naranja; escenas 3, 10 y 11.
+- Flecha clavada en un árbol: escenas 3 y 12 (el detalle del inicio vuelve en el clímax).
+
+VOZ: "Imagina que te ataca un oso… y tus compañeros te dejan por muerto."
+ESCENA 1 | 0:00-0:05 | SALA DE CINE
+a) Sala oscura, Espectador de espaldas; la pantalla muestra a TÚ solo en un valle nevado entre pinos. b) Zoom a la pantalla.
+ESCALA: persona 1,75 m, butaca 1,1 m.
+FOCO: sí
+CORTE: portal
+MÚSICA: tema
+
+VOZ: "Es el invierno de mil ochocientos veintitrés. Eres el guía de un grupo de cazadores de pieles."
+ESCENA 2 | 0:05-0:11 | CAMPAMENTO
+a) Campamento junto a un río: tiendas de lona, fardos de pieles apilados. b) TÚ al centro, con un mapa de cuero en la mano.
+CABECERA: FRONTERA SALVAJE · 1823
+LUGAR: blanco nieve, verde pino oscuro y café cuero.
+MÚSICA: calma
+
+VOZ: "Conoces el bosque mejor que nadie. Sabes leer la nieve, el río y el silencio."
+ESCENA 3 | 0:11-0:17 | BOSQUE
+a) TÚ agachado lee huellas en la nieve. b) TÚ toca el agua del río con la mano. c) TÚ quieto, con los ojos cerrados, escuchando.
+ETIQUETA: TÚ → GUÍA / EL QUE LEE EL BOSQUE
+LUGAR: azul hielo, gris piedra y verde pino.
+
+VOZ: "Una mañana, flechas salen de entre los árboles. Tu grupo pierde casi todo y huye hacia la montaña."
+ESCENA 4 | 0:17-0:24 | ATAQUE
+a) Una flecha se clava en el tronco de un árbol junto a TÚ. b) Fardos de pieles abandonados en la orilla. c) El grupo sube por una ladera nevada, en fila.
+FOCO: sí
+MÚSICA: tension
+LUGAR: gris niebla, blanco y café.
+REACCIÓN: primer plano de TÚ, ojos abiertos de golpe.
+
+VOZ: "Pero un día… te alejas solo para buscar comida. Y una osa enorme sale del bosque a defender a sus crías."
+ESCENA 5 | 0:24-0:31 | CLARO DEL BOSQUE
+a) TÚ camina solo entre árboles altos. b) Dos oseznos aparecen entre la maleza. c) La OSA se alza detrás de ellos, el doble de alta que TÚ.
+ESCALA: TÚ 1,75 m, OSA de pie 3,2 m.
+FOCO: sí
+MÚSICA: panico
+REACCIÓN: primer plano de TÚ, sin aliento.
+
+VOZ: "Te deja con la espalda abierta y una pierna rota."
+ESCENA 6 | 0:31-0:35 | DESPUÉS DEL ATAQUE
+a) Corte a negro con un rugido. b) TÚ tendido en la nieve, abrigo rasgado, venda improvisada; sin sangre visible.
+FICHA: HERIDO / NO PUEDE CAMINAR
+MÚSICA: silencio
+
+VOZ: "Tus compañeros te cargan en una camilla por la nieve. Pero pesas demasiado, y el invierno no espera."
+ESCENA 7 | 0:35-0:42 | LADERA
+a) Cuatro hombres arrastran una camilla de ramas cuesta arriba. b) Uno resbala; la camilla casi cae. c) Nubes oscuras cubren la cumbre.
+LUGAR: blanco, gris tormenta y café ramas.
+MÚSICA: tension
+
+VOZ: "Y lo peor es que el capitán paga a dos hombres para que se queden contigo. Deben cuidarte hasta que mueras… y enterrarte como corresponde."
+ESCENA 8 | 0:42-0:51 | CAMPAMENTO PROVISORIO
+a) El CAPITÁN deja una bolsita de monedas en la mano del COMPAÑERO TRAIDOR. b) El grupo se aleja; quedan dos siluetas junto a TÚ. c) Una pala clavada en la nieve.
+ETIQUETA: hombre de chaqueta azul → EL QUE SE QUEDA / POR DINERO
+FOCO: sí
+REACCIÓN: primer plano de TÚ, mirando la pala.
+
+VOZ: "Uno de ellos no quiere esperar. Te quita lo que más quieres, frente a tus ojos. Y te cubre con tierra mientras sigues respirando."
+ESCENA 9 | 0:51-1:00 | TUMBA POCO PROFUNDA
+a) El COMPAÑERO TRAIDOR mira el horizonte, impaciente. b) Primer plano de los ojos de TÚ, una lágrima que se congela. c) Tierra y nieve caen sobre la bufanda roja, desde arriba.
+MÚSICA: silencio
+LUGAR: café tierra, blanco y azul noche.
+
+VOZ: "Lo que no sabes es que tu cuerpo todavía no se rinde. No puedes caminar. Casi no puedes hablar. Así que te arrastras."
+ESCENA 10 | 1:00-1:09 | NIEVE
+a) Una mano sale de la tierra. b) TÚ se arrastra boca abajo dejando un surco en la nieve. c) Vista aérea: un punto oscuro en un valle blanco inmenso.
+FICHA: DISTANCIA / CIENTOS DE KILÓMETROS
+CORTE: portal
+MÚSICA: tema
+
+VOZ: "Metro a metro, por la nieve, durante días. Comes raíces, huesos y pescado crudo. Duermes junto al fuego que apenas logras encender."
+ESCENA 11 | 1:09-1:18 | SOBREVIVIR
+a) Raíces en la mano de TÚ. b) Un pez plateado sacado del río con las manos. c) TÚ junto a la fogata pequeña, temblando, la bufanda roja sobre la cabeza.
+LUGAR: naranja fuego, azul noche y blanco.
+REACCIÓN: primer plano de TÚ, ojos fijos en la llama.
+
+VOZ: "Cada metro tiene un solo motor: encontrar al hombre que te enterró. Y justo cuando logras ponerte de pie… escuchas caballos detrás de ti. Son los mismos que lanzaron las flechas aquella mañana."
+ESCENA 12 | 1:18-1:29 | CRESTA
+a) TÚ apoyado en una rama, se pone de pie. b) Ruido de cascos: TÚ gira la cabeza. c) Siluetas de JINETES en la cresta, a contraluz. d) La flecha clavada en un árbol junto a TÚ (eco de la escena 4).
+FOCO: sí
+MÚSICA: panico
+
+VOZ: "Se trata de El renacido, una historia de supervivencia basada en hechos reales. Si fueras tú, ¿usarías tus últimas fuerzas para volver a casa, o para hacer justicia?"
+ESCENA 13 | 1:29-1:38 | SALA DE CINE
+a) La pantalla se funde en blanco nieve. b) Sala oscura, Espectador de espaldas; tarjeta de título EL RENACIDO (2015).
+CORTE: portal
+MÚSICA: tema
