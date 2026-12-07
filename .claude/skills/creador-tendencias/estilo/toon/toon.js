@@ -270,7 +270,7 @@ const LUG = {
     const far = cielo(n, P, op.tarde) + (n ? luna(800, 320) : sol(760, hz - 120, "#fff0b0"));
     const mid = R(-800, hz, 2700, 300, grad([[0, n ? "#0c1a30" : "#2a8ab0"], [1, n ? "#1a2a40" : "#5ab8c8"]])) + Array.from({ length: 6 }, (_, i) => Li(-800, hz + 40 + i * 45, 1900, hz + 40 + i * 45, "#ffffff", 5, `opacity=".35" ${anim("ola", "", `data-v="${i}"`)}`)).join("");
     const main = R(-800, hz + 280, 2700, 1400, grad([[0, "#e8cf9a"], [1, "#c8a870"]]));
-    const palma = (x, s) => R(x - 16, PISO - 700 * s, 32, 760 * s, "#7a5a3a", ol(5)) + Array.from({ length: 6 }, (_, i) => Pa(`M${x},${PISO - 700 * s} q${Math.cos(i) * 200},-80 ${Math.cos(i * 1.05) * 300},60 q-${Math.cos(i) * 100},-30 -${Math.cos(i * 1.05) * 300},-60Z`, "#2f7a3a", ol(5))).join("");
+    const palma = (x, s) => R(x - 16, PISO - 700 * s, 32, 760 * s, "#7a5a3a", ol(5)) + Array.from({ length: 6 }, (_, i) => Pa(`M${x},${PISO - 700 * s} q${Math.cos(i) * 200},-80 ${Math.cos(i * 1.05) * 300},60 q${-Math.cos(i) * 100},-30 ${-Math.cos(i * 1.05) * 300},-60Z`, "#2f7a3a", ol(5))).join("");
     return { far, mid, main, fore: palma(-380, 1.2) + palma(1450, 1.1) };
   },
   aula(op, P, r) {
