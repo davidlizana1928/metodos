@@ -252,7 +252,7 @@ Lo usa la skill `video-pelicula` en su paso 2. Si `videos tiktok/motor-toon/nuev
 ## Qué hace cada archivo
 
 - `motor-toon/nuevo.py`: voz Alex + copia de la plantilla + `pelicula.js` con la firma armada.
-- `motor-toon/plantilla/`: `motor.js` (firma, letras arriba, cámara, música), `toon.js` (primitivas de dibujo), `gente.js` (personas y muebles), `cara.js`, `vida.js` (vida de fondo), `pelicula.js` (ejemplo), `index.html`, `fonts/fonts.css`.
+- `motor-toon/plantilla/`: `motor.js` (firma, letras arriba, cámara, música), `toon.js` (primitivas de dibujo), `gente.js` (personas y muebles), `cara.js`, `vida.js` (vida de fondo), `iconos.js` (íconos del dato, ref08), `pelicula.js` (ejemplo), `index.html`, `fonts/fonts.css`.
 - `motor-toon/revisar.py`: eventos, fotogramas, ritmo, look y hoja `revision.jpg`.
 - `motor-toon/exportar.py` y `construir.sh`: render 1080×1920 a 24 fps, música (`musica.py`), mezcla (`mezcla.py`) y validación.
 - `motor-toon/instalar.sh` y `fonts.sh`: instalación.

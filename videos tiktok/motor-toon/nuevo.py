@@ -5,7 +5,7 @@ Uso:
   python3 -I "videos tiktok/motor-toon/nuevo.py" <AAAA-MM-DD-titulo> <guion-voz.txt> "<TÍTULO EN CHILE>" <año> [--genero drama] [--voz carpeta]
 
 Hace: voz Alex (motor/voz.py) → copia la plantilla a motor-toon/proyectos/<nombre>/ → pelicula.js con la firma lista
-(sala inicial, sala final con el título) y una escena de relleno por cada 2 frases, para reemplazar por las del guion visual.
+(sala inicial, sala final con el título) y un plano de relleno por frase (ref08), para reemplazar por las del guion visual.
 """
 import json
 import pathlib
@@ -21,20 +21,22 @@ RITMO = {"accion": 1.8, "suspenso": 1.8, "thriller": 1.8, "ciencia ficcion": 2.3
 ESQ = '''// pelicula.js · {titulo} ({anio}) · lo único que se escribe por película (ver la skill video-pelicula)
 import {{ W, H, INK, push, pop, translate, scale, shape, fillOnly, stroke, ell, rr, rect, spline, dot, text }} from './toon.js';
 import {{ persona, sillon, silla, mesa, lampara, ventana, cielo, emisor }} from './gente.js';
-import {{ monitor, flujo, dudas, contador, barra, reloj, luces }} from './vida.js';   // vida de fondo: solo lo que el guion justifica (ESTILO §0)
+import {{ monitor, flujo, dudas, contador, barra, reloj, luces }} from './vida.js';
+import {{ icono }} from './iconos.js';   // ícono del dato de la frase en la palabra exacta: icono('calendario', x, y, t, T(frase, 'palabra'), {{ num: 7 }})   // vida de fondo: solo lo que el guion justifica (ESTILO §0)
 
 export const TITULO = '{titulo_js}';
 export const SUB = '{anio}';
 export const GENERO = '{genero}';           // ritmo: un cambio visual cada ~{ritmo} s
 // Paleta de la película (3 colores, del guion visual) + colores del portal (lo único que brilla)
 export const PALETA = {{ acento: '#ff7a4d', oscuro: '#1c2b45', claro: '#fff3d6' }};
-export const PORTAL = ['#7cf0ff', '#2a9df4', '#e9fbff'];
+export const PORTAL = ['#ffc46b', '#e07a3c', '#fff0cf'];   // caramelo por defecto (ref08)
 // Letras arriba (ESTILO §0): cada bloque termina en un remate grande. CLAVES fuerza el corte justo después de esa palabra
 // para que salga en grande: una cada 6-10 s, la que carga la idea (regla, giro, incógnita). Nunca un nombre.
 export const CLAVES = [];
 
-// —— FICHA DE CONTINUIDAD: personajes definidos una vez (persona(...PROTA)) y objetos recurrentes
-const PROTA = {{ piel: '#f2c9a0', pelo: '#3a2a22', peinado: 'corto', top: '#3a6fd6', pant: '#4a4f5a' }};
+// —— FICHA DE CONTINUIDAD: personajes definidos una vez (persona(...PROTA)) y objetos recurrentes.
+//    PROTA se exporta: el motor lo asoma en la pantalla del cine durante el gancho (ref08).
+export const PROTA = {{ piel: '#f2c9a0', pelo: '#3a2a22', peinado: 'corto', top: '#3a6fd6', pant: '#4a4f5a' }};
 
 // —— ESCENAS: una función por lugar. (t, u) = segundo del video y avance del plano
 const relleno = (t, u) => {{
@@ -77,7 +79,7 @@ def main():
     t = json.load(open(proy / "voz/tiempos.json", encoding="utf-8"))
     cierre = next(i for i, x in enumerate(t, 1) if x["texto"].lower().startswith("se trata de"))
     planos = ",\n".join(f"  {{ frase: {n}, escena: 'relleno', cam: [540, 1300, 1.0, 1.1]{', wipe: true' if k else ''}, musica: '{'tema' if not k else 'tension'}' }}"
-                        for k, n in enumerate(range(3, cierre, 2)))
+                        for k, n in enumerate(range(3, cierre)))   # ref08: una imagen por frase
     if not (proy / "pelicula.js").exists():
         (proy / "pelicula.js").write_text(ESQ.format(titulo=titulo, titulo_js=titulo.replace("'", "\\'"), anio=anio, genero=genero,
                                                      ritmo=RITMO.get(genero, 2.3), planos=planos), encoding="utf-8")

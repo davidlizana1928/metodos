@@ -35,6 +35,7 @@ Produce el guion de un video para una cuenta personal de TikTok dedicada al cine
 - **Personaje icónico en el gancho:** prohibido «Imagina que eres [nombre]». Se usa «Imagina que eres [descripción breve]»: quién es y qué lo hace único, en 10 palabras o menos. Ej.: «Imagina que eres un millonario que de noche caza criminales…», «Imagina que eres un estudiante al que una araña le dio poderes…». En el resto del guion, esa descripción (o una parte) reemplaza al nombre.
 - **Hilo que retiene** (ESTILO §6.1 y §6.2): segunda persona y presente; un hecho por frase (≤12 palabras); cada frase nace de la anterior; siempre una pregunta abierta; una escalada cada 10-15 s; el detalle del inicio vuelve en el clímax; reglas del mundo explicadas antes de usarlas; personajes por su rol («tu hija», «el gobierno»), nunca por su nombre.
 - **Voz continua:** pausas «…» solo donde cambia la historia (máx. 8).
+- **Formato ref08 (el de más vistas):** cada frase se puede dibujar tal cual (una imagen literal: «cada día hay más sillas», no «la situación empeora»). **30 a 35 frases** para 85-90 s (una cada ~2,5 s) y cada una con una palabra que carga la idea (cifra, regla, giro o incógnita), que va a CLAVE.
 - Revisar antes de entregar: conteo de palabras y duración estimada (palabras ÷ 3,0); prueba de claridad (quién soy, qué quiero, qué me lo impide, qué debo decidir); ningún nombre de personaje ni de actor en el guion de voz; stop-slop.
 
 ## 4. Guion visual (`guion-visual.txt`)
@@ -45,7 +46,7 @@ Texto plano, sin formato:
 GUION VISUAL
 [Título en Chile] ([año]) / Duración aprox. m:ss / Género / N escenas
 
-PALETA: acento #hex, oscuro #hex, claro #hex (según tono y género) · PORTAL: 3 colores que nada más usa
+PALETA: acento #hex, oscuro #hex, claro #hex (según tono y género) · PORTAL: caramelo (#ffc46b, #e07a3c, #fff0cf) salvo que la película pida otro
 RITMO: un cambio visual cada X s
 ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
 
@@ -55,9 +56,10 @@ PERSONAJES (ficha de continuidad)
 ELEMENTOS RECURRENTES
 - [Personaje, objeto o lugar que se repite]: forma, colores, tamaño y escenas donde aparece. Idéntico cada vez.
 
-VOZ: "[frase exacta]"
+VOZ: "[frase exacta]"   ← un bloque por frase (ref08): cada frase tiene su imagen
 ESCENA n | m:ss-m:ss | [nombre]
-a) ... b) ... (un cambio por cada intervalo de RITMO)
+IMAGEN: lo que dice la frase, dibujado literal (o DETALLE: manos, objeto o pantalla en primer plano, cada 4-5 frases)
+ÍCONO: calendario N | burbuja con [cerebro, ?, …] | cerebro | ? | ! | flecha arriba/abajo | corazón | bombilla | candado | billete | tv → en la palabra «…» (solo si la frase trae un dato; si no, «ninguno»)
 ESCALA: tamaños relativos (persona 1,75 m, puerta 2 m, mesa 0,75 m…)
 FICHA: TÍTULO / 2 a 6 palabras (solo si aporta un dato; máx. una cada 10 s)
 ETIQUETA: [persona u objeto] → ROL / detalle (al presentarlo; nunca su nombre)
@@ -67,14 +69,15 @@ LUGAR: paleta de 3-5 colores, distinta del lugar anterior
 CORTE: duro o portal (remolino al cambiar de lugar o tiempo)
 MÚSICA: tema | tension | calma | panico | silencio (silencio en la revelación)
 VIDA: elementos que se mueven sin parar, solo si salen de lo que dice la voz o del ambiente de la escena (p. ej., monitor en un hospital, luces en una ciudad de noche, contador si la voz da una cifra que crece, «?» si los secundarios conversan sobre una duda); si nada lo justifica, «ninguno»
-CLAVE: la palabra que sale como remate grande en las letras de arriba (una cada 6-10 s; nunca un nombre)
+CLAVE: la palabra que sale como remate grande, cursiva y en color, en las letras de arriba (una por frase; nunca un nombre)
 REACCIÓN: primer plano de reacción después de cada imagen absurda
 TRANSICIÓN: a través de un objeto, una ventana o una pantalla
 ```
 
 - **Un guion para los dos motores:** el toon es el predeterminado. Si `video-pelicula` pasa al respaldo (2D con volumen), usa este mismo guion e ignora los campos propios del toon (PORTAL, MÚSICA, CORTE, REACCIÓN, VIDA, CLAVE).
 - **Personaje icónico:** su línea en PERSONAJES describe la figura original (arquetipo, vestuario propio, colores) y cumple la prueba de §2, regla 4.
-- **Protagonista ancla:** el «tú» va al centro del cuadro en la mayoría de las escenas, siempre igual; el mundo cambia a su alrededor.
+- **Protagonista ancla:** el «tú» va al centro del cuadro en la mayoría de las escenas, siempre igual; el mundo cambia a su alrededor. En el gancho se asoma desde abajo en la pantalla del cine y mira a la sala (ref08); su ficha en PERSONAJES va primero, marcada «PROTA».
+- **Etiquetas con rol (ref08):** «TU PADRE · el científico», «FERRY · 2 AÑOS DESPUÉS», «LA MÁQUINA». Cada lugar con un fondo plano de color distinto.
 - **Un solo texto a la vez** por escena: banner, ficha, etiqueta o cabecera.
 - **Identidad del canal:** la escena 1 es la sala de cine con el Espectador de espaldas mirando la pantalla, que ya muestra la historia; la última vuelve a la sala con la tarjeta del título. **El Espectador aparece solo en la sala** (inicio y final).
 - **Coherencia con el guion (ESTILO §0, ref07):** cada lugar, objeto y movimiento sigue al guion: lo que cuenta la voz, el ambiente de la escena y el contexto de la historia (época, lugar, tono); nada decorativo. De 3 a 4 lugares en todo el video, cada uno usado al menos 2 veces; cuando la historia cambia, el mismo lugar cambia de luz o de color.
@@ -93,7 +96,7 @@ Guardar `ficha.txt`, `guion-voz.txt` (una frase por línea, solo lo que se lee),
 
 ---
 
-# Anexo: ESTILO (extracto de la versión 2.4)
+# Anexo: ESTILO (extracto de la versión 2.5)
 
 > Solo lo que usa el guion: §0 sin los detalles técnicos del motor, firma, duración, ritmo y narración. Si el repositorio está presente, manda `videos tiktok/ESTILO.md`.
 
@@ -102,13 +105,22 @@ Guardar `ficha.txt`, `guion-voz.txt` (una frase por línea, solo lo que se lee),
 Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volumen de HyperFrames, hoy motor de respaldo: solo entra si el toon falla). Siguen vigentes: la firma (§1), la duración (§1.1), la narración (§6, §6.1, §6.1 b, §6.2), la coherencia (§7.1 b), el protagonista ancla (§7.1 c), el ritmo según el género y el registro de errores.
 
 - **Firma (igual que antes, redibujada):** sala de cine con el Espectador de espaldas y la historia ya en la pantalla → la cámara entra a la pantalla → historia → la cámara sale a la sala → tarjeta del título en «Se trata de» → pregunta final. El Espectador solo aparece en la sala.
+- **Formato ref08 (07-12-2026, el que más vistas dio en TikTok; manda en caso de duda):**
+  - **Una imagen literal por frase:** lo que dice la voz se ve tal cual en ese plano («cada día hay más sillas» → sillas que se multiplican). 30 a 35 planos en 85-90 s, un corte cada ~2,5 s, siempre al empezar una frase.
+  - **Un ícono por dato:** si la frase trae un día, una idea, una duda, un latido o algo que sube o cae, un ícono (`plantilla/iconos.js`: calendario con número, burbuja con un dibujo, cerebro, «?» con rayos, «!», flecha, corazón, bombilla, candado, billete, televisor) entra con un pop en la palabra exacta (`T(frase, 'palabra')`).
+  - **Una palabra clave por frase** (`CLAVES`): sale como remate grande, cursiva y en color.
+  - **Planos de detalle:** manos, objetos o una pantalla en primer plano (zoom 2 a 3 de la cámara) cada 4 o 5 planos.
+  - **Gancho:** el protagonista (`PROTA` de `pelicula.js`) se asoma desde el borde de abajo de la pantalla del cine y mira a la sala; lo hace `motor.js`.
+  - **Etiquetas de terminal con rol:** «TU PADRE · el científico», «FERRY · 2 AÑOS DESPUÉS», «LA MÁQUINA».
+  - **Un fondo plano de color distinto por lugar;** remolino del portal en caramelo (`#ffc46b`, `#e07a3c`, `#fff0cf`) salvo que el guion pida otro.
+  - **Cierre:** en «Se trata de» la pantalla del cine se vuelve un televisor con estática y el título entra dentro; la pregunta final se escribe arriba, sobre el televisor.
 - **Cambios de escena (ref06):** el plano cambia cuando cambia la idea.
-  - Cada plano empieza en una frase (`frase` en `PLANOS`). En ref06, 19 de 26 cortes caen al empezar una frase; mediana de 3 s por plano.
+  - Cada plano empieza en una frase (`frase` en `PLANOS`), **un plano por frase (ref08)**; una frase de menos de 1,2 s puede compartir plano. `revisar.py` avisa de las frases sin plano propio.
   - Cada corte cambia algo que se lee al instante: el lugar, la escala (persona → multitud → detalle) o una sola variable con el mismo encuadre.
   - **Ráfaga de repetición:** una rutina que se repite se muestra con 3 planos de 0,5 a 0,7 s, mismo encuadre y una variable que cambia (en ref06, la misma puerta con la etiqueta de otro día).
   - Un plano de más de 6 s lleva un apoyo gráfico nuevo dentro cada 3 s. Las transiciones siguen siendo corte duro o portal.
 - **Apoyo gráfico de la narración (ref06):** cada dato clave de la voz tiene un elemento gráfico dibujado dentro de la escena, en el estilo toon (línea gruesa, colores planos), que entra con un pop a 12 fps en la palabra exacta.
-  - Uno nuevo cada 5 a 8 s (ref06: ~18 en 100 s); máximo 2 a la vez; dentro, solo una cifra, un signo o un ícono, nunca un nombre.
+  - Uno nuevo cada 3 a 6 s (ref08: casi uno por frase); máximo 2 a la vez; dentro, solo una cifra, un signo o un ícono, nunca un nombre. Listos en `plantilla/iconos.js` (`icono(tipo, x, y, t, T(frase, 'palabra'), opciones)`).
   - Repertorio: insignia con la cifra junto al sujeto (número); «?» sobre lo desconocido y silueta negra para quien no se revela (incógnita); globo con un ícono simple (lo que alguien hace o piensa); reloj o calendario (tiempo); flecha arriba o abajo (sube o cae); foto o marco en la pared (alguien ausente o sospechoso); billete (dinero); grieta o rejas sobre una foto (lo que le pasa a alguien, sin pasar la mitad de la historia); etiqueta de rol sobre la cabeza (quién es quién).
 - **Coherencia con el guion (ref07, precisión del usuario 04-12-2026):** todo lo que se ve sigue al guion: lo que cuenta la voz, el ambiente de la escena y el contexto de la historia (época, lugar, tono). Nada decorativo que el guion no justifique.
   - De 3 a 4 lugares en todo el video, cada uno usado al menos 2 veces (ref07: laboratorio, sala médica, ciudad y mansión; el laboratorio vuelve 4 veces). Cuando la historia cambia, el mismo lugar cambia de luz o de color (ref07: el laboratorio gris pasa a verde tras el descubrimiento) en vez de inventar un lugar nuevo.

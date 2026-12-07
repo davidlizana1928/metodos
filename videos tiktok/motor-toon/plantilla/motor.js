@@ -2,7 +2,7 @@
 // cada película define pelicula.js (escenas, planos, paleta, título) y la voz deja voz/tiempos.json.
 import { clamp, lerp, seg, ss, back, hash, TAU } from '/core/lib.js';
 import { W, H, INK, init, frame, g, push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, rr, rect, spline, dot, text, reset, getM, setM } from './toon.js';
-import { sala } from './gente.js';
+import { sala, persona } from './gente.js';
 import * as PEL from './pelicula.js';
 
 init(document.getElementById('c'));
@@ -10,9 +10,16 @@ const J = async f => { try { const r = await fetch(f); if (r.ok) return await r.
 const FR = await J('voz/tiempos.json');
 const fr = n => FR[n - 1];
 const DUR = +(FR[FR.length - 1].fin + 1.0).toFixed(3);
-const PAL = PEL.PALETA, ACENTO = PAL.acento, PORTAL = PEL.PORTAL || ['#7cf0ff', '#2a9df4', '#e9fbff'];
+const PAL = PEL.PALETA, ACENTO = PAL.acento, PORTAL = PEL.PORTAL || ['#ffc46b', '#e07a3c', '#fff0cf'];   // caramelo por defecto (ref08)
 const q = t => Math.floor(t * 12 + 1e-6) / 12;   // personajes en dos (12 fps)
 window.q = q;
+// T(frase, palabra): segundo en que la voz dice esa palabra (texto o índice desde 0). Para íconos y gestos en la palabra exacta.
+window.T = (n, w = 0) => {
+  const F = fr(n); if (!F) return 0;
+  if (typeof w === 'number') return (F.palabras[w] || F.palabras[0]).inicio;
+  const k = F.palabras.findIndex(x => norm(x.p).startsWith(norm(w)));
+  return (F.palabras[k < 0 ? 0 : k]).inicio;
+};
 
 // —— línea de tiempo: sala inicial → planos de la historia → sala final
 const nCierre = FR.findIndex(x => x.texto.toLowerCase().startsWith('se trata de')) + 1;
@@ -125,17 +132,42 @@ function etiqueta(t, p) {
   g.font = '400 44px VT323'; g.textAlign = 'left'; g.textBaseline = 'top'; g.fillStyle = ACENTO; g.fillText(full.slice(0, n), 96, 508);
   if (d2) { g.font = '400 36px VT323'; g.fillStyle = '#f4ead2'; g.fillText(d2.slice(0, Math.max(0, n - full.length)), 96, 556); }
 }
-// —— título (estilo: letras gruesas con sombra dura, entran a 12 fps en un golpe musical)
-function titulo(t) {
+// —— cierre (ref08): en «Se trata de» la pantalla del cine se vuelve un televisor con estática y el título entra dentro,
+//    letras gruesas con sombra dura a 12 fps en el golpe musical. Coordenadas de la sala (pantalla 70,230 · 940x640).
+function tele(t) {
+  const sx = 70, sy = 230, sw = 940, sh = 640, k = q(t), burst = 1 - seg(t, tTitulo, tTitulo + .35);
+  fillOnly(rect(sx, sy, sw, sh), '#2b3a37', { boil: 0 });
+  shape(rr(sx + 40, sy + 34, sw - 80, sh - 68, 34), { fill: '#24423b', lw: 8 });
+  const n = 90 + Math.round(500 * burst);
+  for (let i = 0; i < n; i++) {
+    const h = hash(i * 13 + Math.floor(k * 12) * 97), v = hash(i * 7 + h * 50);
+    fillOnly(rect(sx + 50 + h * (sw - 120), sy + 44 + v * (sh - 100), 18 + 20 * burst, 6), `rgba(220,235,228,${.18 + .5 * burst * v})`, { boil: 0 });
+  }
+  for (let y = sy + 40; y < sy + sh - 40; y += 12) fillOnly(rect(sx + 44, y, sw - 88, 3), 'rgba(0,0,0,.18)', { boil: 0 });
+  fillOnly(rect(sx + 44, sy + 40 + ((t * .35) % 1) * (sh - 100), sw - 88, 22), 'rgba(255,255,255,.07)', { boil: 0 });
+}
+function titulo(t, camM) {
   if (t < tTitulo) return;
   const u = seg(q(t), tTitulo, tTitulo + .25), s = u < 1 ? back(u, 2.4) : 1;
-  reset(); translate(W / 2, 520); scale(s); rotate(-.04);
-  const L = PEL.TITULO.split('\n'); const sz = L.some(l => l.length > 11) ? 96 : 120;
+  const L = PEL.TITULO.split('\n');
+  g.setTransform(1, 0, 0, 1, 0, 0); g.font = '400 120px Bungee';
+  const ancho = Math.max(...L.map(l => g.measureText(l).width));
+  const sz = Math.min(120, Math.floor(120 * 760 / ancho), L.length > 2 ? 90 : 120), y0 = 600 - (L.length - 1) * sz * .52;
+  // en pantalla, no en la cámara: durante la salida de la cámara (zoom) el título ya se lee entero
+  reset(); translate(W / 2, y0); scale(s * (.6 + .4 * ss(seg(t, tCierre, tCierre + 1.1)))); rotate(-.03);
   L.forEach((l, i) => {
     text(l, 10, 10 + i * sz * 1.05, { font: `400 ${sz}px Bungee`, fill: PAL.oscuro || '#14202a', outlineW: 20, outlineCol: INK });
     text(l, 0, i * sz * 1.05, { font: `400 ${sz}px Bungee`, fill: PAL.claro || '#fff3d6', outlineW: 20, outlineCol: INK });
   });
-  text(PEL.SUB, 0, L.length * sz * 1.05 + 10, { font: '400 54px VT323', fill: ACENTO, outlineW: 8, outlineCol: INK });
+  text(PEL.SUB, 0, (L.length - .5) * sz * 1.05 + 40, { font: '400 54px VT323', fill: ACENTO, outlineW: 8, outlineCol: INK });
+}
+// —— gancho (ref08): el protagonista (PROTA de pelicula.js) se asoma desde el borde de abajo de la pantalla del cine y mira
+//    a la sala. Sale de su fila al entrar la cámara.
+function asoma(t) {
+  if (!PEL.PROTA) return;
+  const sube = back(seg(q(t), .15, .75), 1.6), baja = seg(t, tHistoria - 1.0, tHistoria - .4);
+  const y = 870 + 300 * (1 - sube) + 260 * baja + 470;
+  persona({ t, x: 540, y, s: 1.3, ...PEL.PROTA, brazos: 'abajo', look: [-.2, .45], ceja: .3, boca: { sm: .2 } });
 }
 // —— dentro de la pantalla del cine se dibuja una escena, encuadrada
 const enPantalla = (nombre, t, enc = [540, 1100, .9]) => (x0, y0, w, h) => {
@@ -148,7 +180,8 @@ function render(t) {
   if (t < tHistoria) {                       // sala inicial: la pantalla ya muestra la historia; la cámara entra
     const k = ss(seg(t, tHistoria - 1.2, tHistoria));
     reset(); translate(W / 2, 550); scale(1 + .06 * t / tHistoria + k * 2.2); translate(-W / 2, -550);
-    sala(t, enPantalla(PL[0].escena, t, PL[0].encuadre), { polvo: -t * 8 });
+    const camM = getM(), esc = enPantalla(PL[0].escena, t, PL[0].encuadre);
+    sala(t, (x0, y0, w, h) => { esc(x0, y0, w, h); const m0 = getM(); setM(camM); asoma(t); setM(m0); }, { polvo: -t * 8 });
   } else if (t < tCierre) {                  // historia
     const p = PL.find(x => t >= x.t0 && t < x.t1) || PL[PL.length - 1];
     const u = seg(t, p.t0, p.t1), [cx, cy, z0, z1] = p.cam || [540, 960, 1, 1.08];
@@ -158,8 +191,9 @@ function render(t) {
   } else {                                   // sala final: la cámara sale de la pantalla; título en «Se trata de»
     const k = ss(seg(t, tCierre, tCierre + 1.1)), ult = PL[PL.length - 1];
     reset(); translate(W / 2, 550); scale(3.2 - 2.2 * k + .05 * seg(t, tCierre + 1.1, DUR)); translate(-W / 2, -550);
-    sala(t, enPantalla(ult.escena, t, ult.encuadre), { polvo: -t * 8 });
-    titulo(t);
+    const camM = getM(), esc = enPantalla(ult.escena, t, ult.encuadre);
+    sala(t, (x0, y0, w, h) => { if (t < tTitulo) return esc(x0, y0, w, h); const m0 = getM(); setM(camM); tele(t); setM(m0); }, { polvo: -t * 8 });
+    titulo(t, camM);
   }
   for (const p of PL) if (p.wipe) remolino(t, p.t0);
   subs(t);

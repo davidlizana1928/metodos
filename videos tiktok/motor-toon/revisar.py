@@ -4,6 +4,8 @@
 Uso: python3 -I "videos tiktok/motor-toon/revisar.py" <proyecto> [--extra 12.5,40]
 - Fotogramas (core/render/still.mjs) en el centro de cada plano + 0,5 s + «Se trata de» + el final.
 - Ritmo: avisa de planos más largos que 2× el ritmo del género (agregar un cambio dentro del plano: gesto, objeto, cámara).
+- Una imagen por frase (ref08): avisa de las frases de la historia (de más de 1,2 s) donde no empieza un plano, y de las
+  frases sin palabra clave en CLAVES (pelicula.js).
 - Look: validar.py sobre los fotogramas (la sala de inicio y de cierre con contraste mínimo de sala).
 - revision.jpg: hoja 270x480 con el segundo de cada fotograma (la única imagen que se mira). Código 1 si algo falla.
 """
@@ -41,6 +43,25 @@ def main():
     print(f"ritmo: {gen.group(1) if gen else '?'} · {len(tramos)} planos · cambio objetivo cada {ritmo} s")
     for a, b in largos:
         print(f"  aviso ritmo: plano {a:.1f}-{b:.1f} s ({b - a:.1f} s): agregar un cambio dentro (gesto, objeto, cámara, tag)")
+    # —— una imagen y una palabra clave por frase (ESTILO §0, ref08)
+    import unicodedata
+    norm = lambda w: re.sub(r"[^a-z0-9]", "", "".join(c for c in unicodedata.normalize("NFD", w.lower()) if not unicodedata.combining(c)))
+    FR = json.load(open(p / "voz/tiempos.json", encoding="utf-8"))
+    src = (p / "pelicula.js").read_text(encoding="utf-8")
+    m = re.search(r"CLAVES\s*=\s*\[(.*?)\]", src, re.S)
+    claves = {norm(c) for c in re.findall(r"['\"]([^'\"]+)['\"]", m.group(1))} if m else set()
+    sin_plano, sin_clave = [], []
+    for n, F in enumerate(FR, 1):
+        if F["inicio"] < t_hist - .05 or F["inicio"] >= t_slam - .3:
+            continue
+        if F["fin"] - F["inicio"] > 1.2 and not any(abs(c - F["inicio"]) < .5 for c in cortes):
+            sin_plano.append(n)
+        if not any(norm(w["p"]) in claves for w in F["palabras"]):
+            sin_clave.append(n)
+    if sin_plano:
+        print(f"  aviso imagen por frase: sin plano propio en las frases {', '.join(map(str, sin_plano))} (una imagen literal por frase)")
+    if sin_clave:
+        print(f"  aviso palabra clave: frases sin CLAVE: {', '.join(map(str, sin_clave))}")
     tiempos = sorted({.5, round(t_slam + .6, 2), round(dur - .3, 2)} | {round((a + b) / 2, 2) for a, b in tramos})
     if "--extra" in sys.argv:
         tiempos = sorted(set(tiempos) | {float(x) for x in sys.argv[sys.argv.index("--extra") + 1].split(",")})

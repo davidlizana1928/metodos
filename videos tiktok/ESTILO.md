@@ -1,4 +1,4 @@
-# Estilo de la casa · versión 2.4
+# Estilo de la casa · versión 2.5
 
 ## 0. Estilo vigente: Sci-Fi Sitcom Toon (lemo-opuscar) · desde el 30-11-2026
 
@@ -7,20 +7,29 @@ Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volume
 - **Motor:** `videos tiktok/motor-toon/` sobre la librería lemo-opuscar (`~/lemo-opuscar`, estilo `scifi-toon`). Invariantes del estilo: `~/lemo-opuscar/styles/scifi-toon/STYLE.md` (línea gruesa casi negra que "hierve" a 12 fps, colores planos con sombras duras sin degradados, ojos grandes blancos con pupila chica, bocas elásticas, cielos en bandas planas, personajes a 12 fps y cámara a 24 fps, anticipación y squash & stretch).
 - **Firma (igual que antes, redibujada):** sala de cine con el Espectador de espaldas y la historia ya en la pantalla → la cámara entra a la pantalla → historia → la cámara sale a la sala → tarjeta del título en «Se trata de» → pregunta final. El Espectador solo aparece en la sala.
 - **Voz:** narrador Alex (`em_alex`), sin diálogos del dúo.
+- **Formato ref08 (07-12-2026, el que más vistas dio en TikTok; manda en caso de duda):**
+  - **Una imagen literal por frase:** lo que dice la voz se ve tal cual en ese plano («cada día hay más sillas» → sillas que se multiplican). 30 a 35 planos en 85-90 s, un corte cada ~2,5 s, siempre al empezar una frase.
+  - **Un ícono por dato:** si la frase trae un día, una idea, una duda, un latido o algo que sube o cae, un ícono (`plantilla/iconos.js`: calendario con número, burbuja con un dibujo, cerebro, «?» con rayos, «!», flecha, corazón, bombilla, candado, billete, televisor) entra con un pop en la palabra exacta (`T(frase, 'palabra')`).
+  - **Una palabra clave por frase** (`CLAVES`): sale como remate grande, cursiva y en color.
+  - **Planos de detalle:** manos, objetos o una pantalla en primer plano (zoom 2 a 3 de la cámara) cada 4 o 5 planos.
+  - **Gancho:** el protagonista (`PROTA` de `pelicula.js`) se asoma desde el borde de abajo de la pantalla del cine y mira a la sala; lo hace `motor.js`.
+  - **Etiquetas de terminal con rol:** «TU PADRE · el científico», «FERRY · 2 AÑOS DESPUÉS», «LA MÁQUINA».
+  - **Un fondo plano de color distinto por lugar;** remolino del portal en caramelo (`#ffc46b`, `#e07a3c`, `#fff0cf`) salvo que el guion pida otro.
+  - **Cierre:** en «Se trata de» la pantalla del cine se vuelve un televisor con estática y el título entra dentro; la pregunta final se escribe arriba, sobre el televisor.
 - **Letras arriba (ref07, 04-12-2026; reemplazan a los subtítulos de abajo con la pastilla «NARRADOR»):** toda la voz va escrita arriba, en bloques de dos líneas.
   - Línea 1 (y = 300 px): las palabras que preparan la idea, en Playfair Display blanca (50 px). Cada una aparece cuando la voz la dice.
   - Línea 2 (y = 408 px): el **remate** en grande, Playfair Display cursiva (104 px, se achica si no cabe). Color de acento; rojo (#ff5a4e) en los planos de música `tension` o `panico`.
   - Contorno de tinta y sombra suave en las dos líneas, para que se lean sobre cualquier fondo toon.
   - **Bloques (ref06 + ref07):** hasta 6 palabras (~30 caracteres), cortados en la coma o el punto; un artículo, preposición o conjunción al final pasa al bloque siguiente. El remate es la última palabra con su artículo o determinante («un holograma», «otro lado», «cada día»), máx. 3 palabras. En ref07, un bloque cada ~2 s, con una palabra nueva cada ~0,25 s.
-  - **Palabra clave:** `CLAVES` en `pelicula.js` corta el bloque justo después de esa palabra, para que salga como remate. Una cada 6-10 s: la palabra que carga la idea (la regla, el giro o la incógnita), nunca un nombre.
+  - **Palabra clave:** `CLAVES` en `pelicula.js` corta el bloque justo después de esa palabra, para que salga como remate. **Una por frase (ref08)**: la palabra que carga la idea (la regla, el giro, la cifra o la incógnita), nunca un nombre. `revisar.py` avisa de las frases sin clave.
   - En «Se trata de…» no hay letras: manda la tarjeta del título. Lo arma `motor.js`; por película solo se completa `CLAVES`.
 - **Cambios de escena (ref06):** el plano cambia cuando cambia la idea.
-  - Cada plano empieza en una frase (`frase` en `PLANOS`). En ref06, 19 de 26 cortes caen al empezar una frase; mediana de 3 s por plano.
+  - Cada plano empieza en una frase (`frase` en `PLANOS`), **un plano por frase (ref08)**; una frase de menos de 1,2 s puede compartir plano. `revisar.py` avisa de las frases sin plano propio.
   - Cada corte cambia algo que se lee al instante: el lugar, la escala (persona → multitud → detalle) o una sola variable con el mismo encuadre.
   - **Ráfaga de repetición:** una rutina que se repite se muestra con 3 planos de 0,5 a 0,7 s, mismo encuadre y una variable que cambia (en ref06, la misma puerta con la etiqueta de otro día).
   - Un plano de más de 6 s lleva un apoyo gráfico nuevo dentro cada 3 s. Las transiciones siguen siendo corte duro o portal.
 - **Apoyo gráfico de la narración (ref06):** cada dato clave de la voz tiene un elemento gráfico dibujado dentro de la escena, en el estilo toon (línea gruesa, colores planos), que entra con un pop a 12 fps en la palabra exacta.
-  - Uno nuevo cada 5 a 8 s (ref06: ~18 en 100 s); máximo 2 a la vez; dentro, solo una cifra, un signo o un ícono, nunca un nombre.
+  - Uno nuevo cada 3 a 6 s (ref08: casi uno por frase); máximo 2 a la vez; dentro, solo una cifra, un signo o un ícono, nunca un nombre. Listos en `plantilla/iconos.js` (`icono(tipo, x, y, t, T(frase, 'palabra'), opciones)`).
   - Repertorio: insignia con la cifra junto al sujeto (número); «?» sobre lo desconocido y silueta negra para quien no se revela (incógnita); globo con un ícono simple (lo que alguien hace o piensa); reloj o calendario (tiempo); flecha arriba o abajo (sube o cae); foto o marco en la pared (alguien ausente o sospechoso); billete (dinero); grieta o rejas sobre una foto (lo que le pasa a alguien, sin pasar la mitad de la historia); etiqueta de rol sobre la cabeza (quién es quién).
 - **Coherencia con el guion (ref07, precisión del usuario 04-12-2026):** todo lo que se ve sigue al guion: lo que cuenta la voz, el ambiente de la escena y el contexto de la historia (época, lugar, tono). Nada decorativo que el guion no justifique.
   - De 3 a 4 lugares en todo el video, cada uno usado al menos 2 veces (ref07: laboratorio, sala médica, ciudad y mansión; el laboratorio vuelve 4 veces). Cuando la historia cambia, el mismo lugar cambia de luz o de color (ref07: el laboratorio gris pasa a verde tras el descubrimiento) en vez de inventar un lugar nuevo.
@@ -195,6 +204,7 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - **ref04:** gancho con la promesa en 10 palabras, voz continua (§6.1 b), paleta de 3 colores, fichas de interfaz y ritmo según el género (§4, §5).
 - **ref05:** protagonista ancla, foco teatral, etiquetas de rol y cabeceras de lugar y tiempo (§4, §7.1 c).
 - **ref06:** cambios de escena, subtítulos cortos con palabra clave y apoyos gráficos (§0); reglas del mundo en ráfaga, detonante que repite el gancho, salto de tiempo dicho y recuento antes del corte (§6.2). Del video no se toma su dibujo: el toon no cambia.
+- **ref08:** el formato con más vistas: imagen literal y palabra clave por frase, íconos del dato, detalle, protagonista asomado en el gancho y cierre en televisor con estática (§0, formato ref08).
 - **ref07:** letras arriba en dos líneas con remate en grande, coherencia con el guion y vida de fondo solo cuando el guion la justifica (§0). Del video no se toman sus personajes (se quedan los del toon) ni sus imágenes de la película (derechos de autor).
 
 ## 9. Historial de cambios
@@ -217,3 +227,4 @@ Ningún fotograma llega al usuario sin pasar dos filtros:
 - v2.2 (04-12-2026): toon forzado; look y quietud pasan a avisos que no rechazan el video (validar.py); el respaldo solo entra por falla técnica (§0).
 - v2.3 (04-12-2026): ref06. Subtítulos en bloques de 2 a 4 palabras con palabra clave en pastilla, cambios de escena en la frase con ráfaga de repetición y apoyos gráficos de la narración (§0); cuatro reglas de guion (§6.2, puntos 6 a 9). El estilo toon no cambia (dibujo, transiciones, voz y look). `motor.js` arma los bloques y la pastilla; `nuevo.py` agrega `CLAVES` a `pelicula.js`.
 - v2.4 (04-12-2026): ref07. Las letras pasan arriba (Playfair Display, dos líneas con remate en grande) y reemplazan a los subtítulos de abajo; la etiqueta de terminal baja a y = 500 px. Coherencia con el guion y vida de fondo (`vida.js`) solo cuando el guion la justifica (§0). Las imágenes de la película se descartaron de raíz por derechos de autor. Los personajes del toon no cambian.
+- v2.5 (07-12-2026): ref08, el formato con más vistas. Una imagen literal y una palabra clave por frase (30-35 planos), íconos del dato en la palabra exacta (`iconos.js`), planos de detalle, protagonista asomado en la pantalla del cine en el gancho, cierre con el título en un televisor con estática y remolino caramelo (§0). `revisar.py` avisa de frases sin plano o sin clave; `nuevo.py` arma un plano por frase.

@@ -5,7 +5,7 @@ description: Instala el motor Sci-Fi Sitcom Toon de la cuenta de cine (plantilla
 
 # Motor toon (paquete)
 
-> **Versión para la cuenta** (generada desde el repositorio `davidlizana1928/metodos` con `videos tiktok/skills-cuenta/construir.py`). Trae 18 archivos de texto del motor; las fuentes `.woff2` no van aquí: las baja `fonts.sh` al instalar.
+> **Versión para la cuenta** (generada desde el repositorio `davidlizana1928/metodos` con `videos tiktok/skills-cuenta/construir.py`). Trae 19 archivos de texto del motor; las fuentes `.woff2` no van aquí: las baja `fonts.sh` al instalar.
 
 Lo usa la skill `video-pelicula` en su paso 2. Si `videos tiktok/motor-toon/nuevo.py` ya existe (repositorio clonado), no hace falta nada de esto: volver a `video-pelicula`.
 
@@ -24,7 +24,7 @@ Lo usa la skill `video-pelicula` en su paso 2. Si `videos tiktok/motor-toon/nuev
 ## Qué hace cada archivo
 
 - `motor-toon/nuevo.py`: voz Alex + copia de la plantilla + `pelicula.js` con la firma armada.
-- `motor-toon/plantilla/`: `motor.js` (firma, letras arriba, cámara, música), `toon.js` (primitivas de dibujo), `gente.js` (personas y muebles), `cara.js`, `vida.js` (vida de fondo), `pelicula.js` (ejemplo), `index.html`, `fonts/fonts.css`.
+- `motor-toon/plantilla/`: `motor.js` (firma, letras arriba, cámara, música), `toon.js` (primitivas de dibujo), `gente.js` (personas y muebles), `cara.js`, `vida.js` (vida de fondo), `iconos.js` (íconos del dato, ref08), `pelicula.js` (ejemplo), `index.html`, `fonts/fonts.css`.
 - `motor-toon/revisar.py`: eventos, fotogramas, ritmo, look y hoja `revision.jpg`.
 - `motor-toon/exportar.py` y `construir.sh`: render 1080×1920 a 24 fps, música (`musica.py`), mezcla (`mezcla.py`) y validación.
 - `motor-toon/instalar.sh` y `fonts.sh`: instalación.
@@ -476,7 +476,7 @@ Uso:
   python3 -I "videos tiktok/motor-toon/nuevo.py" <AAAA-MM-DD-titulo> <guion-voz.txt> "<TÍTULO EN CHILE>" <año> [--genero drama] [--voz carpeta]
 
 Hace: voz Alex (motor/voz.py) → copia la plantilla a motor-toon/proyectos/<nombre>/ → pelicula.js con la firma lista
-(sala inicial, sala final con el título) y una escena de relleno por cada 2 frases, para reemplazar por las del guion visual.
+(sala inicial, sala final con el título) y un plano de relleno por frase (ref08), para reemplazar por las del guion visual.
 """
 import json
 import pathlib
@@ -492,20 +492,22 @@ RITMO = {"accion": 1.8, "suspenso": 1.8, "thriller": 1.8, "ciencia ficcion": 2.3
 ESQ = '''// pelicula.js · {titulo} ({anio}) · lo único que se escribe por película (ver la skill video-pelicula)
 import {{ W, H, INK, push, pop, translate, scale, shape, fillOnly, stroke, ell, rr, rect, spline, dot, text }} from './toon.js';
 import {{ persona, sillon, silla, mesa, lampara, ventana, cielo, emisor }} from './gente.js';
-import {{ monitor, flujo, dudas, contador, barra, reloj, luces }} from './vida.js';   // vida de fondo: solo lo que el guion justifica (ESTILO §0)
+import {{ monitor, flujo, dudas, contador, barra, reloj, luces }} from './vida.js';
+import {{ icono }} from './iconos.js';   // ícono del dato de la frase en la palabra exacta: icono('calendario', x, y, t, T(frase, 'palabra'), {{ num: 7 }})   // vida de fondo: solo lo que el guion justifica (ESTILO §0)
 
 export const TITULO = '{titulo_js}';
 export const SUB = '{anio}';
 export const GENERO = '{genero}';           // ritmo: un cambio visual cada ~{ritmo} s
 // Paleta de la película (3 colores, del guion visual) + colores del portal (lo único que brilla)
 export const PALETA = {{ acento: '#ff7a4d', oscuro: '#1c2b45', claro: '#fff3d6' }};
-export const PORTAL = ['#7cf0ff', '#2a9df4', '#e9fbff'];
+export const PORTAL = ['#ffc46b', '#e07a3c', '#fff0cf'];   // caramelo por defecto (ref08)
 // Letras arriba (ESTILO §0): cada bloque termina en un remate grande. CLAVES fuerza el corte justo después de esa palabra
 // para que salga en grande: una cada 6-10 s, la que carga la idea (regla, giro, incógnita). Nunca un nombre.
 export const CLAVES = [];
 
-// —— FICHA DE CONTINUIDAD: personajes definidos una vez (persona(...PROTA)) y objetos recurrentes
-const PROTA = {{ piel: '#f2c9a0', pelo: '#3a2a22', peinado: 'corto', top: '#3a6fd6', pant: '#4a4f5a' }};
+// —— FICHA DE CONTINUIDAD: personajes definidos una vez (persona(...PROTA)) y objetos recurrentes.
+//    PROTA se exporta: el motor lo asoma en la pantalla del cine durante el gancho (ref08).
+export const PROTA = {{ piel: '#f2c9a0', pelo: '#3a2a22', peinado: 'corto', top: '#3a6fd6', pant: '#4a4f5a' }};
 
 // —— ESCENAS: una función por lugar. (t, u) = segundo del video y avance del plano
 const relleno = (t, u) => {{
@@ -548,7 +550,7 @@ def main():
     t = json.load(open(proy / "voz/tiempos.json", encoding="utf-8"))
     cierre = next(i for i, x in enumerate(t, 1) if x["texto"].lower().startswith("se trata de"))
     planos = ",\n".join(f"  {{ frase: {n}, escena: 'relleno', cam: [540, 1300, 1.0, 1.1]{', wipe: true' if k else ''}, musica: '{'tema' if not k else 'tension'}' }}"
-                        for k, n in enumerate(range(3, cierre, 2)))
+                        for k, n in enumerate(range(3, cierre)))   # ref08: una imagen por frase
     if not (proy / "pelicula.js").exists():
         (proy / "pelicula.js").write_text(ESQ.format(titulo=titulo, titulo_js=titulo.replace("'", "\\'"), anio=anio, genero=genero,
                                                      ritmo=RITMO.get(genero, 2.3), planos=planos), encoding="utf-8")
@@ -798,6 +800,105 @@ export function emisor(x, y, t, col = '#7fe8ff') {
 }
 ```
 
+#### Archivo: `videos tiktok/motor-toon/plantilla/iconos.js`
+
+```javascript
+// iconos.js — íconos que explican la frase (ESTILO §0, ref08). Cada frase de la historia lleva una imagen literal y, si
+// hay un dato (un día, una idea, una duda, algo que sube o cae), un ícono dentro de la escena. Entra con un pop a 12 fps
+// en la palabra exacta y queda con un leve balanceo. Dentro, solo una cifra, un signo o un dibujo; nunca un nombre.
+//   import { icono } from './iconos.js';
+//   icono('calendario', 820, 700, t, T(5, 'lunes'), { num: 7 });      // T(frase, palabra) = segundo en que la voz la dice
+//   icono('burbuja', 700, 900, t, T(9, 'piensas'), { dentro: 'cerebro', cola: -1 });
+// Tipos: calendario {num, mes}, burbuja {dentro: tipo | texto, cola: 1|-1}, cerebro, pregunta, exclamacion,
+//        flecha {dir: 'arriba'|'abajo'}, corazon, bombilla, candado, billete, tv {signo}.
+// Más vida (monitor que late, reloj, contador, barra, «?» que flotan): vida.js. Mismo trazo toon: tinta gruesa, colores planos.
+import { seg, back, hash, TAU } from '/core/lib.js';
+import { INK, push, pop, translate, scale, rotate, shape, fillOnly, stroke, ell, rr, rect, spline, text } from './toon.js';
+
+const q12 = t => Math.floor(t * 12 + 1e-6) / 12;
+
+const DIBUJO = {
+  calendario: (t, { num = 1, mes = '' }) => {
+    shape(rr(-80, -80, 160, 170, 18), { fill: '#fffdf6' });
+    shape(rr(-80, -80, 160, 50, 14), { fill: '#e8453c' });
+    for (const x of [-40, 40]) shape(rr(x - 8, -100, 16, 40, 8), { fill: '#d9d4c7' });
+    if (mes) text(mes, 0, -55, { font: '400 34px VT323', fill: '#ffffff' });
+    text(String(num), 0, 32, { font: `400 ${String(num).length > 2 ? 60 : 84}px Bungee`, fill: INK });
+  },
+  cerebro: t => {
+    shape(spline([[-80, 10], [-86, -40], [-50, -78], [0, -70], [50, -80], [88, -40], [82, 14], [50, 50], [0, 44], [-50, 52]]), { fill: '#ff9db5' });
+    stroke([[0, -66], [-6, -20], [6, 20], [0, 42]], 6);
+    stroke([[-58, -30], [-30, -18], [-44, 10]], 5); stroke([[56, -34], [30, -14], [48, 16]], 5);
+  },
+  pregunta: t => {
+    const k = q12(t);
+    for (let i = 0; i < 8; i++) {
+      const a = i / 8 * TAU + .2, r0 = 92 + 6 * Math.sin(k * 9 + i), r1 = r0 + 34;
+      stroke([[Math.cos(a) * r0, Math.sin(a) * r0], [Math.cos(a) * r1, Math.sin(a) * r1]], 7, { line: '#ffd23f' });
+    }
+    shape(ell(0, 0, 72, 72, 24), { fill: '#ffd23f' });
+    text('?', 0, 6, { font: '800 100px "Baloo 2"', fill: INK });
+  },
+  exclamacion: t => {
+    shape(ell(0, 0, 72, 72, 24), { fill: '#ff5a4e' });
+    text('!', 0, 6, { font: '800 100px "Baloo 2"', fill: '#ffffff', outlineW: 8 });
+  },
+  flecha: (t, { dir = 'arriba' }) => {
+    const s = dir === 'abajo' ? -1 : 1, c = s > 0 ? '#3ccf6e' : '#ff5a4e', d = 8 * Math.sin(q12(t) * 8);
+    shape([[0, -90 * s - d * s], [70, -20 * s - d * s], [28, -20 * s - d * s], [28, 80 * s - d * s], [-28, 80 * s - d * s], [-28, -20 * s - d * s], [-70, -20 * s - d * s]], { fill: c });
+  },
+  corazon: t => {
+    const s = 1 + .1 * Math.max(0, Math.sin(q12(t) * TAU * 1.3)) ** 6;
+    scale(s);
+    shape(spline([[0, 70], [-80, 0], [-78, -50], [-40, -70], [0, -36], [40, -70], [78, -50], [80, 0]]), { fill: '#e8453c' });
+  },
+  bombilla: t => {
+    const on = Math.floor(q12(t) * 3) % 4 !== 0;
+    if (on) for (let i = 0; i < 7; i++) { const a = -Math.PI + i / 6 * Math.PI; stroke([[Math.cos(a) * 96, Math.sin(a) * 96 - 20], [Math.cos(a) * 128, Math.sin(a) * 128 - 20]], 7, { line: '#ffd23f' }); }
+    shape(spline([[-60, -20], [-56, -76], [0, -100], [56, -76], [60, -20], [30, 30], [-30, 30]]), { fill: on ? '#ffe680' : '#f4efd8' });
+    shape(rr(-32, 30, 64, 46, 10), { fill: '#9aa3ad' });
+  },
+  candado: t => {
+    stroke([[-44, -10], [-44, -60], [-20, -90], [20, -90], [44, -60], [44, -10]], 22, { line: INK });
+    stroke([[-44, -10], [-44, -60], [-20, -90], [20, -90], [44, -60], [44, -10]], 10, { line: '#c9ced6' });
+    shape(rr(-76, -16, 152, 110, 18), { fill: '#ffb020' });
+    shape(ell(0, 30, 14, 18, 12), { fill: INK });
+  },
+  billete: t => {
+    push(); rotate(-.08 + .04 * Math.sin(q12(t) * 4));
+    shape(rr(-110, -56, 220, 112, 12), { fill: '#7ed38b' });
+    shape(ell(0, 0, 34, 34, 18), { fill: '#bdf0c4' });
+    text('$', 0, 4, { font: '800 52px "Baloo 2"', fill: '#1f6b34' });
+    pop();
+  },
+  tv: (t, { signo = '' }) => {
+    shape(rr(-110, -80, 220, 160, 20), { fill: '#3b3a48' });
+    shape(rr(-90, -62, 180, 124, 14), { fill: '#2a3b36' });
+    for (let i = 0; i < 28; i++) { const h = hash(i + Math.floor(q12(t) * 12) * 31); fillOnly(rect(-84 + hash(i * 7 + h) * 160, -56 + h * 110, 14, 5), `rgba(230,240,235,${.25 + h * .5})`, { boil: 0 }); }
+    if (signo) text(signo, 0, 4, { font: '400 80px VT323', fill: '#e9fbff' });
+  },
+};
+
+function burbuja(t, o, dibujar) {
+  const c = o.cola ?? 1;
+  shape(ell(26 * c, 150, 14, 14, 12), { fill: '#fffdf6', lw: 5 });
+  shape(ell(52 * c, 112, 22, 20, 14), { fill: '#fffdf6', lw: 5 });
+  shape(spline([[-120, 0], [-104, -70], [-30, -100], [50, -96], [118, -56], [120, 20], [60, 76], [-40, 78], [-104, 50]]), { fill: '#fffdf6' });
+  const d = o.dentro || 'pregunta';
+  if (DIBUJO[d]) { push(); scale(.62); DIBUJO[d](t, o); pop(); }
+  else text(String(d), 0, 0, { font: '400 64px VT323', fill: INK });
+}
+
+// Dibuja el ícono `tipo` en (x, y) desde el segundo t0 (pop de 0,25 s a 12 fps) hasta t1 (opcional).
+export function icono(tipo, x, y, t, t0 = 0, o = {}) {
+  if (t < t0 || (o.t1 != null && t >= o.t1)) return;
+  const u = seg(q12(t), t0, t0 + .25), s = (o.s ?? 1) * (u < 1 ? back(u, 2.6) : 1);
+  push(); translate(x, y + 6 * Math.sin(q12(t) * 3 + x)); scale(s);
+  if (tipo === 'burbuja') burbuja(t, o); else (DIBUJO[tipo] || DIBUJO.pregunta)(t, o);
+  pop();
+}
+```
+
 #### Archivo: `videos tiktok/motor-toon/plantilla/index.html`
 
 ```html
@@ -816,7 +917,7 @@ export function emisor(x, y, t, col = '#7fe8ff') {
 // cada película define pelicula.js (escenas, planos, paleta, título) y la voz deja voz/tiempos.json.
 import { clamp, lerp, seg, ss, back, hash, TAU } from '/core/lib.js';
 import { W, H, INK, init, frame, g, push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, rr, rect, spline, dot, text, reset, getM, setM } from './toon.js';
-import { sala } from './gente.js';
+import { sala, persona } from './gente.js';
 import * as PEL from './pelicula.js';
 
 init(document.getElementById('c'));
@@ -824,9 +925,16 @@ const J = async f => { try { const r = await fetch(f); if (r.ok) return await r.
 const FR = await J('voz/tiempos.json');
 const fr = n => FR[n - 1];
 const DUR = +(FR[FR.length - 1].fin + 1.0).toFixed(3);
-const PAL = PEL.PALETA, ACENTO = PAL.acento, PORTAL = PEL.PORTAL || ['#7cf0ff', '#2a9df4', '#e9fbff'];
+const PAL = PEL.PALETA, ACENTO = PAL.acento, PORTAL = PEL.PORTAL || ['#ffc46b', '#e07a3c', '#fff0cf'];   // caramelo por defecto (ref08)
 const q = t => Math.floor(t * 12 + 1e-6) / 12;   // personajes en dos (12 fps)
 window.q = q;
+// T(frase, palabra): segundo en que la voz dice esa palabra (texto o índice desde 0). Para íconos y gestos en la palabra exacta.
+window.T = (n, w = 0) => {
+  const F = fr(n); if (!F) return 0;
+  if (typeof w === 'number') return (F.palabras[w] || F.palabras[0]).inicio;
+  const k = F.palabras.findIndex(x => norm(x.p).startsWith(norm(w)));
+  return (F.palabras[k < 0 ? 0 : k]).inicio;
+};
 
 // —— línea de tiempo: sala inicial → planos de la historia → sala final
 const nCierre = FR.findIndex(x => x.texto.toLowerCase().startsWith('se trata de')) + 1;
@@ -939,17 +1047,42 @@ function etiqueta(t, p) {
   g.font = '400 44px VT323'; g.textAlign = 'left'; g.textBaseline = 'top'; g.fillStyle = ACENTO; g.fillText(full.slice(0, n), 96, 508);
   if (d2) { g.font = '400 36px VT323'; g.fillStyle = '#f4ead2'; g.fillText(d2.slice(0, Math.max(0, n - full.length)), 96, 556); }
 }
-// —— título (estilo: letras gruesas con sombra dura, entran a 12 fps en un golpe musical)
-function titulo(t) {
+// —— cierre (ref08): en «Se trata de» la pantalla del cine se vuelve un televisor con estática y el título entra dentro,
+//    letras gruesas con sombra dura a 12 fps en el golpe musical. Coordenadas de la sala (pantalla 70,230 · 940x640).
+function tele(t) {
+  const sx = 70, sy = 230, sw = 940, sh = 640, k = q(t), burst = 1 - seg(t, tTitulo, tTitulo + .35);
+  fillOnly(rect(sx, sy, sw, sh), '#2b3a37', { boil: 0 });
+  shape(rr(sx + 40, sy + 34, sw - 80, sh - 68, 34), { fill: '#24423b', lw: 8 });
+  const n = 90 + Math.round(500 * burst);
+  for (let i = 0; i < n; i++) {
+    const h = hash(i * 13 + Math.floor(k * 12) * 97), v = hash(i * 7 + h * 50);
+    fillOnly(rect(sx + 50 + h * (sw - 120), sy + 44 + v * (sh - 100), 18 + 20 * burst, 6), `rgba(220,235,228,${.18 + .5 * burst * v})`, { boil: 0 });
+  }
+  for (let y = sy + 40; y < sy + sh - 40; y += 12) fillOnly(rect(sx + 44, y, sw - 88, 3), 'rgba(0,0,0,.18)', { boil: 0 });
+  fillOnly(rect(sx + 44, sy + 40 + ((t * .35) % 1) * (sh - 100), sw - 88, 22), 'rgba(255,255,255,.07)', { boil: 0 });
+}
+function titulo(t, camM) {
   if (t < tTitulo) return;
   const u = seg(q(t), tTitulo, tTitulo + .25), s = u < 1 ? back(u, 2.4) : 1;
-  reset(); translate(W / 2, 520); scale(s); rotate(-.04);
-  const L = PEL.TITULO.split('\n'); const sz = L.some(l => l.length > 11) ? 96 : 120;
+  const L = PEL.TITULO.split('\n');
+  g.setTransform(1, 0, 0, 1, 0, 0); g.font = '400 120px Bungee';
+  const ancho = Math.max(...L.map(l => g.measureText(l).width));
+  const sz = Math.min(120, Math.floor(120 * 760 / ancho), L.length > 2 ? 90 : 120), y0 = 600 - (L.length - 1) * sz * .52;
+  // en pantalla, no en la cámara: durante la salida de la cámara (zoom) el título ya se lee entero
+  reset(); translate(W / 2, y0); scale(s * (.6 + .4 * ss(seg(t, tCierre, tCierre + 1.1)))); rotate(-.03);
   L.forEach((l, i) => {
     text(l, 10, 10 + i * sz * 1.05, { font: `400 ${sz}px Bungee`, fill: PAL.oscuro || '#14202a', outlineW: 20, outlineCol: INK });
     text(l, 0, i * sz * 1.05, { font: `400 ${sz}px Bungee`, fill: PAL.claro || '#fff3d6', outlineW: 20, outlineCol: INK });
   });
-  text(PEL.SUB, 0, L.length * sz * 1.05 + 10, { font: '400 54px VT323', fill: ACENTO, outlineW: 8, outlineCol: INK });
+  text(PEL.SUB, 0, (L.length - .5) * sz * 1.05 + 40, { font: '400 54px VT323', fill: ACENTO, outlineW: 8, outlineCol: INK });
+}
+// —— gancho (ref08): el protagonista (PROTA de pelicula.js) se asoma desde el borde de abajo de la pantalla del cine y mira
+//    a la sala. Sale de su fila al entrar la cámara.
+function asoma(t) {
+  if (!PEL.PROTA) return;
+  const sube = back(seg(q(t), .15, .75), 1.6), baja = seg(t, tHistoria - 1.0, tHistoria - .4);
+  const y = 870 + 300 * (1 - sube) + 260 * baja + 470;
+  persona({ t, x: 540, y, s: 1.3, ...PEL.PROTA, brazos: 'abajo', look: [-.2, .45], ceja: .3, boca: { sm: .2 } });
 }
 // —— dentro de la pantalla del cine se dibuja una escena, encuadrada
 const enPantalla = (nombre, t, enc = [540, 1100, .9]) => (x0, y0, w, h) => {
@@ -962,7 +1095,8 @@ function render(t) {
   if (t < tHistoria) {                       // sala inicial: la pantalla ya muestra la historia; la cámara entra
     const k = ss(seg(t, tHistoria - 1.2, tHistoria));
     reset(); translate(W / 2, 550); scale(1 + .06 * t / tHistoria + k * 2.2); translate(-W / 2, -550);
-    sala(t, enPantalla(PL[0].escena, t, PL[0].encuadre), { polvo: -t * 8 });
+    const camM = getM(), esc = enPantalla(PL[0].escena, t, PL[0].encuadre);
+    sala(t, (x0, y0, w, h) => { esc(x0, y0, w, h); const m0 = getM(); setM(camM); asoma(t); setM(m0); }, { polvo: -t * 8 });
   } else if (t < tCierre) {                  // historia
     const p = PL.find(x => t >= x.t0 && t < x.t1) || PL[PL.length - 1];
     const u = seg(t, p.t0, p.t1), [cx, cy, z0, z1] = p.cam || [540, 960, 1, 1.08];
@@ -972,8 +1106,9 @@ function render(t) {
   } else {                                   // sala final: la cámara sale de la pantalla; título en «Se trata de»
     const k = ss(seg(t, tCierre, tCierre + 1.1)), ult = PL[PL.length - 1];
     reset(); translate(W / 2, 550); scale(3.2 - 2.2 * k + .05 * seg(t, tCierre + 1.1, DUR)); translate(-W / 2, -550);
-    sala(t, enPantalla(ult.escena, t, ult.encuadre), { polvo: -t * 8 });
-    titulo(t);
+    const camM = getM(), esc = enPantalla(ult.escena, t, ult.encuadre);
+    sala(t, (x0, y0, w, h) => { if (t < tTitulo) return esc(x0, y0, w, h); const m0 = getM(); setM(camM); tele(t); setM(m0); }, { polvo: -t * 8 });
+    titulo(t, camM);
   }
   for (const p of PL) if (p.wipe) remolino(t, p.t0);
   subs(t);
@@ -1008,15 +1143,20 @@ window.READY = true;
 // Coordenadas del mundo: lienzo 1080x1920, y hacia abajo. t = segundo del video, u = avance del plano (0..1).
 import { W, H, INK, push, pop, translate, scale, shape, fillOnly, stroke, ell, rr, rect, spline, dot, text } from './toon.js';
 import { persona, sillon, silla, mesa, lampara, ventana, cielo, emisor } from './gente.js';
+import { icono } from './iconos.js';   // un ícono por dato de la frase, en la palabra exacta: T(frase, palabra)
 
 export const TITULO = 'MARJORIE\nPRIME';
 export const SUB = '2017';
 // Paleta de la película (3 colores) + el color del portal (solo el portal brilla con él)
 export const PALETA = { acento: '#ff7a4d', oscuro: '#1c2b45', claro: '#fff3d6' };
-export const PORTAL = ['#7cf0ff', '#2a9df4', '#e9fbff'];
+export const PORTAL = ['#ffc46b', '#e07a3c', '#fff0cf'];   // caramelo (ref08)
+// Palabra clave de cada frase: sale en grande, cursiva y en color (ESTILO §0)
+export const CLAVES = ['holograma', 'recuerdos', 'mentira'];
 
 // —— FICHA DE CONTINUIDAD: cada personaje se define una vez y se reutiliza idéntico
 const ANCIANA = { piel: '#f2c9a0', pelo: '#f4f1ea', peinado: 'moño', top: '#1d6f86', chal: '#cfd2d6', falda: '#1d6f86', pant: '#1d6f86', zap: '#3a2a20', lid: .45 };
+// Protagonista ancla: se asoma en la pantalla del cine en el gancho (motor.js) y va al centro en la historia
+export const PROTA = ANCIANA;
 const ESPOSO = { piel: '#f0bf94', pelo: '#b0844f', peinado: 'ondulado', top: '#253a8a', pant: '#6b6f78', zap: '#2a2228', lid: .15 };
 
 // —— ESCENAS (una función por lugar)
@@ -1038,6 +1178,7 @@ export const ESCENAS = {
     sillon(250, 1700, 1, '#d24a2e');
     persona({ t, x: 250, y: 1700, s: 1.05, pose: 'sentada', ...ANCIANA, brazos: 'regazo', look: [.8, 0], boca: { sm: .3 } });
     emisor(560, 1690, t);
+    icono('burbuja', 380, 980, t, window.T(7, 'memoria'), { dentro: 'cerebro', cola: -1 });
     sillon(840, 1700, 1, '#d24a2e', -1);
     persona({ t, x: 840, y: 1700, s: 1.1, face: -1, pose: 'sentada', ...ESPOSO, brazos: 'adelante', look: [.6, 0], boca: { sm: .6, o: Math.abs(Math.sin(window.q(t) * 9)) * .4 }, holo: '#7fe8ff' });
   },
@@ -1328,6 +1469,8 @@ export function luces(x, y, cols, filas, t, { paso = 70, tam = 38, on = '#ffd37a
 Uso: python3 -I "videos tiktok/motor-toon/revisar.py" <proyecto> [--extra 12.5,40]
 - Fotogramas (core/render/still.mjs) en el centro de cada plano + 0,5 s + «Se trata de» + el final.
 - Ritmo: avisa de planos más largos que 2× el ritmo del género (agregar un cambio dentro del plano: gesto, objeto, cámara).
+- Una imagen por frase (ref08): avisa de las frases de la historia (de más de 1,2 s) donde no empieza un plano, y de las
+  frases sin palabra clave en CLAVES (pelicula.js).
 - Look: validar.py sobre los fotogramas (la sala de inicio y de cierre con contraste mínimo de sala).
 - revision.jpg: hoja 270x480 con el segundo de cada fotograma (la única imagen que se mira). Código 1 si algo falla.
 """
@@ -1365,6 +1508,25 @@ def main():
     print(f"ritmo: {gen.group(1) if gen else '?'} · {len(tramos)} planos · cambio objetivo cada {ritmo} s")
     for a, b in largos:
         print(f"  aviso ritmo: plano {a:.1f}-{b:.1f} s ({b - a:.1f} s): agregar un cambio dentro (gesto, objeto, cámara, tag)")
+    # —— una imagen y una palabra clave por frase (ESTILO §0, ref08)
+    import unicodedata
+    norm = lambda w: re.sub(r"[^a-z0-9]", "", "".join(c for c in unicodedata.normalize("NFD", w.lower()) if not unicodedata.combining(c)))
+    FR = json.load(open(p / "voz/tiempos.json", encoding="utf-8"))
+    src = (p / "pelicula.js").read_text(encoding="utf-8")
+    m = re.search(r"CLAVES\s*=\s*\[(.*?)\]", src, re.S)
+    claves = {norm(c) for c in re.findall(r"['\"]([^'\"]+)['\"]", m.group(1))} if m else set()
+    sin_plano, sin_clave = [], []
+    for n, F in enumerate(FR, 1):
+        if F["inicio"] < t_hist - .05 or F["inicio"] >= t_slam - .3:
+            continue
+        if F["fin"] - F["inicio"] > 1.2 and not any(abs(c - F["inicio"]) < .5 for c in cortes):
+            sin_plano.append(n)
+        if not any(norm(w["p"]) in claves for w in F["palabras"]):
+            sin_clave.append(n)
+    if sin_plano:
+        print(f"  aviso imagen por frase: sin plano propio en las frases {', '.join(map(str, sin_plano))} (una imagen literal por frase)")
+    if sin_clave:
+        print(f"  aviso palabra clave: frases sin CLAVE: {', '.join(map(str, sin_clave))}")
     tiempos = sorted({.5, round(t_slam + .6, 2), round(dur - .3, 2)} | {round((a + b) / 2, 2) for a, b in tramos})
     if "--extra" in sys.argv:
         tiempos = sorted(set(tiempos) | {float(x) for x in sys.argv[sys.argv.index("--extra") + 1].split(",")})

@@ -109,4 +109,4 @@ Plantilla:
   - **Planos de detalle** de manos u objetos.
   - **Un fondo plano de color distinto por lugar**; remolino del portal en colores caramelo.
   - **Cierre:** título en un televisor con estática y la pregunta final en la sala.
-- Pasa al estilo como: pendiente de aprobar los cambios a guion-pelicula, video-pelicula y motor toon.
+- Pasa al estilo como: ESTILO v2.5 (§0, «Formato ref08»). En código: `motor-toon/plantilla/iconos.js` (íconos), `motor.js` (protagonista asomado, televisor con estática, portal caramelo, `T(frase, palabra)`), `nuevo.py` (un plano por frase) y `revisar.py` (frases sin plano o sin clave).
