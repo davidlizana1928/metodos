@@ -41,8 +41,12 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   - Hilo que retiene después del gancho y un mismo personaje siempre igual: protagonista ancla (ref03, ref05, ref08).
   - Voz continua, sin silencios largos (ref01, ref04, ref05); cambio de escena en cada frase (ref06).
   - Sin imágenes, pósters ni logos de la película (ref07).
-- 🆕 **Referencias nuevas:** al empezar corre `python3 -I .claude/skills/creador-tendencias/referencias.py`. Si lista `NUEVA` o `PENDIENTE`, sigue con el estilo aprobado y pide en la entrega, en una línea, qué le gusta de esa referencia. Nunca cambies el estilo por una referencia sin que el usuario diga qué le gusta.
-- ✍️ **Cuando el usuario diga qué le gusta:** agrega la entrada en `GUSTOS.md` (plantilla del archivo) y aplica solo lo compatible con el Toon de cine; el cambio a la skill va por pull request a `main`.
+- 🔒 **El estilo aprobado no cambia solo.** Cada ejecución usa el estilo aprobado y lo que ya está en `GUSTOS.md`; no revisa ni pregunta por referencias.
+- 📥 **Guardar una referencia (solo cuando el usuario lo pide):** el usuario sube el archivo a `videos tiktok/referencias/` con nombre `AAAA-MM-DD-refNN` y te pide guardarlo.
+  1. Mide el video (duración, cortes, texto, colores, ritmo) y anota en `GUSTOS.md` una entrada con la plantilla del archivo: qué le gusta, medición y cómo pasa al estilo.
+  2. Aplica solo lo que el usuario dijo que le gusta y que calce con el Toon de cine; lo demás va en «No se toma».
+  3. Muestra cuadros de prueba antes de cambiar la skill; el cambio va por pull request a `main`.
+- 🎞️ **Películas ya reseñadas:** cada video terminado queda en `videos tiktok/peliculas-usadas.txt` (`registro.py reservar` y `estado`) y en su carpeta de `instrucciones/`. Si el usuario avisa de un video hecho fuera de la skill, agrégalo al registro con «reseñada».
 
 ## 1. Formato: 80% fijo, 20% variable
 
@@ -153,7 +157,6 @@ Para cada video:
 - 📝 El texto de publicación en `videos tiktok/exportables/AAAA-MM-DD-titulo.txt`.
 - 🧾 Una línea nueva en `videos tiktok/historial.md`.
 - 📌 Un resumen de 3 líneas: qué se publicó, por qué (puntaje y tendencia) y qué avisos quedaron.
-- 🆕 Si `referencias.py` listó referencias nuevas o pendientes, una línea: «¿Qué te gusta de <archivo>?».
 
 ## 6. Ejecución programada («2 Videos YouTube»: 5:42 y 6:42, hora de Chile)
 
