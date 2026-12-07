@@ -117,7 +117,7 @@ En TikTok, el «título» es la **primera línea de la descripción** y la «min
    - La portada es el título de la obra y no debe repetir palabras de la primera línea.
    - Ni nombres de personajes ni de personas reales en la primera línea; solo el título de la obra.
 2. **yt-seo:** escribe las 3 búsquedas que este video debería ganar (ej. «película de suspenso en Netflix», «serie parecida a…»). Las dos primeras líneas de la descripción deben contener sus palabras.
-3. **Hashtags:** 5 exactos: el título sin espacios, 2 de nicho (#reseñadepeliculas, #peliculasrecomendadas o #seriesrecomendadas), el género y la plataforma en Chile si está confirmada (si no, otro de género).
+3. **Hashtags:** 5 fijos y virales, iguales en todos los videos: #fyp #peliculas #recomendaciones #movie #recommendations. No se cambian por título, género ni plataforma.
 4. **Comentario fijado:** una pregunta corta que invite a responder (ej. «¿Qué película o serie reseño ahora?»).
 5. Escribe `videos tiktok/exportables/AAAA-MM-DD-titulo.txt` con DESCRIPCIÓN, HASHTAGS (5) y COMENTARIO FIJADO, y guarda el ranking en `evaluacion.md`.
 

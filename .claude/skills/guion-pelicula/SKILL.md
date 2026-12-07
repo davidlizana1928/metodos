@@ -16,7 +16,7 @@ Produce el guion de un video para una cuenta personal de TikTok dedicada al cine
 ## 2. Reglas de contenido
 
 1. Nunca nombrar personas reales famosas (actores, directores, figuras públicas). Si la película es una biografía de una de ellas, avisar antes de escribir.
-2. Los nombres de personajes de ficción solo van en la descripción y los hashtags, nunca en la voz ni en pantalla. **Incluye a los personajes icónicos** (superhéroes, sagas, personajes que dan nombre a la película): ni su nombre ni su alias en voz o pantalla; se describen (§3).
+2. Los nombres de personajes de ficción solo van en la descripción, nunca en la voz ni en pantalla. **Incluye a los personajes icónicos** (superhéroes, sagas, personajes que dan nombre a la película): ni su nombre ni su alias en voz o pantalla; se describen (§3).
 3. Ningún material de la película: escenas, fotogramas, tráileres, pósters, música ni logos, aunque los entregue el usuario (derechos de autor; decisión del usuario, 04-12-2026). Todo se dibuja.
 4. Imágenes: solo personas adultas, sin caras reales ni parecidos con actores, sin armas apuntando a personas. **Personaje icónico:** figura original de su arquetipo (justiciero nocturno, héroe enmascarado), con vestuario propio y los colores de la paleta; sin emblema, logotipo, diseño o patrón del traje, forma de máscara ni combinación de colores del personaje. **Prueba:** sin voz ni texto, el dibujo no se reconoce como ese personaje.
 5. Sin edades menores de 18 años ni menores ligados a muerte o violencia. Si la historia no se entiende sin decirlo, avisar.
@@ -84,7 +84,7 @@ TRANSICIÓN: a través de un objeto, una ventana o una pantalla
 ## 5. Publicación (`publicacion.txt`)
 
 - **Descripción breve:** «[Título en Chile] ([año]) | [premisa en una línea] | reseña sin spoilers».
-- **5 hashtags virales:** #[TítuloSinEspacios] + 4 de alto alcance en cine y en el género (ej.: #peliculas #recomendaciones #cine #[genero]); la plataforma si está confirmada.
+- **5 hashtags fijos y virales (iguales en todos los videos):** #fyp #peliculas #recomendaciones #movie #recommendations. No se cambian por título ni por género.
 - **Comentario fijado:** una pregunta abierta y real.
 
 ## Entrega
