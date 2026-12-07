@@ -18,6 +18,7 @@ def main():
         sys.exit(__doc__)
     p, nombre = pathlib.Path(sys.argv[1]).resolve(), sys.argv[2]
     salida = RAIZ / "exportables" / f"{nombre}.mp4"
+    salida.parent.mkdir(parents=True, exist_ok=True)   # en un proyecto nuevo (skill motor-toon) la carpeta no existe
     r = subprocess.run(["sh", str(MT / "construir.sh"), str(p), str(salida)], capture_output=True, text=True)
     if r.returncode or not salida.exists():
         sys.exit("falló la construcción:\n" + (r.stderr or r.stdout)[-1500:])
