@@ -1,0 +1,132 @@
+{
+ "titulo": "Doctor Strange",
+ "anio": 2016,
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#0e0f1e",
+  "b": "#3a2a5a",
+  "acento": "#f2a65a"
+ },
+ "reparto": {
+  "cirujano": "hombre barba pelo=corto colorPelo=negro ropa=#e8eef2 saco=#2a2f3a pantalon=#22262e piel=#f0c6a4",
+  "aprendiz": "hombre ficticio barba pelo=corto colorPelo=negro ropa=#2a4a7a pantalon=#2a2a36 cinturon=#6a4a2a guantes=#5a3a22 emblema=#e8c040 forma=circulo aura=#f2a65a piel=#f0c6a4",
+  "hechicero": "hombre ficticio barba pelo=corto colorPelo=negro ropa=#2a4a7a pantalon=#2a2a36 cinturon=#6a4a2a guantes=#5a3a22 emblema=#e8c040 forma=circulo aura=#f2a65a capa=#b02a2a brillo=#f2d08a piel=#f0c6a4",
+  "maestra": "mujer ficticio pelo=ninguno capucha=#e8c040 aura=#f2a65a brillo=#f2d08a panuelo=#c8a02a ropa=#e8c040 pantalon=#c8a02a piel=#f3d8c4",
+  "villano": "hombre ficticio pelo=mono colorPelo=negro ropa=#2a2a36 pantalon=#2a2a36 cicatriz brillo=#c86aff aura=#6a2a9a cinturon=#1a1a1a piel=#e8bc96",
+  "bibliotecario": "hombre pelo=calvo ropa=#8a3a2a pantalon=#5a2a1a piel=#c99a74",
+  "colega": "mujer pelo=largo colorPelo=castano ropa=#e8eef2 pantalon=#5a7a9a piel=#f3d0b4"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que eres cirujano, pierdes tus manos y terminas protegiendo la Tierra.",
+   "clave": "TUS MANOS",
+   "kicker": "IMAGINA QUE…",
+   "escena": "hospital noche | cirujano:miedo:miedo@-0.25 | | general temblor"
+  },
+  {
+   "texto": "Eres el neurocirujano más famoso de Nueva York, y también el más arrogante.",
+   "clave": "EL MEJOR",
+   "escena": "hospital dia | cirujano:hablar:feliz@-0.35>, colega:parado:neutral@0.35< | | general"
+  },
+  {
+   "texto": "Pero una noche, por mirar una pantalla al volante, tu auto cae por un barranco.",
+   "clave": "EL ACCIDENTE",
+   "inserto": "titular AUTO CAE POR UN BARRANCO",
+   "escena": "carretera noche | cirujano:sorpresa:miedo@-0.3 | auto@-0.9 | lateral temblor"
+  },
+  {
+   "texto": "Sobrevives, pero tus manos quedan temblando sin control.",
+   "clave": "TEMBLANDO",
+   "escena": "hospital noche | cirujano:parado:triste@-0.2 | | primer_plano"
+  },
+  {
+   "texto": "Gastas tu fortuna en cirugías, y ninguna sirve.",
+   "clave": "NINGUNA SIRVE",
+   "kicker": "EL PROBLEMA",
+   "inserto": "documento CIRUGÍAS",
+   "escena": "hospital dia | cirujano:pensar:triste@-0.2 | | medio"
+  },
+  {
+   "texto": "Hasta que oyes de un hombre que volvió a caminar gracias a un lugar en Nepal.",
+   "clave": "NEPAL",
+   "inserto": "mapa Nueva York>Nepal",
+   "escena": "sala noche | cirujano:pensar:sorpresa@-0.3 | | medio"
+  },
+  {
+   "texto": "Viajas a Katmandú con tus últimos ahorros y encuentras un templo escondido.",
+   "clave": "EL TEMPLO",
+   "escena": "ciudad dia | cirujano:caminar:decidido@-0.3> | puerta@0.8 | lateral"
+  },
+  {
+   "texto": "Allí, una maestra de túnica amarilla te empuja fuera de tu propio cuerpo.",
+   "clave": "FUERA DEL CUERPO",
+   "escena": "aula dia | maestra:senalar:decidido@0.5<, cirujano:parado:sorpresa@-0.5> | | general"
+  },
+  {
+   "texto": "De pronto viajas por mundos que ningún científico podría explicar.",
+   "clave": "OTROS MUNDOS",
+   "escena": "espacio noche | cirujano:flotar:sorpresa | | contrapicado"
+  },
+  {
+   "texto": "Entonces decides aprender magia, aunque tus manos todavía tiemblan.",
+   "clave": "MAGIA",
+   "escena": "aula dia | aprendiz:parado:decidido@-0.45, maestra:parado:feliz@0.45 | | general"
+  },
+  {
+   "texto": "Pasas las noches leyendo libros prohibidos que nadie debería abrir.",
+   "clave": "LIBROS PROHIBIDOS",
+   "escena": "sala noche | aprendiz:sentado:decidido@-0.3, bibliotecario:parado:enojo@0.35< | | orbitar"
+  },
+  {
+   "texto": "Así descubres que tres templos protegen la Tierra de otra dimensión.",
+   "clave": "TRES TEMPLOS",
+   "inserto": "dato 3 templos",
+   "escena": "espacio noche | aprendiz:pensar:sorpresa@-0.3 | | general"
+  },
+  {
+   "texto": "Lo peor: un antiguo alumno quiere destruirlos para abrirle paso a un ser oscuro.",
+   "clave": "EL TRAIDOR",
+   "kicker": "LO PEOR",
+   "escena": "ciudad noche | villano:parado:enojo@0.45<, aprendiz:miedo:miedo@-0.45> | sombra@0.9 | general temblor"
+  },
+  {
+   "texto": "Ya derribó el de Londres, y ahora va por el de Nueva York.",
+   "clave": "NUEVA YORK",
+   "inserto": "mapa Londres>Nueva York",
+   "escena": "ciudad noche | aprendiz:parado:miedo@-0.15, villano:parado:enojo@-0.6 | | general"
+  },
+  {
+   "texto": "En plena pelea, una capa roja te elige y te levanta del suelo.",
+   "clave": "LA CAPA",
+   "escena": "ciudad noche | hechicero:flotar:sorpresa@-0.2 | | contrapicado"
+  },
+  {
+   "texto": "Ahora peleas con hechizos, aunque nunca juraste ser un héroe.",
+   "clave": "HECHIZOS",
+   "escena": "ciudad noche | hechicero:pelear:decidido@-0.35>, villano:pelear:enojo@0.35< | | lateral temblor"
+  },
+  {
+   "texto": "Mientras tanto, en el templo, guardas una reliquia capaz de mover el tiempo.",
+   "clave": "LA RELIQUIA",
+   "inserto": "foto LA RELIQUIA",
+   "escena": "sala noche | hechicero:pensar:sorpresa@-0.3 | reloj@-0.9 | medio"
+  },
+  {
+   "texto": "Y justo cuando el ser oscuro empieza a tragarse la ciudad…",
+   "clave": "LA OSCURIDAD",
+   "escena": "ciudad noche | hechicero:miedo:sorpresa@-0.2 | sombra@0.7 | acercar temblor"
+  },
+  {
+   "texto": "Se trata de Doctor Strange, magia y acción como no has visto en otra película.",
+   "titulo": true,
+   "escena": "espacio noche | hechicero:flotar:decidido | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿cambiarías tu carrera por un poder que no entiendes?",
+   "clave": "¿LO ACEPTARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "ciudad noche | hechicero:pensar:decidido@-0.2, maestra:parado:neutral@0.4 | | general"
+  }
+ ]
+}
