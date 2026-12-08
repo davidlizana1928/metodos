@@ -58,7 +58,7 @@
   {
    "texto": "Intentas salir por la puerta, pero afuera hay un desierto de otro mundo.",
    "clave": "OTRO MUNDO",
-   "escena": "espacio noche | esposo:miedo:miedo | sombra@0.7 | contrapicado temblor"
+   "escena": "desierto noche | esposo:miedo:miedo | sombra@0.7 | contrapicado temblor"
   },
   {
    "texto": "Entonces una familia ruidosa de la ciudad se muda a tu mansión.",

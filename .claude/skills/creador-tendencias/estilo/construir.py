@@ -157,12 +157,13 @@ def e(s):
 
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
-           "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar"}
+           "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
+           "muralla", "pista"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
-         "puerta", "sombra", "arbol", "fogata"}
+         "puerta", "sombra", "arbol", "fogata", "avion"}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+))?([<>])?$")
 
@@ -285,23 +286,50 @@ def _tiene(e, lugares=(), props=(), tipos=(), attr=None, pose=None, roles=()):
             or (attr and any(o.get(attr) for o in e["personajes"])) or (pose and any(o["pose"] == pose for o in e["personajes"])))
 
 
+# Lugares narrados: si la voz nombra un lugar, el fondo es ese lugar (o su objeto: el avión por fuera).
+# El lugar sigue en pantalla mientras la voz no nombre otro (continuidad).
+LUGAR_REGLAS = [
+    (r"aeropuerto|terminal aérea|\bvuelos?\b|pista de aterrizaje", ("aeropuerto", "pista"), ("avion",), "el aeropuerto (lugar aeropuerto)"),
+    (r"avi[oó]n|aviones|cabina del|\bvuelo\b", ("avion", "pista", "aeropuerto"), ("avion",), "el avión (avion por dentro, pista por fuera con la puerta y la escalerilla, o aeropuerto)"),
+    (r"templo|monasterio|santuario", ("templo",), (), "el templo (lugar templo)"),
+    (r"base militar|cuartel|campamento militar|\ben la base\b", ("base",), (), "la base (lugar base)"),
+    (r"sótano", ("sotano",), (), "sotano"),
+    (r"bosque", ("bosque",), (), "bosque"),
+    (r"hospital|cl[ií]nica|quir[oó]fano|cirug", ("hospital",), (), "hospital"),
+    (r"carretera|autopista", ("carretera",), (), "carretera"),
+    (r"\bautos?\b|al volante|conduc[eií]|manej|barranco|choque", ("carretera", "calle", "ciudad"), ("auto", "patrulla", "casa_rodante"), "el auto en la calle o la carretera"),
+    (r"desierto|dunas", ("desierto",), (), "el desierto (lugar desierto)"),
+    (r"muralla|murall[oó]n", ("muralla",), (), "la muralla (lugar muralla)"),
+    (r"oficina|despacho", ("comisaria",), (), "la oficina (lugar comisaria: escritorio y persianas)"),
+    (r"\bnave\b|espacial", ("nave", "espacio"), (), "nave o espacio"),
+    (r"otros mundos|dimensi[oó]n|universo|\bcosmos\b|plano astral", ("espacio",), (), "el espacio (lugar espacio)"),
+    (r"playa", ("playa",), (), "playa"),
+    (r"escuela|colegio|\bclase\b|universidad", ("aula",), (), "aula"),
+    (r"\bbar\b|cantina", ("bar",), (), "bar"),
+    (r"\bciudad\b|nueva york|londres|\bpar[ií]s\b|metr[oó]polis|edificios", ("ciudad", "calle"), (), "la ciudad (ciudad o calle)"),
+    (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
+]
+# Lugares que el motor todavía no dibuja: si la voz los nombra, se agregan a toon.js (LUG) antes de seguir.
+SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|monta[ñn]a|\bisla\b|selva|\bmina\b|submarino|museo|laboratorio|\bcueva\b|\bgranja\b|\bhotel\b|casino|estadio|\bcirco\b|cementerio|\bpalacio\b"
+
+
+# La voz anuncia que la acción salta a otra parte: el fondo puede cambiar sin nombrar el lugar.
+CORTE = r"\s*(mientras tanto|al mismo tiempo|en otro lugar|lejos de ah[ií]|a kil[oó]metros|del otro lado)"
+
+
+def _lugar_ok(e, lugares, props):
+    return e["lugar"] in lugares or any(p["nombre"] in props for p in e["props"])
+
+
 REGLAS = [
     (r"lluvi|llueve", lambda e: e["lluvia"], "lluvia en el lugar (flag lluvia)"),
     (r"\bcena|acción de gracias|almuerzo", lambda e: _tiene(e, ("comedor",), ("mesa",)), "comedor o mesa"),
     (r"casa rodante|caravana|motorhome", lambda e: _tiene(e, props=("casa_rodante",)), "casa_rodante"),
     (r"polic[ií]a|patrulla|comisar", lambda e: _tiene(e, ("comisaria", "interrogatorio"), ("patrulla",), attr="placa"), "comisaria, patrulla o alguien con placa"),
     (r"detective|inspector", lambda e: _tiene(e, attr="placa") or _tiene(e, attr="saco"), "personaje con placa o saco"),
-    (r"sótano", lambda e: _tiene(e, ("sotano",)), "sotano"),
-    (r"bosque", lambda e: _tiene(e, ("bosque",)), "bosque"),
     (r"\bcama\b", lambda e: _tiene(e, ("hospital",), ("cama",)), "cama"),
     (r"serpiente", lambda e: _tiene(e, props=("serpientes",)), "serpientes"),
     (r"laberint", lambda e: _tiene(e, props=("laberinto",)), "laberinto"),
-    (r"hospital", lambda e: _tiene(e, ("hospital",)), "hospital"),
-    (r"carretera|autopista", lambda e: _tiene(e, ("carretera",)), "carretera"),
-    (r"\bnave\b|espacial", lambda e: _tiene(e, ("nave", "espacio")), "nave o espacio"),
-    (r"playa", lambda e: _tiene(e, ("playa",)), "playa"),
-    (r"escuela|colegio|clase\b", lambda e: _tiene(e, ("aula",)), "aula"),
-    (r"\bbar\b|cantina", lambda e: _tiene(e, ("bar",)), "bar"),
     (r"reloj|(menos|sin|poco|contra el) tiempo|tiempo se (acaba|agota)|\bhoras?\b", lambda e: _tiene(e, props=("reloj",)) or e["camara"] in ("aerea",), "reloj"),
     (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",), roles=("hija", "nina", "hijas")), "la hija o una niña en escena"),
     (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",), roles=("hijo", "nino")), "el hijo o un niño en escena"),
@@ -320,14 +348,27 @@ REGLAS = [
 
 
 def coherencia(g, esc):
-    avisos = []
+    avisos, narrado = [], None  # narrado = (lugares, props, nombre, frase) del último lugar que dijo la voz
+    ultima = len(g["frases"]) - 1
     for i, (f, e) in enumerate(zip(g["frases"], esc)):
         if f.get("titulo"):
             continue
         t = f["texto"].lower()
+        cab = f"frase {i + 1} («{f['texto'][:40]}…»)"
         for patron, ok, falta in REGLAS:
             if re.search(patron, t) and not ok(e):
-                avisos.append(f"frase {i + 1} («{f['texto'][:40]}…»): la escena no muestra {falta}")
+                avisos.append(f"{cab}: la escena no muestra {falta}")
+        m = re.search(SIN_DIBUJO, t)
+        if m:
+            avisos.append(f"{cab}: la voz nombra «{m.group(0)}» y el motor no tiene ese lugar: dibújalo en toon/toon.js (LUG) y súmalo a LUGARES y LUGAR_REGLAS")
+        nombrados = [(lu, pr, nom) for patron, lu, pr, nom in LUGAR_REGLAS if re.search(patron, t)]
+        if nombrados:
+            if not any(_lugar_ok(e, lu, pr) for lu, pr, _ in nombrados):
+                avisos.append(f"{cab}: la voz nombra un lugar y el fondo no lo muestra: usa {' o '.join(n for _, _, n in nombrados)}")
+            narrado = (sum((lu for lu, _, _ in nombrados), ()), sum((pr for _, pr, _ in nombrados), ()), " o ".join(n for _, _, n in nombrados), i)
+        elif narrado and i == narrado[3] + 1 and i != ultima and not _lugar_ok(e, narrado[0], narrado[1]) and not re.match(CORTE, t):
+            # la frase que sigue a un lugar nombrado ocurre ahí, salvo que la voz nombre otro
+            avisos.append(f"{cab}: la voz sigue en {narrado[2]} y el fondo cambia a «{e['lugar']}»: mantén ese lugar o nombra el nuevo en la frase")
     return avisos
 
 

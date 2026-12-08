@@ -89,7 +89,7 @@
    "inserto": "lista bosques;ríos;calles"
   },
   {
-   "texto": "Cada noche que pasa, tu hija tiene menos tiempo.",
+   "texto": "Cada noche que pasa, en algún sótano, tu hija tiene menos tiempo.",
    "clave": "MENOS TIEMPO",
    "kicker": "EL RELOJ",
    "escena": "sotano | hija:miedo:miedo@-0.25, amiga:miedo:miedo@0.3 | reloj@0 | acercar temblor"
@@ -110,7 +110,7 @@
   {
    "texto": "Cada respuesta que encuentra lo aleja de lo que tú crees.",
    "clave": "OTRA VERDAD",
-   "escena": "comisaria | detective:pensar:decidido | | primer_plano"
+   "escena": "sotano | detective:pensar:decidido | | primer_plano"
   },
   {
    "texto": "Entonces entiendes que cruzaste una línea sin regreso.",

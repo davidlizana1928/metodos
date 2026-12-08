@@ -12,6 +12,7 @@ Estilo propio de `creador-tendencias`. Cada frase del guion es un **plano de ani
 
 1. **Reparto fiel a la sinopsis.** Cada personaje de la historia se define una vez en `reparto`, con edad, sexo y rasgos reales de la obra (barba, lentes, gorra, traje con placa si es policía…). Sin nombres en pantalla.
 2. **Cada frase muestra su acción y su lugar.** «Comparten la cena» → comedor con mesa servida. «Una casa rodante» → la casa rodante en la calle. «Tu esposa no sale de la cama» → la esposa acostada en su cama.
+3. **El fondo es el lugar que narra la voz.** Si la voz dice aeropuerto, se ve el aeropuerto; si dice «vives dentro de un avión», se ve la cabina; si dice «la llevas a tu avión», se ve la entrada al avión (pista con la puerta abierta y la escalerilla). La frase que sigue ocurre en ese mismo lugar, salvo que la voz nombre otro. Si el motor no tiene el lugar, se dibuja antes de seguir (ver el final de este archivo). `construir.py` lo revisa y se detiene (`COHERENCIA`).
 3. **Mismo personaje = mismo aspecto** en todo el video (lo garantiza el reparto). Define siempre `piel=` en el reparto: una familia comparte tono y cada personaje respeta el de la obra.
 4. **Lugares de la obra:** si la obra pasa en una ciudad lluviosa de noche, las escenas exteriores llevan `noche lluvia`.
 5. `construir.py` revisa la coherencia antes de gastar tiempo: si la frase nombra lluvia, cena, casa rodante, policía, detective, sótano, bosque, cama, serpientes, laberintos, hospital, carretera, playa, aula, bar, reloj o tiempo, hija, hijo, esposa, padre, noche, llanto o teléfono y la escena no lo muestra, **se detiene** y dice qué falta.
@@ -73,7 +74,8 @@ Escena = `lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], … | o
 
 ### Opciones
 
-- **Lugares:** calle (barrio con casas, faroles), sala, comedor (mesa servida con pavo y velas), dormitorio, comisaria (persianas, pizarra de pistas, escritorio), interrogatorio, sotano, bosque, carretera, ciudad, hospital, nave (sci-fi), espacio, playa, aula, bar.
+- **Lugares:** calle (barrio con casas, faroles), sala, comedor (mesa servida con pavo y velas), dormitorio, comisaria (persianas, pizarra de pistas, escritorio; sirve de oficina), interrogatorio, sotano, bosque, carretera, ciudad, hospital, nave (sci-fi), espacio, playa, aula, bar, aeropuerto (ventanal con aviones, pantalla de vuelos, asientos y maletas), avion (cabina por dentro: ventanillas, compartimentos, asientos y pasillo), pista (avión por fuera con la puerta abierta y la escalerilla: para subir o entrar), templo (muros de piedra, columnas rojas, techo curvo y montañas), base (base militar: hangar, torre, cerca con alambre, sacos de arena), desierto (dunas, cactus), muralla (muro gigante con portón y torres con focos).
+- **Lugar narrado → lugar en pantalla** (lo revisa `construir.py`): aeropuerto o vuelo → `aeropuerto` o `pista`; avión → `avion`, `pista` o `aeropuerto` (u objeto `avion`); templo, monasterio o santuario → `templo`; base militar o cuartel → `base`; desierto → `desierto`; muralla → `muralla`; oficina → `comisaria`; casa, mansión, sala o pasillo → `sala`, `comedor`, `dormitorio`, `sotano` o `calle`; ciudad o una ciudad con nombre → `ciudad` o `calle`; auto, barranco o choque → `carretera`, `calle` o `ciudad` (o el objeto `auto`); otros mundos o dimensión → `espacio`; hospital o cirugía → `hospital`. Cárcel, iglesia, castillo, barco, tren, montaña, isla, selva, laboratorio, cueva, hotel, cementerio y otros todavía no existen: si la voz los nombra, se dibujan primero.
 - **Personajes:**
   - Tipo: hombre, mujer, nino, nina, anciano, anciana.
   - Rasgos: `ropa=`, `pantalon=`, `saco=`, `corbata=`, `chaleco=`, `zapatos=`, `piel=`, `colorPelo=` (negro, castano, rubio, rojo, gris, blanco o #color), `pelo=` (corto, largo, coletas, mono, rizado, calvo, ninguno), `gorra=`, `gorro=`, `barba`, `lentes`, `placa`, `casco` (sci-fi), `escala=` (0.8 bajo, 1.25 gigante).
@@ -87,7 +89,7 @@ Escena = `lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], … | o
     - Coherencia: si la frase dice juguete, robot, héroe, mutante, criatura o un animal, la escena muestra ese rasgo.
 - **Poses:** parado, caminar, correr, sentado, senalar, sorpresa, miedo, llorar, hablar, telefono, pelear, agachado, acostado (va con el objeto cama), buscar, linterna, abrazar, pensar, gritar, flotar.
 - **Emociones:** neutral, feliz, triste, miedo, enojo, sorpresa, decidido, grito.
-- **Objetos:** casa_rodante, patrulla (sirena), auto, cama, mesa, laberinto (dibujos en la pared), serpientes, reloj (agujas que corren), cartel («SE BUSCA»), pizarra (fotos e hilo rojo), puerta (luz que se cuela), sombra (silueta que acecha), arbol, fogata.
+- **Objetos:** casa_rodante, patrulla (sirena), auto, cama, mesa, laberinto (dibujos en la pared), serpientes, reloj (agujas que corren), cartel («SE BUSCA»), pizarra (fotos e hilo rojo), puerta (luz que se cuela), sombra (silueta que acecha), arbol, fogata, avion (avión con la puerta abierta en `x` y la escalerilla al piso, en cualquier exterior).
 - **Cámaras:** general, medio, primer_plano, acercar, orbitar, lateral, picado, contrapicado, aerea. Más `temblor` en los picos de tensión.
   - Cambiar de cámara en cada frase; `primer_plano` en el giro emocional.
   - La cámara sigue al primer personaje de la lista.
@@ -121,4 +123,4 @@ Escena = `lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], … | o
 
 ## Ampliar el motor
 
-Si una obra necesita un lugar u objeto que no existe, se agrega en `toon/toon.js` (`LUG`, `PROPS`), se suma a las listas de `construir.py` (y a `REGLAS` si tiene palabra clave) y se anota aquí. Un inserto nuevo se agrega en `insertos.py` (`TIPOS` y su dibujo) y en la lista de arriba.
+Si una obra necesita un lugar u objeto que no existe, se agrega en `toon/toon.js` (`LUG`, `PROPS`), se suma a las listas de `construir.py` (`LUGARES` y `LUGAR_REGLAS` con las palabras que lo nombran; si estaba en `SIN_DIBUJO`, se saca de ahí) y se anota aquí. El lugar nuevo se prueba con `--sin-render` y se mira su cuadro antes del render. Un inserto nuevo se agrega en `insertos.py` (`TIPOS` y su dibujo) y en la lista de arriba.
