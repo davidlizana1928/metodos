@@ -1,0 +1,1658 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que eres un espía que se cuelga de un avión despegando.",
+    "inicio": 0.0,
+    "fin": 3.349,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.463
+      },
+      {
+        "p": "que",
+        "inicio": 0.463,
+        "fin": 0.669
+      },
+      {
+        "p": "eres",
+        "inicio": 0.669,
+        "fin": 0.927
+      },
+      {
+        "p": "un",
+        "inicio": 0.927,
+        "fin": 1.082
+      },
+      {
+        "p": "espía",
+        "inicio": 1.082,
+        "fin": 1.391
+      },
+      {
+        "p": "que",
+        "inicio": 1.391,
+        "fin": 1.597
+      },
+      {
+        "p": "se",
+        "inicio": 1.597,
+        "fin": 1.752
+      },
+      {
+        "p": "cuelga",
+        "inicio": 1.752,
+        "fin": 2.113
+      },
+      {
+        "p": "de",
+        "inicio": 2.113,
+        "fin": 2.268
+      },
+      {
+        "p": "un",
+        "inicio": 2.268,
+        "fin": 2.423
+      },
+      {
+        "p": "avión",
+        "inicio": 2.423,
+        "fin": 2.732
+      },
+      {
+        "p": "despegando.",
+        "inicio": 2.732,
+        "fin": 3.299
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Tu agencia secreta solo acepta misiones imposibles.",
+    "inicio": 3.469,
+    "fin": 6.755,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 3.519,
+        "fin": 3.707
+      },
+      {
+        "p": "agencia",
+        "inicio": 3.707,
+        "fin": 4.206
+      },
+      {
+        "p": "secreta",
+        "inicio": 4.206,
+        "fin": 4.706
+      },
+      {
+        "p": "solo",
+        "inicio": 4.706,
+        "fin": 5.018
+      },
+      {
+        "p": "acepta",
+        "inicio": 5.018,
+        "fin": 5.456
+      },
+      {
+        "p": "misiones",
+        "inicio": 5.456,
+        "fin": 6.018
+      },
+      {
+        "p": "imposibles.",
+        "inicio": 6.018,
+        "fin": 6.705
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Tú y cuatro amigos detienen guerras antes de que empiecen.",
+    "inicio": 6.875,
+    "fin": 9.904,
+    "palabras": [
+      {
+        "p": "Tú",
+        "inicio": 6.925,
+        "fin": 7.076
+      },
+      {
+        "p": "y",
+        "inicio": 7.076,
+        "fin": 7.177
+      },
+      {
+        "p": "cuatro",
+        "inicio": 7.177,
+        "fin": 7.531
+      },
+      {
+        "p": "amigos",
+        "inicio": 7.531,
+        "fin": 7.884
+      },
+      {
+        "p": "detienen",
+        "inicio": 7.884,
+        "fin": 8.339
+      },
+      {
+        "p": "guerras",
+        "inicio": 8.339,
+        "fin": 8.743
+      },
+      {
+        "p": "antes",
+        "inicio": 8.743,
+        "fin": 9.046
+      },
+      {
+        "p": "de",
+        "inicio": 9.046,
+        "fin": 9.197
+      },
+      {
+        "p": "que",
+        "inicio": 9.197,
+        "fin": 9.399
+      },
+      {
+        "p": "empiecen.",
+        "inicio": 9.399,
+        "fin": 9.854
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Hace meses persigues un rumor que nadie más cree.",
+    "inicio": 10.024,
+    "fin": 12.84,
+    "palabras": [
+      {
+        "p": "Hace",
+        "inicio": 10.074,
+        "fin": 10.351
+      },
+      {
+        "p": "meses",
+        "inicio": 10.351,
+        "fin": 10.684
+      },
+      {
+        "p": "persigues",
+        "inicio": 10.684,
+        "fin": 11.238
+      },
+      {
+        "p": "un",
+        "inicio": 11.238,
+        "fin": 11.404
+      },
+      {
+        "p": "rumor",
+        "inicio": 11.404,
+        "fin": 11.737
+      },
+      {
+        "p": "que",
+        "inicio": 11.737,
+        "fin": 11.959
+      },
+      {
+        "p": "nadie",
+        "inicio": 11.959,
+        "fin": 12.291
+      },
+      {
+        "p": "más",
+        "inicio": 12.291,
+        "fin": 12.513
+      },
+      {
+        "p": "cree.",
+        "inicio": 12.513,
+        "fin": 12.79
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Una red de espías que el mundo dio por muertos.",
+    "inicio": 12.96,
+    "fin": 15.392,
+    "palabras": [
+      {
+        "p": "Una",
+        "inicio": 13.01,
+        "fin": 13.208
+      },
+      {
+        "p": "red",
+        "inicio": 13.208,
+        "fin": 13.407
+      },
+      {
+        "p": "de",
+        "inicio": 13.407,
+        "fin": 13.556
+      },
+      {
+        "p": "espías",
+        "inicio": 13.556,
+        "fin": 13.903
+      },
+      {
+        "p": "que",
+        "inicio": 13.903,
+        "fin": 14.102
+      },
+      {
+        "p": "el",
+        "inicio": 14.102,
+        "fin": 14.25
+      },
+      {
+        "p": "mundo",
+        "inicio": 14.25,
+        "fin": 14.548
+      },
+      {
+        "p": "dio",
+        "inicio": 14.548,
+        "fin": 14.747
+      },
+      {
+        "p": "por",
+        "inicio": 14.747,
+        "fin": 14.945
+      },
+      {
+        "p": "muertos.",
+        "inicio": 14.945,
+        "fin": 15.342
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Ellos provocan apagones, derrumbes y aviones que caen.",
+    "inicio": 15.512,
+    "fin": 18.563,
+    "palabras": [
+      {
+        "p": "Ellos",
+        "inicio": 15.562,
+        "fin": 15.896
+      },
+      {
+        "p": "provocan",
+        "inicio": 15.896,
+        "fin": 16.397
+      },
+      {
+        "p": "apagones,",
+        "inicio": 16.397,
+        "fin": 16.898
+      },
+      {
+        "p": "derrumbes",
+        "inicio": 16.898,
+        "fin": 17.455
+      },
+      {
+        "p": "y",
+        "inicio": 17.455,
+        "fin": 17.566
+      },
+      {
+        "p": "aviones",
+        "inicio": 17.566,
+        "fin": 18.012
+      },
+      {
+        "p": "que",
+        "inicio": 18.012,
+        "fin": 18.234
+      },
+      {
+        "p": "caen.",
+        "inicio": 18.234,
+        "fin": 18.513
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Y nadie sabe quién los dirige.",
+    "inicio": 18.683,
+    "fin": 20.432,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 18.733,
+        "fin": 18.843
+      },
+      {
+        "p": "nadie",
+        "inicio": 18.843,
+        "fin": 19.172
+      },
+      {
+        "p": "sabe",
+        "inicio": 19.172,
+        "fin": 19.447
+      },
+      {
+        "p": "quién",
+        "inicio": 19.447,
+        "fin": 19.777
+      },
+      {
+        "p": "los",
+        "inicio": 19.777,
+        "fin": 19.997
+      },
+      {
+        "p": "dirige.",
+        "inicio": 19.997,
+        "fin": 20.382
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Pero un día…",
+    "inicio": 20.552,
+    "fin": 21.363,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 20.602,
+        "fin": 20.898
+      },
+      {
+        "p": "un",
+        "inicio": 20.898,
+        "fin": 21.076
+      },
+      {
+        "p": "día…",
+        "inicio": 21.076,
+        "fin": 21.313
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "entras a una tienda de discos en Londres.",
+    "inicio": 21.713,
+    "fin": 23.953,
+    "palabras": [
+      {
+        "p": "entras",
+        "inicio": 21.763,
+        "fin": 22.128
+      },
+      {
+        "p": "a",
+        "inicio": 22.128,
+        "fin": 22.232
+      },
+      {
+        "p": "una",
+        "inicio": 22.232,
+        "fin": 22.441
+      },
+      {
+        "p": "tienda",
+        "inicio": 22.441,
+        "fin": 22.807
+      },
+      {
+        "p": "de",
+        "inicio": 22.807,
+        "fin": 22.963
+      },
+      {
+        "p": "discos",
+        "inicio": 22.963,
+        "fin": 23.329
+      },
+      {
+        "p": "en",
+        "inicio": 23.329,
+        "fin": 23.485
+      },
+      {
+        "p": "Londres.",
+        "inicio": 23.485,
+        "fin": 23.903
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Un vinilo te dicta tu nueva misión.",
+    "inicio": 24.073,
+    "fin": 26.27,
+    "palabras": [
+      {
+        "p": "Un",
+        "inicio": 24.123,
+        "fin": 24.302
+      },
+      {
+        "p": "vinilo",
+        "inicio": 24.302,
+        "fin": 24.722
+      },
+      {
+        "p": "te",
+        "inicio": 24.722,
+        "fin": 24.902
+      },
+      {
+        "p": "dicta",
+        "inicio": 24.902,
+        "fin": 25.261
+      },
+      {
+        "p": "tu",
+        "inicio": 25.261,
+        "fin": 25.441
+      },
+      {
+        "p": "nueva",
+        "inicio": 25.441,
+        "fin": 25.801
+      },
+      {
+        "p": "misión.",
+        "inicio": 25.801,
+        "fin": 26.22
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Pero esa voz no es de tu agencia.",
+    "inicio": 26.39,
+    "fin": 28.459,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 26.44,
+        "fin": 26.738
+      },
+      {
+        "p": "esa",
+        "inicio": 26.738,
+        "fin": 26.977
+      },
+      {
+        "p": "voz",
+        "inicio": 26.977,
+        "fin": 27.216
+      },
+      {
+        "p": "no",
+        "inicio": 27.216,
+        "fin": 27.395
+      },
+      {
+        "p": "es",
+        "inicio": 27.395,
+        "fin": 27.574
+      },
+      {
+        "p": "de",
+        "inicio": 27.574,
+        "fin": 27.753
+      },
+      {
+        "p": "tu",
+        "inicio": 27.753,
+        "fin": 27.932
+      },
+      {
+        "p": "agencia.",
+        "inicio": 27.932,
+        "fin": 28.409
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Un gas blanco llena la tienda.",
+    "inicio": 28.579,
+    "fin": 30.435,
+    "palabras": [
+      {
+        "p": "Un",
+        "inicio": 28.629,
+        "fin": 28.805
+      },
+      {
+        "p": "gas",
+        "inicio": 28.805,
+        "fin": 29.039
+      },
+      {
+        "p": "blanco",
+        "inicio": 29.039,
+        "fin": 29.449
+      },
+      {
+        "p": "llena",
+        "inicio": 29.449,
+        "fin": 29.8
+      },
+      {
+        "p": "la",
+        "inicio": 29.8,
+        "fin": 29.976
+      },
+      {
+        "p": "tienda.",
+        "inicio": 29.976,
+        "fin": 30.385
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Despiertas encadenado frente a un hombre de anteojos.",
+    "inicio": 30.555,
+    "fin": 33.457,
+    "palabras": [
+      {
+        "p": "Despiertas",
+        "inicio": 30.605,
+        "fin": 31.187
+      },
+      {
+        "p": "encadenado",
+        "inicio": 31.187,
+        "fin": 31.768
+      },
+      {
+        "p": "frente",
+        "inicio": 31.768,
+        "fin": 32.138
+      },
+      {
+        "p": "a",
+        "inicio": 32.138,
+        "fin": 32.244
+      },
+      {
+        "p": "un",
+        "inicio": 32.244,
+        "fin": 32.402
+      },
+      {
+        "p": "hombre",
+        "inicio": 32.402,
+        "fin": 32.772
+      },
+      {
+        "p": "de",
+        "inicio": 32.772,
+        "fin": 32.931
+      },
+      {
+        "p": "anteojos.",
+        "inicio": 32.931,
+        "fin": 33.407
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Y lo peor es que ese mismo día tu agencia desaparece.",
+    "inicio": 33.577,
+    "fin": 36.67,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 33.627,
+        "fin": 33.74
+      },
+      {
+        "p": "lo",
+        "inicio": 33.74,
+        "fin": 33.909
+      },
+      {
+        "p": "peor",
+        "inicio": 33.909,
+        "fin": 34.191
+      },
+      {
+        "p": "es",
+        "inicio": 34.191,
+        "fin": 34.361
+      },
+      {
+        "p": "que",
+        "inicio": 34.361,
+        "fin": 34.587
+      },
+      {
+        "p": "ese",
+        "inicio": 34.587,
+        "fin": 34.813
+      },
+      {
+        "p": "mismo",
+        "inicio": 34.813,
+        "fin": 35.152
+      },
+      {
+        "p": "día",
+        "inicio": 35.152,
+        "fin": 35.377
+      },
+      {
+        "p": "tu",
+        "inicio": 35.377,
+        "fin": 35.547
+      },
+      {
+        "p": "agencia",
+        "inicio": 35.547,
+        "fin": 35.999
+      },
+      {
+        "p": "desaparece.",
+        "inicio": 35.999,
+        "fin": 36.62
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Un jefe de inteligencia la cierra frente a un comité.",
+    "inicio": 36.79,
+    "fin": 39.734,
+    "palabras": [
+      {
+        "p": "Un",
+        "inicio": 36.84,
+        "fin": 37.001
+      },
+      {
+        "p": "jefe",
+        "inicio": 37.001,
+        "fin": 37.269
+      },
+      {
+        "p": "de",
+        "inicio": 37.269,
+        "fin": 37.43
+      },
+      {
+        "p": "inteligencia",
+        "inicio": 37.43,
+        "fin": 38.128
+      },
+      {
+        "p": "la",
+        "inicio": 38.128,
+        "fin": 38.289
+      },
+      {
+        "p": "cierra",
+        "inicio": 38.289,
+        "fin": 38.664
+      },
+      {
+        "p": "frente",
+        "inicio": 38.664,
+        "fin": 39.04
+      },
+      {
+        "p": "a",
+        "inicio": 39.04,
+        "fin": 39.147
+      },
+      {
+        "p": "un",
+        "inicio": 39.147,
+        "fin": 39.308
+      },
+      {
+        "p": "comité.",
+        "inicio": 39.308,
+        "fin": 39.684
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Dice que tu red fantasma es un invento tuyo.",
+    "inicio": 39.854,
+    "fin": 42.499,
+    "palabras": [
+      {
+        "p": "Dice",
+        "inicio": 39.904,
+        "fin": 40.193
+      },
+      {
+        "p": "que",
+        "inicio": 40.193,
+        "fin": 40.425
+      },
+      {
+        "p": "tu",
+        "inicio": 40.425,
+        "fin": 40.598
+      },
+      {
+        "p": "red",
+        "inicio": 40.598,
+        "fin": 40.83
+      },
+      {
+        "p": "fantasma",
+        "inicio": 40.83,
+        "fin": 41.35
+      },
+      {
+        "p": "es",
+        "inicio": 41.35,
+        "fin": 41.524
+      },
+      {
+        "p": "un",
+        "inicio": 41.524,
+        "fin": 41.697
+      },
+      {
+        "p": "invento",
+        "inicio": 41.697,
+        "fin": 42.16
+      },
+      {
+        "p": "tuyo.",
+        "inicio": 42.16,
+        "fin": 42.449
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Y pasas a ser el hombre más buscado del país.",
+    "inicio": 42.619,
+    "fin": 45.243,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 42.669,
+        "fin": 42.782
+      },
+      {
+        "p": "pasas",
+        "inicio": 42.782,
+        "fin": 43.118
+      },
+      {
+        "p": "a",
+        "inicio": 43.118,
+        "fin": 43.23
+      },
+      {
+        "p": "ser",
+        "inicio": 43.23,
+        "fin": 43.455
+      },
+      {
+        "p": "el",
+        "inicio": 43.455,
+        "fin": 43.623
+      },
+      {
+        "p": "hombre",
+        "inicio": 43.623,
+        "fin": 44.015
+      },
+      {
+        "p": "más",
+        "inicio": 44.015,
+        "fin": 44.24
+      },
+      {
+        "p": "buscado",
+        "inicio": 44.24,
+        "fin": 44.689
+      },
+      {
+        "p": "del",
+        "inicio": 44.689,
+        "fin": 44.913
+      },
+      {
+        "p": "país.",
+        "inicio": 44.913,
+        "fin": 45.193
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "Lo que no sabes es que en ese sótano hay alguien más.",
+    "inicio": 45.363,
+    "fin": 48.371,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 45.413,
+        "fin": 45.578
+      },
+      {
+        "p": "que",
+        "inicio": 45.578,
+        "fin": 45.797
+      },
+      {
+        "p": "no",
+        "inicio": 45.797,
+        "fin": 45.962
+      },
+      {
+        "p": "sabes",
+        "inicio": 45.962,
+        "fin": 46.291
+      },
+      {
+        "p": "es",
+        "inicio": 46.291,
+        "fin": 46.456
+      },
+      {
+        "p": "que",
+        "inicio": 46.456,
+        "fin": 46.675
+      },
+      {
+        "p": "en",
+        "inicio": 46.675,
+        "fin": 46.84
+      },
+      {
+        "p": "ese",
+        "inicio": 46.84,
+        "fin": 47.059
+      },
+      {
+        "p": "sótano",
+        "inicio": 47.059,
+        "fin": 47.443
+      },
+      {
+        "p": "hay",
+        "inicio": 47.443,
+        "fin": 47.663
+      },
+      {
+        "p": "alguien",
+        "inicio": 47.663,
+        "fin": 48.102
+      },
+      {
+        "p": "más.",
+        "inicio": 48.102,
+        "fin": 48.321
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Una agente misteriosa que trabaja para ellos.",
+    "inicio": 48.491,
+    "fin": 51.137,
+    "palabras": [
+      {
+        "p": "Una",
+        "inicio": 48.541,
+        "fin": 48.768
+      },
+      {
+        "p": "agente",
+        "inicio": 48.768,
+        "fin": 49.164
+      },
+      {
+        "p": "misteriosa",
+        "inicio": 49.164,
+        "fin": 49.786
+      },
+      {
+        "p": "que",
+        "inicio": 49.786,
+        "fin": 50.012
+      },
+      {
+        "p": "trabaja",
+        "inicio": 50.012,
+        "fin": 50.464
+      },
+      {
+        "p": "para",
+        "inicio": 50.464,
+        "fin": 50.747
+      },
+      {
+        "p": "ellos.",
+        "inicio": 50.747,
+        "fin": 51.087
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "texto": "Y que te suelta las cadenas sin decirte por qué.",
+    "inicio": 51.257,
+    "fin": 53.859,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 51.307,
+        "fin": 51.411
+      },
+      {
+        "p": "que",
+        "inicio": 51.411,
+        "fin": 51.619
+      },
+      {
+        "p": "te",
+        "inicio": 51.619,
+        "fin": 51.776
+      },
+      {
+        "p": "suelta",
+        "inicio": 51.776,
+        "fin": 52.141
+      },
+      {
+        "p": "las",
+        "inicio": 52.141,
+        "fin": 52.349
+      },
+      {
+        "p": "cadenas",
+        "inicio": 52.349,
+        "fin": 52.767
+      },
+      {
+        "p": "sin",
+        "inicio": 52.767,
+        "fin": 52.975
+      },
+      {
+        "p": "decirte",
+        "inicio": 52.975,
+        "fin": 53.392
+      },
+      {
+        "p": "por",
+        "inicio": 53.392,
+        "fin": 53.601
+      },
+      {
+        "p": "qué.",
+        "inicio": 53.601,
+        "fin": 53.809
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "texto": "Seis meses después, tu cara está en todas las pantallas.",
+    "inicio": 53.979,
+    "fin": 57.009,
+    "palabras": [
+      {
+        "p": "Seis",
+        "inicio": 54.029,
+        "fin": 54.296
+      },
+      {
+        "p": "meses",
+        "inicio": 54.296,
+        "fin": 54.615
+      },
+      {
+        "p": "después,",
+        "inicio": 54.615,
+        "fin": 55.041
+      },
+      {
+        "p": "tu",
+        "inicio": 55.041,
+        "fin": 55.201
+      },
+      {
+        "p": "cara",
+        "inicio": 55.201,
+        "fin": 55.467
+      },
+      {
+        "p": "está",
+        "inicio": 55.467,
+        "fin": 55.734
+      },
+      {
+        "p": "en",
+        "inicio": 55.734,
+        "fin": 55.893
+      },
+      {
+        "p": "todas",
+        "inicio": 55.893,
+        "fin": 56.213
+      },
+      {
+        "p": "las",
+        "inicio": 56.213,
+        "fin": 56.426
+      },
+      {
+        "p": "pantallas.",
+        "inicio": 56.426,
+        "fin": 56.959
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "texto": "Pero tú sigues buscando al hombre de anteojos.",
+    "inicio": 57.129,
+    "fin": 59.582,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 57.179,
+        "fin": 57.434
+      },
+      {
+        "p": "tú",
+        "inicio": 57.434,
+        "fin": 57.588
+      },
+      {
+        "p": "sigues",
+        "inicio": 57.588,
+        "fin": 57.946
+      },
+      {
+        "p": "buscando",
+        "inicio": 57.946,
+        "fin": 58.406
+      },
+      {
+        "p": "al",
+        "inicio": 58.406,
+        "fin": 58.56
+      },
+      {
+        "p": "hombre",
+        "inicio": 58.56,
+        "fin": 58.918
+      },
+      {
+        "p": "de",
+        "inicio": 58.918,
+        "fin": 59.072
+      },
+      {
+        "p": "anteojos.",
+        "inicio": 59.072,
+        "fin": 59.532
+      }
+    ]
+  },
+  {
+    "n": 23,
+    "texto": "Colgarte de un avión ahora parece un juego.",
+    "inicio": 59.702,
+    "fin": 62.049,
+    "palabras": [
+      {
+        "p": "Colgarte",
+        "inicio": 59.752,
+        "fin": 60.222
+      },
+      {
+        "p": "de",
+        "inicio": 60.222,
+        "fin": 60.379
+      },
+      {
+        "p": "un",
+        "inicio": 60.379,
+        "fin": 60.536
+      },
+      {
+        "p": "avión",
+        "inicio": 60.536,
+        "fin": 60.849
+      },
+      {
+        "p": "ahora",
+        "inicio": 60.849,
+        "fin": 61.163
+      },
+      {
+        "p": "parece",
+        "inicio": 61.163,
+        "fin": 61.528
+      },
+      {
+        "p": "un",
+        "inicio": 61.528,
+        "fin": 61.685
+      },
+      {
+        "p": "juego.",
+        "inicio": 61.685,
+        "fin": 61.999
+      }
+    ]
+  },
+  {
+    "n": 24,
+    "texto": "Tu única pista es una entrada a la ópera de Viena.",
+    "inicio": 62.169,
+    "fin": 65.006,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 62.219,
+        "fin": 62.383
+      },
+      {
+        "p": "única",
+        "inicio": 62.383,
+        "fin": 62.711
+      },
+      {
+        "p": "pista",
+        "inicio": 62.711,
+        "fin": 63.04
+      },
+      {
+        "p": "es",
+        "inicio": 63.04,
+        "fin": 63.204
+      },
+      {
+        "p": "una",
+        "inicio": 63.204,
+        "fin": 63.423
+      },
+      {
+        "p": "entrada",
+        "inicio": 63.423,
+        "fin": 63.861
+      },
+      {
+        "p": "a",
+        "inicio": 63.861,
+        "fin": 63.971
+      },
+      {
+        "p": "la",
+        "inicio": 63.971,
+        "fin": 64.135
+      },
+      {
+        "p": "ópera",
+        "inicio": 64.135,
+        "fin": 64.463
+      },
+      {
+        "p": "de",
+        "inicio": 64.463,
+        "fin": 64.628
+      },
+      {
+        "p": "Viena.",
+        "inicio": 64.628,
+        "fin": 64.956
+      }
+    ]
+  },
+  {
+    "n": 25,
+    "texto": "Esa noche, un líder de Austria mira desde el palco.",
+    "inicio": 65.126,
+    "fin": 67.835,
+    "palabras": [
+      {
+        "p": "Esa",
+        "inicio": 65.176,
+        "fin": 65.385
+      },
+      {
+        "p": "noche,",
+        "inicio": 65.385,
+        "fin": 65.698
+      },
+      {
+        "p": "un",
+        "inicio": 65.698,
+        "fin": 65.854
+      },
+      {
+        "p": "líder",
+        "inicio": 65.854,
+        "fin": 66.168
+      },
+      {
+        "p": "de",
+        "inicio": 66.168,
+        "fin": 66.324
+      },
+      {
+        "p": "Austria",
+        "inicio": 66.324,
+        "fin": 66.742
+      },
+      {
+        "p": "mira",
+        "inicio": 66.742,
+        "fin": 67.003
+      },
+      {
+        "p": "desde",
+        "inicio": 67.003,
+        "fin": 67.316
+      },
+      {
+        "p": "el",
+        "inicio": 67.316,
+        "fin": 67.472
+      },
+      {
+        "p": "palco.",
+        "inicio": 67.472,
+        "fin": 67.785
+      }
+    ]
+  },
+  {
+    "n": 26,
+    "texto": "Y entre los focos del escenario hay tres tiradores escondidos.",
+    "inicio": 67.955,
+    "fin": 71.326,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 68.005,
+        "fin": 68.111
+      },
+      {
+        "p": "entre",
+        "inicio": 68.111,
+        "fin": 68.427
+      },
+      {
+        "p": "los",
+        "inicio": 68.427,
+        "fin": 68.638
+      },
+      {
+        "p": "focos",
+        "inicio": 68.638,
+        "fin": 68.955
+      },
+      {
+        "p": "del",
+        "inicio": 68.955,
+        "fin": 69.166
+      },
+      {
+        "p": "escenario",
+        "inicio": 69.166,
+        "fin": 69.693
+      },
+      {
+        "p": "hay",
+        "inicio": 69.693,
+        "fin": 69.904
+      },
+      {
+        "p": "tres",
+        "inicio": 69.904,
+        "fin": 70.168
+      },
+      {
+        "p": "tiradores",
+        "inicio": 70.168,
+        "fin": 70.696
+      },
+      {
+        "p": "escondidos.",
+        "inicio": 70.696,
+        "fin": 71.276
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "texto": "Los tres esperan la misma nota de la partitura.",
+    "inicio": 71.446,
+    "fin": 74.198,
+    "palabras": [
+      {
+        "p": "Los",
+        "inicio": 71.496,
+        "fin": 71.722
+      },
+      {
+        "p": "tres",
+        "inicio": 71.722,
+        "fin": 72.004
+      },
+      {
+        "p": "esperan",
+        "inicio": 72.004,
+        "fin": 72.455
+      },
+      {
+        "p": "la",
+        "inicio": 72.455,
+        "fin": 72.625
+      },
+      {
+        "p": "misma",
+        "inicio": 72.625,
+        "fin": 72.963
+      },
+      {
+        "p": "nota",
+        "inicio": 72.963,
+        "fin": 73.245
+      },
+      {
+        "p": "de",
+        "inicio": 73.245,
+        "fin": 73.414
+      },
+      {
+        "p": "la",
+        "inicio": 73.414,
+        "fin": 73.584
+      },
+      {
+        "p": "partitura.",
+        "inicio": 73.584,
+        "fin": 74.148
+      }
+    ]
+  },
+  {
+    "n": 28,
+    "texto": "Uno de ellos es la agente que te salvó.",
+    "inicio": 74.318,
+    "fin": 76.601,
+    "palabras": [
+      {
+        "p": "Uno",
+        "inicio": 74.368,
+        "fin": 74.592
+      },
+      {
+        "p": "de",
+        "inicio": 74.592,
+        "fin": 74.76
+      },
+      {
+        "p": "ellos",
+        "inicio": 74.76,
+        "fin": 75.096
+      },
+      {
+        "p": "es",
+        "inicio": 75.096,
+        "fin": 75.263
+      },
+      {
+        "p": "la",
+        "inicio": 75.263,
+        "fin": 75.431
+      },
+      {
+        "p": "agente",
+        "inicio": 75.431,
+        "fin": 75.823
+      },
+      {
+        "p": "que",
+        "inicio": 75.823,
+        "fin": 76.047
+      },
+      {
+        "p": "te",
+        "inicio": 76.047,
+        "fin": 76.215
+      },
+      {
+        "p": "salvó.",
+        "inicio": 76.215,
+        "fin": 76.551
+      }
+    ]
+  },
+  {
+    "n": 29,
+    "texto": "Y justo cuando suena esa nota…",
+    "inicio": 76.721,
+    "fin": 78.555,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 76.771,
+        "fin": 76.886
+      },
+      {
+        "p": "justo",
+        "inicio": 76.886,
+        "fin": 77.233
+      },
+      {
+        "p": "cuando",
+        "inicio": 77.233,
+        "fin": 77.638
+      },
+      {
+        "p": "suena",
+        "inicio": 77.638,
+        "fin": 77.985
+      },
+      {
+        "p": "esa",
+        "inicio": 77.985,
+        "fin": 78.216
+      },
+      {
+        "p": "nota…",
+        "inicio": 78.216,
+        "fin": 78.505
+      }
+    ]
+  },
+  {
+    "n": 30,
+    "texto": "solo puedes detener a uno.",
+    "inicio": 78.905,
+    "fin": 80.505,
+    "palabras": [
+      {
+        "p": "solo",
+        "inicio": 78.955,
+        "fin": 79.244
+      },
+      {
+        "p": "puedes",
+        "inicio": 79.244,
+        "fin": 79.648
+      },
+      {
+        "p": "detener",
+        "inicio": 79.648,
+        "fin": 80.109
+      },
+      {
+        "p": "a",
+        "inicio": 80.109,
+        "fin": 80.225
+      },
+      {
+        "p": "uno.",
+        "inicio": 80.225,
+        "fin": 80.455
+      }
+    ]
+  },
+  {
+    "n": 31,
+    "texto": "Se trata de Misión Imposible: Nación secreta, de 2015.",
+    "inicio": 80.625,
+    "fin": 84.359,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 80.675,
+        "fin": 80.885
+      },
+      {
+        "p": "trata",
+        "inicio": 80.885,
+        "fin": 81.304
+      },
+      {
+        "p": "de",
+        "inicio": 81.304,
+        "fin": 81.514
+      },
+      {
+        "p": "Misión",
+        "inicio": 81.514,
+        "fin": 82.003
+      },
+      {
+        "p": "Imposible:",
+        "inicio": 82.003,
+        "fin": 82.702
+      },
+      {
+        "p": "Nación",
+        "inicio": 82.702,
+        "fin": 83.191
+      },
+      {
+        "p": "secreta,",
+        "inicio": 83.191,
+        "fin": 83.75
+      },
+      {
+        "p": "de",
+        "inicio": 83.75,
+        "fin": 83.959
+      },
+      {
+        "p": "2015.",
+        "inicio": 83.959,
+        "fin": 84.309
+      }
+    ]
+  },
+  {
+    "n": 32,
+    "texto": "Si fueras tú, ¿confiarías en la agente que te salvó, o la detendrías primero?",
+    "inicio": 84.479,
+    "fin": 88.404,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 84.529,
+        "fin": 84.684
+      },
+      {
+        "p": "fueras",
+        "inicio": 84.684,
+        "fin": 85.046
+      },
+      {
+        "p": "tú,",
+        "inicio": 85.046,
+        "fin": 85.201
+      },
+      {
+        "p": "¿confiarías",
+        "inicio": 85.201,
+        "fin": 85.769
+      },
+      {
+        "p": "en",
+        "inicio": 85.769,
+        "fin": 85.924
+      },
+      {
+        "p": "la",
+        "inicio": 85.924,
+        "fin": 86.079
+      },
+      {
+        "p": "agente",
+        "inicio": 86.079,
+        "fin": 86.441
+      },
+      {
+        "p": "que",
+        "inicio": 86.441,
+        "fin": 86.648
+      },
+      {
+        "p": "te",
+        "inicio": 86.648,
+        "fin": 86.803
+      },
+      {
+        "p": "salvó,",
+        "inicio": 86.803,
+        "fin": 87.113
+      },
+      {
+        "p": "o",
+        "inicio": 87.113,
+        "fin": 87.217
+      },
+      {
+        "p": "la",
+        "inicio": 87.217,
+        "fin": 87.372
+      },
+      {
+        "p": "detendrías",
+        "inicio": 87.372,
+        "fin": 87.94
+      },
+      {
+        "p": "primero?",
+        "inicio": 87.94,
+        "fin": 88.354
+      }
+    ]
+  }
+]

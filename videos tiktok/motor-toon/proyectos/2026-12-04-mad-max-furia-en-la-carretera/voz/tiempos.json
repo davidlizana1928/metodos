@@ -1,0 +1,1376 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que eres un vagabundo del desierto, capturado por un tirano que controla el agua.",
+    "inicio": 0.0,
+    "fin": 4.821,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.479
+      },
+      {
+        "p": "que",
+        "inicio": 0.479,
+        "fin": 0.694
+      },
+      {
+        "p": "eres",
+        "inicio": 0.694,
+        "fin": 0.962
+      },
+      {
+        "p": "un",
+        "inicio": 0.962,
+        "fin": 1.123
+      },
+      {
+        "p": "vagabundo",
+        "inicio": 1.123,
+        "fin": 1.66
+      },
+      {
+        "p": "del",
+        "inicio": 1.66,
+        "fin": 1.874
+      },
+      {
+        "p": "desierto,",
+        "inicio": 1.874,
+        "fin": 2.357
+      },
+      {
+        "p": "capturado",
+        "inicio": 2.357,
+        "fin": 2.894
+      },
+      {
+        "p": "por",
+        "inicio": 2.894,
+        "fin": 3.108
+      },
+      {
+        "p": "un",
+        "inicio": 3.108,
+        "fin": 3.269
+      },
+      {
+        "p": "tirano",
+        "inicio": 3.269,
+        "fin": 3.645
+      },
+      {
+        "p": "que",
+        "inicio": 3.645,
+        "fin": 3.859
+      },
+      {
+        "p": "controla",
+        "inicio": 3.859,
+        "fin": 4.342
+      },
+      {
+        "p": "el",
+        "inicio": 4.342,
+        "fin": 4.503
+      },
+      {
+        "p": "agua.",
+        "inicio": 4.503,
+        "fin": 4.771
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Te encadenan al frente de un auto de guerra como una bolsa de sangre viva.",
+    "inicio": 4.941,
+    "fin": 8.824,
+    "palabras": [
+      {
+        "p": "Te",
+        "inicio": 4.991,
+        "fin": 5.145
+      },
+      {
+        "p": "encadenan",
+        "inicio": 5.145,
+        "fin": 5.656
+      },
+      {
+        "p": "al",
+        "inicio": 5.656,
+        "fin": 5.809
+      },
+      {
+        "p": "frente",
+        "inicio": 5.809,
+        "fin": 6.167
+      },
+      {
+        "p": "de",
+        "inicio": 6.167,
+        "fin": 6.32
+      },
+      {
+        "p": "un",
+        "inicio": 6.32,
+        "fin": 6.474
+      },
+      {
+        "p": "auto",
+        "inicio": 6.474,
+        "fin": 6.729
+      },
+      {
+        "p": "de",
+        "inicio": 6.729,
+        "fin": 6.883
+      },
+      {
+        "p": "guerra",
+        "inicio": 6.883,
+        "fin": 7.24
+      },
+      {
+        "p": "como",
+        "inicio": 7.24,
+        "fin": 7.496
+      },
+      {
+        "p": "una",
+        "inicio": 7.496,
+        "fin": 7.701
+      },
+      {
+        "p": "bolsa",
+        "inicio": 7.701,
+        "fin": 8.007
+      },
+      {
+        "p": "de",
+        "inicio": 8.007,
+        "fin": 8.161
+      },
+      {
+        "p": "sangre",
+        "inicio": 8.161,
+        "fin": 8.518
+      },
+      {
+        "p": "viva.",
+        "inicio": 8.518,
+        "fin": 8.774
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Tu cuerpo ya no te pertenece, y el sol decide cuánto te queda.",
+    "inicio": 8.944,
+    "fin": 12.464,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 8.994,
+        "fin": 9.162
+      },
+      {
+        "p": "cuerpo",
+        "inicio": 9.162,
+        "fin": 9.555
+      },
+      {
+        "p": "ya",
+        "inicio": 9.555,
+        "fin": 9.723
+      },
+      {
+        "p": "no",
+        "inicio": 9.723,
+        "fin": 9.891
+      },
+      {
+        "p": "te",
+        "inicio": 9.891,
+        "fin": 10.059
+      },
+      {
+        "p": "pertenece,",
+        "inicio": 10.059,
+        "fin": 10.62
+      },
+      {
+        "p": "y",
+        "inicio": 10.62,
+        "fin": 10.732
+      },
+      {
+        "p": "el",
+        "inicio": 10.732,
+        "fin": 10.9
+      },
+      {
+        "p": "sol",
+        "inicio": 10.9,
+        "fin": 11.124
+      },
+      {
+        "p": "decide",
+        "inicio": 11.124,
+        "fin": 11.517
+      },
+      {
+        "p": "cuánto",
+        "inicio": 11.517,
+        "fin": 11.909
+      },
+      {
+        "p": "te",
+        "inicio": 11.909,
+        "fin": 12.078
+      },
+      {
+        "p": "queda.",
+        "inicio": 12.078,
+        "fin": 12.414
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Antes de eso sobrevivías con lo justo: un trago de agua, una noche más, un paso a la vez.",
+    "inicio": 12.584,
+    "fin": 17.576,
+    "palabras": [
+      {
+        "p": "Antes",
+        "inicio": 12.634,
+        "fin": 12.975
+      },
+      {
+        "p": "de",
+        "inicio": 12.975,
+        "fin": 13.146
+      },
+      {
+        "p": "eso",
+        "inicio": 13.146,
+        "fin": 13.373
+      },
+      {
+        "p": "sobrevivías",
+        "inicio": 13.373,
+        "fin": 14.056
+      },
+      {
+        "p": "con",
+        "inicio": 14.056,
+        "fin": 14.284
+      },
+      {
+        "p": "lo",
+        "inicio": 14.284,
+        "fin": 14.454
+      },
+      {
+        "p": "justo:",
+        "inicio": 14.454,
+        "fin": 14.796
+      },
+      {
+        "p": "un",
+        "inicio": 14.796,
+        "fin": 14.966
+      },
+      {
+        "p": "trago",
+        "inicio": 14.966,
+        "fin": 15.308
+      },
+      {
+        "p": "de",
+        "inicio": 15.308,
+        "fin": 15.478
+      },
+      {
+        "p": "agua,",
+        "inicio": 15.478,
+        "fin": 15.763
+      },
+      {
+        "p": "una",
+        "inicio": 15.763,
+        "fin": 15.99
+      },
+      {
+        "p": "noche",
+        "inicio": 15.99,
+        "fin": 16.331
+      },
+      {
+        "p": "más,",
+        "inicio": 16.331,
+        "fin": 16.559
+      },
+      {
+        "p": "un",
+        "inicio": 16.559,
+        "fin": 16.73
+      },
+      {
+        "p": "paso",
+        "inicio": 16.73,
+        "fin": 17.014
+      },
+      {
+        "p": "a",
+        "inicio": 17.014,
+        "fin": 17.128
+      },
+      {
+        "p": "la",
+        "inicio": 17.128,
+        "fin": 17.298
+      },
+      {
+        "p": "vez.",
+        "inicio": 17.298,
+        "fin": 17.526
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Pero un día, una mujer de brazo metálico se roba el camión más grande del yermo.",
+    "inicio": 17.696,
+    "fin": 22.155,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 17.746,
+        "fin": 18.022
+      },
+      {
+        "p": "un",
+        "inicio": 18.022,
+        "fin": 18.187
+      },
+      {
+        "p": "día,",
+        "inicio": 18.187,
+        "fin": 18.408
+      },
+      {
+        "p": "una",
+        "inicio": 18.408,
+        "fin": 18.629
+      },
+      {
+        "p": "mujer",
+        "inicio": 18.629,
+        "fin": 18.96
+      },
+      {
+        "p": "de",
+        "inicio": 18.96,
+        "fin": 19.125
+      },
+      {
+        "p": "brazo",
+        "inicio": 19.125,
+        "fin": 19.456
+      },
+      {
+        "p": "metálico",
+        "inicio": 19.456,
+        "fin": 19.953
+      },
+      {
+        "p": "se",
+        "inicio": 19.953,
+        "fin": 20.118
+      },
+      {
+        "p": "roba",
+        "inicio": 20.118,
+        "fin": 20.394
+      },
+      {
+        "p": "el",
+        "inicio": 20.394,
+        "fin": 20.56
+      },
+      {
+        "p": "camión",
+        "inicio": 20.56,
+        "fin": 20.946
+      },
+      {
+        "p": "más",
+        "inicio": 20.946,
+        "fin": 21.167
+      },
+      {
+        "p": "grande",
+        "inicio": 21.167,
+        "fin": 21.553
+      },
+      {
+        "p": "del",
+        "inicio": 21.553,
+        "fin": 21.774
+      },
+      {
+        "p": "yermo.",
+        "inicio": 21.774,
+        "fin": 22.105
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Y lo peor es que lleva consigo a las cinco esposas del tirano.",
+    "inicio": 22.275,
+    "fin": 25.475,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 22.325,
+        "fin": 22.425
+      },
+      {
+        "p": "lo",
+        "inicio": 22.425,
+        "fin": 22.575
+      },
+      {
+        "p": "peor",
+        "inicio": 22.575,
+        "fin": 22.825
+      },
+      {
+        "p": "es",
+        "inicio": 22.825,
+        "fin": 22.975
+      },
+      {
+        "p": "que",
+        "inicio": 22.975,
+        "fin": 23.175
+      },
+      {
+        "p": "lleva",
+        "inicio": 23.175,
+        "fin": 23.475
+      },
+      {
+        "p": "consigo",
+        "inicio": 23.475,
+        "fin": 23.875
+      },
+      {
+        "p": "a",
+        "inicio": 23.875,
+        "fin": 23.975
+      },
+      {
+        "p": "las",
+        "inicio": 23.975,
+        "fin": 24.175
+      },
+      {
+        "p": "cinco",
+        "inicio": 24.175,
+        "fin": 24.475
+      },
+      {
+        "p": "esposas",
+        "inicio": 24.475,
+        "fin": 24.875
+      },
+      {
+        "p": "del",
+        "inicio": 24.875,
+        "fin": 25.075
+      },
+      {
+        "p": "tirano.",
+        "inicio": 25.075,
+        "fin": 25.425
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "¿Qué harías tú, encadenado, si la libertad pasa a un metro de tu cara?",
+    "inicio": 25.595,
+    "fin": 29.179,
+    "palabras": [
+      {
+        "p": "¿Qué",
+        "inicio": 25.645,
+        "fin": 25.853
+      },
+      {
+        "p": "harías",
+        "inicio": 25.853,
+        "fin": 26.217
+      },
+      {
+        "p": "tú,",
+        "inicio": 26.217,
+        "fin": 26.373
+      },
+      {
+        "p": "encadenado,",
+        "inicio": 26.373,
+        "fin": 26.945
+      },
+      {
+        "p": "si",
+        "inicio": 26.945,
+        "fin": 27.101
+      },
+      {
+        "p": "la",
+        "inicio": 27.101,
+        "fin": 27.257
+      },
+      {
+        "p": "libertad",
+        "inicio": 27.257,
+        "fin": 27.725
+      },
+      {
+        "p": "pasa",
+        "inicio": 27.725,
+        "fin": 27.985
+      },
+      {
+        "p": "a",
+        "inicio": 27.985,
+        "fin": 28.089
+      },
+      {
+        "p": "un",
+        "inicio": 28.089,
+        "fin": 28.245
+      },
+      {
+        "p": "metro",
+        "inicio": 28.245,
+        "fin": 28.557
+      },
+      {
+        "p": "de",
+        "inicio": 28.557,
+        "fin": 28.713
+      },
+      {
+        "p": "tu",
+        "inicio": 28.713,
+        "fin": 28.869
+      },
+      {
+        "p": "cara?",
+        "inicio": 28.869,
+        "fin": 29.129
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Lo que no sabes es que el tirano no se queda quieto: ordena perseguirlos con toda su tropa.",
+    "inicio": 29.299,
+    "fin": 34.419,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 29.349,
+        "fin": 29.516
+      },
+      {
+        "p": "que",
+        "inicio": 29.516,
+        "fin": 29.739
+      },
+      {
+        "p": "no",
+        "inicio": 29.739,
+        "fin": 29.906
+      },
+      {
+        "p": "sabes",
+        "inicio": 29.906,
+        "fin": 30.241
+      },
+      {
+        "p": "es",
+        "inicio": 30.241,
+        "fin": 30.408
+      },
+      {
+        "p": "que",
+        "inicio": 30.408,
+        "fin": 30.632
+      },
+      {
+        "p": "el",
+        "inicio": 30.632,
+        "fin": 30.799
+      },
+      {
+        "p": "tirano",
+        "inicio": 30.799,
+        "fin": 31.189
+      },
+      {
+        "p": "no",
+        "inicio": 31.189,
+        "fin": 31.357
+      },
+      {
+        "p": "se",
+        "inicio": 31.357,
+        "fin": 31.524
+      },
+      {
+        "p": "queda",
+        "inicio": 31.524,
+        "fin": 31.859
+      },
+      {
+        "p": "quieto:",
+        "inicio": 31.859,
+        "fin": 32.249
+      },
+      {
+        "p": "ordena",
+        "inicio": 32.249,
+        "fin": 32.64
+      },
+      {
+        "p": "perseguirlos",
+        "inicio": 32.64,
+        "fin": 33.365
+      },
+      {
+        "p": "con",
+        "inicio": 33.365,
+        "fin": 33.588
+      },
+      {
+        "p": "toda",
+        "inicio": 33.588,
+        "fin": 33.867
+      },
+      {
+        "p": "su",
+        "inicio": 33.867,
+        "fin": 34.034
+      },
+      {
+        "p": "tropa.",
+        "inicio": 34.034,
+        "fin": 34.369
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Sus guerreros salen pintados de blanco, gritando, con la fe puesta en un líder que nadie ha visto morir.",
+    "inicio": 34.539,
+    "fin": 39.829,
+    "palabras": [
+      {
+        "p": "Sus",
+        "inicio": 34.589,
+        "fin": 34.792
+      },
+      {
+        "p": "guerreros",
+        "inicio": 34.792,
+        "fin": 35.301
+      },
+      {
+        "p": "salen",
+        "inicio": 35.301,
+        "fin": 35.606
+      },
+      {
+        "p": "pintados",
+        "inicio": 35.606,
+        "fin": 36.064
+      },
+      {
+        "p": "de",
+        "inicio": 36.064,
+        "fin": 36.217
+      },
+      {
+        "p": "blanco,",
+        "inicio": 36.217,
+        "fin": 36.573
+      },
+      {
+        "p": "gritando,",
+        "inicio": 36.573,
+        "fin": 37.031
+      },
+      {
+        "p": "con",
+        "inicio": 37.031,
+        "fin": 37.235
+      },
+      {
+        "p": "la",
+        "inicio": 37.235,
+        "fin": 37.388
+      },
+      {
+        "p": "fe",
+        "inicio": 37.388,
+        "fin": 37.54
+      },
+      {
+        "p": "puesta",
+        "inicio": 37.54,
+        "fin": 37.896
+      },
+      {
+        "p": "en",
+        "inicio": 37.896,
+        "fin": 38.049
+      },
+      {
+        "p": "un",
+        "inicio": 38.049,
+        "fin": 38.202
+      },
+      {
+        "p": "líder",
+        "inicio": 38.202,
+        "fin": 38.507
+      },
+      {
+        "p": "que",
+        "inicio": 38.507,
+        "fin": 38.711
+      },
+      {
+        "p": "nadie",
+        "inicio": 38.711,
+        "fin": 39.016
+      },
+      {
+        "p": "ha",
+        "inicio": 39.016,
+        "fin": 39.169
+      },
+      {
+        "p": "visto",
+        "inicio": 39.169,
+        "fin": 39.474
+      },
+      {
+        "p": "morir.",
+        "inicio": 39.474,
+        "fin": 39.779
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Tú sigues atado al auto, y cada bache es una tortura que no se detiene.",
+    "inicio": 39.949,
+    "fin": 43.832,
+    "palabras": [
+      {
+        "p": "Tú",
+        "inicio": 39.999,
+        "fin": 40.161
+      },
+      {
+        "p": "sigues",
+        "inicio": 40.161,
+        "fin": 40.54
+      },
+      {
+        "p": "atado",
+        "inicio": 40.54,
+        "fin": 40.864
+      },
+      {
+        "p": "al",
+        "inicio": 40.864,
+        "fin": 41.026
+      },
+      {
+        "p": "auto,",
+        "inicio": 41.026,
+        "fin": 41.296
+      },
+      {
+        "p": "y",
+        "inicio": 41.296,
+        "fin": 41.404
+      },
+      {
+        "p": "cada",
+        "inicio": 41.404,
+        "fin": 41.675
+      },
+      {
+        "p": "bache",
+        "inicio": 41.675,
+        "fin": 41.999
+      },
+      {
+        "p": "es",
+        "inicio": 41.999,
+        "fin": 42.161
+      },
+      {
+        "p": "una",
+        "inicio": 42.161,
+        "fin": 42.377
+      },
+      {
+        "p": "tortura",
+        "inicio": 42.377,
+        "fin": 42.809
+      },
+      {
+        "p": "que",
+        "inicio": 42.809,
+        "fin": 43.025
+      },
+      {
+        "p": "no",
+        "inicio": 43.025,
+        "fin": 43.188
+      },
+      {
+        "p": "se",
+        "inicio": 43.188,
+        "fin": 43.35
+      },
+      {
+        "p": "detiene.",
+        "inicio": 43.35,
+        "fin": 43.782
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "El desierto cambia de color, y el viento empieza a levantar muros de arena.",
+    "inicio": 43.952,
+    "fin": 47.963,
+    "palabras": [
+      {
+        "p": "El",
+        "inicio": 44.002,
+        "fin": 44.161
+      },
+      {
+        "p": "desierto",
+        "inicio": 44.161,
+        "fin": 44.636
+      },
+      {
+        "p": "cambia",
+        "inicio": 44.636,
+        "fin": 45.006
+      },
+      {
+        "p": "de",
+        "inicio": 45.006,
+        "fin": 45.165
+      },
+      {
+        "p": "color,",
+        "inicio": 45.165,
+        "fin": 45.482
+      },
+      {
+        "p": "y",
+        "inicio": 45.482,
+        "fin": 45.587
+      },
+      {
+        "p": "el",
+        "inicio": 45.587,
+        "fin": 45.746
+      },
+      {
+        "p": "viento",
+        "inicio": 45.746,
+        "fin": 46.116
+      },
+      {
+        "p": "empieza",
+        "inicio": 46.116,
+        "fin": 46.539
+      },
+      {
+        "p": "a",
+        "inicio": 46.539,
+        "fin": 46.644
+      },
+      {
+        "p": "levantar",
+        "inicio": 46.644,
+        "fin": 47.12
+      },
+      {
+        "p": "muros",
+        "inicio": 47.12,
+        "fin": 47.437
+      },
+      {
+        "p": "de",
+        "inicio": 47.437,
+        "fin": 47.596
+      },
+      {
+        "p": "arena.",
+        "inicio": 47.596,
+        "fin": 47.913
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Pero la mujer no frena.",
+    "inicio": 48.083,
+    "fin": 49.448,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 48.133,
+        "fin": 48.408
+      },
+      {
+        "p": "la",
+        "inicio": 48.408,
+        "fin": 48.573
+      },
+      {
+        "p": "mujer",
+        "inicio": 48.573,
+        "fin": 48.903
+      },
+      {
+        "p": "no",
+        "inicio": 48.903,
+        "fin": 49.068
+      },
+      {
+        "p": "frena.",
+        "inicio": 49.068,
+        "fin": 49.398
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Su camión acelera, el polvo lo tapa todo, y el enemigo se acerca.",
+    "inicio": 49.568,
+    "fin": 53.195,
+    "palabras": [
+      {
+        "p": "Su",
+        "inicio": 49.618,
+        "fin": 49.786
+      },
+      {
+        "p": "camión",
+        "inicio": 49.786,
+        "fin": 50.178
+      },
+      {
+        "p": "acelera,",
+        "inicio": 50.178,
+        "fin": 50.626
+      },
+      {
+        "p": "el",
+        "inicio": 50.626,
+        "fin": 50.794
+      },
+      {
+        "p": "polvo",
+        "inicio": 50.794,
+        "fin": 51.129
+      },
+      {
+        "p": "lo",
+        "inicio": 51.129,
+        "fin": 51.297
+      },
+      {
+        "p": "tapa",
+        "inicio": 51.297,
+        "fin": 51.577
+      },
+      {
+        "p": "todo,",
+        "inicio": 51.577,
+        "fin": 51.857
+      },
+      {
+        "p": "y",
+        "inicio": 51.857,
+        "fin": 51.969
+      },
+      {
+        "p": "el",
+        "inicio": 51.969,
+        "fin": 52.137
+      },
+      {
+        "p": "enemigo",
+        "inicio": 52.137,
+        "fin": 52.585
+      },
+      {
+        "p": "se",
+        "inicio": 52.585,
+        "fin": 52.753
+      },
+      {
+        "p": "acerca.",
+        "inicio": 52.753,
+        "fin": 53.145
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "¿Te atreverías a soltarte en medio de una tormenta, sin saber si caerás?",
+    "inicio": 53.315,
+    "fin": 57.347,
+    "palabras": [
+      {
+        "p": "¿Te",
+        "inicio": 53.365,
+        "fin": 53.533
+      },
+      {
+        "p": "atreverías",
+        "inicio": 53.533,
+        "fin": 54.151
+      },
+      {
+        "p": "a",
+        "inicio": 54.151,
+        "fin": 54.263
+      },
+      {
+        "p": "soltarte",
+        "inicio": 54.263,
+        "fin": 54.769
+      },
+      {
+        "p": "en",
+        "inicio": 54.769,
+        "fin": 54.937
+      },
+      {
+        "p": "medio",
+        "inicio": 54.937,
+        "fin": 55.274
+      },
+      {
+        "p": "de",
+        "inicio": 55.274,
+        "fin": 55.443
+      },
+      {
+        "p": "una",
+        "inicio": 55.443,
+        "fin": 55.668
+      },
+      {
+        "p": "tormenta,",
+        "inicio": 55.668,
+        "fin": 56.173
+      },
+      {
+        "p": "sin",
+        "inicio": 56.173,
+        "fin": 56.398
+      },
+      {
+        "p": "saber",
+        "inicio": 56.398,
+        "fin": 56.735
+      },
+      {
+        "p": "si",
+        "inicio": 56.735,
+        "fin": 56.903
+      },
+      {
+        "p": "caerás?",
+        "inicio": 56.903,
+        "fin": 57.297
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Y justo cuando crees que tienes una salida…",
+    "inicio": 57.467,
+    "fin": 59.92,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 57.517,
+        "fin": 57.626
+      },
+      {
+        "p": "justo",
+        "inicio": 57.626,
+        "fin": 57.954
+      },
+      {
+        "p": "cuando",
+        "inicio": 57.954,
+        "fin": 58.338
+      },
+      {
+        "p": "crees",
+        "inicio": 58.338,
+        "fin": 58.666
+      },
+      {
+        "p": "que",
+        "inicio": 58.666,
+        "fin": 58.885
+      },
+      {
+        "p": "tienes",
+        "inicio": 58.885,
+        "fin": 59.268
+      },
+      {
+        "p": "una",
+        "inicio": 59.268,
+        "fin": 59.487
+      },
+      {
+        "p": "salida…",
+        "inicio": 59.487,
+        "fin": 59.87
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "un rugido se oye detrás de ti.",
+    "inicio": 60.27,
+    "fin": 62.169,
+    "palabras": [
+      {
+        "p": "un",
+        "inicio": 60.32,
+        "fin": 60.5
+      },
+      {
+        "p": "rugido",
+        "inicio": 60.5,
+        "fin": 60.92
+      },
+      {
+        "p": "se",
+        "inicio": 60.92,
+        "fin": 61.099
+      },
+      {
+        "p": "oye",
+        "inicio": 61.099,
+        "fin": 61.339
+      },
+      {
+        "p": "detrás",
+        "inicio": 61.339,
+        "fin": 61.759
+      },
+      {
+        "p": "de",
+        "inicio": 61.759,
+        "fin": 61.939
+      },
+      {
+        "p": "ti.",
+        "inicio": 61.939,
+        "fin": 62.119
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Se trata de Furia en la carretera, una persecución que no te deja respirar.",
+    "inicio": 62.289,
+    "fin": 66.491,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 62.339,
+        "fin": 62.505
+      },
+      {
+        "p": "trata",
+        "inicio": 62.505,
+        "fin": 62.838
+      },
+      {
+        "p": "de",
+        "inicio": 62.838,
+        "fin": 63.004
+      },
+      {
+        "p": "Furia",
+        "inicio": 63.004,
+        "fin": 63.337
+      },
+      {
+        "p": "en",
+        "inicio": 63.337,
+        "fin": 63.503
+      },
+      {
+        "p": "la",
+        "inicio": 63.503,
+        "fin": 63.669
+      },
+      {
+        "p": "carretera,",
+        "inicio": 63.669,
+        "fin": 64.224
+      },
+      {
+        "p": "una",
+        "inicio": 64.224,
+        "fin": 64.445
+      },
+      {
+        "p": "persecución",
+        "inicio": 64.445,
+        "fin": 65.111
+      },
+      {
+        "p": "que",
+        "inicio": 65.111,
+        "fin": 65.333
+      },
+      {
+        "p": "no",
+        "inicio": 65.333,
+        "fin": 65.499
+      },
+      {
+        "p": "te",
+        "inicio": 65.499,
+        "fin": 65.665
+      },
+      {
+        "p": "deja",
+        "inicio": 65.665,
+        "fin": 65.942
+      },
+      {
+        "p": "respirar.",
+        "inicio": 65.942,
+        "fin": 66.441
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "Si fueras tú, ¿te quedarías atado al auto o te jugarías todo en la tormenta?",
+    "inicio": 66.611,
+    "fin": 70.729,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 66.661,
+        "fin": 66.824
+      },
+      {
+        "p": "fueras",
+        "inicio": 66.824,
+        "fin": 67.204
+      },
+      {
+        "p": "tú,",
+        "inicio": 67.204,
+        "fin": 67.367
+      },
+      {
+        "p": "¿te",
+        "inicio": 67.367,
+        "fin": 67.53
+      },
+      {
+        "p": "quedarías",
+        "inicio": 67.53,
+        "fin": 68.073
+      },
+      {
+        "p": "atado",
+        "inicio": 68.073,
+        "fin": 68.399
+      },
+      {
+        "p": "al",
+        "inicio": 68.399,
+        "fin": 68.561
+      },
+      {
+        "p": "auto",
+        "inicio": 68.561,
+        "fin": 68.833
+      },
+      {
+        "p": "o",
+        "inicio": 68.833,
+        "fin": 68.941
+      },
+      {
+        "p": "te",
+        "inicio": 68.941,
+        "fin": 69.104
+      },
+      {
+        "p": "jugarías",
+        "inicio": 69.104,
+        "fin": 69.593
+      },
+      {
+        "p": "todo",
+        "inicio": 69.593,
+        "fin": 69.864
+      },
+      {
+        "p": "en",
+        "inicio": 69.864,
+        "fin": 70.027
+      },
+      {
+        "p": "la",
+        "inicio": 70.027,
+        "fin": 70.19
+      },
+      {
+        "p": "tormenta?",
+        "inicio": 70.19,
+        "fin": 70.679
+      }
+    ]
+  }
+]

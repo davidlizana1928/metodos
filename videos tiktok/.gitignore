@@ -5,3 +5,4 @@ instrucciones/*/work-*/
 instrucciones/*/.video.hf-transaction-*/
 instrucciones/*/check.json
 instrucciones/*/frames/
+motor/**/__pycache__/

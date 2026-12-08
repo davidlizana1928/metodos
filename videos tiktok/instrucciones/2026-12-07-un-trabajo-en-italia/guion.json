@@ -1,0 +1,145 @@
+{
+ "titulo": "Un trabajo en Italia",
+ "anio": 2003,
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#0f1a24",
+  "b": "#2f5a7a",
+  "acento": "#f2b632"
+ },
+ "reparto": {
+  "tu": "hombre pelo=corto colorPelo=castano ropa=#2a2f3a saco=#3a4250 pantalon=#22262e piel=#f0c6a4",
+  "mentor": "anciano colorPelo=gris ropa=#e8e4da saco=#6a5a4a pantalon=#4a4038 piel=#f2cdb2",
+  "socio": "hombre colorPelo=negro ropa=#1a1a1a saco=#20232a corbata=#8a1e1e pantalon=#20232a piel=#e8bc96",
+  "hija": "mujer pelo=largo colorPelo=rubio ropa=#c43b3b pantalon=#1a1a1a piel=#f3d0b4",
+  "hacker": "hombre lentes pelo=rizado colorPelo=negro ropa=#3a7a5a pantalon=#3a3a42 piel=#d8a47e",
+  "conductor": "hombre gorra=#2a4a7a colorPelo=negro ropa=#e8c040 pantalon=#2a2a36 piel=#c99a74",
+  "policia": "hombre colorPelo=negro ropa=#2b3a52 gorra=#1e2a3e placa piel=#e8bc96"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que robas 35 millones en oro y tu propio socio te quiere muerto.",
+   "clave": "35 MILLONES",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "dato 35 millones",
+   "escena": "ciudad noche | tu:parado:miedo@-0.45 | sombra@-0.95 | general temblor"
+  },
+  {
+   "texto": "Eres el mejor planificador de robos y tu mentor quiere retirarse.",
+   "clave": "EL MENTOR",
+   "escena": "sala noche | tu:hablar:feliz@-0.35>, mentor:parado:feliz@0.35< | | general"
+  },
+  {
+   "texto": "Antes del golpe, él le promete por teléfono a su familia que será el último.",
+   "clave": "EL ÚLTIMO",
+   "inserto": "telefono SU FAMILIA",
+   "escena": "sala noche | mentor:telefono:feliz@-0.3 | | primer_plano"
+  },
+  {
+   "texto": "En Venecia hacen estallar el piso y la caja fuerte cae al canal.",
+   "clave": "VENECIA",
+   "inserto": "titular CAJA FUERTE CAE AL CANAL",
+   "escena": "ciudad noche | tu:parado:decidido@-0.1, conductor:parado:feliz@-0.55 | | general temblor"
+  },
+  {
+   "texto": "Escapan en lanchas por los canales, con los lingotes a bordo.",
+   "clave": "LINGOTES",
+   "escena": "ciudad noche | conductor:sentado:feliz@-0.35, tu:sentado:feliz@0.35 | | lateral"
+  },
+  {
+   "texto": "Pero en los Alpes, tu socio los detiene apuntándoles con un arma.",
+   "clave": "LA TRAICIÓN",
+   "kicker": "EL PROBLEMA",
+   "inserto": "mapa Venecia>Alpes",
+   "escena": "carretera tarde | tu:miedo:miedo@-0.4, socio:senalar:enojo@0.15 | auto@-0.95 | general"
+  },
+  {
+   "texto": "Le dispara a tu mentor y se queda con todo el botín.",
+   "clave": "EL BOTÍN",
+   "escena": "carretera tarde | socio:senalar:enojo@0.4<, mentor:miedo:miedo@-0.4> | auto@0.9 | picado temblor"
+  },
+  {
+   "texto": "Después hunde tu camioneta en un río helado, contigo adentro.",
+   "clave": "RÍO HELADO",
+   "escena": "carretera noche | tu:miedo:grito | auto@0.5 | acercar temblor"
+  },
+  {
+   "texto": "Logras salir nadando, pero tu mentor ya no está.",
+   "clave": "SIN ÉL",
+   "escena": "carretera noche | tu:parado:triste@-0.2 | | primer_plano"
+  },
+  {
+   "texto": "Un año después, buscas a su hija, que abre cajas fuertes para la policía.",
+   "clave": "SU HIJA",
+   "kicker": "UN AÑO DESPUÉS",
+   "escena": "comisaria dia | tu:hablar:decidido@-0.4>, hija:parado:sorpresa@0.1<, policia:parado:neutral@0.6< | pizarra@0.9 | general"
+  },
+  {
+   "texto": "Ella abre cualquier combinación solo escuchando los clics.",
+   "clave": "LOS CLICS",
+   "inserto": "numero 4815 combinación",
+   "escena": "comisaria dia | hija:pensar:decidido@-0.3 | | medio"
+  },
+  {
+   "texto": "Cuando sabe que el asesino de tu mentor sigue libre, decide unirse a ti.",
+   "clave": "SE UNE",
+   "escena": "comisaria dia | hija:parado:enojo@0.35<, tu:parado:decidido@-0.35> | | lateral"
+  },
+  {
+   "texto": "Tu socio vive en una mansión de Los Ángeles, rodeado de guardias.",
+   "clave": "LA MANSIÓN",
+   "inserto": "foto TU SOCIO",
+   "escena": "sala dia | socio:parado:feliz@-0.3 | puerta@-0.95 | orbitar"
+  },
+  {
+   "texto": "Entonces planeas robarle la fortuna al ladrón que te traicionó.",
+   "clave": "LA VENGANZA",
+   "inserto": "mira EL LADRÓN",
+   "escena": "sala noche | tu:parado:decidido@-0.1, hacker:sentado:feliz@-0.55 | | general"
+  },
+  {
+   "texto": "Tu hacker toma el control de todos los semáforos de la ciudad.",
+   "clave": "SEMÁFOROS",
+   "escena": "sala noche | hacker:sentado:feliz@-0.2 | pizarra@0.6 | acercar"
+  },
+  {
+   "texto": "Para cargar el peso, eliges tres autos pequeños que caben en cualquier túnel.",
+   "clave": "TRES AUTOS",
+   "inserto": "dato 3 autos",
+   "escena": "calle dia | conductor:parado:feliz@-0.4, hija:parado:decidido@0.15 | auto@-0.95 | general"
+  },
+  {
+   "texto": "Y lo peor es que tu socio sospecha y adelanta la entrega.",
+   "clave": "SOSPECHA",
+   "kicker": "LO PEOR",
+   "escena": "sala noche | socio:telefono:enojo@-0.3 | | contrapicado"
+  },
+  {
+   "texto": "Ahora tienes una sola oportunidad, en pleno tráfico y a plena luz del día.",
+   "clave": "UNA OPORTUNIDAD",
+   "escena": "calle dia | tu:parado:decidido@-0.35, hija:parado:decidido@0.35 | auto@0.9 | lateral"
+  },
+  {
+   "texto": "Tu equipo sube a los vehículos y espera la señal.",
+   "clave": "LA SEÑAL",
+   "escena": "calle dia | conductor:sentado:decidido@-0.3, tu:sentado:decidido@0.3 | auto@0 | medio"
+  },
+  {
+   "texto": "Y justo cuando cada luz de la ciudad cambia a verde…",
+   "clave": "LUZ VERDE",
+   "escena": "calle dia | tu:parado:decidido@-0.2 | auto@0.6 | acercar temblor"
+  },
+  {
+   "texto": "Se trata de Un trabajo en Italia, un golpe lleno de velocidad y astucia.",
+   "titulo": true,
+   "escena": "ciudad noche | tu:parado:decidido@-0.3, hija:parado:decidido@0.3 | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿buscarías venganza o te quedarías con el oro?",
+   "clave": "¿VENGANZA?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "ciudad noche | tu:pensar:decidido@-0.2, hija:parado:neutral@0.4 | | acercar"
+  }
+ ]
+}

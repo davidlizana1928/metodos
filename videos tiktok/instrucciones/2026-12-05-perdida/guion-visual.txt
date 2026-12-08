@@ -1,0 +1,84 @@
+GUION VISUAL
+Perdida (2014) / Duración aprox. 1:20 / Thriller psicológico / 9 escenas
+
+PALETA: acento #c0392b, oscuro #1a1822, claro #efe6d8 (suspenso frío con un acento rojo) · PORTAL: #2a9d8f, #e9c46a, #5b3a6e (nada más usa estos colores)
+RITMO: un cambio visual cada 1,5-2 s (acción y suspenso)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (esposo): silueta media, piel clara, pelo corto castaño, camisa celeste (#8ecae6) arremangada, pantalón gris (#55595c). Ojos grandes, cejas juntas en gesto de duda. Siempre en el centro del cuadro.
+- ESPOSA (ausente): silueta esbelta, pelo rubio largo ondulado, vestido crema (#efe6d8). Aparece solo en el diario y en fotos enmarcadas, nunca en carne y hueso.
+- POLICÍA: silueta ancha, chaqueta azul marino (#1d3557), libreta en la mano, gesto neutro.
+- VECINOS (tres): siluetas de pie en vista 3/4, ropa de colores planos (#e76f51, #2a9d8f, #e9c46a), bocas cerradas, ojos mirando de costado.
+- PERIODISTA: silueta media, traje rojo (#c0392b), micrófono gigante en la mano.
+
+ELEMENTOS RECURRENTES
+- Vidrio roto: marco de ventana con triángulos de vidrio, mismo tamaño y forma en las escenas 2 y 8.
+- Pantalla de noticias: televisor con banner rojo abajo, siempre con la foto del "tú" en la esquina.
+- Diario: libreta roja con cinta (#c0392b), siempre cerrada al abrirse en la escena 6.
+- Reloj de pared: esfera blanca, aguja de segundos roja, marca las 20:00 en la escena 8.
+
+VOZ: "Imagina que vuelves a casa y tu esposa desapareció."
+ESCENA 1 | 0:00-0:04 | Sala de cine
+a) Espectador de espaldas en butaca roja, proyector arriba a la izquierda. b) La pantalla muestra al "tú" en un living con luz de tarde. c) Cámara entra a la pantalla.
+FICHA: no
+MÚSICA: intro
+REACCIÓN: primer plano del Espectador inclinándose hacia adelante
+
+VOZ: "Es tu quinto aniversario de bodas. Hay vidrios rotos en el living y una mancha que nadie explica."
+ESCENA 2 | 0:04-0:12 | Living
+a) Plano medio del "tú" entrando, con una mesa de centro volcada. b) Inserto del marco de ventana roto. c) Inserto de una mancha oscura en la alfombra. d) Tú mirando de costado, cejas juntas.
+ETIQUETA: TÚ → esposo que vuelve a casa
+MÚSICA: tension
+CORTE: duro
+
+VOZ: "Llamas a la policía, y el caso se vuelve público. Tu cara aparece en todos los noticieros."
+ESCENA 3 | 0:12-0:20 | Calle y televisor
+a) Tú hablando por teléfono en el jardín. b) Policía de pie junto a ti, libreta en mano. c) Televisor con tu foto en el banner rojo. d) Periodista con micrófono gigante, de frente.
+CABECERA: CALLE · DÍA 1
+TRANSICIÓN: a través de la pantalla del televisor
+MÚSICA: panico
+
+VOZ: "Cada entrevista en televisión te hace parecer más culpable. Tus vecinos hablan, tus amigos dudan y tu familia se queda callada."
+ESCENA 4 | 0:20-0:30 | Entrevistas
+a) Tres vecinos en vista 3/4, en fila, bocas cerradas. b) Tú sentado frente a una cámara, mano en la cara. c) Periodista acercando el micrófono. d) Primer plano de tu reacción con los ojos muy abiertos.
+REACCIÓN: primer plano de tu cara después de cada frase de los vecinos
+FOCO: sí
+MÚSICA: tension
+
+VOZ: "Y lo peor es que tú mismo empiezas a dudar de lo que recuerdas. Hay un momento en que dejas de saber qué es verdad."
+ESCENA 5 | 0:30-0:40 | Interrogatorio
+a) Mesa de madera, lámpara colgante, tú sentado de frente al policía. b) Inserto de la mano apretando un vaso. c) Policía inclinado hacia ti, sin sonreír. d) Tú mirando al techo, como buscando un recuerdo.
+ETIQUETA: POLICÍA → investigador con una sospecha
+LUGAR: comisaría, paleta propia
+CORTE: portal (remolino de color al cambiar de lugar)
+MÚSICA: tension
+
+VOZ: "Pero ella dejó un diario, y en él aparece un matrimonio perfecto. Tan perfecto que parece escrito para alguien más."
+ESCENA 6 | 0:40-0:52 | Diario
+a) Inserto de la libreta roja con cinta sobre una mesa. b) Tú abriendo la libreta con las dos manos. c) Página con letras grandes, sin texto legible. d) Tú leyendo, con la cara en penumbra.
+FICHA: "UN MATRIMONIO PERFECTO" (una sola vez)
+TRANSICIÓN: a través de la página del diario
+MÚSICA: silencio (en la lectura)
+
+VOZ: "Cada página tiene una frase que te hace preguntar quién era ella. Y justo cuando crees entenderlo, aparece una pista nueva."
+ESCENA 7 | 0:52-1:04 | Pared de pistas
+a) Tú de pie frente a una pared con fotos y hilos rojos (siluetas, sin rostros reconocibles). b) Hilo rojo que sale de una foto y se tensa. c) Vecinos de pie detrás, vista 3/4. d) Tú dando un paso atrás.
+ESCALA: persona 1,75 m, pared 2,4 m
+FOCO: sí
+MÚSICA: tension
+REACCIÓN: primer plano del hilo tensándose
+
+VOZ: "¿Quién mintió antes: tú, o ella? Las pruebas se acumulan, y tu versión empieza a tener grietas. Nadie sabe dónde está, ni siquiera tú."
+ESCENA 8 | 1:04-1:14 | Reloj y grieta
+a) Reloj de pared marcando las 20:00, aguja roja girando. b) Inserto del vidrio roto de la escena 2, ahora con una grieta nueva. c) Tú de espaldas, mirando la puerta cerrada. d) Plano corto de la puerta entreabierta.
+FOCO: sí (corte en suspenso)
+MÚSICA: silencio (en el último segundo)
+CORTE: duro
+
+VOZ: "Y el reloj corre: cada día sin ella cambia la historia. Se trata de Perdida, una historia donde cada respuesta abre otra duda. Si fueras tú, ¿confiarías en quien duerme a tu lado, o buscarías la verdad sola?"
+ESCENA 9 | 1:14-1:20 | Sala de cine
+a) Espectador de espaldas en la sala, pantalla en blanco. b) Tarjeta con el título PERDIDA en letras grandes sobre fondo oscuro. c) Espectador girando la cabeza hacia la tarjeta.
+FICHA: PERDIDA (solo título, al final)
+MÚSICA: calma
+REACCIÓN: primer plano del Espectador con la mano en el apoyabrazos

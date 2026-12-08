@@ -1,0 +1,104 @@
+GUION VISUAL
+La Odisea (2026) / Duración aprox. 1:13 / Aventura, drama, fantasía / 10 escenas
+
+PALETA: acento #d9a441, oscuro #0e2a3a, claro #f2e6c9 · PORTAL: #3ef2d0, #ff5fa2, #8a6bff
+RITMO: un cambio visual cada 2,5 s
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (el rey): silueta adulta, piel #8a5a3c, pelo corto y barba corta #2a2320, túnica azul marino #1c3a5c con cinturón #d9a441 y capa gastada #5a2a33 con costuras de sal. Sin parecido con actores.
+- TU ESPOSA: silueta adulta, piel #d9a88a, pelo recogido con peineta #5a3a2a, vestido crema #f4ead2 con franjas #2f5d8a y chal bordado #d9a441.
+- El hijo se nombra en la voz y no aparece en pantalla.
+- CRIATURAS: formas de mar y niebla, sin especie identificable. Nada copiado de otras películas ni series.
+- DIOSES: siluetas enormes entre nubes, ojos blancos con pupila chica (ESTILO §0).
+
+ELEMENTOS RECURRENTES
+- BARCO: casco #0e2a3a, vela #f2e6c9 con franja #d9a441, dos mástiles. Aparece en escenas 1, 3, 4, 7, 8. Idéntico cada vez.
+- VENTANA DE ÍTACA: arco de piedra con luz cálida #d9a441; la esposa en el marco. Escenas 2, 6, 7.
+- REMO ROTO: remo partido en dos, inserto en la escena 4.
+
+ESCALA: persona 1,75 m, puerta 2 m, mesa 0,75 m, remo 1,8 m, barco 12 m.
+
+ESCENA 1 | 0:00-0:07 | SALA
+a) Sala de cine vacía, butacas carmesí, proyector arriba a la izquierda. El Espectador de espaldas (chaqueta mostaza con capucha). Pantalla: barco en tormenta.
+b) Remolino del portal (#3ef2d0): la cámara entra a la pantalla.
+VOZ: "Imagina que ganas una guerra y el viaje de vuelta a casa es peligroso." (0,0-4,7) / "Tú eres el rey de Ítaca." (4,7-6,7)
+TEXTO: "IMAGINA QUE" visible en el primer fotograma. Banner "GUERRA" (carmesí) en 1,4 s.
+MÚSICA: intro → tema.
+CORTE: duro, luego portal.
+
+ESCENA 2 | 0:07-0:11 | VENTANA DE ÍTACA
+a) TU ESPOSA en el marco de la ventana de piedra, luz cálida. TÚ al centro del cuadro, de perfil, mirando hacia ella.
+b) Empuje lento de cámara; el polvo del aire se mueve.
+VOZ: "Tienes una esposa que te espera y un hijo que te necesita." (6,7-11,0)
+ETIQUETA: TU ESPOSA → te espera en la ventana (sale del hombro de la esposa, en el momento de "esposa").
+REACCIÓN: primer plano de TÚ, con la mirada baja.
+MÚSICA: tema → calma.
+
+ESCENA 3 | 0:11-0:18 | PUERTO Y MAPA
+a) Puerto de piedra al amanecer. El BARCO sale del muelle; TÚ en cubierta.
+b) Plano medio: TÚ sostiene un pergamino en blanco.
+VOZ: "Pero un día zarpas, y el mar no te pone las cosas fáciles." (11,0-15,3) / "Y no hay mapa que te diga qué viene después." (15,3-18,3)
+TEXTO: banner "ZARPAS" en 12,3 s. Banner "MAPA" en 16,6 s.
+CABECERA: PUERTO DE ÍTACA · ANTIGÜEDAD (al cortar al puerto).
+MÚSICA: tema.
+
+ESCENA 4 | 0:18-0:31 | MAR Y ISLA
+a) Mar abierto con bruma; isla de rocas bajas con sombras que se mueven. BARCO a la izquierda, TÚ a la derecha.
+b) Inserto de REMO ROTO sobre cubierta; luego una criatura de mar y niebla surge de la costa (sin identificar).
+c) Primer plano de reacción de TÚ.
+VOZ: "Cada tramo del viaje te cambia un poco más." (18,3-21,3) / "Y lo peor es que cada isla esconde una prueba distinta." (21,3-24,7) / "Te enfrentas a criaturas que no deberían existir." (24,7-27,7) / "Cada una te cuesta algo: tiempo, compañeros o una parte de ti." (27,7-31,7)
+TEXTO: banner "CRIATURAS" en 25,9 s. Banner "PRUEBA" en 22,8 s. El inserto del remo va con "CUESTA" en 29,5 s (banner carmesí).
+CABECERA: ISLA DESCONOCIDA · MAR ABIERTO (al entrar a la isla).
+MÚSICA: tensión (21 s) → pánico (25 s) → tensión.
+CORTE: duro entre el barco y la criatura.
+
+ESCENA 5 | 0:31-0:37 | DIOSES Y PREGUNTA
+a) Siluetas enormes de dioses entre nubes sobre el mar, ojos blancos con pupila chica. TÚ, de espaldas, en primer plano sobre el barco.
+b) Primer plano del rostro de TÚ, con la mirada al horizonte (FOCO: haz de luz sobre TÚ).
+VOZ: "Y unos dioses caprichosos juegan con tu destino." (31,7-34,3) / "¿Cuánto estás dispuesto a perder para llegar?" (34,3-36,7)
+TEXTO: banner "DIOSES" en 32,2 s. Sin texto en la pregunta: la voz sostiene la pregunta.
+FOCO: sí (escalada).
+MÚSICA: pánico → silencio en el último 0,5 s de la pregunta.
+
+ESCENA 6 | 0:37-0:47 | ÍTACA, EL REINO
+a) Salón de piedra en Ítaca con tres siluetas sentadas en una mesa larga; una de ellas señala la ventana vacía.
+b) Ventana de noche: TU ESPOSA sentada en una silla con cojín (silla visible debajo), la luz de la lámpara se mueve.
+VOZ: "Mientras tanto, en tu reino, alguien empieza a creer que nunca vas a regresar." (36,7-41,3) / "Y quienes te esperan empiezan a dudar de que vuelvas." (41,3-44,7) / "Cada noche, la distancia pesa un poco más." (44,7-47,3)
+CABECERA: ÍTACA · AL MISMO TIEMPO (al cortar al salón).
+ETIQUETA: TRES SILUETAS → no creen que vuelvas (al señalar la mesa).
+MÚSICA: tema → tensión.
+CORTE: remolino (portal) al cambiar a la ventana.
+
+ESCENA 7 | 0:47-0:56 | MAR DE NOCHE Y CASA
+a) Mar de noche con bruma; BARCO en la oscuridad; TÚ de pie en cubierta.
+b) Portal (remolino) → cámara sale del barco y entra a la ventana de Ítaca, con una sombra detrás de la esposa.
+VOZ: "Y mientras avanzas, la guerra deja de ser lo más difícil." (47,3-50,7) / "Lo que no sabes es que el peligro más grande te espera en casa." (50,7-55,3)
+TEXTO: banner "PELIGRO" en 52,6 s.
+FOCO: sí (la sombra en la ventana).
+MÚSICA: tema → tensión.
+
+ESCENA 8 | 0:56-1:02 | CORTE EN SUSPENSO
+a) Mar en calma, después un movimiento grande bajo la superficie. TÚ se gira hacia el agua.
+b) Silencio de 1,2 s. Luego, la silueta de un dios se levanta entre nubes (sin detalle).
+VOZ: "Y justo cuando crees que lo peor ya pasó, aparece algo más grande." (55,3-59,7)
+TEXTO: banner "MÁS GRANDE" en 58,0 s, sobre zona sin sujetos.
+FOCO: sí (corte en suspenso).
+MÚSICA: silencio en 58,5-59,7 → pánico.
+CORTE: duro.
+
+ESCENA 9 | 1:02-1:10 | VUELTA Y EL RELATO
+a) Primer plano de reacción de TÚ, con el rostro más serio que antes (luz de la pantalla en el ojo).
+b) Plano general del BARCO en bruma, con el mar ocupando dos tercios del cuadro.
+VOZ: "Porque volver a casa no siempre significa llegar igual." (59,7-62,7) / "Una historia sobre el regreso, la paciencia y lo que cuesta llegar." (62,7-67,0)
+TEXTO: banner "REGRESO" en 63,2 s.
+MÚSICA: pánico → calma.
+TRANSICIÓN: el barco se sale de la pantalla por la sala (remolino).
+
+ESCENA 10 | 1:10-1:13 | SALA Y TÍTULO
+a) Sala de cine vacía. El Espectador de espaldas mirando la pantalla, que muestra el barco en la bruma (sin el Espectador dentro de la película).
+b) Tarjeta del título: banda oscura al 72 %, filete mostaza arriba, "LA ODISEA" en Bungee con sombra dura #0e2a3a, golpe del título en 68,5 s.
+VOZ: "Se trata de La Odisea, en cines de Chile." (67,0-69,7) / "Si fueras tú, ¿seguirías el viaje o te quedarías en casa?" (69,7-73,3)
+TEXTO: tarjeta "SE TRATA DE" con fundido de 0,4 s en 67,0 s.
+MÚSICA: final → silencio en la última pregunta.
+Nada del desenlace en pantalla.

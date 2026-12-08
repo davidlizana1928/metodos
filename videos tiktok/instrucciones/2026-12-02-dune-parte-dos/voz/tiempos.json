@@ -1,0 +1,1213 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que un planeta entero vive bajo un sol implacable, y que lo único valioso que tiene sale de la arena.",
+    "inicio": 0.0,
+    "fin": 5.76,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.469
+      },
+      {
+        "p": "que",
+        "inicio": 0.469,
+        "fin": 0.679
+      },
+      {
+        "p": "un",
+        "inicio": 0.679,
+        "fin": 0.836
+      },
+      {
+        "p": "planeta",
+        "inicio": 0.836,
+        "fin": 1.255
+      },
+      {
+        "p": "entero",
+        "inicio": 1.255,
+        "fin": 1.622
+      },
+      {
+        "p": "vive",
+        "inicio": 1.622,
+        "fin": 1.884
+      },
+      {
+        "p": "bajo",
+        "inicio": 1.884,
+        "fin": 2.146
+      },
+      {
+        "p": "un",
+        "inicio": 2.146,
+        "fin": 2.304
+      },
+      {
+        "p": "sol",
+        "inicio": 2.304,
+        "fin": 2.513
+      },
+      {
+        "p": "implacable,",
+        "inicio": 2.513,
+        "fin": 3.09
+      },
+      {
+        "p": "y",
+        "inicio": 3.09,
+        "fin": 3.194
+      },
+      {
+        "p": "que",
+        "inicio": 3.194,
+        "fin": 3.404
+      },
+      {
+        "p": "lo",
+        "inicio": 3.404,
+        "fin": 3.561
+      },
+      {
+        "p": "único",
+        "inicio": 3.561,
+        "fin": 3.876
+      },
+      {
+        "p": "valioso",
+        "inicio": 3.876,
+        "fin": 4.295
+      },
+      {
+        "p": "que",
+        "inicio": 4.295,
+        "fin": 4.505
+      },
+      {
+        "p": "tiene",
+        "inicio": 4.505,
+        "fin": 4.819
+      },
+      {
+        "p": "sale",
+        "inicio": 4.819,
+        "fin": 5.081
+      },
+      {
+        "p": "de",
+        "inicio": 5.081,
+        "fin": 5.238
+      },
+      {
+        "p": "la",
+        "inicio": 5.238,
+        "fin": 5.396
+      },
+      {
+        "p": "arena.",
+        "inicio": 5.396,
+        "fin": 5.71
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Así empieza Dune: Parte dos.",
+    "inicio": 5.88,
+    "fin": 7.693,
+    "palabras": [
+      {
+        "p": "Así",
+        "inicio": 5.93,
+        "fin": 6.184
+      },
+      {
+        "p": "empieza",
+        "inicio": 6.184,
+        "fin": 6.691
+      },
+      {
+        "p": "Dune:",
+        "inicio": 6.691,
+        "fin": 7.009
+      },
+      {
+        "p": "Parte",
+        "inicio": 7.009,
+        "fin": 7.39
+      },
+      {
+        "p": "dos.",
+        "inicio": 7.39,
+        "fin": 7.643
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Tu familia lo perdió todo, y el poder que sostenía tu casa ahora está en manos de otros.",
+    "inicio": 7.813,
+    "fin": 12.613,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 7.863,
+        "fin": 8.025
+      },
+      {
+        "p": "familia",
+        "inicio": 8.025,
+        "fin": 8.458
+      },
+      {
+        "p": "lo",
+        "inicio": 8.458,
+        "fin": 8.62
+      },
+      {
+        "p": "perdió",
+        "inicio": 8.62,
+        "fin": 8.998
+      },
+      {
+        "p": "todo,",
+        "inicio": 8.998,
+        "fin": 9.268
+      },
+      {
+        "p": "y",
+        "inicio": 9.268,
+        "fin": 9.376
+      },
+      {
+        "p": "el",
+        "inicio": 9.376,
+        "fin": 9.538
+      },
+      {
+        "p": "poder",
+        "inicio": 9.538,
+        "fin": 9.862
+      },
+      {
+        "p": "que",
+        "inicio": 9.862,
+        "fin": 10.078
+      },
+      {
+        "p": "sostenía",
+        "inicio": 10.078,
+        "fin": 10.564
+      },
+      {
+        "p": "tu",
+        "inicio": 10.564,
+        "fin": 10.727
+      },
+      {
+        "p": "casa",
+        "inicio": 10.727,
+        "fin": 10.997
+      },
+      {
+        "p": "ahora",
+        "inicio": 10.997,
+        "fin": 11.321
+      },
+      {
+        "p": "está",
+        "inicio": 11.321,
+        "fin": 11.591
+      },
+      {
+        "p": "en",
+        "inicio": 11.591,
+        "fin": 11.753
+      },
+      {
+        "p": "manos",
+        "inicio": 11.753,
+        "fin": 12.077
+      },
+      {
+        "p": "de",
+        "inicio": 12.077,
+        "fin": 12.239
+      },
+      {
+        "p": "otros.",
+        "inicio": 12.239,
+        "fin": 12.563
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Tú llegas al desierto como un extraño, y quienes viven allí no confían en ti.",
+    "inicio": 12.733,
+    "fin": 17.0,
+    "palabras": [
+      {
+        "p": "Tú",
+        "inicio": 12.783,
+        "fin": 12.948
+      },
+      {
+        "p": "llegas",
+        "inicio": 12.948,
+        "fin": 13.332
+      },
+      {
+        "p": "al",
+        "inicio": 13.332,
+        "fin": 13.496
+      },
+      {
+        "p": "desierto",
+        "inicio": 13.496,
+        "fin": 13.989
+      },
+      {
+        "p": "como",
+        "inicio": 13.989,
+        "fin": 14.264
+      },
+      {
+        "p": "un",
+        "inicio": 14.264,
+        "fin": 14.428
+      },
+      {
+        "p": "extraño,",
+        "inicio": 14.428,
+        "fin": 14.867
+      },
+      {
+        "p": "y",
+        "inicio": 14.867,
+        "fin": 14.976
+      },
+      {
+        "p": "quienes",
+        "inicio": 14.976,
+        "fin": 15.415
+      },
+      {
+        "p": "viven",
+        "inicio": 15.415,
+        "fin": 15.744
+      },
+      {
+        "p": "allí",
+        "inicio": 15.744,
+        "fin": 16.018
+      },
+      {
+        "p": "no",
+        "inicio": 16.018,
+        "fin": 16.182
+      },
+      {
+        "p": "confían",
+        "inicio": 16.182,
+        "fin": 16.621
+      },
+      {
+        "p": "en",
+        "inicio": 16.621,
+        "fin": 16.786
+      },
+      {
+        "p": "ti.",
+        "inicio": 16.786,
+        "fin": 16.95
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Pero un día sobrevives a algo que nadie debería sobrevivir…",
+    "inicio": 17.12,
+    "fin": 20.469,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 17.17,
+        "fin": 17.445
+      },
+      {
+        "p": "un",
+        "inicio": 17.445,
+        "fin": 17.611
+      },
+      {
+        "p": "día",
+        "inicio": 17.611,
+        "fin": 17.831
+      },
+      {
+        "p": "sobrevives",
+        "inicio": 17.831,
+        "fin": 18.437
+      },
+      {
+        "p": "a",
+        "inicio": 18.437,
+        "fin": 18.547
+      },
+      {
+        "p": "algo",
+        "inicio": 18.547,
+        "fin": 18.822
+      },
+      {
+        "p": "que",
+        "inicio": 18.822,
+        "fin": 19.042
+      },
+      {
+        "p": "nadie",
+        "inicio": 19.042,
+        "fin": 19.373
+      },
+      {
+        "p": "debería",
+        "inicio": 19.373,
+        "fin": 19.814
+      },
+      {
+        "p": "sobrevivir…",
+        "inicio": 19.814,
+        "fin": 20.419
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "y empiezas a sentir una fuerza que no pediste.",
+    "inicio": 20.819,
+    "fin": 23.486,
+    "palabras": [
+      {
+        "p": "y",
+        "inicio": 20.869,
+        "fin": 20.981
+      },
+      {
+        "p": "empiezas",
+        "inicio": 20.981,
+        "fin": 21.483
+      },
+      {
+        "p": "a",
+        "inicio": 21.483,
+        "fin": 21.595
+      },
+      {
+        "p": "sentir",
+        "inicio": 21.595,
+        "fin": 21.985
+      },
+      {
+        "p": "una",
+        "inicio": 21.985,
+        "fin": 22.208
+      },
+      {
+        "p": "fuerza",
+        "inicio": 22.208,
+        "fin": 22.599
+      },
+      {
+        "p": "que",
+        "inicio": 22.599,
+        "fin": 22.822
+      },
+      {
+        "p": "no",
+        "inicio": 22.822,
+        "fin": 22.99
+      },
+      {
+        "p": "pediste.",
+        "inicio": 22.99,
+        "fin": 23.436
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Y lo peor es que cada paso que das te acerca a un destino que otros ya escribieron por ti.",
+    "inicio": 23.606,
+    "fin": 28.278,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 23.656,
+        "fin": 23.758
+      },
+      {
+        "p": "lo",
+        "inicio": 23.758,
+        "fin": 23.91
+      },
+      {
+        "p": "peor",
+        "inicio": 23.91,
+        "fin": 24.164
+      },
+      {
+        "p": "es",
+        "inicio": 24.164,
+        "fin": 24.316
+      },
+      {
+        "p": "que",
+        "inicio": 24.316,
+        "fin": 24.52
+      },
+      {
+        "p": "cada",
+        "inicio": 24.52,
+        "fin": 24.774
+      },
+      {
+        "p": "paso",
+        "inicio": 24.774,
+        "fin": 25.028
+      },
+      {
+        "p": "que",
+        "inicio": 25.028,
+        "fin": 25.231
+      },
+      {
+        "p": "das",
+        "inicio": 25.231,
+        "fin": 25.434
+      },
+      {
+        "p": "te",
+        "inicio": 25.434,
+        "fin": 25.586
+      },
+      {
+        "p": "acerca",
+        "inicio": 25.586,
+        "fin": 25.942
+      },
+      {
+        "p": "a",
+        "inicio": 25.942,
+        "fin": 26.044
+      },
+      {
+        "p": "un",
+        "inicio": 26.044,
+        "fin": 26.196
+      },
+      {
+        "p": "destino",
+        "inicio": 26.196,
+        "fin": 26.602
+      },
+      {
+        "p": "que",
+        "inicio": 26.602,
+        "fin": 26.806
+      },
+      {
+        "p": "otros",
+        "inicio": 26.806,
+        "fin": 27.11
+      },
+      {
+        "p": "ya",
+        "inicio": 27.11,
+        "fin": 27.263
+      },
+      {
+        "p": "escribieron",
+        "inicio": 27.263,
+        "fin": 27.872
+      },
+      {
+        "p": "por",
+        "inicio": 27.872,
+        "fin": 28.076
+      },
+      {
+        "p": "ti.",
+        "inicio": 28.076,
+        "fin": 28.228
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Lo que no sabes es que la especia, la sustancia que todos buscan, abre visiones de lo que vendrá.",
+    "inicio": 28.398,
+    "fin": 33.582,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 28.448,
+        "fin": 28.609
+      },
+      {
+        "p": "que",
+        "inicio": 28.609,
+        "fin": 28.823
+      },
+      {
+        "p": "no",
+        "inicio": 28.823,
+        "fin": 28.983
+      },
+      {
+        "p": "sabes",
+        "inicio": 28.983,
+        "fin": 29.304
+      },
+      {
+        "p": "es",
+        "inicio": 29.304,
+        "fin": 29.465
+      },
+      {
+        "p": "que",
+        "inicio": 29.465,
+        "fin": 29.679
+      },
+      {
+        "p": "la",
+        "inicio": 29.679,
+        "fin": 29.839
+      },
+      {
+        "p": "especia,",
+        "inicio": 29.839,
+        "fin": 30.268
+      },
+      {
+        "p": "la",
+        "inicio": 30.268,
+        "fin": 30.428
+      },
+      {
+        "p": "sustancia",
+        "inicio": 30.428,
+        "fin": 30.963
+      },
+      {
+        "p": "que",
+        "inicio": 30.963,
+        "fin": 31.177
+      },
+      {
+        "p": "todos",
+        "inicio": 31.177,
+        "fin": 31.498
+      },
+      {
+        "p": "buscan,",
+        "inicio": 31.498,
+        "fin": 31.873
+      },
+      {
+        "p": "abre",
+        "inicio": 31.873,
+        "fin": 32.141
+      },
+      {
+        "p": "visiones",
+        "inicio": 32.141,
+        "fin": 32.622
+      },
+      {
+        "p": "de",
+        "inicio": 32.622,
+        "fin": 32.783
+      },
+      {
+        "p": "lo",
+        "inicio": 32.783,
+        "fin": 32.943
+      },
+      {
+        "p": "que",
+        "inicio": 32.943,
+        "fin": 33.157
+      },
+      {
+        "p": "vendrá.",
+        "inicio": 33.157,
+        "fin": 33.532
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Tu cuerpo cambia.",
+    "inicio": 33.702,
+    "fin": 34.854,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 33.752,
+        "fin": 33.938
+      },
+      {
+        "p": "cuerpo",
+        "inicio": 33.938,
+        "fin": 34.371
+      },
+      {
+        "p": "cambia.",
+        "inicio": 34.371,
+        "fin": 34.804
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Tus ojos ven lo que otros no pueden ver.",
+    "inicio": 34.974,
+    "fin": 37.342,
+    "palabras": [
+      {
+        "p": "Tus",
+        "inicio": 35.024,
+        "fin": 35.251
+      },
+      {
+        "p": "ojos",
+        "inicio": 35.251,
+        "fin": 35.534
+      },
+      {
+        "p": "ven",
+        "inicio": 35.534,
+        "fin": 35.761
+      },
+      {
+        "p": "lo",
+        "inicio": 35.761,
+        "fin": 35.931
+      },
+      {
+        "p": "que",
+        "inicio": 35.931,
+        "fin": 36.158
+      },
+      {
+        "p": "otros",
+        "inicio": 36.158,
+        "fin": 36.498
+      },
+      {
+        "p": "no",
+        "inicio": 36.498,
+        "fin": 36.668
+      },
+      {
+        "p": "pueden",
+        "inicio": 36.668,
+        "fin": 37.065
+      },
+      {
+        "p": "ver.",
+        "inicio": 37.065,
+        "fin": 37.292
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Y cada alianza te pide renunciar a algo más.",
+    "inicio": 37.462,
+    "fin": 40.086,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 37.512,
+        "fin": 37.627
+      },
+      {
+        "p": "cada",
+        "inicio": 37.627,
+        "fin": 37.914
+      },
+      {
+        "p": "alianza",
+        "inicio": 37.914,
+        "fin": 38.372
+      },
+      {
+        "p": "te",
+        "inicio": 38.372,
+        "fin": 38.545
+      },
+      {
+        "p": "pide",
+        "inicio": 38.545,
+        "fin": 38.831
+      },
+      {
+        "p": "renunciar",
+        "inicio": 38.831,
+        "fin": 39.405
+      },
+      {
+        "p": "a",
+        "inicio": 39.405,
+        "fin": 39.52
+      },
+      {
+        "p": "algo",
+        "inicio": 39.52,
+        "fin": 39.807
+      },
+      {
+        "p": "más.",
+        "inicio": 39.807,
+        "fin": 40.036
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Tu gente te necesita fuerte.",
+    "inicio": 40.206,
+    "fin": 41.998,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 40.256,
+        "fin": 40.437
+      },
+      {
+        "p": "gente",
+        "inicio": 40.437,
+        "fin": 40.8
+      },
+      {
+        "p": "te",
+        "inicio": 40.8,
+        "fin": 40.981
+      },
+      {
+        "p": "necesita",
+        "inicio": 40.981,
+        "fin": 41.525
+      },
+      {
+        "p": "fuerte.",
+        "inicio": 41.525,
+        "fin": 41.948
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Tu sangre te pide otra cosa.",
+    "inicio": 42.118,
+    "fin": 43.91,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 42.168,
+        "fin": 42.349
+      },
+      {
+        "p": "sangre",
+        "inicio": 42.349,
+        "fin": 42.772
+      },
+      {
+        "p": "te",
+        "inicio": 42.772,
+        "fin": 42.954
+      },
+      {
+        "p": "pide",
+        "inicio": 42.954,
+        "fin": 43.256
+      },
+      {
+        "p": "otra",
+        "inicio": 43.256,
+        "fin": 43.558
+      },
+      {
+        "p": "cosa.",
+        "inicio": 43.558,
+        "fin": 43.86
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Y justo cuando crees que tienes una salida…",
+    "inicio": 44.03,
+    "fin": 46.483,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 44.08,
+        "fin": 44.189
+      },
+      {
+        "p": "justo",
+        "inicio": 44.189,
+        "fin": 44.518
+      },
+      {
+        "p": "cuando",
+        "inicio": 44.518,
+        "fin": 44.901
+      },
+      {
+        "p": "crees",
+        "inicio": 44.901,
+        "fin": 45.229
+      },
+      {
+        "p": "que",
+        "inicio": 45.229,
+        "fin": 45.448
+      },
+      {
+        "p": "tienes",
+        "inicio": 45.448,
+        "fin": 45.831
+      },
+      {
+        "p": "una",
+        "inicio": 45.831,
+        "fin": 46.05
+      },
+      {
+        "p": "salida…",
+        "inicio": 46.05,
+        "fin": 46.433
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "el desierto se abre bajo tus pies.",
+    "inicio": 46.833,
+    "fin": 48.839,
+    "palabras": [
+      {
+        "p": "el",
+        "inicio": 46.883,
+        "fin": 47.051
+      },
+      {
+        "p": "desierto",
+        "inicio": 47.051,
+        "fin": 47.556
+      },
+      {
+        "p": "se",
+        "inicio": 47.556,
+        "fin": 47.724
+      },
+      {
+        "p": "abre",
+        "inicio": 47.724,
+        "fin": 48.004
+      },
+      {
+        "p": "bajo",
+        "inicio": 48.004,
+        "fin": 48.284
+      },
+      {
+        "p": "tus",
+        "inicio": 48.284,
+        "fin": 48.508
+      },
+      {
+        "p": "pies.",
+        "inicio": 48.508,
+        "fin": 48.789
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Se trata de Dune: Parte dos, la historia de un hombre que tiene que decidir si se convierte en el líder que todos esperan o en el que teme ser.",
+    "inicio": 48.959,
+    "fin": 56.297,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 49.009,
+        "fin": 49.163
+      },
+      {
+        "p": "trata",
+        "inicio": 49.163,
+        "fin": 49.471
+      },
+      {
+        "p": "de",
+        "inicio": 49.471,
+        "fin": 49.625
+      },
+      {
+        "p": "Dune:",
+        "inicio": 49.625,
+        "fin": 49.881
+      },
+      {
+        "p": "Parte",
+        "inicio": 49.881,
+        "fin": 50.189
+      },
+      {
+        "p": "dos,",
+        "inicio": 50.189,
+        "fin": 50.395
+      },
+      {
+        "p": "la",
+        "inicio": 50.395,
+        "fin": 50.549
+      },
+      {
+        "p": "historia",
+        "inicio": 50.549,
+        "fin": 51.011
+      },
+      {
+        "p": "de",
+        "inicio": 51.011,
+        "fin": 51.165
+      },
+      {
+        "p": "un",
+        "inicio": 51.165,
+        "fin": 51.319
+      },
+      {
+        "p": "hombre",
+        "inicio": 51.319,
+        "fin": 51.678
+      },
+      {
+        "p": "que",
+        "inicio": 51.678,
+        "fin": 51.884
+      },
+      {
+        "p": "tiene",
+        "inicio": 51.884,
+        "fin": 52.192
+      },
+      {
+        "p": "que",
+        "inicio": 52.192,
+        "fin": 52.397
+      },
+      {
+        "p": "decidir",
+        "inicio": 52.397,
+        "fin": 52.808
+      },
+      {
+        "p": "si",
+        "inicio": 52.808,
+        "fin": 52.962
+      },
+      {
+        "p": "se",
+        "inicio": 52.962,
+        "fin": 53.116
+      },
+      {
+        "p": "convierte",
+        "inicio": 53.116,
+        "fin": 53.629
+      },
+      {
+        "p": "en",
+        "inicio": 53.629,
+        "fin": 53.783
+      },
+      {
+        "p": "el",
+        "inicio": 53.783,
+        "fin": 53.937
+      },
+      {
+        "p": "líder",
+        "inicio": 53.937,
+        "fin": 54.245
+      },
+      {
+        "p": "que",
+        "inicio": 54.245,
+        "fin": 54.451
+      },
+      {
+        "p": "todos",
+        "inicio": 54.451,
+        "fin": 54.759
+      },
+      {
+        "p": "esperan",
+        "inicio": 54.759,
+        "fin": 55.169
+      },
+      {
+        "p": "o",
+        "inicio": 55.169,
+        "fin": 55.272
+      },
+      {
+        "p": "en",
+        "inicio": 55.272,
+        "fin": 55.426
+      },
+      {
+        "p": "el",
+        "inicio": 55.426,
+        "fin": 55.58
+      },
+      {
+        "p": "que",
+        "inicio": 55.58,
+        "fin": 55.785
+      },
+      {
+        "p": "teme",
+        "inicio": 55.785,
+        "fin": 56.042
+      },
+      {
+        "p": "ser.",
+        "inicio": 56.042,
+        "fin": 56.247
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Si fueras tú, ¿seguirías a quienes te dan un lugar, o a quien te muestra lo que puedes llegar a ser?",
+    "inicio": 56.417,
+    "fin": 61.473,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 56.467,
+        "fin": 56.621
+      },
+      {
+        "p": "fueras",
+        "inicio": 56.621,
+        "fin": 56.978
+      },
+      {
+        "p": "tú,",
+        "inicio": 56.978,
+        "fin": 57.132
+      },
+      {
+        "p": "¿seguirías",
+        "inicio": 57.132,
+        "fin": 57.642
+      },
+      {
+        "p": "a",
+        "inicio": 57.642,
+        "fin": 57.745
+      },
+      {
+        "p": "quienes",
+        "inicio": 57.745,
+        "fin": 58.153
+      },
+      {
+        "p": "te",
+        "inicio": 58.153,
+        "fin": 58.307
+      },
+      {
+        "p": "dan",
+        "inicio": 58.307,
+        "fin": 58.511
+      },
+      {
+        "p": "un",
+        "inicio": 58.511,
+        "fin": 58.664
+      },
+      {
+        "p": "lugar,",
+        "inicio": 58.664,
+        "fin": 58.971
+      },
+      {
+        "p": "o",
+        "inicio": 58.971,
+        "fin": 59.073
+      },
+      {
+        "p": "a",
+        "inicio": 59.073,
+        "fin": 59.175
+      },
+      {
+        "p": "quien",
+        "inicio": 59.175,
+        "fin": 59.482
+      },
+      {
+        "p": "te",
+        "inicio": 59.482,
+        "fin": 59.635
+      },
+      {
+        "p": "muestra",
+        "inicio": 59.635,
+        "fin": 60.044
+      },
+      {
+        "p": "lo",
+        "inicio": 60.044,
+        "fin": 60.197
+      },
+      {
+        "p": "que",
+        "inicio": 60.197,
+        "fin": 60.401
+      },
+      {
+        "p": "puedes",
+        "inicio": 60.401,
+        "fin": 60.759
+      },
+      {
+        "p": "llegar",
+        "inicio": 60.759,
+        "fin": 61.117
+      },
+      {
+        "p": "a",
+        "inicio": 61.117,
+        "fin": 61.219
+      },
+      {
+        "p": "ser?",
+        "inicio": 61.219,
+        "fin": 61.423
+      }
+    ]
+  }
+]

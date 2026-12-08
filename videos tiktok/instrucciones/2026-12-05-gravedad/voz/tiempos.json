@@ -1,0 +1,1266 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que flotas sola a cientos de kilómetros de la Tierra, sin nada que te sostenga.",
+    "inicio": 0.0,
+    "fin": 4.565,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.465
+      },
+      {
+        "p": "que",
+        "inicio": 0.465,
+        "fin": 0.673
+      },
+      {
+        "p": "flotas",
+        "inicio": 0.673,
+        "fin": 1.037
+      },
+      {
+        "p": "sola",
+        "inicio": 1.037,
+        "fin": 1.296
+      },
+      {
+        "p": "a",
+        "inicio": 1.296,
+        "fin": 1.4
+      },
+      {
+        "p": "cientos",
+        "inicio": 1.4,
+        "fin": 1.815
+      },
+      {
+        "p": "de",
+        "inicio": 1.815,
+        "fin": 1.971
+      },
+      {
+        "p": "kilómetros",
+        "inicio": 1.971,
+        "fin": 2.542
+      },
+      {
+        "p": "de",
+        "inicio": 2.542,
+        "fin": 2.698
+      },
+      {
+        "p": "la",
+        "inicio": 2.698,
+        "fin": 2.854
+      },
+      {
+        "p": "Tierra,",
+        "inicio": 2.854,
+        "fin": 3.217
+      },
+      {
+        "p": "sin",
+        "inicio": 3.217,
+        "fin": 3.425
+      },
+      {
+        "p": "nada",
+        "inicio": 3.425,
+        "fin": 3.685
+      },
+      {
+        "p": "que",
+        "inicio": 3.685,
+        "fin": 3.892
+      },
+      {
+        "p": "te",
+        "inicio": 3.892,
+        "fin": 4.048
+      },
+      {
+        "p": "sostenga.",
+        "inicio": 4.048,
+        "fin": 4.515
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Eres ingeniera médica, y esta es tu primera misión al espacio.",
+    "inicio": 4.685,
+    "fin": 8.077,
+    "palabras": [
+      {
+        "p": "Eres",
+        "inicio": 4.735,
+        "fin": 5.005
+      },
+      {
+        "p": "ingeniera",
+        "inicio": 5.005,
+        "fin": 5.545
+      },
+      {
+        "p": "médica,",
+        "inicio": 5.545,
+        "fin": 5.923
+      },
+      {
+        "p": "y",
+        "inicio": 5.923,
+        "fin": 6.031
+      },
+      {
+        "p": "esta",
+        "inicio": 6.031,
+        "fin": 6.3
+      },
+      {
+        "p": "es",
+        "inicio": 6.3,
+        "fin": 6.462
+      },
+      {
+        "p": "tu",
+        "inicio": 6.462,
+        "fin": 6.624
+      },
+      {
+        "p": "primera",
+        "inicio": 6.624,
+        "fin": 7.056
+      },
+      {
+        "p": "misión",
+        "inicio": 7.056,
+        "fin": 7.434
+      },
+      {
+        "p": "al",
+        "inicio": 7.434,
+        "fin": 7.596
+      },
+      {
+        "p": "espacio.",
+        "inicio": 7.596,
+        "fin": 8.027
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Estás afuera de la nave, junto a un astronauta veterano que bromea por radio.",
+    "inicio": 8.197,
+    "fin": 12.379,
+    "palabras": [
+      {
+        "p": "Estás",
+        "inicio": 8.247,
+        "fin": 8.57
+      },
+      {
+        "p": "afuera",
+        "inicio": 8.57,
+        "fin": 8.945
+      },
+      {
+        "p": "de",
+        "inicio": 8.945,
+        "fin": 9.107
+      },
+      {
+        "p": "la",
+        "inicio": 9.107,
+        "fin": 9.268
+      },
+      {
+        "p": "nave,",
+        "inicio": 9.268,
+        "fin": 9.536
+      },
+      {
+        "p": "junto",
+        "inicio": 9.536,
+        "fin": 9.858
+      },
+      {
+        "p": "a",
+        "inicio": 9.858,
+        "fin": 9.966
+      },
+      {
+        "p": "un",
+        "inicio": 9.966,
+        "fin": 10.127
+      },
+      {
+        "p": "astronauta",
+        "inicio": 10.127,
+        "fin": 10.718
+      },
+      {
+        "p": "veterano",
+        "inicio": 10.718,
+        "fin": 11.201
+      },
+      {
+        "p": "que",
+        "inicio": 11.201,
+        "fin": 11.416
+      },
+      {
+        "p": "bromea",
+        "inicio": 11.416,
+        "fin": 11.792
+      },
+      {
+        "p": "por",
+        "inicio": 11.792,
+        "fin": 12.006
+      },
+      {
+        "p": "radio.",
+        "inicio": 12.006,
+        "fin": 12.329
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Abajo, el planeta gira azul y enorme, y el silencio es total.",
+    "inicio": 12.499,
+    "fin": 15.848,
+    "palabras": [
+      {
+        "p": "Abajo,",
+        "inicio": 12.549,
+        "fin": 12.879
+      },
+      {
+        "p": "el",
+        "inicio": 12.879,
+        "fin": 13.044
+      },
+      {
+        "p": "planeta",
+        "inicio": 13.044,
+        "fin": 13.485
+      },
+      {
+        "p": "gira",
+        "inicio": 13.485,
+        "fin": 13.76
+      },
+      {
+        "p": "azul",
+        "inicio": 13.76,
+        "fin": 14.036
+      },
+      {
+        "p": "y",
+        "inicio": 14.036,
+        "fin": 14.146
+      },
+      {
+        "p": "enorme,",
+        "inicio": 14.146,
+        "fin": 14.531
+      },
+      {
+        "p": "y",
+        "inicio": 14.531,
+        "fin": 14.641
+      },
+      {
+        "p": "el",
+        "inicio": 14.641,
+        "fin": 14.807
+      },
+      {
+        "p": "silencio",
+        "inicio": 14.807,
+        "fin": 15.302
+      },
+      {
+        "p": "es",
+        "inicio": 15.302,
+        "fin": 15.468
+      },
+      {
+        "p": "total.",
+        "inicio": 15.468,
+        "fin": 15.798
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Pero una alerta avisa que basura espacial viene hacia ustedes.",
+    "inicio": 15.968,
+    "fin": 19.381,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 16.018,
+        "fin": 16.285
+      },
+      {
+        "p": "una",
+        "inicio": 16.285,
+        "fin": 16.499
+      },
+      {
+        "p": "alerta",
+        "inicio": 16.499,
+        "fin": 16.873
+      },
+      {
+        "p": "avisa",
+        "inicio": 16.873,
+        "fin": 17.194
+      },
+      {
+        "p": "que",
+        "inicio": 17.194,
+        "fin": 17.407
+      },
+      {
+        "p": "basura",
+        "inicio": 17.407,
+        "fin": 17.782
+      },
+      {
+        "p": "espacial",
+        "inicio": 17.782,
+        "fin": 18.263
+      },
+      {
+        "p": "viene",
+        "inicio": 18.263,
+        "fin": 18.583
+      },
+      {
+        "p": "hacia",
+        "inicio": 18.583,
+        "fin": 18.904
+      },
+      {
+        "p": "ustedes.",
+        "inicio": 18.904,
+        "fin": 19.331
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Y lo peor es que llega a toda velocidad, y no hay forma de huir.",
+    "inicio": 19.501,
+    "fin": 22.851,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 19.551,
+        "fin": 19.654
+      },
+      {
+        "p": "lo",
+        "inicio": 19.654,
+        "fin": 19.809
+      },
+      {
+        "p": "peor",
+        "inicio": 19.809,
+        "fin": 20.067
+      },
+      {
+        "p": "es",
+        "inicio": 20.067,
+        "fin": 20.222
+      },
+      {
+        "p": "que",
+        "inicio": 20.222,
+        "fin": 20.428
+      },
+      {
+        "p": "llega",
+        "inicio": 20.428,
+        "fin": 20.738
+      },
+      {
+        "p": "a",
+        "inicio": 20.738,
+        "fin": 20.841
+      },
+      {
+        "p": "toda",
+        "inicio": 20.841,
+        "fin": 21.099
+      },
+      {
+        "p": "velocidad,",
+        "inicio": 21.099,
+        "fin": 21.614
+      },
+      {
+        "p": "y",
+        "inicio": 21.614,
+        "fin": 21.718
+      },
+      {
+        "p": "no",
+        "inicio": 21.718,
+        "fin": 21.872
+      },
+      {
+        "p": "hay",
+        "inicio": 21.872,
+        "fin": 22.079
+      },
+      {
+        "p": "forma",
+        "inicio": 22.079,
+        "fin": 22.388
+      },
+      {
+        "p": "de",
+        "inicio": 22.388,
+        "fin": 22.543
+      },
+      {
+        "p": "huir.",
+        "inicio": 22.543,
+        "fin": 22.801
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Piezas de metal caen como una lluvia que no puedes esquivar.",
+    "inicio": 22.971,
+    "fin": 26.235,
+    "palabras": [
+      {
+        "p": "Piezas",
+        "inicio": 23.021,
+        "fin": 23.39
+      },
+      {
+        "p": "de",
+        "inicio": 23.39,
+        "fin": 23.548
+      },
+      {
+        "p": "metal",
+        "inicio": 23.548,
+        "fin": 23.864
+      },
+      {
+        "p": "caen",
+        "inicio": 23.864,
+        "fin": 24.128
+      },
+      {
+        "p": "como",
+        "inicio": 24.128,
+        "fin": 24.392
+      },
+      {
+        "p": "una",
+        "inicio": 24.392,
+        "fin": 24.603
+      },
+      {
+        "p": "lluvia",
+        "inicio": 24.603,
+        "fin": 24.972
+      },
+      {
+        "p": "que",
+        "inicio": 24.972,
+        "fin": 25.183
+      },
+      {
+        "p": "no",
+        "inicio": 25.183,
+        "fin": 25.341
+      },
+      {
+        "p": "puedes",
+        "inicio": 25.341,
+        "fin": 25.71
+      },
+      {
+        "p": "esquivar.",
+        "inicio": 25.71,
+        "fin": 26.185
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Lo que no sabes es que el cable que te une a la nave ya se rompió.",
+    "inicio": 26.355,
+    "fin": 29.96,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 26.405,
+        "fin": 26.564
+      },
+      {
+        "p": "que",
+        "inicio": 26.564,
+        "fin": 26.776
+      },
+      {
+        "p": "no",
+        "inicio": 26.776,
+        "fin": 26.936
+      },
+      {
+        "p": "sabes",
+        "inicio": 26.936,
+        "fin": 27.254
+      },
+      {
+        "p": "es",
+        "inicio": 27.254,
+        "fin": 27.414
+      },
+      {
+        "p": "que",
+        "inicio": 27.414,
+        "fin": 27.626
+      },
+      {
+        "p": "el",
+        "inicio": 27.626,
+        "fin": 27.786
+      },
+      {
+        "p": "cable",
+        "inicio": 27.786,
+        "fin": 28.104
+      },
+      {
+        "p": "que",
+        "inicio": 28.104,
+        "fin": 28.317
+      },
+      {
+        "p": "te",
+        "inicio": 28.317,
+        "fin": 28.476
+      },
+      {
+        "p": "une",
+        "inicio": 28.476,
+        "fin": 28.688
+      },
+      {
+        "p": "a",
+        "inicio": 28.688,
+        "fin": 28.795
+      },
+      {
+        "p": "la",
+        "inicio": 28.795,
+        "fin": 28.954
+      },
+      {
+        "p": "nave",
+        "inicio": 28.954,
+        "fin": 29.22
+      },
+      {
+        "p": "ya",
+        "inicio": 29.22,
+        "fin": 29.379
+      },
+      {
+        "p": "se",
+        "inicio": 29.379,
+        "fin": 29.538
+      },
+      {
+        "p": "rompió.",
+        "inicio": 29.538,
+        "fin": 29.91
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Giras sin control, con la Tierra arriba, abajo y a un lado, todo a la vez.",
+    "inicio": 30.08,
+    "fin": 33.963,
+    "palabras": [
+      {
+        "p": "Giras",
+        "inicio": 30.13,
+        "fin": 30.45
+      },
+      {
+        "p": "sin",
+        "inicio": 30.45,
+        "fin": 30.663
+      },
+      {
+        "p": "control,",
+        "inicio": 30.663,
+        "fin": 31.089
+      },
+      {
+        "p": "con",
+        "inicio": 31.089,
+        "fin": 31.302
+      },
+      {
+        "p": "la",
+        "inicio": 31.302,
+        "fin": 31.462
+      },
+      {
+        "p": "Tierra",
+        "inicio": 31.462,
+        "fin": 31.835
+      },
+      {
+        "p": "arriba,",
+        "inicio": 31.835,
+        "fin": 32.208
+      },
+      {
+        "p": "abajo",
+        "inicio": 32.208,
+        "fin": 32.527
+      },
+      {
+        "p": "y",
+        "inicio": 32.527,
+        "fin": 32.634
+      },
+      {
+        "p": "a",
+        "inicio": 32.634,
+        "fin": 32.741
+      },
+      {
+        "p": "un",
+        "inicio": 32.741,
+        "fin": 32.9
+      },
+      {
+        "p": "lado,",
+        "inicio": 32.9,
+        "fin": 33.167
+      },
+      {
+        "p": "todo",
+        "inicio": 33.167,
+        "fin": 33.433
+      },
+      {
+        "p": "a",
+        "inicio": 33.433,
+        "fin": 33.54
+      },
+      {
+        "p": "la",
+        "inicio": 33.54,
+        "fin": 33.7
+      },
+      {
+        "p": "vez.",
+        "inicio": 33.7,
+        "fin": 33.913
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Tu compañero se aleja, y cada segundo se vuelve más pequeño en la oscuridad.",
+    "inicio": 34.083,
+    "fin": 38.307,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 34.133,
+        "fin": 34.298
+      },
+      {
+        "p": "compañero",
+        "inicio": 34.298,
+        "fin": 34.847
+      },
+      {
+        "p": "se",
+        "inicio": 34.847,
+        "fin": 35.012
+      },
+      {
+        "p": "aleja,",
+        "inicio": 35.012,
+        "fin": 35.342
+      },
+      {
+        "p": "y",
+        "inicio": 35.342,
+        "fin": 35.452
+      },
+      {
+        "p": "cada",
+        "inicio": 35.452,
+        "fin": 35.727
+      },
+      {
+        "p": "segundo",
+        "inicio": 35.727,
+        "fin": 36.167
+      },
+      {
+        "p": "se",
+        "inicio": 36.167,
+        "fin": 36.332
+      },
+      {
+        "p": "vuelve",
+        "inicio": 36.332,
+        "fin": 36.717
+      },
+      {
+        "p": "más",
+        "inicio": 36.717,
+        "fin": 36.937
+      },
+      {
+        "p": "pequeño",
+        "inicio": 36.937,
+        "fin": 37.377
+      },
+      {
+        "p": "en",
+        "inicio": 37.377,
+        "fin": 37.542
+      },
+      {
+        "p": "la",
+        "inicio": 37.542,
+        "fin": 37.707
+      },
+      {
+        "p": "oscuridad.",
+        "inicio": 37.707,
+        "fin": 38.257
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "¿Cuánto aire te queda?",
+    "inicio": 38.427,
+    "fin": 39.728,
+    "palabras": [
+      {
+        "p": "¿Cuánto",
+        "inicio": 38.477,
+        "fin": 38.877
+      },
+      {
+        "p": "aire",
+        "inicio": 38.877,
+        "fin": 39.163
+      },
+      {
+        "p": "te",
+        "inicio": 39.163,
+        "fin": 39.335
+      },
+      {
+        "p": "queda?",
+        "inicio": 39.335,
+        "fin": 39.678
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "¿Y cuánto combustible tiene tu traje?",
+    "inicio": 39.848,
+    "fin": 42.003,
+    "palabras": [
+      {
+        "p": "¿Y",
+        "inicio": 39.898,
+        "fin": 40.012
+      },
+      {
+        "p": "cuánto",
+        "inicio": 40.012,
+        "fin": 40.412
+      },
+      {
+        "p": "combustible",
+        "inicio": 40.412,
+        "fin": 41.097
+      },
+      {
+        "p": "tiene",
+        "inicio": 41.097,
+        "fin": 41.439
+      },
+      {
+        "p": "tu",
+        "inicio": 41.439,
+        "fin": 41.61
+      },
+      {
+        "p": "traje?",
+        "inicio": 41.61,
+        "fin": 41.953
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Estás sola, y nadie puede venir por ti.",
+    "inicio": 42.123,
+    "fin": 44.363,
+    "palabras": [
+      {
+        "p": "Estás",
+        "inicio": 42.173,
+        "fin": 42.511
+      },
+      {
+        "p": "sola,",
+        "inicio": 42.511,
+        "fin": 42.792
+      },
+      {
+        "p": "y",
+        "inicio": 42.792,
+        "fin": 42.905
+      },
+      {
+        "p": "nadie",
+        "inicio": 42.905,
+        "fin": 43.243
+      },
+      {
+        "p": "puede",
+        "inicio": 43.243,
+        "fin": 43.581
+      },
+      {
+        "p": "venir",
+        "inicio": 43.581,
+        "fin": 43.918
+      },
+      {
+        "p": "por",
+        "inicio": 43.918,
+        "fin": 44.144
+      },
+      {
+        "p": "ti.",
+        "inicio": 44.144,
+        "fin": 44.313
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Cada respiración gasta un poco más de lo que te queda.",
+    "inicio": 44.483,
+    "fin": 47.576,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 44.533,
+        "fin": 44.81
+      },
+      {
+        "p": "respiración",
+        "inicio": 44.81,
+        "fin": 45.475
+      },
+      {
+        "p": "gasta",
+        "inicio": 45.475,
+        "fin": 45.808
+      },
+      {
+        "p": "un",
+        "inicio": 45.808,
+        "fin": 45.974
+      },
+      {
+        "p": "poco",
+        "inicio": 45.974,
+        "fin": 46.251
+      },
+      {
+        "p": "más",
+        "inicio": 46.251,
+        "fin": 46.473
+      },
+      {
+        "p": "de",
+        "inicio": 46.473,
+        "fin": 46.639
+      },
+      {
+        "p": "lo",
+        "inicio": 46.639,
+        "fin": 46.805
+      },
+      {
+        "p": "que",
+        "inicio": 46.805,
+        "fin": 47.027
+      },
+      {
+        "p": "te",
+        "inicio": 47.027,
+        "fin": 47.193
+      },
+      {
+        "p": "queda.",
+        "inicio": 47.193,
+        "fin": 47.526
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Tu cuerpo quiere rendirse, pero tu cabeza no deja de contar los segundos.",
+    "inicio": 47.696,
+    "fin": 51.771,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 47.746,
+        "fin": 47.912
+      },
+      {
+        "p": "cuerpo",
+        "inicio": 47.912,
+        "fin": 48.298
+      },
+      {
+        "p": "quiere",
+        "inicio": 48.298,
+        "fin": 48.684
+      },
+      {
+        "p": "rendirse,",
+        "inicio": 48.684,
+        "fin": 49.181
+      },
+      {
+        "p": "pero",
+        "inicio": 49.181,
+        "fin": 49.457
+      },
+      {
+        "p": "tu",
+        "inicio": 49.457,
+        "fin": 49.623
+      },
+      {
+        "p": "cabeza",
+        "inicio": 49.623,
+        "fin": 50.009
+      },
+      {
+        "p": "no",
+        "inicio": 50.009,
+        "fin": 50.175
+      },
+      {
+        "p": "deja",
+        "inicio": 50.175,
+        "fin": 50.451
+      },
+      {
+        "p": "de",
+        "inicio": 50.451,
+        "fin": 50.617
+      },
+      {
+        "p": "contar",
+        "inicio": 50.617,
+        "fin": 51.003
+      },
+      {
+        "p": "los",
+        "inicio": 51.003,
+        "fin": 51.224
+      },
+      {
+        "p": "segundos.",
+        "inicio": 51.224,
+        "fin": 51.721
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Y justo cuando crees que se acabó el aire, aparece un destello a lo lejos.",
+    "inicio": 51.891,
+    "fin": 55.859,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 51.941,
+        "fin": 52.047
+      },
+      {
+        "p": "justo",
+        "inicio": 52.047,
+        "fin": 52.365
+      },
+      {
+        "p": "cuando",
+        "inicio": 52.365,
+        "fin": 52.735
+      },
+      {
+        "p": "crees",
+        "inicio": 52.735,
+        "fin": 53.053
+      },
+      {
+        "p": "que",
+        "inicio": 53.053,
+        "fin": 53.265
+      },
+      {
+        "p": "se",
+        "inicio": 53.265,
+        "fin": 53.424
+      },
+      {
+        "p": "acabó",
+        "inicio": 53.424,
+        "fin": 53.742
+      },
+      {
+        "p": "el",
+        "inicio": 53.742,
+        "fin": 53.901
+      },
+      {
+        "p": "aire,",
+        "inicio": 53.901,
+        "fin": 54.166
+      },
+      {
+        "p": "aparece",
+        "inicio": 54.166,
+        "fin": 54.59
+      },
+      {
+        "p": "un",
+        "inicio": 54.59,
+        "fin": 54.749
+      },
+      {
+        "p": "destello",
+        "inicio": 54.749,
+        "fin": 55.226
+      },
+      {
+        "p": "a",
+        "inicio": 55.226,
+        "fin": 55.332
+      },
+      {
+        "p": "lo",
+        "inicio": 55.332,
+        "fin": 55.491
+      },
+      {
+        "p": "lejos.",
+        "inicio": 55.491,
+        "fin": 55.809
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Se trata de Gravedad, una historia de supervivencia donde el espacio no perdona ni un error.",
+    "inicio": 55.979,
+    "fin": 60.8,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 56.029,
+        "fin": 56.184
+      },
+      {
+        "p": "trata",
+        "inicio": 56.184,
+        "fin": 56.496
+      },
+      {
+        "p": "de",
+        "inicio": 56.496,
+        "fin": 56.651
+      },
+      {
+        "p": "Gravedad,",
+        "inicio": 56.651,
+        "fin": 57.118
+      },
+      {
+        "p": "una",
+        "inicio": 57.118,
+        "fin": 57.326
+      },
+      {
+        "p": "historia",
+        "inicio": 57.326,
+        "fin": 57.793
+      },
+      {
+        "p": "de",
+        "inicio": 57.793,
+        "fin": 57.948
+      },
+      {
+        "p": "supervivencia",
+        "inicio": 57.948,
+        "fin": 58.675
+      },
+      {
+        "p": "donde",
+        "inicio": 58.675,
+        "fin": 58.986
+      },
+      {
+        "p": "el",
+        "inicio": 58.986,
+        "fin": 59.142
+      },
+      {
+        "p": "espacio",
+        "inicio": 59.142,
+        "fin": 59.557
+      },
+      {
+        "p": "no",
+        "inicio": 59.557,
+        "fin": 59.712
+      },
+      {
+        "p": "perdona",
+        "inicio": 59.712,
+        "fin": 60.127
+      },
+      {
+        "p": "ni",
+        "inicio": 60.127,
+        "fin": 60.283
+      },
+      {
+        "p": "un",
+        "inicio": 60.283,
+        "fin": 60.439
+      },
+      {
+        "p": "error.",
+        "inicio": 60.439,
+        "fin": 60.75
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "Si fueras tú, ¿te quedarías flotando, o usarías lo último que te queda para avanzar?",
+    "inicio": 60.92,
+    "fin": 65.357,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 60.97,
+        "fin": 61.131
+      },
+      {
+        "p": "fueras",
+        "inicio": 61.131,
+        "fin": 61.505
+      },
+      {
+        "p": "tú,",
+        "inicio": 61.505,
+        "fin": 61.666
+      },
+      {
+        "p": "¿te",
+        "inicio": 61.666,
+        "fin": 61.827
+      },
+      {
+        "p": "quedarías",
+        "inicio": 61.827,
+        "fin": 62.362
+      },
+      {
+        "p": "flotando,",
+        "inicio": 62.362,
+        "fin": 62.844
+      },
+      {
+        "p": "o",
+        "inicio": 62.844,
+        "fin": 62.951
+      },
+      {
+        "p": "usarías",
+        "inicio": 62.951,
+        "fin": 63.38
+      },
+      {
+        "p": "lo",
+        "inicio": 63.38,
+        "fin": 63.54
+      },
+      {
+        "p": "último",
+        "inicio": 63.54,
+        "fin": 63.915
+      },
+      {
+        "p": "que",
+        "inicio": 63.915,
+        "fin": 64.129
+      },
+      {
+        "p": "te",
+        "inicio": 64.129,
+        "fin": 64.29
+      },
+      {
+        "p": "queda",
+        "inicio": 64.29,
+        "fin": 64.611
+      },
+      {
+        "p": "para",
+        "inicio": 64.611,
+        "fin": 64.879
+      },
+      {
+        "p": "avanzar?",
+        "inicio": 64.879,
+        "fin": 65.307
+      }
+    ]
+  }
+]

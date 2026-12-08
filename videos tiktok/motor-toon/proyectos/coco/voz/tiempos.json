@@ -1,0 +1,1265 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que eres un músico de talento escondido en una familia que prohíbe la música.",
+    "inicio": 0.0,
+    "fin": 4.629,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.476
+      },
+      {
+        "p": "que",
+        "inicio": 0.476,
+        "fin": 0.689
+      },
+      {
+        "p": "eres",
+        "inicio": 0.689,
+        "fin": 0.956
+      },
+      {
+        "p": "un",
+        "inicio": 0.956,
+        "fin": 1.116
+      },
+      {
+        "p": "músico",
+        "inicio": 1.116,
+        "fin": 1.489
+      },
+      {
+        "p": "de",
+        "inicio": 1.489,
+        "fin": 1.649
+      },
+      {
+        "p": "talento",
+        "inicio": 1.649,
+        "fin": 2.075
+      },
+      {
+        "p": "escondido",
+        "inicio": 2.075,
+        "fin": 2.608
+      },
+      {
+        "p": "en",
+        "inicio": 2.608,
+        "fin": 2.768
+      },
+      {
+        "p": "una",
+        "inicio": 2.768,
+        "fin": 2.981
+      },
+      {
+        "p": "familia",
+        "inicio": 2.981,
+        "fin": 3.407
+      },
+      {
+        "p": "que",
+        "inicio": 3.407,
+        "fin": 3.62
+      },
+      {
+        "p": "prohíbe",
+        "inicio": 3.62,
+        "fin": 4.046
+      },
+      {
+        "p": "la",
+        "inicio": 4.046,
+        "fin": 4.206
+      },
+      {
+        "p": "música.",
+        "inicio": 4.206,
+        "fin": 4.579
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Tu casa vive del recuerdo de los que ya no están, y tú solo quieres tocar.",
+    "inicio": 4.749,
+    "fin": 8.653,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 4.799,
+        "fin": 4.956
+      },
+      {
+        "p": "casa",
+        "inicio": 4.956,
+        "fin": 5.216
+      },
+      {
+        "p": "vive",
+        "inicio": 5.216,
+        "fin": 5.477
+      },
+      {
+        "p": "del",
+        "inicio": 5.477,
+        "fin": 5.685
+      },
+      {
+        "p": "recuerdo",
+        "inicio": 5.685,
+        "fin": 6.154
+      },
+      {
+        "p": "de",
+        "inicio": 6.154,
+        "fin": 6.311
+      },
+      {
+        "p": "los",
+        "inicio": 6.311,
+        "fin": 6.519
+      },
+      {
+        "p": "que",
+        "inicio": 6.519,
+        "fin": 6.727
+      },
+      {
+        "p": "ya",
+        "inicio": 6.727,
+        "fin": 6.884
+      },
+      {
+        "p": "no",
+        "inicio": 6.884,
+        "fin": 7.04
+      },
+      {
+        "p": "están,",
+        "inicio": 7.04,
+        "fin": 7.353
+      },
+      {
+        "p": "y",
+        "inicio": 7.353,
+        "fin": 7.457
+      },
+      {
+        "p": "tú",
+        "inicio": 7.457,
+        "fin": 7.613
+      },
+      {
+        "p": "solo",
+        "inicio": 7.613,
+        "fin": 7.874
+      },
+      {
+        "p": "quieres",
+        "inicio": 7.874,
+        "fin": 8.291
+      },
+      {
+        "p": "tocar.",
+        "inicio": 8.291,
+        "fin": 8.603
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Cada año, en el Día de Muertos, el altar se llena de velas, flores y fotos.",
+    "inicio": 8.773,
+    "fin": 12.848,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 8.823,
+        "fin": 9.099
+      },
+      {
+        "p": "año,",
+        "inicio": 9.099,
+        "fin": 9.32
+      },
+      {
+        "p": "en",
+        "inicio": 9.32,
+        "fin": 9.486
+      },
+      {
+        "p": "el",
+        "inicio": 9.486,
+        "fin": 9.651
+      },
+      {
+        "p": "Día",
+        "inicio": 9.651,
+        "fin": 9.872
+      },
+      {
+        "p": "de",
+        "inicio": 9.872,
+        "fin": 10.038
+      },
+      {
+        "p": "Muertos,",
+        "inicio": 10.038,
+        "fin": 10.479
+      },
+      {
+        "p": "el",
+        "inicio": 10.479,
+        "fin": 10.645
+      },
+      {
+        "p": "altar",
+        "inicio": 10.645,
+        "fin": 10.976
+      },
+      {
+        "p": "se",
+        "inicio": 10.976,
+        "fin": 11.142
+      },
+      {
+        "p": "llena",
+        "inicio": 11.142,
+        "fin": 11.473
+      },
+      {
+        "p": "de",
+        "inicio": 11.473,
+        "fin": 11.639
+      },
+      {
+        "p": "velas,",
+        "inicio": 11.639,
+        "fin": 11.97
+      },
+      {
+        "p": "flores",
+        "inicio": 11.97,
+        "fin": 12.356
+      },
+      {
+        "p": "y",
+        "inicio": 12.356,
+        "fin": 12.467
+      },
+      {
+        "p": "fotos.",
+        "inicio": 12.467,
+        "fin": 12.798
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Nadie en tu familia te escucha, pero tú guardas una guitarra en secreto.",
+    "inicio": 12.968,
+    "fin": 16.829,
+    "palabras": [
+      {
+        "p": "Nadie",
+        "inicio": 13.018,
+        "fin": 13.336
+      },
+      {
+        "p": "en",
+        "inicio": 13.336,
+        "fin": 13.495
+      },
+      {
+        "p": "tu",
+        "inicio": 13.495,
+        "fin": 13.654
+      },
+      {
+        "p": "familia",
+        "inicio": 13.654,
+        "fin": 14.078
+      },
+      {
+        "p": "te",
+        "inicio": 14.078,
+        "fin": 14.236
+      },
+      {
+        "p": "escucha,",
+        "inicio": 14.236,
+        "fin": 14.66
+      },
+      {
+        "p": "pero",
+        "inicio": 14.66,
+        "fin": 14.925
+      },
+      {
+        "p": "tú",
+        "inicio": 14.925,
+        "fin": 15.084
+      },
+      {
+        "p": "guardas",
+        "inicio": 15.084,
+        "fin": 15.508
+      },
+      {
+        "p": "una",
+        "inicio": 15.508,
+        "fin": 15.72
+      },
+      {
+        "p": "guitarra",
+        "inicio": 15.72,
+        "fin": 16.197
+      },
+      {
+        "p": "en",
+        "inicio": 16.197,
+        "fin": 16.356
+      },
+      {
+        "p": "secreto.",
+        "inicio": 16.356,
+        "fin": 16.779
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Te sabes cada acorde de memoria, aunque nadie te deje tocarlos.",
+    "inicio": 16.949,
+    "fin": 20.555,
+    "palabras": [
+      {
+        "p": "Te",
+        "inicio": 16.999,
+        "fin": 17.169
+      },
+      {
+        "p": "sabes",
+        "inicio": 17.169,
+        "fin": 17.508
+      },
+      {
+        "p": "cada",
+        "inicio": 17.508,
+        "fin": 17.791
+      },
+      {
+        "p": "acorde",
+        "inicio": 17.791,
+        "fin": 18.187
+      },
+      {
+        "p": "de",
+        "inicio": 18.187,
+        "fin": 18.356
+      },
+      {
+        "p": "memoria,",
+        "inicio": 18.356,
+        "fin": 18.809
+      },
+      {
+        "p": "aunque",
+        "inicio": 18.809,
+        "fin": 19.204
+      },
+      {
+        "p": "nadie",
+        "inicio": 19.204,
+        "fin": 19.544
+      },
+      {
+        "p": "te",
+        "inicio": 19.544,
+        "fin": 19.713
+      },
+      {
+        "p": "deje",
+        "inicio": 19.713,
+        "fin": 19.996
+      },
+      {
+        "p": "tocarlos.",
+        "inicio": 19.996,
+        "fin": 20.505
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Pero un día la tomas en la plaza, frente a todos…",
+    "inicio": 20.675,
+    "fin": 23.384,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 20.725,
+        "fin": 20.996
+      },
+      {
+        "p": "un",
+        "inicio": 20.996,
+        "fin": 21.16
+      },
+      {
+        "p": "día",
+        "inicio": 21.16,
+        "fin": 21.377
+      },
+      {
+        "p": "la",
+        "inicio": 21.377,
+        "fin": 21.54
+      },
+      {
+        "p": "tomas",
+        "inicio": 21.54,
+        "fin": 21.866
+      },
+      {
+        "p": "en",
+        "inicio": 21.866,
+        "fin": 22.029
+      },
+      {
+        "p": "la",
+        "inicio": 22.029,
+        "fin": 22.192
+      },
+      {
+        "p": "plaza,",
+        "inicio": 22.192,
+        "fin": 22.519
+      },
+      {
+        "p": "frente",
+        "inicio": 22.519,
+        "fin": 22.899
+      },
+      {
+        "p": "a",
+        "inicio": 22.899,
+        "fin": 23.008
+      },
+      {
+        "p": "todos…",
+        "inicio": 23.008,
+        "fin": 23.334
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "y todo se rompe.",
+    "inicio": 23.734,
+    "fin": 24.95,
+    "palabras": [
+      {
+        "p": "y",
+        "inicio": 23.784,
+        "fin": 23.923
+      },
+      {
+        "p": "todo",
+        "inicio": 23.923,
+        "fin": 24.272
+      },
+      {
+        "p": "se",
+        "inicio": 24.272,
+        "fin": 24.481
+      },
+      {
+        "p": "rompe.",
+        "inicio": 24.481,
+        "fin": 24.9
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Tu familia te exige olvidar la música, y sientes que te quitan una parte de ti.",
+    "inicio": 25.07,
+    "fin": 29.465,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 25.12,
+        "fin": 25.285
+      },
+      {
+        "p": "familia",
+        "inicio": 25.285,
+        "fin": 25.726
+      },
+      {
+        "p": "te",
+        "inicio": 25.726,
+        "fin": 25.891
+      },
+      {
+        "p": "exige",
+        "inicio": 25.891,
+        "fin": 26.221
+      },
+      {
+        "p": "olvidar",
+        "inicio": 26.221,
+        "fin": 26.662
+      },
+      {
+        "p": "la",
+        "inicio": 26.662,
+        "fin": 26.827
+      },
+      {
+        "p": "música,",
+        "inicio": 26.827,
+        "fin": 27.212
+      },
+      {
+        "p": "y",
+        "inicio": 27.212,
+        "fin": 27.322
+      },
+      {
+        "p": "sientes",
+        "inicio": 27.322,
+        "fin": 27.763
+      },
+      {
+        "p": "que",
+        "inicio": 27.763,
+        "fin": 27.983
+      },
+      {
+        "p": "te",
+        "inicio": 27.983,
+        "fin": 28.148
+      },
+      {
+        "p": "quitan",
+        "inicio": 28.148,
+        "fin": 28.534
+      },
+      {
+        "p": "una",
+        "inicio": 28.534,
+        "fin": 28.754
+      },
+      {
+        "p": "parte",
+        "inicio": 28.754,
+        "fin": 29.084
+      },
+      {
+        "p": "de",
+        "inicio": 29.084,
+        "fin": 29.249
+      },
+      {
+        "p": "ti.",
+        "inicio": 29.249,
+        "fin": 29.415
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Y lo peor es que la única oportunidad de cumplir tu sueño pasa por un lugar que no conoces.",
+    "inicio": 29.585,
+    "fin": 34.513,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 29.635,
+        "fin": 29.741
+      },
+      {
+        "p": "lo",
+        "inicio": 29.741,
+        "fin": 29.9
+      },
+      {
+        "p": "peor",
+        "inicio": 29.9,
+        "fin": 30.165
+      },
+      {
+        "p": "es",
+        "inicio": 30.165,
+        "fin": 30.324
+      },
+      {
+        "p": "que",
+        "inicio": 30.324,
+        "fin": 30.537
+      },
+      {
+        "p": "la",
+        "inicio": 30.537,
+        "fin": 30.696
+      },
+      {
+        "p": "única",
+        "inicio": 30.696,
+        "fin": 31.014
+      },
+      {
+        "p": "oportunidad",
+        "inicio": 31.014,
+        "fin": 31.651
+      },
+      {
+        "p": "de",
+        "inicio": 31.651,
+        "fin": 31.81
+      },
+      {
+        "p": "cumplir",
+        "inicio": 31.81,
+        "fin": 32.234
+      },
+      {
+        "p": "tu",
+        "inicio": 32.234,
+        "fin": 32.394
+      },
+      {
+        "p": "sueño",
+        "inicio": 32.394,
+        "fin": 32.712
+      },
+      {
+        "p": "pasa",
+        "inicio": 32.712,
+        "fin": 32.977
+      },
+      {
+        "p": "por",
+        "inicio": 32.977,
+        "fin": 33.189
+      },
+      {
+        "p": "un",
+        "inicio": 33.189,
+        "fin": 33.349
+      },
+      {
+        "p": "lugar",
+        "inicio": 33.349,
+        "fin": 33.667
+      },
+      {
+        "p": "que",
+        "inicio": 33.667,
+        "fin": 33.879
+      },
+      {
+        "p": "no",
+        "inicio": 33.879,
+        "fin": 34.038
+      },
+      {
+        "p": "conoces.",
+        "inicio": 34.038,
+        "fin": 34.463
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Lo que no sabes es que, al cruzar el puente, entras al mundo de los muertos.",
+    "inicio": 34.633,
+    "fin": 38.729,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 34.683,
+        "fin": 34.845
+      },
+      {
+        "p": "que",
+        "inicio": 34.845,
+        "fin": 35.061
+      },
+      {
+        "p": "no",
+        "inicio": 35.061,
+        "fin": 35.223
+      },
+      {
+        "p": "sabes",
+        "inicio": 35.223,
+        "fin": 35.547
+      },
+      {
+        "p": "es",
+        "inicio": 35.547,
+        "fin": 35.709
+      },
+      {
+        "p": "que,",
+        "inicio": 35.709,
+        "fin": 35.925
+      },
+      {
+        "p": "al",
+        "inicio": 35.925,
+        "fin": 36.087
+      },
+      {
+        "p": "cruzar",
+        "inicio": 36.087,
+        "fin": 36.465
+      },
+      {
+        "p": "el",
+        "inicio": 36.465,
+        "fin": 36.627
+      },
+      {
+        "p": "puente,",
+        "inicio": 36.627,
+        "fin": 37.005
+      },
+      {
+        "p": "entras",
+        "inicio": 37.005,
+        "fin": 37.383
+      },
+      {
+        "p": "al",
+        "inicio": 37.383,
+        "fin": 37.545
+      },
+      {
+        "p": "mundo",
+        "inicio": 37.545,
+        "fin": 37.869
+      },
+      {
+        "p": "de",
+        "inicio": 37.869,
+        "fin": 38.031
+      },
+      {
+        "p": "los",
+        "inicio": 38.031,
+        "fin": 38.247
+      },
+      {
+        "p": "muertos.",
+        "inicio": 38.247,
+        "fin": 38.679
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Allí, la memoria lo es todo: solo sigues existiendo mientras alguien en la tierra te recuerde.",
+    "inicio": 38.849,
+    "fin": 43.926,
+    "palabras": [
+      {
+        "p": "Allí,",
+        "inicio": 38.899,
+        "fin": 39.169
+      },
+      {
+        "p": "la",
+        "inicio": 39.169,
+        "fin": 39.331
+      },
+      {
+        "p": "memoria",
+        "inicio": 39.331,
+        "fin": 39.764
+      },
+      {
+        "p": "lo",
+        "inicio": 39.764,
+        "fin": 39.927
+      },
+      {
+        "p": "es",
+        "inicio": 39.927,
+        "fin": 40.089
+      },
+      {
+        "p": "todo:",
+        "inicio": 40.089,
+        "fin": 40.359
+      },
+      {
+        "p": "solo",
+        "inicio": 40.359,
+        "fin": 40.63
+      },
+      {
+        "p": "sigues",
+        "inicio": 40.63,
+        "fin": 41.009
+      },
+      {
+        "p": "existiendo",
+        "inicio": 41.009,
+        "fin": 41.604
+      },
+      {
+        "p": "mientras",
+        "inicio": 41.604,
+        "fin": 42.091
+      },
+      {
+        "p": "alguien",
+        "inicio": 42.091,
+        "fin": 42.523
+      },
+      {
+        "p": "en",
+        "inicio": 42.523,
+        "fin": 42.686
+      },
+      {
+        "p": "la",
+        "inicio": 42.686,
+        "fin": 42.848
+      },
+      {
+        "p": "tierra",
+        "inicio": 42.848,
+        "fin": 43.227
+      },
+      {
+        "p": "te",
+        "inicio": 43.227,
+        "fin": 43.389
+      },
+      {
+        "p": "recuerde.",
+        "inicio": 43.389,
+        "fin": 43.876
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Pero para volver necesitas algo que tu familia nunca te da: su permiso.",
+    "inicio": 44.046,
+    "fin": 47.993,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 44.096,
+        "fin": 44.371
+      },
+      {
+        "p": "para",
+        "inicio": 44.371,
+        "fin": 44.646
+      },
+      {
+        "p": "volver",
+        "inicio": 44.646,
+        "fin": 45.03
+      },
+      {
+        "p": "necesitas",
+        "inicio": 45.03,
+        "fin": 45.58
+      },
+      {
+        "p": "algo",
+        "inicio": 45.58,
+        "fin": 45.854
+      },
+      {
+        "p": "que",
+        "inicio": 45.854,
+        "fin": 46.074
+      },
+      {
+        "p": "tu",
+        "inicio": 46.074,
+        "fin": 46.239
+      },
+      {
+        "p": "familia",
+        "inicio": 46.239,
+        "fin": 46.679
+      },
+      {
+        "p": "nunca",
+        "inicio": 46.679,
+        "fin": 47.008
+      },
+      {
+        "p": "te",
+        "inicio": 47.008,
+        "fin": 47.173
+      },
+      {
+        "p": "da:",
+        "inicio": 47.173,
+        "fin": 47.338
+      },
+      {
+        "p": "su",
+        "inicio": 47.338,
+        "fin": 47.503
+      },
+      {
+        "p": "permiso.",
+        "inicio": 47.503,
+        "fin": 47.943
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Tienes una sola noche para conseguir una bendición antes del amanecer.",
+    "inicio": 48.113,
+    "fin": 51.953,
+    "palabras": [
+      {
+        "p": "Tienes",
+        "inicio": 48.163,
+        "fin": 48.537
+      },
+      {
+        "p": "una",
+        "inicio": 48.537,
+        "fin": 48.75
+      },
+      {
+        "p": "sola",
+        "inicio": 48.75,
+        "fin": 49.018
+      },
+      {
+        "p": "noche",
+        "inicio": 49.018,
+        "fin": 49.338
+      },
+      {
+        "p": "para",
+        "inicio": 49.338,
+        "fin": 49.605
+      },
+      {
+        "p": "conseguir",
+        "inicio": 49.605,
+        "fin": 50.14
+      },
+      {
+        "p": "una",
+        "inicio": 50.14,
+        "fin": 50.353
+      },
+      {
+        "p": "bendición",
+        "inicio": 50.353,
+        "fin": 50.888
+      },
+      {
+        "p": "antes",
+        "inicio": 50.888,
+        "fin": 51.208
+      },
+      {
+        "p": "del",
+        "inicio": 51.208,
+        "fin": 51.422
+      },
+      {
+        "p": "amanecer.",
+        "inicio": 51.422,
+        "fin": 51.903
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Y justo cuando crees entender las reglas, el mundo de los vivos empieza a desvanecerse.",
+    "inicio": 52.073,
+    "fin": 56.851,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 52.123,
+        "fin": 52.231
+      },
+      {
+        "p": "justo",
+        "inicio": 52.231,
+        "fin": 52.558
+      },
+      {
+        "p": "cuando",
+        "inicio": 52.558,
+        "fin": 52.939
+      },
+      {
+        "p": "crees",
+        "inicio": 52.939,
+        "fin": 53.265
+      },
+      {
+        "p": "entender",
+        "inicio": 53.265,
+        "fin": 53.755
+      },
+      {
+        "p": "las",
+        "inicio": 53.755,
+        "fin": 53.972
+      },
+      {
+        "p": "reglas,",
+        "inicio": 53.972,
+        "fin": 54.353
+      },
+      {
+        "p": "el",
+        "inicio": 54.353,
+        "fin": 54.516
+      },
+      {
+        "p": "mundo",
+        "inicio": 54.516,
+        "fin": 54.843
+      },
+      {
+        "p": "de",
+        "inicio": 54.843,
+        "fin": 55.006
+      },
+      {
+        "p": "los",
+        "inicio": 55.006,
+        "fin": 55.224
+      },
+      {
+        "p": "vivos",
+        "inicio": 55.224,
+        "fin": 55.55
+      },
+      {
+        "p": "empieza",
+        "inicio": 55.55,
+        "fin": 55.985
+      },
+      {
+        "p": "a",
+        "inicio": 55.985,
+        "fin": 56.094
+      },
+      {
+        "p": "desvanecerse.",
+        "inicio": 56.094,
+        "fin": 56.801
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Se trata de Coco, la película de Pixar que te lleva a conocer de dónde viene la música de tu familia.",
+    "inicio": 56.971,
+    "fin": 62.219,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 57.021,
+        "fin": 57.176
+      },
+      {
+        "p": "trata",
+        "inicio": 57.176,
+        "fin": 57.485
+      },
+      {
+        "p": "de",
+        "inicio": 57.485,
+        "fin": 57.639
+      },
+      {
+        "p": "Coco,",
+        "inicio": 57.639,
+        "fin": 57.896
+      },
+      {
+        "p": "la",
+        "inicio": 57.896,
+        "fin": 58.051
+      },
+      {
+        "p": "película",
+        "inicio": 58.051,
+        "fin": 58.514
+      },
+      {
+        "p": "de",
+        "inicio": 58.514,
+        "fin": 58.669
+      },
+      {
+        "p": "Pixar",
+        "inicio": 58.669,
+        "fin": 58.978
+      },
+      {
+        "p": "que",
+        "inicio": 58.978,
+        "fin": 59.183
+      },
+      {
+        "p": "te",
+        "inicio": 59.183,
+        "fin": 59.338
+      },
+      {
+        "p": "lleva",
+        "inicio": 59.338,
+        "fin": 59.647
+      },
+      {
+        "p": "a",
+        "inicio": 59.647,
+        "fin": 59.75
+      },
+      {
+        "p": "conocer",
+        "inicio": 59.75,
+        "fin": 60.162
+      },
+      {
+        "p": "de",
+        "inicio": 60.162,
+        "fin": 60.316
+      },
+      {
+        "p": "dónde",
+        "inicio": 60.316,
+        "fin": 60.625
+      },
+      {
+        "p": "viene",
+        "inicio": 60.625,
+        "fin": 60.934
+      },
+      {
+        "p": "la",
+        "inicio": 60.934,
+        "fin": 61.088
+      },
+      {
+        "p": "música",
+        "inicio": 61.088,
+        "fin": 61.449
+      },
+      {
+        "p": "de",
+        "inicio": 61.449,
+        "fin": 61.603
+      },
+      {
+        "p": "tu",
+        "inicio": 61.603,
+        "fin": 61.757
+      },
+      {
+        "p": "familia.",
+        "inicio": 61.757,
+        "fin": 62.169
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Si fueras tú, ¿seguirías tu sueño aunque toda tu familia te diga que no?",
+    "inicio": 62.339,
+    "fin": 66.03,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 62.389,
+        "fin": 62.543
+      },
+      {
+        "p": "fueras",
+        "inicio": 62.543,
+        "fin": 62.902
+      },
+      {
+        "p": "tú,",
+        "inicio": 62.902,
+        "fin": 63.056
+      },
+      {
+        "p": "¿seguirías",
+        "inicio": 63.056,
+        "fin": 63.569
+      },
+      {
+        "p": "tu",
+        "inicio": 63.569,
+        "fin": 63.723
+      },
+      {
+        "p": "sueño",
+        "inicio": 63.723,
+        "fin": 64.031
+      },
+      {
+        "p": "aunque",
+        "inicio": 64.031,
+        "fin": 64.39
+      },
+      {
+        "p": "toda",
+        "inicio": 64.39,
+        "fin": 64.646
+      },
+      {
+        "p": "tu",
+        "inicio": 64.646,
+        "fin": 64.8
+      },
+      {
+        "p": "familia",
+        "inicio": 64.8,
+        "fin": 65.211
+      },
+      {
+        "p": "te",
+        "inicio": 65.211,
+        "fin": 65.364
+      },
+      {
+        "p": "diga",
+        "inicio": 65.364,
+        "fin": 65.621
+      },
+      {
+        "p": "que",
+        "inicio": 65.621,
+        "fin": 65.826
+      },
+      {
+        "p": "no?",
+        "inicio": 65.826,
+        "fin": 65.98
+      }
+    ]
+  }
+]

@@ -1,0 +1,1516 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que eres una coneja de campo…",
+    "inicio": 0.0,
+    "fin": 2.304,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.527
+      },
+      {
+        "p": "que",
+        "inicio": 0.527,
+        "fin": 0.765
+      },
+      {
+        "p": "eres",
+        "inicio": 0.765,
+        "fin": 1.063
+      },
+      {
+        "p": "una",
+        "inicio": 1.063,
+        "fin": 1.301
+      },
+      {
+        "p": "coneja",
+        "inicio": 1.301,
+        "fin": 1.718
+      },
+      {
+        "p": "de",
+        "inicio": 1.718,
+        "fin": 1.897
+      },
+      {
+        "p": "campo…",
+        "inicio": 1.897,
+        "fin": 2.254
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "y quieres ser policía en la gran ciudad.",
+    "inicio": 2.654,
+    "fin": 4.937,
+    "palabras": [
+      {
+        "p": "y",
+        "inicio": 2.704,
+        "fin": 2.813
+      },
+      {
+        "p": "quieres",
+        "inicio": 2.813,
+        "fin": 3.25
+      },
+      {
+        "p": "ser",
+        "inicio": 3.25,
+        "fin": 3.468
+      },
+      {
+        "p": "policía",
+        "inicio": 3.468,
+        "fin": 3.904
+      },
+      {
+        "p": "en",
+        "inicio": 3.904,
+        "fin": 4.068
+      },
+      {
+        "p": "la",
+        "inicio": 4.068,
+        "fin": 4.232
+      },
+      {
+        "p": "gran",
+        "inicio": 4.232,
+        "fin": 4.505
+      },
+      {
+        "p": "ciudad.",
+        "inicio": 4.505,
+        "fin": 4.887
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Todos te dicen que los conejos cultivan zanahorias.",
+    "inicio": 5.057,
+    "fin": 7.937,
+    "palabras": [
+      {
+        "p": "Todos",
+        "inicio": 5.107,
+        "fin": 5.434
+      },
+      {
+        "p": "te",
+        "inicio": 5.434,
+        "fin": 5.597
+      },
+      {
+        "p": "dicen",
+        "inicio": 5.597,
+        "fin": 5.924
+      },
+      {
+        "p": "que",
+        "inicio": 5.924,
+        "fin": 6.142
+      },
+      {
+        "p": "los",
+        "inicio": 6.142,
+        "fin": 6.36
+      },
+      {
+        "p": "conejos",
+        "inicio": 6.36,
+        "fin": 6.796
+      },
+      {
+        "p": "cultivan",
+        "inicio": 6.796,
+        "fin": 7.287
+      },
+      {
+        "p": "zanahorias.",
+        "inicio": 7.287,
+        "fin": 7.887
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Que la policía es cosa de búfalos, rinocerontes y elefantes.",
+    "inicio": 8.057,
+    "fin": 11.385,
+    "palabras": [
+      {
+        "p": "Que",
+        "inicio": 8.107,
+        "fin": 8.326
+      },
+      {
+        "p": "la",
+        "inicio": 8.326,
+        "fin": 8.49
+      },
+      {
+        "p": "policía",
+        "inicio": 8.49,
+        "fin": 8.927
+      },
+      {
+        "p": "es",
+        "inicio": 8.927,
+        "fin": 9.091
+      },
+      {
+        "p": "cosa",
+        "inicio": 9.091,
+        "fin": 9.365
+      },
+      {
+        "p": "de",
+        "inicio": 9.365,
+        "fin": 9.529
+      },
+      {
+        "p": "búfalos,",
+        "inicio": 9.529,
+        "fin": 9.967
+      },
+      {
+        "p": "rinocerontes",
+        "inicio": 9.967,
+        "fin": 10.678
+      },
+      {
+        "p": "y",
+        "inicio": 10.678,
+        "fin": 10.788
+      },
+      {
+        "p": "elefantes.",
+        "inicio": 10.788,
+        "fin": 11.335
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Tú entrenas igual, cae tras caída, hasta que te gradúas primera.",
+    "inicio": 11.505,
+    "fin": 14.875,
+    "palabras": [
+      {
+        "p": "Tú",
+        "inicio": 11.555,
+        "fin": 11.713
+      },
+      {
+        "p": "entrenas",
+        "inicio": 11.713,
+        "fin": 12.188
+      },
+      {
+        "p": "igual,",
+        "inicio": 12.188,
+        "fin": 12.504
+      },
+      {
+        "p": "cae",
+        "inicio": 12.504,
+        "fin": 12.715
+      },
+      {
+        "p": "tras",
+        "inicio": 12.715,
+        "fin": 12.979
+      },
+      {
+        "p": "caída,",
+        "inicio": 12.979,
+        "fin": 13.296
+      },
+      {
+        "p": "hasta",
+        "inicio": 13.296,
+        "fin": 13.612
+      },
+      {
+        "p": "que",
+        "inicio": 13.612,
+        "fin": 13.823
+      },
+      {
+        "p": "te",
+        "inicio": 13.823,
+        "fin": 13.981
+      },
+      {
+        "p": "gradúas",
+        "inicio": 13.981,
+        "fin": 14.403
+      },
+      {
+        "p": "primera.",
+        "inicio": 14.403,
+        "fin": 14.825
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Te subes a un tren y llegas a una ciudad gigante.",
+    "inicio": 14.995,
+    "fin": 17.875,
+    "palabras": [
+      {
+        "p": "Te",
+        "inicio": 15.045,
+        "fin": 15.216
+      },
+      {
+        "p": "subes",
+        "inicio": 15.216,
+        "fin": 15.556
+      },
+      {
+        "p": "a",
+        "inicio": 15.556,
+        "fin": 15.669
+      },
+      {
+        "p": "un",
+        "inicio": 15.669,
+        "fin": 15.84
+      },
+      {
+        "p": "tren",
+        "inicio": 15.84,
+        "fin": 16.123
+      },
+      {
+        "p": "y",
+        "inicio": 16.123,
+        "fin": 16.237
+      },
+      {
+        "p": "llegas",
+        "inicio": 16.237,
+        "fin": 16.634
+      },
+      {
+        "p": "a",
+        "inicio": 16.634,
+        "fin": 16.747
+      },
+      {
+        "p": "una",
+        "inicio": 16.747,
+        "fin": 16.974
+      },
+      {
+        "p": "ciudad",
+        "inicio": 16.974,
+        "fin": 17.371
+      },
+      {
+        "p": "gigante.",
+        "inicio": 17.371,
+        "fin": 17.825
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Ahí leones, ratones y jirafas viven juntos, cada uno en su barrio.",
+    "inicio": 17.995,
+    "fin": 21.729,
+    "palabras": [
+      {
+        "p": "Ahí",
+        "inicio": 18.045,
+        "fin": 18.272
+      },
+      {
+        "p": "leones,",
+        "inicio": 18.272,
+        "fin": 18.67
+      },
+      {
+        "p": "ratones",
+        "inicio": 18.67,
+        "fin": 19.124
+      },
+      {
+        "p": "y",
+        "inicio": 19.124,
+        "fin": 19.238
+      },
+      {
+        "p": "jirafas",
+        "inicio": 19.238,
+        "fin": 19.692
+      },
+      {
+        "p": "viven",
+        "inicio": 19.692,
+        "fin": 20.032
+      },
+      {
+        "p": "juntos,",
+        "inicio": 20.032,
+        "fin": 20.43
+      },
+      {
+        "p": "cada",
+        "inicio": 20.43,
+        "fin": 20.714
+      },
+      {
+        "p": "uno",
+        "inicio": 20.714,
+        "fin": 20.941
+      },
+      {
+        "p": "en",
+        "inicio": 20.941,
+        "fin": 21.111
+      },
+      {
+        "p": "su",
+        "inicio": 21.111,
+        "fin": 21.281
+      },
+      {
+        "p": "barrio.",
+        "inicio": 21.281,
+        "fin": 21.679
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Pero un día…",
+    "inicio": 21.849,
+    "fin": 22.659,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 21.899,
+        "fin": 22.195
+      },
+      {
+        "p": "un",
+        "inicio": 22.195,
+        "fin": 22.372
+      },
+      {
+        "p": "día…",
+        "inicio": 22.372,
+        "fin": 22.609
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "tu jefe, un búfalo enorme, te manda a poner multas.",
+    "inicio": 23.009,
+    "fin": 25.932,
+    "palabras": [
+      {
+        "p": "tu",
+        "inicio": 23.059,
+        "fin": 23.232
+      },
+      {
+        "p": "jefe,",
+        "inicio": 23.232,
+        "fin": 23.52
+      },
+      {
+        "p": "un",
+        "inicio": 23.52,
+        "fin": 23.693
+      },
+      {
+        "p": "búfalo",
+        "inicio": 23.693,
+        "fin": 24.096
+      },
+      {
+        "p": "enorme,",
+        "inicio": 24.096,
+        "fin": 24.499
+      },
+      {
+        "p": "te",
+        "inicio": 24.499,
+        "fin": 24.672
+      },
+      {
+        "p": "manda",
+        "inicio": 24.672,
+        "fin": 25.018
+      },
+      {
+        "p": "a",
+        "inicio": 25.018,
+        "fin": 25.133
+      },
+      {
+        "p": "poner",
+        "inicio": 25.133,
+        "fin": 25.479
+      },
+      {
+        "p": "multas.",
+        "inicio": 25.479,
+        "fin": 25.882
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Ni un solo caso real.",
+    "inicio": 26.052,
+    "fin": 27.567,
+    "palabras": [
+      {
+        "p": "Ni",
+        "inicio": 26.102,
+        "fin": 26.304
+      },
+      {
+        "p": "un",
+        "inicio": 26.304,
+        "fin": 26.506
+      },
+      {
+        "p": "solo",
+        "inicio": 26.506,
+        "fin": 26.843
+      },
+      {
+        "p": "caso",
+        "inicio": 26.843,
+        "fin": 27.18
+      },
+      {
+        "p": "real.",
+        "inicio": 27.18,
+        "fin": 27.517
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Y lo peor es que un zorro simpático te engaña en tu primera mañana.",
+    "inicio": 27.687,
+    "fin": 31.271,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 27.737,
+        "fin": 27.841
+      },
+      {
+        "p": "lo",
+        "inicio": 27.841,
+        "fin": 27.997
+      },
+      {
+        "p": "peor",
+        "inicio": 27.997,
+        "fin": 28.257
+      },
+      {
+        "p": "es",
+        "inicio": 28.257,
+        "fin": 28.413
+      },
+      {
+        "p": "que",
+        "inicio": 28.413,
+        "fin": 28.621
+      },
+      {
+        "p": "un",
+        "inicio": 28.621,
+        "fin": 28.777
+      },
+      {
+        "p": "zorro",
+        "inicio": 28.777,
+        "fin": 29.089
+      },
+      {
+        "p": "simpático",
+        "inicio": 29.089,
+        "fin": 29.609
+      },
+      {
+        "p": "te",
+        "inicio": 29.609,
+        "fin": 29.765
+      },
+      {
+        "p": "engaña",
+        "inicio": 29.765,
+        "fin": 30.129
+      },
+      {
+        "p": "en",
+        "inicio": 30.129,
+        "fin": 30.285
+      },
+      {
+        "p": "tu",
+        "inicio": 30.285,
+        "fin": 30.441
+      },
+      {
+        "p": "primera",
+        "inicio": 30.441,
+        "fin": 30.857
+      },
+      {
+        "p": "mañana.",
+        "inicio": 30.857,
+        "fin": 31.221
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Te deja como una novata ingenua frente a toda la calle.",
+    "inicio": 31.391,
+    "fin": 34.441,
+    "palabras": [
+      {
+        "p": "Te",
+        "inicio": 31.441,
+        "fin": 31.602
+      },
+      {
+        "p": "deja",
+        "inicio": 31.602,
+        "fin": 31.87
+      },
+      {
+        "p": "como",
+        "inicio": 31.87,
+        "fin": 32.138
+      },
+      {
+        "p": "una",
+        "inicio": 32.138,
+        "fin": 32.353
+      },
+      {
+        "p": "novata",
+        "inicio": 32.353,
+        "fin": 32.728
+      },
+      {
+        "p": "ingenua",
+        "inicio": 32.728,
+        "fin": 33.157
+      },
+      {
+        "p": "frente",
+        "inicio": 33.157,
+        "fin": 33.533
+      },
+      {
+        "p": "a",
+        "inicio": 33.533,
+        "fin": 33.64
+      },
+      {
+        "p": "toda",
+        "inicio": 33.64,
+        "fin": 33.908
+      },
+      {
+        "p": "la",
+        "inicio": 33.908,
+        "fin": 34.069
+      },
+      {
+        "p": "calle.",
+        "inicio": 34.069,
+        "fin": 34.391
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Entonces haces algo arriesgado.",
+    "inicio": 34.561,
+    "fin": 36.695,
+    "palabras": [
+      {
+        "p": "Entonces",
+        "inicio": 34.611,
+        "fin": 35.202
+      },
+      {
+        "p": "haces",
+        "inicio": 35.202,
+        "fin": 35.595
+      },
+      {
+        "p": "algo",
+        "inicio": 35.595,
+        "fin": 35.923
+      },
+      {
+        "p": "arriesgado.",
+        "inicio": 35.923,
+        "fin": 36.645
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Te ofreces para buscar a un ciudadano que lleva días desaparecido.",
+    "inicio": 36.815,
+    "fin": 40.697,
+    "palabras": [
+      {
+        "p": "Te",
+        "inicio": 36.865,
+        "fin": 37.037
+      },
+      {
+        "p": "ofreces",
+        "inicio": 37.037,
+        "fin": 37.495
+      },
+      {
+        "p": "para",
+        "inicio": 37.495,
+        "fin": 37.782
+      },
+      {
+        "p": "buscar",
+        "inicio": 37.782,
+        "fin": 38.183
+      },
+      {
+        "p": "a",
+        "inicio": 38.183,
+        "fin": 38.297
+      },
+      {
+        "p": "un",
+        "inicio": 38.297,
+        "fin": 38.469
+      },
+      {
+        "p": "ciudadano",
+        "inicio": 38.469,
+        "fin": 39.043
+      },
+      {
+        "p": "que",
+        "inicio": 39.043,
+        "fin": 39.272
+      },
+      {
+        "p": "lleva",
+        "inicio": 39.272,
+        "fin": 39.616
+      },
+      {
+        "p": "días",
+        "inicio": 39.616,
+        "fin": 39.902
+      },
+      {
+        "p": "desaparecido.",
+        "inicio": 39.902,
+        "fin": 40.647
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "El jefe acepta, con una condición: tienes cuarenta y ocho horas.",
+    "inicio": 40.817,
+    "fin": 44.487,
+    "palabras": [
+      {
+        "p": "El",
+        "inicio": 40.867,
+        "fin": 41.04
+      },
+      {
+        "p": "jefe",
+        "inicio": 41.04,
+        "fin": 41.328
+      },
+      {
+        "p": "acepta,",
+        "inicio": 41.328,
+        "fin": 41.731
+      },
+      {
+        "p": "con",
+        "inicio": 41.731,
+        "fin": 41.961
+      },
+      {
+        "p": "una",
+        "inicio": 41.961,
+        "fin": 42.191
+      },
+      {
+        "p": "condición:",
+        "inicio": 42.191,
+        "fin": 42.767
+      },
+      {
+        "p": "tienes",
+        "inicio": 42.767,
+        "fin": 43.17
+      },
+      {
+        "p": "cuarenta",
+        "inicio": 43.17,
+        "fin": 43.688
+      },
+      {
+        "p": "y",
+        "inicio": 43.688,
+        "fin": 43.803
+      },
+      {
+        "p": "ocho",
+        "inicio": 43.803,
+        "fin": 44.091
+      },
+      {
+        "p": "horas.",
+        "inicio": 44.091,
+        "fin": 44.437
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Si fallas, entregas tu placa.",
+    "inicio": 44.607,
+    "fin": 46.42,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 44.657,
+        "fin": 44.84
+      },
+      {
+        "p": "fallas,",
+        "inicio": 44.84,
+        "fin": 45.269
+      },
+      {
+        "p": "entregas",
+        "inicio": 45.269,
+        "fin": 45.819
+      },
+      {
+        "p": "tu",
+        "inicio": 45.819,
+        "fin": 46.003
+      },
+      {
+        "p": "placa.",
+        "inicio": 46.003,
+        "fin": 46.37
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Lo que no sabes es que la única pista lleva al zorro que te estafó.",
+    "inicio": 46.54,
+    "fin": 50.145,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 46.59,
+        "fin": 46.747
+      },
+      {
+        "p": "que",
+        "inicio": 46.747,
+        "fin": 46.956
+      },
+      {
+        "p": "no",
+        "inicio": 46.956,
+        "fin": 47.113
+      },
+      {
+        "p": "sabes",
+        "inicio": 47.113,
+        "fin": 47.427
+      },
+      {
+        "p": "es",
+        "inicio": 47.427,
+        "fin": 47.584
+      },
+      {
+        "p": "que",
+        "inicio": 47.584,
+        "fin": 47.793
+      },
+      {
+        "p": "la",
+        "inicio": 47.793,
+        "fin": 47.95
+      },
+      {
+        "p": "única",
+        "inicio": 47.95,
+        "fin": 48.264
+      },
+      {
+        "p": "pista",
+        "inicio": 48.264,
+        "fin": 48.578
+      },
+      {
+        "p": "lleva",
+        "inicio": 48.578,
+        "fin": 48.892
+      },
+      {
+        "p": "al",
+        "inicio": 48.892,
+        "fin": 49.049
+      },
+      {
+        "p": "zorro",
+        "inicio": 49.049,
+        "fin": 49.363
+      },
+      {
+        "p": "que",
+        "inicio": 49.363,
+        "fin": 49.572
+      },
+      {
+        "p": "te",
+        "inicio": 49.572,
+        "fin": 49.729
+      },
+      {
+        "p": "estafó.",
+        "inicio": 49.729,
+        "fin": 50.095
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "Y él no tiene ganas de ayudarte.",
+    "inicio": 50.265,
+    "fin": 52.185,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 50.315,
+        "fin": 50.429
+      },
+      {
+        "p": "él",
+        "inicio": 50.429,
+        "fin": 50.6
+      },
+      {
+        "p": "no",
+        "inicio": 50.6,
+        "fin": 50.77
+      },
+      {
+        "p": "tiene",
+        "inicio": 50.77,
+        "fin": 51.112
+      },
+      {
+        "p": "ganas",
+        "inicio": 51.112,
+        "fin": 51.453
+      },
+      {
+        "p": "de",
+        "inicio": 51.453,
+        "fin": 51.623
+      },
+      {
+        "p": "ayudarte.",
+        "inicio": 51.623,
+        "fin": 52.135
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Así que lo grabas confesando un fraude con tu lápiz zanahoria.",
+    "inicio": 52.305,
+    "fin": 55.612,
+    "palabras": [
+      {
+        "p": "Así",
+        "inicio": 52.355,
+        "fin": 52.562
+      },
+      {
+        "p": "que",
+        "inicio": 52.562,
+        "fin": 52.769
+      },
+      {
+        "p": "lo",
+        "inicio": 52.769,
+        "fin": 52.924
+      },
+      {
+        "p": "grabas",
+        "inicio": 52.924,
+        "fin": 53.286
+      },
+      {
+        "p": "confesando",
+        "inicio": 53.286,
+        "fin": 53.855
+      },
+      {
+        "p": "un",
+        "inicio": 53.855,
+        "fin": 54.01
+      },
+      {
+        "p": "fraude",
+        "inicio": 54.01,
+        "fin": 54.372
+      },
+      {
+        "p": "con",
+        "inicio": 54.372,
+        "fin": 54.579
+      },
+      {
+        "p": "tu",
+        "inicio": 54.579,
+        "fin": 54.734
+      },
+      {
+        "p": "lápiz",
+        "inicio": 54.734,
+        "fin": 55.045
+      },
+      {
+        "p": "zanahoria.",
+        "inicio": 55.045,
+        "fin": 55.562
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "texto": "Ahora es tu compañero a la fuerza.",
+    "inicio": 55.732,
+    "fin": 57.652,
+    "palabras": [
+      {
+        "p": "Ahora",
+        "inicio": 55.782,
+        "fin": 56.103
+      },
+      {
+        "p": "es",
+        "inicio": 56.103,
+        "fin": 56.264
+      },
+      {
+        "p": "tu",
+        "inicio": 56.264,
+        "fin": 56.424
+      },
+      {
+        "p": "compañero",
+        "inicio": 56.424,
+        "fin": 56.96
+      },
+      {
+        "p": "a",
+        "inicio": 56.96,
+        "fin": 57.067
+      },
+      {
+        "p": "la",
+        "inicio": 57.067,
+        "fin": 57.227
+      },
+      {
+        "p": "fuerza.",
+        "inicio": 57.227,
+        "fin": 57.602
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "texto": "Juntos recorren la selva tropical, el barrio helado y una oficina con perezosos lentísimos.",
+    "inicio": 57.772,
+    "fin": 62.892,
+    "palabras": [
+      {
+        "p": "Juntos",
+        "inicio": 57.822,
+        "fin": 58.212
+      },
+      {
+        "p": "recorren",
+        "inicio": 58.212,
+        "fin": 58.714
+      },
+      {
+        "p": "la",
+        "inicio": 58.714,
+        "fin": 58.882
+      },
+      {
+        "p": "selva",
+        "inicio": 58.882,
+        "fin": 59.216
+      },
+      {
+        "p": "tropical,",
+        "inicio": 59.216,
+        "fin": 59.718
+      },
+      {
+        "p": "el",
+        "inicio": 59.718,
+        "fin": 59.886
+      },
+      {
+        "p": "barrio",
+        "inicio": 59.886,
+        "fin": 60.276
+      },
+      {
+        "p": "helado",
+        "inicio": 60.276,
+        "fin": 60.667
+      },
+      {
+        "p": "y",
+        "inicio": 60.667,
+        "fin": 60.778
+      },
+      {
+        "p": "una",
+        "inicio": 60.778,
+        "fin": 61.001
+      },
+      {
+        "p": "oficina",
+        "inicio": 61.001,
+        "fin": 61.448
+      },
+      {
+        "p": "con",
+        "inicio": 61.448,
+        "fin": 61.671
+      },
+      {
+        "p": "perezosos",
+        "inicio": 61.671,
+        "fin": 62.228
+      },
+      {
+        "p": "lentísimos.",
+        "inicio": 62.228,
+        "fin": 62.842
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "texto": "Cada pista abre otra puerta más extraña.",
+    "inicio": 63.012,
+    "fin": 65.508,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 63.062,
+        "fin": 63.362
+      },
+      {
+        "p": "pista",
+        "inicio": 63.362,
+        "fin": 63.721
+      },
+      {
+        "p": "abre",
+        "inicio": 63.721,
+        "fin": 64.02
+      },
+      {
+        "p": "otra",
+        "inicio": 64.02,
+        "fin": 64.32
+      },
+      {
+        "p": "puerta",
+        "inicio": 64.32,
+        "fin": 64.739
+      },
+      {
+        "p": "más",
+        "inicio": 64.739,
+        "fin": 64.979
+      },
+      {
+        "p": "extraña.",
+        "inicio": 64.979,
+        "fin": 65.458
+      }
+    ]
+  },
+  {
+    "n": 23,
+    "texto": "Y justo cuando encuentran a un chofer que vio algo…",
+    "inicio": 65.628,
+    "fin": 68.38,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 65.678,
+        "fin": 65.782
+      },
+      {
+        "p": "justo",
+        "inicio": 65.782,
+        "fin": 66.094
+      },
+      {
+        "p": "cuando",
+        "inicio": 66.094,
+        "fin": 66.458
+      },
+      {
+        "p": "encuentran",
+        "inicio": 66.458,
+        "fin": 67.03
+      },
+      {
+        "p": "a",
+        "inicio": 67.03,
+        "fin": 67.134
+      },
+      {
+        "p": "un",
+        "inicio": 67.134,
+        "fin": 67.29
+      },
+      {
+        "p": "chofer",
+        "inicio": 67.29,
+        "fin": 67.654
+      },
+      {
+        "p": "que",
+        "inicio": 67.654,
+        "fin": 67.862
+      },
+      {
+        "p": "vio",
+        "inicio": 67.862,
+        "fin": 68.07
+      },
+      {
+        "p": "algo…",
+        "inicio": 68.07,
+        "fin": 68.33
+      }
+    ]
+  },
+  {
+    "n": 24,
+    "texto": "él empieza a cambiar.",
+    "inicio": 68.73,
+    "fin": 70.031,
+    "palabras": [
+      {
+        "p": "él",
+        "inicio": 68.78,
+        "fin": 68.952
+      },
+      {
+        "p": "empieza",
+        "inicio": 68.952,
+        "fin": 69.409
+      },
+      {
+        "p": "a",
+        "inicio": 69.409,
+        "fin": 69.524
+      },
+      {
+        "p": "cambiar.",
+        "inicio": 69.524,
+        "fin": 69.981
+      }
+    ]
+  },
+  {
+    "n": 25,
+    "texto": "Sus ojos se ponen raros y deja de hablar como persona.",
+    "inicio": 70.151,
+    "fin": 73.245,
+    "palabras": [
+      {
+        "p": "Sus",
+        "inicio": 70.201,
+        "fin": 70.423
+      },
+      {
+        "p": "ojos",
+        "inicio": 70.423,
+        "fin": 70.7
+      },
+      {
+        "p": "se",
+        "inicio": 70.7,
+        "fin": 70.867
+      },
+      {
+        "p": "ponen",
+        "inicio": 70.867,
+        "fin": 71.199
+      },
+      {
+        "p": "raros",
+        "inicio": 71.199,
+        "fin": 71.532
+      },
+      {
+        "p": "y",
+        "inicio": 71.532,
+        "fin": 71.643
+      },
+      {
+        "p": "deja",
+        "inicio": 71.643,
+        "fin": 71.92
+      },
+      {
+        "p": "de",
+        "inicio": 71.92,
+        "fin": 72.086
+      },
+      {
+        "p": "hablar",
+        "inicio": 72.086,
+        "fin": 72.474
+      },
+      {
+        "p": "como",
+        "inicio": 72.474,
+        "fin": 72.751
+      },
+      {
+        "p": "persona.",
+        "inicio": 72.751,
+        "fin": 73.195
+      }
+    ]
+  },
+  {
+    "n": 26,
+    "texto": "Se trata de Zootopia, una ciudad donde cualquiera puede ser lo que quiera…",
+    "inicio": 73.365,
+    "fin": 77.29,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 73.415,
+        "fin": 73.572
+      },
+      {
+        "p": "trata",
+        "inicio": 73.572,
+        "fin": 73.886
+      },
+      {
+        "p": "de",
+        "inicio": 73.886,
+        "fin": 74.043
+      },
+      {
+        "p": "Zootopia,",
+        "inicio": 74.043,
+        "fin": 74.515
+      },
+      {
+        "p": "una",
+        "inicio": 74.515,
+        "fin": 74.725
+      },
+      {
+        "p": "ciudad",
+        "inicio": 74.725,
+        "fin": 75.092
+      },
+      {
+        "p": "donde",
+        "inicio": 75.092,
+        "fin": 75.406
+      },
+      {
+        "p": "cualquiera",
+        "inicio": 75.406,
+        "fin": 75.982
+      },
+      {
+        "p": "puede",
+        "inicio": 75.982,
+        "fin": 76.297
+      },
+      {
+        "p": "ser",
+        "inicio": 76.297,
+        "fin": 76.506
+      },
+      {
+        "p": "lo",
+        "inicio": 76.506,
+        "fin": 76.664
+      },
+      {
+        "p": "que",
+        "inicio": 76.664,
+        "fin": 76.873
+      },
+      {
+        "p": "quiera…",
+        "inicio": 76.873,
+        "fin": 77.24
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "texto": "o eso dicen.",
+    "inicio": 77.64,
+    "fin": 78.643,
+    "palabras": [
+      {
+        "p": "o",
+        "inicio": 77.69,
+        "fin": 77.84
+      },
+      {
+        "p": "eso",
+        "inicio": 77.84,
+        "fin": 78.141
+      },
+      {
+        "p": "dicen.",
+        "inicio": 78.141,
+        "fin": 78.593
+      }
+    ]
+  },
+  {
+    "n": 28,
+    "texto": "Si fueras tú, ¿confiarías en el zorro que te engañó, o resolverías el caso sola?",
+    "inicio": 78.763,
+    "fin": 83.221,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 78.813,
+        "fin": 78.982
+      },
+      {
+        "p": "fueras",
+        "inicio": 78.982,
+        "fin": 79.379
+      },
+      {
+        "p": "tú,",
+        "inicio": 79.379,
+        "fin": 79.549
+      },
+      {
+        "p": "¿confiarías",
+        "inicio": 79.549,
+        "fin": 80.171
+      },
+      {
+        "p": "en",
+        "inicio": 80.171,
+        "fin": 80.341
+      },
+      {
+        "p": "el",
+        "inicio": 80.341,
+        "fin": 80.511
+      },
+      {
+        "p": "zorro",
+        "inicio": 80.511,
+        "fin": 80.85
+      },
+      {
+        "p": "que",
+        "inicio": 80.85,
+        "fin": 81.077
+      },
+      {
+        "p": "te",
+        "inicio": 81.077,
+        "fin": 81.247
+      },
+      {
+        "p": "engañó,",
+        "inicio": 81.247,
+        "fin": 81.643
+      },
+      {
+        "p": "o",
+        "inicio": 81.643,
+        "fin": 81.756
+      },
+      {
+        "p": "resolverías",
+        "inicio": 81.756,
+        "fin": 82.435
+      },
+      {
+        "p": "el",
+        "inicio": 82.435,
+        "fin": 82.605
+      },
+      {
+        "p": "caso",
+        "inicio": 82.605,
+        "fin": 82.888
+      },
+      {
+        "p": "sola?",
+        "inicio": 82.888,
+        "fin": 83.171
+      }
+    ]
+  }
+]

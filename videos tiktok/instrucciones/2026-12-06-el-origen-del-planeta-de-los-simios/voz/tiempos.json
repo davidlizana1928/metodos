@@ -1,0 +1,1647 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que eres un chimpancé…",
+    "inicio": 0.0,
+    "fin": 1.877,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.524
+      },
+      {
+        "p": "que",
+        "inicio": 0.524,
+        "fin": 0.761
+      },
+      {
+        "p": "eres",
+        "inicio": 0.761,
+        "fin": 1.057
+      },
+      {
+        "p": "un",
+        "inicio": 1.057,
+        "fin": 1.235
+      },
+      {
+        "p": "chimpancé…",
+        "inicio": 1.235,
+        "fin": 1.827
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "que piensa mejor que cualquier humano.",
+    "inicio": 2.227,
+    "fin": 4.361,
+    "palabras": [
+      {
+        "p": "que",
+        "inicio": 2.277,
+        "fin": 2.491
+      },
+      {
+        "p": "piensa",
+        "inicio": 2.491,
+        "fin": 2.866
+      },
+      {
+        "p": "mejor",
+        "inicio": 2.866,
+        "fin": 3.187
+      },
+      {
+        "p": "que",
+        "inicio": 3.187,
+        "fin": 3.401
+      },
+      {
+        "p": "cualquier",
+        "inicio": 3.401,
+        "fin": 3.936
+      },
+      {
+        "p": "humano.",
+        "inicio": 3.936,
+        "fin": 4.311
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Naciste en un laboratorio de San Francisco.",
+    "inicio": 4.481,
+    "fin": 7.041,
+    "palabras": [
+      {
+        "p": "Naciste",
+        "inicio": 4.531,
+        "fin": 4.988
+      },
+      {
+        "p": "en",
+        "inicio": 4.988,
+        "fin": 5.16
+      },
+      {
+        "p": "un",
+        "inicio": 5.16,
+        "fin": 5.332
+      },
+      {
+        "p": "laboratorio",
+        "inicio": 5.332,
+        "fin": 6.018
+      },
+      {
+        "p": "de",
+        "inicio": 6.018,
+        "fin": 6.19
+      },
+      {
+        "p": "San",
+        "inicio": 6.19,
+        "fin": 6.419
+      },
+      {
+        "p": "Francisco.",
+        "inicio": 6.419,
+        "fin": 6.991
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Ahí prueban un remedio nuevo contra el Alzheimer.",
+    "inicio": 7.161,
+    "fin": 9.742,
+    "palabras": [
+      {
+        "p": "Ahí",
+        "inicio": 7.211,
+        "fin": 7.413
+      },
+      {
+        "p": "prueban",
+        "inicio": 7.413,
+        "fin": 7.818
+      },
+      {
+        "p": "un",
+        "inicio": 7.818,
+        "fin": 7.97
+      },
+      {
+        "p": "remedio",
+        "inicio": 7.97,
+        "fin": 8.375
+      },
+      {
+        "p": "nuevo",
+        "inicio": 8.375,
+        "fin": 8.679
+      },
+      {
+        "p": "contra",
+        "inicio": 8.679,
+        "fin": 9.034
+      },
+      {
+        "p": "el",
+        "inicio": 9.034,
+        "fin": 9.186
+      },
+      {
+        "p": "Alzheimer.",
+        "inicio": 9.186,
+        "fin": 9.692
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Tu madre lo recibió antes de que nacieras.",
+    "inicio": 9.862,
+    "fin": 12.23,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 9.912,
+        "fin": 10.074
+      },
+      {
+        "p": "madre",
+        "inicio": 10.074,
+        "fin": 10.398
+      },
+      {
+        "p": "lo",
+        "inicio": 10.398,
+        "fin": 10.56
+      },
+      {
+        "p": "recibió",
+        "inicio": 10.56,
+        "fin": 10.992
+      },
+      {
+        "p": "antes",
+        "inicio": 10.992,
+        "fin": 11.316
+      },
+      {
+        "p": "de",
+        "inicio": 11.316,
+        "fin": 11.478
+      },
+      {
+        "p": "que",
+        "inicio": 11.478,
+        "fin": 11.694
+      },
+      {
+        "p": "nacieras.",
+        "inicio": 11.694,
+        "fin": 12.18
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Por eso el remedio ya está en tu cerebro.",
+    "inicio": 12.35,
+    "fin": 14.654,
+    "palabras": [
+      {
+        "p": "Por",
+        "inicio": 12.4,
+        "fin": 12.615
+      },
+      {
+        "p": "eso",
+        "inicio": 12.615,
+        "fin": 12.83
+      },
+      {
+        "p": "el",
+        "inicio": 12.83,
+        "fin": 12.991
+      },
+      {
+        "p": "remedio",
+        "inicio": 12.991,
+        "fin": 13.421
+      },
+      {
+        "p": "ya",
+        "inicio": 13.421,
+        "fin": 13.583
+      },
+      {
+        "p": "está",
+        "inicio": 13.583,
+        "fin": 13.851
+      },
+      {
+        "p": "en",
+        "inicio": 13.851,
+        "fin": 14.013
+      },
+      {
+        "p": "tu",
+        "inicio": 14.013,
+        "fin": 14.174
+      },
+      {
+        "p": "cerebro.",
+        "inicio": 14.174,
+        "fin": 14.604
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Pero un día…",
+    "inicio": 14.774,
+    "fin": 15.585,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 14.824,
+        "fin": 15.12
+      },
+      {
+        "p": "un",
+        "inicio": 15.12,
+        "fin": 15.298
+      },
+      {
+        "p": "día…",
+        "inicio": 15.298,
+        "fin": 15.535
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "el ensayo se cancela y ordenan sacrificar a todos los chimpancés.",
+    "inicio": 15.935,
+    "fin": 19.796,
+    "palabras": [
+      {
+        "p": "el",
+        "inicio": 15.985,
+        "fin": 16.158
+      },
+      {
+        "p": "ensayo",
+        "inicio": 16.158,
+        "fin": 16.563
+      },
+      {
+        "p": "se",
+        "inicio": 16.563,
+        "fin": 16.737
+      },
+      {
+        "p": "cancela",
+        "inicio": 16.737,
+        "fin": 17.2
+      },
+      {
+        "p": "y",
+        "inicio": 17.2,
+        "fin": 17.316
+      },
+      {
+        "p": "ordenan",
+        "inicio": 17.316,
+        "fin": 17.779
+      },
+      {
+        "p": "sacrificar",
+        "inicio": 17.779,
+        "fin": 18.415
+      },
+      {
+        "p": "a",
+        "inicio": 18.415,
+        "fin": 18.531
+      },
+      {
+        "p": "todos",
+        "inicio": 18.531,
+        "fin": 18.878
+      },
+      {
+        "p": "los",
+        "inicio": 18.878,
+        "fin": 19.109
+      },
+      {
+        "p": "chimpancés.",
+        "inicio": 19.109,
+        "fin": 19.746
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Un científico no lo soporta y te esconde en una caja.",
+    "inicio": 19.916,
+    "fin": 22.967,
+    "palabras": [
+      {
+        "p": "Un",
+        "inicio": 19.966,
+        "fin": 20.133
+      },
+      {
+        "p": "científico",
+        "inicio": 20.133,
+        "fin": 20.745
+      },
+      {
+        "p": "no",
+        "inicio": 20.745,
+        "fin": 20.912
+      },
+      {
+        "p": "lo",
+        "inicio": 20.912,
+        "fin": 21.079
+      },
+      {
+        "p": "soporta",
+        "inicio": 21.079,
+        "fin": 21.525
+      },
+      {
+        "p": "y",
+        "inicio": 21.525,
+        "fin": 21.636
+      },
+      {
+        "p": "te",
+        "inicio": 21.636,
+        "fin": 21.803
+      },
+      {
+        "p": "esconde",
+        "inicio": 21.803,
+        "fin": 22.249
+      },
+      {
+        "p": "en",
+        "inicio": 22.249,
+        "fin": 22.416
+      },
+      {
+        "p": "una",
+        "inicio": 22.416,
+        "fin": 22.638
+      },
+      {
+        "p": "caja.",
+        "inicio": 22.638,
+        "fin": 22.917
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Te lleva a su casa, con su padre enfermo.",
+    "inicio": 23.087,
+    "fin": 25.369,
+    "palabras": [
+      {
+        "p": "Te",
+        "inicio": 23.137,
+        "fin": 23.3
+      },
+      {
+        "p": "lleva",
+        "inicio": 23.3,
+        "fin": 23.628
+      },
+      {
+        "p": "a",
+        "inicio": 23.628,
+        "fin": 23.737
+      },
+      {
+        "p": "su",
+        "inicio": 23.737,
+        "fin": 23.901
+      },
+      {
+        "p": "casa,",
+        "inicio": 23.901,
+        "fin": 24.173
+      },
+      {
+        "p": "con",
+        "inicio": 24.173,
+        "fin": 24.392
+      },
+      {
+        "p": "su",
+        "inicio": 24.392,
+        "fin": 24.555
+      },
+      {
+        "p": "padre",
+        "inicio": 24.555,
+        "fin": 24.883
+      },
+      {
+        "p": "enfermo.",
+        "inicio": 24.883,
+        "fin": 25.319
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Ahí creces como uno más de la familia.",
+    "inicio": 25.489,
+    "fin": 27.601,
+    "palabras": [
+      {
+        "p": "Ahí",
+        "inicio": 25.539,
+        "fin": 25.751
+      },
+      {
+        "p": "creces",
+        "inicio": 25.751,
+        "fin": 26.122
+      },
+      {
+        "p": "como",
+        "inicio": 26.122,
+        "fin": 26.386
+      },
+      {
+        "p": "uno",
+        "inicio": 26.386,
+        "fin": 26.598
+      },
+      {
+        "p": "más",
+        "inicio": 26.598,
+        "fin": 26.81
+      },
+      {
+        "p": "de",
+        "inicio": 26.81,
+        "fin": 26.969
+      },
+      {
+        "p": "la",
+        "inicio": 26.969,
+        "fin": 27.128
+      },
+      {
+        "p": "familia.",
+        "inicio": 27.128,
+        "fin": 27.551
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Aprendes señas, resuelves juegos y comes en la mesa.",
+    "inicio": 27.721,
+    "fin": 30.601,
+    "palabras": [
+      {
+        "p": "Aprendes",
+        "inicio": 27.771,
+        "fin": 28.262
+      },
+      {
+        "p": "señas,",
+        "inicio": 28.262,
+        "fin": 28.589
+      },
+      {
+        "p": "resuelves",
+        "inicio": 28.589,
+        "fin": 29.134
+      },
+      {
+        "p": "juegos",
+        "inicio": 29.134,
+        "fin": 29.516
+      },
+      {
+        "p": "y",
+        "inicio": 29.516,
+        "fin": 29.625
+      },
+      {
+        "p": "comes",
+        "inicio": 29.625,
+        "fin": 29.952
+      },
+      {
+        "p": "en",
+        "inicio": 29.952,
+        "fin": 30.115
+      },
+      {
+        "p": "la",
+        "inicio": 30.115,
+        "fin": 30.279
+      },
+      {
+        "p": "mesa.",
+        "inicio": 30.279,
+        "fin": 30.551
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "A los tres años, resuelves acertijos que muchos adultos no resuelven.",
+    "inicio": 30.721,
+    "fin": 34.86,
+    "palabras": [
+      {
+        "p": "A",
+        "inicio": 30.771,
+        "fin": 30.89
+      },
+      {
+        "p": "los",
+        "inicio": 30.89,
+        "fin": 31.128
+      },
+      {
+        "p": "tres",
+        "inicio": 31.128,
+        "fin": 31.425
+      },
+      {
+        "p": "años,",
+        "inicio": 31.425,
+        "fin": 31.722
+      },
+      {
+        "p": "resuelves",
+        "inicio": 31.722,
+        "fin": 32.316
+      },
+      {
+        "p": "acertijos",
+        "inicio": 32.316,
+        "fin": 32.909
+      },
+      {
+        "p": "que",
+        "inicio": 32.909,
+        "fin": 33.147
+      },
+      {
+        "p": "muchos",
+        "inicio": 33.147,
+        "fin": 33.563
+      },
+      {
+        "p": "adultos",
+        "inicio": 33.563,
+        "fin": 34.038
+      },
+      {
+        "p": "no",
+        "inicio": 34.038,
+        "fin": 34.216
+      },
+      {
+        "p": "resuelven.",
+        "inicio": 34.216,
+        "fin": 34.81
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Y el científico hace algo prohibido.",
+    "inicio": 34.98,
+    "fin": 37.199,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 35.03,
+        "fin": 35.148
+      },
+      {
+        "p": "el",
+        "inicio": 35.148,
+        "fin": 35.324
+      },
+      {
+        "p": "científico",
+        "inicio": 35.324,
+        "fin": 35.972
+      },
+      {
+        "p": "hace",
+        "inicio": 35.972,
+        "fin": 36.266
+      },
+      {
+        "p": "algo",
+        "inicio": 36.266,
+        "fin": 36.56
+      },
+      {
+        "p": "prohibido.",
+        "inicio": 36.56,
+        "fin": 37.149
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Le da el mismo remedio a su padre.",
+    "inicio": 37.319,
+    "fin": 39.303,
+    "palabras": [
+      {
+        "p": "Le",
+        "inicio": 37.369,
+        "fin": 37.535
+      },
+      {
+        "p": "da",
+        "inicio": 37.535,
+        "fin": 37.701
+      },
+      {
+        "p": "el",
+        "inicio": 37.701,
+        "fin": 37.867
+      },
+      {
+        "p": "mismo",
+        "inicio": 37.867,
+        "fin": 38.2
+      },
+      {
+        "p": "remedio",
+        "inicio": 38.2,
+        "fin": 38.643
+      },
+      {
+        "p": "a",
+        "inicio": 38.643,
+        "fin": 38.754
+      },
+      {
+        "p": "su",
+        "inicio": 38.754,
+        "fin": 38.92
+      },
+      {
+        "p": "padre.",
+        "inicio": 38.92,
+        "fin": 39.253
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "El abuelo vuelve a tocar el piano.",
+    "inicio": 39.423,
+    "fin": 41.385,
+    "palabras": [
+      {
+        "p": "El",
+        "inicio": 39.473,
+        "fin": 39.637
+      },
+      {
+        "p": "abuelo",
+        "inicio": 39.637,
+        "fin": 40.021
+      },
+      {
+        "p": "vuelve",
+        "inicio": 40.021,
+        "fin": 40.404
+      },
+      {
+        "p": "a",
+        "inicio": 40.404,
+        "fin": 40.514
+      },
+      {
+        "p": "tocar",
+        "inicio": 40.514,
+        "fin": 40.842
+      },
+      {
+        "p": "el",
+        "inicio": 40.842,
+        "fin": 41.007
+      },
+      {
+        "p": "piano.",
+        "inicio": 41.007,
+        "fin": 41.335
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Vuelve a recordar tu nombre.",
+    "inicio": 41.505,
+    "fin": 43.148,
+    "palabras": [
+      {
+        "p": "Vuelve",
+        "inicio": 41.555,
+        "fin": 41.941
+      },
+      {
+        "p": "a",
+        "inicio": 41.941,
+        "fin": 42.051
+      },
+      {
+        "p": "recordar",
+        "inicio": 42.051,
+        "fin": 42.547
+      },
+      {
+        "p": "tu",
+        "inicio": 42.547,
+        "fin": 42.712
+      },
+      {
+        "p": "nombre.",
+        "inicio": 42.712,
+        "fin": 43.098
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "Y lo peor es que la enfermedad regresa, más fuerte que antes.",
+    "inicio": 43.268,
+    "fin": 46.425,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 43.318,
+        "fin": 43.42
+      },
+      {
+        "p": "lo",
+        "inicio": 43.42,
+        "fin": 43.573
+      },
+      {
+        "p": "peor",
+        "inicio": 43.573,
+        "fin": 43.828
+      },
+      {
+        "p": "es",
+        "inicio": 43.828,
+        "fin": 43.98
+      },
+      {
+        "p": "que",
+        "inicio": 43.98,
+        "fin": 44.184
+      },
+      {
+        "p": "la",
+        "inicio": 44.184,
+        "fin": 44.337
+      },
+      {
+        "p": "enfermedad",
+        "inicio": 44.337,
+        "fin": 44.898
+      },
+      {
+        "p": "regresa,",
+        "inicio": 44.898,
+        "fin": 45.305
+      },
+      {
+        "p": "más",
+        "inicio": 45.305,
+        "fin": 45.509
+      },
+      {
+        "p": "fuerte",
+        "inicio": 45.509,
+        "fin": 45.866
+      },
+      {
+        "p": "que",
+        "inicio": 45.866,
+        "fin": 46.07
+      },
+      {
+        "p": "antes.",
+        "inicio": 46.07,
+        "fin": 46.375
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Una mañana, el abuelo confundido sube al auto del vecino.",
+    "inicio": 46.545,
+    "fin": 49.617,
+    "palabras": [
+      {
+        "p": "Una",
+        "inicio": 46.595,
+        "fin": 46.808
+      },
+      {
+        "p": "mañana,",
+        "inicio": 46.808,
+        "fin": 47.179
+      },
+      {
+        "p": "el",
+        "inicio": 47.179,
+        "fin": 47.338
+      },
+      {
+        "p": "abuelo",
+        "inicio": 47.338,
+        "fin": 47.71
+      },
+      {
+        "p": "confundido",
+        "inicio": 47.71,
+        "fin": 48.294
+      },
+      {
+        "p": "sube",
+        "inicio": 48.294,
+        "fin": 48.559
+      },
+      {
+        "p": "al",
+        "inicio": 48.559,
+        "fin": 48.718
+      },
+      {
+        "p": "auto",
+        "inicio": 48.718,
+        "fin": 48.984
+      },
+      {
+        "p": "del",
+        "inicio": 48.984,
+        "fin": 49.196
+      },
+      {
+        "p": "vecino.",
+        "inicio": 49.196,
+        "fin": 49.567
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "texto": "El vecino le grita y lo empuja.",
+    "inicio": 49.737,
+    "fin": 51.551,
+    "palabras": [
+      {
+        "p": "El",
+        "inicio": 49.787,
+        "fin": 49.953
+      },
+      {
+        "p": "vecino",
+        "inicio": 49.953,
+        "fin": 50.34
+      },
+      {
+        "p": "le",
+        "inicio": 50.34,
+        "fin": 50.506
+      },
+      {
+        "p": "grita",
+        "inicio": 50.506,
+        "fin": 50.837
+      },
+      {
+        "p": "y",
+        "inicio": 50.837,
+        "fin": 50.948
+      },
+      {
+        "p": "lo",
+        "inicio": 50.948,
+        "fin": 51.114
+      },
+      {
+        "p": "empuja.",
+        "inicio": 51.114,
+        "fin": 51.501
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "texto": "Tú lo ves desde la ventana…",
+    "inicio": 51.671,
+    "fin": 53.271,
+    "palabras": [
+      {
+        "p": "Tú",
+        "inicio": 51.721,
+        "fin": 51.887
+      },
+      {
+        "p": "lo",
+        "inicio": 51.887,
+        "fin": 52.054
+      },
+      {
+        "p": "ves",
+        "inicio": 52.054,
+        "fin": 52.276
+      },
+      {
+        "p": "desde",
+        "inicio": 52.276,
+        "fin": 52.61
+      },
+      {
+        "p": "la",
+        "inicio": 52.61,
+        "fin": 52.776
+      },
+      {
+        "p": "ventana…",
+        "inicio": 52.776,
+        "fin": 53.221
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "texto": "y saltas a defenderlo.",
+    "inicio": 53.621,
+    "fin": 55.05,
+    "palabras": [
+      {
+        "p": "y",
+        "inicio": 53.671,
+        "fin": 53.792
+      },
+      {
+        "p": "saltas",
+        "inicio": 53.792,
+        "fin": 54.214
+      },
+      {
+        "p": "a",
+        "inicio": 54.214,
+        "fin": 54.335
+      },
+      {
+        "p": "defenderlo.",
+        "inicio": 54.335,
+        "fin": 55.0
+      }
+    ]
+  },
+  {
+    "n": 23,
+    "texto": "Lo que no sabes es que una sola mordida cambia todo.",
+    "inicio": 55.17,
+    "fin": 58.178,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 55.22,
+        "fin": 55.388
+      },
+      {
+        "p": "que",
+        "inicio": 55.388,
+        "fin": 55.611
+      },
+      {
+        "p": "no",
+        "inicio": 55.611,
+        "fin": 55.779
+      },
+      {
+        "p": "sabes",
+        "inicio": 55.779,
+        "fin": 56.115
+      },
+      {
+        "p": "es",
+        "inicio": 56.115,
+        "fin": 56.283
+      },
+      {
+        "p": "que",
+        "inicio": 56.283,
+        "fin": 56.506
+      },
+      {
+        "p": "una",
+        "inicio": 56.506,
+        "fin": 56.73
+      },
+      {
+        "p": "sola",
+        "inicio": 56.73,
+        "fin": 57.01
+      },
+      {
+        "p": "mordida",
+        "inicio": 57.01,
+        "fin": 57.457
+      },
+      {
+        "p": "cambia",
+        "inicio": 57.457,
+        "fin": 57.848
+      },
+      {
+        "p": "todo.",
+        "inicio": 57.848,
+        "fin": 58.128
+      }
+    ]
+  },
+  {
+    "n": 24,
+    "texto": "Un juez te encierra en un refugio para primates.",
+    "inicio": 58.298,
+    "fin": 61.029,
+    "palabras": [
+      {
+        "p": "Un",
+        "inicio": 58.348,
+        "fin": 58.512
+      },
+      {
+        "p": "juez",
+        "inicio": 58.512,
+        "fin": 58.786
+      },
+      {
+        "p": "te",
+        "inicio": 58.786,
+        "fin": 58.951
+      },
+      {
+        "p": "encierra",
+        "inicio": 58.951,
+        "fin": 59.444
+      },
+      {
+        "p": "en",
+        "inicio": 59.444,
+        "fin": 59.609
+      },
+      {
+        "p": "un",
+        "inicio": 59.609,
+        "fin": 59.773
+      },
+      {
+        "p": "refugio",
+        "inicio": 59.773,
+        "fin": 60.211
+      },
+      {
+        "p": "para",
+        "inicio": 60.211,
+        "fin": 60.485
+      },
+      {
+        "p": "primates.",
+        "inicio": 60.485,
+        "fin": 60.979
+      }
+    ]
+  },
+  {
+    "n": 25,
+    "texto": "Jaulas de cemento, un guardia cruel y una manguera de agua helada.",
+    "inicio": 61.149,
+    "fin": 64.647,
+    "palabras": [
+      {
+        "p": "Jaulas",
+        "inicio": 61.199,
+        "fin": 61.565
+      },
+      {
+        "p": "de",
+        "inicio": 61.565,
+        "fin": 61.722
+      },
+      {
+        "p": "cemento,",
+        "inicio": 61.722,
+        "fin": 62.14
+      },
+      {
+        "p": "un",
+        "inicio": 62.14,
+        "fin": 62.297
+      },
+      {
+        "p": "guardia",
+        "inicio": 62.297,
+        "fin": 62.715
+      },
+      {
+        "p": "cruel",
+        "inicio": 62.715,
+        "fin": 63.029
+      },
+      {
+        "p": "y",
+        "inicio": 63.029,
+        "fin": 63.133
+      },
+      {
+        "p": "una",
+        "inicio": 63.133,
+        "fin": 63.342
+      },
+      {
+        "p": "manguera",
+        "inicio": 63.342,
+        "fin": 63.813
+      },
+      {
+        "p": "de",
+        "inicio": 63.813,
+        "fin": 63.97
+      },
+      {
+        "p": "agua",
+        "inicio": 63.97,
+        "fin": 64.231
+      },
+      {
+        "p": "helada.",
+        "inicio": 64.231,
+        "fin": 64.597
+      }
+    ]
+  },
+  {
+    "n": 26,
+    "texto": "Los otros simios no te quieren.",
+    "inicio": 64.767,
+    "fin": 66.602,
+    "palabras": [
+      {
+        "p": "Los",
+        "inicio": 64.817,
+        "fin": 65.041
+      },
+      {
+        "p": "otros",
+        "inicio": 65.041,
+        "fin": 65.377
+      },
+      {
+        "p": "simios",
+        "inicio": 65.377,
+        "fin": 65.769
+      },
+      {
+        "p": "no",
+        "inicio": 65.769,
+        "fin": 65.936
+      },
+      {
+        "p": "te",
+        "inicio": 65.936,
+        "fin": 66.104
+      },
+      {
+        "p": "quieren.",
+        "inicio": 66.104,
+        "fin": 66.552
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "texto": "No saben hablar.",
+    "inicio": 66.722,
+    "fin": 67.789,
+    "palabras": [
+      {
+        "p": "No",
+        "inicio": 66.772,
+        "fin": 66.953
+      },
+      {
+        "p": "saben",
+        "inicio": 66.953,
+        "fin": 67.316
+      },
+      {
+        "p": "hablar.",
+        "inicio": 67.316,
+        "fin": 67.739
+      }
+    ]
+  },
+  {
+    "n": 28,
+    "texto": "No saben quién eres.",
+    "inicio": 67.909,
+    "fin": 69.21,
+    "palabras": [
+      {
+        "p": "No",
+        "inicio": 67.959,
+        "fin": 68.139
+      },
+      {
+        "p": "saben",
+        "inicio": 68.139,
+        "fin": 68.499
+      },
+      {
+        "p": "quién",
+        "inicio": 68.499,
+        "fin": 68.86
+      },
+      {
+        "p": "eres.",
+        "inicio": 68.86,
+        "fin": 69.16
+      }
+    ]
+  },
+  {
+    "n": 29,
+    "texto": "Así que observas en silencio.",
+    "inicio": 69.33,
+    "fin": 71.079,
+    "palabras": [
+      {
+        "p": "Así",
+        "inicio": 69.38,
+        "fin": 69.607
+      },
+      {
+        "p": "que",
+        "inicio": 69.607,
+        "fin": 69.835
+      },
+      {
+        "p": "observas",
+        "inicio": 69.835,
+        "fin": 70.347
+      },
+      {
+        "p": "en",
+        "inicio": 70.347,
+        "fin": 70.517
+      },
+      {
+        "p": "silencio.",
+        "inicio": 70.517,
+        "fin": 71.029
+      }
+    ]
+  },
+  {
+    "n": 30,
+    "texto": "Descubres quién manda y quién obedece.",
+    "inicio": 71.199,
+    "fin": 73.482,
+    "palabras": [
+      {
+        "p": "Descubres",
+        "inicio": 71.249,
+        "fin": 71.824
+      },
+      {
+        "p": "quién",
+        "inicio": 71.824,
+        "fin": 72.168
+      },
+      {
+        "p": "manda",
+        "inicio": 72.168,
+        "fin": 72.513
+      },
+      {
+        "p": "y",
+        "inicio": 72.513,
+        "fin": 72.628
+      },
+      {
+        "p": "quién",
+        "inicio": 72.628,
+        "fin": 72.972
+      },
+      {
+        "p": "obedece.",
+        "inicio": 72.972,
+        "fin": 73.432
+      }
+    ]
+  },
+  {
+    "n": 31,
+    "texto": "Y justo cuando crees que estás solo…",
+    "inicio": 73.602,
+    "fin": 75.65,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 73.652,
+        "fin": 73.76
+      },
+      {
+        "p": "justo",
+        "inicio": 73.76,
+        "fin": 74.085
+      },
+      {
+        "p": "cuando",
+        "inicio": 74.085,
+        "fin": 74.464
+      },
+      {
+        "p": "crees",
+        "inicio": 74.464,
+        "fin": 74.788
+      },
+      {
+        "p": "que",
+        "inicio": 74.788,
+        "fin": 75.005
+      },
+      {
+        "p": "estás",
+        "inicio": 75.005,
+        "fin": 75.329
+      },
+      {
+        "p": "solo…",
+        "inicio": 75.329,
+        "fin": 75.6
+      }
+    ]
+  },
+  {
+    "n": 32,
+    "texto": "un orangután viejo te responde con señas.",
+    "inicio": 76.0,
+    "fin": 78.517,
+    "palabras": [
+      {
+        "p": "un",
+        "inicio": 76.05,
+        "fin": 76.227
+      },
+      {
+        "p": "orangután",
+        "inicio": 76.227,
+        "fin": 76.816
+      },
+      {
+        "p": "viejo",
+        "inicio": 76.816,
+        "fin": 77.17
+      },
+      {
+        "p": "te",
+        "inicio": 77.17,
+        "fin": 77.347
+      },
+      {
+        "p": "responde",
+        "inicio": 77.347,
+        "fin": 77.878
+      },
+      {
+        "p": "con",
+        "inicio": 77.878,
+        "fin": 78.114
+      },
+      {
+        "p": "señas.",
+        "inicio": 78.114,
+        "fin": 78.467
+      }
+    ]
+  },
+  {
+    "n": 33,
+    "texto": "Se trata de El origen del planeta de los simios, la película que muestra cómo empezó todo.",
+    "inicio": 78.637,
+    "fin": 83.352,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 78.687,
+        "fin": 78.843
+      },
+      {
+        "p": "trata",
+        "inicio": 78.843,
+        "fin": 79.154
+      },
+      {
+        "p": "de",
+        "inicio": 79.154,
+        "fin": 79.31
+      },
+      {
+        "p": "El",
+        "inicio": 79.31,
+        "fin": 79.465
+      },
+      {
+        "p": "origen",
+        "inicio": 79.465,
+        "fin": 79.828
+      },
+      {
+        "p": "del",
+        "inicio": 79.828,
+        "fin": 80.035
+      },
+      {
+        "p": "planeta",
+        "inicio": 80.035,
+        "fin": 80.45
+      },
+      {
+        "p": "de",
+        "inicio": 80.45,
+        "fin": 80.606
+      },
+      {
+        "p": "los",
+        "inicio": 80.606,
+        "fin": 80.813
+      },
+      {
+        "p": "simios,",
+        "inicio": 80.813,
+        "fin": 81.176
+      },
+      {
+        "p": "la",
+        "inicio": 81.176,
+        "fin": 81.332
+      },
+      {
+        "p": "película",
+        "inicio": 81.332,
+        "fin": 81.798
+      },
+      {
+        "p": "que",
+        "inicio": 81.798,
+        "fin": 82.006
+      },
+      {
+        "p": "muestra",
+        "inicio": 82.006,
+        "fin": 82.421
+      },
+      {
+        "p": "cómo",
+        "inicio": 82.421,
+        "fin": 82.68
+      },
+      {
+        "p": "empezó",
+        "inicio": 82.68,
+        "fin": 83.043
+      },
+      {
+        "p": "todo.",
+        "inicio": 83.043,
+        "fin": 83.302
+      }
+    ]
+  },
+  {
+    "n": 34,
+    "texto": "Si fueras tú, ¿volverías a casa con quienes te criaron…",
+    "inicio": 83.472,
+    "fin": 86.395,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 83.522,
+        "fin": 83.682
+      },
+      {
+        "p": "fueras",
+        "inicio": 83.682,
+        "fin": 84.055
+      },
+      {
+        "p": "tú,",
+        "inicio": 84.055,
+        "fin": 84.214
+      },
+      {
+        "p": "¿volverías",
+        "inicio": 84.214,
+        "fin": 84.747
+      },
+      {
+        "p": "a",
+        "inicio": 84.747,
+        "fin": 84.853
+      },
+      {
+        "p": "casa",
+        "inicio": 84.853,
+        "fin": 85.12
+      },
+      {
+        "p": "con",
+        "inicio": 85.12,
+        "fin": 85.333
+      },
+      {
+        "p": "quienes",
+        "inicio": 85.333,
+        "fin": 85.759
+      },
+      {
+        "p": "te",
+        "inicio": 85.759,
+        "fin": 85.919
+      },
+      {
+        "p": "criaron…",
+        "inicio": 85.919,
+        "fin": 86.345
+      }
+    ]
+  },
+  {
+    "n": 35,
+    "texto": "o te quedarías con los tuyos?",
+    "inicio": 86.745,
+    "fin": 88.409,
+    "palabras": [
+      {
+        "p": "o",
+        "inicio": 86.795,
+        "fin": 86.903
+      },
+      {
+        "p": "te",
+        "inicio": 86.903,
+        "fin": 87.064
+      },
+      {
+        "p": "quedarías",
+        "inicio": 87.064,
+        "fin": 87.604
+      },
+      {
+        "p": "con",
+        "inicio": 87.604,
+        "fin": 87.819
+      },
+      {
+        "p": "los",
+        "inicio": 87.819,
+        "fin": 88.035
+      },
+      {
+        "p": "tuyos?",
+        "inicio": 88.035,
+        "fin": 88.359
+      }
+    ]
+  }
+]

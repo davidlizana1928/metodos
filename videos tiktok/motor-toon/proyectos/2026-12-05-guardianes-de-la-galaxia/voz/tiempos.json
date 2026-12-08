@@ -1,0 +1,1278 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que eres un ladrón espacial con una esfera que todos quieren.",
+    "inicio": 0.0,
+    "fin": 3.584,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.454
+      },
+      {
+        "p": "que",
+        "inicio": 0.454,
+        "fin": 0.656
+      },
+      {
+        "p": "eres",
+        "inicio": 0.656,
+        "fin": 0.908
+      },
+      {
+        "p": "un",
+        "inicio": 0.908,
+        "fin": 1.06
+      },
+      {
+        "p": "ladrón",
+        "inicio": 1.06,
+        "fin": 1.413
+      },
+      {
+        "p": "espacial",
+        "inicio": 1.413,
+        "fin": 1.868
+      },
+      {
+        "p": "con",
+        "inicio": 1.868,
+        "fin": 2.07
+      },
+      {
+        "p": "una",
+        "inicio": 2.07,
+        "fin": 2.272
+      },
+      {
+        "p": "esfera",
+        "inicio": 2.272,
+        "fin": 2.625
+      },
+      {
+        "p": "que",
+        "inicio": 2.625,
+        "fin": 2.827
+      },
+      {
+        "p": "todos",
+        "inicio": 2.827,
+        "fin": 3.13
+      },
+      {
+        "p": "quieren.",
+        "inicio": 3.13,
+        "fin": 3.534
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Tu vida normal es vender botines raros en planetas olvidados.",
+    "inicio": 3.704,
+    "fin": 7.352,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 3.754,
+        "fin": 3.928
+      },
+      {
+        "p": "vida",
+        "inicio": 3.928,
+        "fin": 4.219
+      },
+      {
+        "p": "normal",
+        "inicio": 4.219,
+        "fin": 4.626
+      },
+      {
+        "p": "es",
+        "inicio": 4.626,
+        "fin": 4.801
+      },
+      {
+        "p": "vender",
+        "inicio": 4.801,
+        "fin": 5.208
+      },
+      {
+        "p": "botines",
+        "inicio": 5.208,
+        "fin": 5.673
+      },
+      {
+        "p": "raros",
+        "inicio": 5.673,
+        "fin": 6.022
+      },
+      {
+        "p": "en",
+        "inicio": 6.022,
+        "fin": 6.197
+      },
+      {
+        "p": "planetas",
+        "inicio": 6.197,
+        "fin": 6.72
+      },
+      {
+        "p": "olvidados.",
+        "inicio": 6.72,
+        "fin": 7.302
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Nadie te busca.",
+    "inicio": 7.472,
+    "fin": 8.56,
+    "palabras": [
+      {
+        "p": "Nadie",
+        "inicio": 7.522,
+        "fin": 7.917
+      },
+      {
+        "p": "te",
+        "inicio": 7.917,
+        "fin": 8.115
+      },
+      {
+        "p": "busca.",
+        "inicio": 8.115,
+        "fin": 8.51
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Nadie te extraña.",
+    "inicio": 8.68,
+    "fin": 9.896,
+    "palabras": [
+      {
+        "p": "Nadie",
+        "inicio": 8.73,
+        "fin": 9.124
+      },
+      {
+        "p": "te",
+        "inicio": 9.124,
+        "fin": 9.321
+      },
+      {
+        "p": "extraña.",
+        "inicio": 9.321,
+        "fin": 9.846
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Tu único lujo es una cinta de música de otra época que no sueltas nunca.",
+    "inicio": 10.016,
+    "fin": 14.219,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 10.066,
+        "fin": 10.237
+      },
+      {
+        "p": "único",
+        "inicio": 10.237,
+        "fin": 10.579
+      },
+      {
+        "p": "lujo",
+        "inicio": 10.579,
+        "fin": 10.864
+      },
+      {
+        "p": "es",
+        "inicio": 10.864,
+        "fin": 11.035
+      },
+      {
+        "p": "una",
+        "inicio": 11.035,
+        "fin": 11.263
+      },
+      {
+        "p": "cinta",
+        "inicio": 11.263,
+        "fin": 11.605
+      },
+      {
+        "p": "de",
+        "inicio": 11.605,
+        "fin": 11.775
+      },
+      {
+        "p": "música",
+        "inicio": 11.775,
+        "fin": 12.174
+      },
+      {
+        "p": "de",
+        "inicio": 12.174,
+        "fin": 12.345
+      },
+      {
+        "p": "otra",
+        "inicio": 12.345,
+        "fin": 12.63
+      },
+      {
+        "p": "época",
+        "inicio": 12.63,
+        "fin": 12.972
+      },
+      {
+        "p": "que",
+        "inicio": 12.972,
+        "fin": 13.2
+      },
+      {
+        "p": "no",
+        "inicio": 13.2,
+        "fin": 13.371
+      },
+      {
+        "p": "sueltas",
+        "inicio": 13.371,
+        "fin": 13.827
+      },
+      {
+        "p": "nunca.",
+        "inicio": 13.827,
+        "fin": 14.169
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Pero un día robas una esfera brillante…",
+    "inicio": 14.339,
+    "fin": 16.643,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 14.389,
+        "fin": 14.671
+      },
+      {
+        "p": "un",
+        "inicio": 14.671,
+        "fin": 14.841
+      },
+      {
+        "p": "día",
+        "inicio": 14.841,
+        "fin": 15.067
+      },
+      {
+        "p": "robas",
+        "inicio": 15.067,
+        "fin": 15.406
+      },
+      {
+        "p": "una",
+        "inicio": 15.406,
+        "fin": 15.632
+      },
+      {
+        "p": "esfera",
+        "inicio": 15.632,
+        "fin": 16.028
+      },
+      {
+        "p": "brillante…",
+        "inicio": 16.028,
+        "fin": 16.593
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "y todo cambia.",
+    "inicio": 16.993,
+    "fin": 18.059,
+    "palabras": [
+      {
+        "p": "y",
+        "inicio": 17.043,
+        "fin": 17.181
+      },
+      {
+        "p": "todo",
+        "inicio": 17.181,
+        "fin": 17.526
+      },
+      {
+        "p": "cambia.",
+        "inicio": 17.526,
+        "fin": 18.009
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Ahora te persiguen un cazarrecompensas de mirada fría y un villano que quiere arrasar mundos enteros.",
+    "inicio": 18.179,
+    "fin": 23.619,
+    "palabras": [
+      {
+        "p": "Ahora",
+        "inicio": 18.229,
+        "fin": 18.547
+      },
+      {
+        "p": "te",
+        "inicio": 18.547,
+        "fin": 18.705
+      },
+      {
+        "p": "persiguen",
+        "inicio": 18.705,
+        "fin": 19.234
+      },
+      {
+        "p": "un",
+        "inicio": 19.234,
+        "fin": 19.393
+      },
+      {
+        "p": "cazarrecompensas",
+        "inicio": 19.393,
+        "fin": 20.291
+      },
+      {
+        "p": "de",
+        "inicio": 20.291,
+        "fin": 20.45
+      },
+      {
+        "p": "mirada",
+        "inicio": 20.45,
+        "fin": 20.82
+      },
+      {
+        "p": "fría",
+        "inicio": 20.82,
+        "fin": 21.084
+      },
+      {
+        "p": "y",
+        "inicio": 21.084,
+        "fin": 21.19
+      },
+      {
+        "p": "un",
+        "inicio": 21.19,
+        "fin": 21.349
+      },
+      {
+        "p": "villano",
+        "inicio": 21.349,
+        "fin": 21.772
+      },
+      {
+        "p": "que",
+        "inicio": 21.772,
+        "fin": 21.983
+      },
+      {
+        "p": "quiere",
+        "inicio": 21.983,
+        "fin": 22.353
+      },
+      {
+        "p": "arrasar",
+        "inicio": 22.353,
+        "fin": 22.776
+      },
+      {
+        "p": "mundos",
+        "inicio": 22.776,
+        "fin": 23.146
+      },
+      {
+        "p": "enteros.",
+        "inicio": 23.146,
+        "fin": 23.569
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Y el cazarrecompensas no se rinde nunca.",
+    "inicio": 23.739,
+    "fin": 26.171,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 23.789,
+        "fin": 23.906
+      },
+      {
+        "p": "el",
+        "inicio": 23.906,
+        "fin": 24.081
+      },
+      {
+        "p": "cazarrecompensas",
+        "inicio": 24.081,
+        "fin": 25.072
+      },
+      {
+        "p": "no",
+        "inicio": 25.072,
+        "fin": 25.247
+      },
+      {
+        "p": "se",
+        "inicio": 25.247,
+        "fin": 25.422
+      },
+      {
+        "p": "rinde",
+        "inicio": 25.422,
+        "fin": 25.772
+      },
+      {
+        "p": "nunca.",
+        "inicio": 25.772,
+        "fin": 26.121
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Ya tiene tu rastro.",
+    "inicio": 26.291,
+    "fin": 27.593,
+    "palabras": [
+      {
+        "p": "Ya",
+        "inicio": 26.341,
+        "fin": 26.531
+      },
+      {
+        "p": "tiene",
+        "inicio": 26.531,
+        "fin": 26.91
+      },
+      {
+        "p": "tu",
+        "inicio": 26.91,
+        "fin": 27.1
+      },
+      {
+        "p": "rastro.",
+        "inicio": 27.1,
+        "fin": 27.543
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Lo peor es que la esfera no es un objeto cualquiera.",
+    "inicio": 27.713,
+    "fin": 30.465,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 27.763,
+        "fin": 27.916
+      },
+      {
+        "p": "peor",
+        "inicio": 27.916,
+        "fin": 28.171
+      },
+      {
+        "p": "es",
+        "inicio": 28.171,
+        "fin": 28.324
+      },
+      {
+        "p": "que",
+        "inicio": 28.324,
+        "fin": 28.528
+      },
+      {
+        "p": "la",
+        "inicio": 28.528,
+        "fin": 28.681
+      },
+      {
+        "p": "esfera",
+        "inicio": 28.681,
+        "fin": 29.038
+      },
+      {
+        "p": "no",
+        "inicio": 29.038,
+        "fin": 29.191
+      },
+      {
+        "p": "es",
+        "inicio": 29.191,
+        "fin": 29.344
+      },
+      {
+        "p": "un",
+        "inicio": 29.344,
+        "fin": 29.497
+      },
+      {
+        "p": "objeto",
+        "inicio": 29.497,
+        "fin": 29.854
+      },
+      {
+        "p": "cualquiera.",
+        "inicio": 29.854,
+        "fin": 30.415
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Lo que no sabes es que guarda un poder capaz de borrar planetas.",
+    "inicio": 30.585,
+    "fin": 34.19,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 30.635,
+        "fin": 30.799
+      },
+      {
+        "p": "que",
+        "inicio": 30.799,
+        "fin": 31.018
+      },
+      {
+        "p": "no",
+        "inicio": 31.018,
+        "fin": 31.182
+      },
+      {
+        "p": "sabes",
+        "inicio": 31.182,
+        "fin": 31.511
+      },
+      {
+        "p": "es",
+        "inicio": 31.511,
+        "fin": 31.675
+      },
+      {
+        "p": "que",
+        "inicio": 31.675,
+        "fin": 31.894
+      },
+      {
+        "p": "guarda",
+        "inicio": 31.894,
+        "fin": 32.278
+      },
+      {
+        "p": "un",
+        "inicio": 32.278,
+        "fin": 32.442
+      },
+      {
+        "p": "poder",
+        "inicio": 32.442,
+        "fin": 32.771
+      },
+      {
+        "p": "capaz",
+        "inicio": 32.771,
+        "fin": 33.099
+      },
+      {
+        "p": "de",
+        "inicio": 33.099,
+        "fin": 33.264
+      },
+      {
+        "p": "borrar",
+        "inicio": 33.264,
+        "fin": 33.647
+      },
+      {
+        "p": "planetas.",
+        "inicio": 33.647,
+        "fin": 34.14
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Acabas en una prisión llena de criminales que se odian entre sí.",
+    "inicio": 34.31,
+    "fin": 37.745,
+    "palabras": [
+      {
+        "p": "Acabas",
+        "inicio": 34.36,
+        "fin": 34.725
+      },
+      {
+        "p": "en",
+        "inicio": 34.725,
+        "fin": 34.881
+      },
+      {
+        "p": "una",
+        "inicio": 34.881,
+        "fin": 35.089
+      },
+      {
+        "p": "prisión",
+        "inicio": 35.089,
+        "fin": 35.506
+      },
+      {
+        "p": "llena",
+        "inicio": 35.506,
+        "fin": 35.819
+      },
+      {
+        "p": "de",
+        "inicio": 35.819,
+        "fin": 35.975
+      },
+      {
+        "p": "criminales",
+        "inicio": 35.975,
+        "fin": 36.548
+      },
+      {
+        "p": "que",
+        "inicio": 36.548,
+        "fin": 36.757
+      },
+      {
+        "p": "se",
+        "inicio": 36.757,
+        "fin": 36.913
+      },
+      {
+        "p": "odian",
+        "inicio": 36.913,
+        "fin": 37.226
+      },
+      {
+        "p": "entre",
+        "inicio": 37.226,
+        "fin": 37.538
+      },
+      {
+        "p": "sí.",
+        "inicio": 37.538,
+        "fin": 37.695
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Ahí conoces a una guerrera de piel verde que mata sin pestañear.",
+    "inicio": 37.865,
+    "fin": 41.363,
+    "palabras": [
+      {
+        "p": "Ahí",
+        "inicio": 37.915,
+        "fin": 38.127
+      },
+      {
+        "p": "conoces",
+        "inicio": 38.127,
+        "fin": 38.552
+      },
+      {
+        "p": "a",
+        "inicio": 38.552,
+        "fin": 38.658
+      },
+      {
+        "p": "una",
+        "inicio": 38.658,
+        "fin": 38.871
+      },
+      {
+        "p": "guerrera",
+        "inicio": 38.871,
+        "fin": 39.348
+      },
+      {
+        "p": "de",
+        "inicio": 39.348,
+        "fin": 39.508
+      },
+      {
+        "p": "piel",
+        "inicio": 39.508,
+        "fin": 39.773
+      },
+      {
+        "p": "verde",
+        "inicio": 39.773,
+        "fin": 40.092
+      },
+      {
+        "p": "que",
+        "inicio": 40.092,
+        "fin": 40.304
+      },
+      {
+        "p": "mata",
+        "inicio": 40.304,
+        "fin": 40.57
+      },
+      {
+        "p": "sin",
+        "inicio": 40.57,
+        "fin": 40.782
+      },
+      {
+        "p": "pestañear.",
+        "inicio": 40.782,
+        "fin": 41.313
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Ahí conoces a un gigante de madera que solo sabe decir una frase.",
+    "inicio": 41.483,
+    "fin": 45.153,
+    "palabras": [
+      {
+        "p": "Ahí",
+        "inicio": 41.533,
+        "fin": 41.753
+      },
+      {
+        "p": "conoces",
+        "inicio": 41.753,
+        "fin": 42.192
+      },
+      {
+        "p": "a",
+        "inicio": 42.192,
+        "fin": 42.302
+      },
+      {
+        "p": "un",
+        "inicio": 42.302,
+        "fin": 42.467
+      },
+      {
+        "p": "gigante",
+        "inicio": 42.467,
+        "fin": 42.906
+      },
+      {
+        "p": "de",
+        "inicio": 42.906,
+        "fin": 43.071
+      },
+      {
+        "p": "madera",
+        "inicio": 43.071,
+        "fin": 43.455
+      },
+      {
+        "p": "que",
+        "inicio": 43.455,
+        "fin": 43.675
+      },
+      {
+        "p": "solo",
+        "inicio": 43.675,
+        "fin": 43.949
+      },
+      {
+        "p": "sabe",
+        "inicio": 43.949,
+        "fin": 44.224
+      },
+      {
+        "p": "decir",
+        "inicio": 44.224,
+        "fin": 44.554
+      },
+      {
+        "p": "una",
+        "inicio": 44.554,
+        "fin": 44.773
+      },
+      {
+        "p": "frase.",
+        "inicio": 44.773,
+        "fin": 45.103
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Ahí conoces a un mapache con cerebro de científico y muy mal carácter.",
+    "inicio": 45.273,
+    "fin": 49.305,
+    "palabras": [
+      {
+        "p": "Ahí",
+        "inicio": 45.323,
+        "fin": 45.547
+      },
+      {
+        "p": "conoces",
+        "inicio": 45.547,
+        "fin": 45.997
+      },
+      {
+        "p": "a",
+        "inicio": 45.997,
+        "fin": 46.109
+      },
+      {
+        "p": "un",
+        "inicio": 46.109,
+        "fin": 46.278
+      },
+      {
+        "p": "mapache",
+        "inicio": 46.278,
+        "fin": 46.727
+      },
+      {
+        "p": "con",
+        "inicio": 46.727,
+        "fin": 46.952
+      },
+      {
+        "p": "cerebro",
+        "inicio": 46.952,
+        "fin": 47.401
+      },
+      {
+        "p": "de",
+        "inicio": 47.401,
+        "fin": 47.57
+      },
+      {
+        "p": "científico",
+        "inicio": 47.57,
+        "fin": 48.187
+      },
+      {
+        "p": "y",
+        "inicio": 48.187,
+        "fin": 48.3
+      },
+      {
+        "p": "muy",
+        "inicio": 48.3,
+        "fin": 48.524
+      },
+      {
+        "p": "mal",
+        "inicio": 48.524,
+        "fin": 48.749
+      },
+      {
+        "p": "carácter.",
+        "inicio": 48.749,
+        "fin": 49.255
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Nadie quiere ayudarte.",
+    "inicio": 49.425,
+    "fin": 50.918,
+    "palabras": [
+      {
+        "p": "Nadie",
+        "inicio": 49.475,
+        "fin": 49.855
+      },
+      {
+        "p": "quiere",
+        "inicio": 49.855,
+        "fin": 50.298
+      },
+      {
+        "p": "ayudarte.",
+        "inicio": 50.298,
+        "fin": 50.868
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "Pero tu única salida es unirte a ellos…",
+    "inicio": 51.038,
+    "fin": 53.449,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 51.088,
+        "fin": 51.384
+      },
+      {
+        "p": "tu",
+        "inicio": 51.384,
+        "fin": 51.562
+      },
+      {
+        "p": "única",
+        "inicio": 51.562,
+        "fin": 51.917
+      },
+      {
+        "p": "salida",
+        "inicio": 51.917,
+        "fin": 52.332
+      },
+      {
+        "p": "es",
+        "inicio": 52.332,
+        "fin": 52.51
+      },
+      {
+        "p": "unirte",
+        "inicio": 52.51,
+        "fin": 52.925
+      },
+      {
+        "p": "a",
+        "inicio": 52.925,
+        "fin": 53.043
+      },
+      {
+        "p": "ellos…",
+        "inicio": 53.043,
+        "fin": 53.399
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Cada paso te acerca a un secreto que ya no puedes devolver.",
+    "inicio": 53.799,
+    "fin": 57.404,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 53.849,
+        "fin": 54.146
+      },
+      {
+        "p": "paso",
+        "inicio": 54.146,
+        "fin": 54.443
+      },
+      {
+        "p": "te",
+        "inicio": 54.443,
+        "fin": 54.621
+      },
+      {
+        "p": "acerca",
+        "inicio": 54.621,
+        "fin": 55.037
+      },
+      {
+        "p": "a",
+        "inicio": 55.037,
+        "fin": 55.156
+      },
+      {
+        "p": "un",
+        "inicio": 55.156,
+        "fin": 55.334
+      },
+      {
+        "p": "secreto",
+        "inicio": 55.334,
+        "fin": 55.809
+      },
+      {
+        "p": "que",
+        "inicio": 55.809,
+        "fin": 56.047
+      },
+      {
+        "p": "ya",
+        "inicio": 56.047,
+        "fin": 56.225
+      },
+      {
+        "p": "no",
+        "inicio": 56.225,
+        "fin": 56.403
+      },
+      {
+        "p": "puedes",
+        "inicio": 56.403,
+        "fin": 56.819
+      },
+      {
+        "p": "devolver.",
+        "inicio": 56.819,
+        "fin": 57.354
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "texto": "Y justo cuando decides confiar en ellos, la prisión explota.",
+    "inicio": 57.524,
+    "fin": 60.873,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 57.574,
+        "fin": 57.684
+      },
+      {
+        "p": "justo",
+        "inicio": 57.684,
+        "fin": 58.015
+      },
+      {
+        "p": "cuando",
+        "inicio": 58.015,
+        "fin": 58.4
+      },
+      {
+        "p": "decides",
+        "inicio": 58.4,
+        "fin": 58.841
+      },
+      {
+        "p": "confiar",
+        "inicio": 58.841,
+        "fin": 59.281
+      },
+      {
+        "p": "en",
+        "inicio": 59.281,
+        "fin": 59.446
+      },
+      {
+        "p": "ellos,",
+        "inicio": 59.446,
+        "fin": 59.777
+      },
+      {
+        "p": "la",
+        "inicio": 59.777,
+        "fin": 59.942
+      },
+      {
+        "p": "prisión",
+        "inicio": 59.942,
+        "fin": 60.383
+      },
+      {
+        "p": "explota.",
+        "inicio": 60.383,
+        "fin": 60.823
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "texto": "Se trata de Guardianes de la Galaxia, una película de acción y humor que te obliga a elegir.",
+    "inicio": 60.993,
+    "fin": 65.815,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 61.043,
+        "fin": 61.199
+      },
+      {
+        "p": "trata",
+        "inicio": 61.199,
+        "fin": 61.51
+      },
+      {
+        "p": "de",
+        "inicio": 61.51,
+        "fin": 61.666
+      },
+      {
+        "p": "Guardianes",
+        "inicio": 61.666,
+        "fin": 62.237
+      },
+      {
+        "p": "de",
+        "inicio": 62.237,
+        "fin": 62.392
+      },
+      {
+        "p": "la",
+        "inicio": 62.392,
+        "fin": 62.548
+      },
+      {
+        "p": "Galaxia,",
+        "inicio": 62.548,
+        "fin": 62.963
+      },
+      {
+        "p": "una",
+        "inicio": 62.963,
+        "fin": 63.171
+      },
+      {
+        "p": "película",
+        "inicio": 63.171,
+        "fin": 63.637
+      },
+      {
+        "p": "de",
+        "inicio": 63.637,
+        "fin": 63.793
+      },
+      {
+        "p": "acción",
+        "inicio": 63.793,
+        "fin": 64.156
+      },
+      {
+        "p": "y",
+        "inicio": 64.156,
+        "fin": 64.26
+      },
+      {
+        "p": "humor",
+        "inicio": 64.26,
+        "fin": 64.571
+      },
+      {
+        "p": "que",
+        "inicio": 64.571,
+        "fin": 64.779
+      },
+      {
+        "p": "te",
+        "inicio": 64.779,
+        "fin": 64.935
+      },
+      {
+        "p": "obliga",
+        "inicio": 64.935,
+        "fin": 65.298
+      },
+      {
+        "p": "a",
+        "inicio": 65.298,
+        "fin": 65.401
+      },
+      {
+        "p": "elegir.",
+        "inicio": 65.401,
+        "fin": 65.765
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "texto": "Si fueras tú, ¿confiarías en tus enemigos para salvar el universo o seguirías huyendo solo?",
+    "inicio": 65.935,
+    "fin": 71.012,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 65.985,
+        "fin": 66.152
+      },
+      {
+        "p": "fueras",
+        "inicio": 66.152,
+        "fin": 66.544
+      },
+      {
+        "p": "tú,",
+        "inicio": 66.544,
+        "fin": 66.712
+      },
+      {
+        "p": "¿confiarías",
+        "inicio": 66.712,
+        "fin": 67.327
+      },
+      {
+        "p": "en",
+        "inicio": 67.327,
+        "fin": 67.495
+      },
+      {
+        "p": "tus",
+        "inicio": 67.495,
+        "fin": 67.718
+      },
+      {
+        "p": "enemigos",
+        "inicio": 67.718,
+        "fin": 68.222
+      },
+      {
+        "p": "para",
+        "inicio": 68.222,
+        "fin": 68.501
+      },
+      {
+        "p": "salvar",
+        "inicio": 68.501,
+        "fin": 68.893
+      },
+      {
+        "p": "el",
+        "inicio": 68.893,
+        "fin": 69.061
+      },
+      {
+        "p": "universo",
+        "inicio": 69.061,
+        "fin": 69.564
+      },
+      {
+        "p": "o",
+        "inicio": 69.564,
+        "fin": 69.676
+      },
+      {
+        "p": "seguirías",
+        "inicio": 69.676,
+        "fin": 70.235
+      },
+      {
+        "p": "huyendo",
+        "inicio": 70.235,
+        "fin": 70.682
+      },
+      {
+        "p": "solo?",
+        "inicio": 70.682,
+        "fin": 70.962
+      }
+    ]
+  }
+]

@@ -1,0 +1,1337 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que eres un comediante fracasado que sueña con hacer reír a todo el mundo.",
+    "inicio": 0.0,
+    "fin": 4.565,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.486
+      },
+      {
+        "p": "que",
+        "inicio": 0.486,
+        "fin": 0.703
+      },
+      {
+        "p": "eres",
+        "inicio": 0.703,
+        "fin": 0.976
+      },
+      {
+        "p": "un",
+        "inicio": 0.976,
+        "fin": 1.139
+      },
+      {
+        "p": "comediante",
+        "inicio": 1.139,
+        "fin": 1.738
+      },
+      {
+        "p": "fracasado",
+        "inicio": 1.738,
+        "fin": 2.283
+      },
+      {
+        "p": "que",
+        "inicio": 2.283,
+        "fin": 2.5
+      },
+      {
+        "p": "sueña",
+        "inicio": 2.5,
+        "fin": 2.827
+      },
+      {
+        "p": "con",
+        "inicio": 2.827,
+        "fin": 3.045
+      },
+      {
+        "p": "hacer",
+        "inicio": 3.045,
+        "fin": 3.372
+      },
+      {
+        "p": "reír",
+        "inicio": 3.372,
+        "fin": 3.644
+      },
+      {
+        "p": "a",
+        "inicio": 3.644,
+        "fin": 3.753
+      },
+      {
+        "p": "todo",
+        "inicio": 3.753,
+        "fin": 4.025
+      },
+      {
+        "p": "el",
+        "inicio": 4.025,
+        "fin": 4.189
+      },
+      {
+        "p": "mundo.",
+        "inicio": 4.189,
+        "fin": 4.515
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Vives en una ciudad sucia, ruidosa y poco amable con los que no tienen nada.",
+    "inicio": 4.685,
+    "fin": 8.888,
+    "palabras": [
+      {
+        "p": "Vives",
+        "inicio": 4.735,
+        "fin": 5.064
+      },
+      {
+        "p": "en",
+        "inicio": 5.064,
+        "fin": 5.228
+      },
+      {
+        "p": "una",
+        "inicio": 5.228,
+        "fin": 5.446
+      },
+      {
+        "p": "ciudad",
+        "inicio": 5.446,
+        "fin": 5.829
+      },
+      {
+        "p": "sucia,",
+        "inicio": 5.829,
+        "fin": 6.158
+      },
+      {
+        "p": "ruidosa",
+        "inicio": 6.158,
+        "fin": 6.595
+      },
+      {
+        "p": "y",
+        "inicio": 6.595,
+        "fin": 6.705
+      },
+      {
+        "p": "poco",
+        "inicio": 6.705,
+        "fin": 6.978
+      },
+      {
+        "p": "amable",
+        "inicio": 6.978,
+        "fin": 7.361
+      },
+      {
+        "p": "con",
+        "inicio": 7.361,
+        "fin": 7.58
+      },
+      {
+        "p": "los",
+        "inicio": 7.58,
+        "fin": 7.799
+      },
+      {
+        "p": "que",
+        "inicio": 7.799,
+        "fin": 8.017
+      },
+      {
+        "p": "no",
+        "inicio": 8.017,
+        "fin": 8.182
+      },
+      {
+        "p": "tienen",
+        "inicio": 8.182,
+        "fin": 8.564
+      },
+      {
+        "p": "nada.",
+        "inicio": 8.564,
+        "fin": 8.838
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Trabajas disfrazado de payaso para llevar algo de dinero a casa.",
+    "inicio": 9.008,
+    "fin": 12.635,
+    "palabras": [
+      {
+        "p": "Trabajas",
+        "inicio": 9.058,
+        "fin": 9.554
+      },
+      {
+        "p": "disfrazado",
+        "inicio": 9.554,
+        "fin": 10.16
+      },
+      {
+        "p": "de",
+        "inicio": 10.16,
+        "fin": 10.325
+      },
+      {
+        "p": "payaso",
+        "inicio": 10.325,
+        "fin": 10.711
+      },
+      {
+        "p": "para",
+        "inicio": 10.711,
+        "fin": 10.987
+      },
+      {
+        "p": "llevar",
+        "inicio": 10.987,
+        "fin": 11.372
+      },
+      {
+        "p": "algo",
+        "inicio": 11.372,
+        "fin": 11.648
+      },
+      {
+        "p": "de",
+        "inicio": 11.648,
+        "fin": 11.813
+      },
+      {
+        "p": "dinero",
+        "inicio": 11.813,
+        "fin": 12.199
+      },
+      {
+        "p": "a",
+        "inicio": 12.199,
+        "fin": 12.309
+      },
+      {
+        "p": "casa.",
+        "inicio": 12.309,
+        "fin": 12.585
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Cuidas a tu madre, que vive contigo y te necesita todos los días.",
+    "inicio": 12.755,
+    "fin": 16.531,
+    "palabras": [
+      {
+        "p": "Cuidas",
+        "inicio": 12.805,
+        "fin": 13.207
+      },
+      {
+        "p": "a",
+        "inicio": 13.207,
+        "fin": 13.322
+      },
+      {
+        "p": "tu",
+        "inicio": 13.322,
+        "fin": 13.494
+      },
+      {
+        "p": "madre,",
+        "inicio": 13.494,
+        "fin": 13.839
+      },
+      {
+        "p": "que",
+        "inicio": 13.839,
+        "fin": 14.068
+      },
+      {
+        "p": "vive",
+        "inicio": 14.068,
+        "fin": 14.355
+      },
+      {
+        "p": "contigo",
+        "inicio": 14.355,
+        "fin": 14.815
+      },
+      {
+        "p": "y",
+        "inicio": 14.815,
+        "fin": 14.93
+      },
+      {
+        "p": "te",
+        "inicio": 14.93,
+        "fin": 15.102
+      },
+      {
+        "p": "necesita",
+        "inicio": 15.102,
+        "fin": 15.619
+      },
+      {
+        "p": "todos",
+        "inicio": 15.619,
+        "fin": 15.964
+      },
+      {
+        "p": "los",
+        "inicio": 15.964,
+        "fin": 16.193
+      },
+      {
+        "p": "días.",
+        "inicio": 16.193,
+        "fin": 16.481
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Vives en el mismo departamento de siempre, con las mismas paredes que se caen.",
+    "inicio": 16.651,
+    "fin": 20.832,
+    "palabras": [
+      {
+        "p": "Vives",
+        "inicio": 16.701,
+        "fin": 17.019
+      },
+      {
+        "p": "en",
+        "inicio": 17.019,
+        "fin": 17.178
+      },
+      {
+        "p": "el",
+        "inicio": 17.178,
+        "fin": 17.337
+      },
+      {
+        "p": "mismo",
+        "inicio": 17.337,
+        "fin": 17.655
+      },
+      {
+        "p": "departamento",
+        "inicio": 17.655,
+        "fin": 18.344
+      },
+      {
+        "p": "de",
+        "inicio": 18.344,
+        "fin": 18.503
+      },
+      {
+        "p": "siempre,",
+        "inicio": 18.503,
+        "fin": 18.927
+      },
+      {
+        "p": "con",
+        "inicio": 18.927,
+        "fin": 19.139
+      },
+      {
+        "p": "las",
+        "inicio": 19.139,
+        "fin": 19.351
+      },
+      {
+        "p": "mismas",
+        "inicio": 19.351,
+        "fin": 19.722
+      },
+      {
+        "p": "paredes",
+        "inicio": 19.722,
+        "fin": 20.146
+      },
+      {
+        "p": "que",
+        "inicio": 20.146,
+        "fin": 20.358
+      },
+      {
+        "p": "se",
+        "inicio": 20.358,
+        "fin": 20.517
+      },
+      {
+        "p": "caen.",
+        "inicio": 20.517,
+        "fin": 20.782
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Tienes una risa nerviosa que aparece en los peores momentos.",
+    "inicio": 20.952,
+    "fin": 24.259,
+    "palabras": [
+      {
+        "p": "Tienes",
+        "inicio": 21.002,
+        "fin": 21.376
+      },
+      {
+        "p": "una",
+        "inicio": 21.376,
+        "fin": 21.59
+      },
+      {
+        "p": "risa",
+        "inicio": 21.59,
+        "fin": 21.857
+      },
+      {
+        "p": "nerviosa",
+        "inicio": 21.857,
+        "fin": 22.338
+      },
+      {
+        "p": "que",
+        "inicio": 22.338,
+        "fin": 22.552
+      },
+      {
+        "p": "aparece",
+        "inicio": 22.552,
+        "fin": 22.979
+      },
+      {
+        "p": "en",
+        "inicio": 22.979,
+        "fin": 23.14
+      },
+      {
+        "p": "los",
+        "inicio": 23.14,
+        "fin": 23.354
+      },
+      {
+        "p": "peores",
+        "inicio": 23.354,
+        "fin": 23.728
+      },
+      {
+        "p": "momentos.",
+        "inicio": 23.728,
+        "fin": 24.209
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Cada vez que alguien se burla de ti, te encoges un poco más.",
+    "inicio": 24.379,
+    "fin": 27.664,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 24.429,
+        "fin": 24.699
+      },
+      {
+        "p": "vez",
+        "inicio": 24.699,
+        "fin": 24.915
+      },
+      {
+        "p": "que",
+        "inicio": 24.915,
+        "fin": 25.131
+      },
+      {
+        "p": "alguien",
+        "inicio": 25.131,
+        "fin": 25.562
+      },
+      {
+        "p": "se",
+        "inicio": 25.562,
+        "fin": 25.724
+      },
+      {
+        "p": "burla",
+        "inicio": 25.724,
+        "fin": 26.048
+      },
+      {
+        "p": "de",
+        "inicio": 26.048,
+        "fin": 26.21
+      },
+      {
+        "p": "ti,",
+        "inicio": 26.21,
+        "fin": 26.372
+      },
+      {
+        "p": "te",
+        "inicio": 26.372,
+        "fin": 26.534
+      },
+      {
+        "p": "encoges",
+        "inicio": 26.534,
+        "fin": 26.966
+      },
+      {
+        "p": "un",
+        "inicio": 26.966,
+        "fin": 27.128
+      },
+      {
+        "p": "poco",
+        "inicio": 27.128,
+        "fin": 27.398
+      },
+      {
+        "p": "más.",
+        "inicio": 27.398,
+        "fin": 27.614
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Tu sueño es subir a un escenario y que por fin alguien se ría contigo.",
+    "inicio": 27.784,
+    "fin": 31.688,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 27.834,
+        "fin": 27.997
+      },
+      {
+        "p": "sueño",
+        "inicio": 27.997,
+        "fin": 28.323
+      },
+      {
+        "p": "es",
+        "inicio": 28.323,
+        "fin": 28.486
+      },
+      {
+        "p": "subir",
+        "inicio": 28.486,
+        "fin": 28.812
+      },
+      {
+        "p": "a",
+        "inicio": 28.812,
+        "fin": 28.921
+      },
+      {
+        "p": "un",
+        "inicio": 28.921,
+        "fin": 29.084
+      },
+      {
+        "p": "escenario",
+        "inicio": 29.084,
+        "fin": 29.627
+      },
+      {
+        "p": "y",
+        "inicio": 29.627,
+        "fin": 29.736
+      },
+      {
+        "p": "que",
+        "inicio": 29.736,
+        "fin": 29.953
+      },
+      {
+        "p": "por",
+        "inicio": 29.953,
+        "fin": 30.171
+      },
+      {
+        "p": "fin",
+        "inicio": 30.171,
+        "fin": 30.388
+      },
+      {
+        "p": "alguien",
+        "inicio": 30.388,
+        "fin": 30.823
+      },
+      {
+        "p": "se",
+        "inicio": 30.823,
+        "fin": 30.986
+      },
+      {
+        "p": "ría",
+        "inicio": 30.986,
+        "fin": 31.203
+      },
+      {
+        "p": "contigo.",
+        "inicio": 31.203,
+        "fin": 31.638
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Pero un día te despiden, y el mundo parece cerrarse de golpe.",
+    "inicio": 31.808,
+    "fin": 34.987,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 31.858,
+        "fin": 32.115
+      },
+      {
+        "p": "un",
+        "inicio": 32.115,
+        "fin": 32.268
+      },
+      {
+        "p": "día",
+        "inicio": 32.268,
+        "fin": 32.474
+      },
+      {
+        "p": "te",
+        "inicio": 32.474,
+        "fin": 32.628
+      },
+      {
+        "p": "despiden,",
+        "inicio": 32.628,
+        "fin": 33.089
+      },
+      {
+        "p": "y",
+        "inicio": 33.089,
+        "fin": 33.192
+      },
+      {
+        "p": "el",
+        "inicio": 33.192,
+        "fin": 33.346
+      },
+      {
+        "p": "mundo",
+        "inicio": 33.346,
+        "fin": 33.654
+      },
+      {
+        "p": "parece",
+        "inicio": 33.654,
+        "fin": 34.013
+      },
+      {
+        "p": "cerrarse",
+        "inicio": 34.013,
+        "fin": 34.475
+      },
+      {
+        "p": "de",
+        "inicio": 34.475,
+        "fin": 34.629
+      },
+      {
+        "p": "golpe.",
+        "inicio": 34.629,
+        "fin": 34.937
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Y lo peor es que nadie entiende lo que sientes por dentro.",
+    "inicio": 35.107,
+    "fin": 38.008,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 35.157,
+        "fin": 35.253
+      },
+      {
+        "p": "lo",
+        "inicio": 35.253,
+        "fin": 35.398
+      },
+      {
+        "p": "peor",
+        "inicio": 35.398,
+        "fin": 35.64
+      },
+      {
+        "p": "es",
+        "inicio": 35.64,
+        "fin": 35.785
+      },
+      {
+        "p": "que",
+        "inicio": 35.785,
+        "fin": 35.978
+      },
+      {
+        "p": "nadie",
+        "inicio": 35.978,
+        "fin": 36.268
+      },
+      {
+        "p": "entiende",
+        "inicio": 36.268,
+        "fin": 36.702
+      },
+      {
+        "p": "lo",
+        "inicio": 36.702,
+        "fin": 36.847
+      },
+      {
+        "p": "que",
+        "inicio": 36.847,
+        "fin": 37.04
+      },
+      {
+        "p": "sientes",
+        "inicio": 37.04,
+        "fin": 37.427
+      },
+      {
+        "p": "por",
+        "inicio": 37.427,
+        "fin": 37.62
+      },
+      {
+        "p": "dentro.",
+        "inicio": 37.62,
+        "fin": 37.958
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Nadie te pregunta cómo estás, y tú tampoco sabes cómo decirlo.",
+    "inicio": 38.128,
+    "fin": 41.712,
+    "palabras": [
+      {
+        "p": "Nadie",
+        "inicio": 38.178,
+        "fin": 38.521
+      },
+      {
+        "p": "te",
+        "inicio": 38.521,
+        "fin": 38.692
+      },
+      {
+        "p": "pregunta",
+        "inicio": 38.692,
+        "fin": 39.206
+      },
+      {
+        "p": "cómo",
+        "inicio": 39.206,
+        "fin": 39.492
+      },
+      {
+        "p": "estás,",
+        "inicio": 39.492,
+        "fin": 39.834
+      },
+      {
+        "p": "y",
+        "inicio": 39.834,
+        "fin": 39.949
+      },
+      {
+        "p": "tú",
+        "inicio": 39.949,
+        "fin": 40.12
+      },
+      {
+        "p": "tampoco",
+        "inicio": 40.12,
+        "fin": 40.577
+      },
+      {
+        "p": "sabes",
+        "inicio": 40.577,
+        "fin": 40.92
+      },
+      {
+        "p": "cómo",
+        "inicio": 40.92,
+        "fin": 41.205
+      },
+      {
+        "p": "decirlo.",
+        "inicio": 41.205,
+        "fin": 41.662
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Un compañero te regala una pistola, creyendo que así te protegerá.",
+    "inicio": 41.832,
+    "fin": 45.693,
+    "palabras": [
+      {
+        "p": "Un",
+        "inicio": 41.882,
+        "fin": 42.056
+      },
+      {
+        "p": "compañero",
+        "inicio": 42.056,
+        "fin": 42.634
+      },
+      {
+        "p": "te",
+        "inicio": 42.634,
+        "fin": 42.808
+      },
+      {
+        "p": "regala",
+        "inicio": 42.808,
+        "fin": 43.213
+      },
+      {
+        "p": "una",
+        "inicio": 43.213,
+        "fin": 43.444
+      },
+      {
+        "p": "pistola,",
+        "inicio": 43.444,
+        "fin": 43.907
+      },
+      {
+        "p": "creyendo",
+        "inicio": 43.907,
+        "fin": 44.428
+      },
+      {
+        "p": "que",
+        "inicio": 44.428,
+        "fin": 44.66
+      },
+      {
+        "p": "así",
+        "inicio": 44.66,
+        "fin": 44.891
+      },
+      {
+        "p": "te",
+        "inicio": 44.891,
+        "fin": 45.065
+      },
+      {
+        "p": "protegerá.",
+        "inicio": 45.065,
+        "fin": 45.643
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Lo que no sabes es que esa decisión cambiará tu vida para siempre.",
+    "inicio": 45.813,
+    "fin": 49.461,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 45.863,
+        "fin": 46.025
+      },
+      {
+        "p": "que",
+        "inicio": 46.025,
+        "fin": 46.24
+      },
+      {
+        "p": "no",
+        "inicio": 46.24,
+        "fin": 46.401
+      },
+      {
+        "p": "sabes",
+        "inicio": 46.401,
+        "fin": 46.723
+      },
+      {
+        "p": "es",
+        "inicio": 46.723,
+        "fin": 46.885
+      },
+      {
+        "p": "que",
+        "inicio": 46.885,
+        "fin": 47.1
+      },
+      {
+        "p": "esa",
+        "inicio": 47.1,
+        "fin": 47.315
+      },
+      {
+        "p": "decisión",
+        "inicio": 47.315,
+        "fin": 47.799
+      },
+      {
+        "p": "cambiará",
+        "inicio": 47.799,
+        "fin": 48.282
+      },
+      {
+        "p": "tu",
+        "inicio": 48.282,
+        "fin": 48.444
+      },
+      {
+        "p": "vida",
+        "inicio": 48.444,
+        "fin": 48.712
+      },
+      {
+        "p": "para",
+        "inicio": 48.712,
+        "fin": 48.981
+      },
+      {
+        "p": "siempre.",
+        "inicio": 48.981,
+        "fin": 49.411
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Ya no eres el que pide perdón…",
+    "inicio": 49.581,
+    "fin": 51.459,
+    "palabras": [
+      {
+        "p": "Ya",
+        "inicio": 49.631,
+        "fin": 49.809
+      },
+      {
+        "p": "no",
+        "inicio": 49.809,
+        "fin": 49.987
+      },
+      {
+        "p": "eres",
+        "inicio": 49.987,
+        "fin": 50.283
+      },
+      {
+        "p": "el",
+        "inicio": 50.283,
+        "fin": 50.461
+      },
+      {
+        "p": "que",
+        "inicio": 50.461,
+        "fin": 50.698
+      },
+      {
+        "p": "pide",
+        "inicio": 50.698,
+        "fin": 50.994
+      },
+      {
+        "p": "perdón…",
+        "inicio": 50.994,
+        "fin": 51.409
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "ahora quieres que todos te vean.",
+    "inicio": 51.809,
+    "fin": 53.601,
+    "palabras": [
+      {
+        "p": "ahora",
+        "inicio": 51.859,
+        "fin": 52.176
+      },
+      {
+        "p": "quieres",
+        "inicio": 52.176,
+        "fin": 52.599
+      },
+      {
+        "p": "que",
+        "inicio": 52.599,
+        "fin": 52.81
+      },
+      {
+        "p": "todos",
+        "inicio": 52.81,
+        "fin": 53.128
+      },
+      {
+        "p": "te",
+        "inicio": 53.128,
+        "fin": 53.286
+      },
+      {
+        "p": "vean.",
+        "inicio": 53.286,
+        "fin": 53.551
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Cada noche repites tu rutina, esperando que algo, cualquier cosa, cambie.",
+    "inicio": 53.721,
+    "fin": 57.731,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 53.771,
+        "fin": 54.05
+      },
+      {
+        "p": "noche",
+        "inicio": 54.05,
+        "fin": 54.385
+      },
+      {
+        "p": "repites",
+        "inicio": 54.385,
+        "fin": 54.832
+      },
+      {
+        "p": "tu",
+        "inicio": 54.832,
+        "fin": 55.0
+      },
+      {
+        "p": "rutina,",
+        "inicio": 55.0,
+        "fin": 55.391
+      },
+      {
+        "p": "esperando",
+        "inicio": 55.391,
+        "fin": 55.949
+      },
+      {
+        "p": "que",
+        "inicio": 55.949,
+        "fin": 56.173
+      },
+      {
+        "p": "algo,",
+        "inicio": 56.173,
+        "fin": 56.452
+      },
+      {
+        "p": "cualquier",
+        "inicio": 56.452,
+        "fin": 57.011
+      },
+      {
+        "p": "cosa,",
+        "inicio": 57.011,
+        "fin": 57.29
+      },
+      {
+        "p": "cambie.",
+        "inicio": 57.29,
+        "fin": 57.681
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Y justo cuando crees que nadie puede detenerte…",
+    "inicio": 57.851,
+    "fin": 60.497,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 57.901,
+        "fin": 58.01
+      },
+      {
+        "p": "justo",
+        "inicio": 58.01,
+        "fin": 58.335
+      },
+      {
+        "p": "cuando",
+        "inicio": 58.335,
+        "fin": 58.714
+      },
+      {
+        "p": "crees",
+        "inicio": 58.714,
+        "fin": 59.039
+      },
+      {
+        "p": "que",
+        "inicio": 59.039,
+        "fin": 59.255
+      },
+      {
+        "p": "nadie",
+        "inicio": 59.255,
+        "fin": 59.58
+      },
+      {
+        "p": "puede",
+        "inicio": 59.58,
+        "fin": 59.905
+      },
+      {
+        "p": "detenerte…",
+        "inicio": 59.905,
+        "fin": 60.447
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "tropiezas con algo que no esperabas.",
+    "inicio": 60.847,
+    "fin": 63.065,
+    "palabras": [
+      {
+        "p": "tropiezas",
+        "inicio": 60.897,
+        "fin": 61.485
+      },
+      {
+        "p": "con",
+        "inicio": 61.485,
+        "fin": 61.721
+      },
+      {
+        "p": "algo",
+        "inicio": 61.721,
+        "fin": 62.015
+      },
+      {
+        "p": "que",
+        "inicio": 62.015,
+        "fin": 62.25
+      },
+      {
+        "p": "no",
+        "inicio": 62.25,
+        "fin": 62.427
+      },
+      {
+        "p": "esperabas.",
+        "inicio": 62.427,
+        "fin": 63.015
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Se trata de esta película de 2019, un retrato incómodo de la soledad en la gran ciudad.",
+    "inicio": 63.185,
+    "fin": 68.583,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 63.235,
+        "fin": 63.42
+      },
+      {
+        "p": "trata",
+        "inicio": 63.42,
+        "fin": 63.79
+      },
+      {
+        "p": "de",
+        "inicio": 63.79,
+        "fin": 63.974
+      },
+      {
+        "p": "esta",
+        "inicio": 63.974,
+        "fin": 64.282
+      },
+      {
+        "p": "película",
+        "inicio": 64.282,
+        "fin": 64.837
+      },
+      {
+        "p": "de",
+        "inicio": 64.837,
+        "fin": 65.022
+      },
+      {
+        "p": "2019,",
+        "inicio": 65.022,
+        "fin": 65.33
+      },
+      {
+        "p": "un",
+        "inicio": 65.33,
+        "fin": 65.514
+      },
+      {
+        "p": "retrato",
+        "inicio": 65.514,
+        "fin": 66.007
+      },
+      {
+        "p": "incómodo",
+        "inicio": 66.007,
+        "fin": 66.562
+      },
+      {
+        "p": "de",
+        "inicio": 66.562,
+        "fin": 66.746
+      },
+      {
+        "p": "la",
+        "inicio": 66.746,
+        "fin": 66.931
+      },
+      {
+        "p": "soledad",
+        "inicio": 66.931,
+        "fin": 67.424
+      },
+      {
+        "p": "en",
+        "inicio": 67.424,
+        "fin": 67.609
+      },
+      {
+        "p": "la",
+        "inicio": 67.609,
+        "fin": 67.794
+      },
+      {
+        "p": "gran",
+        "inicio": 67.794,
+        "fin": 68.101
+      },
+      {
+        "p": "ciudad.",
+        "inicio": 68.101,
+        "fin": 68.533
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "texto": "Si fueras tú, ¿te quedarías con quien se rompe, o con quien mira sin ayudar?",
+    "inicio": 68.703,
+    "fin": 72.671,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 68.753,
+        "fin": 68.912
+      },
+      {
+        "p": "fueras",
+        "inicio": 68.912,
+        "fin": 69.283
+      },
+      {
+        "p": "tú,",
+        "inicio": 69.283,
+        "fin": 69.441
+      },
+      {
+        "p": "¿te",
+        "inicio": 69.441,
+        "fin": 69.6
+      },
+      {
+        "p": "quedarías",
+        "inicio": 69.6,
+        "fin": 70.13
+      },
+      {
+        "p": "con",
+        "inicio": 70.13,
+        "fin": 70.342
+      },
+      {
+        "p": "quien",
+        "inicio": 70.342,
+        "fin": 70.66
+      },
+      {
+        "p": "se",
+        "inicio": 70.66,
+        "fin": 70.819
+      },
+      {
+        "p": "rompe,",
+        "inicio": 70.819,
+        "fin": 71.137
+      },
+      {
+        "p": "o",
+        "inicio": 71.137,
+        "fin": 71.243
+      },
+      {
+        "p": "con",
+        "inicio": 71.243,
+        "fin": 71.455
+      },
+      {
+        "p": "quien",
+        "inicio": 71.455,
+        "fin": 71.773
+      },
+      {
+        "p": "mira",
+        "inicio": 71.773,
+        "fin": 72.038
+      },
+      {
+        "p": "sin",
+        "inicio": 72.038,
+        "fin": 72.25
+      },
+      {
+        "p": "ayudar?",
+        "inicio": 72.25,
+        "fin": 72.621
+      }
+    ]
+  }
+]

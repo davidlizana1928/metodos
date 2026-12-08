@@ -1,0 +1,258 @@
+GUION VISUAL
+Misión Imposible: Nación secreta (2015) / Duración aprox. 1:33 / Acción, espionaje / 30 escenas
+
+PALETA: acento #E63946 (rojo alarma), oscuro #121826 (azul medianoche), claro #F2E8D5 (papel crema) · PORTAL: caramelo (#ffc46b, #e07a3c, #fff0cf)
+RITMO: un cambio visual cada 2 s (acción y suspenso)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- PROTA · TÚ (el espía): hombre adulto de unos 50 años, delgado y atlético, piel clara bronceada (#D9A884), pelo castaño oscuro corto peinado hacia atrás (#4A3426), mandíbula marcada. Chaqueta de cuero gris grafito (#3A3D45) sobre polera azul petróleo (#1F4E5F), pantalón negro, zapatillas oscuras. Reloj grande plateado en la muñeca izquierda (su objeto de identidad). Sin parecido con actores.
+- AGENTE MISTERIOSA: mujer adulta de unos 30 años, piel oliva (#C99A72), pelo negro largo recogido en cola baja, vestido largo amarillo mostaza (#E0A526) en la ópera; chaqueta negra y pantalón negro en el sótano. Original.
+- HOMBRE DE ANTEOJOS: hombre adulto delgado y pálido (#E8D3C0), pelo rubio ceniza muy corto, anteojos redondos de marco grueso negro, abrigo largo gris (#6B6E75) y bufanda gris. Siempre quieto, manos en los bolsillos. Original.
+- JEFE DE INTELIGENCIA: hombre adulto de unos 60 años, canoso, traje azul marino (#22304A), corbata granate, carpeta en la mano. Original.
+- CUATRO AMIGOS: siluetas adultas con chaquetas de colores distintos (verde, mostaza, granate, celeste), de pie alrededor de una mesa con mapa. Originales.
+- LÍDER DE AUSTRIA: silueta adulta de esmoquin en un palco, vista de lejos.
+- ESPECTADOR: silueta de espaldas en la sala de cine, solo al inicio y al final.
+
+ELEMENTOS RECURRENTES
+- Avión de carga gris (#8A8F98) con puerta lateral abierta: escenas 1 y 22. Idéntico cada vez.
+- Vinilo negro con etiqueta roja (#E63946): escenas 8, 9 y 10.
+- Anteojos redondos de marco negro: escenas 12, 21 y 24.
+- Partitura con una nota encerrada en un círculo rojo: escenas 26 y 28.
+- Pantallas con la silueta del espía y un sello rojo «BUSCADO» (sin texto legible, solo el sello): escenas 16 y 20.
+
+VOZ: "Imagina que eres un espía que se cuelga de un avión despegando."
+ESCENA 1 | 0:00-0:04 | SALA DE CINE
+IMAGEN: sala oscura, Espectador de espaldas; en la pantalla, TÚ asoma desde abajo, colgado de la puerta del avión gris que despega, mira a la sala.
+ÍCONO: ninguno
+ESCALA: persona 1,75 m, butaca 1,1 m; avión enorme detrás.
+CABECERA: ninguna
+FOCO: sí
+CORTE: portal
+MÚSICA: tema
+VIDA: el viento sacude la chaqueta de TÚ.
+CLAVE: AVIÓN
+REACCIÓN: primer plano de TÚ, dientes apretados.
+TRANSICIÓN: a través de la pantalla del cine.
+
+VOZ: "Tu agencia secreta solo acepta misiones imposibles."
+ESCENA 2 | 0:04-0:07 | CUARTEL SECRETO
+IMAGEN: TÚ al centro de una sala con paredes de acero y una mesa con mapa luminoso.
+ÍCONO: candado → en «secreta»
+ETIQUETA: tú → ESPÍA / AGENCIA SECRETA
+LUGAR: azul acero, cian pantalla y gris.
+MÚSICA: tema
+VIDA: el mapa de la mesa parpadea.
+CLAVE: IMPOSIBLES
+
+VOZ: "Tú y cuatro amigos detienen guerras antes de que empiecen."
+ESCENA 3 | 0:07-0:10 | CUARTEL SECRETO
+IMAGEN: TÚ y los CUATRO AMIGOS alrededor de la mesa; sobre el mapa, una chispa roja que TÚ apaga con la palma.
+ÍCONO: ninguno
+CLAVE: GUERRAS
+
+VOZ: "Hace meses persigues un rumor que nadie más cree."
+ESCENA 4 | 0:10-0:13 | CUARTEL SECRETO
+IMAGEN: TÚ solo frente a una pared de fotos unidas con hilo rojo; los amigos se alejan encogiéndose de hombros.
+ÍCONO: calendario 6 → en «meses»
+CLAVE: RUMOR
+
+VOZ: "Una red de espías que el mundo dio por muertos."
+ESCENA 5 | 0:13-0:16 | CUARTEL SECRETO
+IMAGEN: DETALLE: carpetas con fotos de siluetas tachadas con una cruz roja.
+ÍCONO: ? → en «muertos»
+FOCO: sí
+MÚSICA: tension
+CLAVE: MUERTOS
+
+VOZ: "Ellos provocan apagones, derrumbes y aviones que caen."
+ESCENA 6 | 0:16-0:19 | CUARTEL SECRETO
+IMAGEN: tres pantallas en la pared: ciudad que se apaga, edificio que se agrieta, avión de juguete que baja en picada; TÚ al centro mirando.
+ÍCONO: flecha abajo → en «caen»
+VIDA: las pantallas cambian sin parar.
+CLAVE: APAGONES
+
+VOZ: "Y nadie sabe quién los dirige."
+ESCENA 7 | 0:19-0:21 | CUARTEL SECRETO
+IMAGEN: en el centro de la pared de fotos, un recuadro vacío con un signo de pregunta.
+ÍCONO: ? → en «quién»
+REACCIÓN: primer plano de TÚ, ceño fruncido.
+CLAVE: QUIÉN
+
+VOZ: "Pero un día… entras a una tienda de discos en Londres."
+ESCENA 8 | 0:21-0:24 | TIENDA DE DISCOS
+IMAGEN: TÚ cruza la puerta de una tienda estrecha llena de estantes de vinilos; lluvia en la vitrina.
+CABECERA: LONDRES
+CORTE: portal
+LUGAR: verde botella, madera miel y crema.
+MÚSICA: calma
+VIDA: lluvia que corre por el vidrio.
+CLAVE: LONDRES
+TRANSICIÓN: a través de la vitrina mojada.
+
+VOZ: "Un vinilo te dicta tu nueva misión."
+ESCENA 9 | 0:24-0:27 | TIENDA DE DISCOS
+IMAGEN: TÚ en una cabina de vidrio con audífonos; DETALLE del vinilo negro de etiqueta roja girando.
+ÍCONO: burbuja con ! → en «misión»
+VIDA: el vinilo gira.
+CLAVE: MISIÓN
+
+VOZ: "Pero esa voz no es de tu agencia."
+ESCENA 10 | 0:27-0:30 | TIENDA DE DISCOS
+IMAGEN: la etiqueta roja del vinilo muestra un símbolo desconocido (círculo con una línea); TÚ se quita los audífonos de golpe.
+FOCO: sí
+MÚSICA: tension
+CLAVE: VOZ
+REACCIÓN: primer plano de TÚ, ojos abiertos.
+
+VOZ: "Un gas blanco llena la tienda."
+ESCENA 11 | 0:30-0:32 | TIENDA DE DISCOS
+IMAGEN: nube blanca entra por las rejillas y cubre la cabina; TÚ golpea el vidrio.
+ÍCONO: ! → en «gas»
+VIDA: el gas se expande.
+CLAVE: GAS
+
+VOZ: "Despiertas encadenado frente a un hombre de anteojos."
+ESCENA 12 | 0:32-0:35 | SÓTANO
+IMAGEN: TÚ sentado en una silla de metal, muñecas con cadenas colgando del techo; frente a él, el HOMBRE DE ANTEOJOS de pie, quieto.
+ETIQUETA: hombre → EL FANTASMA / ANTEOJOS
+CORTE: portal
+LUGAR: gris cemento, foco amarillo y sombra negra.
+MÚSICA: tension
+VIDA: el foco del techo se balancea.
+CLAVE: ANTEOJOS
+
+VOZ: "Y lo peor es que ese mismo día tu agencia desaparece."
+ESCENA 13 | 0:35-0:38 | SALA DEL COMITÉ
+IMAGEN: el cuartel secreto con la luz apagándose y la mesa vacía.
+ÍCONO: flecha abajo → en «desaparece»
+LUGAR: madera oscura, rojo alfombra y blanco lámpara.
+FOCO: sí
+CLAVE: DESAPARECE
+
+VOZ: "Un jefe de inteligencia la cierra frente a un comité."
+ESCENA 14 | 0:38-0:41 | SALA DEL COMITÉ
+IMAGEN: el JEFE DE INTELIGENCIA de pie ante una mesa larga con micrófonos; golpea la carpeta.
+ETIQUETA: hombre → JEFE DE INTELIGENCIA
+CORTE: portal
+CLAVE: CIERRA
+REACCIÓN: primer plano del jefe, sonrisa satisfecha.
+
+VOZ: "Dice que tu red fantasma es un invento tuyo."
+ESCENA 15 | 0:41-0:44 | SALA DEL COMITÉ
+IMAGEN: el jefe sostiene la foto de la pared con el recuadro de pregunta y la rompe en dos.
+ÍCONO: burbuja con ? → en «invento»
+CLAVE: INVENTO
+
+VOZ: "Y pasas a ser el hombre más buscado del país."
+ESCENA 16 | 0:44-0:47 | SALA DEL COMITÉ
+IMAGEN: pantallas detrás del comité con la silueta de TÚ y el sello rojo.
+ÍCONO: tv → en «buscado»
+VIDA: las pantallas parpadean en rojo.
+CLAVE: BUSCADO
+
+VOZ: "Lo que no sabes es que en ese sótano hay alguien más."
+ESCENA 17 | 0:47-0:50 | SÓTANO
+IMAGEN: TÚ encadenado; en la sombra del fondo, una silueta de mujer con cola de caballo.
+FOCO: sí
+MÚSICA: silencio
+CLAVE: ALGUIEN
+
+VOZ: "Una agente misteriosa que trabaja para ellos."
+ESCENA 18 | 0:50-0:53 | SÓTANO
+IMAGEN: la AGENTE MISTERIOSA sale a la luz del foco, de chaqueta negra.
+ETIQUETA: mujer → AGENTE / DE LOS DOS BANDOS
+CLAVE: MISTERIOSA
+REACCIÓN: primer plano de TÚ, desconfiado.
+
+VOZ: "Y que te suelta las cadenas sin decirte por qué."
+ESCENA 19 | 0:53-0:56 | SÓTANO
+IMAGEN: DETALLE: manos de la agente abriendo el candado de las cadenas; las cadenas caen.
+ÍCONO: candado → en «cadenas»
+MÚSICA: tension
+CLAVE: POR QUÉ
+
+VOZ: "Seis meses después, tu cara está en todas las pantallas."
+ESCENA 20 | 0:56-0:59 | SALA DEL COMITÉ
+IMAGEN: la misma sala, ahora en luz azul fría; más pantallas con el sello rojo.
+ÍCONO: calendario 6 → en «meses»
+CABECERA: 6 MESES DESPUÉS
+CORTE: portal
+LUGAR: azul frío, rojo sello y gris.
+CLAVE: PANTALLAS
+
+VOZ: "Pero tú sigues buscando al hombre de anteojos."
+ESCENA 21 | 0:59-1:02 | CUARTEL SECRETO
+IMAGEN: TÚ solo en el cuartel vacío y a oscuras, sujeta los anteojos redondos dibujados en una foto.
+CLAVE: SIGUES
+
+VOZ: "Colgarte de un avión ahora parece un juego."
+ESCENA 22 | 1:02-1:04 | PISTA
+IMAGEN: recuerdo rápido: el avión gris despegando con TÚ colgado, en colores más pálidos.
+CORTE: portal
+LUGAR: cielo celeste, pasto amarillo y gris pista.
+CLAVE: JUEGO
+REACCIÓN: primer plano de TÚ, media sonrisa cansada.
+
+VOZ: "Tu única pista es una entrada a la ópera de Viena."
+ESCENA 23 | 1:04-1:07 | ÓPERA
+IMAGEN: DETALLE: entrada dorada de papel en la mano de TÚ; detrás, la fachada de la ópera iluminada.
+CABECERA: VIENA
+CORTE: portal
+LUGAR: dorado, rojo terciopelo y negro.
+MÚSICA: tema
+CLAVE: ÓPERA
+TRANSICIÓN: a través de la entrada.
+
+VOZ: "Esa noche, un líder de Austria mira desde el palco."
+ESCENA 24 | 1:07-1:10 | ÓPERA
+IMAGEN: TÚ de esmoquin en el pasillo; arriba, en un palco dorado, la silueta del LÍDER DE AUSTRIA.
+ETIQUETA: palco → LÍDER DE AUSTRIA
+VIDA: luces del escenario que cambian.
+CLAVE: PALCO
+
+VOZ: "Y entre los focos del escenario hay tres tiradores escondidos."
+ESCENA 25 | 1:10-1:13 | ÓPERA, TRAMOYA
+IMAGEN: pasarelas de metal sobre el escenario con tres siluetas agachadas entre los focos, sin armas a la vista.
+ÍCONO: ! → en «tres»
+FOCO: sí
+MÚSICA: tension
+CLAVE: TRES
+
+VOZ: "Los tres esperan la misma nota de la partitura."
+ESCENA 26 | 1:13-1:16 | ÓPERA, TRAMOYA
+IMAGEN: DETALLE: partitura con una nota encerrada en un círculo rojo; un dedo la sigue.
+VIDA: la batuta del director se mueve abajo.
+CLAVE: NOTA
+
+VOZ: "Uno de ellos es la agente que te salvó."
+ESCENA 27 | 1:16-1:19 | ÓPERA, TRAMOYA
+IMAGEN: una de las siluetas se gira: es la AGENTE MISTERIOSA de vestido mostaza.
+FOCO: sí
+MÚSICA: silencio
+CLAVE: SALVÓ
+REACCIÓN: primer plano de TÚ, boca entreabierta.
+
+VOZ: "Y justo cuando suena esa nota… solo puedes detener a uno."
+ESCENA 28 | 1:19-1:23 | ÓPERA, TRAMOYA
+IMAGEN: TÚ en la pasarela entre dos caminos; la nota roja de la partitura crece en el fondo.
+ÍCONO: ? → en «uno»
+FOCO: sí
+MÚSICA: panico
+CLAVE: UNO
+
+VOZ: "Se trata de Misión Imposible: Nación secreta, de 2015."
+ESCENA 29 | 1:23-1:27 | SALA DE CINE, FINAL
+IMAGEN: Espectador de espaldas; la pantalla muestra la fachada de la ópera de noche. Tarjeta: MISIÓN IMPOSIBLE: NACIÓN SECRETA · 2015.
+CORTE: duro
+MÚSICA: tema
+CLAVE: 2015
+
+VOZ: "Si fueras tú, ¿confiarías en la agente que te salvó, o la detendrías primero?"
+ESCENA 30 | 1:27-1:33 | SALA DE CINE, FINAL
+IMAGEN: la pantalla muestra a TÚ en la pasarela mirando a la sala, dudando.
+ÍCONO: burbuja con ? → en «confiarías»
+MÚSICA: tema
+CLAVE: CONFIARÍAS
+
+Nada del desenlace en la imagen.

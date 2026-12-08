@@ -1,0 +1,100 @@
+GUION VISUAL
+Pecadores (2025) / Duración aprox. 1:16 / Terror gótico de época / 10 escenas
+
+PALETA: acento #d9a22e, oscuro #1b0d0a, claro #f1e3c4 · PORTAL: #00e5c7, #ff3cac, #5b2bff
+RITMO: un cambio visual cada 2,5 s en la introducción; cada 1,5 s después del susto
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (protagonista ancla): hombre adulto, silueta ancha, piel #8a5a3c, pelo corto rizado #1d1412, camisa de lino #f4f1ea, chaleco azul petróleo #1f4e5a y sombrero de ala ancha #3b2a1e. Siempre al centro del cuadro.
+- GEMELO (tu hermano): silueta ancha igual, piel #c9a27e, pelo corto con raya, chaqueta de cuero #6b3e26 y pañuelo rojo #9c1f2e.
+- AMOR DEL PASADO: mujer adulta, vestido azul #3a6ea5, pelo recogido, pañuelo amarillo #e0b13a.
+- MÚSICO: hombre mayor, sombrero de paja #d9c58a, camisa a cuadros #7a4b2a, con guitarra.
+- CRIATURA: figura alta y delgada, capa oscura #14141c, piel pálida #d8d2c8, ojos grandes blancos sin pupila, colmillos blancos y boca elástica. Sin parecido con personajes de cine, series o cómics.
+- ESPECTADOR: hombre adulto, chaqueta mostaza #e0a526 con capucha, siempre de espaldas.
+
+ELEMENTOS RECURRENTES
+- Guitarra acústica #8b5a2b: aparece en las escenas 5 y 7, mismo tamaño y forma.
+- Puerta del aserradero, marco de madera #5a3a22 con una franja de luz: escenas 2, 6 y 9.
+- Luna roja #b3262e sobre el pueblo: escenas 3 y 8.
+
+VOZ: "Imagina que inauguras un club de blues y llegan vampiros."
+ESCENA 1 | 0:00-0:04 | SALA DE CINE
+a) Espectador de espaldas en butaca carmesí; proyector arriba a la izquierda. b) La pantalla muestra un club de madera con la puerta abierta; la cámara entra por el portal.
+ESCALA: butaca 0,9 m de alto; Espectador sentado con hombros de 0,8 veces el ancho de la butaca.
+FOCO: sí (en el corte del gancho)
+CORTE: portal
+MÚSICA: tema
+REACCIÓN: primer plano de TÚ al ver la puerta abierta.
+
+VOZ: "Estás en Mississippi, en los años 30, donde la segregación decide por dónde puedes entrar."
+ESCENA 2 | 0:04-0:12 | CALLE DE POLVO
+a) TÚ de pie en el centro, sombrero en la mano, con la mirada puesta en dos entradas separadas por una cerca baja. b) Un cartel sin texto marca una de las dos entradas; la luna roja asoma sobre los tejados.
+CABECERA: MISSISSIPPI · AÑOS 30
+ESCALA: persona 1,75 m; cerca 1,1 m; puerta 2 m.
+ETIQUETA: TÚ → PROTAGONISTA / vuelve a casa (al presentarlo)
+LUGAR: paleta de 4 colores ocres y azul noche
+CORTE: duro
+MÚSICA: tensión
+
+VOZ: "Vuelves a tu pueblo natal con tu hermano gemelo, después de años trabajando como matón en Chicago."
+ESCENA 3 | 0:12-0:20 | CAMINO AL PUEBLO
+a) TÚ y el GEMELO caminan en vista 3/4, con sus sombras largas en el suelo. b) Un tren pasa al fondo y deja humo; el GEMELO mira hacia la luna roja.
+ETIQUETA: GEMELO → TU HERMANO / mira hacia el pueblo (al presentarlo)
+REACCIÓN: primer plano del GEMELO ante la luna roja.
+TRANSICIÓN: a través de la ventana del tren.
+MÚSICA: calma
+
+VOZ: "Con ese dinero compran un viejo aserradero abandonado. El sitio huele a madera vieja y a whisky barato."
+ESCENA 4 | 0:20-0:29 | ASERRADERO
+a) Interior con maderas apiladas, polvo en el haz de luz y dos barriles. b) TÚ empuja la puerta; el polvo cae en espiral. Un inserto muestra un barril con el sello de la marca de whisky, sin texto.
+FICHA: ASERRADERO · 1930 (solo si aporta un dato; máx. una cada 10 s)
+LUGAR: paleta de 4 colores de madera y carbón
+MÚSICA: calma
+CORTE: portal
+
+VOZ: "Quieren convertirlo en un club con música en vivo, y la noche de apertura promete llenarse."
+ESCENA 5 | 0:29-0:38 | CLUB EN CONSTRUCCIÓN
+a) El MÚSICO sentado en un banco con la GUITARRA sobre las rodillas. b) El GEMELO y TÚ clavan un cartel vacío en la pared; un farol se mueve con el viento.
+ETIQUETA: MÚSICO → BANDA / ensaya en el banco (al presentarlo)
+MÚSICA: tema
+REACCIÓN: primer plano del MÚSICO al oír el primer acorde.
+
+VOZ: "Te reencuentras con viejos amigos, músicos y un amor que nunca olvidaste. Nadie en el pueblo quiere perderse esa primera noche."
+ESCENA 6 | 0:38-0:50 | PUERTA DEL CLUB
+a) El AMOR DEL PASADO entra por la puerta con el pañuelo amarillo; TÚ la mira desde el centro. b) La franja de luz cae sobre ambos; la multitud queda en siluetas planas al fondo, sin detalles.
+CABECERA: EL CLUB · NOCHE DE APERTURA
+FOCO: sí (en el reencuentro)
+ETIQUETA: AMOR DEL PASADO → TU AMOR / entra sin avisar (al presentarlo)
+MÚSICA: calma
+TRANSICIÓN: a través de la puerta.
+
+VOZ: "Tu hermano insiste en que el éxito está a una sola noche de distancia. Por un momento, todo parece encajar…"
+ESCENA 7 | 0:50-0:58 | BARRA DEL CLUB
+a) TÚ y el GEMELO brindan con vasos de whisky; la GUITARRA descansa sobre la barra. b) Los vasos tiemblan en un movimiento corto; la luz de la lámpara parpadea.
+REACCIÓN: primer plano del GEMELO con la sonrisa que se apaga.
+MÚSICA: tensión
+ESCALA: vaso 0,12 m; barra 1,05 m.
+
+VOZ: "Pero un día aparece una amenaza de colmillos afilados con la que nadie contaba. El primer invitado no se ve, pero se siente."
+ESCENA 8 | 0:58-1:06 | SOMBRA EN EL SUELO
+a) Dos sombras en el suelo, una con colmillos largos y capa oscura; la CRIATURA aparece en la puerta, de espaldas. b) El haz de luz se mueve despacio y la sombra se alarga hacia TÚ; la luna roja tiñe el piso.
+FOCO: sí (en el corte en suspenso)
+REACCIÓN: primer plano de TÚ, con los ojos muy abiertos.
+MÚSICA: panico
+CORTE: duro
+
+VOZ: "Y lo peor es que la noche de apertura ya empezó. Cada decisión que tomas pesa más que la anterior."
+ESCENA 9 | 1:06-1:12 | RETORNO A LA SALA
+a) TÚ y el GEMELO quedan detrás de la barra; la CRIATURA se levanta despacio. b) La pantalla se apaga poco a poco y la cámara sale por el portal hacia la sala.
+CORTE: portal
+MÚSICA: silencio (en la revelación)
+ESCALA: criatura 1,95 m; puerta 2 m.
+
+VOZ: "Lo que no sabes es que tu pasado también entra por la puerta. Y justo cuando crees que puedes sobrevivir la noche…"
+VOZ: "Se trata de Pecadores, una fábula gótica sobre blues, colmillos y redención. Si fueras tú, ¿abrirías esa puerta o te quedarías afuera?"
+ESCENA 10 | 1:12-1:16 | SALA DE CINE, CIERRE
+a) Espectador de espaldas en la butaca, mirando la pantalla con la última imagen de la historia; el proyector sigue encendido. b) Polvo en el haz del proyector; la tarjeta del título entra con fundido de 0,4 s en «Se trata de».
+FICHA: PECADORES · 2025 (en «Se trata de»)
+MÚSICA: final
+REACCIÓN: el Espectador ladea la cabeza hacia la pantalla.

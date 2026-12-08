@@ -1,0 +1,1405 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que despiertas en una nave, sin memoria, y debes salvar la Tierra.",
+    "inicio": 0.0,
+    "fin": 3.968,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.48
+      },
+      {
+        "p": "que",
+        "inicio": 0.48,
+        "fin": 0.695
+      },
+      {
+        "p": "despiertas",
+        "inicio": 0.695,
+        "fin": 1.286
+      },
+      {
+        "p": "en",
+        "inicio": 1.286,
+        "fin": 1.447
+      },
+      {
+        "p": "una",
+        "inicio": 1.447,
+        "fin": 1.662
+      },
+      {
+        "p": "nave,",
+        "inicio": 1.662,
+        "fin": 1.93
+      },
+      {
+        "p": "sin",
+        "inicio": 1.93,
+        "fin": 2.145
+      },
+      {
+        "p": "memoria,",
+        "inicio": 2.145,
+        "fin": 2.575
+      },
+      {
+        "p": "y",
+        "inicio": 2.575,
+        "fin": 2.682
+      },
+      {
+        "p": "debes",
+        "inicio": 2.682,
+        "fin": 3.005
+      },
+      {
+        "p": "salvar",
+        "inicio": 3.005,
+        "fin": 3.381
+      },
+      {
+        "p": "la",
+        "inicio": 3.381,
+        "fin": 3.542
+      },
+      {
+        "p": "Tierra.",
+        "inicio": 3.542,
+        "fin": 3.918
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Estás solo.",
+    "inicio": 4.088,
+    "fin": 4.984,
+    "palabras": [
+      {
+        "p": "Estás",
+        "inicio": 4.138,
+        "fin": 4.572
+      },
+      {
+        "p": "solo.",
+        "inicio": 4.572,
+        "fin": 4.934
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Las luces parpadean.",
+    "inicio": 5.104,
+    "fin": 6.384,
+    "palabras": [
+      {
+        "p": "Las",
+        "inicio": 5.154,
+        "fin": 5.39
+      },
+      {
+        "p": "luces",
+        "inicio": 5.39,
+        "fin": 5.744
+      },
+      {
+        "p": "parpadean.",
+        "inicio": 5.744,
+        "fin": 6.334
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "No recuerdas cómo llegaste hasta aquí.",
+    "inicio": 6.504,
+    "fin": 8.531,
+    "palabras": [
+      {
+        "p": "No",
+        "inicio": 6.554,
+        "fin": 6.706
+      },
+      {
+        "p": "recuerdas",
+        "inicio": 6.706,
+        "fin": 7.213
+      },
+      {
+        "p": "cómo",
+        "inicio": 7.213,
+        "fin": 7.467
+      },
+      {
+        "p": "llegaste",
+        "inicio": 7.467,
+        "fin": 7.923
+      },
+      {
+        "p": "hasta",
+        "inicio": 7.923,
+        "fin": 8.227
+      },
+      {
+        "p": "aquí.",
+        "inicio": 8.227,
+        "fin": 8.481
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Poco a poco, tu cabeza vuelve a funcionar…",
+    "inicio": 8.651,
+    "fin": 10.997,
+    "palabras": [
+      {
+        "p": "Poco",
+        "inicio": 8.701,
+        "fin": 8.975
+      },
+      {
+        "p": "a",
+        "inicio": 8.975,
+        "fin": 9.084
+      },
+      {
+        "p": "poco,",
+        "inicio": 9.084,
+        "fin": 9.358
+      },
+      {
+        "p": "tu",
+        "inicio": 9.358,
+        "fin": 9.523
+      },
+      {
+        "p": "cabeza",
+        "inicio": 9.523,
+        "fin": 9.906
+      },
+      {
+        "p": "vuelve",
+        "inicio": 9.906,
+        "fin": 10.29
+      },
+      {
+        "p": "a",
+        "inicio": 10.29,
+        "fin": 10.399
+      },
+      {
+        "p": "funcionar…",
+        "inicio": 10.399,
+        "fin": 10.947
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "pero no todo regresa.",
+    "inicio": 11.347,
+    "fin": 12.713,
+    "palabras": [
+      {
+        "p": "pero",
+        "inicio": 11.397,
+        "fin": 11.699
+      },
+      {
+        "p": "no",
+        "inicio": 11.699,
+        "fin": 11.879
+      },
+      {
+        "p": "todo",
+        "inicio": 11.879,
+        "fin": 12.181
+      },
+      {
+        "p": "regresa.",
+        "inicio": 12.181,
+        "fin": 12.663
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Lo que sí recuerdas es una misión.",
+    "inicio": 12.833,
+    "fin": 14.838,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 12.883,
+        "fin": 13.051
+      },
+      {
+        "p": "que",
+        "inicio": 13.051,
+        "fin": 13.275
+      },
+      {
+        "p": "sí",
+        "inicio": 13.275,
+        "fin": 13.443
+      },
+      {
+        "p": "recuerdas",
+        "inicio": 13.443,
+        "fin": 14.003
+      },
+      {
+        "p": "es",
+        "inicio": 14.003,
+        "fin": 14.172
+      },
+      {
+        "p": "una",
+        "inicio": 14.172,
+        "fin": 14.396
+      },
+      {
+        "p": "misión.",
+        "inicio": 14.396,
+        "fin": 14.788
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Y un plazo.",
+    "inicio": 14.958,
+    "fin": 15.854,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 15.008,
+        "fin": 15.153
+      },
+      {
+        "p": "un",
+        "inicio": 15.153,
+        "fin": 15.37
+      },
+      {
+        "p": "plazo.",
+        "inicio": 15.37,
+        "fin": 15.804
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "Allá afuera, el Sol se está apagando.",
+    "inicio": 15.974,
+    "fin": 18.065,
+    "palabras": [
+      {
+        "p": "Allá",
+        "inicio": 16.024,
+        "fin": 16.3
+      },
+      {
+        "p": "afuera,",
+        "inicio": 16.3,
+        "fin": 16.688
+      },
+      {
+        "p": "el",
+        "inicio": 16.688,
+        "fin": 16.853
+      },
+      {
+        "p": "Sol",
+        "inicio": 16.853,
+        "fin": 17.075
+      },
+      {
+        "p": "se",
+        "inicio": 17.075,
+        "fin": 17.241
+      },
+      {
+        "p": "está",
+        "inicio": 17.241,
+        "fin": 17.517
+      },
+      {
+        "p": "apagando.",
+        "inicio": 17.517,
+        "fin": 18.015
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "Lentamente.",
+    "inicio": 18.185,
+    "fin": 19.102,
+    "palabras": [
+      {
+        "p": "Lentamente.",
+        "inicio": 18.235,
+        "fin": 19.052
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "Tanto que casi nadie lo nota.",
+    "inicio": 19.222,
+    "fin": 21.057,
+    "palabras": [
+      {
+        "p": "Tanto",
+        "inicio": 19.272,
+        "fin": 19.631
+      },
+      {
+        "p": "que",
+        "inicio": 19.631,
+        "fin": 19.87
+      },
+      {
+        "p": "casi",
+        "inicio": 19.87,
+        "fin": 20.169
+      },
+      {
+        "p": "nadie",
+        "inicio": 20.169,
+        "fin": 20.528
+      },
+      {
+        "p": "lo",
+        "inicio": 20.528,
+        "fin": 20.708
+      },
+      {
+        "p": "nota.",
+        "inicio": 20.708,
+        "fin": 21.007
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "En la Tierra, la gente sigue con su día.",
+    "inicio": 21.177,
+    "fin": 23.459,
+    "palabras": [
+      {
+        "p": "En",
+        "inicio": 21.227,
+        "fin": 21.395
+      },
+      {
+        "p": "la",
+        "inicio": 21.395,
+        "fin": 21.562
+      },
+      {
+        "p": "Tierra,",
+        "inicio": 21.562,
+        "fin": 21.954
+      },
+      {
+        "p": "la",
+        "inicio": 21.954,
+        "fin": 22.122
+      },
+      {
+        "p": "gente",
+        "inicio": 22.122,
+        "fin": 22.458
+      },
+      {
+        "p": "sigue",
+        "inicio": 22.458,
+        "fin": 22.794
+      },
+      {
+        "p": "con",
+        "inicio": 22.794,
+        "fin": 23.018
+      },
+      {
+        "p": "su",
+        "inicio": 23.018,
+        "fin": 23.185
+      },
+      {
+        "p": "día.",
+        "inicio": 23.185,
+        "fin": 23.409
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Va al trabajo.",
+    "inicio": 23.579,
+    "fin": 24.582,
+    "palabras": [
+      {
+        "p": "Va",
+        "inicio": 23.629,
+        "fin": 23.823
+      },
+      {
+        "p": "al",
+        "inicio": 23.823,
+        "fin": 24.016
+      },
+      {
+        "p": "trabajo.",
+        "inicio": 24.016,
+        "fin": 24.532
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "Sale a pasear.",
+    "inicio": 24.702,
+    "fin": 25.726,
+    "palabras": [
+      {
+        "p": "Sale",
+        "inicio": 24.752,
+        "fin": 25.082
+      },
+      {
+        "p": "a",
+        "inicio": 25.082,
+        "fin": 25.214
+      },
+      {
+        "p": "pasear.",
+        "inicio": 25.214,
+        "fin": 25.676
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Nadie mira al cielo.",
+    "inicio": 25.846,
+    "fin": 27.19,
+    "palabras": [
+      {
+        "p": "Nadie",
+        "inicio": 25.896,
+        "fin": 26.269
+      },
+      {
+        "p": "mira",
+        "inicio": 26.269,
+        "fin": 26.58
+      },
+      {
+        "p": "al",
+        "inicio": 26.58,
+        "fin": 26.767
+      },
+      {
+        "p": "cielo.",
+        "inicio": 26.767,
+        "fin": 27.14
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Tú sí lo haces.",
+    "inicio": 27.31,
+    "fin": 28.462,
+    "palabras": [
+      {
+        "p": "Tú",
+        "inicio": 27.36,
+        "fin": 27.57
+      },
+      {
+        "p": "sí",
+        "inicio": 27.57,
+        "fin": 27.781
+      },
+      {
+        "p": "lo",
+        "inicio": 27.781,
+        "fin": 27.991
+      },
+      {
+        "p": "haces.",
+        "inicio": 27.991,
+        "fin": 28.412
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Y cuando el Sol pierda fuerza, el planeta se congelará.",
+    "inicio": 28.582,
+    "fin": 31.675,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 28.632,
+        "fin": 28.743
+      },
+      {
+        "p": "cuando",
+        "inicio": 28.743,
+        "fin": 29.131
+      },
+      {
+        "p": "el",
+        "inicio": 29.131,
+        "fin": 29.297
+      },
+      {
+        "p": "Sol",
+        "inicio": 29.297,
+        "fin": 29.519
+      },
+      {
+        "p": "pierda",
+        "inicio": 29.519,
+        "fin": 29.907
+      },
+      {
+        "p": "fuerza,",
+        "inicio": 29.907,
+        "fin": 30.295
+      },
+      {
+        "p": "el",
+        "inicio": 30.295,
+        "fin": 30.461
+      },
+      {
+        "p": "planeta",
+        "inicio": 30.461,
+        "fin": 30.905
+      },
+      {
+        "p": "se",
+        "inicio": 30.905,
+        "fin": 31.071
+      },
+      {
+        "p": "congelará.",
+        "inicio": 31.071,
+        "fin": 31.625
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "Cada día cuenta.",
+    "inicio": 31.795,
+    "fin": 32.947,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 31.845,
+        "fin": 32.174
+      },
+      {
+        "p": "día",
+        "inicio": 32.174,
+        "fin": 32.437
+      },
+      {
+        "p": "cuenta.",
+        "inicio": 32.437,
+        "fin": 32.897
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "Cada hora también.",
+    "inicio": 33.067,
+    "fin": 34.305,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 33.117,
+        "fin": 33.433
+      },
+      {
+        "p": "hora",
+        "inicio": 33.433,
+        "fin": 33.749
+      },
+      {
+        "p": "también.",
+        "inicio": 33.749,
+        "fin": 34.255
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "texto": "Si te equivocas, no hay una segunda oportunidad.",
+    "inicio": 34.425,
+    "fin": 37.07,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 34.475,
+        "fin": 34.637
+      },
+      {
+        "p": "te",
+        "inicio": 34.637,
+        "fin": 34.8
+      },
+      {
+        "p": "equivocas,",
+        "inicio": 34.8,
+        "fin": 35.341
+      },
+      {
+        "p": "no",
+        "inicio": 35.341,
+        "fin": 35.504
+      },
+      {
+        "p": "hay",
+        "inicio": 35.504,
+        "fin": 35.72
+      },
+      {
+        "p": "una",
+        "inicio": 35.72,
+        "fin": 35.937
+      },
+      {
+        "p": "segunda",
+        "inicio": 35.937,
+        "fin": 36.37
+      },
+      {
+        "p": "oportunidad.",
+        "inicio": 36.37,
+        "fin": 37.02
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "texto": "Pero un día, el silencio de la nave pesa más que nunca.",
+    "inicio": 37.19,
+    "fin": 40.091,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 37.24,
+        "fin": 37.499
+      },
+      {
+        "p": "un",
+        "inicio": 37.499,
+        "fin": 37.655
+      },
+      {
+        "p": "día,",
+        "inicio": 37.655,
+        "fin": 37.863
+      },
+      {
+        "p": "el",
+        "inicio": 37.863,
+        "fin": 38.018
+      },
+      {
+        "p": "silencio",
+        "inicio": 38.018,
+        "fin": 38.485
+      },
+      {
+        "p": "de",
+        "inicio": 38.485,
+        "fin": 38.641
+      },
+      {
+        "p": "la",
+        "inicio": 38.641,
+        "fin": 38.796
+      },
+      {
+        "p": "nave",
+        "inicio": 38.796,
+        "fin": 39.056
+      },
+      {
+        "p": "pesa",
+        "inicio": 39.056,
+        "fin": 39.315
+      },
+      {
+        "p": "más",
+        "inicio": 39.315,
+        "fin": 39.523
+      },
+      {
+        "p": "que",
+        "inicio": 39.523,
+        "fin": 39.73
+      },
+      {
+        "p": "nunca.",
+        "inicio": 39.73,
+        "fin": 40.041
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "texto": "Tienes que armar las piezas con lo poco que te queda.",
+    "inicio": 40.211,
+    "fin": 42.921,
+    "palabras": [
+      {
+        "p": "Tienes",
+        "inicio": 40.261,
+        "fin": 40.606
+      },
+      {
+        "p": "que",
+        "inicio": 40.606,
+        "fin": 40.803
+      },
+      {
+        "p": "armar",
+        "inicio": 40.803,
+        "fin": 41.098
+      },
+      {
+        "p": "las",
+        "inicio": 41.098,
+        "fin": 41.295
+      },
+      {
+        "p": "piezas",
+        "inicio": 41.295,
+        "fin": 41.64
+      },
+      {
+        "p": "con",
+        "inicio": 41.64,
+        "fin": 41.837
+      },
+      {
+        "p": "lo",
+        "inicio": 41.837,
+        "fin": 41.984
+      },
+      {
+        "p": "poco",
+        "inicio": 41.984,
+        "fin": 42.231
+      },
+      {
+        "p": "que",
+        "inicio": 42.231,
+        "fin": 42.428
+      },
+      {
+        "p": "te",
+        "inicio": 42.428,
+        "fin": 42.575
+      },
+      {
+        "p": "queda.",
+        "inicio": 42.575,
+        "fin": 42.871
+      }
+    ]
+  },
+  {
+    "n": 23,
+    "texto": "Nadie te explica nada.",
+    "inicio": 43.041,
+    "fin": 44.534,
+    "palabras": [
+      {
+        "p": "Nadie",
+        "inicio": 43.091,
+        "fin": 43.471
+      },
+      {
+        "p": "te",
+        "inicio": 43.471,
+        "fin": 43.661
+      },
+      {
+        "p": "explica",
+        "inicio": 43.661,
+        "fin": 44.167
+      },
+      {
+        "p": "nada.",
+        "inicio": 44.167,
+        "fin": 44.484
+      }
+    ]
+  },
+  {
+    "n": 24,
+    "texto": "Tienes que descubrirlo tú solo.",
+    "inicio": 44.654,
+    "fin": 46.403,
+    "palabras": [
+      {
+        "p": "Tienes",
+        "inicio": 44.704,
+        "fin": 45.076
+      },
+      {
+        "p": "que",
+        "inicio": 45.076,
+        "fin": 45.289
+      },
+      {
+        "p": "descubrirlo",
+        "inicio": 45.289,
+        "fin": 45.928
+      },
+      {
+        "p": "tú",
+        "inicio": 45.928,
+        "fin": 46.087
+      },
+      {
+        "p": "solo.",
+        "inicio": 46.087,
+        "fin": 46.353
+      }
+    ]
+  },
+  {
+    "n": 25,
+    "texto": "Cada recuerdo que vuelve trae otro que se va.",
+    "inicio": 46.523,
+    "fin": 49.169,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 46.573,
+        "fin": 46.856
+      },
+      {
+        "p": "recuerdo",
+        "inicio": 46.856,
+        "fin": 47.365
+      },
+      {
+        "p": "que",
+        "inicio": 47.365,
+        "fin": 47.591
+      },
+      {
+        "p": "vuelve",
+        "inicio": 47.591,
+        "fin": 47.987
+      },
+      {
+        "p": "trae",
+        "inicio": 47.987,
+        "fin": 48.27
+      },
+      {
+        "p": "otro",
+        "inicio": 48.27,
+        "fin": 48.553
+      },
+      {
+        "p": "que",
+        "inicio": 48.553,
+        "fin": 48.779
+      },
+      {
+        "p": "se",
+        "inicio": 48.779,
+        "fin": 48.949
+      },
+      {
+        "p": "va.",
+        "inicio": 48.949,
+        "fin": 49.119
+      }
+    ]
+  },
+  {
+    "n": 26,
+    "texto": "Y lo peor es que cada respuesta abre una pregunta nueva.",
+    "inicio": 49.289,
+    "fin": 52.446,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 49.339,
+        "fin": 49.448
+      },
+      {
+        "p": "lo",
+        "inicio": 49.448,
+        "fin": 49.612
+      },
+      {
+        "p": "peor",
+        "inicio": 49.612,
+        "fin": 49.885
+      },
+      {
+        "p": "es",
+        "inicio": 49.885,
+        "fin": 50.048
+      },
+      {
+        "p": "que",
+        "inicio": 50.048,
+        "fin": 50.267
+      },
+      {
+        "p": "cada",
+        "inicio": 50.267,
+        "fin": 50.54
+      },
+      {
+        "p": "respuesta",
+        "inicio": 50.54,
+        "fin": 51.086
+      },
+      {
+        "p": "abre",
+        "inicio": 51.086,
+        "fin": 51.359
+      },
+      {
+        "p": "una",
+        "inicio": 51.359,
+        "fin": 51.577
+      },
+      {
+        "p": "pregunta",
+        "inicio": 51.577,
+        "fin": 52.068
+      },
+      {
+        "p": "nueva.",
+        "inicio": 52.068,
+        "fin": 52.396
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "texto": "¿Quién te envió?",
+    "inicio": 52.566,
+    "fin": 53.547,
+    "palabras": [
+      {
+        "p": "¿Quién",
+        "inicio": 52.616,
+        "fin": 52.969
+      },
+      {
+        "p": "te",
+        "inicio": 52.969,
+        "fin": 53.145
+      },
+      {
+        "p": "envió?",
+        "inicio": 53.145,
+        "fin": 53.497
+      }
+    ]
+  },
+  {
+    "n": 28,
+    "texto": "¿Qué sabías tú que nadie más sabe?",
+    "inicio": 53.667,
+    "fin": 55.566,
+    "palabras": [
+      {
+        "p": "¿Qué",
+        "inicio": 53.717,
+        "fin": 53.935
+      },
+      {
+        "p": "sabías",
+        "inicio": 53.935,
+        "fin": 54.317
+      },
+      {
+        "p": "tú",
+        "inicio": 54.317,
+        "fin": 54.48
+      },
+      {
+        "p": "que",
+        "inicio": 54.48,
+        "fin": 54.698
+      },
+      {
+        "p": "nadie",
+        "inicio": 54.698,
+        "fin": 55.025
+      },
+      {
+        "p": "más",
+        "inicio": 55.025,
+        "fin": 55.243
+      },
+      {
+        "p": "sabe?",
+        "inicio": 55.243,
+        "fin": 55.516
+      }
+    ]
+  },
+  {
+    "n": 29,
+    "texto": "Lo que no sabes es que no estás solo en el espacio.",
+    "inicio": 55.686,
+    "fin": 58.417,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 55.736,
+        "fin": 55.891
+      },
+      {
+        "p": "que",
+        "inicio": 55.891,
+        "fin": 56.097
+      },
+      {
+        "p": "no",
+        "inicio": 56.097,
+        "fin": 56.252
+      },
+      {
+        "p": "sabes",
+        "inicio": 56.252,
+        "fin": 56.561
+      },
+      {
+        "p": "es",
+        "inicio": 56.561,
+        "fin": 56.716
+      },
+      {
+        "p": "que",
+        "inicio": 56.716,
+        "fin": 56.922
+      },
+      {
+        "p": "no",
+        "inicio": 56.922,
+        "fin": 57.077
+      },
+      {
+        "p": "estás",
+        "inicio": 57.077,
+        "fin": 57.387
+      },
+      {
+        "p": "solo",
+        "inicio": 57.387,
+        "fin": 57.645
+      },
+      {
+        "p": "en",
+        "inicio": 57.645,
+        "fin": 57.799
+      },
+      {
+        "p": "el",
+        "inicio": 57.799,
+        "fin": 57.954
+      },
+      {
+        "p": "espacio.",
+        "inicio": 57.954,
+        "fin": 58.367
+      }
+    ]
+  },
+  {
+    "n": 30,
+    "texto": "Alguien más también necesita tu ayuda…",
+    "inicio": 58.537,
+    "fin": 60.862,
+    "palabras": [
+      {
+        "p": "Alguien",
+        "inicio": 58.587,
+        "fin": 59.055
+      },
+      {
+        "p": "más",
+        "inicio": 59.055,
+        "fin": 59.289
+      },
+      {
+        "p": "también",
+        "inicio": 59.289,
+        "fin": 59.758
+      },
+      {
+        "p": "necesita",
+        "inicio": 59.758,
+        "fin": 60.285
+      },
+      {
+        "p": "tu",
+        "inicio": 60.285,
+        "fin": 60.461
+      },
+      {
+        "p": "ayuda…",
+        "inicio": 60.461,
+        "fin": 60.812
+      }
+    ]
+  },
+  {
+    "n": 31,
+    "texto": "y tú necesitas la suya.",
+    "inicio": 61.212,
+    "fin": 62.812,
+    "palabras": [
+      {
+        "p": "y",
+        "inicio": 61.262,
+        "fin": 61.392
+      },
+      {
+        "p": "tú",
+        "inicio": 61.392,
+        "fin": 61.588
+      },
+      {
+        "p": "necesitas",
+        "inicio": 61.588,
+        "fin": 62.24
+      },
+      {
+        "p": "la",
+        "inicio": 62.24,
+        "fin": 62.436
+      },
+      {
+        "p": "suya.",
+        "inicio": 62.436,
+        "fin": 62.762
+      }
+    ]
+  },
+  {
+    "n": 32,
+    "texto": "Y justo cuando crees entender la misión…",
+    "inicio": 62.932,
+    "fin": 65.279,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 62.982,
+        "fin": 63.094
+      },
+      {
+        "p": "justo",
+        "inicio": 63.094,
+        "fin": 63.431
+      },
+      {
+        "p": "cuando",
+        "inicio": 63.431,
+        "fin": 63.824
+      },
+      {
+        "p": "crees",
+        "inicio": 63.824,
+        "fin": 64.161
+      },
+      {
+        "p": "entender",
+        "inicio": 64.161,
+        "fin": 64.667
+      },
+      {
+        "p": "la",
+        "inicio": 64.667,
+        "fin": 64.835
+      },
+      {
+        "p": "misión…",
+        "inicio": 64.835,
+        "fin": 65.229
+      }
+    ]
+  },
+  {
+    "n": 33,
+    "texto": "la nave se apaga.",
+    "inicio": 65.629,
+    "fin": 66.781,
+    "palabras": [
+      {
+        "p": "la",
+        "inicio": 65.679,
+        "fin": 65.864
+      },
+      {
+        "p": "nave",
+        "inicio": 65.864,
+        "fin": 66.174
+      },
+      {
+        "p": "se",
+        "inicio": 66.174,
+        "fin": 66.359
+      },
+      {
+        "p": "apaga.",
+        "inicio": 66.359,
+        "fin": 66.731
+      }
+    ]
+  },
+  {
+    "n": 34,
+    "texto": "Se trata de Project Hail Mary.",
+    "inicio": 66.901,
+    "fin": 68.735,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 66.951,
+        "fin": 67.124
+      },
+      {
+        "p": "trata",
+        "inicio": 67.124,
+        "fin": 67.471
+      },
+      {
+        "p": "de",
+        "inicio": 67.471,
+        "fin": 67.645
+      },
+      {
+        "p": "Project",
+        "inicio": 67.645,
+        "fin": 68.107
+      },
+      {
+        "p": "Hail",
+        "inicio": 68.107,
+        "fin": 68.396
+      },
+      {
+        "p": "Mary.",
+        "inicio": 68.396,
+        "fin": 68.685
+      }
+    ]
+  },
+  {
+    "n": 35,
+    "texto": "Si fueras tú, ¿seguirías buscando la respuesta…",
+    "inicio": 68.855,
+    "fin": 71.458,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 68.905,
+        "fin": 69.072
+      },
+      {
+        "p": "fueras",
+        "inicio": 69.072,
+        "fin": 69.461
+      },
+      {
+        "p": "tú,",
+        "inicio": 69.461,
+        "fin": 69.628
+      },
+      {
+        "p": "¿seguirías",
+        "inicio": 69.628,
+        "fin": 70.184
+      },
+      {
+        "p": "buscando",
+        "inicio": 70.184,
+        "fin": 70.685
+      },
+      {
+        "p": "la",
+        "inicio": 70.685,
+        "fin": 70.852
+      },
+      {
+        "p": "respuesta…",
+        "inicio": 70.852,
+        "fin": 71.408
+      }
+    ]
+  },
+  {
+    "n": 36,
+    "texto": "o aceptarías que quizá ya es tarde?",
+    "inicio": 71.808,
+    "fin": 73.899,
+    "palabras": [
+      {
+        "p": "o",
+        "inicio": 71.858,
+        "fin": 71.972
+      },
+      {
+        "p": "aceptarías",
+        "inicio": 71.972,
+        "fin": 72.597
+      },
+      {
+        "p": "que",
+        "inicio": 72.597,
+        "fin": 72.825
+      },
+      {
+        "p": "quizá",
+        "inicio": 72.825,
+        "fin": 73.166
+      },
+      {
+        "p": "ya",
+        "inicio": 73.166,
+        "fin": 73.337
+      },
+      {
+        "p": "es",
+        "inicio": 73.337,
+        "fin": 73.507
+      },
+      {
+        "p": "tarde?",
+        "inicio": 73.507,
+        "fin": 73.849
+      }
+    ]
+  }
+]

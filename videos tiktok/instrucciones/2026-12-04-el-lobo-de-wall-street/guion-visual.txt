@@ -1,0 +1,72 @@
+GUION VISUAL
+El lobo de Wall Street (2013) / Duración aprox. 1:14 / Drama, comedia negra / 6 escenas
+
+PALETA: acento #F5B700, oscuro #1B1B2A, claro #F4EBD9 (drama con brillo de dinero) · PORTAL: #00E5FF, #FF2E88, #7CFF00
+RITMO: un cambio visual cada 2,5 s
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- TÚ (protagonista ancla): traje azul marino (#1F3A5F), camisa blanca, corbata roja (#C0392B), pelo corto castaño (#5A3E2B), piel clara. Vestuario propio: corbata siempre un poco torcida. Centro del cuadro en casi todas las escenas.
+- JEFE: traje gris (#6B7280), pelo peinado hacia atrás, sonrisa de catálogo, reloj de oro (#F5B700).
+- SOCIO: chaqueta de cuero marrón (#7A4A2A), pelo rizado, gesto de entusiasmo, siempre con un teléfono.
+- ESPOSA: vestido verde menta (#7FD8A8), collar de perlas, mirada de sospecha.
+- AGENTE: gabardina beige (#C8B08A), maletín negro, lentes de montura gruesa. Figura de investigador, sin parecido con nadie.
+- ESPECTADOR (solo en la sala de cine): de espaldas, chaqueta gris (#4B5563), butaca roja visible.
+
+ELEMENTOS RECURRENTES
+- Teléfono de oficina: rectángulo negro (#111) con cable gris, en el escritorio. Aparece en escenas 3, 4 y 5. Idéntico cada vez.
+- Pila de billetes: montón dorado (#F5B700) en forma de torre, tamaño de una mesa. Escenas 4 y 5.
+- Tarjeta de título: rectángulo claro (#F4EBD9) con borde dorado, escena 6.
+
+VOZ: "Imagina que eres un vendedor de acciones basura que se hace millonario."
+ESCENA 1 | 0:00-0:08 | Sala de cine
+a) Sala con butaca roja; el Espectador de espaldas mira la pantalla. b) Pantalla grande con un hombre de traje mirando dinero volar. c) Tú, de pie en la pantalla, con corbata torcida. d) Primer plano de reacción del Espectador.
+ESCALA: tú 1,75 m, butaca 1 m, mesa 0,75 m, teléfono 0,2 m, pila de billetes 0,8 m.
+FICHA: TÍTULO / vendedor de acciones basura
+CORTE: duro
+MÚSICA: tema
+
+ESCENA 2 | 0:08-0:20 | Oficina de Wall Street
+a) Tú en la oficina, con el jefe de traje gris detrás del escritorio. b) Una acción diminuta flota como un puntito gris sobre el escritorio. c) El jefe te entrega una lista de clientes con forma de guía de teléfono. d) Tú sonríes y te cae una gota de sudor.
+ETIQUETA: JEFE → mentor de la firma, sonrisa de catálogo
+CABECERA: WALL STREET · 1987
+LUGAR: paleta de oficina azul (#1F3A5F, #2F4B7A, #F4EBD9)
+CORTE: portal
+TRANSICIÓN: a través de la pantalla de un monitor
+MÚSICA: tension
+REACCIÓN: primer plano de tu cara al escuchar "vender, vender y vender".
+
+ESCENA 3 | 0:20-0:34 | Lunes negro
+a) Tú en la oficina; la pantalla de bolsa cae en picada (flecha roja hacia abajo). b) Escritorios vacíos, cajas de cartón con tus cosas. c) Tú con una caja en brazos, mirando el teléfono muerto. d) Primer plano de reacción, cara de incredulidad.
+ELEMENTOS: teléfono de oficina, caja de cartón (#A0785A)
+LUGAR: paleta de oficina en crisis (#2B2B3A, #C0392B, #F4EBD9)
+CORTE: duro
+MÚSICA: panico
+FOCO: sí
+
+ESCENA 4 | 0:34-0:50 | El sótano
+a) Sótano pequeño con teléfonos en fila; tu socio de chaqueta marrón levanta los brazos. b) Pila de billetes dorada crece en la mesa. c) Tú marcas un número mientras la pila de billetes sube. d) Primer plano del socio sonriendo con un cigarro sin encender.
+ETIQUETA: SOCIO → amigo que se suma al negocio
+ESCALA: sótano 6 m de ancho, teléfonos 0,2 m
+CABECERA: LONG ISLAND · 1989
+LUGAR: paleta de sótano (#3B2F2F, #F5B700, #F4EBD9)
+CORTE: portal
+TRANSICIÓN: a través de la ventana del sótano
+MÚSICA: tension
+REACCIÓN: primer plano del socio con la pila de billetes detrás.
+
+ESCENA 5 | 0:50-1:04 | Excesos
+a) Tú, en medio de una fiesta con pila de billetes enorme detrás. b) Tu esposa de vestido verde menta te mira desde la puerta. c) Teléfono en la mano, la pila de billetes sube. d) Un agente de gabardina beige aparece en la ventana, sin mirar nada más que los números.
+ETIQUETA: AGENTE → investigador de números
+TEXTO: no
+LUGAR: paleta de lujo (#7A4A2A, #F5B700, #1B1B2A)
+CORTE: duro
+MÚSICA: tension
+FOCO: sí (en la mirada del agente)
+
+ESCENA 6 | 1:04-1:14 | Sala de cine
+a) Vuelve la sala de cine; el Espectador de espaldas se levanta lentamente de la butaca roja. b) Tarjeta de título con borde dorado en la pantalla. c) Tú, de pie en la tarjeta, mirando al Espectador. d) Primer plano del Espectador, luego la tarjeta se congela.
+FICHA: EL LOBO DE WALL STREET / ¿venderías o pasarías de largo?
+CORTE: portal
+MÚSICA: silencio (en la revelación)
+FOCO: sí

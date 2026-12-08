@@ -18,7 +18,9 @@ import unicodedata
 from difflib import SequenceMatcher
 from pathlib import Path
 
-REG = Path(__file__).resolve().parent / "peliculas-usadas.txt"
+BASE = Path(__file__).resolve().parent
+REG = BASE / "peliculas-usadas.txt"
+CARPETAS = (BASE / "instrucciones", BASE / "exportables")  # videos ya hechos, aunque falte la línea en el registro
 ARTICULOS = {"el", "la", "los", "las", "lo", "un", "una", "the", "a", "an"}
 ROMANOS = {"ii", "iii", "iv", "v", "vi"}
 
@@ -72,9 +74,21 @@ def parecidas(a, b):
     return SequenceMatcher(None, a, b).ratio() >= 0.9
 
 
+def hechas():
+    """Carpetas y archivos de videos ya hechos: «2026-12-04-coco» -> «coco»."""
+    out = []
+    for c in CARPETAS:
+        if c.exists():
+            for x in c.iterdir():
+                n = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", x.stem).replace("-", " ")
+                if n and not n.startswith("."):
+                    out.append((f"{c.name}/{x.name}", claves([n])))
+    return out
+
+
 def buscar(nombres):
     k = claves(nombres)
-    for linea, kk in registro():
+    for linea, kk in registro() + hechas():
         if k & kk or any(parecidas(x, y) for x in k for y in kk):
             return linea
     return None

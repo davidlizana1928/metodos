@@ -1,0 +1,52 @@
+GUION VISUAL
+Dune: Parte dos (2024) / Duración aprox. 1:20 / Ciencia ficción / 8 escenas
+
+PALETA: acento #D9A441, oscuro #1B1410, claro #F2E6C9
+RITMO: un cambio visual cada 2,2 s
+
+ELEMENTOS RECURRENTES
+- Sol del desierto: círculo dorado grande en la parte superior, mismo tamaño en cada escena exterior.
+- Arena: dunas en capas, siempre en tonos #D9A441 y #F2E6C9.
+- Personaje principal: hombre joven de pie, túnica oscura, silueta de perfil. Idéntico en todas las escenas.
+
+VOZ: "Imagina que un planeta entero vive bajo un sol implacable"
+ESCENA 1 | 0:00-0:08 | Sala de cine
+a) Sala oscura, Espectador de espaldas mirando la pantalla. b) La pantalla muestra el sol sobre dunas. c) Zoom lento hacia el sol.
+ESCALA: Espectador 1,75 m, pantalla 4 m de ancho.
+FICHA: DUNE: PARTE DOS (solo aquí, en el inicio)
+TRANSICIÓN: a través de la pantalla
+
+ESCENA 2 | 0:08-0:18 | Desierto abierto
+a) Dunas doradas bajo el sol. b) Un hombre de perfil camina por la arena. c) Su sombra se alarga.
+ESCALA: hombre 1,75 m, dunas 20 m de alto.
+TRANSICIÓN: a través de la arena
+
+ESCENA 3 | 0:18-0:28 | Campamento
+a) Tiendas bajas y un grupo de personas sentadas. b) El hombre se detiene en la entrada. c) Las personas lo miran de lado.
+ESCALA: tienda 2 m, persona sentada 1,2 m.
+TRANSICIÓN: a través de una tela que se abre
+
+ESCENA 4 | 0:28-0:40 | Tormenta
+a) Muro de arena marrón avanzando. b) El hombre se cubre con la tela. c) El muro lo cubre todo.
+ESCALA: muro 30 m de alto.
+TRANSICIÓN: a través de la arena que cae
+
+ESCENA 5 | 0:40-0:52 | Visión
+a) Pantalla en negro con destellos dorados. b) El hombre de rodillas, con la mano en el suelo. c) Círculos de luz sobre la arena.
+ESCALA: hombre arrodillado 1,2 m.
+TRANSICIÓN: a través de los círculos de luz
+
+ESCENA 6 | 0:52-1:05 | Alianza
+a) Dos siluetas de pie frente a frente. b) El hombre extiende la mano. c) Una de las siluetas se aleja.
+ESCALA: siluetas 1,75 m.
+TRANSICIÓN: a través de la silueta que se aleja
+
+ESCENA 7 | 1:05-1:14 | Corte en suspenso
+a) El desierto se abre en una grieta. b) El hombre se tambalea al borde. c) La arena cae hacia el hueco.
+ESCALA: grieta 15 m de ancho.
+TRANSICIÓN: a través del hueco
+
+ESCENA 8 | 1:14-1:20 | Sala de cine
+a) La pantalla se apaga. b) El Espectador de espaldas, de pie. c) La tarjeta: DUNE: PARTE DOS.
+ESCALA: Espectador 1,75 m.
+FICHA: DUNE: PARTE DOS (cierre)

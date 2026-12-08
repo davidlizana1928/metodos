@@ -1,0 +1,125 @@
+GUION VISUAL
+Project Hail Mary (2026) / Duración aprox. 1:14 / Ciencia ficción / 11 escenas
+
+PALETA: acento #ff9f1c (sol y fichas), oscuro #0b1733 (fondo y tarjetas), claro #d8f3ff (luces y reflejos) · PORTAL: #39ffa6, #00b4ff, #b388ff (nada más usa estos colores)
+RITMO: un cambio visual cada 2 a 2,5 s
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- Protagonista (el «tú» ancla): hombre adulto de unos 40 años, delgado, pelo castaño corto, traje espacial blanco con franjas naranjas (#ff9f1c) y visor oscuro que deja ver los ojos. Sin parecido con ningún actor. Siempre al centro del cuadro en los planos principales.
+- Espectador (solo en la sala): hombre adulto, chaqueta mostaza con capucha, de espaldas, sentado en la segunda fila.
+
+ELEMENTOS RECURRENTES
+- Sol: disco naranja enorme, con una mancha oscura que cubre cada vez más de su superficie. Idéntico en cada escena.
+- Ventana de la nave: marco blanco redondeado, siempre en el mismo lugar de la cabina. Por ella se ve el Sol.
+- Luces de la nave: tiras de luz roja arriba que parpadean. Son la señal de que algo va mal.
+
+VOZ: "Imagina que despiertas en una nave, sin memoria, y debes salvar la Tierra."
+ESCENA 1 | 0:00-0:06 | La sala y la pantalla
+a) Sala de cine vacía, butacas carmesí. El Espectador de espaldas en la segunda fila; en la pantalla se ve una cabina de nave con una figura sentada.
+b) La cámara avanza por el pasillo; el haz del proyector cruza la bruma.
+c) La pantalla llena el cuadro y la cámara la atraviesa, entrando a la nave.
+DETALLES QUE INFORMAN: la figura despierta y se incorpora en la litera.
+ESCALA: el Espectador tiene hombros de 0,8 veces el ancho de su butaca; el protagonista mide 1,8 m; la litera queda a 0,5 m del suelo.
+TRANSICIÓN: corte por el haz de luz del proyector.
+
+VOZ: "Estás solo. Las luces parpadean. No recuerdas cómo llegaste hasta aquí."
+ESCENA 2 | 0:06-0:14 | La cabina
+a) Plano medio del protagonista, de pie, con la mano en la frente. Las luces rojas parpadean sobre su visor.
+b) Inserto: la ventana de la nave; afuera solo hay estrellas.
+c) Primer plano de reacción del protagonista, que se gira hacia la ventana.
+FOCO: no.
+MÚSICA: tension.
+ETIQUETA: [protagonista] → ASTRONAUTA / sin memoria (al presentarlo; sin nombre).
+TRANSICIÓN: el tablero de la cabina se convierte en el siguiente plano.
+
+VOZ: "Poco a poco, tu cabeza vuelve a funcionar… pero no todo regresa. Lo que sí recuerdas es una misión. Y un plazo."
+ESCENA 3 | 0:14-0:22 | La misión
+a) El protagonista se sienta frente al tablero; sobre él aparece un holograma pequeño con la misión en forma de símbolos (sin texto legible).
+b) Corte duro a primer plano del tablero: una cuenta regresiva en barras de color.
+c) El protagonista se queda quieto; la cámara empuja muy lento hacia su visor.
+CABECERA: NAVE · TIEMPO INCIERTO (al cambiar de lugar).
+MÚSICA: calma.
+TRANSICIÓN: corte duro.
+
+VOZ: "Allá afuera, el Sol se está apagando. Lentamente. Tanto que casi nadie lo nota."
+ESCENA 4 | 0:22-0:30 | El Sol
+a) Plano general por la ventana: el Sol enorme, con una mancha oscura que cubre parte de su disco.
+b) Empuje lento de cámara hacia la mancha; el disco pierde brillo en un cuarto del ancho.
+c) Primer plano del protagonista frente al vidrio, con el reflejo naranja en su visor.
+BANNER: APAGÁNDOSE (aprox. 0:22, hasta 0:25; la palabra exacta que dice la voz).
+FOCO: sí.
+MÚSICA: tension → panico en el último segundo.
+ESCALA: el Sol mide 9 m de diámetro visto desde la ventana; la ventana mide 1,2 m de ancho.
+TRANSICIÓN: remolino del portal (portal de #00b4ff).
+
+VOZ: "En la Tierra, la gente sigue con su día. Va al trabajo. Sale a pasear. Nadie mira al cielo. Tú sí lo haces."
+ESCENA 5 | 0:30-0:38 | La Tierra
+a) Planeta azul visto desde lejos; una franja blanca de hielo avanza desde el polo.
+b) Entrada por el portal a una calle de ciudad: siluetas pequeñas de tres personas caminando; ninguna mira hacia arriba.
+c) Corte a primer plano del protagonista mirando la Tierra por la ventana.
+ETIQUETA: [personas en la calle] → LA GENTE / sigue su día (al presentarlas; sin rostros).
+CABECERA: TIERRA · HOY (al cambiar de lugar).
+MÚSICA: calma.
+TRANSICIÓN: portal (#39ffa6).
+
+VOZ: "Y cuando el Sol pierda fuerza, el planeta se congelará. Cada día cuenta. Cada hora también."
+ESCENA 6 | 0:38-0:46 | El tiempo
+a) Vista desde arriba de la Tierra: la franja de hielo ya cubre un tercio del planeta.
+b) Ficha de dato: plazo de una cuenta regresiva en el tablero, con la palabra exacta del guion.
+c) Primer plano del protagonista; la luz del tablero le marca el contorno.
+FICHA: CUENTA REGRESIVA / cada día cuenta (entrada con rebote; máximo una cada 10 s).
+BANNER: CADA HORA (aprox. 0:43, hasta 0:45).
+MÚSICA: tension.
+TRANSICIÓN: corte duro.
+
+VOZ: "Si te equivocas, no hay una segunda oportunidad. Pero un día, el silencio de la nave pesa más que nunca."
+ESCENA 7 | 0:46-0:54 | El silencio
+a) Pasillo largo de la nave; la luz del pasillo se apaga por tramos y el protagonista avanza con una linterna pequeña.
+b) Corte a primer plano de la linterna: el haz tiembla.
+c) Plano general del pasillo vacío; un eco de luz roja recorre las paredes.
+MÚSICA: silencio (silencio en la frase «pesa más que nunca»).
+FOCO: sí.
+TRANSICIÓN: corte duro.
+
+VOZ: "Tienes que armar las piezas con lo poco que te queda. Nadie te explica nada. Tienes que descubrirlo tú solo."
+ESCENA 8 | 0:54-1:02 | Las piezas
+a) Cabina con fragmentos de información flotando como piezas de vidrio; el protagonista las une con las manos.
+b) Corte a primer plano de una pieza que encaja con un sonido en el silencio.
+c) Plano medio: la pieza brilla; sus manos quedan iluminadas desde abajo.
+DETALLES QUE INFORMAN: las piezas son fragmentos de un registro que el protagonista no recuerda haber escrito.
+ETIQUETA: [las piezas] → PISTAS / lo poco que te queda.
+MÚSICA: tension.
+TRANSICIÓN: remolino del portal (#b388ff).
+
+VOZ: "Cada recuerdo que vuelve trae otro que se va. Y lo peor es que cada respuesta abre una pregunta nueva."
+ESCENA 9 | 1:02-1:10 | La pregunta
+a) Primer plano de reacción: el protagonista levanta la vista, con el visor reflejando la sombra de una gran figura lejana.
+b) Plano general de la nave: detrás del vidrio, una silueta oscura y lejana, que no se ve completa.
+c) Corte al protagonista de espaldas, mirando esa silueta.
+REACCIÓN: primer plano después de la sombra.
+MÚSICA: panico.
+ESCALA: la silueta mide unos 20 m, vista a 200 m a través del vidrio.
+TRANSICIÓN: corte duro.
+
+VOZ: "¿Quién te envió? ¿Qué sabías tú que nadie más sabe? Lo que no sabes es que no estás solo en el espacio."
+ESCENA 10 | 1:10-1:18 | El giro
+a) Foco teatral: el cuadro se oscurece y cae un haz de luz sobre el protagonista.
+b) Corte a primer plano del visor: la silueta se mueve un poco.
+c) El haz se apaga; las luces rojas dejan la cabina a oscuras.
+FOCO: sí.
+BANNER: NO ESTÁS SOLO (aprox. 1:12, hasta 1:15; la palabra exacta).
+MÚSICA: silencio, luego tension en el último segundo.
+TRANSICIÓN: remolino del portal (#00b4ff).
+
+VOZ: "Alguien más también necesita tu ayuda… y tú necesitas la suya. Y justo cuando crees entender la misión… la nave se apaga."
+ESCENA 11 | 1:18-1:24 | Cierre: sala y título
+a) La pantalla de la sala muestra la cabina a oscuras con el protagonista de espaldas; el Espectador sigue de espaldas en la segunda fila.
+b) La cámara sale de la pantalla hacia la sala; el haz del proyector vuelve a cruzar la bruma.
+c) Tarjeta del título sobre la pantalla: PROJECT HAIL MARY, con la sombra dura en el color oscuro.
+VOZ FINAL: "Se trata de Project Hail Mary. Si fueras tú, ¿seguirías buscando la respuesta… o aceptarías que quizá ya es tarde?"
+CABECERA: no.
+FICHA: TÍTULO / Project Hail Mary (solo en la tarjeta del título).
+MÚSICA: final.
+TRANSICIÓN: corte duro en la sala.
+NOTA: el Espectador aparece solo en la sala (escenas 1 y 11). Nada del desenlace en la imagen.

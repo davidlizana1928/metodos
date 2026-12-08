@@ -1,0 +1,306 @@
+GUION VISUAL
+Toy Story 4 (2019) / Duración aprox. 1:32 / Animación, aventura / 31 escenas
+
+PALETA: acento #F2B134 (amarillo crayón), oscuro #2B1B3D (morado noche), claro #FFF4DC (crema juguete) · PORTAL: caramelo (#ffc46b, #e07a3c, #fff0cf)
+RITMO: un cambio visual cada 2,5-3 s (aventura animada con momentos de drama)
+ESTILO: Sci-Fi Sitcom Toon (videos tiktok/ESTILO.md §0)
+
+PERSONAJES (ficha de continuidad)
+- PROTA · TÚ (el vaquero de trapo): muñeco de trapo adulto (proporción de hombre delgado), piel de tela beige (#E8C9A0), costuras visibles en las mejillas, sombrero gris azulado (#5B7A99) de ala ancha, pañuelo rojo (#D64545) al cuello, camisa verde oliva lisa (#7A8B3D), chaleco de mezclilla (#3E5C8A), botas café (#7A4A2A). Sin estrella, sin estampado, sin cinturón con hebilla. Idea propia: un parche de tela en la rodilla. Sin parecido con ningún personaje de película.
+- EL TENEDOR: tenedor de plástico verde menta (#8FD6B0) con un botón negro como único ojo grande, brazos de palito de helado y pie de corcho. Original.
+- LA MUÑECA ANTIGUA: muñeca de porcelana adulta en proporción, vestido lila (#B49BD6) con encaje crema, pelo rojizo en tirabuzón, coche de paseo de mimbre. Original.
+- LA AMIGA: figura de porcelana adulta, exploradora con capa azul marino (#23395B), pantalón mostaza, botas y un paraguas rojo como bastón. Original.
+- MUÑECOS DE VENTRÍLOCUO: cuatro siluetas de madera con traje gris y mandíbula articulada, ojos fijos. Originales.
+- AMIGOS DEL ARMARIO: peluches y juguetes genéricos (un dinosaurio de goma naranja, un cohete de lata, un oso de felpa), sin parecido con juguetes de marcas.
+- LA DUEÑA: nunca se dibuja. Se representa con su mochila rosa (#F28DB2), su dibujo de crayón y la puerta del armario.
+- ESPECTADOR: silueta de espaldas en la sala de cine, solo al inicio y al final.
+
+ELEMENTOS RECURRENTES
+- Mochila rosa de la dueña: escenas 7 y 8.
+- Basurero de lata: escenas 13 y 14.
+- Casa rodante blanca y celeste: escenas 15 y 16.
+- Lámpara de porcelana: escenas 19 y 20.
+- Caja de voz (disco con cordón): escenas 23 y 24.
+- Puerta de la tienda de antigüedades: escenas 21, 29 y 31.
+
+VOZ: "Imagina que eres un juguete vaquero que nadie elige para jugar."
+ESCENA 1 | 0:00-0:03 | SALA DE CINE
+IMAGEN: sala oscura, Espectador de espaldas; en la pantalla, TÚ (el vaquero de trapo) asoma desde abajo, sentado solo al fondo de un armario con polvo, y mira a la sala.
+ÍCONO: ninguno
+FOCO: sí
+CORTE: portal
+MÚSICA: tema
+VIDA: motas de polvo flotando en el haz del proyector.
+CLAVE: VAQUERO
+REACCIÓN: primer plano de TÚ, sonrisa forzada.
+TRANSICIÓN: a través de la pantalla del cine.
+
+VOZ: "Cada mañana, tu dueña abre el armario."
+ESCENA 2 | 0:03-0:06 | DORMITORIO
+IMAGEN: puerta del armario que se abre de golpe; luz cálida entra; los juguetes en fila esperan.
+ÍCONO: calendario → en «mañana»
+ETIQUETA: el armario → LA DUEÑA ELIGE
+CABECERA: CASA NUEVA · CADA MAÑANA
+LUGAR: amarillo mantequilla, naranja suave, celeste pastel.
+CORTE: portal
+MÚSICA: tema
+VIDA: ninguno
+CLAVE: ARMARIO
+
+VOZ: "Elige a todos tus amigos, menos a ti."
+ESCENA 3 | 0:06-0:09 | DORMITORIO
+IMAGEN: ráfaga de 3 planos: los AMIGOS salen del armario uno a uno; TÚ quedas solo, mismo encuadre.
+ÍCONO: flecha abajo → en «menos»
+MÚSICA: tema
+VIDA: ninguno
+CLAVE: MENOS A TI
+REACCIÓN: primer plano de TÚ, el sombrero se le cae sobre los ojos.
+
+VOZ: "Antes eras el favorito de otra casa."
+ESCENA 4 | 0:09-0:12 | DORMITORIO
+IMAGEN: DETALLE: un marco viejo en la pared con TÚ al centro, brillando, rodeado de corazones dibujados en crayón.
+ÍCONO: corazón → en «favorito»
+ETIQUETA: tú → EX FAVORITO
+MÚSICA: calma
+VIDA: ninguno
+CLAVE: FAVORITO
+
+VOZ: "Ahora juntas polvo al fondo del clóset."
+ESCENA 5 | 0:12-0:14 | DORMITORIO
+IMAGEN: TÚ sentado en el fondo del clóset; una capa de polvo gris cae sobre tu sombrero.
+ÍCONO: flecha abajo → en «polvo»
+MÚSICA: calma
+VIDA: motas de polvo que caen sin parar.
+CLAVE: POLVO
+
+VOZ: "Pero aún te queda una regla sagrada."
+ESCENA 6 | 0:14-0:17 | DORMITORIO
+IMAGEN: TÚ te pones de pie y levantas un dedo, solemne.
+ÍCONO: bombilla → en «regla»
+MÚSICA: tema
+VIDA: ninguno
+CLAVE: REGLA
+
+VOZ: "Un juguete existe para cuidar a su dueña."
+ESCENA 7 | 0:17-0:20 | DORMITORIO
+IMAGEN: DETALLE: la mochila rosa (#F28DB2) de la dueña sobre la cama; TÚ la abrazas protector.
+ÍCONO: corazón → en «cuidar»
+ETIQUETA: la mochila → LA DUEÑA
+MÚSICA: tema
+VIDA: ninguno
+CLAVE: CUIDAR
+
+VOZ: "Pero un día… ella vuelve con algo nuevo en la mano."
+ESCENA 8 | 0:20-0:24 | DORMITORIO
+IMAGEN: la mochila rosa entra al cuarto; de su bolsillo asoma algo nuevo envuelto en cinta.
+ÍCONO: ! → en «nuevo»
+FOCO: sí
+MÚSICA: tension
+VIDA: ninguno
+CLAVE: ALGO NUEVO
+
+VOZ: "Un tenedor de plástico con ojos pegados."
+ESCENA 9 | 0:24-0:27 | DORMITORIO
+IMAGEN: DETALLE: EL TENEDOR sobre la mesa: tenedor de plástico verde con un botón de ojo y pie de corcho.
+ÍCONO: ? → en «ojos»
+ETIQUETA: tenedor → BASURA CON OJOS
+MÚSICA: tension
+VIDA: ninguno
+CLAVE: OJOS PEGADOS
+
+VOZ: "Y ese tenedor… se pone a caminar."
+ESCENA 10 | 0:27-0:29 | DORMITORIO
+IMAGEN: EL TENEDOR da un paso torpe sobre la mesa; TÚ retrocedes de un salto.
+ÍCONO: ! → en «caminar»
+MÚSICA: silencio
+VIDA: ninguno
+CLAVE: CAMINAR
+REACCIÓN: primer plano de TÚ, ojos enormes.
+
+VOZ: "Ahora es su juguete favorito."
+ESCENA 11 | 0:29-0:31 | DORMITORIO
+IMAGEN: EL TENEDOR en el centro del armario, con los juguetes alrededor aplaudiendo.
+ÍCONO: corazón → en «favorito»
+MÚSICA: tema
+VIDA: ninguno
+CLAVE: FAVORITO
+
+VOZ: "Y lo peor es que él no quiere ser juguete."
+ESCENA 12 | 0:31-0:35 | DORMITORIO
+IMAGEN: EL TENEDOR se cruza de brazos y niega con la cabeza frente a TÚ.
+ÍCONO: burbuja con un basurero → en «juguete»
+FOCO: sí
+MÚSICA: tension
+VIDA: ninguno
+CLAVE: NO QUIERE
+
+VOZ: "Se cree basura, y salta a cada basurero que ve."
+ESCENA 13 | 0:35-0:38 | DORMITORIO
+IMAGEN: EL TENEDOR corre y se lanza de cabeza a un basurero de lata.
+ÍCONO: flecha abajo → en «basurero»
+MÚSICA: panico
+VIDA: la tapa del basurero tambalea.
+CLAVE: BASURA
+
+VOZ: "Tú lo rescatas una vez, y otra, y otra."
+ESCENA 14 | 0:38-0:42 | DORMITORIO
+IMAGEN: ráfaga de 3 planos: TÚ sacas al TENEDOR del basurero; mismo encuadre, el contador sube 1, 2, 3.
+ÍCONO: ninguno
+MÚSICA: panico
+VIDA: contador de rescates que sube.
+CLAVE: OTRA
+
+VOZ: "En vacaciones, la familia sale en una casa rodante."
+ESCENA 15 | 0:42-0:45 | CASA RODANTE
+IMAGEN: la CASA RODANTE blanca y celeste en una carretera de día, rumbo al horizonte.
+ÍCONO: calendario → en «vacaciones»
+CABECERA: CARRETERA · VACACIONES
+LUGAR: azul noche, violeta, amarillo de faros.
+CORTE: portal
+MÚSICA: calma
+VIDA: ninguno
+CLAVE: VACACIONES
+
+VOZ: "De noche, el tenedor salta por la ventana."
+ESCENA 16 | 0:45-0:48 | CASA RODANTE
+IMAGEN: de noche, EL TENEDOR salta por la ventana de la casa rodante hacia la oscuridad.
+ÍCONO: ! → en «ventana»
+FOCO: sí
+MÚSICA: panico
+VIDA: líneas del camino que pasan rápido.
+CLAVE: VENTANA
+
+VOZ: "Tú saltas detrás, a la carretera oscura."
+ESCENA 17 | 0:48-0:51 | CASA RODANTE
+IMAGEN: TÚ saltas detrás, en el aire sobre el asfalto oscuro, con el sombrero en la mano.
+ÍCONO: flecha abajo → en «saltas»
+MÚSICA: panico
+VIDA: ninguno
+CLAVE: CARRETERA
+REACCIÓN: primer plano de TÚ, decidido.
+
+VOZ: "Lo que no sabes es que el pueblo siguiente guarda tu pasado."
+ESCENA 18 | 0:51-0:55 | CASA RODANTE
+IMAGEN: TÚ y EL TENEDOR caminan por el borde del camino hacia las luces de un pueblo.
+ÍCONO: ? → en «pasado»
+MÚSICA: tension
+VIDA: luces de ventanas del pueblo que parpadean.
+CLAVE: TU PASADO
+
+VOZ: "En la vitrina de una tienda de antigüedades ves una lámpara."
+ESCENA 19 | 0:55-0:59 | TIENDA DE ANTIGÜEDADES
+IMAGEN: la vitrina de la tienda de antigüedades de noche; dentro, LA LÁMPARA de porcelana brilla.
+ÍCONO: bombilla → en «lámpara»
+CABECERA: PUEBLO · TIENDA DE ANTIGÜEDADES
+LUGAR: verde musgo, ámbar polvoriento, marrón madera.
+CORTE: portal
+MÚSICA: silencio
+VIDA: ninguno
+CLAVE: LÁMPARA
+
+VOZ: "Es la lámpara de una amiga que perdiste hace nueve años."
+ESCENA 20 | 0:59-1:03 | TIENDA DE ANTIGÜEDADES
+IMAGEN: DETALLE: LA LÁMPARA en primer plano; un marco con LA AMIGA aparece al lado.
+ÍCONO: calendario 9 → en «nueve»
+ETIQUETA: la lámpara → TU AMIGA · 9 AÑOS
+MÚSICA: calma
+VIDA: ninguno
+CLAVE: NUEVE AÑOS
+
+VOZ: "Entras a buscarla con el tenedor."
+ESCENA 21 | 1:03-1:05 | TIENDA DE ANTIGÜEDADES
+IMAGEN: TÚ entras por la puerta de la tienda, con EL TENEDOR tomado de tu mano.
+ÍCONO: ninguno
+MÚSICA: tension
+VIDA: ninguno
+CLAVE: BUSCARLA
+
+VOZ: "Adentro, una muñeca antigua te recibe con una sonrisa."
+ESCENA 22 | 1:05-1:08 | TIENDA DE ANTIGÜEDADES
+IMAGEN: LA MUÑECA ANTIGUA en un coche de paseo, sonriendo; TÚ al centro, inmóvil.
+ÍCONO: ! → en «sonrisa»
+ETIQUETA: la muñeca → LA DUEÑA DE LA TIENDA
+FOCO: sí
+MÚSICA: tension
+VIDA: ninguno
+CLAVE: SONRISA
+
+VOZ: "Su caja de voz viene rota de fábrica."
+ESCENA 23 | 1:08-1:11 | TIENDA DE ANTIGÜEDADES
+IMAGEN: DETALLE: la caja de voz de LA MUÑECA, un disco con una grieta.
+ÍCONO: flecha abajo → en «rota»
+MÚSICA: silencio
+VIDA: ninguno
+CLAVE: ROTA
+
+VOZ: "Y la tuya funciona perfecto."
+ESCENA 24 | 1:11-1:13 | TIENDA DE ANTIGÜEDADES
+IMAGEN: DETALLE: la caja de voz en tu espalda, intacta; LA MUÑECA la mira de reojo.
+ÍCONO: corazón → en «tuya»
+MÚSICA: tension
+VIDA: ninguno
+CLAVE: LA TUYA
+REACCIÓN: primer plano de TÚ, tragando saliva.
+
+VOZ: "Detrás de ella aparecen cuatro muñecos de ventrílocuo."
+ESCENA 25 | 1:13-1:16 | TIENDA DE ANTIGÜEDADES
+IMAGEN: cuatro MUÑECOS DE VENTRÍLOCUO salen de las sombras detrás de LA MUÑECA.
+ÍCONO: calendario 4 → en «cuatro»
+FOCO: sí
+MÚSICA: panico
+VIDA: sus mandíbulas abren y cierran.
+CLAVE: VENTRÍLOCUO
+
+VOZ: "Escapas, pero el tenedor se queda atrapado adentro."
+ESCENA 26 | 1:16-1:19 | TIENDA DE ANTIGÜEDADES
+IMAGEN: TÚ sales corriendo por una rendija; atrás, EL TENEDOR queda dentro de un frasco.
+ÍCONO: candado → en «atrapado»
+MÚSICA: panico
+VIDA: ninguno
+CLAVE: ATRAPADO
+
+VOZ: "Afuera encuentras a tu amiga perdida, libre y sin dueño."
+ESCENA 27 | 1:19-1:23 | PARQUE DE FERIA
+IMAGEN: parque de feria de noche; LA AMIGA aparece sobre un carrusel, sin dueño.
+ÍCONO: bombilla → en «libre»
+CABECERA: PARQUE DE FERIA · ESA NOCHE
+LUGAR: rosado neón, morado noche, amarillo de ampolletas.
+CORTE: portal
+MÚSICA: calma
+VIDA: luces de la feria que se encienden en cadena.
+CLAVE: LIBRE
+
+VOZ: "Ella te enseña que un juguete puede vivir sin nadie."
+ESCENA 28 | 1:23-1:27 | PARQUE DE FERIA
+IMAGEN: LA AMIGA abre los brazos hacia el cielo lleno de luces; TÚ a su lado, pensativo.
+ÍCONO: burbuja con cielo abierto → en «vivir»
+MÚSICA: calma
+VIDA: ninguno
+CLAVE: SIN NADIE
+
+VOZ: "Y justo cuando vuelves por el tenedor… la muñeca te espera con una oferta."
+ESCENA 29 | 1:27-1:32 | TIENDA DE ANTIGÜEDADES
+IMAGEN: la tienda de antigüedades de noche, ahora en luz roja; LA MUÑECA espera en la puerta con EL TENEDOR en la mano.
+ÍCONO: ? → en «oferta»
+FOCO: sí
+MÚSICA: tension
+VIDA: ninguno
+CLAVE: OFERTA
+REACCIÓN: primer plano de TÚ, dudando.
+
+VOZ: "Se trata de Toy Story 4, de 2019."
+ESCENA 30 | 1:32-1:35 | SALA DE CINE
+IMAGEN: vuelta a la sala; la pantalla se vuelve un televisor con estática y entra la tarjeta del título.
+ÍCONO: tv → en «Toy Story»
+CORTE: portal
+MÚSICA: tema
+VIDA: ninguno
+CLAVE: -
+
+VOZ: "Si fueras tú, ¿darías tu voz por el juguete de tu dueña, o te irías libre con tu amiga?"
+ESCENA 31 | 1:35-1:41 | SALA DE CINE
+IMAGEN: sala de cine; Espectador de espaldas; en la pantalla queda TÚ frente a la puerta de la tienda.
+ÍCONO: ? → en «fueras»
+MÚSICA: tema
+VIDA: ninguno
+CLAVE: TU VOZ

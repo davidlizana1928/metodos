@@ -1,0 +1,1405 @@
+[
+  {
+    "n": 1,
+    "texto": "Imagina que eres un soldado atrapado en una playa, con el mar a tu espalda.",
+    "inicio": 0.0,
+    "fin": 4.117,
+    "palabras": [
+      {
+        "p": "Imagina",
+        "inicio": 0.05,
+        "fin": 0.484
+      },
+      {
+        "p": "que",
+        "inicio": 0.484,
+        "fin": 0.701
+      },
+      {
+        "p": "eres",
+        "inicio": 0.701,
+        "fin": 0.973
+      },
+      {
+        "p": "un",
+        "inicio": 0.973,
+        "fin": 1.136
+      },
+      {
+        "p": "soldado",
+        "inicio": 1.136,
+        "fin": 1.57
+      },
+      {
+        "p": "atrapado",
+        "inicio": 1.57,
+        "fin": 2.059
+      },
+      {
+        "p": "en",
+        "inicio": 2.059,
+        "fin": 2.222
+      },
+      {
+        "p": "una",
+        "inicio": 2.222,
+        "fin": 2.439
+      },
+      {
+        "p": "playa,",
+        "inicio": 2.439,
+        "fin": 2.764
+      },
+      {
+        "p": "con",
+        "inicio": 2.764,
+        "fin": 2.982
+      },
+      {
+        "p": "el",
+        "inicio": 2.982,
+        "fin": 3.144
+      },
+      {
+        "p": "mar",
+        "inicio": 3.144,
+        "fin": 3.362
+      },
+      {
+        "p": "a",
+        "inicio": 3.362,
+        "fin": 3.47
+      },
+      {
+        "p": "tu",
+        "inicio": 3.47,
+        "fin": 3.633
+      },
+      {
+        "p": "espalda.",
+        "inicio": 3.633,
+        "fin": 4.067
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "texto": "Frente a ti, el enemigo avanza.",
+    "inicio": 4.237,
+    "fin": 6.051,
+    "palabras": [
+      {
+        "p": "Frente",
+        "inicio": 4.287,
+        "fin": 4.687
+      },
+      {
+        "p": "a",
+        "inicio": 4.687,
+        "fin": 4.801
+      },
+      {
+        "p": "ti,",
+        "inicio": 4.801,
+        "fin": 4.973
+      },
+      {
+        "p": "el",
+        "inicio": 4.973,
+        "fin": 5.144
+      },
+      {
+        "p": "enemigo",
+        "inicio": 5.144,
+        "fin": 5.601
+      },
+      {
+        "p": "avanza.",
+        "inicio": 5.601,
+        "fin": 6.001
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "texto": "Detrás, solo hay agua y una fila que no se mueve.",
+    "inicio": 6.171,
+    "fin": 8.816,
+    "palabras": [
+      {
+        "p": "Detrás,",
+        "inicio": 6.221,
+        "fin": 6.592
+      },
+      {
+        "p": "solo",
+        "inicio": 6.592,
+        "fin": 6.857
+      },
+      {
+        "p": "hay",
+        "inicio": 6.857,
+        "fin": 7.069
+      },
+      {
+        "p": "agua",
+        "inicio": 7.069,
+        "fin": 7.334
+      },
+      {
+        "p": "y",
+        "inicio": 7.334,
+        "fin": 7.44
+      },
+      {
+        "p": "una",
+        "inicio": 7.44,
+        "fin": 7.652
+      },
+      {
+        "p": "fila",
+        "inicio": 7.652,
+        "fin": 7.918
+      },
+      {
+        "p": "que",
+        "inicio": 7.918,
+        "fin": 8.13
+      },
+      {
+        "p": "no",
+        "inicio": 8.13,
+        "fin": 8.289
+      },
+      {
+        "p": "se",
+        "inicio": 8.289,
+        "fin": 8.448
+      },
+      {
+        "p": "mueve.",
+        "inicio": 8.448,
+        "fin": 8.766
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "texto": "Estás en la costa del norte de Francia, en mayo de 1940.",
+    "inicio": 8.936,
+    "fin": 12.904,
+    "palabras": [
+      {
+        "p": "Estás",
+        "inicio": 8.986,
+        "fin": 9.408
+      },
+      {
+        "p": "en",
+        "inicio": 9.408,
+        "fin": 9.619
+      },
+      {
+        "p": "la",
+        "inicio": 9.619,
+        "fin": 9.83
+      },
+      {
+        "p": "costa",
+        "inicio": 9.83,
+        "fin": 10.252
+      },
+      {
+        "p": "del",
+        "inicio": 10.252,
+        "fin": 10.533
+      },
+      {
+        "p": "norte",
+        "inicio": 10.533,
+        "fin": 10.955
+      },
+      {
+        "p": "de",
+        "inicio": 10.955,
+        "fin": 11.166
+      },
+      {
+        "p": "Francia,",
+        "inicio": 11.166,
+        "fin": 11.729
+      },
+      {
+        "p": "en",
+        "inicio": 11.729,
+        "fin": 11.94
+      },
+      {
+        "p": "mayo",
+        "inicio": 11.94,
+        "fin": 12.291
+      },
+      {
+        "p": "de",
+        "inicio": 12.291,
+        "fin": 12.502
+      },
+      {
+        "p": "1940.",
+        "inicio": 12.502,
+        "fin": 12.854
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "texto": "Hay cientos de miles de soldados aliados esperando el mismo barco que tú.",
+    "inicio": 13.024,
+    "fin": 16.971,
+    "palabras": [
+      {
+        "p": "Hay",
+        "inicio": 13.074,
+        "fin": 13.285
+      },
+      {
+        "p": "cientos",
+        "inicio": 13.285,
+        "fin": 13.706
+      },
+      {
+        "p": "de",
+        "inicio": 13.706,
+        "fin": 13.864
+      },
+      {
+        "p": "miles",
+        "inicio": 13.864,
+        "fin": 14.181
+      },
+      {
+        "p": "de",
+        "inicio": 14.181,
+        "fin": 14.339
+      },
+      {
+        "p": "soldados",
+        "inicio": 14.339,
+        "fin": 14.813
+      },
+      {
+        "p": "aliados",
+        "inicio": 14.813,
+        "fin": 15.234
+      },
+      {
+        "p": "esperando",
+        "inicio": 15.234,
+        "fin": 15.761
+      },
+      {
+        "p": "el",
+        "inicio": 15.761,
+        "fin": 15.919
+      },
+      {
+        "p": "mismo",
+        "inicio": 15.919,
+        "fin": 16.236
+      },
+      {
+        "p": "barco",
+        "inicio": 16.236,
+        "fin": 16.552
+      },
+      {
+        "p": "que",
+        "inicio": 16.552,
+        "fin": 16.763
+      },
+      {
+        "p": "tú.",
+        "inicio": 16.763,
+        "fin": 16.921
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "texto": "Pero el mar es poco profundo, y los barcos grandes no pueden acercarse a la orilla.",
+    "inicio": 17.091,
+    "fin": 21.741,
+    "palabras": [
+      {
+        "p": "Pero",
+        "inicio": 17.141,
+        "fin": 17.418
+      },
+      {
+        "p": "el",
+        "inicio": 17.418,
+        "fin": 17.585
+      },
+      {
+        "p": "mar",
+        "inicio": 17.585,
+        "fin": 17.807
+      },
+      {
+        "p": "es",
+        "inicio": 17.807,
+        "fin": 17.973
+      },
+      {
+        "p": "poco",
+        "inicio": 17.973,
+        "fin": 18.251
+      },
+      {
+        "p": "profundo,",
+        "inicio": 18.251,
+        "fin": 18.75
+      },
+      {
+        "p": "y",
+        "inicio": 18.75,
+        "fin": 18.861
+      },
+      {
+        "p": "los",
+        "inicio": 18.861,
+        "fin": 19.083
+      },
+      {
+        "p": "barcos",
+        "inicio": 19.083,
+        "fin": 19.471
+      },
+      {
+        "p": "grandes",
+        "inicio": 19.471,
+        "fin": 19.915
+      },
+      {
+        "p": "no",
+        "inicio": 19.915,
+        "fin": 20.082
+      },
+      {
+        "p": "pueden",
+        "inicio": 20.082,
+        "fin": 20.47
+      },
+      {
+        "p": "acercarse",
+        "inicio": 20.47,
+        "fin": 21.025
+      },
+      {
+        "p": "a",
+        "inicio": 21.025,
+        "fin": 21.136
+      },
+      {
+        "p": "la",
+        "inicio": 21.136,
+        "fin": 21.303
+      },
+      {
+        "p": "orilla.",
+        "inicio": 21.303,
+        "fin": 21.691
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "texto": "Así que la única salida es una fila larga, de pie en la arena, durante días.",
+    "inicio": 21.861,
+    "fin": 25.893,
+    "palabras": [
+      {
+        "p": "Así",
+        "inicio": 21.911,
+        "fin": 22.124
+      },
+      {
+        "p": "que",
+        "inicio": 22.124,
+        "fin": 22.336
+      },
+      {
+        "p": "la",
+        "inicio": 22.336,
+        "fin": 22.496
+      },
+      {
+        "p": "única",
+        "inicio": 22.496,
+        "fin": 22.815
+      },
+      {
+        "p": "salida",
+        "inicio": 22.815,
+        "fin": 23.187
+      },
+      {
+        "p": "es",
+        "inicio": 23.187,
+        "fin": 23.346
+      },
+      {
+        "p": "una",
+        "inicio": 23.346,
+        "fin": 23.559
+      },
+      {
+        "p": "fila",
+        "inicio": 23.559,
+        "fin": 23.824
+      },
+      {
+        "p": "larga,",
+        "inicio": 23.824,
+        "fin": 24.143
+      },
+      {
+        "p": "de",
+        "inicio": 24.143,
+        "fin": 24.302
+      },
+      {
+        "p": "pie",
+        "inicio": 24.302,
+        "fin": 24.515
+      },
+      {
+        "p": "en",
+        "inicio": 24.515,
+        "fin": 24.674
+      },
+      {
+        "p": "la",
+        "inicio": 24.674,
+        "fin": 24.834
+      },
+      {
+        "p": "arena,",
+        "inicio": 24.834,
+        "fin": 25.153
+      },
+      {
+        "p": "durante",
+        "inicio": 25.153,
+        "fin": 25.578
+      },
+      {
+        "p": "días.",
+        "inicio": 25.578,
+        "fin": 25.843
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "texto": "Tu historia tiene tres relojes distintos: una semana, un día y una hora.",
+    "inicio": 26.013,
+    "fin": 30.131,
+    "palabras": [
+      {
+        "p": "Tu",
+        "inicio": 26.063,
+        "fin": 26.236
+      },
+      {
+        "p": "historia",
+        "inicio": 26.236,
+        "fin": 26.752
+      },
+      {
+        "p": "tiene",
+        "inicio": 26.752,
+        "fin": 27.096
+      },
+      {
+        "p": "tres",
+        "inicio": 27.096,
+        "fin": 27.383
+      },
+      {
+        "p": "relojes",
+        "inicio": 27.383,
+        "fin": 27.842
+      },
+      {
+        "p": "distintos:",
+        "inicio": 27.842,
+        "fin": 28.416
+      },
+      {
+        "p": "una",
+        "inicio": 28.416,
+        "fin": 28.646
+      },
+      {
+        "p": "semana,",
+        "inicio": 28.646,
+        "fin": 29.048
+      },
+      {
+        "p": "un",
+        "inicio": 29.048,
+        "fin": 29.22
+      },
+      {
+        "p": "día",
+        "inicio": 29.22,
+        "fin": 29.449
+      },
+      {
+        "p": "y",
+        "inicio": 29.449,
+        "fin": 29.564
+      },
+      {
+        "p": "una",
+        "inicio": 29.564,
+        "fin": 29.794
+      },
+      {
+        "p": "hora.",
+        "inicio": 29.794,
+        "fin": 30.081
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "texto": "La semana es en el muelle, donde la espera te desgasta lento.",
+    "inicio": 30.251,
+    "fin": 33.472,
+    "palabras": [
+      {
+        "p": "La",
+        "inicio": 30.301,
+        "fin": 30.457
+      },
+      {
+        "p": "semana",
+        "inicio": 30.457,
+        "fin": 30.821
+      },
+      {
+        "p": "es",
+        "inicio": 30.821,
+        "fin": 30.977
+      },
+      {
+        "p": "en",
+        "inicio": 30.977,
+        "fin": 31.133
+      },
+      {
+        "p": "el",
+        "inicio": 31.133,
+        "fin": 31.289
+      },
+      {
+        "p": "muelle,",
+        "inicio": 31.289,
+        "fin": 31.653
+      },
+      {
+        "p": "donde",
+        "inicio": 31.653,
+        "fin": 31.965
+      },
+      {
+        "p": "la",
+        "inicio": 31.965,
+        "fin": 32.121
+      },
+      {
+        "p": "espera",
+        "inicio": 32.121,
+        "fin": 32.486
+      },
+      {
+        "p": "te",
+        "inicio": 32.486,
+        "fin": 32.642
+      },
+      {
+        "p": "desgasta",
+        "inicio": 32.642,
+        "fin": 33.11
+      },
+      {
+        "p": "lento.",
+        "inicio": 33.11,
+        "fin": 33.422
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "texto": "El día es en el mar, donde llegan civiles con sus propios botes para rescatar soldados.",
+    "inicio": 33.592,
+    "fin": 38.413,
+    "palabras": [
+      {
+        "p": "El",
+        "inicio": 33.642,
+        "fin": 33.807
+      },
+      {
+        "p": "día",
+        "inicio": 33.807,
+        "fin": 34.026
+      },
+      {
+        "p": "es",
+        "inicio": 34.026,
+        "fin": 34.191
+      },
+      {
+        "p": "en",
+        "inicio": 34.191,
+        "fin": 34.356
+      },
+      {
+        "p": "el",
+        "inicio": 34.356,
+        "fin": 34.52
+      },
+      {
+        "p": "mar,",
+        "inicio": 34.52,
+        "fin": 34.74
+      },
+      {
+        "p": "donde",
+        "inicio": 34.74,
+        "fin": 35.069
+      },
+      {
+        "p": "llegan",
+        "inicio": 35.069,
+        "fin": 35.454
+      },
+      {
+        "p": "civiles",
+        "inicio": 35.454,
+        "fin": 35.893
+      },
+      {
+        "p": "con",
+        "inicio": 35.893,
+        "fin": 36.112
+      },
+      {
+        "p": "sus",
+        "inicio": 36.112,
+        "fin": 36.332
+      },
+      {
+        "p": "propios",
+        "inicio": 36.332,
+        "fin": 36.771
+      },
+      {
+        "p": "botes",
+        "inicio": 36.771,
+        "fin": 37.101
+      },
+      {
+        "p": "para",
+        "inicio": 37.101,
+        "fin": 37.375
+      },
+      {
+        "p": "rescatar",
+        "inicio": 37.375,
+        "fin": 37.869
+      },
+      {
+        "p": "soldados.",
+        "inicio": 37.869,
+        "fin": 38.363
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "texto": "La hora es en el aire, donde unos pilotos intentan mantener el cielo libre sobre ti.",
+    "inicio": 38.533,
+    "fin": 43.248,
+    "palabras": [
+      {
+        "p": "La",
+        "inicio": 38.583,
+        "fin": 38.75
+      },
+      {
+        "p": "hora",
+        "inicio": 38.75,
+        "fin": 39.028
+      },
+      {
+        "p": "es",
+        "inicio": 39.028,
+        "fin": 39.195
+      },
+      {
+        "p": "en",
+        "inicio": 39.195,
+        "fin": 39.362
+      },
+      {
+        "p": "el",
+        "inicio": 39.362,
+        "fin": 39.529
+      },
+      {
+        "p": "aire,",
+        "inicio": 39.529,
+        "fin": 39.806
+      },
+      {
+        "p": "donde",
+        "inicio": 39.806,
+        "fin": 40.14
+      },
+      {
+        "p": "unos",
+        "inicio": 40.14,
+        "fin": 40.418
+      },
+      {
+        "p": "pilotos",
+        "inicio": 40.418,
+        "fin": 40.863
+      },
+      {
+        "p": "intentan",
+        "inicio": 40.863,
+        "fin": 41.363
+      },
+      {
+        "p": "mantener",
+        "inicio": 41.363,
+        "fin": 41.864
+      },
+      {
+        "p": "el",
+        "inicio": 41.864,
+        "fin": 42.03
+      },
+      {
+        "p": "cielo",
+        "inicio": 42.03,
+        "fin": 42.364
+      },
+      {
+        "p": "libre",
+        "inicio": 42.364,
+        "fin": 42.698
+      },
+      {
+        "p": "sobre",
+        "inicio": 42.698,
+        "fin": 43.031
+      },
+      {
+        "p": "ti.",
+        "inicio": 43.031,
+        "fin": 43.198
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "texto": "Los tres relojes avanzan por separado, pero se cruzan en la misma playa.",
+    "inicio": 43.368,
+    "fin": 47.571,
+    "palabras": [
+      {
+        "p": "Los",
+        "inicio": 43.418,
+        "fin": 43.649
+      },
+      {
+        "p": "tres",
+        "inicio": 43.649,
+        "fin": 43.938
+      },
+      {
+        "p": "relojes",
+        "inicio": 43.938,
+        "fin": 44.4
+      },
+      {
+        "p": "avanzan",
+        "inicio": 44.4,
+        "fin": 44.863
+      },
+      {
+        "p": "por",
+        "inicio": 44.863,
+        "fin": 45.094
+      },
+      {
+        "p": "separado,",
+        "inicio": 45.094,
+        "fin": 45.614
+      },
+      {
+        "p": "pero",
+        "inicio": 45.614,
+        "fin": 45.903
+      },
+      {
+        "p": "se",
+        "inicio": 45.903,
+        "fin": 46.076
+      },
+      {
+        "p": "cruzan",
+        "inicio": 46.076,
+        "fin": 46.481
+      },
+      {
+        "p": "en",
+        "inicio": 46.481,
+        "fin": 46.654
+      },
+      {
+        "p": "la",
+        "inicio": 46.654,
+        "fin": 46.827
+      },
+      {
+        "p": "misma",
+        "inicio": 46.827,
+        "fin": 47.174
+      },
+      {
+        "p": "playa.",
+        "inicio": 47.174,
+        "fin": 47.521
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "texto": "Y lo peor es que el enemigo no solo dispara desde tierra.",
+    "inicio": 47.691,
+    "fin": 50.72,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 47.741,
+        "fin": 47.843
+      },
+      {
+        "p": "lo",
+        "inicio": 47.843,
+        "fin": 47.998
+      },
+      {
+        "p": "peor",
+        "inicio": 47.998,
+        "fin": 48.255
+      },
+      {
+        "p": "es",
+        "inicio": 48.255,
+        "fin": 48.409
+      },
+      {
+        "p": "que",
+        "inicio": 48.409,
+        "fin": 48.614
+      },
+      {
+        "p": "el",
+        "inicio": 48.614,
+        "fin": 48.769
+      },
+      {
+        "p": "enemigo",
+        "inicio": 48.769,
+        "fin": 49.18
+      },
+      {
+        "p": "no",
+        "inicio": 49.18,
+        "fin": 49.334
+      },
+      {
+        "p": "solo",
+        "inicio": 49.334,
+        "fin": 49.591
+      },
+      {
+        "p": "dispara",
+        "inicio": 49.591,
+        "fin": 50.002
+      },
+      {
+        "p": "desde",
+        "inicio": 50.002,
+        "fin": 50.31
+      },
+      {
+        "p": "tierra.",
+        "inicio": 50.31,
+        "fin": 50.67
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "texto": "También baja desde el cielo.",
+    "inicio": 50.84,
+    "fin": 52.589,
+    "palabras": [
+      {
+        "p": "También",
+        "inicio": 50.89,
+        "fin": 51.361
+      },
+      {
+        "p": "baja",
+        "inicio": 51.361,
+        "fin": 51.656
+      },
+      {
+        "p": "desde",
+        "inicio": 51.656,
+        "fin": 52.009
+      },
+      {
+        "p": "el",
+        "inicio": 52.009,
+        "fin": 52.186
+      },
+      {
+        "p": "cielo.",
+        "inicio": 52.186,
+        "fin": 52.539
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "texto": "Lo que no sabes es que nadie en esa playa tiene tiempo para pensar.",
+    "inicio": 52.709,
+    "fin": 56.443,
+    "palabras": [
+      {
+        "p": "Lo",
+        "inicio": 52.759,
+        "fin": 52.922
+      },
+      {
+        "p": "que",
+        "inicio": 52.922,
+        "fin": 53.139
+      },
+      {
+        "p": "no",
+        "inicio": 53.139,
+        "fin": 53.302
+      },
+      {
+        "p": "sabes",
+        "inicio": 53.302,
+        "fin": 53.627
+      },
+      {
+        "p": "es",
+        "inicio": 53.627,
+        "fin": 53.79
+      },
+      {
+        "p": "que",
+        "inicio": 53.79,
+        "fin": 54.007
+      },
+      {
+        "p": "nadie",
+        "inicio": 54.007,
+        "fin": 54.332
+      },
+      {
+        "p": "en",
+        "inicio": 54.332,
+        "fin": 54.495
+      },
+      {
+        "p": "esa",
+        "inicio": 54.495,
+        "fin": 54.712
+      },
+      {
+        "p": "playa",
+        "inicio": 54.712,
+        "fin": 55.037
+      },
+      {
+        "p": "tiene",
+        "inicio": 55.037,
+        "fin": 55.362
+      },
+      {
+        "p": "tiempo",
+        "inicio": 55.362,
+        "fin": 55.742
+      },
+      {
+        "p": "para",
+        "inicio": 55.742,
+        "fin": 56.013
+      },
+      {
+        "p": "pensar.",
+        "inicio": 56.013,
+        "fin": 56.393
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "texto": "Cada minuto cuesta algo: un bote, un compañero, una oportunidad de subir a bordo.",
+    "inicio": 56.563,
+    "fin": 61.171,
+    "palabras": [
+      {
+        "p": "Cada",
+        "inicio": 56.613,
+        "fin": 56.902
+      },
+      {
+        "p": "minuto",
+        "inicio": 56.902,
+        "fin": 57.306
+      },
+      {
+        "p": "cuesta",
+        "inicio": 57.306,
+        "fin": 57.711
+      },
+      {
+        "p": "algo:",
+        "inicio": 57.711,
+        "fin": 58.0
+      },
+      {
+        "p": "un",
+        "inicio": 58.0,
+        "fin": 58.173
+      },
+      {
+        "p": "bote,",
+        "inicio": 58.173,
+        "fin": 58.462
+      },
+      {
+        "p": "un",
+        "inicio": 58.462,
+        "fin": 58.635
+      },
+      {
+        "p": "compañero,",
+        "inicio": 58.635,
+        "fin": 59.213
+      },
+      {
+        "p": "una",
+        "inicio": 59.213,
+        "fin": 59.445
+      },
+      {
+        "p": "oportunidad",
+        "inicio": 59.445,
+        "fin": 60.138
+      },
+      {
+        "p": "de",
+        "inicio": 60.138,
+        "fin": 60.312
+      },
+      {
+        "p": "subir",
+        "inicio": 60.312,
+        "fin": 60.658
+      },
+      {
+        "p": "a",
+        "inicio": 60.658,
+        "fin": 60.774
+      },
+      {
+        "p": "bordo.",
+        "inicio": 60.774,
+        "fin": 61.121
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "texto": "Y justo cuando crees que la fila por fin avanza…",
+    "inicio": 61.291,
+    "fin": 64.021,
+    "palabras": [
+      {
+        "p": "Y",
+        "inicio": 61.341,
+        "fin": 61.45
+      },
+      {
+        "p": "justo",
+        "inicio": 61.45,
+        "fin": 61.779
+      },
+      {
+        "p": "cuando",
+        "inicio": 61.779,
+        "fin": 62.163
+      },
+      {
+        "p": "crees",
+        "inicio": 62.163,
+        "fin": 62.492
+      },
+      {
+        "p": "que",
+        "inicio": 62.492,
+        "fin": 62.711
+      },
+      {
+        "p": "la",
+        "inicio": 62.711,
+        "fin": 62.875
+      },
+      {
+        "p": "fila",
+        "inicio": 62.875,
+        "fin": 63.149
+      },
+      {
+        "p": "por",
+        "inicio": 63.149,
+        "fin": 63.368
+      },
+      {
+        "p": "fin",
+        "inicio": 63.368,
+        "fin": 63.588
+      },
+      {
+        "p": "avanza…",
+        "inicio": 63.588,
+        "fin": 63.971
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "texto": "…",
+    "inicio": 64.371,
+    "fin": 64.621,
+    "palabras": [
+      {
+        "p": "…",
+        "inicio": 64.421,
+        "fin": 64.571
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "texto": "la fila se detiene otra vez.",
+    "inicio": 64.971,
+    "fin": 66.678,
+    "palabras": [
+      {
+        "p": "la",
+        "inicio": 65.021,
+        "fin": 65.193
+      },
+      {
+        "p": "fila",
+        "inicio": 65.193,
+        "fin": 65.48
+      },
+      {
+        "p": "se",
+        "inicio": 65.48,
+        "fin": 65.653
+      },
+      {
+        "p": "detiene",
+        "inicio": 65.653,
+        "fin": 66.112
+      },
+      {
+        "p": "otra",
+        "inicio": 66.112,
+        "fin": 66.398
+      },
+      {
+        "p": "vez.",
+        "inicio": 66.398,
+        "fin": 66.628
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "texto": "Se trata de Dunkerque, una carrera contra el tiempo en una playa sin salida.",
+    "inicio": 66.798,
+    "fin": 70.83,
+    "palabras": [
+      {
+        "p": "Se",
+        "inicio": 66.848,
+        "fin": 67.005
+      },
+      {
+        "p": "trata",
+        "inicio": 67.005,
+        "fin": 67.32
+      },
+      {
+        "p": "de",
+        "inicio": 67.32,
+        "fin": 67.477
+      },
+      {
+        "p": "Dunkerque,",
+        "inicio": 67.477,
+        "fin": 68.001
+      },
+      {
+        "p": "una",
+        "inicio": 68.001,
+        "fin": 68.211
+      },
+      {
+        "p": "carrera",
+        "inicio": 68.211,
+        "fin": 68.631
+      },
+      {
+        "p": "contra",
+        "inicio": 68.631,
+        "fin": 68.997
+      },
+      {
+        "p": "el",
+        "inicio": 68.997,
+        "fin": 69.155
+      },
+      {
+        "p": "tiempo",
+        "inicio": 69.155,
+        "fin": 69.522
+      },
+      {
+        "p": "en",
+        "inicio": 69.522,
+        "fin": 69.679
+      },
+      {
+        "p": "una",
+        "inicio": 69.679,
+        "fin": 69.889
+      },
+      {
+        "p": "playa",
+        "inicio": 69.889,
+        "fin": 70.203
+      },
+      {
+        "p": "sin",
+        "inicio": 70.203,
+        "fin": 70.413
+      },
+      {
+        "p": "salida.",
+        "inicio": 70.413,
+        "fin": 70.78
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "texto": "Si fueras tú, ¿esperarías en la fila o te lanzarías al agua?",
+    "inicio": 70.95,
+    "fin": 74.257,
+    "palabras": [
+      {
+        "p": "Si",
+        "inicio": 71.0,
+        "fin": 71.166
+      },
+      {
+        "p": "fueras",
+        "inicio": 71.166,
+        "fin": 71.553
+      },
+      {
+        "p": "tú,",
+        "inicio": 71.553,
+        "fin": 71.719
+      },
+      {
+        "p": "¿esperarías",
+        "inicio": 71.719,
+        "fin": 72.327
+      },
+      {
+        "p": "en",
+        "inicio": 72.327,
+        "fin": 72.493
+      },
+      {
+        "p": "la",
+        "inicio": 72.493,
+        "fin": 72.659
+      },
+      {
+        "p": "fila",
+        "inicio": 72.659,
+        "fin": 72.935
+      },
+      {
+        "p": "o",
+        "inicio": 72.935,
+        "fin": 73.046
+      },
+      {
+        "p": "te",
+        "inicio": 73.046,
+        "fin": 73.211
+      },
+      {
+        "p": "lanzarías",
+        "inicio": 73.211,
+        "fin": 73.764
+      },
+      {
+        "p": "al",
+        "inicio": 73.764,
+        "fin": 73.93
+      },
+      {
+        "p": "agua?",
+        "inicio": 73.93,
+        "fin": 74.207
+      }
+    ]
+  }
+]

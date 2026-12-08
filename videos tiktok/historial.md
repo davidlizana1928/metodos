@@ -6,3 +6,11 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 
 ## Publicados
 
+2026-12-07 · 06:02 · fijo · Búsqueda implacable (2008) · padre con 96 horas para rescatar a su hija · padre arriesga todo por su hija (×4,45)
+2026-12-07 · 07:02 · fijo · Identidad desconocida (2002) · despiertas sin memoria y todos te quieren muerto · espías/CIA (×6,33) + historia completa
+2026-12-07 · 15:52 · fijo · Beetlejuice (1988) · mueres y extraños ocupan tu casa por 125 años · gótico Burton/Merlina (×15,13) + más allá (×6,00)
+2026-12-07 · 16:42 · fijo · Un trabajo en Italia (2003) · robas 35 millones en oro y tu socio te traiciona · The Italian Job (×2,31) + historias de golpes (×4,64)
+2026-12-07 · 17:39 · fijo · The Discovery (2017) · nueva versión en Toon de cine (pedido del usuario) · ref08
+2026-12-08 · 06:08 · fijo · Doctor Strange: Hechicero supremo (2016) · cirujano pierde sus manos y termina protegiendo la Tierra · Doctor Strange en Avengers Doomsday (×10,10)
+2026-12-08 · 07:09 · fijo · Mi novio es un zombie (2013) · zombi que todavía piensa y vuelve a sentir su corazón · zombis que conservan la mente (×33,10)
+2026-12-08 · 08:06 · fijo · Al filo del mañana (2014) · mueres 300 veces y cada muerte te enseña a ganar · protagonista que muere y vuelve (×5,83, ×3,24)
