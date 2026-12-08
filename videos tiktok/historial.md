@@ -11,4 +11,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 2026-12-07 · 15:52 · fijo · Beetlejuice (1988) · mueres y extraños ocupan tu casa por 125 años · gótico Burton/Merlina (×15,13) + más allá (×6,00)
 2026-12-07 · 16:42 · fijo · Un trabajo en Italia (2003) · robas 35 millones en oro y tu socio te traiciona · The Italian Job (×2,31) + historias de golpes (×4,64)
 2026-12-07 · 17:39 · fijo · The Discovery (2017) · nueva versión en Toon de cine (pedido del usuario) · ref08
-- 2026-12-08 06:08 · Doctor Strange: Hechicero supremo (2016) · Toon de cine · 80 s · formato fijo (variable no soportado por el validador)
+2026-12-08 · 06:08 · fijo · Doctor Strange: Hechicero supremo (2016) · cirujano pierde sus manos y termina protegiendo la Tierra · Doctor Strange en Avengers Doomsday (×10,10)

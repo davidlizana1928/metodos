@@ -1,0 +1,131 @@
+{
+ "titulo": "Mi novio es un zombie",
+ "anio": 2013,
+ "tipo": "película",
+ "animo": "misterio",
+ "paleta": {
+  "a": "#0f1416",
+  "b": "#2a3a36",
+  "acento": "#e0503a"
+ },
+ "reparto": {
+  "zombi": "hombre ficticio piel=#a8b4ac pelo=corto colorPelo=negro ropa=#a02a2a pantalon=#3a3e46 cicatriz brillo=#e8f0ec aura=#6a8a7a",
+  "amigo": "hombre ficticio escala=1.15 piel=#9aa4a0 pelo=calvo ropa=#4a5a6a pantalon=#2a2e36 cicatriz brillo=#e8f0ec aura=#6a8a7a",
+  "esqueleto": "hombre ficticio piel=#d8d4c8 pelo=ninguno ropa=#3a3632 pantalon=#2a2622 colmillos brillo=#ff3a2a aura=#1a1a1a",
+  "chica": "mujer pelo=largo colorPelo=rubio ropa=#2a2a36 pantalon=#3a4a5a piel=#f3d8c4",
+  "novio": "hombre pelo=corto colorPelo=castano ropa=#4a5a3a pantalon=#3a3e30 piel=#f0c6a4",
+  "padre": "hombre colorPelo=gris pelo=corto gorra=#4a5a3a ropa=#4a5a3a pantalon=#3a3e30 placa piel=#e8bc96"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que estás muerto, pero tu corazón vuelve a latir por una sola persona.",
+   "clave": "TU CORAZÓN",
+   "kicker": "IMAGINA QUE…",
+   "escena": "ciudad noche | zombi:parado:sorpresa@-0.2 | | acercar"
+  },
+  {
+   "texto": "Eres un zombi que camina sin rumbo por un aeropuerto abandonado.",
+   "clave": "SIN RUMBO",
+   "escena": "calle noche | zombi:caminar:neutral@-0.3> | auto@0.8 | lateral"
+  },
+  {
+   "texto": "No recuerdas tu nombre, pero por dentro sigues pensando todo el día.",
+   "clave": "SIGUES PENSANDO",
+   "escena": "calle noche | zombi:pensar:triste@-0.2 | | primer_plano"
+  },
+  {
+   "texto": "Vives solo dentro de un avión, rodeado de discos y objetos que juntas.",
+   "clave": "TU AVIÓN",
+   "escena": "sala noche | zombi:sentado:neutral@-0.3 | mesa@0.6 | general"
+  },
+  {
+   "texto": "Tu único amigo es otro zombi, y apenas logran decirse dos palabras.",
+   "clave": "DOS PALABRAS",
+   "inserto": "dato 2 palabras",
+   "escena": "calle tarde | zombi:hablar:neutral@-0.15, amigo:parado:neutral@-0.6 | | general"
+  },
+  {
+   "texto": "Pero un día sales a cazar con tu grupo y encuentras a unos humanos.",
+   "clave": "LA CAZA",
+   "kicker": "EL DETONANTE",
+   "escena": "ciudad noche | zombi:caminar:decidido@-0.4>, amigo:caminar:decidido@0.35> | sombra@0.9 | general temblor"
+  },
+  {
+   "texto": "Entre ellos está una chica rubia que te deja paralizado.",
+   "clave": "PARALIZADO",
+   "escena": "ciudad noche | chica:miedo:miedo@0.4<, zombi:parado:sorpresa@-0.4> | | general"
+  },
+  {
+   "texto": "En vez de atacarla, la cubres con tu olor para que los demás no la huelan.",
+   "clave": "LA SALVAS",
+   "escena": "ciudad noche | zombi:parado:decidido@-0.35>, chica:parado:miedo@0.35< | | general temblor"
+  },
+  {
+   "texto": "Entonces la llevas a tu avión y la escondes durante días.",
+   "clave": "ESCONDIDA",
+   "escena": "sala noche | chica:sentado:miedo@-0.15, zombi:parado:feliz@-0.6 | | orbitar"
+  },
+  {
+   "texto": "Ella te tiene miedo, pero escuchas música juntos y algo cambia.",
+   "clave": "LA MÚSICA",
+   "escena": "sala noche | zombi:sentado:feliz@-0.35, chica:sentado:feliz@0.35 | | general"
+  },
+  {
+   "texto": "Por primera vez en 8 años, sientes un latido en el pecho.",
+   "clave": "UN LATIDO",
+   "inserto": "pulso LATIDO",
+   "escena": "sala noche | zombi:sorpresa:sorpresa@-0.2 | | primer_plano"
+  },
+  {
+   "texto": "Y lo peor es que unos esqueletos hambrientos cazan a cualquiera con pulso.",
+   "clave": "LOS ESQUELETOS",
+   "kicker": "LO PEOR",
+   "escena": "bosque noche | esqueleto:caminar:enojo@0.4<, zombi:miedo:miedo@-0.4> | sombra@0.9 | picado temblor"
+  },
+  {
+   "texto": "Para ellos ya no eres de los suyos: eres un traidor.",
+   "clave": "TRAIDOR",
+   "inserto": "mensaje ERES UN TRAIDOR",
+   "escena": "bosque noche | zombi:parado:miedo@-0.05, esqueleto:parado:enojo@-0.5 | | general"
+  },
+  {
+   "texto": "Mientras tanto, ella vuelve a su ciudad, protegida por una muralla gigante.",
+   "clave": "LA MURALLA",
+   "inserto": "mapa avión>muralla",
+   "escena": "ciudad dia | chica:caminar:triste@-0.3> | puerta@0.8 | aerea"
+  },
+  {
+   "texto": "Y su padre es el militar que dirige la caza de zombis.",
+   "clave": "SU PADRE",
+   "inserto": "documento CAZA DE ZOMBIS",
+   "escena": "comisaria dia | padre:senalar:enojo@-0.15, chica:parado:triste@-0.6 | pizarra@0.8 | general"
+  },
+  {
+   "texto": "Aun así, te maquillas como humano y cruzas la muralla para verla.",
+   "clave": "DISFRAZADO",
+   "escena": "calle dia | zombi:caminar:decidido@-0.3> | puerta@0.8 | lateral"
+  },
+  {
+   "texto": "Detrás de ti, otros zombis empiezan a recordar quiénes eran.",
+   "clave": "RECORDAR",
+   "inserto": "titular LOS ZOMBIS RECUERDAN",
+   "escena": "calle noche | amigo:parado:sorpresa@-0.15 | | contrapicado"
+  },
+  {
+   "texto": "Y justo cuando los esqueletos llegan a la muralla…",
+   "clave": "EL ATAQUE",
+   "escena": "ciudad noche | esqueleto:correr:enojo@0.2< | sombra@0.8 | acercar temblor"
+  },
+  {
+   "texto": "Se trata de Mi novio es un zombie, terror y romance con mucho humor.",
+   "titulo": true,
+   "escena": "ciudad noche | zombi:parado:feliz@-0.3, chica:parado:feliz@0.3 | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿te arriesgarías por amor aunque todos te cazaran?",
+   "clave": "¿TE ARRIESGARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "calle noche | zombi:pensar:decidido@-0.2 | | medio"
+  }
+ ]
+}
