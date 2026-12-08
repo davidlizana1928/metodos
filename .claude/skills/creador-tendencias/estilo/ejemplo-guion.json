@@ -143,5 +143,37 @@
   "amiga": "nina pelo=mono piel=#6b432e colorPelo=negro ropa=#e3c04a",
   "detective": "hombre colorPelo=negro ropa=#e9e4d5 saco=#2b2b33 corbata=#5a1a1a placa",
   "sospechoso": "hombre lentes pelo=largo colorPelo=castano ropa=#8a8a7a"
+ },
+ "firma": {
+  "paleta": "gris lluvioso, ocre y rojo",
+  "lugares": [
+   "calle",
+   "sotano",
+   "comedor"
+  ],
+  "personajes": [
+   "padre",
+   "detective",
+   "sospechoso"
+  ],
+  "objetos": [
+   "casa_rodante",
+   "laberinto",
+   "serpientes"
+  ],
+  "escenas": [
+   {
+    "frase": 2,
+    "momento": "la cena de Acción de Gracias con los vecinos"
+   },
+   {
+    "frase": 6,
+    "momento": "la casa rodante vieja en la esquina bajo la lluvia"
+   },
+   {
+    "frase": 17,
+    "momento": "los laberintos dibujados y las serpientes"
+   }
+  ]
  }
 }

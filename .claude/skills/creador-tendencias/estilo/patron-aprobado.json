@@ -17,7 +17,43 @@
   "funcionaria": "anciana ficticio piel=#c8d4c0 cicatriz aura=#9aa89a brillo=#e8f0d0 saco=#3a3a42 ropa=#6a6a72 colorPelo=rojo",
   "padre": "hombre lentes colorPelo=negro ropa=#e8e4da saco=#2a2a36 pantalon=#2a2a36 piel=#f2cdb2",
   "madre": "mujer pelo=largo colorPelo=rojo ropa=#c42828 pantalon=#1a1a1a piel=#f3d0b4",
-  "chica": "mujer escala=0.9 pelo=corto colorPelo=negro ropa=#1a1a1a pantalon=#1a1a1a piel=#f4e0d4"
+  "chica": "mujer escala=0.9 pelo=corto colorPelo=negro ropa=#1a1a1a pantalon=#1a1a1a piel=#f4e0d4 sombrero=#1a1a1a"
+ },
+ "firma": {
+  "paleta": "verde ácido, morado y blanco y negro a rayas",
+  "lugares": [
+   "sala",
+   "sotano",
+   "desierto",
+   "comisaria"
+  ],
+  "personajes": [
+   "exorcista",
+   "chica",
+   "esposo"
+  ],
+  "objetos": [
+   "fallecidos",
+   "puerta"
+  ],
+  "escenas": [
+   {
+    "frase": 7,
+    "momento": "el desierto de otro mundo al salir por la puerta"
+   },
+   {
+    "frase": 10,
+    "momento": "la sala de espera del más allá"
+   },
+   {
+    "frase": 15,
+    "momento": "la cena donde todos bailan poseídos"
+   },
+   {
+    "frase": 18,
+    "momento": "decir el nombre tres veces"
+   }
+  ]
  },
  "frases": [
   {
@@ -96,7 +132,7 @@
   {
    "texto": "Ella encontró tu manual y quiere ser tu amiga.",
    "clave": "TU AMIGA",
-   "escena": "dormitorio noche | chica:hablar:feliz@0.3<, esposo:pensar:sorpresa@-0.3> | | picado"
+   "escena": "dormitorio noche | chica:hablar:feliz@0.3<, esposo:parado:sorpresa@-0.3> | | picado"
   },
   {
    "texto": "En la cena, haces que todos bailen poseídos por una canción.",

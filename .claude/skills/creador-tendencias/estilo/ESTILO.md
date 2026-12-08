@@ -17,6 +17,42 @@ Estilo propio de `creador-tendencias`. Cada frase del guion es un **plano de ani
 4. **Lugares de la obra:** si la obra pasa en una ciudad lluviosa de noche, las escenas exteriores llevan `noche lluvia`.
 5. `construir.py` revisa la coherencia antes de gastar tiempo: si la frase nombra lluvia, cena, casa rodante, policía, detective, sótano, bosque, cama, serpientes, laberintos, hospital, carretera, playa, aula, bar, reloj o tiempo, hija, hijo, esposa, padre, noche, llanto o teléfono y la escena no lo muestra, **se detiene** y dice qué falta.
 
+## Firma visual (reconocer la obra sin nombrarla)
+
+Cada video se parece a su película: quien la vio la reconoce por la hoja de contactos, sin leer el título. Se logra con lo característico de la obra, dibujado en el estilo Toon de cine y **aludiendo sin copiar** (nunca logos, nombres, fotogramas ni diseños exactos).
+
+- **Lugares característicos (2 o más):** los escenarios que la gente asocia con la obra (el templo de montaña, la pista del aeropuerto, la base militar, la casa embrujada). Si el motor no los tiene, se dibujan en `toon/toon.js`.
+- **Personajes característicos (2 o más):** con su silueta, peinado, colores y accesorio de firma. Los ficticios con 4 rasgos o más; los humanos con al menos 2 rasgos propios además de la ropa (peinado, barba, lentes, saco, placa, casco, cicatriz, sombrero…).
+- **Objetos característicos (1 o más):** el objeto que identifica la trama (la reliquia, el manual, la casa rodante), como objeto del motor o como inserto.
+- **Escenas características (3 o más):** momentos que recuerda quien vio la obra, recreados en la frase que los narra (el baile poseído en la cena, subir al avión, la playa de la invasión).
+- **Paleta de la obra:** los colores con que se recuerda; va en `paleta` y se anota en palabras.
+
+Va en `guion.json` como `firma` (lo revisa `construir.py` y se detiene si falta algo):
+
+```json
+"firma": {
+  "paleta": "verde ácido, morado y blanco y negro a rayas",
+  "lugares": ["sala", "sotano", "desierto"],
+  "personajes": ["exorcista", "chica"],
+  "objetos": ["puerta", "fallecidos"],
+  "escenas": [{"frase": 7, "momento": "el desierto de otro mundo al salir por la puerta"},
+              {"frase": 15, "momento": "la cena donde todos bailan poseídos"},
+              {"frase": 18, "momento": "decir el nombre tres veces"}]
+}
+```
+
+- Cada lugar de la firma aparece en alguna escena; cada personaje está en el reparto y entra en escena; cada objeto se ve como objeto o en un inserto (basta una palabra del inserto).
+
+## Motores de apoyo (mismo diseño, más detalle)
+
+El estilo sigue siendo el Toon de cine. Estas skills ayudan a dibujar mejor lo característico de cada obra:
+
+- **`hyperframes` y `hyperframes-registry`:** antes de dibujar un efecto a mano, busca un bloque (`catalog --query "<efecto en inglés>"`), por ejemplo lluvia, niebla, partículas, fuego, glitch o destellos. Adáptalo a la paleta y al trazo del Toon antes de sumarlo a `toon/toon.js` o a la plantilla.
+- **`sound-effects`:** pasada de sonido medida (golpes, whoosh, riser) en los cortes y los picos de tensión, sin tapar la voz.
+- **`media-use`:** música y efectos libres de derechos, nunca la banda sonora de la obra.
+- **`lemo-opuscar`, `motion-broll` y `style-sampling`:** consulta de dirección (composición, ritmo de cámara, transiciones). No cambian el estilo ni reemplazan el motor.
+- Todo lo nuevo se prueba con `--sin-render` y se mira el cuadro antes del render. Si una skill pide algo que no hay (red, una cuenta), sigue sin ella y dilo en la entrega.
+
 ## Insertos (elementos de la trama)
 
 Una tarjeta animada a la derecha del cuadro (x 520-892, y 615-1015) que muestra **el dato que la frase narra**. Mientras dura, la cámara corre al protagonista al tercio izquierdo.
