@@ -246,6 +246,24 @@ function ventana(x, y, w, h, n, P) {
 }
 function lampara(x, y, c) { return Li(x, -500, x, y - 40, "#222", 5) + Pa(`M${x - 60},${y} L${x - 30},${y - 50} L${x + 30},${y - 50} L${x + 60},${y}Z`, "#2a2a30", ol(5)) + luz(x, y + 20, 420, c, 0.75, `data-a="parp" data-b=""`); }
 
+function avionLado(x, y, s, col, P) {
+  // avión de costado: fuselaje, cola, ala, ventanillas y puerta abierta con luz
+  const c = col || "#e8ecf0";
+  return G(`translate(${x},${y}) scale(${s})`,
+    Pa("M-520,-40 Q-560,-110 -470,-130 L380,-130 Q520,-120 560,-60 Q520,0 380,10 L-470,10 Q-560,0 -520,-40Z", c, ol(7))
+    + Pa("M-440,-130 L-520,-330 L-430,-330 L-340,-130Z", osc(c, 0.12), ol(6)) + Pa("M-60,-20 L-220,150 L-120,150 L80,-20Z", osc(c, 0.18), ol(6))
+    + R(-470, -62, 930, 14, P ? P.acento : "#c0392b") + Array.from({ length: 11 }, (_, i) => El(-380 + i * 62, -92, 14, 18, "#2a3a4a", ol(3))).join("")
+    + Pa("M460,-110 Q520,-100 540,-70 L470,-70Z", "#2a3a4a", ol(4))
+    + R(-250, -118, 60, 110, "#ffe6a8", ol(5)) + luz(-220, -60, 140, "#ffe6a8", 0.7));
+}
+function escalerilla(x, y, h) {
+  // de la puerta (x, y) baja hacia la izquierda hasta el piso
+  let s = Pa(`M${x},${y} L${x - h * 0.9},${y + h} L${x - h * 0.9 + 60},${y + h} L${x + 60},${y}Z`, "#cfd4da", ol(5));
+  for (let i = 1; i < 7; i++) { const k = i / 7; s += Li(x - h * 0.9 * k, y + h * k, x - h * 0.9 * k + 60, y + h * k, OL, 4); }
+  return s;
+}
+
+const avionPuerta = (x, P) => avionLado(x + 242, PISO - 420, 1.1, "#eef1f4", P) + escalerilla(x - 33, PISO - 429, 429); // puerta en x
 const LUG = {
   calle(op, P, r) {
     const n = op.noche, verde = n ? "#1c2a22" : "#4f7a3e";
@@ -364,6 +382,100 @@ const LUG = {
     const fore = R(-200, 1320, 1500, 60, "#5a3420", ol(6)) + R(-180, 1380, 1460, 500, "#3a2216", ol(6)) + R(300, 1250, 50, 70, "#d8b060", `opacity=".8" ${ol(4)}`);
     return { far: "", mid, main: pisoMadera("#3a2a20"), fore };
   },
+  aeropuerto(op, P, r) {
+    // terminal: ventanal con aviones en la pista, pantalla de vuelos, filas de asientos y maletas
+    const n = op.noche, w = mix(P.b, "#5a6470", 0.55);
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 40, 500) + luna(880, 300) : sol(860, 320));
+    far += R(-800, 1080, 2700, 400, n ? "#14161c" : "#7a7f88") + avionLado(250, 1060, 0.75, n ? "#9aa2ac" : "#eef1f4", P) + avionLado(1400, 1000, 0.45, n ? "#8a929c" : "#dfe4ea", P)
+      + Array.from({ length: 10 }, (_, i) => R(-700 + i * 260, 1180, 120, 10, "#e8d890", 'opacity=".7"')).join("");
+    let mid = R(-800, -500, 2700, 820, osc(w, 0.3)) + R(-800, 1230, 2700, 400, osc(w, 0.2));
+    for (let i = 0; i < 9; i++) mid += R(-800 + i * 300, 300, 24, 960, osc(w, 0.45), ol(4));
+    mid += R(-800, 290, 2700, 26, osc(w, 0.5)) + R(-800, 1220, 2700, 24, osc(w, 0.5));
+    mid += R(160, 330, 760, 190, "#0e1218", ol(7)) + Array.from({ length: 4 }, (_, i) => R(190, 352 + i * 40, 200, 24, "#ffb43a", 'opacity=".9"') + R(420, 352 + i * 40, 300, 24, "#8ad0ff", 'opacity=".55"') + R(750, 352 + i * 40, 140, 24, i === 1 ? "#ff5a4a" : "#6aff9a", 'opacity=".8"')).join("");
+    let main = R(-800, PISO - 140, 2700, 1400, grad([[0, mix(w, "#c8ccd2", 0.5)], [1, osc(w, 0.4)]]));
+    for (let i = 0; i < 10; i++) main += Li(-800 + i * 300, PISO - 140, -1400 + i * 420, 2400, osc(w, 0.2), 4, 'opacity=".5"');
+    const fila = (x0) => Array.from({ length: 4 }, (_, i) => R(x0 + i * 110, PISO - 250, 96, 90, mix(P.b, "#3a5a8a", 0.4), `rx="14" ${ol(5)}`) + R(x0 + i * 110, PISO - 170, 96, 34, osc(mix(P.b, "#3a5a8a", 0.4), 0.2), ol(4))).join("") + Li(x0 + 10, PISO - 136, x0 + 10, PISO - 60, OL, 8) + Li(x0 + 420, PISO - 136, x0 + 420, PISO - 60, OL, 8);
+    const fore = fila(-780) + fila(1390) + R(-330, PISO - 40, 120, 150, "#8a3a2a", `rx="16" ${ol(5)}`) + Li(-270, PISO - 40, -270, PISO - 110, OL, 6) + R(1240, PISO - 20, 140, 120, "#2a4a6a", `rx="16" ${ol(5)}`);
+    return { far, mid, main, fore };
+  },
+  avion(op, P, r) {
+    // cabina por dentro: ventanillas ovaladas, compartimentos arriba, filas de asientos y pasillo
+    const n = op.noche, w = "#d8d4cc";
+    let mid = R(-800, -500, 2700, PISO + 400, grad([[0, osc(w, 0.25)], [1, osc(w, 0.05)]]));
+    mid += R(-800, 300, 2700, 170, cla(w, 0.2), ol(6)) + Array.from({ length: 12 }, (_, i) => Li(-800 + i * 240, 300, -800 + i * 240, 470, OL, 4, 'opacity=".5"')).join("");
+    for (let i = 0; i < 10; i++) { const x = -720 + i * 270; mid += El(x, 760, 62, 90, n ? "#0a1222" : "#9ac8ee", ol(7)) + (n ? Ci(x + 20, 730, 6, "#fff", 'opacity=".8"') : El(x - 14, 730, 18, 26, "#ffffff", 'opacity=".55"')) + El(x, 760, 76, 104, "none", `stroke="${osc(w, 0.25)}" stroke-width="10"`); }
+    for (let i = 0; i < 6; i++) mid += luz(-600 + i * 420, 500, 160, "#fff4d8", 0.5);
+    let main = R(-800, PISO - 140, 2700, 1400, osc(w, 0.55)) + Pa(`M440,${PISO - 140} L640,${PISO - 140} L900,2400 L180,2400Z`, mix(P.b, "#5a2a3a", 0.5), ol(4));
+    for (let i = 0; i < 8; i++) main += Ci(540 + (i % 2 ? 90 : -90), PISO - 100 + i * 120, 6, P.acento, 'opacity=".8"');
+    const asiento = (x, s) => G(`translate(${x},${PISO - 60}) scale(${s})`, R(-80, -330, 160, 260, mix(P.b, "#2a4a7a", 0.5), `rx="30" ${ol(6)}`) + R(-70, -330, 140, 50, "#e8e4dc", `rx="12" ${ol(4)}`) + R(-90, -90, 180, 70, osc(mix(P.b, "#2a4a7a", 0.5), 0.2), `rx="16" ${ol(5)}`));
+    const fore = [-560, -380, 1460, 1640].map((x) => asiento(x, 1.25)).join("");
+    return { far: "", mid: mid + [-200, 0, 1080, 1280].map((x) => asiento(x, 0.8)).join(""), main, fore };
+  },
+  templo(op, P, r) {
+    // templo de montaña: muros de piedra, columnas rojas, techo curvo, faroles y montañas al fondo
+    const n = op.noche;
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 70, 600) + luna(820, 300) : sol(820, 320, "#fff0c0"));
+    far += Pa("M-800,1100 L-500,620 L-280,900 L0,520 L300,880 L560,600 L860,950 L1200,560 L1900,1100Z", n ? "#1a2030" : "#8a9ab8") + Pa("M-500,620 L-440,720 L-560,720Z M0,520 L70,640 L-70,640Z M1200,560 L1270,680 L1130,680Z", "#f4f6fa", 'opacity=".85"');
+    let mid = R(-800, 820, 2700, 600, mix(P.b, "#8a7a64", 0.5), ol(6));
+    for (let j = 0; j < 6; j++) for (let i = 0; i < 18; i++) mid += R(-800 + i * 160 + (j % 2) * 80, 830 + j * 100, 150, 90, mix("#9a8a72", "#7a6a56", r()), 'opacity=".55"');
+    mid += Pa("M-200,760 Q540,600 1280,760 L1180,820 L-100,820Z", "#8a2a22", ol(7)) + Pa("M-60,640 Q540,500 1140,640 L1060,700 L20,700Z", "#a8322a", ol(6));
+    for (const x of [-100, 260, 820, 1180]) mid += R(x - 30, 820, 60, 560, "#b0302a", ol(6)) + R(x - 46, 812, 92, 30, "#e8c040", ol(4));
+    mid += R(400, 1000, 280, 380, "#2a1a14", ol(6)) + luz(540, 1180, 260, "#ffcf7a", 0.6) + Pa("M400,1000 Q540,930 680,1000Z", "#e8c040", ol(4));
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#8a7a64"], [1, "#4a3e32"]])) + Array.from({ length: 9 }, (_, i) => Li(-800, PISO - 100 + i * i * 22, 1900, PISO - 100 + i * i * 22, "#5a4a3a", 4, 'opacity=".5"')).join("");
+    const farolT = (x) => Li(x, PISO - 420, x, PISO - 80, OL, 10) + R(x - 40, PISO - 520, 80, 100, "#c8402a", `rx="30" ${ol(5)}`) + luz(x, PISO - 470, 180, "#ffb86a", 0.8, `data-a="parp" data-b=""`);
+    return { far, mid, main, fore: farolT(-420) + farolT(1500) };
+  },
+  base(op, P, r) {
+    // base militar: hangar, cerca con alambre, torre de vigilancia, cajas y bolsas de arena
+    const n = op.noche;
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 60, 600) + luna(860, 300) : sol(860, 320));
+    far += Pa("M-800,1180 L-300,1020 L200,1120 L700,980 L1200,1100 L1900,1000 L1900,1300 L-800,1300Z", n ? "#141a16" : "#6a7a5a");
+    let mid = Pa("M-560,1360 L-560,900 Q-160,700 240,900 L240,1360Z", "#4a5446", ol(7)) + Array.from({ length: 8 }, (_, i) => Li(-520 + i * 100, 860 - Math.sin(i / 7 * Math.PI) * 140, -520 + i * 100, 1360, OL, 4, 'opacity=".4"')).join("")
+      + R(-380, 1080, 440, 280, "#1a1e1a", ol(5)) + luz(-160, 1220, 200, "#ffe6a8", 0.4);
+    mid += R(1180, 640, 30, 740, "#3a3e36", ol(4)) + R(1420, 640, 30, 740, "#3a3e36", ol(4)) + R(1140, 560, 350, 120, "#4a5446", ol(6)) + Pa("M1120,560 L1315,470 L1510,560Z", "#3a4236", ol(6)) + luz(1315, 600, 260, "#fff4c0", n ? 0.8 : 0.3);
+    for (let i = 0; i < 4; i++) mid += Li(1195, 760 + i * 160, 1435, 840 + i * 160, "#3a3e36", 6);
+    let main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#3a3a30" : "#9a8a64"], [1, "#2a2a22"]]));
+    for (let i = 0; i < 30; i++) main += R(-800 + i * 90, PISO - 360, 8, 230, "#5a5a54");
+    for (let k = 0; k < 3; k++) main += Pa(Array.from({ length: 60 }, (_, i) => `${i ? "L" : "M"}${-800 + i * 46},${PISO - 340 + k * 60 + (i % 2 ? 10 : -10)}`).join(" "), "none", `stroke="#6a6a64" stroke-width="4"`);
+    const saco = (x, y) => El(x, y, 70, 34, "#b8a478", ol(5));
+    const fore = [[-560, PISO + 120], [-430, PISO + 120], [-500, PISO + 70], [1440, PISO + 130], [1570, PISO + 130], [1500, PISO + 80]].map(([x, y]) => saco(x, y)).join("")
+      + R(-300, PISO - 20, 180, 140, "#5a6a40", ol(5)) + Li(-300, PISO + 50, -120, PISO + 50, OL, 4);
+    return { far, mid, main, fore };
+  },
+  desierto(op, P, r) {
+    // dunas por capas, sol o luna grande, cactus y rocas
+    const n = op.noche, hz = 1150;
+    const far = cielo(n, P, op.tarde || !n) + (n ? estrellas(r, 120, 900) + luna(760, 380) : sol(760, hz - 160, "#ffd080"));
+    const duna = (y, a, c) => Pa(`M-800,${y} Q-400,${y - a} 0,${y} T800,${y} T1600,${y} T2400,${y} L2400,2400 L-800,2400Z`, c, ol(5));
+    const mid = duna(hz, 120, n ? "#7a6a90" : "#d8a868") + duna(hz + 140, 90, n ? "#9a86a8" : "#e8b878");
+    const cactus = (x, y, s) => G(`translate(${x},${y}) scale(${s})`, R(-30, -320, 60, 320, "#3a7a4a", `rx="28" ${ol(6)}`) + R(-110, -230, 40, 120, "#3a7a4a", `rx="20" ${ol(5)}`) + R(-110, -130, 100, 36, "#3a7a4a", `rx="18" ${ol(5)}`) + R(70, -270, 40, 110, "#3a7a4a", `rx="20" ${ol(5)}`) + R(10, -180, 100, 36, "#3a7a4a", `rx="18" ${ol(5)}`));
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#b49cb8" : "#f0c888"], [1, n ? "#6a5470" : "#c89058"]])) + Array.from({ length: 8 }, (_, i) => Pa(`M${-700 + i * 330},${PISO + 60 + (i % 3) * 90} q80,-20 160,0`, "none", `stroke="${OL}" stroke-width="4" opacity=".3"`)).join("");
+    const fore = cactus(-420, PISO + 160, 1.3) + cactus(1500, PISO + 120, 1.1) + El(1240, PISO + 200, 140, 60, "#8a6a4a", ol(5)) + El(-140, PISO + 230, 110, 50, "#7a5a3a", ol(5));
+    return { far, mid, main, fore };
+  },
+  muralla(op, P, r) {
+    // muro gigante de bloques con portón, torres con focos y alambre arriba
+    const n = op.noche, piedra = n ? "#4a4a50" : "#9a968c";
+    const far = cielo(n, P, op.tarde) + (n ? estrellas(r, 50, 400) + luna(900, 280) : sol(900, 300));
+    let mid = R(-800, 420, 2700, 1100, piedra, ol(8));
+    for (let j = 0; j < 11; j++) for (let i = 0; i < 15; i++) mid += R(-800 + i * 190 + (j % 2) * 95, 430 + j * 98, 184, 92, osc(piedra, 0.08 + r() * 0.12), 'opacity=".9"');
+    mid += Array.from({ length: 28 }, (_, i) => R(-800 + i * 100, 360, 60, 70, piedra, ol(5))).join("") + Pa(Array.from({ length: 70 }, (_, i) => `${i ? "L" : "M"}${-800 + i * 40},${350 + (i % 2 ? 14 : -14)}`).join(" "), "none", `stroke="#6a6a64" stroke-width="4"`);
+    mid += R(300, 860, 480, 660, "#2a2622", ol(8)) + Array.from({ length: 6 }, (_, i) => Li(340 + i * 80, 880, 340 + i * 80, 1520, "#5a564e", 12)).join("") + R(300, 1100, 480, 24, "#5a564e");
+    for (const x of [-420, 1500]) mid += R(x - 110, 160, 220, 1360, osc(piedra, 0.15), ol(7)) + R(x - 130, 120, 260, 70, osc(piedra, 0.3), ol(6)) + luz(x, 200, 300, "#fff4c0", n ? 0.9 : 0.4) + Pa(`M${x},210 L${x + 420},1400 L${x + 120},1400Z`, grad([[0, "#fff4c0", n ? 0.3 : 0.1], [1, "#fff4c0", 0]]));
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#2a2a2e" : "#7a7462"], [1, "#1a1a1c"]]));
+    return { far, mid, main, fore: "" };
+  },
+  pista(op, P, r) {
+    // pista de aterrizaje: terminal al fondo, asfalto con líneas y el avión con la puerta abierta y su escalerilla
+    const n = op.noche;
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 60, 600) + luna(260, 320) : sol(260, 340));
+    far += R(-800, 900, 2700, 280, n ? "#1a1e26" : "#9aa4b0", ol(6)) + ventanas(-760, 940, 26, 2, 70, 60, 100, 90, r, n ? 0.7 : 0.3, "#ffe6a8") + R(-300, 760, 120, 160, n ? "#1a1e26" : "#9aa4b0", ol(5)) + R(-340, 720, 200, 60, n ? "#2a2e36" : "#b4bcc6", ol(5));
+    let main = R(-800, PISO - 340, 2700, 1600, grad([[0, n ? "#2a2c32" : "#6a6e76"], [1, n ? "#16181c" : "#3a3c42"]]));
+    for (let i = 0; i < 9; i++) main += R(-760 + i * 300, PISO + 200, 160, 18, "#e8d890", 'opacity=".8"');
+    for (let i = 0; i < 12; i++) main += Ci(-760 + i * 230, PISO - 320, 8, i % 2 ? "#3a8aff" : "#ffd84a") + luz(-760 + i * 230, PISO - 320, 50, i % 2 ? "#3a8aff" : "#ffd84a", 0.7);
+    main += avionPuerta(760, P);
+    return { far, mid: "", main, fore: "" };
+  },
 };
 
 // ───────────── objetos de la historia ─────────────
@@ -407,6 +519,8 @@ const PROPS = {
   pizarra: { capa: "mid", f: (x, P) => pizarra(x, P) },
   puerta: { capa: "mid", f: (x) => R(x - 130, PISO - 520, 260, 400, "#2a1e18", ol(7)) + Pa(`M${x - 120},${PISO - 510} L${x + 40},${PISO - 470} L${x + 40},${PISO - 150} L${x - 120},${PISO - 130}Z`, "#fff0c8", 'opacity=".85"') + luz(x - 40, PISO - 300, 380, "#ffe0a0", 0.6) },
   sombra: { capa: "main", f: (x, P) => G(`translate(${x},${PISO}) scale(1.05)`, El(0, -590, 108, 118, "#050408") + Pa("M-76,-470 C-90,-300 -80,-120 -60,0 L60,0 C80,-120 90,-300 76,-470Z", "#050408") + Ci(-36, -600, 10, P.acento, anim("blink", "", 'data-v="9"')) + Ci(36, -600, 10, P.acento, anim("blink", "", 'data-v="9"')), 'opacity=".95"') },
+  // avión por fuera con la puerta abierta y la escalerilla que baja al piso, junto a x (para subir o entrar)
+  avion: { capa: "main", f: (x, P) => avionPuerta(x, P) },
   arbol: { capa: "fore", f: (x) => pino(x, PISO + 200, 1300, "#0e1a12") },
   fogata: { capa: "main", f: (x) => luz(x, PISO - 80, 500, "#ff9a3a", 0.8, 'data-a="parp" data-b=""') + Pa(`M${x - 60},${PISO} Q${x},${PISO - 220} ${x + 60},${PISO}Z`, "#ffb03a", anim("llama", "")) + Li(x - 80, PISO, x + 80, PISO - 20, "#5a3a20", 22) },
 };
