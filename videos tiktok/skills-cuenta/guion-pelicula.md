@@ -95,7 +95,7 @@ Guardar `ficha.txt`, `guion-voz.txt` (una frase por línea, solo lo que se lee),
 
 ---
 
-# Anexo: ESTILO (extracto de la versión 2.5)
+# Anexo: ESTILO (extracto de la versión 2.7)
 
 > Solo lo que usa el guion: §0 sin los detalles técnicos del motor, firma, duración, ritmo y narración. Si el repositorio está presente, manda `videos tiktok/ESTILO.md`.
 
@@ -110,7 +110,6 @@ Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volume
   - **Una palabra clave por frase** (`CLAVES`): sale como remate grande, cursiva y en color.
   - **Planos de detalle:** manos, objetos o una pantalla en primer plano (zoom 2 a 3 de la cámara) cada 4 o 5 planos.
   - **Gancho:** el protagonista (`PROTA` de `pelicula.js`) se asoma desde el borde de abajo de la pantalla del cine y mira a la sala; lo hace `motor.js`.
-  - **Sin etiquetas con rol:** la voz presenta a cada persona u objeto; la pantalla no le pone rótulo.
   - **Un fondo plano de color distinto por lugar;** remolino del portal en caramelo (`#ffc46b`, `#e07a3c`, `#fff0cf`) salvo que el guion pida otro.
   - **Cierre:** en «Se trata de» la pantalla del cine se vuelve un televisor con estática y el título entra dentro; la pregunta final se escribe arriba, sobre el televisor.
 - **Cambios de escena (ref06):** el plano cambia cuando cambia la idea.
