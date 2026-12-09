@@ -158,12 +158,12 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva"}
+           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
-         "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode"}
+         "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta"}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+))?([<>])?$")
 
@@ -182,8 +182,9 @@ def parse_pj(desc):
 # pero con rasgos suficientes para no confundirse con una persona común.
 DISTINTIVOS = {"capa", "antifaz", "mascara", "emblema", "forma", "armadura", "reactor", "aura", "brillo", "guantes", "botas",
                "cinturon", "sombrero", "panuelo", "estampado", "juguete", "robot", "alas", "cola", "orejas", "hocico",
-               "bigotes", "cuernos", "colmillos", "un_ojo", "antena", "capucha", "cicatriz", "arma", "panel", "pelaje", "casco"}
-FANTASIA = DISTINTIVOS - {"guantes", "botas", "cinturon", "sombrero", "panuelo", "estampado", "cicatriz", "casco", "capucha"}
+               "bigotes", "cuernos", "colmillos", "un_ojo", "antena", "capucha", "cicatriz", "arma", "panel", "pelaje", "casco",
+               "careta", "yelmo", "alasMec"}
+FANTASIA = DISTINTIVOS - {"guantes", "botas", "cinturon", "sombrero", "panuelo", "estampado", "cicatriz", "casco", "capucha", "careta"}
 MIN_RASGOS = 4
 
 
@@ -221,7 +222,7 @@ def revisar_reparto(g):
 
 # Firma visual: lo que hace reconocible la obra sin nombrarla (lugares, personajes, objetos y escenas característicos).
 SELLO_HUMANO = {"barba", "lentes", "placa", "gorra", "gorro", "saco", "corbata", "chaleco", "casco", "sombrero", "panuelo",
-                "guantes", "botas", "cinturon", "capucha", "cicatriz", "escala"}
+                "guantes", "botas", "cinturon", "capucha", "cicatriz", "escala", "careta", "cuello"}
 
 
 def sello(o):
@@ -362,6 +363,8 @@ LUGAR_REGLAS = [
     (r"b[oó]veda|b[uú]nker|instalaci[oó]n secreta", ("boveda",), (), "la bóveda (lugar boveda)"),
     (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle"), (), "el pueblo (villa o calle)"),
     (r"\bcueva\b|monta[ñn]a|\bcima\b", ("cueva",), (), "la cueva de la montaña (lugar cueva)"),
+    (r"monumento|obelisco|washington", ("monumento",), (), "el monumento (lugar monumento: el gran obelisco)"),
+    (r"\bferry\b|transbordador", ("ferry",), (), "el ferry (lugar ferry)"),
     (r"desierto|dunas", ("desierto",), (), "el desierto (lugar desierto)"),
     (r"muralla|murall[oó]n", ("muralla",), (), "la muralla (lugar muralla)"),
     (r"oficina|despacho", ("comisaria",), (), "la oficina (lugar comisaria: escritorio y persianas)"),
@@ -401,6 +404,10 @@ REGLAS = [
     (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
     (r"\bfuego\b|incendi|llamas|\barde\b|\barda\b|en llamas", lambda e: _tiene(e, props=("fogata", "incendio")), "el fuego (objeto incendio o fogata)"),
     (r"tr[ií]pode|m[aá]quinas? (gigantes?|de 3 patas|de tres patas)|las m[aá]quinas", lambda e: _tiene(e, props=("tripode",)), "la máquina de 3 patas (objeto tripode)"),
+    (r"cajero", lambda e: _tiene(e, props=("cajero",)), "el cajero (objeto cajero)"),
+    (r"n[uú]cleo|carga alien", lambda e: _tiene(e, props=("nucleo",)), "el núcleo alienígena (objeto nucleo)"),
+    (r"escombros|restos de", lambda e: _tiene(e, props=("restos",)), "los escombros (objeto restos)"),
+    (r"lo parte en dos|partid[oa] en dos", lambda e: _tiene(e, props=("grieta",)), "la cubierta partida (objeto grieta)"),
     (r"trineo", lambda e: _tiene(e, props=("trineo",)), "el trineo (objeto trineo)"),
     (r"chimenea", lambda e: _tiene(e, props=("chimenea",)), "la chimenea (objeto chimenea)"),
     (r"[aá]rbol de navidad|arbolito", lambda e: _tiene(e, ("villa",), ("arbol_navidad",)), "el árbol de Navidad (objeto arbol_navidad o lugar villa)"),
@@ -408,7 +415,9 @@ REGLAS = [
     (r"\brobot|androide|cyborg", lambda e: _tiene(e, attr="robot") or _tiene(e, attr="reactor"), "un robot (atributo robot)"),
     (r"superh[eé]roe|poderes?\b|\bh[eé]roes?\b", lambda e: any(o.get(a) for o in e["personajes"] for a in ("capa", "antifaz", "mascara", "armadura", "aura", "brillo")), "un héroe con capa, antifaz, máscara, armadura, aura o brillo"),
     (r"mutante", lambda e: any(o.get("aura") or o.get("brillo") or o.get("arma") == "garras" or piel_no_humana(o.get("piel")) for o in e["personajes"]), "un mutante con aura, brillo, garras o piel de color"),
-    (r"monstruo|criatura|bestia|alien", lambda e: any(o.get(a) for o in e["personajes"] for a in ("cuernos", "colmillos", "un_ojo", "cola", "antena")), "una criatura con cuernos, colmillos, un ojo, cola o antenas"),
+    (r"monstruo|criatura|bestia|alien", lambda e: any(o.get(a) for o in e["personajes"] for a in ("cuernos", "colmillos", "un_ojo", "cola", "antena"))
+     or _tiene(e, props=("cajero", "restos", "nucleo", "tripode", "grieta")),
+     "una criatura con cuernos, colmillos, un ojo, cola o antenas, o la tecnología alienígena (cajero, restos, nucleo, tripode o grieta)"),
     (r"\b(perr|gat|conej|zorr|ratón|oso\b|osa\b|lobo)", lambda e: any(o.get("orejas") or o.get("hocico") for o in e["personajes"]), "el animal (orejas u hocico)"),
     (r"noche", lambda e: e["noche"], "de noche"),
     (r"llor", lambda e: _tiene(e, pose="llorar"), "alguien llorando"),

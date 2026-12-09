@@ -1,0 +1,198 @@
+{
+ "titulo": "Spider-Man: De regreso a casa",
+ "anio": 2017,
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#0c1020",
+  "b": "#1e2a4a",
+  "acento": "#e8302a"
+ },
+ "reparto": {
+  "arana": "nino escala=1.3 ficticio mascara=#c8202a estampado=telarana estampadoColor=#4a0a12 ropa=#c8202a pantalon=#1e3a8a emblema=#151515 forma=arana guantes=#c8202a botas=#c8202a",
+  "arana_casero": "nino escala=1.3 ficticio mascara=#b82a2a lentes capucha=#c8282a ropa=#c8282a pantalon=#2a4a9a emblema=#151515 forma=arana guantes=#c8282a",
+  "peter": "nino escala=1.3 pelo=corto colorPelo=castano ropa=#4a6a8a pantalon=#3a3a4a piel=#f3cfb1",
+  "peter_gala": "nino escala=1.3 pelo=corto colorPelo=castano saco=#1a1a22 corbata=#1a1a22 ropa=#f4f4f4 pantalon=#1a1a22 piel=#f3cfb1",
+  "blindado": "hombre ficticio armadura=#b0222a ropa=#b0222a pantalon=#b0222a careta=#b0222a careta2=#e0b040 reactor=#9ae8ff brillo=#e8f8ff guantes=#e0b040 botas=#b0222a",
+  "buitre": "hombre ficticio saco=#5a3a22 cuello=#d8c8a8 ropa=#2a2a2e pantalon=#2a2a2e yelmo=#3a4048 brillo=#7aff5a alasMec=#6a7078 guantes=#2a2a2e botas=#1a1a1a piel=#e8bc96",
+  "toomes": "hombre pelo=corto colorPelo=gris saco=#5a3a22 cuello=#d8c8a8 ropa=#4a4a3a pantalon=#2a2a2e piel=#e8bc96",
+  "guardaespaldas": "hombre escala=1.1 pelo=corto colorPelo=castano saco=#1a1a22 corbata=#1a1a22 ropa=#f0f0f0 pantalon=#1a1a22 piel=#f0c6a4",
+  "capitana": "nina escala=1.35 pelo=largo colorPelo=negro ropa=#e8c84a pantalon=#3a3a5a piel=#9a6443",
+  "amigo": "nino escala=1.35 pelo=corto colorPelo=negro ropa=#d8823a pantalon=#3a4a6a piel=#c98d63",
+  "ladron": "hombre careta=#5aa83a pelo=corto colorPelo=negro ropa=#2a2a30 pantalon=#2a2a30",
+  "ladron2": "hombre careta=#2a4a9a ropa=#2a2a30 pantalon=#2a2a30"
+ },
+ "firma": {
+  "paleta": "rojo y azul del traje, rojo y dorado de la armadura, verde de las gafas del villano y morado alienígena",
+  "lugares": [
+   "pista",
+   "monumento",
+   "ferry",
+   "dormitorio",
+   "aula"
+  ],
+  "personajes": [
+   "arana",
+   "blindado",
+   "buitre",
+   "arana_casero"
+  ],
+  "objetos": [
+   "cajero",
+   "grieta",
+   "nucleo",
+   "bloques",
+   "restos"
+  ],
+  "escenas": [
+   {
+    "frase": 2,
+    "momento": "la pelea en el aeropuerto junto a los héroes"
+   },
+   {
+    "frase": 7,
+    "momento": "los ladrones con máscaras de héroes y armas alienígenas en el cajero"
+   },
+   {
+    "frase": 12,
+    "momento": "el mejor amigo lo descubre en el techo de su habitación y suelta la esfera de bloques"
+   },
+   {
+    "frase": 15,
+    "momento": "trepar el obelisco de Washington para salvar a los del ascensor"
+   },
+   {
+    "frase": 16,
+    "momento": "el ferry partido en dos"
+   },
+   {
+    "frase": 18,
+    "momento": "el traje casero de sudadera roja y gafas"
+   }
+  ]
+ },
+ "frases": [
+  {
+   "texto": "Imagina que tienes 15 años, superpoderes, un traje de 1 millonario y nadie te deja ser héroe.",
+   "clave": "15 AÑOS",
+   "escena": "ciudad noche | arana:parado:triste@-0.15 | | acercar",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "dato 15 años"
+  },
+  {
+   "texto": "Hace poco peleaste en un aeropuerto junto a los héroes más famosos del mundo.",
+   "clave": "EL AEROPUERTO",
+   "escena": "pista | arana:pelear:decidido@-0.3>, blindado:pelear:decidido@0.35> | | lateral"
+  },
+  {
+   "texto": "Ahí, el genio de la armadura roja y dorada te dio tu uniforme.",
+   "clave": "TU UNIFORME",
+   "escena": "pista | blindado:hablar:feliz@0.35<, arana:parado:feliz@-0.35> | | general"
+  },
+  {
+   "texto": "De vuelta en Nueva York, su guardaespaldas te pide esperar su llamada.",
+   "clave": "LA LLAMADA",
+   "escena": "calle | peter:telefono:triste@-0.1, guardaespaldas:hablar:neutral@-0.6 | | general",
+   "kicker": "EL PROBLEMA",
+   "inserto": "mensaje ESPERAR SU LLAMADA"
+  },
+  {
+   "texto": "En tu escuela de ciencias, te gusta en secreto la capitana del decatlón.",
+   "clave": "LA CAPITANA",
+   "escena": "aula | peter:parado:feliz@-0.35>, capitana:parado:feliz@0.35< | | general"
+  },
+  {
+   "texto": "Y cada tarde recorres la ciudad deteniendo ladrones de bicicletas.",
+   "clave": "TU BARRIO",
+   "escena": "calle tarde | arana:correr:feliz@-0.3> | | lateral"
+  },
+  {
+   "texto": "Pero una noche, ladrones con máscaras de héroes asaltan un cajero con armas alienígenas.",
+   "clave": "EL ASALTO",
+   "escena": "calle noche | arana:pelear:enojo@-0.15>, ladron:pelear:enojo@-0.6> | cajero@0.75 | general",
+   "kicker": "DE PRONTO",
+   "inserto": "titular ARMAS ALIENÍGENAS"
+  },
+  {
+   "texto": "Lo peor es que esas armas las vende un hombre con alas de metal.",
+   "clave": "ALAS DE METAL",
+   "escena": "ciudad noche | buitre:flotar:enojo@0.05 | | contrapicado",
+   "kicker": "LO PEOR"
+  },
+  {
+   "texto": "Antes limpiaba escombros alienígenas, hasta que el gobierno y el millonario lo dejaron sin trabajo.",
+   "clave": "SIN TRABAJO",
+   "escena": "ciudad | toomes:hablar:enojo@-0.1 | restos@0.5 | medio",
+   "inserto": "documento SIN TRABAJO"
+  },
+  {
+   "texto": "Lo persigues, pero te levanta por los aires y te suelta.",
+   "clave": "EN EL AIRE",
+   "escena": "ciudad noche | buitre:flotar:enojo@0.35<, arana:miedo:miedo@-0.35 | | general temblor"
+  },
+  {
+   "texto": "Te rescata una armadura vacía: su dueño la maneja a distancia.",
+   "clave": "TE VIGILA",
+   "escena": "ciudad noche | blindado:flotar:neutral@0.35<, arana:sorpresa:sorpresa@-0.35> | | general"
+  },
+  {
+   "texto": "Entonces tu mejor amigo te descubre en tu habitación, caminando por el techo.",
+   "clave": "TU SECRETO",
+   "escena": "dormitorio noche | amigo:sorpresa:sorpresa@0.35<, arana:flotar:miedo@-0.35 | bloques@0.85 | general",
+   "kicker": "EL SECRETO"
+  },
+  {
+   "texto": "Juntos hackean tu uniforme y despiertan funciones ocultas, hasta una voz.",
+   "clave": "FUNCIONES OCULTAS",
+   "escena": "dormitorio noche | arana:parado:feliz@-0.1, amigo:hablar:feliz@-0.6 | | medio",
+   "inserto": "lista funciones ocultas;una voz"
+  },
+  {
+   "texto": "En un viaje escolar a Washington, una pieza alienígena explota dentro del monumento.",
+   "clave": "WASHINGTON",
+   "escena": "monumento tarde | arana:sorpresa:sorpresa@-0.25 | nucleo@0.35 | contrapicado temblor",
+   "inserto": "mapa Nueva York>Washington"
+  },
+  {
+   "texto": "Tus amigos quedan atrapados en el ascensor, y trepas sus 169 metros por fuera.",
+   "clave": "169 METROS",
+   "escena": "monumento tarde | arana:flotar:decidido@-0.2 | | contrapicado",
+   "inserto": "dato 169 metros"
+  },
+  {
+   "texto": "Luego, en un ferry repleto de pasajeros, un arma del villano lo parte en dos.",
+   "clave": "EL FERRY",
+   "escena": "ferry noche | arana:pelear:miedo@-0.2>, buitre:flotar:enojo@-0.65 | grieta@0.45 | general temblor",
+   "kicker": "LO PEOR DE TODO",
+   "inserto": "titular LO PARTE EN DOS"
+  },
+  {
+   "texto": "El millonario llega a repararlo y, furioso, te quita el traje por desobedecer.",
+   "clave": "SIN TRAJE",
+   "escena": "ferry noche | blindado:senalar:enojo@0.35<, arana:parado:triste@-0.35> | grieta@0.0 | general"
+  },
+  {
+   "texto": "En tu habitación, solo te queda tu disfraz casero: sudadera roja y gafas.",
+   "clave": "DISFRAZ CASERO",
+   "escena": "dormitorio | arana_casero:parado:decidido@-0.1, amigo:parado:sorpresa@-0.6 | | medio",
+   "inserto": "lista sudadera roja;gafas"
+  },
+  {
+   "texto": "Y justo cuando tocas el timbre en casa de tu cita, listo para el baile…",
+   "clave": "EL BAILE",
+   "escena": "calle noche | peter_gala:parado:feliz@-0.25 | puerta@0.45 | acercar",
+   "kicker": "Y JUSTO…"
+  },
+  {
+   "texto": "Se trata de Spider-Man: De regreso a casa, Marvel con humor y acción adolescente.",
+   "titulo": true,
+   "escena": "ciudad noche | arana:parado:decidido@-0.1 | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿seguirías siendo héroe sin el traje que te hace especial?",
+   "clave": "¿SIN TRAJE?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "dormitorio noche | arana_casero:pensar:decidido@-0.1 | | medio"
+  }
+ ]
+}

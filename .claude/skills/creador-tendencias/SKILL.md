@@ -29,6 +29,11 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
 - 🎞️ **Sin material de las obras** (derechos de autor): ni escenas, ni pósters, ni logos, ni música de la película. El video es tipografía, luz y sonido propios.
 - 🧾 **Sin nombres de personas reales** (actores, directores) ni de personajes en la voz o en pantalla; un personaje icónico se describe. Los nombres de personajes solo pueden ir en la descripción.
 - 🎭 **Se reconoce la obra sin nombrarla.** Lugares, personajes, objetos y escenas característicos de la película o serie, con su paleta, aludiendo sin copiar (`firma` en `guion.json`; ver `estilo/ESTILO.md` § Firma visual).
+- 🧪 **Rigurosidad Marvel (y toda saga con fans atentos).** Pedido del usuario, 09-12-2026: máximo detalle y coherencia en todo el video.
+  - Cada dato de trama, cifra o escena se verifica con una fuente antes del guion (búsqueda web; máx. 6). Lo que no se confirma no entra: se cambia la frase, aunque el gancho pierda puntos.
+  - Anota en `evaluacion.md` § Rigurosidad qué se verificó y qué se descartó por dudoso o por spoiler.
+  - Cada personaje lleva sus rasgos de firma completos y siempre los mismos (traje, colores, accesorio, ojos), y cada escena icónica usa su lugar real: si el motor no lo tiene, se dibuja.
+  - Las referencias aluden sin copiar: sin logos, nombres ni diseños exactos.
 - 🗺️ **El fondo es el lugar que narra la voz.** Si la voz dice aeropuerto, avión, templo o base, eso se ve: el lugar, la entrada (subir al avión, cruzar el portón) y el movimiento dentro de él. La frase siguiente sigue ahí hasta que la voz nombre otro lugar. Si el motor no tiene el lugar, se dibuja antes del render (`estilo/ESTILO.md`, final).
 - ⏱️ **Duración:** 70–90 s, 9:16. Un video de menos de 61 s no se entrega.
 
