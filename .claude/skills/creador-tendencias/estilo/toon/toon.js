@@ -264,6 +264,24 @@ function escalerilla(x, y, h) {
 }
 
 const avionPuerta = (x, P) => avionLado(x + 242, PISO - 420, 1.1, "#eef1f4", P) + escalerilla(x - 33, PISO - 429, 429); // puerta en x
+function nieve(r, n, y1 = 2000) { let s = ""; for (let i = 0; i < n; i++) s += Ci(-800 + r() * 2700, -400 + r() * (y1 + 400), 3 + r() * 6, "#ffffff", `opacity="${0.5 + r() * 0.5}"`); return s; }
+function guirnalda(x1, y1, x2, y2, r) { let s = Pa(`M${x1},${y1} Q${(x1 + x2) / 2},${Math.max(y1, y2) + 60} ${x2},${y2}`, "none", `stroke="#1a2a1a" stroke-width="4"`); const cols = ["#ff3a3a", "#ffd84a", "#3aff7a", "#3aa8ff", "#ff7ae0"]; for (let i = 1; i < 10; i++) { const k = i / 10, x = x1 + (x2 - x1) * k, y = y1 + (y2 - y1) * k + Math.sin(k * Math.PI) * 55, c = cols[i % 5]; s += Ci(x, y, 9, c) + luz(x, y, 34, c, 0.6); } return s; }
+function arbolNavidad(x, base, h) {
+  let s = R(x - 30, base - 90, 60, 90, "#5a3a22", ol(5));
+  for (let i = 0; i < 4; i++) { const w = h * (0.42 - i * 0.08), y = base - 80 - i * h * 0.22; s += Pa(`M${x - w},${y} L${x},${y - h * 0.34} L${x + w},${y}Z`, i % 2 ? "#2a7a3a" : "#246a32", ol(6)); }
+  const cols = ["#ff3a3a", "#ffd84a", "#3aa8ff", "#ff7ae0"];
+  for (let i = 0; i < 14; i++) { const k = (i * 0.618) % 1, y = base - 120 - k * h * 0.85, w = h * 0.4 * (1 - k) * 0.9; const xx = x + (i % 2 ? 1 : -1) * w * ((i * 0.37) % 1); s += Ci(xx, y, 12, cols[i % 4], ol(3)) + luz(xx, y, 40, cols[i % 4], 0.5); }
+  return s + Pa(`M${x},${base - 90 - h * 0.97} l14,30 l32,2 l-25,20 l9,32 l-30,-18 l-30,18 l9,-32 l-25,-20 l32,-2Z`, "#ffd84a", ol(4)) + luz(x, base - 70 - h * 0.97, 120, "#ffd84a", 0.8);
+}
+function casaQuien(x, base, w, h, col, r) {
+  // casa curva de pueblo de cuento: techo torcido con nieve, ventanas cálidas y guirnalda
+  const t = h * 0.5, y = base - h;
+  return Pa(`M${x},${base} L${x + 10},${y} Q${x + w * 0.2},${y - t} ${x + w * 0.55},${y - t * 1.1} Q${x + w * 0.9},${y - t * 0.7} ${x + w},${y} L${x + w - 8},${base}Z`, col, ol(6))
+    + Pa(`M${x - 10},${y + 10} Q${x + w * 0.2},${y - t - 20} ${x + w * 0.55},${y - t * 1.1 - 22} Q${x + w * 0.9},${y - t * 0.7 - 20} ${x + w + 12},${y + 8} Q${x + w * 0.5},${y - t * 0.5} ${x - 10},${y + 10}Z`, "#f4f8ff", ol(5))
+    + R(x + w * 0.2, y + h * 0.2, w * 0.22, h * 0.28, "#ffcf6a", `rx="20" ${ol(4)}`) + R(x + w * 0.58, y + h * 0.2, w * 0.22, h * 0.28, "#ffcf6a", `rx="20" ${ol(4)}`) + luz(x + w * 0.5, y + h * 0.35, w * 0.5, "#ffcf6a", 0.5)
+    + R(x + w * 0.4, base - h * 0.4, w * 0.22, h * 0.4, osc(col, 0.4), `rx="30" ${ol(4)}`) + guirnalda(x, y + 6, x + w, y + 6, r);
+}
+
 const LUG = {
   calle(op, P, r) {
     const n = op.noche, verde = n ? "#1c2a22" : "#4f7a3e";
@@ -489,6 +507,29 @@ const LUG = {
       + Pa("M-200,-500 L100,1500 L700,1500 L400,-500Z", grad([[0, "#ff3a3a", 0.12], [1, "#ff3a3a", 0]]));
     return { far: "", mid, main, fore: R(-800, -500, 2700, 140, "#121316") + Li(-800, -360, 1900, -360, "#2a2c30", 30) };
   },
+  villa(op, P, r) {
+    // pueblo navideño de cuento: casas curvas nevadas, luces de colores, gran árbol en la plaza y nieve que cae
+    const n = op.noche;
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 60, 500) + luna(860, 280) : sol(860, 300, "#fff4d8"));
+    far += Pa("M-800,1000 Q-300,700 200,950 Q700,640 1200,930 Q1600,760 1900,900 L1900,1300 L-800,1300Z", n ? "#c8d4e8" : "#f4f8ff", ol(6));
+    let mid = "";
+    const cols = ["#c84a6a", "#4a8ac8", "#e8a83a", "#7a5ac8", "#3a9a7a"];
+    for (let i = 0; i < 6; i++) mid += casaQuien(-780 + i * 440, PISO - 160 - (i % 2) * 60, 320, 360 + (i % 3) * 70, cols[i % 5], r);
+    mid += arbolNavidad(540, PISO - 150, 620);
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#f4f8ff"], [1, "#b8c8dc"]])) + Array.from({ length: 10 }, (_, i) => El(-700 + i * 280, PISO + 40 + (i % 3) * 60, 120, 18, "#dce6f4")).join("");
+    return { far, mid, main, fore: nieve(r, 90) };
+  },
+  cueva(op, P, r) {
+    // cueva en la cima de una montaña: roca, montones de basura, boca abierta a un cielo nevado con el pueblo abajo
+    const n = op.noche;
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 80, 700) : sol(700, 420, "#fff4d8")) + Pa("M-800,1200 L-400,900 L0,1100 L400,860 L800,1080 L1200,880 L1900,1150 L1900,1400 L-800,1400Z", "#e8eef8", ol(5))
+      + Array.from({ length: 18 }, (_, i) => Ci(-700 + i * 150, 1180 + (i % 3) * 20, 6, ["#ff3a3a", "#ffd84a", "#3aa8ff"][i % 3]) + luz(-700 + i * 150, 1180, 30, "#ffd84a", 0.5)).join("");
+    let mid = Pa("M-800,-500 L1900,-500 L1900,2400 L1500,2400 Q1560,900 1280,560 Q900,220 540,260 Q140,240 -120,560 Q-360,900 -360,2400 L-800,2400Z", "#3a3430", ol(10));
+    for (let i = 0; i < 26; i++) mid += El(-800 + r() * 2700, -500 + r() * 2400, 30 + r() * 60, 20 + r() * 40, "#2a2622", 'opacity=".7"');
+    const monton = (x, c) => Array.from({ length: 7 }, (_, i) => R(x - 160 + i * 46, PISO - 90 - (i % 3) * 60 - i * 14, 70, 70, [c, "#8a7a5a", "#5a6a7a", "#7a4a3a"][i % 4], `transform="rotate(${(i * 23) % 40 - 20} ${x - 125 + i * 46} ${PISO - 60})" ${ol(4)}`)).join("");
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#4a423a"], [1, "#221e1a"]])) + monton(-420, "#6a8a4a") + monton(1500, "#8a5a7a");
+    return { far, mid, main, fore: nieve(r, 30, 900) + luz(540, 700, 500, "#cfe0ff", 0.25) };
+  },
 };
 
 // ───────────── objetos de la historia ─────────────
@@ -536,6 +577,11 @@ const PROPS = {
   avion: { capa: "main", f: (x, P) => avionPuerta(x, P) },
   // muro de llamas a lo ancho del piso, centrado en x (algo arde: incendio, explosión, fuego que avanza)
   incendio: { capa: "fore", f: (x) => luz(x, PISO - 100, 900, "#ff6a1a", 0.75, 'data-a="parp" data-b=""') + Array.from({ length: 9 }, (_, i) => { const fx = x - 640 + i * 160, h = 260 + ((i * 37) % 5) * 60; return Pa(`M${fx - 90},${PISO + 160} Q${fx - 60},${PISO + 160 - h * 0.6} ${fx},${PISO + 160 - h} Q${fx + 60},${PISO + 160 - h * 0.6} ${fx + 90},${PISO + 160}Z`, "#ff7a1a", anim("llama", "", `data-v="${i}"`)) + Pa(`M${fx - 50},${PISO + 160} Q${fx - 30},${PISO + 160 - h * 0.35} ${fx},${PISO + 160 - h * 0.6} Q${fx + 30},${PISO + 160 - h * 0.35} ${fx + 50},${PISO + 160}Z`, "#ffd84a", anim("llama", "", `data-v="${i + 3}"`)); }).join("") + R(x - 800, PISO + 150, 1600, 400, "#2a0e06") },
+  // trineo con un saco enorme de regalos robados
+  trineo: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, Pa("M-300,-40 L260,-40 Q340,-40 340,-120 L340,-160 L300,-160 L300,-110 Q300,-80 260,-80 L-300,-80Z", "#8a2a2a", ol(6)) + Pa("M-320,0 L300,0 Q380,0 380,-60", "none", `stroke="${OL}" stroke-width="12" stroke-linecap="round"`) + Li(-220, -40, -220, 0, OL, 10) + Li(180, -40, 180, 0, OL, 10)
+    + Pa("M-260,-80 Q-300,-420 -40,-460 Q220,-420 180,-80Z", "#a8a090", ol(6)) + Pa("M-60,-450 q20,-60 60,-40", "none", `stroke="${OL}" stroke-width="8"`) + R(-200, -260, 90, 80, "#ff3a3a", ol(4)) + R(-60, -300, 80, 90, "#3aa8ff", ol(4)) + R(60, -230, 80, 70, "#ffd84a", ol(4))) },
+  arbol_navidad: { capa: "mid", f: (x) => arbolNavidad(x, PISO - 120, 560) },
+  chimenea: { capa: "mid", f: (x) => R(x - 220, PISO - 520, 440, 420, "#8a4a3a", ol(7)) + Array.from({ length: 6 }, (_, j) => Array.from({ length: 5 }, (_, i) => R(x - 220 + i * 88 + (j % 2) * 44, PISO - 520 + j * 70, 84, 66, "#9a5a46", ol(3))).join("")).join("") + R(x - 260, PISO - 560, 520, 50, "#5a3a2a", ol(6)) + R(x - 130, PISO - 340, 260, 240, "#1a0e08", ol(6)) + luz(x, PISO - 160, 200, "#ff9a3a", 0.8, 'data-a="parp" data-b=""') + R(x - 160, PISO - 600, 50, 70, "#c8282a", ol(4)) + R(x + 110, PISO - 600, 50, 70, "#2a7a3a", ol(4)) },
   arbol: { capa: "fore", f: (x) => pino(x, PISO + 200, 1300, "#0e1a12") },
   fogata: { capa: "main", f: (x) => luz(x, PISO - 80, 500, "#ff9a3a", 0.8, 'data-a="parp" data-b=""') + Pa(`M${x - 60},${PISO} Q${x},${PISO - 220} ${x + 60},${PISO}Z`, "#ffb03a", anim("llama", "")) + Li(x - 80, PISO, x + 80, PISO - 20, "#5a3a20", 22) },
 };
