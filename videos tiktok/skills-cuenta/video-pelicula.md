@@ -40,7 +40,7 @@ Meta: **5 videos al día sin saturar el uso**, con calidad profesional. Los scri
    - **`ESCENAS`:** una función por lugar `(t, u) => { … }` con `cielo`, `ventana`, `sillon`, `silla`, `mesa`, `lampara`, `emisor`, `persona` y las primitivas de `toon.js` (`shape`, `fillOnly`, `stroke`, `ell`, `rr`, `rect`, `spline`, `dot`, `text`). Colores planos con sombra dura; paleta de 3-5 colores por lugar. Acción de los personajes con `window.q(t)` (12 fps).
    - **Íconos (campo ÍCONO):** `icono(tipo, x, y, t, window.T(frase, 'palabra'), {num, dentro, cola, dir, s})` de `iconos.js` dentro de la escena; entra con un pop en la palabra exacta. Tipos: `calendario`, `burbuja`, `cerebro`, `pregunta`, `exclamacion`, `flecha`, `corazon`, `bombilla`, `candado`, `billete`, `tv`. Junto al sujeto, sin tapar caras ni las letras de arriba (y < 520).
    - **Detalle (campo IMAGEN «DETALLE»):** mismo lugar con la cámara a zoom 2-3 sobre manos, un objeto o una pantalla (`cam: [x, y, 2.2, 2.5]`); `hand` de `cara.js` para las manos.
-   - **`PLANOS`:** `{frase, escena, cam: [cx, cy, zoomA, zoomB], wipe, tag: ['LUGAR · TIEMPO', 'dato'], musica, temblor, sfx: [[nombre, dt]]}`. Una entrada por frase (las de menos de 1,2 s pueden compartir). Las escenas reciben `(t, u, p)`: una misma función de lugar puede mostrar imágenes distintas según `p.frase`. El primer plano empieza en la frase 3 (antes va la sala); la sala final empieza sola en «Se trata de». `wipe: true` = remolino del portal al cambiar de lugar o tiempo; si no, corte duro. Un cambio visual cada ~ritmo del género (ESTILO §5): si un plano dura más, agregar dentro un gesto, un objeto o un movimiento.
+   - **`PLANOS`:** `{frase, escena, cam: [cx, cy, zoomA, zoomB], wipe, tag: ['LUGAR · TIEMPO', 'dato'], musica, temblor, sfx: [[nombre, dt]]}`. `tag` solo para la cabecera de lugar y tiempo, nunca un rol de persona u objeto. Una entrada por frase (las de menos de 1,2 s pueden compartir). Las escenas reciben `(t, u, p)`: una misma función de lugar puede mostrar imágenes distintas según `p.frase`. El primer plano empieza en la frase 3 (antes va la sala); la sala final empieza sola en «Se trata de». `wipe: true` = remolino del portal al cambiar de lugar o tiempo; si no, corte duro. Un cambio visual cada ~ritmo del género (ESTILO §5): si un plano dura más, agregar dentro un gesto, un objeto o un movimiento.
    - Gramática del estilo: primer plano de reacción después de cada imagen absurda, `temblor` en la palabra clave, `musica: 'silencio'` en la revelación.
    - **Coherencia con el guion (ESTILO §0, ref07):** todo lo que se dibuja sigue lo que cuenta la voz, el ambiente de la escena y el contexto de la historia; nada decorativo. De 3 a 4 lugares, cada uno usado al menos 2 veces; cuando la historia cambia, el mismo lugar cambia de luz o color (una opción de la función de la escena, p. ej. `{ verde: true }`).
    - **Vida de fondo, solo si el guion la justifica** (campo VIDA del guion visual): elementos que no paran con `vida.js` (`monitor`, `flujo`, `dudas`, `contador`, `barra`, `reloj`, `luces`) o propios, únicamente cuando salen de lo que dice la voz o del ambiente de esa escena. Si VIDA dice «ninguno», no se agrega nada.
@@ -69,7 +69,7 @@ Si quedaron avisos de validación, una línea más por cada uno (qué marcó). N
 - **Motor:** el toon siempre, forzado: la validación nunca lo rechaza. Sin fondos con IA ni pintura digital (descartados por el usuario).
 - **Firma:** sala de cine al inicio y al final; tarjeta del título en «Se trata de». **El Espectador solo aparece en la sala.**
 - **Duración:** 61 s mínimo, 70-90 s objetivo. **Voz:** Alex (`em_alex`), generada; la del usuario solo si la entrega.
-- **Texto en pantalla:** en el toon, las letras de arriba en todo el video (ESTILO §0: dos líneas, remate grande en cursiva, las arma `motor.js`).
+- **Texto en pantalla:** en el toon, las letras de arriba en todo el video (ESTILO §0: dos líneas, remate grande en cursiva, las arma `motor.js`). Sin rótulos de rol sobre personas ni objetos (ESTILO §4).
 - **Contenido:** reglas de la sección 2 de `guion-pelicula` (sin caras reales, sin menores, sin spoilers, sin nombres de personajes ni de actores en voz ni en pantalla). **Sin imágenes de la película** (fotogramas, pósters, escenas, logos), aunque las entregue el usuario: derechos de autor.
 - **Personaje icónico** (superhéroes, sagas): nunca su nombre ni su alias en subtítulo, banner, ficha o tarjeta; la voz lo describe. Se dibuja como figura original de su arquetipo, con vestuario propio y la paleta de la película, sin emblema, logotipo, diseño de traje, máscara ni colores del personaje. Al mirar `revision.jpg`: si se reconoce sin la voz, rediseñarlo antes de exportar.
 - **Nunca copiar** personajes, colores, frases ni objetos de series o películas existentes.
@@ -86,7 +86,7 @@ Si quedaron avisos de validación, una línea más por cada uno (qué marcó). N
 
 ---
 
-# Anexo: ESTILO (extracto de la versión 2.5)
+# Anexo: ESTILO (extracto de la versión 2.7)
 
 > Sin historial, sin gustos y sin las secciones propias del respaldo 2D (§2-§4 y §7). Si el repositorio está presente, manda `videos tiktok/ESTILO.md`.
 
@@ -103,7 +103,6 @@ Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volume
   - **Una palabra clave por frase** (`CLAVES`): sale como remate grande, cursiva y en color.
   - **Planos de detalle:** manos, objetos o una pantalla en primer plano (zoom 2 a 3 de la cámara) cada 4 o 5 planos.
   - **Gancho:** el protagonista (`PROTA` de `pelicula.js`) se asoma desde el borde de abajo de la pantalla del cine y mira a la sala; lo hace `motor.js`.
-  - **Sin etiquetas con rol:** la voz presenta a cada persona u objeto; la pantalla no le pone rótulo.
   - **Un fondo plano de color distinto por lugar;** remolino del portal en caramelo (`#ffc46b`, `#e07a3c`, `#fff0cf`) salvo que el guion pida otro.
   - **Cierre:** en «Se trata de» la pantalla del cine se vuelve un televisor con estática y el título entra dentro; la pregunta final se escribe arriba, sobre el televisor.
 - **Letras arriba (ref07, 04-12-2026; reemplazan a los subtítulos de abajo con la pastilla «NARRADOR»):** toda la voz va escrita arriba, en bloques de dos líneas.
@@ -133,7 +132,7 @@ Manda sobre las secciones visuales de abajo (§2-§5 y §7 son del 2D con volume
 - **Paleta:** una paleta de 3 a 5 colores por lugar, muy distinta del lugar anterior en tono y valor; la línea y el blanco de los ojos nunca cambian. El color del portal es solo del portal (nada más brilla con él). La paleta de la película (acento, oscuro, claro) va en `PALETA` de `pelicula.js`.
 - **Transiciones:** corte duro o remolino del portal (al cambiar de lugar o saltar en el tiempo). Sin fundidos.
 - **Gramática de cámara:** plano medio de dos, corte duro a primer plano en una interrupción, inserto de objeto para el detalle absurdo, primer plano de reacción después de cada imagen absurda, temblor corto en la palabra clave, empuje muy lento en el silencio.
-- **Textos:** etiqueta de terminal VT323 escrita letra a letra a la izquierda, bajo las letras de arriba (y = 500 px; solo cabecera de lugar y tiempo, sin rótulos de rol); título en letras gruesas Bungee con sombra dura en el color oscuro, que entra a 12 fps en el golpe musical.
+- **Textos:** etiqueta de terminal VT323 escrita letra a letra a la izquierda, bajo las letras de arriba (y = 500 px; cabecera de lugar y tiempo, o un dato); título en letras gruesas Bungee con sombra dura en el color oscuro, que entra a 12 fps en el golpe musical.
 - **Personajes:** siluetas que se leen en negro; cada protagonista con una idea de vestuario propia; nunca copiar personajes, colores ni objetos de series existentes (ni el portal de ninguna).
 - **Personaje icónico** (superhéroes, sagas): nunca su nombre ni su alias en voz ni en pantalla; el gancho lo describe («Imagina que eres un millonario que de noche caza criminales…»). En imagen, figura original de su arquetipo, sin emblema, logotipo, diseño de traje, máscara ni colores del personaje: sin voz ni texto, no se reconoce.
 - **Toon forzado (decisión del usuario, 04-12-2026):** la validación nunca rechaza el toon. Look (contraste, saturación, luminosidad) e imagen quieta son avisos: se corrigen en máx. 2 rondas si se puede y el video se exporta igual. Solo un video de menos de 61 s es falla.
