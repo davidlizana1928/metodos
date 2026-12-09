@@ -678,7 +678,7 @@ export function crearToon(svg, spec) {
       const sc = (/^nin/.test(o.tipo) ? 0.7 : /ancian/.test(o.tipo) ? 0.94 : 1) * (o.escala || 1);
       return { o, x, sc, id: `pl${i}pj${k}`, svg: personaje(o, P, o.rol ? [...o.rol].reduce((h, c) => h * 31 + c.charCodeAt(0), 7) % 997 : i * 7 + k + (o.semilla || 0)) };  // mismo rol = mismo tono de piel en todo el video
     });
-    const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? pjs.map((p) => `<g id="${p.id}">${p.svg}</g>`).join("") + extra.sobre : ""}</g>`;
+    const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? [...pjs.slice(1), ...pjs.slice(0, 1)].map((p) => `<g id="${p.id}">${p.svg}</g>`).join("")  /* el protagonista (el primero de la lista) se dibuja al final: queda al frente */ + extra.sobre : ""}</g>`;
     const lluvia = e.lluvia ? `<g class="lluvia" data-a="lluvia" data-b="">${(() => { let s = ""; const rr = rng(77 + i); for (let k = 0; k < 170; k++) { const x = rr() * 1300 - 100, y = rr() * 1920; s += Li(x, y, x - 14, y + 60, "#b8c8e8", 3, 'opacity=".5"') + Li(x, y - 1920, x - 14, y - 1860, "#b8c8e8", 3, 'opacity=".5"'); } return s; })()}</g>` : "";
     const tinte = e.noche && !["sotano", "interrogatorio", "nave", "espacio"].includes(e.lugar) ? R(0, 0, W, H, P.a, 'opacity=".18"') : "";
     return { pl, e, pjs, html: `<g class="plano" id="pl${i}" style="display:none">${CAPAS.map(([c]) => capa(c)).join("")}<g class="pant">${lluvia}${tinte}</g></g>` };
