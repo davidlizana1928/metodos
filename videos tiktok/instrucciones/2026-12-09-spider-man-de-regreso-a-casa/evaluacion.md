@@ -88,3 +88,4 @@ Pedido del usuario: explicar lo importante de la obra, sin spoiler.
 - Portada: SPIDER-MAN (no repite palabras de la primera línea).
 - Búsquedas objetivo: «reseña Spider-Man De regreso a casa», «película de Marvel de superhéroe adolescente», «Spider-Man Buitre ferry película».
 - Plataforma en Chile sin confirmar: el quinto hashtag es de género (#superheroes).
+- Revisión del MP4 final (un cuadro cada 2 s): en el ferry, el ala mecánica tapaba la cara del héroe. El validador solo revisaba brazos. Arreglo en la skill: el protagonista se dibuja siempre al frente y `validar_frames.mjs` marca error si un ala tapa una cara. Se volvió a renderizar: ok.
