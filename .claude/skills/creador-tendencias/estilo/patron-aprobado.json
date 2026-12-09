@@ -53,6 +53,29 @@
     "frase": 18,
     "momento": "decir el nombre tres veces"
    }
+  ],
+  "claves": [
+   {
+    "frases": [
+     12,
+     13,
+     14
+    ],
+    "momento": "asustar con una sábana y que solo la chica de negro te vea"
+   },
+   {
+    "frases": [
+     15,
+     16
+    ],
+    "momento": "la cena del baile poseído y la familia que quiere venderte"
+   }
+  ],
+  "tema": "un fantasma que defiende su hogar de los vivos",
+  "spoilers": [
+   "qué pasa al llamar al demonio",
+   "la boda forzada",
+   "el final"
   ]
  },
  "frases": [

@@ -29,6 +29,17 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
 - 🎞️ **Sin material de las obras** (derechos de autor): ni escenas, ni pósters, ni logos, ni música de la película. El video es tipografía, luz y sonido propios.
 - 🧾 **Sin nombres de personas reales** (actores, directores) ni de personajes en la voz o en pantalla; un personaje icónico se describe. Los nombres de personajes solo pueden ir en la descripción.
 - 🎭 **Se reconoce la obra sin nombrarla.** Lugares, personajes, objetos y escenas característicos de la película o serie, con su paleta, aludiendo sin copiar (`firma` en `guion.json`; ver `estilo/ESTILO.md` § Firma visual).
+- 🧪 **Rigurosidad Marvel (y toda saga con fans atentos).** Pedido del usuario, 09-12-2026: máximo detalle y coherencia en todo el video.
+  - Cada dato de trama, cifra o escena se verifica con una fuente antes del guion (búsqueda web; máx. 6). Lo que no se confirma no entra: se cambia la frase, aunque el gancho pierda puntos.
+  - Anota en `evaluacion.md` § Rigurosidad qué se verificó y qué se descartó por dudoso o por spoiler.
+  - Cada personaje lleva sus rasgos de firma completos y siempre los mismos (traje, colores, accesorio, ojos), y cada escena icónica usa su lugar real: si el motor no lo tiene, se dibuja.
+  - Las referencias aluden sin copiar: sin logos, nombres ni diseños exactos.
+- 🎯 **Momentos clave con detalle, sin spoiler.** Pedido del usuario, 09-12-2026: la reseña explica lo importante de la obra, no solo la premisa.
+  - Antes del hilo, lista en `evaluacion.md` § Momentos clave las escenas y temas que definen la obra (la escena que todos recuerdan, el dilema del protagonista) y marca cada uno como **seguro** o **spoiler**.
+  - **Seguro:** lo que pasa en la presentación y en la mitad de la obra. Se cuenta con detalle, en 2 o 3 frases seguidas: qué pasa, qué está en juego y qué hace el protagonista. Ej.: el ferry que se parte en dos y el héroe que une las mitades con telarañas.
+  - **Spoiler:** giros, identidades reveladas, muertes, quién está detrás, el último acto y el final. No se cuenta; a lo más se insinúa en el «Y justo cuando…» sin revelarlo. Ej.: cuando la tía descubre quién es el héroe.
+  - El **tema** de la obra (el conflicto de fondo) se dice en una frase y vuelve en la pregunta final.
+  - Va en `firma`: `claves` (2 o más, cada una en 2 frases seguidas o más), `tema` y `spoilers` (lo que se omitió). `construir.py` se detiene si falta.
 - 🗺️ **El fondo es el lugar que narra la voz.** Si la voz dice aeropuerto, avión, templo o base, eso se ve: el lugar, la entrada (subir al avión, cruzar el portón) y el movimiento dentro de él. La frase siguiente sigue ahí hasta que la voz nombre otro lugar. Si el motor no tiene el lugar, se dibuja antes del render (`estilo/ESTILO.md`, final).
 - ⏱️ **Duración:** 70–90 s, 9:16. Un video de menos de 61 s no se entrega.
 
@@ -105,6 +116,7 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 
 1. **Ficha:** título en Chile (o el original si no hay), título original, año, tipo (película o serie), género. Basta una fuente confiable por dato; máx. 6 búsquedas web.
 2. **Firma visual primero:** anota en `evaluacion.md` lo que hace reconocible la obra: 2 o más lugares, 2 o más personajes con sus rasgos de firma, 1 o más objetos, 3 o más escenas recordadas y la paleta. Si un lugar u objeto no existe en el motor, dibújalo ahora (apóyate en `hyperframes-registry` para efectos). El hilo y las escenas se construyen para mostrar esas piezas.
+2 b. **Momentos clave:** con la firma lista, elige los 2 o 3 momentos seguros que se contarán con detalle y anota los spoilers que se omiten (§0, 🎯). El hilo les da espacio: cada uno ocupa 2 o 3 frases.
 3. **Hilo:** antes de redactar, escribe en `evaluacion.md` el hilo en 6 a 8 pasos de causa y efecto (uno por línea: «porque pasa A, el protagonista hace B») y, al final de cada paso, **dónde ocurre** entre corchetes con el lugar del motor (`[aeropuerto]`, `[avion]`, `[pista]`, `[templo]`…). Si un lugar no existe en el motor, anótalo como «falta dibujar» y dibújalo antes del guion. Todas las frases salen de ese hilo, en ese orden. Una sola historia, un solo protagonista (el «tú»); los demás personajes entran solo si mueven ese hilo.
 4. **Estructura (formato fijo):** «Imagina que…» con el gancho ganador → mundo normal → detonante («Pero un día…») → 2 o 3 escaladas («y lo peor es que…») → «Y justo cuando…» (corte en suspenso, sin spoiler) → «Se trata de <título>, <una línea de por qué verla>.» → «Si fueras tú, ¿…?».
 5. **Escritura:** segunda persona, presente, un hecho por frase de 12 palabras o menos, una sola línea causal (por eso, pero, entonces, mientras). Cada frase avanza la historia: nada se dice dos veces, ninguna frase arranca igual que la anterior y no hay preguntas sueltas antes de la final. **215 a 280 palabras** (70 a 90 s con Alex). Nada del final de la historia.
@@ -132,6 +144,7 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 5. **Revisión visual obligatoria:** mira `frames/contactos.jpg` (una sola imagen) y responde en `evaluacion.md`, frase por frase, solo lo que falle:
    - ¿Se lee completo el título de la obra y cada palabra clave?
    - ¿El lugar, los personajes y el objeto son los que dice la frase? ¿El mismo personaje se ve igual en todo el video?
+   - **Momentos clave:** ¿se entiende qué pasa en cada uno, qué está en juego y qué hace el protagonista? ¿Alguna frase o imagen revela un spoiler?
    - **Prueba de reconocimiento:** tapando el título, ¿alguien que vio la obra la reconoce por la hoja? Anota los 3 elementos que la delatan.
    - ¿El fondo es el lugar que nombra la voz (o el último que nombró)? ¿Se ve la entrada o el movimiento que narra (subir al avión, cruzar la muralla, caminar por el aeropuerto)?
    - ¿El inserto muestra lo que se narra y se entiende?
