@@ -1,0 +1,170 @@
+{
+ "titulo": "Thunderbolts",
+ "anio": 2025,
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#0e1012",
+  "b": "#2a2e36",
+  "acento": "#e8b040"
+ },
+ "reparto": {
+  "yelena": "mujer pelo=mono colorPelo=rubio ropa=#2a2e2a chaleco=#1a1a1a pantalon=#1e2020 guantes=#1a1a1a cinturon=#3a2a1a piel=#f3d8c4",
+  "directora": "mujer pelo=corto colorPelo=negro saco=#1a1a1a ropa=#e8e4da pantalon=#1a1a1a lentes piel=#e8bc96",
+  "fantasma": "mujer ficticio capucha=#cfd4da ropa=#d8dce0 pantalon=#b8bcc4 aura=#bfe8ff brillo=#e8fbff guantes=#8a8e94 piel=#f3d8c4",
+  "soldado": "hombre ficticio pelo=corto colorPelo=rubio ropa=#1e2a4a pantalon=#1e2a4a armadura=#2a3a5a arma=escudo armaColor=#6a7480 cinturon=#3a2a1a guantes=#2a2a2a piel=#f0c6a4",
+  "bob": "hombre pelo=rizado colorPelo=castano barba ropa=#9aa0a8 pantalon=#7a8088 piel=#f0c6a4",
+  "sentinela": "hombre ficticio pelo=rizado colorPelo=rubio barba ropa=#2a4a8a pantalon=#2a4a8a emblema=#ffd86a forma=circulo aura=#ffd86a brillo=#fff4c0 cinturon=#ffd86a piel=#f0c6a4",
+  "padre": "hombre ficticio escala=1.2 barba colorPelo=castano pelo=corto ropa=#b02a2a pantalon=#b02a2a emblema=#ffd86a forma=estrella cinturon=#2a2a2a botas=#2a2a2a guantes=#2a2a2a piel=#e8bc96"
+ },
+ "firma": {
+  "paleta": "negro táctico, rojo y dorado",
+  "lugares": [
+   "boveda",
+   "carretera",
+   "ciudad"
+  ],
+  "personajes": [
+   "yelena",
+   "fantasma",
+   "soldado",
+   "padre",
+   "sentinela"
+  ],
+  "objetos": [
+   "incendio",
+   "proyecto"
+  ],
+  "escenas": [
+   {
+    "frase": 5,
+    "momento": "el fantasma que atraviesa paredes ataca en la bóveda"
+   },
+   {
+    "frase": 8,
+    "momento": "el fuego que se enciende para borrar la bóveda"
+   },
+   {
+    "frase": 11,
+    "momento": "el padre de traje rojo esperando en la carretera"
+   },
+   {
+    "frase": 16,
+    "momento": "el poder dorado que despierta en la torre"
+   }
+  ]
+ },
+ "frases": [
+  {
+   "texto": "Imagina que tu jefa te encierra en una bóveda con 3 asesinos que deben matarte.",
+   "clave": "LA BÓVEDA",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "dato 3 asesinos",
+   "escena": "boveda | yelena:miedo:miedo@-0.25 | | acercar temblor"
+  },
+  {
+   "texto": "Desde pequeña te entrenaron como espía, y hoy haces trabajos sucios en la ciudad.",
+   "clave": "TRABAJOS SUCIOS",
+   "escena": "ciudad noche | yelena:caminar:decidido@-0.3> | | lateral"
+  },
+  {
+   "texto": "Tu jefa es una directora poderosa que esconde demasiados secretos.",
+   "clave": "TU JEFA",
+   "escena": "ciudad noche | directora:hablar:feliz@0.35<, yelena:parado:neutral@-0.35> | | general"
+  },
+  {
+   "texto": "Pero desde que perdiste a tu hermana, sientes que tu vida está vacía.",
+   "clave": "VACÍA",
+   "escena": "sala noche | yelena:sentado:triste@-0.2 | | primer_plano"
+  },
+  {
+   "texto": "Un día, ella te manda a una bóveda secreta a eliminar a un ladrón.",
+   "clave": "LA MISIÓN",
+   "kicker": "EL DETONANTE",
+   "inserto": "documento ELIMINAR",
+   "escena": "boveda | yelena:caminar:decidido@-0.3> | | lateral"
+  },
+  {
+   "texto": "Al llegar, no estás sola: un fantasma que atraviesa paredes te ataca.",
+   "clave": "EL FANTASMA",
+   "escena": "boveda | fantasma:pelear:enojo@0.4<, yelena:pelear:sorpresa@-0.4> | | general temblor"
+  },
+  {
+   "texto": "Luego entra un soldado con escudo que alguna vez fue el héroe del país.",
+   "clave": "EL ESCUDO",
+   "escena": "boveda | yelena:sorpresa:sorpresa@-0.4>, soldado:parado:enojo@0.4< | | general"
+  },
+  {
+   "texto": "Y lo peor es que tu jefa ya encendió el fuego para borrar a todos.",
+   "clave": "EL FUEGO",
+   "kicker": "LO PEOR",
+   "escena": "boveda | yelena:miedo:miedo@-0.3 | incendio@0.3 | medio temblor"
+  },
+  {
+   "texto": "Entonces entiendes la trampa: a todos les dieron la orden de matarse entre ellos.",
+   "clave": "LA TRAMPA",
+   "inserto": "mensaje MATARSE ENTRE ELLOS",
+   "escena": "boveda | yelena:pensar:enojo@-0.1, fantasma:parado:miedo@-0.6 | | general"
+  },
+  {
+   "texto": "En medio del caos, de una cápsula sale un hombre que no recuerda nada.",
+   "clave": "SIN MEMORIA",
+   "inserto": "foto NO RECUERDA NADA",
+   "escena": "boveda | bob:parado:sorpresa@-0.1, yelena:parado:sorpresa@-0.6 | | general"
+  },
+  {
+   "texto": "Por eso dejan de pelear y escapan juntos antes de que la bóveda arda.",
+   "clave": "ESCAPAN",
+   "escena": "boveda | yelena:correr:decidido@-0.2>, soldado:correr:miedo@-0.6> | incendio@0.4 | general temblor"
+  },
+  {
+   "texto": "Afuera, en la carretera, te espera tu padre adoptivo, un viejo soldado de rojo.",
+   "clave": "TU PADRE",
+   "escena": "carretera noche | padre:hablar:feliz@0.35<, yelena:parado:sorpresa@-0.35> | auto@0.9 | general"
+  },
+  {
+   "texto": "Ahora son 5 antihéroes que nadie querría en el mismo equipo.",
+   "clave": "EL EQUIPO",
+   "inserto": "dato 5 antihéroes",
+   "escena": "carretera noche | yelena:parado:decidido@0.0, padre:parado:feliz@-0.5 | | general"
+  },
+  {
+   "texto": "Mientras tanto, la directora busca al hombre de la cápsula con todos sus agentes.",
+   "clave": "LA CACERÍA",
+   "escena": "ciudad noche | directora:senalar:enojo@-0.2 | sombra@0.8 | medio"
+  },
+  {
+   "texto": "Porque él es su proyecto secreto: alguien con la fuerza de mil soldados.",
+   "clave": "MIL SOLDADOS",
+   "inserto": "documento PROYECTO",
+   "escena": "ciudad noche | sentinela:parado:neutral@-0.2 | | contrapicado"
+  },
+  {
+   "texto": "Para atraparlos, ella te cita en su torre de Nueva York.",
+   "clave": "LA TORRE",
+   "inserto": "mapa Carretera>Nueva York",
+   "escena": "ciudad noche | yelena:caminar:decidido@-0.3> | | aerea"
+  },
+  {
+   "texto": "Allí, frente a ti, el desconocido despierta un poder dorado que nadie controla.",
+   "clave": "PODER DORADO",
+   "escena": "ciudad noche | sentinela:flotar:enojo@0.35, yelena:miedo:miedo@-0.45 | | general temblor"
+  },
+  {
+   "texto": "Y justo cuando ese poder se vuelve contra todos ustedes…",
+   "clave": "CONTRA TODOS",
+   "escena": "ciudad noche | sentinela:flotar:enojo@0.2 | sombra@-0.8 | acercar temblor"
+  },
+  {
+   "texto": "Se trata de Thunderbolts, acción de Marvel con antihéroes que te ganan el corazón.",
+   "titulo": true,
+   "escena": "ciudad noche | yelena:parado:decidido@-0.3, padre:parado:feliz@0.3 | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿confiarías en un equipo de asesinos para salvar al mundo?",
+   "clave": "¿CONFIARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "ciudad noche | yelena:pensar:decidido@-0.2 | | medio"
+  }
+ ]
+}
