@@ -55,6 +55,58 @@ La reseña explica lo importante de la obra, no solo la premisa:
 - **`tema`:** el conflicto de fondo en pocas palabras; se dice en una frase y vuelve en la pregunta final.
 - **`spoilers`:** lo que se omite a propósito (giros, identidades reveladas, muertes, el último acto, el final). A lo más se insinúa en «Y justo cuando…» sin revelarlo.
 
+## Tratamiento por género (cada obra a su manera)
+
+Mismo estilo Toon de cine, distinta forma de contar. Antes del hilo se analiza la obra y se elige su tratamiento. Va en `firma.tratamiento`:
+
+```json
+"tratamiento": {
+  "genero": ["accion", "comedia"],
+  "tono": "juvenil, enérgico y con humor de colegio",
+  "gancho": "giro",
+  "por_que": "acción de superhéroe contada desde un chico de 15 años: rescates con contrapicado y temblor, colegio con planos medios"
+}
+```
+
+- **`genero`:** 1 o 2 (el principal primero). Si la obra mezcla géneros, se suman sus cámaras y rangos.
+  - Válidos: terror, suspenso, accion, comedia, drama, ciencia_ficcion, animacion.
+  - Alias: thriller, crimen, policial y misterio → suspenso; superheroes, aventura, belico y guerra → accion; romance, biografia, musical e historica → drama; fantasia → ciencia_ficcion; familiar e infantil → animacion.
+- **`tono`:** 4 palabras o más. **`por_que`:** 10 palabras o más: por qué este tratamiento y no otro.
+- **`gancho`:** la familia del gancho ganador (curiosidad, identidad, valor, pregunta, giro o yt-script; ver `ganchos-plantillas.md`).
+- `construir.py` revisa que el ánimo de la música, las cámaras, los temblores y la luz calcen con el género.
+- ⚠️ **Una escena es de noche si no dice `dia` o `tarde`.** En comedia, animación o drama luminoso, escribe `dia` en el lugar.
+
+### Cómo se cuenta cada género
+
+1. 👻 **Terror** (ánimo terror, suspenso o misterio)
+   - Cámara: acercar, primer plano, picado (6 o más). Temblor 2 a 6. Noche 60 % o más.
+   - Hilo: lo que no se ve asusta más. Pistas de la amenaza, reglas del monstruo, una casa o lugar que se cierra.
+   - Insertos: reloj, mensaje, foto, titular. Kickers cortos y secos.
+2. 🕵️ **Suspenso** (thriller, crimen, misterio; ánimo suspenso o misterio)
+   - Cámara: acercar, primer plano, lateral (5 o más). Temblor 1 a 4.
+   - Hilo: pistas y sospechas, cada frase una duda nueva; el reloj corre.
+   - Insertos: expediente, mapa, contador, foto.
+3. 💥 **Acción** (superhéroes, aventura, bélico; ánimo acción o suspenso)
+   - Cámara: contrapicado, orbitar, lateral, aérea (4 o más). Temblor 4 a 8.
+   - Hilo: escaladas con cifras (metros, minutos, enemigos), cada frase sube la apuesta.
+   - Insertos: dato, contador, mapa, titular.
+4. 😂 **Comedia** (ánimo comedia o emoción)
+   - Cámara: medio, lateral, picado (6 o más). Temblor 0 a 3. Noche 50 % o menos.
+   - Hilo: situación absurda y remate; la frase termina en la sorpresa. Escenas de día, colores vivos.
+   - Insertos: lista, mensaje, documento con humor.
+5. 💔 **Drama** (romance, biografía, histórica, musical; ánimo drama o emoción)
+   - Cámara: primer plano, medio, acercar (7 o más). Temblor 0 a 2.
+   - Hilo: la emoción y la decisión del protagonista; lo que pierde y lo que arriesga.
+   - Insertos: carta o documento, foto, fecha, mensaje.
+6. 🚀 **Ciencia ficción y fantasía** (ánimo suspenso, misterio, acción o emoción)
+   - Cámara: general, aérea, orbitar, contrapicado (6 o más), para mostrar la escala del mundo. Temblor 2 a 7.
+   - Hilo: la regla del mundo en las primeras frases (qué es distinto) y qué cuesta romperla.
+   - Insertos: mapa, dato, contador.
+7. 🧸 **Animación y familiar** (ánimo comedia, emoción o acción)
+   - Cámara: medio, orbitar, contrapicado, lateral (5 o más). Temblor 0 a 4. Noche 50 % o menos.
+   - Hilo: el mundo y su amistad o su familia; humor tierno y una emoción clara.
+   - Insertos: lista, mapa, dato.
+
 ## Ficha experta (conocer la obra entera, contar sin spoiler)
 
 Va en `firma.ficha`. Es de uso interno: demuestra que se conoce la obra completa y decide qué se cuenta.

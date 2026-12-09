@@ -57,6 +57,7 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   - insertos gráficos ligados a la frase (cifra, mapa, titular, documento, mensaje, lista);
   - los hitos seguros contados con detalle, los spoilers fuera y el tema en la pregunta final;
   - la ficha experta, los datos verificados y la revisión visual cuadro por cuadro.
+  - y, sobre todo eso, **cada obra a su manera**: el tratamiento por género cambia la cámara, la luz, el temblor, la música, los insertos y qué empuja el hilo (`estilo/ESTILO.md` § Tratamiento por género).
 
 - 🏆 **Video patrón: *Beetlejuice* (07-12-2026), aprobado por el usuario como «el resultado que busco».** Su guion está en `estilo/patron-aprobado.json`. Cada video nuevo sigue ese nivel: «Imagina que…» con cifra concreta, hilo de causa y efecto, una escena por frase con cambio de cámara, 8 insertos ligados, personajes ficticios detallados, título completo, 75-85 s. Las referencias **suman detalles, no cambian el estilo**.
 - 📂 **Referencias:** `videos tiktok/referencias/` (videos que sube el usuario) y `referencias/GUSTOS.md` (qué le gusta de cada uno). Léelo antes de las ideas. Lo que ya se aplica en este estilo:
@@ -117,6 +118,8 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
 
 ## 3 b. Gancho con yt-script (se queda el que más puntúa)
 
+Plantillas extra en `ganchos-plantillas.md` (curiosidad, identidad, valor, pregunta y giro, guardadas a pedido del usuario): úsalas cuando ayuden, sobre todo en los formatos variables, la primera línea y el comentario fijado. En formato fijo van después de «Imagina que…».
+
 1. **Voz:** copia `videos tiktok/voz-alex.md` a `~/.claude/youtube/voice.md` (crea la carpeta si falta). Así `yt-script` no pide tres videos: el resultado final siempre va en voz Alex.
 2. **Cinco ganchos** para la idea elegida, con las 21 fórmulas de `.claude/skills/yt-script/hooks.json`. En formato fijo, todos empiezan con «Imagina que…» y traen la promesa completa en las primeras 10 palabras.
 3. Escribe cada gancho en `ganchos.txt` como `español | traducción fiel al inglés`. La traducción es necesaria porque `hookscore.py` solo lee inglés.
@@ -130,6 +133,7 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 1. **Ficha:** título en Chile (o el original si no hay), título original, año, tipo (película o serie), género. Basta una fuente confiable por dato; máx. 6 búsquedas web.
 1 b. **Ficha experta (§0, 🎓):** investiga la obra completa (hasta 6 búsquedas web más, aparte de las de la ficha) y escribe en `evaluacion.md` § Ficha experta: sinopsis por actos con el final, la lista de hitos con su tipo (seguro, insinuado o spoiler), la ficha de cada personaje y las fuentes. Si no puedes confirmar el final o un hito, búscalo; si sigue dudoso, ese hito no entra al guion.
 2. **Firma visual primero:** anota en `evaluacion.md` lo que hace reconocible la obra: 2 o más lugares, 2 o más personajes con sus rasgos de firma, 1 o más objetos, 3 o más escenas recordadas y la paleta. Si un lugar u objeto no existe en el motor, dibújalo ahora (apóyate en `hyperframes-registry` para efectos). El hilo y las escenas se construyen para mostrar esas piezas.
+2 a. **Análisis y tratamiento:** con la ficha lista, define cómo se cuenta **esta** obra (género, tono, familia de gancho y por qué) en `firma.tratamiento` y en `evaluacion.md` § Tratamiento. Sigue `estilo/ESTILO.md` § Tratamiento por género: cámaras, luz, temblor, música, insertos y qué empuja el hilo. Dos películas de géneros distintos no se ven ni se sienten igual.
 2 b. **Momentos clave:** con la firma lista, elige los 2 o 3 momentos seguros que se contarán con detalle y anota los spoilers que se omiten (§0, 🎯). El hilo les da espacio: cada uno ocupa 2 o 3 frases.
 3. **Hilo:** antes de redactar, escribe en `evaluacion.md` el hilo en 6 a 8 pasos de causa y efecto (uno por línea: «porque pasa A, el protagonista hace B») y, al final de cada paso, **dónde ocurre** entre corchetes con el lugar del motor (`[aeropuerto]`, `[avion]`, `[pista]`, `[templo]`…). Si un lugar no existe en el motor, anótalo como «falta dibujar» y dibújalo antes del guion. Todas las frases salen de ese hilo, en ese orden. Una sola historia, un solo protagonista (el «tú»); los demás personajes entran solo si mueven ese hilo.
 4. **Estructura (formato fijo):** «Imagina que…» con el gancho ganador → mundo normal → detonante («Pero un día…») → 2 o 3 escaladas («y lo peor es que…») → «Y justo cuando…» (corte en suspenso, sin spoiler) → «Se trata de <título>, <una línea de por qué verla>.» → «Si fueras tú, ¿…?».
@@ -158,6 +162,7 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 5. **Revisión visual obligatoria:** mira `frames/contactos.jpg` (una sola imagen) y responde en `evaluacion.md`, frase por frase, solo lo que falle:
    - ¿Se lee completo el título de la obra y cada palabra clave?
    - ¿El lugar, los personajes y el objeto son los que dice la frase? ¿El mismo personaje se ve igual en todo el video?
+   - **Tratamiento:** ¿la hoja se siente del género de la obra (luz, cámara, colores, ritmo)? ¿Se distingue de los últimos videos de otro género?
    - **Momentos clave:** ¿se entiende qué pasa en cada uno, qué está en juego y qué hace el protagonista? ¿Alguna frase o imagen revela un spoiler?
    - **Experto:** ¿cada hito seguro de la ficha se ve y se entiende en su frase? ¿Los personajes llevan los rasgos de su ficha en todas sus escenas? ¿Alguna imagen insinúa un hito marcado como spoiler?
    - **Prueba de reconocimiento:** tapando el título, ¿alguien que vio la obra la reconoce por la hoja? Anota los 3 elementos que la delatan.

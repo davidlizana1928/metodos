@@ -336,6 +336,14 @@
     "suicida",
     "sacerdote"
    ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso"
+   ],
+   "tono": "frío, lluvioso y angustiante, sin respiro",
+   "gancho": "yt-script",
+   "por_que": "es un thriller de desaparición: el reloj corre y cada pista pesa, por eso manda el acercamiento lento, los primeros planos del padre y casi ningún temblor"
   }
  }
 }
