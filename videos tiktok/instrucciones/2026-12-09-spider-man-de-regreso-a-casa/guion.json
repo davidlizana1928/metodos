@@ -249,6 +249,15 @@
     "derrumba",
     "edificio"
    ]
+  },
+  "tratamiento": {
+   "genero": [
+    "accion",
+    "comedia"
+   ],
+   "tono": "juvenil, enérgico y con humor de colegio",
+   "gancho": "yt-script",
+   "por_que": "es acción de superhéroe contada desde un chico de 15 años: los rescates piden contrapicados y temblor, y la vida escolar pide planos medios y laterales con humor"
   }
  },
  "frases": [

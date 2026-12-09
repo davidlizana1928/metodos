@@ -235,6 +235,65 @@ def sello(o):
     return r
 
 
+# Tratamiento por género: cada obra se cuenta a su manera (cámara, luz, temblor, música y gancho).
+# firma.tratamiento = {"genero": ["drama"] (1 o 2, el principal primero), "tono": "...", "gancho": familia, "por_que": "..."}
+TRATAMIENTOS = {
+    #                 ánimos de música                       cámaras de firma (mín.)                                   temblor   noche (mín., máx.)
+    "terror":          ({"terror", "suspenso", "misterio"}, ({"acercar", "primer_plano", "picado"}, 6),               (2, 6), (0.6, 1.0)),
+    "suspenso":        ({"suspenso", "misterio"},           ({"acercar", "primer_plano", "lateral"}, 5),              (1, 4), (0.0, 1.0)),
+    "accion":          ({"accion", "suspenso"},             ({"contrapicado", "orbitar", "lateral", "aerea"}, 4),     (4, 8), (0.0, 1.0)),
+    "comedia":         ({"comedia", "emocion"},             ({"medio", "lateral", "picado"}, 6),                      (0, 3), (0.0, 0.5)),
+    "drama":           ({"drama", "emocion"},               ({"primer_plano", "medio", "acercar"}, 7),                (0, 2), (0.0, 1.0)),
+    "ciencia_ficcion": ({"suspenso", "misterio", "accion", "emocion"}, ({"general", "aerea", "orbitar", "contrapicado"}, 6), (2, 7), (0.0, 1.0)),
+    "animacion":       ({"comedia", "emocion", "accion"},  ({"medio", "orbitar", "contrapicado", "lateral"}, 5),     (0, 4), (0.0, 0.5)),
+}
+GENERO_ALIAS = {"thriller": "suspenso", "crimen": "suspenso", "policial": "suspenso", "misterio": "suspenso",
+                "superheroes": "accion", "aventura": "accion", "belico": "accion", "guerra": "accion",
+                "romance": "drama", "biografia": "drama", "musical": "drama", "historica": "drama",
+                "fantasia": "ciencia_ficcion", "familiar": "animacion", "infantil": "animacion"}
+FAMILIAS_GANCHO = {"curiosidad", "identidad", "valor", "pregunta", "giro", "yt-script"}
+
+
+def revisar_tratamiento(g, esc):
+    t = (g.get("firma") or {}).get("tratamiento")
+    if not isinstance(t, dict):
+        return ["tratamiento: falta «firma.tratamiento» (género, tono, familia de gancho y por qué): cada obra se cuenta a su manera (ver ESTILO.md § Tratamiento por género)"]
+    err = []
+    gs = t.get("genero")
+    gs = [gs] if isinstance(gs, str) else (gs or [])
+    gs = [GENERO_ALIAS.get(_plano(x).replace(" ", "_").replace("-", "_"), _plano(x).replace(" ", "_").replace("-", "_")) for x in gs]
+    malos = [x for x in gs if x not in TRATAMIENTOS]
+    if not gs or len(gs) > 2 or malos:
+        return [f"tratamiento: «genero» lleva 1 o 2 géneros de {sorted(TRATAMIENTOS)} (o sus alias: {sorted(GENERO_ALIAS)}); revisa {malos or gs}"]
+    if len(str(t.get("tono", "")).split()) < 4:
+        err.append("tratamiento: describe el «tono» de la obra en 4 palabras o más (ej. «nostálgico y luminoso, con humor tierno»)")
+    if len(str(t.get("por_que", "")).split()) < 10:
+        err.append("tratamiento: explica en «por_que» (10 palabras o más) por qué este tratamiento calza con esta obra y no con otra")
+    if t.get("gancho") not in FAMILIAS_GANCHO:
+        err.append(f"tratamiento: «gancho» es la familia del gancho elegido: {sorted(FAMILIAS_GANCHO)} (ver ganchos-plantillas.md)")
+    T = [TRATAMIENTOS[x] for x in gs]
+    animos = set().union(*(x[0] for x in T))
+    if g.get("animo", "suspenso") not in animos:
+        err.append(f"tratamiento: el ánimo de la música «{g.get('animo', 'suspenso')}» no calza con {gs}: usa {sorted(animos)}")
+    idx = [i for i, f in enumerate(g["frases"]) if not f.get("titulo")]
+    n = len(idx) or 1
+    cams = [esc[i]["camara"] for i in idx]
+    firma = set().union(*(x[1][0] for x in T))
+    minimo = min(x[1][1] for x in T)
+    usados = sum(1 for c in cams if c in firma)
+    if usados < minimo:
+        err.append(f"tratamiento: {gs} pide {minimo} planos o más con {sorted(firma)}; hay {usados}. Cambia cámaras donde la frase lo permita")
+    tem = sum(1 for i in idx if esc[i]["temblor"])
+    lo, hi = min(x[2][0] for x in T), max(x[2][1] for x in T)
+    if not lo <= tem <= hi:
+        err.append(f"tratamiento: {gs} lleva entre {lo} y {hi} temblores; hay {tem}")
+    noc = sum(1 for i in idx if esc[i].get("noche")) / n
+    nlo, nhi = min(x[3][0] for x in T), max(x[3][1] for x in T)
+    if not nlo <= noc <= nhi:
+        err.append(f"tratamiento: {gs} pide entre {round(nlo * 100)} % y {round(nhi * 100)} % de escenas de noche; hay {round(noc * 100)} %")
+    return err
+
+
 def revisar_firma(g, esc):
     f = g.get("firma")
     if not isinstance(f, dict):
@@ -729,6 +788,7 @@ def main():
         sys.exit("Corrige el guion (python3 validar_guion.py guion.json) y vuelve a correr.")
     esc, errores = escenas(g)
     errores += revisar_firma(g, esc)
+    errores += revisar_tratamiento(g, esc)
     avisos = coherencia(g, esc)
     for x in errores + avisos:
         print("COHERENCIA:" if x in avisos else "ERROR:", x)
