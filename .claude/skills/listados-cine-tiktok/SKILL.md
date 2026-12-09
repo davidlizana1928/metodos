@@ -53,14 +53,21 @@ Genera un carrusel de fotos con un listado de películas para la misma cuenta de
 - Sin actores ni parecidos con actores, sin personajes reconocibles, sin trajes, cascos, logos, emblemas ni símbolos característicos de la película o la saga. Las personas, si aparecen, son adultos pequeños, de espaldas o en silueta.
 - Sin armas apuntando a personas, sin sangre ni violencia explícita.
 - La franja entre el 30 % y el 55 % del alto queda tranquila (cielo, bruma o zona oscura) para el texto. El motivo principal va en el tercio inferior.
-- **Mismo estilo en todo el carrusel:** pintura digital con pinceladas visibles, bruma verde azulada densa, acentos mostaza y carmesí, luz volumétrica.
-- Un prompt por imagen, en inglés, con esta estructura: estilo + escena + franja libre para el texto + prohibiciones. Plantilla de estilo:
-  `Moody painterly digital matte painting with soft visible brushwork, dense teal-green atmospheric haze, muted palette with mustard-yellow and crimson accents, dramatic volumetric light. Vertical 9:16 composition. Scene: [...]. The band from 30% to 55% of the image height is calm hazy sky with no important detail, reserved for text added later. No text, no letters, no logos, no watermarks, no recognizable people, no weapons.`
+- **El estilo lo da cada película, nunca uno genérico ni una paleta fija.** Antes de escribir el prompt, definir su dirección de arte a partir de la propia película (verificada en 2 fuentes, como la premisa):
+  - **Técnica:** la de la película. Animación stop motion → textura artesanal de miniatura; animación 3D → render 3D suave; acción real → aspecto fotográfico de cine; anime → ilustración tipo anime.
+  - **Paleta:** los colores que dominan la película (por ejemplo, ocres y dorados de un desierto; azules fríos y neón de una ciudad nocturna; verdes húmedos de un bosque; grises lavados de un mundo en ruinas).
+  - **Luz y textura:** la atmósfera de su género (grano y contraste duro en terror; luz cálida y limpia en animación familiar; luz épica y dramática en aventura; noche con brillos en thriller).
+  - **Época y lugar:** los de la historia (Grecia antigua, ciudad contemporánea, espacio profundo).
+- Inspirarse en la identidad visual sin copiarla: nada de pósters, encuadres icónicos, personajes, trajes, logos ni símbolos de la saga.
+- **Portada y cierre** son del canal: la sala de cine con el Espectador (chaqueta mostaza, butacas carmesí). Toman la paleta de la portada del canal, no la de una película.
+- **Lo que une el carrusel** es el texto (misma letra, tamaño y altura) y el marco de portada y cierre. Cada película conserva su propio look.
+- Un prompt por imagen, en inglés: estilo propio de la película + escena + franja libre para el texto + prohibiciones. En `prompts.json` cada imagen lleva su campo `estilo`. Ejemplo para una épica antigua:
+  `Epic live-action cinematic look, 35mm film still feel, stormy Aegean palette of deep navy, slate grey and bronze, lightning-lit contrast. Vertical 9:16. Scene: [...]. The band from 30% to 55% of the image height is calm with no important detail, reserved for text added later. No text, no letters, no logos, no watermarks, no recognizable people, no weapons.`
 
 ### Generadores (en orden de preferencia)
 0. **Cloudflare Workers AI (gratis, un solo paso, recomendado).** Escribir `prompts.json` (formato en la cabecera de `generar_fondos.py`) y ejecutar:
    `python3 .claude/skills/listados-cine-tiktok/generar_fondos.py prompts.json fondos/`
-   - Modelo FLUX.2 klein 4B. Genera la portada y la usa como referencia de estilo para las otras 11. Para rehacer solo algunas: `--solo 03,07`.
+   - Modelo FLUX.2 klein 4B. Cada imagen usa el campo `estilo` de su película; no hay referencia común entre películas. Para rehacer solo algunas: `--solo 03,07`.
    - Cuenta gratis de Cloudflare: 10.000 neuronas al día, se renuevan a las 00:00 UTC. Un carrusel de 12 imágenes usa unas 4.000.
    - Token de API con permiso «Workers AI», guardado como secreto de red del entorno (host `api.cloudflare.com`, Bearer). ID de cuenta en `CF_ACCOUNT_ID` o en el archivo `cloudflare_account_id` junto al script (no se sube a git).
    - Si el cupo del día se acaba (error 429), seguir con el siguiente generador o esperar al día siguiente.
@@ -107,7 +114,7 @@ Genera un carrusel de fotos con un listado de películas para la misma cuenta de
 ## Mejoras para el formato carrusel
 - **La portada decide todo:** gancho de 4 a 7 palabras con la cifra y una palabra de búsqueda («2026», «IMDb», «Netflix»). Es lo único que se ve antes de deslizar.
 - **Imagen 2 fuerte:** el #10 debe ser un título conocido, para que quien desliza una vez siga.
-- **Coherencia visual:** mismo estilo de fondo y mismo bloque de texto en las 12. En carrusel, el ojo compara una imagen con la siguiente.
+- **Coherencia visual:** mismo bloque de texto en las 12 y cada fondo fiel al look de su película: quien la vio la reconoce sin necesidad de póster.
 - **Dato útil fuera de la imagen:** plataforma y género van en la descripción y en el comentario fijado; la imagen queda limpia como la referencia.
 - **Cierre que invita a guardar:** la pregunta abierta genera comentarios; en la descripción se puede sugerir «Guárdalo para tu próximo maratón» (sin pedir nada a cambio).
 - **Publicar en horario de alta actividad en Chile** (tarde-noche) y responder los primeros comentarios en la primera hora.

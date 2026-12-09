@@ -13,16 +13,17 @@ Motores:
 
 prompts.json:
 {
-  "estilo": "Moody painterly digital matte painting ... (bloque común)",
   "imagenes": [
-    {"archivo": "01.png", "escena": "Interior of an old movie theater ..."},
+    {"archivo": "01.png", "estilo": "look del canal (sala de cine)", "escena": "Interior of an old movie theater ..."},
+    {"archivo": "02.png", "estilo": "look propio de ESA película: técnica, paleta, luz, época", "escena": "..."},
     ...
   ]
 }
 
-- La primera imagen (portada) se genera sola y después se usa como
-  referencia de estilo para las otras 11, así todo el carrusel conserva
-  paleta, pincelada y bruma.
+- Cada imagen usa su propio "estilo" (el de su película). Si una imagen no
+  lo trae, usa el "estilo" general del archivo. Con --referencia, la portada
+  se usa como referencia de estilo (solo para series que deban verse iguales,
+  como portada y cierre).
 - Formato 9:16. El texto lo pone después componer_carrusel.py.
 - Clave: el proxy del entorno agrega la clave guardada como secreto de red
   (host generativelanguage.googleapis.com, encabezado x-goog-api-key).
@@ -173,6 +174,11 @@ def main():
     if "--solo" in sys.argv:
         solo = {s.zfill(2) for s in sys.argv[sys.argv.index("--solo") + 1].split(",")}
     rehacer = "--rehacer" in sys.argv
+    ref_global = "--referencia" in sys.argv
+
+    def usar_ref(i, it):
+        return i > 0 and portada.exists() and (ref_global or it.get("referencia_portada", False))
+
     motor = sys.argv[sys.argv.index("--motor") + 1] if "--motor" in sys.argv else "cloudflare"
 
     imgs = cfg["imagenes"]
@@ -185,9 +191,9 @@ def main():
         if destino.exists() and not rehacer and not solo:
             print("ya existe", destino)
             continue
-        texto = cfg["estilo"] + " Scene: " + it["escena"] + REGLAS
+        texto = it.get("estilo", cfg.get("estilo", "")) + " Scene: " + it["escena"] + REGLAS
         if motor == "cloudflare":
-            ref = referencia_512(portada) if i > 0 and portada.exists() else None
+            ref = referencia_512(portada) if usar_ref(i, it) else None
             if ref:
                 texto = ("Match the painting style, colors and lighting of the reference image;"
                          " never copy its objects: no movie theater, projector, light beam or cinema screen unless the scene asks for it;"
@@ -197,7 +203,7 @@ def main():
             print(f"{destino}  ({modelo})")
             continue
         partes = []
-        if i > 0 and portada.exists():
+        if usar_ref(i, it):
             partes.append({"inlineData": {"mimeType": "image/png",
                                           "data": base64.b64encode(portada.read_bytes()).decode()}})
             texto = ("Use the attached image only as the style reference: match its painting technique,"
