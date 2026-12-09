@@ -1,0 +1,64 @@
+CARRUSEL TIKTOK: 10 PELÍCULAS DESTACADAS DE 2026
+Fecha de consulta de notas: 9 de diciembre de 2026
+
+NOTAS DE PRODUCCIÓN
+- Formato: carrusel de fotos, 12 imágenes PNG 1080 x 1920.
+- Texto: Lilita One blanca, contorno negro, sombra, inclinada. Bloque centrado al 43 % del alto.
+- Estilo de fondo: pintura digital, bruma verde azulada, acentos mostaza y carmesí.
+- Componer: python3 .claude/skills/listados-cine-tiktok/componer_carrusel.py carrusel.json salida/
+- Fondos: Cloudflare Workers AI (FLUX.2 klein 4B, gratis), generados en una sola ejecución con generar_fondos.py y prompts.json. Los 3 de ElevenLabs quedan en fondos-elevenlabs/.
+- Notas IMDb tomadas de fuentes secundarias (IMDb bloquea lecturas automáticas). Confirmar en la app de IMDb antes de publicar.
+
+LISTADO VERIFICADO (menor a mayor nota)
+#10 Caminos del crimen (Crime 101), 2026. Thriller de atracos. IMDb 6,8 (Yidio, MovieMeter, Ratingraph, CinemaHook).
+#9  El día de la revelación (Disclosure Day), 2026. Ciencia ficción. IMDb 6,9 (DKNetwork y otra reseña, junio 2026).
+#8  The Mandalorian and Grogu (Star Wars: The Mandalorian and Grogu), 2026. Ciencia ficción, aventura. IMDb 7,0 (Ratingraph; CinemaHook 6,9; otra reseña 7,1).
+#7  Exterminio: El templo de huesos (28 Years Later: The Bone Temple), 2026. Terror. IMDb 7,2 (Hot UK Deals, Flixxe). En HBO Max.
+#6  Toy Story 5, 2026. Animación. IMDb 7,4 (Yidio, Otakukart; cifra de junio). En Disney+ (confirmar).
+#5  Hoppers: Operación Castor (Hoppers), 2026. Animación. IMDb 7,7 (CU Independent, una sola fuente: confirmar). En Disney+ desde el 3 de junio.
+#4  Spider-Man: Un nuevo día (Spider-Man: Brand New Day), 2026. Acción, superhéroes. IMDb 8,2 (ComicBasics, DKNetwork).
+#3  Proyecto Fin del Mundo (Project Hail Mary), 2026. Ciencia ficción. IMDb 8,3 (Koimoi, Flixxe).
+#2  La Odisea (The Odyssey), 2026. Aventura épica. IMDb 8,5 (ComicBasics, Simkl).
+#1  Wildwood: El bosque salvaje (Wildwood), 2026. Animación stop motion, fantasía. IMDb 8,6 (lista IMDb con 36 mil votos; 80.lv dio 8,7 en octubre).
+AVISO: Wildwood sigue a una niña que busca a su hermano bebé secuestrado (menor en peligro).
+DESCARTADA: Obsesión (Obsession). Su nota de IMDb no se pudo confirmar (fuentes entre 7,9 y 8,0).
+
+IMÁGENES
+01 Portada | 10 PELÍCULAS / DESTACADAS DE 2026 | Sala de cine, Espectador de espaldas, proyector.
+02 #10 | Caminos del crimen  2026 / ⭐ 6,8 IMDb | Carretera costera al atardecer, sedán con luces carmesí.
+03 #9  | El día de la revelación  2026 / ⭐ 6,9 IMDb | Pueblo rural de noche, siluetas mirando una forma luminosa en las nubes.
+04 #8  | The Mandalorian and Grogu  2026 / ⭐ 7,0 IMDb | Desierto con dos soles, nave genérica, viajero de espaldas.
+05 #7  | Exterminio: / El templo de huesos  2026 / ⭐ 7,2 IMDb | Templo de huesos en campiña inglesa abandonada.
+06 #6  | Toy Story 5  2026 / ⭐ 7,4 IMDb | Juguetes antiguos genéricos frente a una tablet encendida.
+07 #5  | Hoppers: / Operación Castor  2026 / ⭐ 7,7 IMDb | Estanque con animales del bosque y un castor robot.
+08 #4  | Spider-Man: Un nuevo día  2026 / ⭐ 8,2 IMDb | Silueta en una azotea sobre una ciudad mojada de noche.
+09 #3  | Proyecto Fin del Mundo  2026 / ⭐ 8,3 IMDb | Nave a la deriva junto a un sol que se apaga.
+10 #2  | La Odisea  2026 / ⭐ 8,5 IMDb | Barco griego en una tormenta, isla rocosa.
+11 #1  | Wildwood: El bosque salvaje  2026 / ⭐ 8,6 IMDb | Bosque prohibido al borde de la ciudad, faroles, cuervos.
+12 Cierre | ¿Cuál ves primero? / ¿O cuál le falta a la lista? | Sala de cine con la pantalla encendida.
+Los prompts completos están en el flujo de ElevenLabs «Carrusel TikTok - 10 películas destacadas 2026».
+
+TÍTULO DEL CARRUSEL (modo foto)
+Las 10 mejores películas de 2026 según IMDb
+
+DESCRIPCIÓN
+10 películas destacadas de 2026, de menor a mayor nota en IMDb 🎬
+#10 Caminos del crimen (2026)
+#9 El día de la revelación (2026)
+#8 The Mandalorian and Grogu (2026)
+#7 Exterminio: El templo de huesos (2026)
+#6 Toy Story 5 (2026)
+#5 Hoppers: Operación Castor (2026)
+#4 Spider-Man: Un nuevo día (2026)
+#3 Proyecto Fin del Mundo (2026)
+#2 La Odisea (2026)
+#1 Wildwood: El bosque salvaje (2026)
+Guárdalo para tu próximo maratón.
+Contenido hecho con IA.
+#peliculasrecomendadas #quever #listadepeliculas #peliculas2026 #cine
+
+COMENTARIO FIJADO
+¿Qué película de 2026 le agregarías a esta lista?
+
+AUDIO
+Sonidos comerciales de TikTok: instrumental de intriga suave. Buscar: "cinematic suspense", "mystery ambient", "epic tension".

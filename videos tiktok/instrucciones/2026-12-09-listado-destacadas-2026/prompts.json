@@ -1,0 +1,65 @@
+{
+  "estilo": "Moody painterly digital matte painting with soft visible brushwork, dense teal-green atmospheric haze, muted palette with mustard-yellow and crimson accents, dramatic volumetric light.",
+  "imagenes": [
+    {
+      "archivo": "01.png",
+      "escena": "The interior of an old, empty movie theater. One lone adult man in a mustard-yellow jacket sits in the middle of rows of worn crimson velvet seats, seen from behind, small in the lower third, facing a large glowing blank cinema screen. A projector beam cuts diagonally through the haze from a booth in the upper left.",
+      "estilo": "Moody painterly digital matte painting with soft visible brushwork, dense teal-green atmospheric haze, muted palette with mustard-yellow and crimson accents, dramatic volumetric light. Vertical 9:16."
+    },
+    {
+      "archivo": "02.png",
+      "escena": "A winding coastal highway along dark cliffs above the Pacific at dusk; one dark sedan with glowing crimson taillights speeds away along the curve; the hazy lights of a sprawling coastal city glow far away on the horizon. No people, no license plates.",
+      "estilo": "Gritty contemporary crime-thriller look, cinematic 35mm film grain, steel-blue and wet-asphalt grey palette with red taillight accents, rain reflections and headlight glow. Vertical 9:16."
+    },
+    {
+      "archivo": "03.png",
+      "escena": "A small rural town at night; in a wide field a scattered crowd of tiny silhouetted adults stand looking up; high above, inside the clouds, an immense faint luminous shape of unknown origin glows behind the haze; old television antennas and a water tower.",
+      "estilo": "Warm, wonder-filled sci-fi drama look, natural live-action light, soft golden dusk, cloudy skies, palette of warm ochre, sky blue and cream. Vertical 9:16."
+    },
+    {
+      "archivo": "04.png",
+      "escena": "An alien desert world with two suns setting low over rolling dunes; a battered, generic small starship rests on the sand; a lone cloaked traveler in plain weathered armor walks toward it, tiny and seen from behind. Generic sci-fi design only: no iconic helmets, no famous ships, no emblems, no recognizable creatures.",
+      "estilo": "Dusty space-western look, live-action cinematic, sun-bleached sand, burnt orange and weathered brown palette, hazy sky with dust, worn metal textures. Vertical 9:16."
+    },
+    {
+      "archivo": "05.png",
+      "escena": "An abandoned, overgrown English countryside years after a collapse; a strange towering temple-like monument built from pale weathered bones, lit by a few small fires; ravens circle; empty fields and a ruined stone wall. Eerie but not gory: no bodies, no people.",
+      "estilo": "Gritty digital horror look, handheld grain, desaturated moss green and grey-brown palette, overcast English countryside, sickly haze, a sense of decay. No gore. Vertical 9:16."
+    },
+    {
+      "archivo": "06.png",
+      "escena": "An empty bedroom at night seen from floor level; a small group of old-fashioned generic toys (a wooden pull-along horse, a tin robot, a rag doll, a toy truck) stand together facing a glowing tablet lying on the rug, its cold light washing over them; moonlight through a window. Generic toys only, none resembling famous characters. No people, no screen content. Not a theater: no projector, no light beam, no cinema screen.",
+      "estilo": "Bright family-friendly 3D CGI animation look, soft warm lamp light mixed with a cool tablet glow, toy plastic, fabric and wood textures, cozy bedroom atmosphere. Vertical 9:16."
+    },
+    {
+      "archivo": "07.png",
+      "escena": "A misty forest pond at sunset with a large beaver dam; on the bank many woodland animals (deer, foxes, birds, turtles, rabbits) gather around one small beaver whose body shows faint mechanical seams and a tiny glowing light, as if it were a robot; reeds and fireflies. Naturalistic animals, not cartoon characters. No people. Not a theater: no projector, no spotlight beam, no screen.",
+      "estilo": "Vibrant 3D animation look with lush naturalistic greens, clear shallow water, golden sunset rim light, fireflies, cheerful and wondrous mood. No people. Vertical 9:16."
+    },
+    {
+      "archivo": "08.png",
+      "escena": "A vast New York-style skyline at night after rain, seen from high above; a tiny anonymous silhouette of an adult crouches on the edge of a gargoyle-topped rooftop, looking down at wet avenues streaked with red taillights and flashing emergency lights. No costume details, no masks, no emblems, no webs, no billboards with words.",
+      "estilo": "Comic-book-inspired urban night, saturated red and blue neon accents, wet street reflections, high-contrast cinematic lighting, dynamic high-angle perspective. No costume, no masks, no emblems. Vertical 9:16."
+    },
+    {
+      "archivo": "09.png",
+      "escena": "Deep space; a lone slender spaceship drifts in silence, its hull lit on one side; behind it a dimming, sickly sun whose glow is being drained by faint shimmering streams of strange particles flowing away from its surface; distant stars. Generic ship design, no insignia, no people.",
+      "estilo": "Hard science-fiction look, clean cinematic realism, deep space blues and blacks, a dimming warm sun with bright shimmering plasma streams, soft lens flare. Vertical 9:16."
+    },
+    {
+      "archivo": "10.png",
+      "escena": "An ancient Greek wooden ship with a single torn crimson square sail and rows of oars battles towering storm waves on a dark sea; lightning flashes; a jagged rocky island with cliffs looms in the distance. Crew too small to see. No signature, no artist mark, no writing anywhere.",
+      "estilo": "Epic mythic live-action look, grand scale, desaturated bronze and ochre palette, storm grey and dark teal sea, spray textures, low dramatic sun. Vertical 9:16."
+    },
+    {
+      "archivo": "11.png",
+      "escena": "The edge of a rainy city at dusk where an immense, ancient, forbidden forest begins; giant twisted trees with gnarled roots, a narrow path lit by small lanterns disappearing into the woods; a flock of crows bursting from the canopy; a slightly handcrafted miniature texture to the leaves and bark. No people.",
+      "estilo": "Handcrafted stop-motion look with visible puppet-like textures, autumn palette of ochre, rust, deep forest green and lantern gold, misty dusk, gentle eerie fairy-tale mood. Vertical 9:16."
+    },
+    {
+      "archivo": "12.png",
+      "escena": "The interior of the same old movie theater; one lone adult man in a mustard-yellow jacket sits in rows of worn crimson velvet seats, seen from behind, small in the lower third, facing a huge cinema screen that now glows brightly with warm white light; a strong projector beam from the upper left fills the haze, the feeling that the show is about to begin.",
+      "estilo": "Moody painterly digital matte painting with soft visible brushwork, dense teal-green atmospheric haze, muted palette with mustard-yellow and crimson accents, dramatic volumetric light. Vertical 9:16."
+    }
+  ]
+}
