@@ -476,6 +476,19 @@ const LUG = {
     main += avionPuerta(760, P);
     return { far, mid: "", main, fore: "" };
   },
+  boveda(op, P, r) {
+    // búnker secreto bajo tierra: muros de hormigón, contenedores de metal, luces rojas de alarma y una compuerta redonda
+    const w = "#4a4e54";
+    let mid = R(-800, -500, 2700, PISO + 400, grad([[0, "#1a1c20"], [1, w]]));
+    for (let j = 0; j < 7; j++) for (let i = 0; i < 9; i++) mid += R(-800 + i * 300, -400 + j * 260, 292, 252, mix(w, "#2a2c30", r() * 0.6), ol(4));
+    mid += Ci(540, 760, 250, "#5a5e64", ol(10)) + Ci(540, 760, 200, "#3a3e44", ol(6)) + Array.from({ length: 8 }, (_, i) => { const a = i * Math.PI / 4; return Li(540, 760, 540 + Math.cos(a) * 190, 760 + Math.sin(a) * 190, "#6a6e74", 14); }).join("") + Ci(540, 760, 50, "#8a8e94", ol(6));
+    for (const x of [-560, 1640]) mid += R(x - 60, 380, 120, 50, "#2a0a0a", ol(4)) + R(x - 50, 388, 100, 34, "#ff2a2a", anim("blink", "", 'data-v="3"')) + luz(x, 410, 520, "#ff2a2a", 0.7, anim("blink", "", 'data-v="3"'));
+    const cont = (x, y, c) => R(x, y, 380, 240, c, ol(6)) + Array.from({ length: 7 }, (_, i) => Li(x + 30 + i * 50, y + 20, x + 30 + i * 50, y + 220, osc(c, 0.35), 6)).join("");
+    mid += cont(-780, PISO - 380, "#3a5a4a") + cont(-760, PISO - 620, "#5a4a3a") + cont(1400, PISO - 380, "#2a3a5a");
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#3a3c40"], [1, "#16181a"]])) + Array.from({ length: 8 }, (_, i) => R(-800 + i * 360, PISO - 120, 200, 22, "#c8a028", 'opacity=".6"')).join("")
+      + Pa("M-200,-500 L100,1500 L700,1500 L400,-500Z", grad([[0, "#ff3a3a", 0.12], [1, "#ff3a3a", 0]]));
+    return { far: "", mid, main, fore: R(-800, -500, 2700, 140, "#121316") + Li(-800, -360, 1900, -360, "#2a2c30", 30) };
+  },
 };
 
 // ───────────── objetos de la historia ─────────────
@@ -521,6 +534,8 @@ const PROPS = {
   sombra: { capa: "main", f: (x, P) => G(`translate(${x},${PISO}) scale(1.05)`, El(0, -590, 108, 118, "#050408") + Pa("M-76,-470 C-90,-300 -80,-120 -60,0 L60,0 C80,-120 90,-300 76,-470Z", "#050408") + Ci(-36, -600, 10, P.acento, anim("blink", "", 'data-v="9"')) + Ci(36, -600, 10, P.acento, anim("blink", "", 'data-v="9"')), 'opacity=".95"') },
   // avión por fuera con la puerta abierta y la escalerilla que baja al piso, junto a x (para subir o entrar)
   avion: { capa: "main", f: (x, P) => avionPuerta(x, P) },
+  // muro de llamas a lo ancho del piso, centrado en x (algo arde: incendio, explosión, fuego que avanza)
+  incendio: { capa: "fore", f: (x) => luz(x, PISO - 100, 900, "#ff6a1a", 0.75, 'data-a="parp" data-b=""') + Array.from({ length: 9 }, (_, i) => { const fx = x - 640 + i * 160, h = 260 + ((i * 37) % 5) * 60; return Pa(`M${fx - 90},${PISO + 160} Q${fx - 60},${PISO + 160 - h * 0.6} ${fx},${PISO + 160 - h} Q${fx + 60},${PISO + 160 - h * 0.6} ${fx + 90},${PISO + 160}Z`, "#ff7a1a", anim("llama", "", `data-v="${i}"`)) + Pa(`M${fx - 50},${PISO + 160} Q${fx - 30},${PISO + 160 - h * 0.35} ${fx},${PISO + 160 - h * 0.6} Q${fx + 30},${PISO + 160 - h * 0.35} ${fx + 50},${PISO + 160}Z`, "#ffd84a", anim("llama", "", `data-v="${i + 3}"`)); }).join("") + R(x - 800, PISO + 150, 1600, 400, "#2a0e06") },
   arbol: { capa: "fore", f: (x) => pino(x, PISO + 200, 1300, "#0e1a12") },
   fogata: { capa: "main", f: (x) => luz(x, PISO - 80, 500, "#ff9a3a", 0.8, 'data-a="parp" data-b=""') + Pa(`M${x - 60},${PISO} Q${x},${PISO - 220} ${x + 60},${PISO}Z`, "#ffb03a", anim("llama", "")) + Li(x - 80, PISO, x + 80, PISO - 20, "#5a3a20", 22) },
 };
