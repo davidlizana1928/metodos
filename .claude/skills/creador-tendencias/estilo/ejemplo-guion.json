@@ -174,6 +174,168 @@
     "frase": 17,
     "momento": "los laberintos dibujados y las serpientes"
    }
-  ]
+  ],
+  "claves": [
+   {
+    "frases": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "momento": "la cena de Acción de Gracias y la desaparición"
+   },
+   {
+    "frases": [
+     16,
+     17,
+     18
+    ],
+    "momento": "la investigación del detective: laberintos y serpientes"
+   }
+  ],
+  "tema": "hasta dónde llega un padre cuando la justicia no basta",
+  "spoilers": [
+   "quién se llevó a las niñas",
+   "qué hay en el sótano",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en Acción de Gracias dos familias vecinas cenan juntas; sus hijas pequeñas salen a jugar y desaparecen; recuerdan una casa rodante en la esquina; la policía detiene a su conductor, un joven con la mente de un niño, y lo libera por falta de pruebas, pero el padre lo oye decir que las niñas no lloraron hasta que él se fue.",
+    "Acto 2: el padre secuestra al sospechoso y lo tortura en un edificio abandonado con ayuda del vecino, que duda; la madre se hunde en la cama; el detective halla un cadáver en el sótano de un sacerdote y sigue a otro sospechoso que dibuja laberintos y guarda serpientes y ropa de niñas, quien se quita la vida en custodia.",
+    "Acto 3 y final (uso interno, nunca en la voz): una de las niñas aparece y dice que el padre estuvo ahí; él entiende que la tía del sospechoso es la secuestradora, que lo droga y lo encierra en un pozo bajo su patio; el detective la mata y rescata a la otra niña; el final queda abierto con el silbato que suena bajo la tierra."
+   ],
+   "hitos": [
+    {
+     "hito": "la cena de Acción de Gracias con los vecinos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "las dos niñas desaparecen",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "la casa rodante de la esquina",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "detienen y liberan al conductor",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "lo oye decir algo que lo hiela",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "toma la justicia en sus manos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "la madre rota por el miedo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "la búsqueda del pueblo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14,
+      15
+     ]
+    },
+    {
+     "hito": "el detective, los laberintos y las serpientes",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "hito": "crees tener al culpable",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      20
+     ]
+    },
+    {
+     "hito": "el segundo sospechoso se quita la vida",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "quién se llevó a las niñas",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el pozo bajo el patio",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el silbato del final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "padre": "carpintero creyente y duro, preparado para todo; quiere recuperar a su hija a cualquier precio; barba, gorra, chaqueta de trabajo y rosario",
+    "detective": "detective que nunca ha dejado un caso sin resolver; quiere la verdad con método; tatuajes en manos y cuello, anillo masónico, pelo engominado y parpadeo nervioso",
+    "sospechoso": "joven conductor de la casa rodante con la mente de un niño; no sabe explicarse; lentes gruesos, pelo grasoso, ropa vieja y mirada perdida"
+   },
+   "fuentes": [
+    "Wikipedia: Prisoners (2013), trama",
+    "búsqueda web de escenas: casa rodante, laberintos, serpientes"
+   ],
+   "palabras_spoiler": [
+    "tía",
+    "pozo",
+    "silbato",
+    "suicida",
+    "sacerdote"
+   ]
+  }
  }
 }

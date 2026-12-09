@@ -158,12 +158,12 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva"}
+           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
-         "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode"}
+         "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta"}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+))?([<>])?$")
 
@@ -182,8 +182,9 @@ def parse_pj(desc):
 # pero con rasgos suficientes para no confundirse con una persona común.
 DISTINTIVOS = {"capa", "antifaz", "mascara", "emblema", "forma", "armadura", "reactor", "aura", "brillo", "guantes", "botas",
                "cinturon", "sombrero", "panuelo", "estampado", "juguete", "robot", "alas", "cola", "orejas", "hocico",
-               "bigotes", "cuernos", "colmillos", "un_ojo", "antena", "capucha", "cicatriz", "arma", "panel", "pelaje", "casco"}
-FANTASIA = DISTINTIVOS - {"guantes", "botas", "cinturon", "sombrero", "panuelo", "estampado", "cicatriz", "casco", "capucha"}
+               "bigotes", "cuernos", "colmillos", "un_ojo", "antena", "capucha", "cicatriz", "arma", "panel", "pelaje", "casco",
+               "careta", "yelmo", "alasMec"}
+FANTASIA = DISTINTIVOS - {"guantes", "botas", "cinturon", "sombrero", "panuelo", "estampado", "cicatriz", "casco", "capucha", "careta"}
 MIN_RASGOS = 4
 
 
@@ -221,7 +222,7 @@ def revisar_reparto(g):
 
 # Firma visual: lo que hace reconocible la obra sin nombrarla (lugares, personajes, objetos y escenas característicos).
 SELLO_HUMANO = {"barba", "lentes", "placa", "gorra", "gorro", "saco", "corbata", "chaleco", "casco", "sombrero", "panuelo",
-                "guantes", "botas", "cinturon", "capucha", "cicatriz", "escala"}
+                "guantes", "botas", "cinturon", "capucha", "cicatriz", "escala", "careta", "cuello"}
 
 
 def sello(o):
@@ -275,8 +276,100 @@ def revisar_firma(g, esc):
             err.append(f"firma: escena característica mal indicada: {m}")
         elif not m.get("momento"):
             err.append(f"firma: la escena de la frase {n} no dice qué momento de la obra recrea")
+    # Momentos clave contados con detalle (2 frases seguidas o más cada uno), el tema y lo que se omitió por spoiler.
+    claves = f.get("claves") or []
+    if len(claves) < 2:
+        err.append("firma: anota al menos 2 «claves»: los momentos importantes de la obra contados con detalle, cada uno en 2 frases seguidas o más (ver ESTILO.md § Momentos clave)")
+    for c in claves:
+        fs = c.get("frases") if isinstance(c, dict) else None
+        if not isinstance(fs, list) or len(fs) < 2 or not all(isinstance(x, int) for x in fs):
+            err.append(f"firma: el momento clave {c} debe ocupar 2 frases seguidas o más")
+        elif fs != list(range(fs[0], fs[0] + len(fs))):
+            err.append(f"firma: el momento clave «{c.get('momento')}» debe ir en frases seguidas: {fs}")
+        elif not 1 <= fs[0] or fs[-1] > len(g["frases"]) - 1 or any(g["frases"][x - 1].get("titulo") for x in fs):
+            err.append(f"firma: el momento clave «{c.get('momento')}» cae fuera de la historia (ni el título ni la pregunta final): {fs}")
+        elif not c.get("momento"):
+            err.append(f"firma: el momento clave de las frases {fs} no dice qué momento cuenta")
+    if not str(f.get("tema") or "").strip():
+        err.append("firma: anota el «tema» de la obra (el conflicto de fondo que se explica sin spoiler)")
+    if not isinstance(f.get("spoilers"), list) or not f["spoilers"]:
+        err.append("firma: anota en «spoilers» lo que se omitió a propósito (giros, revelaciones, final)")
     if not f.get("paleta"):
         err.append("firma: anota la paleta de la obra (colores con que se recuerda)")
+    err += revisar_ficha(g, f, reparto)
+    return err
+
+
+def _plano(s):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", str(s).lower()) if unicodedata.category(c) != "Mn")
+
+
+def revisar_ficha(g, f, reparto):
+    """Ficha experta: quien escribe conoce la obra de principio a fin (final incluido, solo para uso interno),
+    cuenta con detalle los hitos seguros y deja fuera los spoilers. Ver SKILL.md § 0 (🎓) y ESTILO.md § Ficha experta."""
+    fi = f.get("ficha")
+    if not isinstance(fi, dict):
+        return ["ficha: falta «firma.ficha» (actos, hitos, personajes, fuentes y palabras_spoiler): conoce la obra de principio a fin antes de escribir (ver ESTILO.md § Ficha experta)"]
+    err, fr = [], g["frases"]
+    n, ult = len(fr), len(fr)
+    actos = fi.get("actos") or []
+    if len(actos) < 3 or any(len(str(a).split()) < 15 for a in actos):
+        err.append("ficha: «actos» necesita los 3 actos de la obra, final incluido, con 15 palabras o más cada uno (uso interno: nunca va a la voz)")
+    hitos = fi.get("hitos") or []
+    if len(hitos) < 6:
+        err.append(f"ficha: anota al menos 6 «hitos» de la obra de principio a fin (hay {len(hitos)})")
+    seg = spo = 0
+    justo = [i + 1 for i, x in enumerate(fr) if "y justo cuando" in _plano(x.get("texto", ""))]
+    for h in hitos:
+        if not isinstance(h, dict) or not h.get("hito"):
+            err.append(f"ficha: hito mal indicado: {h}")
+            continue
+        t, a, fs = h.get("tipo"), h.get("acto"), h.get("frases") or []
+        nom = h["hito"]
+        if t not in ("seguro", "insinuado", "spoiler") or a not in (1, 2, 3):
+            err.append(f"ficha: el hito «{nom}» necesita tipo (seguro, insinuado o spoiler) y acto (1, 2 o 3)")
+            continue
+        if any(not isinstance(x, int) or not 1 <= x <= n or fr[x - 1].get("titulo") for x in fs):
+            err.append(f"ficha: el hito «{nom}» apunta a frases que no existen o al título: {fs}")
+            continue
+        if t == "seguro":
+            seg += 1
+            if a == 3:
+                err.append(f"ficha: el hito «{nom}» es del tercer acto: es spoiler (cuéntalo como «insinuado» en el «Y justo cuando…» o déjalo fuera)")
+            if not fs:
+                err.append(f"ficha: el hito seguro «{nom}» no se cuenta en ninguna frase: cuéntalo o márcalo como omitido (spoiler)")
+        elif t == "insinuado":
+            if any(x not in justo for x in fs):
+                err.append(f"ficha: el hito insinuado «{nom}» solo puede ir en la frase «Y justo cuando…» (sin revelarlo)")
+        else:
+            spo += 1
+            if fs:
+                err.append(f"ficha: el hito «{nom}» es spoiler y aparece en las frases {fs}: sácalo del guion")
+    if hitos and seg < 4:
+        err.append(f"ficha: solo {seg} hitos seguros contados; la reseña necesita 4 o más con detalle")
+    if hitos and spo < 2:
+        err.append("ficha: marca al menos 2 hitos «spoiler» (giro, revelación, clímax, final): demuestra que se conoce la obra completa y qué se omite")
+    pj = fi.get("personajes") or {}
+    for x in f.get("personajes") or []:
+        d = pj.get(x) if isinstance(pj, dict) else None
+        if not d or len(str(d).split()) < 10:
+            err.append(f"ficha: describe a «{x}» en «personajes» con 10 palabras o más: quién es, qué quiere y sus rasgos de firma (traje, colores, accesorio)")
+    fu = fi.get("fuentes") or []
+    if len(fu) < 2:
+        err.append("ficha: anota 2 «fuentes» o más con que se verificaron la trama y las cifras")
+    pal = [w for w in (fi.get("palabras_spoiler") or []) if str(w).strip()]
+    if len(pal) < 3:
+        err.append("ficha: anota 3 «palabras_spoiler» o más (nombres, objetos o hechos que delatan el giro); el guion no puede decirlas")
+    texto = _plano(" ".join(str(x.get("texto", "")) + " " + str(x.get("inserto", "")) + " " + str(x.get("clave", "")) for x in fr))
+    for w in pal:
+        if re.search(rf"\b{re.escape(_plano(w).strip())}\b", texto):
+            err.append(f"ficha: el guion dice «{w}», que está en palabras_spoiler: reescribe esa frase")
+    # Detalle en los momentos clave: al menos un dato concreto (cifra, inserto u objeto en escena) por momento.
+    for c in f.get("claves") or []:
+        fs = [x for x in (c.get("frases") or []) if isinstance(x, int) and 1 <= x <= n] if isinstance(c, dict) else []
+        if fs and not any(re.search(r"\d", fr[x - 1].get("texto", "")) or fr[x - 1].get("inserto") or len(str(fr[x - 1].get("escena", "")).split("|")) > 2 and str(fr[x - 1].get("escena", "")).split("|")[2].strip() for x in fs):
+            err.append(f"ficha: el momento clave «{c.get('momento')}» no tiene ningún detalle concreto (cifra, inserto u objeto en escena)")
     return err
 
 
@@ -362,6 +455,8 @@ LUGAR_REGLAS = [
     (r"b[oó]veda|b[uú]nker|instalaci[oó]n secreta", ("boveda",), (), "la bóveda (lugar boveda)"),
     (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle"), (), "el pueblo (villa o calle)"),
     (r"\bcueva\b|monta[ñn]a|\bcima\b", ("cueva",), (), "la cueva de la montaña (lugar cueva)"),
+    (r"monumento|obelisco|washington", ("monumento",), (), "el monumento (lugar monumento: el gran obelisco)"),
+    (r"\bferry\b|transbordador", ("ferry",), (), "el ferry (lugar ferry)"),
     (r"desierto|dunas", ("desierto",), (), "el desierto (lugar desierto)"),
     (r"muralla|murall[oó]n", ("muralla",), (), "la muralla (lugar muralla)"),
     (r"oficina|despacho", ("comisaria",), (), "la oficina (lugar comisaria: escritorio y persianas)"),
@@ -401,6 +496,10 @@ REGLAS = [
     (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
     (r"\bfuego\b|incendi|llamas|\barde\b|\barda\b|en llamas", lambda e: _tiene(e, props=("fogata", "incendio")), "el fuego (objeto incendio o fogata)"),
     (r"tr[ií]pode|m[aá]quinas? (gigantes?|de 3 patas|de tres patas)|las m[aá]quinas", lambda e: _tiene(e, props=("tripode",)), "la máquina de 3 patas (objeto tripode)"),
+    (r"cajero", lambda e: _tiene(e, props=("cajero",)), "el cajero (objeto cajero)"),
+    (r"n[uú]cleo|carga alien", lambda e: _tiene(e, props=("nucleo",)), "el núcleo alienígena (objeto nucleo)"),
+    (r"escombros|restos de", lambda e: _tiene(e, props=("restos",)), "los escombros (objeto restos)"),
+    (r"lo parte en dos|partid[oa] en dos", lambda e: _tiene(e, props=("grieta",)), "la cubierta partida (objeto grieta)"),
     (r"trineo", lambda e: _tiene(e, props=("trineo",)), "el trineo (objeto trineo)"),
     (r"chimenea", lambda e: _tiene(e, props=("chimenea",)), "la chimenea (objeto chimenea)"),
     (r"[aá]rbol de navidad|arbolito", lambda e: _tiene(e, ("villa",), ("arbol_navidad",)), "el árbol de Navidad (objeto arbol_navidad o lugar villa)"),
@@ -408,7 +507,9 @@ REGLAS = [
     (r"\brobot|androide|cyborg", lambda e: _tiene(e, attr="robot") or _tiene(e, attr="reactor"), "un robot (atributo robot)"),
     (r"superh[eé]roe|poderes?\b|\bh[eé]roes?\b", lambda e: any(o.get(a) for o in e["personajes"] for a in ("capa", "antifaz", "mascara", "armadura", "aura", "brillo")), "un héroe con capa, antifaz, máscara, armadura, aura o brillo"),
     (r"mutante", lambda e: any(o.get("aura") or o.get("brillo") or o.get("arma") == "garras" or piel_no_humana(o.get("piel")) for o in e["personajes"]), "un mutante con aura, brillo, garras o piel de color"),
-    (r"monstruo|criatura|bestia|alien", lambda e: any(o.get(a) for o in e["personajes"] for a in ("cuernos", "colmillos", "un_ojo", "cola", "antena")), "una criatura con cuernos, colmillos, un ojo, cola o antenas"),
+    (r"monstruo|criatura|bestia|alien", lambda e: any(o.get(a) for o in e["personajes"] for a in ("cuernos", "colmillos", "un_ojo", "cola", "antena"))
+     or _tiene(e, props=("cajero", "restos", "nucleo", "tripode", "grieta")),
+     "una criatura con cuernos, colmillos, un ojo, cola o antenas, o la tecnología alienígena (cajero, restos, nucleo, tripode o grieta)"),
     (r"\b(perr|gat|conej|zorr|ratón|oso\b|osa\b|lobo)", lambda e: any(o.get("orejas") or o.get("hocico") for o in e["personajes"]), "el animal (orejas u hocico)"),
     (r"noche", lambda e: e["noche"], "de noche"),
     (r"llor", lambda e: _tiene(e, pose="llorar"), "alguien llorando"),

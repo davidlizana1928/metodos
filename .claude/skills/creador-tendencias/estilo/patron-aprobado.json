@@ -53,7 +53,159 @@
     "frase": 18,
     "momento": "decir el nombre tres veces"
    }
-  ]
+  ],
+  "claves": [
+   {
+    "frases": [
+     12,
+     13,
+     14
+    ],
+    "momento": "asustar con una sábana y que solo la chica de negro te vea"
+   },
+   {
+    "frases": [
+     15,
+     16
+    ],
+    "momento": "la cena del baile poseído y la familia que quiere venderte"
+   }
+  ],
+  "tema": "un fantasma que defiende su hogar de los vivos",
+  "spoilers": [
+   "qué pasa al llamar al demonio",
+   "la boda forzada",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: una pareja joven y tranquila muere al caer con su auto de un puente por esquivar a un perro; vuelven a su casa como fantasmas, encuentran el manual para los recién fallecidos y descubren que afuera hay un desierto con gusanos de arena.",
+    "Acto 2: una familia ruidosa de la ciudad compra la casa y la madrastra quiere remodelarla; en la oficina del más allá la funcionaria les dice que asusten a los vivos; la sábana no funciona, pero la hija gótica los ve y se hace su amiga; la cena poseída al ritmo de un calipso entusiasma a la familia, que quiere lucrar con ellos; ven el anuncio del bioexorcista.",
+    "Acto 3 y final (uso interno, nunca en la voz): llaman al demonio, que siembra caos; la sesión espiritista de los vivos hace que los fantasmas se pudran; la chica acepta una boda forzada con el demonio para salvarlos; la esposa, montada en un gusano, interrumpe la boda y el gusano se lo come; vivos y muertos conviven en paz y la chica flota bailando. Al final, el demonio queda en la sala de espera."
+   ],
+   "hitos": [
+    {
+     "hito": "el auto cae al río y despiertan muertos en su sala",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "el manual para los recién fallecidos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el desierto de otro mundo tras la puerta",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "la familia nueva y la remodelación de la casa",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "la oficina del más allá y la funcionaria",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "la sábana y la chica de negro que sí los ve",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "hito": "la cena poseída y la familia que quiere venderlos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      15,
+      16
+     ]
+    },
+    {
+     "hito": "el anuncio del exorcista y el nombre tres veces",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "hito": "llamar al demonio",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      20
+     ]
+    },
+    {
+     "hito": "la sesión espiritista que los hace pudrirse",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la boda forzada",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el gusano de arena se come al demonio",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "vivos y muertos conviven al final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "exorcista": "el demonio bioexorcista; quiere salir al mundo de los vivos; traje a rayas blanco y negro, pelo verdoso desordenado, cara pálida con moho y ojeras",
+    "chica": "la hija gótica de la familia nueva; se siente sola y es la única que ve a los fantasmas; vestido negro, flequillo recto, piel pálida y cámara colgada",
+    "esposo": "el fantasma protagonista, hombre tranquilo que ama su casa; quiere echar a los vivos sin hacer daño; camisa de leñador, lentes y maqueta del pueblo"
+   },
+   "fuentes": [
+    "Wikipedia: Beetlejuice (1988), trama",
+    "búsqueda web de escenas: cena del calipso, sala de espera, gusanos de arena"
+   ],
+   "palabras_spoiler": [
+    "boda",
+    "casarse",
+    "gusano",
+    "pudren",
+    "sesión espiritista"
+   ]
+  }
  },
  "frases": [
   {

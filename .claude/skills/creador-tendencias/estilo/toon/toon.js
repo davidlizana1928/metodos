@@ -120,14 +120,15 @@ export function personaje(o, P, sem) {
   if (o.armadura) ropaExtra += Pa(`M${-an + 10},-60 C${-an},-140 ${-an + 4},-200 ${-an + 24},-226 L${an - 24},-226 C${an - 4},-200 ${an},-140 ${an - 10},-60 Q0,-30 ${-an + 10},-60Z`, o.armadura, ol(5)) + El(-an + 2, -214, 30, 22, osc(o.armadura, 0.15), ol(5)) + El(an - 2, -214, 30, 22, osc(o.armadura, 0.15), ol(5)) + Li(-30, -96, 30, -96, osc(o.armadura, 0.35), 4) + Li(-26, -74, 26, -74, osc(o.armadura, 0.35), 4) + El(-an * 0.4, -180, 12, 34, "#fff", 'opacity=".3"');
   if (o.reactor) ropaExtra += Ci(0, -168, 46, glow(o.reactor)) + Ci(0, -168, 20, "#ffffff", ol(4)) + Ci(0, -168, 26, "none", `stroke="${o.reactor}" stroke-width="6"`);
   if (o.panel) ropaExtra += R(-34, -196, 68, 56, osc(o.panel, 0.2), `rx="8" ${ol(4)}`) + Ci(-16, -178, 8, "#e23b3b") + Ci(0, -178, 8, "#3ac25a") + Ci(16, -178, 8, "#3a8ae2") + R(-22, -158, 44, 8, o.panel);
-  if (o.emblema) ropaExtra += Ci(0, -150, 40, osc(o.emblema, 0.55), ol(5)) + emblema(o.forma || "estrella", o.emblema, 0, -150, 0.95);
+  if (o.emblema) ropaExtra += o.forma === "arana" ? emblema("arana", o.emblema, 0, -158, 1.35) : Ci(0, -150, 40, osc(o.emblema, 0.55), ol(5)) + emblema(o.forma || "estrella", o.emblema, 0, -150, 0.95);
+  if (o.cuello) ropaExtra += Pa("M-78,-238 Q0,-196 78,-238 Q90,-200 58,-176 Q0,-160 -58,-176 Q-90,-200 -78,-238Z", o.cuello, ol(5)) + [-56, -28, 0, 28, 56].map((x) => Ci(x, -188 + Math.abs(x) * 0.25, 16, cla(o.cuello, 0.25))).join("");
   if (o.cinturon) ropaExtra += R(-an + 2, -44, 2 * an - 4, 24, o.cinturon, `rx="6" ${ol(4)}`) + R(-16, -46, 32, 28, "#e8c35a", `rx="4" ${ol(3)}`);
   if (o.panuelo) ropaExtra += Pa("M-34,-234 L34,-234 L0,-190Z", o.panuelo, ol(4));
   if (juguete) ropaExtra += Ci(-an + 6, -214, 12, osc(ropa, 0.3), ol(4)) + Ci(an - 6, -214, 12, osc(ropa, 0.3), ol(4)) + Li(-an + 10, -26, an - 10, -26, osc(pant, 0.35), 5) + El(-an * 0.45, -170, 14, 40, "#fff", 'opacity=".28"');
   if (robot) ropaExtra += R(-34, -190, 68, 70, osc(ropa, 0.25), `rx="8" ${ol(4)}`) + Ci(-14, -166, 7, acento) + Ci(14, -166, 7, "#ffd23f") + Li(-24, -138, 24, -138, acento, 5);
   if (o.chaleco) { const ch = (k) => Pa(`M${k * (an - 4)},10 L${k * (an - 4)},-214 L${k * 20},-214 L${k * 34},10Z`, o.chaleco, ol(5)); ropaExtra += ch(-1) + ch(1); if (o.estampado) { const pt = patron(o.estampado, o.estampadoColor || "#1a1a1a"); ropaExtra += Pa(`M${-an + 4},10 L${-an + 4},-214 L-20,-214 L-34,10Z`, pt) + Pa(`M${an - 4},10 L${an - 4},-214 L20,-214 L34,10Z`, pt); } }
   // cabeza
-  const est = o.pelo || (nino && mujer ? "coletas" : mujer ? "largo" : viejo ? "calvo" : "corto");
+  const est = (o.mascara || o.careta) && !o.pelo ? "ninguno" : o.pelo || (nino && mujer ? "coletas" : mujer ? "largo" : viejo ? "calvo" : "corto");
   const capa = "M-112,-112 C-122,-215 -40,-252 10,-246 C80,-244 124,-200 112,-112 C104,-150 90,-176 60,-186 C30,-168 -30,-166 -62,-186 C-92,-172 -106,-146 -112,-112Z";
   let atras = "", frente = "";
   if (est === "largo") { atras = Pa("M-120,-140 C-132,-262 132,-262 120,-140 L132,30 C80,56 -80,56 -132,30Z", pelo, ol(6)); frente = Pa(capa, pelo, ol(6)); }
@@ -169,14 +170,16 @@ export function personaje(o, P, sem) {
   const lagr = `<g class="lagr" style="display:none">${El(-46, -78, 9, 14, "#8fd0ff", ol(3))}${El(46, -78, 9, 14, "#8fd0ff", ol(3))}</g>`;
   const cabeza = `<g class="cab" data-b="translate(0,-236)" transform="translate(0,-236)">
     ${R(-24, -40, 48, 52, osc(piel, 0.12), ol(5))}${atras}
-    ${El(-104, -112, 22, 28, piel, ol(5))}${El(104, -112, 22, 28, piel, ol(5))}
+    ${El(-104, -112, 22, 28, o.mascara || o.careta || piel, ol(5))}${El(104, -112, 22, 28, o.mascara || o.careta || piel, ol(5))}
     ${El(0, -118, 108, 118, piel, ol(6))}${El(0, -118, 108, 118, sombraH)}${Pa("M-100,-170 Q-116,-118 -98,-66", "none", `stroke="${acento}" stroke-width="5" opacity=".7" stroke-linecap="round"`)}
     ${El(-62, -66, 18, 11, "#ff7a7a", 'opacity=".3"')}${El(62, -66, 18, 11, "#ff7a7a", 'opacity=".3"')}
     ${o.mascara ? El(0, -118, 108, 118, o.mascara) + (o.estampado ? El(0, -118, 108, 118, patron(o.estampado, o.estampadoColor || "#1a1a1a")) : "") + [-1, 1].map((k) => Pa(`M${k * 10},-140 Q${k * 70},-196 ${k * 86},-118 Q${k * 60},-96 ${k * 14},-112Z`, "#f4f6f8", ol(6))).join("") : ""}
-    ${barba}${o.antifaz ? Pa("M-100,-150 Q0,-176 100,-150 L104,-98 Q50,-86 0,-104 Q-50,-86 -104,-98Z", o.antifaz, ol(5)) : ""}${o.mascara ? "" : o.un_ojo ? G("translate(0,0) scale(1.6) translate(0,46)", ojo("I", 0)) + ceja(0, 1) : ojo("I", -40) + ojo("D", 40) + ceja(-40, 1) + ceja(40, -1)}
+    ${o.careta ? El(0, -118, 108, 118, o.careta, ol(6)) + El(-30, -170, 40, 22, "#fff", 'opacity=".18"') + (o.careta2 ? Pa("M-72,-188 Q0,-204 72,-188 L78,-112 Q62,-40 0,-22 Q-62,-40 -78,-112Z", o.careta2, ol(5)) + Li(-40, -60, 40, -60, osc(o.careta2, 0.4), 6) : Li(-34, -62, 34, -62, osc(o.careta, 0.5), 7)) : ""}
+    ${barba}${o.antifaz ? Pa("M-100,-150 Q0,-176 100,-150 L104,-98 Q50,-86 0,-104 Q-50,-86 -104,-98Z", o.antifaz, ol(5)) : ""}${o.mascara ? "" : o.un_ojo ? G("translate(0,0) scale(1.6) translate(0,46)", ojo("I", 0)) + ceja(0, 1) : ojo("I", -40) + ojo("D", 40) + (o.careta2 ? "" : ceja(-40, 1) + ceja(40, -1))}
     ${Pa("M-4,-104 Q12,-90 -2,-80", "none", `stroke="${OL}" stroke-width="5" stroke-linecap="round"`)}
-    ${rostro}<g class="boca"${o.mascara ? ' style="opacity:0"' : ""}>${robot ? R(-30, -66, 60, 22, "#2a2f38", `rx="6" ${ol(4)}`) + [-15, 0, 15].map((x) => Li(x, -64, x, -46, "#6a7380", 3)).join("") : BOCAS[emo] || BOCAS.neutral}</g><g class="bocaA" style="display:none">${El(0, -54, 18, 22, "#4a1418", ol(5))}</g>
+    ${rostro}<g class="boca"${o.mascara || o.careta ? ' style="opacity:0"' : ""}>${robot ? R(-30, -66, 60, 22, "#2a2f38", `rx="6" ${ol(4)}`) + [-15, 0, 15].map((x) => Li(x, -64, x, -46, "#6a7380", 3)).join("") : BOCAS[emo] || BOCAS.neutral}</g><g class="bocaA" style="display:none">${El(0, -54, 18, 22, "#4a1418", ol(5))}</g>
     ${frente}${lentes}${lagr}
+    ${o.yelmo ? Pa("M-118,-104 C-128,-250 128,-250 118,-104 L106,-70 L90,-150 Q0,-178 -90,-150 L-106,-70Z", o.yelmo, ol(6)) + Pa("M-16,-182 L16,-182 L10,-120 L0,-102 L-10,-120Z", osc(o.yelmo, 0.35), ol(4)) + Ci(-40, -122, 40, "none", `stroke="${osc(o.yelmo, 0.45)}" stroke-width="12"`) + Ci(40, -122, 40, "none", `stroke="${osc(o.yelmo, 0.45)}" stroke-width="12"`) + Pa("M-90,-200 Q-40,-236 20,-232", "none", `stroke="#fff" stroke-width="7" opacity=".35" stroke-linecap="round"`) : ""}
     ${casco}
   </g>`;
   const cuerpo = `<g class="tor" data-b="" transform="">
@@ -187,10 +190,16 @@ export function personaje(o, P, sem) {
     ${cabeza}${brazo("D", an + 4)}
   </g>`;
   const capaSVG = o.capa ? Pa(`M${-an - 4},-462 Q0,-476 ${an + 4},-462 L${an + 70},-30 Q${an * 0.4},-6 0,-24 Q${-an * 0.4},-6 ${-an - 70},-30Z`, o.capa, ol(6)) + Pa(`M${-an + 10},-440 L${-an - 40},-40`, "none", `stroke="${osc(o.capa, 0.3)}" stroke-width="6"`) : "";
-  const alasSVG = o.alas ? [-1, 1].map((k) => Pa(`M${k * 30},-420 L${k * (an + 190)},-470 L${k * (an + 200)},-400 L${k * (an + 120)},-330 L${k * 30},-340Z`, o.alas, ol(6)) + Li(k * (an + 40), -430, k * (an + 160), -450, osc(o.alas, 0.3), 5) + Ci(k * (an + 175), -440, 10, o.alasLuz || "#e23b3b", ol(3))).join("") : "";
+  const alasSVG = o.alas ? [-1, 1].map((k) => '<g class="ala">' + Pa(`M${k * 30},-420 L${k * (an + 190)},-470 L${k * (an + 200)},-400 L${k * (an + 120)},-330 L${k * 30},-340Z`, o.alas, ol(6)) + Li(k * (an + 40), -430, k * (an + 160), -450, osc(o.alas, 0.3), 5) + Ci(k * (an + 175), -440, 10, o.alasLuz || "#e23b3b", ol(3)) + "</g>").join("") : "";
+  const alasMecSVG = o.alasMec ? [-1, 1].map((k) => {
+    const m = o.alasMec, f = osc(m, 0.5);
+    let w = Pa(`M${k * 40},-470 L${k * 250},-640 L${k * 470},-700 L${k * 520},-660 L${k * 300},-600 L${k * 60},-430Z`, f, ol(6));
+    for (let i = 0; i < 6; i++) { const t = i / 5, x = k * (90 + t * 400), y = -500 - t * 180; w += Pa(`M${x},${y} L${x + k * 70},${y - 10} L${x + k * (40 + t * 60)},${y + 260 - t * 60} L${x + k * 4},${y + 240 - t * 50}Z`, i % 2 ? m : cla(m, 0.12), ol(5)) + Li(x + k * 20, y + 20, x + k * (30 + t * 40), y + 200 - t * 40, osc(m, 0.35), 4); }
+    return `<g class="ala">${w + Ci(k * 120, -470, 52, "#22262c", ol(6)) + Ci(k * 120, -470, 34, glow(o.alasLuz || "#cfe8ff")) + Ci(k * 120, -470, 16, o.alasLuz || "#cfe8ff", ol(3))}</g>`;  // .ala: validar_frames revisa que no tape caras
+  }).join("") : "";
   const colaSVG = o.cola ? Pa("M30,-250 C150,-250 200,-160 170,-60", "none", `stroke="${OL}" stroke-width="40" stroke-linecap="round"`) + Pa("M30,-250 C150,-250 200,-160 170,-60", "none", `stroke="${o.cola}" stroke-width="28" stroke-linecap="round"`) : "";
   const auraSVG = o.aura ? El(0, -300, 230, 360, glow(o.aura)) : "";
-  return `${auraSVG}${El(0, 0, 120, 24, "#000", 'opacity=".35"')}<g class="cad" data-b="" transform="">${capaSVG}${alasSVG}${colaSVG}${pierna("I", -34)}${pierna("D", 34)}<g transform="translate(0,-235)">${cuerpo}</g></g>`;
+  return `${auraSVG}${El(0, 0, 120, 24, "#000", 'opacity=".35"')}<g class="cad" data-b="" transform="">${capaSVG}${alasSVG}${alasMecSVG}${colaSVG}${pierna("I", -34)}${pierna("D", 34)}<g transform="translate(0,-235)">${cuerpo}</g></g>`;
 }
 
 // ángulos en grados: brazo I (izq. de pantalla) positivo = hacia afuera; brazo D negativo = hacia afuera
@@ -530,6 +539,35 @@ const LUG = {
     const main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#4a423a"], [1, "#221e1a"]])) + monton(-420, "#6a8a4a") + monton(1500, "#8a5a7a");
     return { far, mid, main, fore: nieve(r, 30, 900) + luz(540, 700, 500, "#cfe0ff", 0.25) };
   },
+  monumento(op, P, r) {
+    // explanada con el gran obelisco blanco: ventanitas del mirador arriba, anillo de banderas a rayas y una cúpula a lo lejos
+    const n = op.noche, piedra = n ? "#b8b4ac" : "#ece6da";
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 40, 500) + luna(240, 300) : sol(180, 360, "#fff0c8"));
+    far += Pa("M-800,1180 L1900,1180 L1900,1400 L-800,1400Z", n ? "#16201a" : "#7aa060") + Array.from({ length: 16 }, (_, i) => El(-760 + i * 180, 1170, 110, 70, n ? "#10180f" : "#4f7a3e")).join("")
+      + R(1320, 1060, 260, 110, n ? "#9a968e" : "#e6e0d4", ol(5)) + El(1450, 1060, 90, 70, n ? "#9a968e" : "#e6e0d4", ol(5)) + R(1440, 960, 20, 40, n ? "#9a968e" : "#e6e0d4", ol(3));
+    const ox = 700, base = PISO - 150, top = -180;
+    let mid = Pa(`M${ox - 125},${base} L${ox - 86},${top} L${ox + 86},${top} L${ox + 125},${base}Z`, piedra, ol(8))
+      + Pa(`M${ox + 10},${base} L${ox + 6},${top} L${ox + 86},${top} L${ox + 125},${base}Z`, osc(piedra, 0.12))
+      + Pa(`M${ox - 86},${top} L${ox},${top - 190} L${ox + 86},${top}Z`, cla(piedra, 0.2), ol(7))
+      + Li(ox - 125 + 20, base - 520, ox + 125 - 20, base - 520, osc(piedra, 0.18), 4)
+      + [-30, 30].map((d) => R(ox + d - 12, top + 40, 24, 40, "#1a1c22", ol(3)) + luz(ox + d, top + 60, 40, "#ffe8a0", 0.5)).join("");
+    for (let i = 0; i < 14; i++) { const x = ox - 640 + i * 98, y = base + 10; if (Math.abs(x - ox) < 150) continue;
+      mid += Li(x, y, x, y - 300, "#d8d8dc", 6) + G(`translate(${x + 3},${y - 296})`, Array.from({ length: 7 }, (_, j) => R(0, j * 10, 78, 10, j % 2 ? "#f4f4f4" : "#c8283a")).join("") + R(0, 0, 32, 40, "#2a3a7a") + R(0, 0, 78, 70, "none", ol(3))); }
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#2a3a26" : "#8ab866"], [1, n ? "#141c12" : "#4a7a3a"]])) + Pa(`M${ox - 200},${PISO - 140} L${ox + 200},${PISO - 140} L${ox + 900},2400 L${ox - 900},2400Z`, n ? "#4a4842" : "#d8ccb0", 'opacity=".9"');
+    return { far, mid, main, fore: El(-520, PISO + 160, 280, 150, n ? "#10180f" : "#3e6a34", ol(6)) + El(1640, PISO + 180, 300, 160, n ? "#10180f" : "#3e6a34", ol(6)) };
+  },
+  ferry(op, P, r) {
+    // cubierta del ferry naranja de noche: cabina con ventanas a la derecha, baranda, agua y la ciudad con la estatua de la antorcha
+    const n = op.noche !== false, nar = "#e8742a";
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 60, 500) + luna(940, 260) : sol(900, 340));
+    for (let i = 0; i < 16; i++) { const w = 70 + r() * 90, h = 160 + r() * 420, x = -760 + i * 120; far += R(x, 1080 - h, w, h + 40, n ? "#0c111c" : "#6a7a8a") + ventanas(x + 10, 1100 - h, Math.max(1, Math.floor(w / 30)), Math.floor(h / 60), 14, 22, 26, 54, r, n ? 0.5 : 0, "#ffd98a"); }
+    far += G("translate(-430,0)", R(-40, 900, 80, 180, "#3a5a52", ol(4)) + Pa("M-26,900 L-20,760 Q0,730 20,760 L26,900Z", "#5a8a7a", ol(4)) + Ci(0, 744, 18, "#5a8a7a", ol(3)) + [-1, 0, 1].map((k) => Li(k * 8, 730, k * 16, 712, "#5a8a7a", 5)).join("") + Li(18, 770, 40, 680, "#5a8a7a", 9) + Pa("M34,680 L46,680 L50,650 L30,650Z", "#5a8a7a") + luz(40, 648, 40, "#ffd06a", 0.9));
+    const mid = R(-800, 1080, 2700, 600, grad([[0, n ? "#0a1628" : "#2a6a8a"], [1, n ? "#06101c" : "#1a4a6a"]])) + Array.from({ length: 14 }, (_, i) => Li(-800, 1110 + i * 26, 1900, 1110 + i * 26, n ? "#ffd98a" : "#ffffff", 3, `opacity="${0.08 + (i % 3) * 0.05}"`)).join("")
+      + R(560, 380, 1340, 980, nar, ol(8)) + R(560, 380, 1340, 60, osc(nar, 0.3)) + R(560, 1000, 1340, 40, "#1a1a1a") + ventanas(610, 500, 12, 2, 70, 110, 104, 200, r, n ? 0.85 : 0.2, "#ffe8a0") + R(560, 320, 1340, 70, "#f0ece2", ol(6)) + Array.from({ length: 14 }, (_, i) => Li(580 + i * 96, 320, 580 + i * 96, 250, "#f0ece2", 6)).join("") + Li(560, 250, 1900, 250, "#f0ece2", 8);
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#5a6a62"], [1, "#2a3430"]])) + Array.from({ length: 12 }, (_, i) => Li(-800 + i * 250, PISO - 140, -1200 + i * 330, 2400, "#3a4440", 4)).join("") + R(-800, PISO - 60, 2700, 16, "#e8c83a") + R(-800, PISO + 260, 2700, 16, "#e8c83a");
+    const fore = Li(-800, PISO - 330, 560, PISO - 330, "#f0ece2", 14) + Li(-800, PISO - 250, 560, PISO - 250, "#f0ece2", 8) + Array.from({ length: 9 }, (_, i) => Li(-780 + i * 160, PISO - 330, -780 + i * 160, PISO - 140, "#f0ece2", 10)).join("") + Ci(-200, PISO - 420, 60, "#e8742a", ol(6)) + Ci(-200, PISO - 420, 30, "none", `stroke="#f4f4f4" stroke-width="16"`);
+    return { far, mid, main, fore };
+  },
 };
 
 // ───────────── objetos de la historia ─────────────
@@ -579,6 +617,19 @@ const PROPS = {
   incendio: { capa: "fore", f: (x) => luz(x, PISO - 100, 900, "#ff6a1a", 0.75, 'data-a="parp" data-b=""') + Array.from({ length: 9 }, (_, i) => { const fx = x - 640 + i * 160, h = 260 + ((i * 37) % 5) * 60; return Pa(`M${fx - 90},${PISO + 160} Q${fx - 60},${PISO + 160 - h * 0.6} ${fx},${PISO + 160 - h} Q${fx + 60},${PISO + 160 - h * 0.6} ${fx + 90},${PISO + 160}Z`, "#ff7a1a", anim("llama", "", `data-v="${i}"`)) + Pa(`M${fx - 50},${PISO + 160} Q${fx - 30},${PISO + 160 - h * 0.35} ${fx},${PISO + 160 - h * 0.6} Q${fx + 30},${PISO + 160 - h * 0.35} ${fx + 50},${PISO + 160}Z`, "#ffd84a", anim("llama", "", `data-v="${i + 3}"`)); }).join("") + R(x - 800, PISO + 150, 1600, 400, "#2a0e06") },
   // trineo con un saco enorme de regalos robados
   // máquina invasora de 3 patas: cabeza en cúpula, ojo rojo, tentáculos y rayo de luz
+  // cajero del banco atacado: pared de piedra, pantalla, teclado y el golpe morado de un arma alienígena
+  cajero: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, R(-260, -760, 520, 620, "#7a7066", ol(7)) + Array.from({ length: 6 }, (_, j) => Li(-260, -660 + j * 100, 260, -660 + j * 100, "#665c54", 4)).join("") + R(-280, -800, 560, 60, "#2a3a5a", ol(6))
+    + R(-120, -600, 240, 380, "#3a3e46", `rx="10" ${ol(6)}`) + R(-90, -570, 180, 110, "#3a8ad8", ol(4)) + luz(0, -515, 120, "#6ab8ff", 0.6) + Array.from({ length: 9 }, (_, i) => R(-60 + (i % 3) * 44, -430 + Math.floor(i / 3) * 36, 32, 26, "#c8ccd2", ol(2))).join("") + R(-70, -300, 140, 14, "#111")
+    + luz(150, -420, 220, "#b04aff", 0.85) + Pa("M120,-480 l40,30 l-20,10 l50,40 l-60,-20 l10,30 l-50,-50Z", "#e8c8ff", ol(3))) },
+  // escombros de la invasión: bloques, vigas torcidas y piezas de metal alienígena con vetas moradas
+  restos: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, Array.from({ length: 7 }, (_, i) => R(-300 + i * 85, -150 - (i % 3) * 50, 120, 110, i % 2 ? "#8a8478" : "#6e6a62", `transform="rotate(${(i * 29) % 50 - 25} ${-240 + i * 85} -100)" ${ol(5)}`)).join("")
+    + Li(-280, -60, -40, -330, "#9a4a2a", 22) + Li(-40, -330, 120, -260, "#9a4a2a", 22) + Pa("M40,-120 L210,-260 L300,-190 L240,-40 L80,-20Z", "#34363e", ol(6)) + Pa("M90,-80 L200,-200 M150,-40 L260,-170", "none", `stroke="#c060ff" stroke-width="7"`) + luz(190, -140, 200, "#b04aff", 0.7)) },
+  // núcleo de energía alienígena: cilindro con luz morada
+  nucleo: { capa: "main", f: (x) => G(`translate(${x},${PISO - 90})`, luz(0, -60, 260, "#b04aff", 0.95, 'data-a="parp" data-b=""') + R(-46, -140, 92, 150, "#2a2a34", `rx="14" ${ol(6)}`) + R(-30, -124, 60, 118, "#d8a0ff", `rx="10" ${ol(3)}`) + R(-50, -150, 100, 24, "#4a4a58", `rx="8" ${ol(4)}`) + R(-50, 0, 100, 24, "#4a4a58", `rx="8" ${ol(4)}`)) },
+  // esfera gris de bloques de juguete a medio armar
+  bloques: { capa: "main", f: (x) => G(`translate(${x},${PISO - 150})`, Ci(0, -120, 120, "#9aa0a8", ol(6)) + Array.from({ length: 5 }, (_, j) => Li(-110, -200 + j * 40, 110, -200 + j * 40, "#7a8088", 4)).join("") + Ci(-44, -170, 28, "#7a8088", ol(4)) + Pa("M40,-238 L120,-238 L120,-160 Q60,-180 40,-238Z", "#2a2c34", ol(4)) + R(-140, -10, 280, 20, "#6a6e76", ol(4))) },
+  // grieta luminosa que parte la cubierta en dos
+  grieta: { capa: "main", f: (x) => Pa(`M${x - 30},${PISO - 140} L${x + 20},${PISO + 60} L${x - 40},${PISO + 260} L${x + 30},${PISO + 520} L${x - 20},${PISO + 900} L${x + 120},${PISO + 900} L${x + 70},${PISO + 520} L${x + 120},${PISO + 260} L${x + 60},${PISO + 60} L${x + 90},${PISO - 140}Z`, "#06101c", ol(6)) + luz(x + 30, PISO + 200, 320, "#c070ff", 0.9) + Pa(`M${x - 10},${PISO - 140} L${x + 30},${PISO + 60} L${x - 20},${PISO + 260}`, "none", `stroke="#f0d8ff" stroke-width="8"`) },
   tripode: { capa: "mid", f: (x) => {
     const hy = PISO - 860, met = "#8a9098", osc2 = "#4a5058";
     let s = [[-420, 0], [60, 140], [380, 0]].map(([dx, dz]) => Pa(`M${x - 40 + dx * 0.15},${hy + 120} Q${x + dx * 0.7},${hy + 520} ${x + dx},${PISO - 120 - dz * 0.2}`, "none", `stroke="${OL}" stroke-width="44" stroke-linecap="round"`) + Pa(`M${x - 40 + dx * 0.15},${hy + 120} Q${x + dx * 0.7},${hy + 520} ${x + dx},${PISO - 120 - dz * 0.2}`, "none", `stroke="${osc2}" stroke-width="28" stroke-linecap="round"`)).join("");
@@ -627,7 +678,7 @@ export function crearToon(svg, spec) {
       const sc = (/^nin/.test(o.tipo) ? 0.7 : /ancian/.test(o.tipo) ? 0.94 : 1) * (o.escala || 1);
       return { o, x, sc, id: `pl${i}pj${k}`, svg: personaje(o, P, o.rol ? [...o.rol].reduce((h, c) => h * 31 + c.charCodeAt(0), 7) % 997 : i * 7 + k + (o.semilla || 0)) };  // mismo rol = mismo tono de piel en todo el video
     });
-    const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? pjs.map((p) => `<g id="${p.id}">${p.svg}</g>`).join("") + extra.sobre : ""}</g>`;
+    const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? [...pjs.slice(1), ...pjs.slice(0, 1)].map((p) => `<g id="${p.id}">${p.svg}</g>`).join("")  /* el protagonista (el primero de la lista) se dibuja al final: queda al frente */ + extra.sobre : ""}</g>`;
     const lluvia = e.lluvia ? `<g class="lluvia" data-a="lluvia" data-b="">${(() => { let s = ""; const rr = rng(77 + i); for (let k = 0; k < 170; k++) { const x = rr() * 1300 - 100, y = rr() * 1920; s += Li(x, y, x - 14, y + 60, "#b8c8e8", 3, 'opacity=".5"') + Li(x, y - 1920, x - 14, y - 1860, "#b8c8e8", 3, 'opacity=".5"'); } return s; })()}</g>` : "";
     const tinte = e.noche && !["sotano", "interrogatorio", "nave", "espacio"].includes(e.lugar) ? R(0, 0, W, H, P.a, 'opacity=".18"') : "";
     return { pl, e, pjs, html: `<g class="plano" id="pl${i}" style="display:none">${CAPAS.map(([c]) => capa(c)).join("")}<g class="pant">${lluvia}${tinte}</g></g>` };
