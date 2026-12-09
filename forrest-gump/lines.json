@@ -1,0 +1,116 @@
+[
+ {
+  "id": "l01",
+  "text": "Imagina que tu vida entera cabe en el vuelo de una pluma.",
+  "sub": "Imagina que tu vida entera cabe en el vuelo de una pluma.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ },
+ {
+  "id": "l02",
+  "text": "Se trata de Forrest Gump, de mil novecientos noventa y cuatro.",
+  "sub": "Se trata de Forrest Gump, de 1994.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95,
+  "asr": "Se trata de Forrest Gump de 1994."
+ },
+ {
+  "id": "l03",
+  "text": "Un hombre sencillo de Alabama, sentado en la parada de un autobús, le cuenta su vida a quien quiera escucharlo.",
+  "sub": "Un hombre sencillo de Alabama, sentado en la parada de un autobús, le cuenta su vida a quien quiera escucharlo.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ },
+ {
+  "id": "l04",
+  "text": "Y su vida parece imposible.",
+  "sub": "Y su vida parece imposible.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ },
+ {
+  "id": "l05",
+  "text": "Corre tanto, que termina jugando fútbol americano.",
+  "sub": "Corre tanto, que termina jugando fútbol americano.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ },
+ {
+  "id": "l06",
+  "text": "Va a la guerra de Vietnam.",
+  "sub": "Va a la guerra de Vietnam.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ },
+ {
+  "id": "l07",
+  "text": "Y juega al ping-pong al otro lado del mundo.",
+  "sub": "Y juega al ping-pong al otro lado del mundo.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ },
+ {
+  "id": "l08",
+  "text": "Sin proponérselo, se cuela en los grandes momentos de la historia de su país.",
+  "sub": "Sin proponérselo, se cuela en los grandes momentos de la historia de su país.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ },
+ {
+  "id": "l09",
+  "text": "Pero lo que de verdad lo mueve es más pequeño.",
+  "sub": "Pero lo que de verdad lo mueve es más pequeño.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ },
+ {
+  "id": "l10",
+  "text": "Un amor que no se rinde, y una lealtad que nunca pide nada a cambio.",
+  "sub": "Un amor que no se rinde, y una lealtad que nunca pide nada a cambio.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ },
+ {
+  "id": "l11",
+  "text": "Tom Jánks lo interpreta con una ternura que desarma.",
+  "sub": "Tom Hanks lo interpreta con una ternura que desarma.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95,
+  "asr": "Tom Hanks lo interpreta con una ternura que desarma."
+ },
+ {
+  "id": "l12",
+  "text": "Ganó seis premios Óscar, incluido el de mejor película.",
+  "sub": "Ganó 6 premios Óscar, incluido el de mejor película.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ },
+ {
+  "id": "l13",
+  "text": "Te hará reír, te hará llorar, y te dejará pensando en el destino.",
+  "sub": "Te hará reír, te hará llorar, y te dejará pensando en el destino.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ },
+ {
+  "id": "l14",
+  "text": "¿Destino, o casualidad? Mírala, y decide tú.",
+  "sub": "¿Destino, o casualidad? Mírala, y decide tú.",
+  "voice": "em_alex",
+  "lang": "es",
+  "speed": 0.95
+ }
+]
