@@ -1,6 +1,6 @@
 ---
 name: "creador-tendencias"
-description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (yt-viral y lo que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe su propio guion y produce el video con su estilo propio «Toon de cine» (animación 2D cartoon con los personajes y lugares de la historia en cada frase, insertos gráficos ligados al guion y validación de cada cuadro antes del render, HyperFrames, voz Alex), con yt-script, yt-package y yt-seo para gancho y empaque. Entrega el MP4 y el texto de publicación. No usa guion-pelicula, video-pelicula ni motor-toon. Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada «2 Videos YouTube»."
+description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (yt-viral y lo que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe su propio guion y produce el video con su estilo propio «Toon de cine» (animación 2D cartoon con los personajes y lugares de la historia en cada frase, insertos gráficos ligados al guion y validación de cada cuadro antes del render, HyperFrames, voz Alex), con yt-script, yt-package y yt-seo para gancho y empaque. Cualquier película o serie, de cualquier género, con el mismo nivel de detalle: conoce la obra entera, cuenta sus momentos clave sin spoiler y verifica cada dato. Entrega el MP4 y el texto de publicación. No usa guion-pelicula, video-pelicula ni motor-toon. Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada «2 Videos YouTube»."
 ---
 
 # Creador de tendencias
@@ -34,21 +34,29 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   - Cada hito se marca: **seguro** (se cuenta con detalle en sus frases), **insinuado** (solo en el «Y justo cuando…», sin revelarlo) o **spoiler** (no se cuenta). Ningún hito del tercer acto es seguro.
   - El nivel de detalle se mide: 4 hitos seguros contados o más, 2 spoilers marcados o más, y cada momento clave con un dato concreto (cifra, inserto u objeto en escena).
   - `construir.py` se detiene si falta la ficha, si un spoiler aparece en una frase o si el guion dice una palabra de `palabras_spoiler`.
-- 🧪 **Rigurosidad Marvel (y toda saga con fans atentos).** Pedido del usuario, 09-12-2026: máximo detalle y coherencia en todo el video.
+- 🧪 **Rigurosidad total, en cualquier película o serie.** Pedido del usuario, 09-12-2026: máximo detalle y coherencia en todo el video. Vale para todo género (drama, terror, comedia, suspenso, romance, animación, ciencia ficción, superhéroes, series), no solo para sagas o Marvel.
   - Cada dato de trama, cifra o escena se verifica con una fuente antes del guion (búsqueda web; máx. 6). Lo que no se confirma no entra: se cambia la frase, aunque el gancho pierda puntos.
   - Anota en `evaluacion.md` § Rigurosidad qué se verificó y qué se descartó por dudoso o por spoiler.
   - Cada personaje lleva sus rasgos de firma completos y siempre los mismos (traje, colores, accesorio, ojos), y cada escena icónica usa su lugar real: si el motor no lo tiene, se dibuja.
   - Las referencias aluden sin copiar: sin logos, nombres ni diseños exactos.
 - 🎯 **Momentos clave con detalle, sin spoiler.** Pedido del usuario, 09-12-2026: la reseña explica lo importante de la obra, no solo la premisa.
   - Antes del hilo, lista en `evaluacion.md` § Momentos clave las escenas y temas que definen la obra (la escena que todos recuerdan, el dilema del protagonista) y marca cada uno como **seguro** o **spoiler**.
-  - **Seguro:** lo que pasa en la presentación y en la mitad de la obra. Se cuenta con detalle, en 2 o 3 frases seguidas: qué pasa, qué está en juego y qué hace el protagonista. Ej.: el ferry que se parte en dos y el héroe que une las mitades con telarañas.
-  - **Spoiler:** giros, identidades reveladas, muertes, quién está detrás, el último acto y el final. No se cuenta; a lo más se insinúa en el «Y justo cuando…» sin revelarlo. Ej.: cuando la tía descubre quién es el héroe.
+  - **Seguro:** lo que pasa en la presentación y en la mitad de la obra. Se cuenta con detalle, en 2 o 3 frases seguidas: qué pasa, qué está en juego y qué hace el protagonista. Ej.: el ferry que se parte en dos y el héroe que une las mitades con telarañas (superhéroes); la cena familiar donde todos bailan poseídos (comedia de terror); la casa rodante en la esquina el día en que desaparecen las niñas (suspenso).
+  - **Spoiler:** giros, identidades reveladas, muertes, quién está detrás, el último acto y el final. No se cuenta; a lo más se insinúa en el «Y justo cuando…» sin revelarlo. Ej.: cuando la tía descubre quién es el héroe; quién se llevó a las niñas; qué pasa al llamar al demonio.
   - El **tema** de la obra (el conflicto de fondo) se dice en una frase y vuelve en la pregunta final.
   - Va en `firma`: `claves` (2 o más, cada una en 2 frases seguidas o más), `tema` y `spoilers` (lo que se omitió). `construir.py` se detiene si falta.
 - 🗺️ **El fondo es el lugar que narra la voz.** Si la voz dice aeropuerto, avión, templo o base, eso se ve: el lugar, la entrada (subir al avión, cruzar el portón) y el movimiento dentro de él. La frase siguiente sigue ahí hasta que la voz nombre otro lugar. Si el motor no tiene el lugar, se dibuja antes del render (`estilo/ESTILO.md`, final).
 - ⏱️ **Duración:** 70–90 s, 9:16. Un video de menos de 61 s no se entrega.
 
 ## 0 b. Estilo aprobado y gustos del usuario
+
+- 🎚️ **Estándar de detalle para toda obra (pedido del usuario, 09-12-2026).** El nivel del video de *Spider-Man: De regreso a casa* es el mínimo de cualquier película o serie, sea del género que sea. Siempre se mantiene:
+  - una escena por frase, en el lugar que narra la voz, con su acción y su objeto;
+  - cambio de cámara en cada frase (general, medio, primer plano, picado, contrapicado, lateral) y acercamientos o temblor en los picos de tensión;
+  - personajes con sus rasgos de firma completos e iguales en todo el video;
+  - insertos gráficos ligados a la frase (cifra, mapa, titular, documento, mensaje, lista);
+  - los hitos seguros contados con detalle, los spoilers fuera y el tema en la pregunta final;
+  - la ficha experta, los datos verificados y la revisión visual cuadro por cuadro.
 
 - 🏆 **Video patrón: *Beetlejuice* (07-12-2026), aprobado por el usuario como «el resultado que busco».** Su guion está en `estilo/patron-aprobado.json`. Cada video nuevo sigue ese nivel: «Imagina que…» con cifra concreta, hilo de causa y efecto, una escena por frase con cambio de cámara, 8 insertos ligados, personajes ficticios detallados, título completo, 75-85 s. Las referencias **suman detalles, no cambian el estilo**.
 - 📂 **Referencias:** `videos tiktok/referencias/` (videos que sube el usuario) y `referencias/GUSTOS.md` (qué le gusta de cada uno). Léelo antes de las ideas. Lo que ya se aplica en este estilo:
