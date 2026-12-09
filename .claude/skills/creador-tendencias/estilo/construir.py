@@ -219,6 +219,67 @@ def revisar_reparto(g):
     return err
 
 
+# Firma visual: lo que hace reconocible la obra sin nombrarla (lugares, personajes, objetos y escenas característicos).
+SELLO_HUMANO = {"barba", "lentes", "placa", "gorra", "gorro", "saco", "corbata", "chaleco", "casco", "sombrero", "panuelo",
+                "guantes", "botas", "cinturon", "capucha", "cicatriz", "escala"}
+
+
+def sello(o):
+    """Rasgos que distinguen a un humano de otro (además de la ropa)."""
+    r = {k for k in o if k in SELLO_HUMANO}
+    if o.get("pelo") in ("calvo", "coletas", "mono", "rizado", "ninguno", "largo"):
+        r.add("pelo")
+    if o.get("colorPelo") in ("rojo", "rubio", "blanco", "gris") or str(o.get("colorPelo", "")).startswith("#"):
+        r.add("colorPelo")
+    return r
+
+
+def revisar_firma(g, esc):
+    f = g.get("firma")
+    if not isinstance(f, dict):
+        return ["firma: falta «firma» en guion.json (lugares, personajes, objetos y escenas característicos de la obra; ver ESTILO.md § Firma visual)"]
+    err, reparto = [], {k: parse_pj(v) for k, v in (g.get("reparto") or {}).items()}
+    usados_l = {e["lugar"] for e in esc}
+    usados_p = {o.get("rol") for e in esc for o in e["personajes"]}
+    usados_o = {p["nombre"] for e in esc for p in e["props"]}
+    ins = " ".join(str(x.get("inserto", "")) for x in g["frases"]).lower()
+    lug, pjs, obj, mom = f.get("lugares") or [], f.get("personajes") or [], f.get("objetos") or [], f.get("escenas") or []
+    if len(lug) < 2:
+        err.append("firma: anota al menos 2 lugares característicos de la obra")
+    for x in lug:
+        if x not in LUGARES:
+            err.append(f"firma: el lugar «{x}» no existe en el motor: dibújalo en toon/toon.js")
+        elif x not in usados_l:
+            err.append(f"firma: el lugar característico «{x}» no aparece en ninguna escena")
+    if len(pjs) < 2:
+        err.append("firma: anota al menos 2 personajes característicos")
+    for x in pjs:
+        o = reparto.get(x)
+        if not o:
+            err.append(f"firma: «{x}» no está en el reparto")
+            continue
+        if x not in usados_p:
+            err.append(f"firma: el personaje característico «{x}» no aparece en ninguna escena")
+        if not ficticio(o) and len(sello(o)) < 2:
+            err.append(f"firma: «{x}» se parece a cualquier persona: dale al menos 2 rasgos de su personaje (peinado, barba, lentes, saco, placa, casco, cicatriz…)")
+    if not obj:
+        err.append("firma: anota al menos 1 objeto característico (objeto del motor o dato de un inserto)")
+    for x in obj:
+        if x not in usados_o and str(x).lower() not in ins:
+            err.append(f"firma: el objeto característico «{x}» no se ve (ni como objeto en una escena ni en un inserto)")
+    if len(mom) < 3:
+        err.append("firma: anota al menos 3 escenas características de la obra (frase y momento)")
+    for m in mom:
+        n = m.get("frase") if isinstance(m, dict) else None
+        if not isinstance(n, int) or not 1 <= n <= len(g["frases"]) or g["frases"][n - 1].get("titulo"):
+            err.append(f"firma: escena característica mal indicada: {m}")
+        elif not m.get("momento"):
+            err.append(f"firma: la escena de la frase {n} no dice qué momento de la obra recrea")
+    if not f.get("paleta"):
+        err.append("firma: anota la paleta de la obra (colores con que se recuerda)")
+    return err
+
+
 def escenas(g):
     """Convierte 'lugar flags | pj:pose:emoción@x>, ... | prop@x, ... | cámara [temblor]' en dicts.
     Devuelve (escenas, errores). Si una frase no trae escena, repite la anterior con otra cámara."""
@@ -560,6 +621,7 @@ def main():
     if (eg or len(ag) > 2) and "--forzar" not in a:
         sys.exit("Corrige el guion (python3 validar_guion.py guion.json) y vuelve a correr.")
     esc, errores = escenas(g)
+    errores += revisar_firma(g, esc)
     avisos = coherencia(g, esc)
     for x in errores + avisos:
         print("COHERENCIA:" if x in avisos else "ERROR:", x)
