@@ -96,7 +96,160 @@
    "la tía que descubre quién es el héroe",
    "la oferta de unirse al equipo de héroes",
    "las escenas poscréditos"
-  ]
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: tras pelear junto a los héroes en un aeropuerto de Alemania, el chico vuelve a Queens con el traje que le dio el millonario; el escolta le pide esperar la llamada; deja el decatlón, frustra a ladrones con máscaras de héroes y armas chitauri en un cajero, y su mejor amigo descubre su identidad.",
+    "Acto 2: rastrea a la banda del hombre de alas de metal, un ex contratista de rescate que perdió el contrato de limpieza ante Control de Daños; el villano lo deja caer a un lago y una armadura remota lo salva; con su amigo quita el protocolo de entrenamiento del traje; en Washington un núcleo chitauri explota en el ascensor del monumento y él salva a sus compañeros; en el ferry de Staten Island un arma lo parte en dos, el millonario lo repara y luego le quita el traje.",
+    "Acto 3 y final (uso interno, nunca en la voz): en el baile descubre que el padre de su cita es el villano, que deduce su identidad en el auto; va con su disfraz casero, el villano le derrumba un edificio encima y él se levanta solo; pelea en el avión de carga que sale de la Torre, se estrella en Coney Island y salva al villano, que va preso; rechaza unirse a los Vengadores, recupera el traje y su tía lo ve con él puesto. Post-créditos: el villano calla su identidad en prisión."
+   ],
+   "hitos": [
+    {
+     "hito": "la pelea del aeropuerto y el traje que le regala el millonario",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "el escolta le pide esperar la llamada",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "enamorado de la capitana del decatlón",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el asalto al cajero con máscaras de héroes y armas chitauri",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "el villano de alas de metal vende armas tras perder el contrato de limpieza",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "lo suelta sobre el lago y una armadura vacía lo rescata",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "su mejor amigo lo descubre en el techo de su habitación",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "el núcleo explota en el monumento de Washington y salva el ascensor",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "el ferry partido en dos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "hito": "el millonario le quita el traje: si sin él no eres nada, no deberías tenerlo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      17,
+      18
+     ]
+    },
+    {
+     "hito": "llega a casa de su cita para el baile",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      19
+     ]
+    },
+    {
+     "hito": "quién abre la puerta: el padre de su cita es el villano",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el villano deduce su identidad en el auto",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el edificio que se le derrumba encima",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la pelea en el avión de carga y el choque en la playa",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "rechaza unirse a los Vengadores y su tía lo descubre",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "arana": "héroe de 15 años de Queens; quiere probar que merece ser héroe; traje rojo con telaraña oscura, pantalón azul, araña negra en el pecho y ojos blancos grandes",
+    "blindado": "el millonario genio de la armadura roja y dorada; mentor exigente que lo frena; careta dorada, reactor azul en el pecho y guantes dorados",
+    "buitre": "ex contratista de rescate que perdió su negocio y vende armas alienígenas; alas mecánicas con turbinas, chaqueta de aviador con cuello de piel y casco con anteojos verdes",
+    "arana_casero": "el mismo héroe sin el traje del millonario; sudadera roja con capucha, gafas de natación sobre la máscara y araña pintada a mano"
+   },
+   "fuentes": [
+    "Wikipedia: Spider-Man: Homecoming (trama y producción)",
+    "prensa de estreno 2017 y búsqueda web de escenas (monumento, ferry, cajero)"
+   ],
+   "palabras_spoiler": [
+    "padre",
+    "papá",
+    "avión de carga",
+    "tía",
+    "Vengadores",
+    "derrumba",
+    "edificio"
+   ]
+  }
  },
  "frases": [
   {
@@ -117,7 +270,7 @@
    "escena": "pista | blindado:hablar:feliz@0.35<, arana:parado:feliz@-0.35> | | general"
   },
   {
-   "texto": "De vuelta en Nueva York, su guardaespaldas te pide esperar su llamada.",
+   "texto": "De vuelta en Nueva York, su escolta te pide esperar su llamada.",
    "clave": "LA LLAMADA",
    "escena": "calle | peter:telefono:triste@-0.1, guardaespaldas:hablar:neutral@-0.6 | | general",
    "kicker": "EL PROBLEMA",
@@ -155,7 +308,7 @@
   {
    "texto": "Entonces tu mejor amigo te descubre en tu habitación, caminando por el techo.",
    "clave": "TU SECRETO",
-   "escena": "dormitorio noche | amigo:sorpresa:sorpresa@0.35<, arana:flotar:miedo@-0.35 | bloques@0.85 | general",
+   "escena": "dormitorio noche | amigo:parado:sorpresa@0.45<, arana:flotar:miedo@-0.35 | bloques@0.85 | general",
    "kicker": "EL SECRETO"
   },
   {
@@ -171,7 +324,7 @@
    "inserto": "dato 169 metros"
   },
   {
-   "texto": "Entras por una ventana de arriba y atrapas con telaraña el ascensor que cae.",
+   "texto": "Entras por una ventana y atrapas con telaraña el ascensor que cae.",
    "clave": "EL ASCENSOR",
    "escena": "monumento tarde | arana:pelear:decidido@-0.1 | | primer_plano temblor"
   },
@@ -183,25 +336,25 @@
    "inserto": "titular LO PARTE EN DOS"
   },
   {
-   "texto": "Unes las dos mitades con telarañas, pero la cubierta se sigue abriendo.",
+   "texto": "Unes las mitades con telarañas, pero la cubierta se sigue abriendo.",
    "clave": "LAS MITADES",
    "escena": "ferry noche | arana:pelear:decidido@-0.15 | grieta@0.35 | medio temblor"
   },
   {
-   "texto": "El millonario llega, lo repara y, furioso, te quita el traje.",
-   "clave": "SIN TRAJE",
-   "escena": "ferry noche | blindado:senalar:enojo@0.35<, arana:parado:triste@-0.35> | grieta@0.0 | general"
+   "texto": "El millonario llega, lo repara y te mira furioso.",
+   "clave": "FURIOSO",
+   "escena": "ferry noche | blindado:hablar:enojo@0.42<, arana:parado:triste@-0.38> | grieta@0.0 | general"
   },
   {
-   "texto": "Ya en la ciudad, te dice: si sin él no eres nada, no deberías tenerlo.",
-   "clave": "SIN ÉL, NADA",
+   "texto": "En la ciudad, te quita el traje: si sin él no eres nada, no deberías tenerlo.",
+   "clave": "SIN TRAJE",
    "escena": "ciudad noche | blindado:hablar:enojo@0.35<, peter:parado:triste@-0.35> | | picado"
   },
   {
-   "texto": "En tu habitación, solo te queda tu disfraz casero: sudadera roja y gafas.",
+   "texto": "Vuelves a tu habitación y solo te queda el disfraz casero: sudadera y gafas.",
    "clave": "DISFRAZ CASERO",
    "escena": "dormitorio | arana_casero:parado:decidido@-0.1, amigo:parado:sorpresa@-0.6 | | medio",
-   "inserto": "lista sudadera roja;gafas"
+   "inserto": "lista sudadera;gafas"
   },
   {
    "texto": "Y justo cuando tocas el timbre en casa de tu cita, listo para el baile…",

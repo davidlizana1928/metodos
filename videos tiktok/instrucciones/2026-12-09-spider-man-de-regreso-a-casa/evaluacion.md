@@ -72,3 +72,19 @@ Pedido del usuario: explicar lo importante de la obra, sin spoiler.
 6. Porque el arma parte el ferry en dos, unes las mitades y el millonario te quita el traje con su lección. [ferry → ciudad]
 7. Porque solo te queda tu disfraz casero, vas igual al baile. [dormitorio]
 8. Corte: tocas el timbre de tu cita… [calle]
+
+## Ficha experta (uso interno: la voz no cuenta el final)
+- **Actos, hitos, personajes, fuentes y palabras_spoiler:** en `guion.json` → `firma.ficha`. Hay 10 hitos seguros contados, 1 insinuado (el timbre del baile) y 5 spoilers omitidos. Palabras vetadas: padre, papá, avión de carga, tía, Vengadores, derrumba, edificio.
+- **Ajuste por rigor:** el traje se lo quita en una azotea de la ciudad, no en el ferry. La frase 16 queda en «te mira furioso» y la 17 dice la frase textual: «si sin él no eres nada, no deberías tenerlo».
+
+## Revisión visual (cuadros 3)
+- Primera pasada: el inserto pisaba los subtítulos en la frase 4 (palabra larga «guardaespaldas» → «escolta») y en la 6 («enmascarados» → «con máscaras de héroes»). Además, un brazo cruzaba una cara en las frases 10 y 16 (se cambiaron las poses y la separación).
+- Reconocimiento sin título: el traje rojo con telaraña y la araña negra, el hombre de alas mecánicas y anteojos verdes, la armadura roja y dorada, el obelisco de Washington y el ferry naranja partido.
+- Momentos clave: el monumento (frases 11 a 13) y el ferry (frases 14 a 17) se entienden: qué pasa, qué está en juego y qué hace el protagonista. Ninguna imagen insinúa quién abre la puerta.
+- revisión visual: ok
+
+## Empaque (yt-package y yt-seo)
+- Ganadora (94/100 sola, 98/100 con portada): «A los 15 años tiene superpoderes y nadie lo deja ser héroe». Empatan en 94: «Con 15 años salva un ferry partido en dos y lo castigan» y «Un chico de 15 años contra un villano con alas de metal». Se descartan por largo (76/100): «Tiene 15 años, un traje de millonario y le prohíben ser héroe» y «Trepa 169 metros…».
+- Portada: SPIDER-MAN (no repite palabras de la primera línea).
+- Búsquedas objetivo: «reseña Spider-Man De regreso a casa», «película de Marvel de superhéroe adolescente», «Spider-Man Buitre ferry película».
+- Plataforma en Chile sin confirmar: el quinto hashtag es de género (#superheroes).
