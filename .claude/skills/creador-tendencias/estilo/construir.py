@@ -158,12 +158,12 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda"}
+           "muralla", "pista", "boveda", "villa", "cueva"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
-         "puerta", "sombra", "arbol", "fogata", "avion", "incendio"}
+         "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode"}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+))?([<>])?$")
 
@@ -360,6 +360,8 @@ LUGAR_REGLAS = [
     (r"carretera|autopista", ("carretera",), (), "carretera"),
     (r"\bautos?\b|al volante|conduc[eií]|manej|barranco|choque", ("carretera", "calle", "ciudad"), ("auto", "patrulla", "casa_rodante"), "el auto en la calle o la carretera"),
     (r"b[oó]veda|b[uú]nker|instalaci[oó]n secreta", ("boveda",), (), "la bóveda (lugar boveda)"),
+    (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle"), (), "el pueblo (villa o calle)"),
+    (r"\bcueva\b|monta[ñn]a|\bcima\b", ("cueva",), (), "la cueva de la montaña (lugar cueva)"),
     (r"desierto|dunas", ("desierto",), (), "el desierto (lugar desierto)"),
     (r"muralla|murall[oó]n", ("muralla",), (), "la muralla (lugar muralla)"),
     (r"oficina|despacho", ("comisaria",), (), "la oficina (lugar comisaria: escritorio y persianas)"),
@@ -372,7 +374,7 @@ LUGAR_REGLAS = [
     (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
 ]
 # Lugares que el motor todavía no dibuja: si la voz los nombra, se agregan a toon.js (LUG) antes de seguir.
-SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|monta[ñn]a|\bisla\b|selva|\bmina\b|submarino|museo|laboratorio|\bcueva\b|\bgranja\b|\bhotel\b|casino|estadio|\bcirco\b|cementerio|\bpalacio\b"
+SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|\bisla\b|selva|\bmina\b|submarino|museo|laboratorio|\bgranja\b|\bhotel\b|casino|estadio|\bcirco\b|cementerio|\bpalacio\b"
 
 
 # La voz anuncia que la acción salta a otra parte: el fondo puede cambiar sin nombrar el lugar.
@@ -398,6 +400,10 @@ REGLAS = [
     (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
     (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
     (r"\bfuego\b|incendi|llamas|\barde\b|\barda\b|en llamas", lambda e: _tiene(e, props=("fogata", "incendio")), "el fuego (objeto incendio o fogata)"),
+    (r"tr[ií]pode|m[aá]quinas? (gigantes?|de 3 patas|de tres patas)|las m[aá]quinas", lambda e: _tiene(e, props=("tripode",)), "la máquina de 3 patas (objeto tripode)"),
+    (r"trineo", lambda e: _tiene(e, props=("trineo",)), "el trineo (objeto trineo)"),
+    (r"chimenea", lambda e: _tiene(e, props=("chimenea",)), "la chimenea (objeto chimenea)"),
+    (r"[aá]rbol de navidad|arbolito", lambda e: _tiene(e, ("villa",), ("arbol_navidad",)), "el árbol de Navidad (objeto arbol_navidad o lugar villa)"),
     (r"juguete", lambda e: _tiene(e, attr="juguete"), "un personaje juguete (atributo juguete)"),
     (r"\brobot|androide|cyborg", lambda e: _tiene(e, attr="robot") or _tiene(e, attr="reactor"), "un robot (atributo robot)"),
     (r"superh[eé]roe|poderes?\b|\bh[eé]roes?\b", lambda e: any(o.get(a) for o in e["personajes"] for a in ("capa", "antifaz", "mascara", "armadura", "aura", "brillo")), "un héroe con capa, antifaz, máscara, armadura, aura o brillo"),
