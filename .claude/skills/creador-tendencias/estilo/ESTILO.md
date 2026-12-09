@@ -37,11 +37,23 @@ Va en `guion.json` como `firma` (lo revisa `construir.py` y se detiene si falta 
   "objetos": ["puerta", "fallecidos"],
   "escenas": [{"frase": 7, "momento": "el desierto de otro mundo al salir por la puerta"},
               {"frase": 15, "momento": "la cena donde todos bailan poseídos"},
-              {"frase": 18, "momento": "decir el nombre tres veces"}]
+              {"frase": 18, "momento": "decir el nombre tres veces"}],
+  "claves": [{"frases": [12, 13, 14], "momento": "asustar con una sábana y que solo la chica de negro te vea"},
+             {"frases": [15, 16], "momento": "la cena del baile poseído y la familia que quiere venderte"}],
+  "tema": "un fantasma que defiende su hogar de los vivos",
+  "spoilers": ["qué pasa al llamar al demonio", "la boda forzada", "el final"]
 }
 ```
 
 - Cada lugar de la firma aparece en alguna escena; cada personaje está en el reparto y entra en escena; cada objeto se ve como objeto o en un inserto (basta una palabra del inserto).
+
+## Momentos clave (detalle sin spoiler)
+
+La reseña explica lo importante de la obra, no solo la premisa:
+
+- **`claves`:** 2 o más momentos seguros (presentación y mitad de la obra), cada uno contado en 2 o 3 frases seguidas: qué pasa, qué está en juego y qué hace el protagonista, con su lugar y su objeto en pantalla.
+- **`tema`:** el conflicto de fondo en pocas palabras; se dice en una frase y vuelve en la pregunta final.
+- **`spoilers`:** lo que se omite a propósito (giros, identidades reveladas, muertes, el último acto, el final). A lo más se insinúa en «Y justo cuando…» sin revelarlo.
 
 ## Motores de apoyo (mismo diseño, más detalle)
 

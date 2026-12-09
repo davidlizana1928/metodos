@@ -276,6 +276,24 @@ def revisar_firma(g, esc):
             err.append(f"firma: escena característica mal indicada: {m}")
         elif not m.get("momento"):
             err.append(f"firma: la escena de la frase {n} no dice qué momento de la obra recrea")
+    # Momentos clave contados con detalle (2 frases seguidas o más cada uno), el tema y lo que se omitió por spoiler.
+    claves = f.get("claves") or []
+    if len(claves) < 2:
+        err.append("firma: anota al menos 2 «claves»: los momentos importantes de la obra contados con detalle, cada uno en 2 frases seguidas o más (ver ESTILO.md § Momentos clave)")
+    for c in claves:
+        fs = c.get("frases") if isinstance(c, dict) else None
+        if not isinstance(fs, list) or len(fs) < 2 or not all(isinstance(x, int) for x in fs):
+            err.append(f"firma: el momento clave {c} debe ocupar 2 frases seguidas o más")
+        elif fs != list(range(fs[0], fs[0] + len(fs))):
+            err.append(f"firma: el momento clave «{c.get('momento')}» debe ir en frases seguidas: {fs}")
+        elif not 1 <= fs[0] or fs[-1] > len(g["frases"]) - 1 or any(g["frases"][x - 1].get("titulo") for x in fs):
+            err.append(f"firma: el momento clave «{c.get('momento')}» cae fuera de la historia (ni el título ni la pregunta final): {fs}")
+        elif not c.get("momento"):
+            err.append(f"firma: el momento clave de las frases {fs} no dice qué momento cuenta")
+    if not str(f.get("tema") or "").strip():
+        err.append("firma: anota el «tema» de la obra (el conflicto de fondo que se explica sin spoiler)")
+    if not isinstance(f.get("spoilers"), list) or not f["spoilers"]:
+        err.append("firma: anota en «spoilers» lo que se omitió a propósito (giros, revelaciones, final)")
     if not f.get("paleta"):
         err.append("firma: anota la paleta de la obra (colores con que se recuerda)")
     return err

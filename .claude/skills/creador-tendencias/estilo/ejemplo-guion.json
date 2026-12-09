@@ -174,6 +174,31 @@
     "frase": 17,
     "momento": "los laberintos dibujados y las serpientes"
    }
+  ],
+  "claves": [
+   {
+    "frases": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "momento": "la cena de Acción de Gracias y la desaparición"
+   },
+   {
+    "frases": [
+     16,
+     17,
+     18
+    ],
+    "momento": "la investigación del detective: laberintos y serpientes"
+   }
+  ],
+  "tema": "hasta dónde llega un padre cuando la justicia no basta",
+  "spoilers": [
+   "quién se llevó a las niñas",
+   "qué hay en el sótano",
+   "el final"
   ]
  }
 }

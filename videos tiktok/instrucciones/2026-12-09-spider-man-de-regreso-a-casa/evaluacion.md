@@ -51,12 +51,24 @@ Verificado con búsqueda web (Wikipedia y prensa de 2017):
 - **Escenas:** la pelea en el aeropuerto; el asalto al cajero con máscaras de héroes; el amigo que lo descubre en el techo; trepar el obelisco; el ferry partido en dos; el traje casero.
 - Alude sin copiar: sin logos, sin nombres y sin diseños exactos (araña simplificada, placa facial simplificada, alas genéricas).
 
+## Momentos clave (detalle sin spoiler)
+Pedido del usuario: explicar lo importante de la obra, sin spoiler.
+- **Seguro, contado con detalle (frases 11-13):** el rescate en el monumento de Washington. La pieza alienígena explota, los amigos quedan en el ascensor, trepas 169 metros por fuera, entras por una ventana y atrapas el ascensor que cae.
+- **Seguro, contado con detalle (frases 14-17):** el ferry partido en dos. Unes las mitades con telarañas, la cubierta se sigue abriendo, llega el millonario y te quita el traje con su lección: «si sin él no eres nada, no deberías tenerlo».
+- **Tema:** ser héroe sin el traje (frase 17 y la pregunta final).
+- **Spoilers omitidos:**
+  - quién abre la puerta de la casa de la cita (la identidad del villano);
+  - la pelea final en el avión y la playa;
+  - la tía que descubre quién es el héroe;
+  - la oferta de unirse al equipo de héroes;
+  - las escenas poscréditos.
+
 ## Hilo (causa y efecto) [lugar]
 1. Porque peleaste junto a los héroes, el millonario te dio tu uniforme. [pista]
-2. Porque te piden esperar su llamada, vuelves a la escuela y patrullas Nueva York. [calle → aula → calle]
-3. Porque unos ladrones usan armas alienígenas, descubres al hombre con alas que las vende. [calle → ciudad]
-4. Porque lo persigues, te suelta desde lo alto y la armadura vacía te rescata. [ciudad]
-5. Porque tu amigo descubre tu secreto, juntos despiertan las funciones ocultas del traje. [dormitorio]
-6. Porque un núcleo alienígena explota en Washington, trepas el monumento para salvar a tus amigos. [monumento]
-7. Porque el arma parte el ferry en dos, el millonario te quita el traje. [ferry]
-8. Corte: con tu disfraz casero, tocas el timbre de tu cita para el baile. [dormitorio → calle]
+2. Porque te piden esperar su llamada, vuelves a la escuela. [calle → aula]
+3. Porque unos ladrones usan armas alienígenas, descubres al hombre con alas que las vende y su motivo. [ciudad]
+4. Porque lo persigues, te suelta desde lo alto y la armadura vacía te rescata; tu amigo descubre tu secreto. [ciudad → dormitorio]
+5. Porque una pieza alienígena explota en Washington, trepas el monumento y atrapas el ascensor. [monumento]
+6. Porque el arma parte el ferry en dos, unes las mitades y el millonario te quita el traje con su lección. [ferry → ciudad]
+7. Porque solo te queda tu disfraz casero, vas igual al baile. [dormitorio]
+8. Corte: tocas el timbre de tu cita… [calle]

@@ -50,25 +50,52 @@
     "momento": "la pelea en el aeropuerto junto a los héroes"
    },
    {
-    "frase": 7,
+    "frase": 6,
     "momento": "los ladrones con máscaras de héroes y armas alienígenas en el cajero"
    },
    {
+    "frase": 10,
+    "momento": "el mejor amigo lo descubre en el techo de su habitación junto a la esfera de bloques"
+   },
+   {
     "frase": 12,
-    "momento": "el mejor amigo lo descubre en el techo de su habitación y suelta la esfera de bloques"
+    "momento": "trepar el obelisco de Washington"
    },
    {
-    "frase": 15,
-    "momento": "trepar el obelisco de Washington para salvar a los del ascensor"
-   },
-   {
-    "frase": 16,
+    "frase": 14,
     "momento": "el ferry partido en dos"
    },
    {
     "frase": 18,
-    "momento": "el traje casero de sudadera roja y gafas"
+    "momento": "el disfraz casero de sudadera roja y gafas"
    }
+  ],
+  "claves": [
+   {
+    "frases": [
+     11,
+     12,
+     13
+    ],
+    "momento": "el rescate en el monumento de Washington: la explosión, la trepada de 169 metros y el ascensor que cae"
+   },
+   {
+    "frases": [
+     14,
+     15,
+     16,
+     17
+    ],
+    "momento": "el ferry partido en dos, las mitades unidas con telarañas y el millonario que le quita el traje con su lección"
+   }
+  ],
+  "tema": "ser héroe sin el traje: lo que vales sin la tecnología que te regalaron",
+  "spoilers": [
+   "quién abre la puerta de la casa de la cita (la identidad del villano)",
+   "la pelea final en el avión y la playa",
+   "la tía que descubre quién es el héroe",
+   "la oferta de unirse al equipo de héroes",
+   "las escenas poscréditos"
   ]
  },
  "frases": [
@@ -80,7 +107,7 @@
    "inserto": "dato 15 años"
   },
   {
-   "texto": "Hace poco peleaste en un aeropuerto junto a los héroes más famosos del mundo.",
+   "texto": "Hace poco peleaste en un aeropuerto junto a grandes héroes.",
    "clave": "EL AEROPUERTO",
    "escena": "pista | arana:pelear:decidido@-0.3>, blindado:pelear:decidido@0.35> | | lateral"
   },
@@ -97,17 +124,12 @@
    "inserto": "mensaje ESPERAR SU LLAMADA"
   },
   {
-   "texto": "En tu escuela de ciencias, te gusta en secreto la capitana del decatlón.",
+   "texto": "En la escuela, te gusta en secreto la capitana del decatlón.",
    "clave": "LA CAPITANA",
-   "escena": "aula | peter:parado:feliz@-0.35>, capitana:parado:feliz@0.35< | | general"
+   "escena": "aula | peter:parado:feliz@-0.35>, capitana:parado:feliz@0.35< | | medio"
   },
   {
-   "texto": "Y cada tarde recorres la ciudad deteniendo ladrones de bicicletas.",
-   "clave": "TU BARRIO",
-   "escena": "calle tarde | arana:correr:feliz@-0.3> | | lateral"
-  },
-  {
-   "texto": "Pero una noche, ladrones con máscaras de héroes asaltan un cajero con armas alienígenas.",
+   "texto": "De pronto, en la ciudad, ladrones con máscaras de héroes asaltan un cajero con armas alienígenas.",
    "clave": "EL ASALTO",
    "escena": "calle noche | arana:pelear:enojo@-0.15>, ladron:pelear:enojo@-0.6> | cajero@0.75 | general",
    "kicker": "DE PRONTO",
@@ -126,14 +148,9 @@
    "inserto": "documento SIN TRABAJO"
   },
   {
-   "texto": "Lo persigues, pero te levanta por los aires y te suelta.",
-   "clave": "EN EL AIRE",
-   "escena": "ciudad noche | buitre:flotar:enojo@0.35<, arana:miedo:miedo@-0.35 | | general temblor"
-  },
-  {
-   "texto": "Te rescata una armadura vacía: su dueño la maneja a distancia.",
-   "clave": "TE VIGILA",
-   "escena": "ciudad noche | blindado:flotar:neutral@0.35<, arana:sorpresa:sorpresa@-0.35> | | general"
+   "texto": "Lo persigues, te suelta desde lo alto y una armadura vacía te rescata.",
+   "clave": "EL RESCATE",
+   "escena": "ciudad noche | blindado:flotar:neutral@0.35<, arana:miedo:miedo@-0.35 | | general temblor"
   },
   {
    "texto": "Entonces tu mejor amigo te descubre en tu habitación, caminando por el techo.",
@@ -142,15 +159,9 @@
    "kicker": "EL SECRETO"
   },
   {
-   "texto": "Juntos hackean tu uniforme y despiertan funciones ocultas, hasta una voz.",
-   "clave": "FUNCIONES OCULTAS",
-   "escena": "dormitorio noche | arana:parado:feliz@-0.1, amigo:hablar:feliz@-0.6 | | medio",
-   "inserto": "lista funciones ocultas;una voz"
-  },
-  {
-   "texto": "En un viaje escolar a Washington, una pieza alienígena explota dentro del monumento.",
+   "texto": "En un viaje a Washington, una pieza alienígena explota dentro del monumento.",
    "clave": "WASHINGTON",
-   "escena": "monumento tarde | arana:sorpresa:sorpresa@-0.25 | nucleo@0.35 | contrapicado temblor",
+   "escena": "monumento tarde | arana:sorpresa:sorpresa@-0.25 | nucleo@0.35 | general temblor",
    "inserto": "mapa Nueva York>Washington"
   },
   {
@@ -160,6 +171,11 @@
    "inserto": "dato 169 metros"
   },
   {
+   "texto": "Entras por una ventana de arriba y atrapas con telaraña el ascensor que cae.",
+   "clave": "EL ASCENSOR",
+   "escena": "monumento tarde | arana:pelear:decidido@-0.1 | | primer_plano temblor"
+  },
+  {
    "texto": "Luego, en un ferry repleto de pasajeros, un arma del villano lo parte en dos.",
    "clave": "EL FERRY",
    "escena": "ferry noche | arana:pelear:miedo@-0.2>, buitre:flotar:enojo@-0.65 | grieta@0.45 | general temblor",
@@ -167,9 +183,19 @@
    "inserto": "titular LO PARTE EN DOS"
   },
   {
-   "texto": "El millonario llega a repararlo y, furioso, te quita el traje por desobedecer.",
+   "texto": "Unes las dos mitades con telarañas, pero la cubierta se sigue abriendo.",
+   "clave": "LAS MITADES",
+   "escena": "ferry noche | arana:pelear:decidido@-0.15 | grieta@0.35 | medio temblor"
+  },
+  {
+   "texto": "El millonario llega, lo repara y, furioso, te quita el traje.",
    "clave": "SIN TRAJE",
    "escena": "ferry noche | blindado:senalar:enojo@0.35<, arana:parado:triste@-0.35> | grieta@0.0 | general"
+  },
+  {
+   "texto": "Ya en la ciudad, te dice: si sin él no eres nada, no deberías tenerlo.",
+   "clave": "SIN ÉL, NADA",
+   "escena": "ciudad noche | blindado:hablar:enojo@0.35<, peter:parado:triste@-0.35> | | picado"
   },
   {
    "texto": "En tu habitación, solo te queda tu disfraz casero: sudadera roja y gafas.",
