@@ -1,0 +1,325 @@
+{
+ "titulo": "Al filo del mañana",
+ "anio": 2014,
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#10141a",
+  "b": "#3a4a5a",
+  "acento": "#f28a2a"
+ },
+ "reparto": {
+  "oficial": "hombre pelo=corto colorPelo=castano ropa=#4a5a3a pantalon=#3a4430 piel=#f0c6a4",
+  "soldado": "mujer pelo=corto colorPelo=rubio ropa=#4a5a3a pantalon=#3a4430 casco piel=#f3d8c4",
+  "general": "hombre pelo=corto colorPelo=gris saco=#2a3a5a ropa=#e8eef2 pantalon=#2a3a5a corbata=#1a1a1a placa piel=#e8bc96",
+  "sargento": "hombre barba colorPelo=negro pelo=corto gorra=#3a4430 ropa=#4a5a3a pantalon=#3a4430 piel=#c99a74",
+  "criatura": "hombre ficticio escala=1.15 piel=#2e3e52 pelo=ninguno ropa=#24303e pantalon=#1c2630 cola=#24303e colmillos brillo=#ff8a2a antena=#24303e aura=#f28a2a"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que mueres 300 veces y cada muerte te enseña a ganar la guerra.",
+   "clave": "300 VECES",
+   "kicker": "IMAGINA QUE…",
+   "escena": "playa noche | oficial:miedo:miedo@-0.25 | | acercar temblor"
+  },
+  {
+   "texto": "Eres un oficial que vende la guerra por televisión, pero nunca disparó un arma.",
+   "clave": "NUNCA DISPARÓ",
+   "escena": "sala dia | oficial:hablar:feliz@-0.3 | | medio"
+  },
+  {
+   "texto": "Unas criaturas imparables invaden Europa, y el ejército pierde cada batalla.",
+   "clave": "LA INVASIÓN",
+   "inserto": "titular INVADEN EUROPA",
+   "escena": "ciudad noche | criatura:pelear:enojo@0.3< | sombra@-0.8 | contrapicado temblor"
+  },
+  {
+   "texto": "Un general te ordena ir al frente, y cuando te niegas, te arresta.",
+   "clave": "ARRESTADO",
+   "kicker": "EL DETONANTE",
+   "escena": "comisaria dia | general:senalar:enojo@0.4<, oficial:sorpresa:miedo@-0.4> | | general"
+  },
+  {
+   "texto": "Al otro día despiertas en una base militar, acusado de desertor.",
+   "clave": "DESERTOR",
+   "inserto": "documento DESERTOR",
+   "escena": "calle dia | oficial:parado:miedo@-0.15, sargento:senalar:enojo@-0.6 | | general"
+  },
+  {
+   "texto": "Te lanzan a la playa sin entrenamiento, y mueres en pocos minutos.",
+   "clave": "LA PLAYA",
+   "escena": "playa dia | oficial:correr:miedo@-0.3> | sombra@0.8 | lateral temblor"
+  },
+  {
+   "texto": "Pero antes de caer, matas a una criatura distinta y su sangre te cubre.",
+   "clave": "SU SANGRE",
+   "escena": "playa dia | oficial:pelear:grito@-0.35>, criatura:pelear:enojo@0.35< | | general temblor"
+  },
+  {
+   "texto": "Entonces abres los ojos y estás otra vez en la base, el día anterior.",
+   "clave": "EL DÍA ANTERIOR",
+   "escena": "calle dia | oficial:sorpresa:sorpresa@-0.2 | | primer_plano"
+  },
+  {
+   "texto": "Cada vez que mueres, ese mismo día vuelve a empezar.",
+   "clave": "OTRA VEZ",
+   "escena": "playa noche | oficial:caminar:decidido@-0.3> | reloj@0.8 | aerea"
+  },
+  {
+   "texto": "Así encuentras a la soldado más famosa del frente, que una vez tuvo tu mismo poder.",
+   "clave": "LA SOLDADO",
+   "escena": "playa dia | soldado:parado:decidido@0.35<, oficial:hablar:sorpresa@-0.35> | | general"
+  },
+  {
+   "texto": "Ella te entrena sin piedad, y cada error termina en una muerte.",
+   "clave": "SIN PIEDAD",
+   "escena": "sala dia | soldado:senalar:enojo@-0.15, oficial:pelear:decidido@-0.6 | | orbitar"
+  },
+  {
+   "texto": "Por eso aprendes cada paso de memoria: esquivar, disparar y correr.",
+   "clave": "CADA PASO",
+   "inserto": "lista ESQUIVAR;DISPARAR;CORRER",
+   "escena": "playa dia | oficial:correr:decidido@-0.3> | | lateral"
+  },
+  {
+   "texto": "Y lo peor es que nadie te cree, salvo ella.",
+   "clave": "NADIE TE CREE",
+   "kicker": "LO PEOR",
+   "escena": "comisaria noche | oficial:hablar:triste@-0.15, general:parado:enojo@-0.6 | | general"
+  },
+  {
+   "texto": "Mientras tanto, descubres que la invasión tiene un cerebro escondido que controla todo.",
+   "clave": "EL CEREBRO",
+   "inserto": "foto EL CEREBRO",
+   "escena": "nave noche | oficial:pensar:sorpresa@-0.3 | | medio"
+  },
+  {
+   "texto": "Si lo destruyen, la guerra termina para siempre.",
+   "clave": "PARA SIEMPRE",
+   "inserto": "dato 1 cerebro",
+   "escena": "nave noche | oficial:parado:decidido@0.0, soldado:parado:decidido@-0.45 | | general"
+  },
+  {
+   "texto": "Pero tu poder también tiene un límite, y no sabes cuándo se acaba.",
+   "clave": "EL LÍMITE",
+   "escena": "playa noche | oficial:pensar:miedo@-0.2 | | primer_plano"
+  },
+  {
+   "texto": "Y justo cuando por fin sabes dónde se esconde…",
+   "clave": "EL ESCONDITE",
+   "escena": "ciudad noche | criatura:gritar:enojo@0.2< | sombra@0.8 | acercar temblor"
+  },
+  {
+   "texto": "Se trata de Al filo del mañana, acción y ciencia ficción que no te suelta.",
+   "titulo": true,
+   "escena": "playa noche | oficial:parado:decidido@-0.3, soldado:parado:decidido@0.3 | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿morirías mil veces para salvar a todos?",
+   "clave": "¿LO HARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "playa noche | oficial:pensar:decidido@-0.2 | | medio"
+  }
+ ],
+ "firma": {
+  "paleta": "gris acero, azul militar y naranja de explosión",
+  "lugares": [
+   "playa",
+   "nave"
+  ],
+  "personajes": [
+   "soldado",
+   "criatura"
+  ],
+  "objetos": [
+   "reloj",
+   "sombra"
+  ],
+  "escenas": [
+   {
+    "frase": 6,
+    "momento": "el desembarco en la playa sin entrenamiento"
+   },
+   {
+    "frase": 8,
+    "momento": "despertar otra vez en la base, el día anterior"
+   },
+   {
+    "frase": 11,
+    "momento": "el entrenamiento sin piedad con la soldado"
+   },
+   {
+    "frase": 14,
+    "momento": "el cerebro que controla la invasión"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     6,
+     7,
+     8
+    ],
+    "momento": "el desembarco: muere en minutos, mata a una criatura distinta, su sangre lo cubre y despierta el día anterior"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12
+    ],
+    "momento": "la soldado más famosa lo entrena y cada error termina en una muerte"
+   }
+  ],
+  "tema": "el valor se aprende muriendo y volviendo a intentar",
+  "spoilers": [
+   "cómo pierde el poder",
+   "dónde está de verdad el cerebro",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un oficial de relaciones públicas que vende la guerra contra unos alienígenas se niega a ir al frente; el general lo arresta, despierta en una base acusado de desertor y lo lanzan al desembarco en una playa, donde muere matando a una criatura distinta cuya sangre lo cubre.",
+    "Acto 2: despierta el día anterior y entiende que cada muerte reinicia el día; encuentra a la soldado más famosa del frente, que tuvo ese poder, y ella lo entrena sin piedad; descubren que la invasión tiene un cerebro que los controla y siguen sus visiones, hasta descubrir que es una trampa y que una transfusión le quita el poder.",
+    "Acto 3 y final (uso interno, nunca en la voz): sin poder, convencen a su escuadrón de ir a París, donde el cerebro está bajo el museo del Louvre; casi todos mueren y él se sacrifica con granadas para destruirlo; la sangre del cerebro lo reinicia más atrás en el tiempo, la invasión queda derrotada y él busca a la soldado, que no lo conoce."
+   ],
+   "hitos": [
+    {
+     "hito": "el oficial que vende la guerra y nunca disparó",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "la invasión que gana cada batalla",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "arrestado y acusado de desertor",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "el desembarco y la sangre de la criatura",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "el día que vuelve a empezar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "el entrenamiento con la soldado famosa",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "nadie le cree salvo ella",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "el cerebro que controla la invasión",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14,
+      15
+     ]
+    },
+    {
+     "hito": "el poder tiene un límite",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "saben dónde se esconde el cerebro",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      17
+     ]
+    },
+    {
+     "hito": "una transfusión le quita el poder",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el cerebro está bajo un museo de París",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el sacrificio con granadas",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el reinicio final y la soldado que no lo conoce",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "oficial": "oficial de propaganda cobarde que nunca combatió; quiere sobrevivir y aprende a pelear; uniforme verde oliva, pelo castaño corto y cara de susto",
+    "soldado": "la soldado más famosa del frente, que ya tuvo el poder de reiniciar; quiere ganar la guerra; rubia, armadura pesada y mirada dura",
+    "criatura": "invasor alienígena veloz y feroz que gana cada batalla; quiere arrasar Europa; cuerpo oscuro de tentáculos y ojos naranjos brillantes"
+   },
+   "fuentes": [
+    "Wikipedia: Edge of Tomorrow (2014), trama",
+    "búsqueda web de escenas: desembarco en la playa, entrenamiento, el Omega"
+   ],
+   "palabras_spoiler": [
+    "transfusión",
+    "Louvre",
+    "París",
+    "granadas",
+    "sacrifica"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "accion",
+    "ciencia_ficcion"
+   ],
+   "tono": "bélico, tenso, repetitivo y con humor seco",
+   "gancho": "yt-script",
+   "por_que": "es acción bélica con una regla de ciencia ficción: el bucle pide temblor y planos de batalla, y la regla del día que vuelve pide planos amplios y aéreos que muestren la escala"
+  }
+ }
+}

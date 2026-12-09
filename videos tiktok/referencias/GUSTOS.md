@@ -125,3 +125,16 @@ Plantilla:
 - **Popularidad de búsqueda de «películas»:** 18,5 mil, global, últimos 7 días (curva entre 5.500 y 22 mil). Hay 1.215 creadores que también publicaron sobre el tema.
 - **Consejo que da TikTok a creadores:** elige un tema que te interese; empieza con una introducción que muestre tu estilo único; elige títulos y miniaturas que representen fielmente tu contenido.
 - **Canal de referencia (@rec_peliseries, «Series y películas»):** 65 siguiendo, 3 seguidores, 360 me gusta. Bio: «Reseñas de películas sin spoilers · Imagina que… · Cine narrado con IA». Sus videos son miniaturas de la sala de cine con el título en un cartel: *El juego del calamar*, *El renacido*, *Logan*, *Bohemian Rhapsody*, *Perdida*, *Gravedad*, *Sueño de fuga*, *Intocable*, *The Discovery*. Las vistas visibles van de 27 a 365.
+
+## ref11 · 2026-12-09-ref11.mp4 · 09-12-2026
+- Video propio del canal: *Al filo del mañana* (08-12-2026), estilo Toon de cine. **Con *Beetlejuice*, es el de más vistas: el usuario lo fija como segundo patrón** (`estilo/patron-aprobado-2.json`).
+- Medición: 73,6 s, 576×1024 (descarga de TikTok), 19 frases, 230 palabras (~3,1 por segundo), un plano por frase (~3,8 s), 5 insertos (titular, documento, lista, foto, dato), kickers IMAGINA QUE… / EL DETONANTE / LO PEOR / SI FUERAS TÚ. Más escenas de día que de noche; temblor en las batallas.
+- Qué retiene (compartido con *Beetlejuice*):
+  - la cifra imposible en los primeros 2 s («300 VECES»);
+  - una regla del mundo clara (cada vez que mueres, el día vuelve), explicada antes de usarla;
+  - el protagonista ancla, siempre igual y reaccionando;
+  - una lista de reglas en inserto («esquivar; disparar; correr»);
+  - una escalada sin relleno;
+  - el corte en una acción a punto de pasar;
+  - un dilema final de sí o no («¿morirías mil veces para salvar a todos?»).
+- Pasa al estilo como: `SKILL.md` §0 b «Qué retiene en los 2 patrones» y el aviso de `validar_guion.py` si la primera frase no trae una cifra.

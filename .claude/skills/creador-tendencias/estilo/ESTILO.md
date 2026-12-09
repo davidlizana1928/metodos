@@ -1,6 +1,6 @@
 # Estilo «Toon de cine» · v4 (07-12-2026)
 
-Estilo propio de `creador-tendencias`. Cada frase del guion es un **plano de animación 2D cartoon** que muestra lo que narra Alex: los personajes de la historia, en el lugar de la historia, con los objetos clave de la trama. Encima va la palabra clave, los subtítulos palabra a palabra y la tarjeta del título (sin cambios desde v1: funcionan). Sin material de las películas ni caras de actores: todo se dibuja en código.
+Estilo propio de `creador-tendencias`. Cada frase del guion es un **plano de animación 2D cartoon** que muestra lo que narra Alex: los personajes de la historia, en el lugar de la historia, con los objetos clave de la trama. Encima va la palabra clave, los subtítulos palabra a palabra y la tarjeta del título (sin cambios desde v1: funcionan). Nada literal de las películas (fotogramas, pósters, logos, música, nombres) ni caras de actores: todo se dibuja en código y alude a la obra con el máximo detalle (vestuario, colores, objetos, lugares, escenas icónicas) hasta que se reconozca. La luz, la hora, el clima, los colores y los elementos gráficos de cada plano siguen al lugar y al momento que narra la voz.
 
 - **Motor:** `toon/toon.js` (SVG). Personajes de trazo grueso, ojos grandes, sombreado suave y un borde de luz del color de acento. Lugares en 4 capas con paralaje (fondo, medio, principal, primer plano) para que la cámara tenga profundidad.
 - **Video:** HyperFrames (`construir.py`), dibujado con `hf-seek`, determinista.

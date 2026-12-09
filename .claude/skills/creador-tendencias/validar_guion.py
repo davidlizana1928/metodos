@@ -5,9 +5,10 @@
     python3 validar_guion.py <carpeta>/guion.json --json
 
 Revisa:
-1. Estructura del formato fijo y en orden: «Imagina que…» → detonante → escalada → «Y justo cuando…» →
+1. Estructura de la reseña, en orden: «Imagina que…» → detonante → escalada → «Y justo cuando…» →
    «Se trata de <título>» → «Si fueras tú, ¿…?».
-2. Largo: 215-280 palabras; frases de 16 palabras o menos.
+2. Largo: 195-470 palabras (61-150 s; objetivo 195-230, 65-70 s); frases de 16 palabras o menos; cifra en la
+   primera frase; sin pedir interacción a cambio de algo.
 3. Repeticiones: frases casi iguales, misma palabra de arranque seguida, palabras de contenido
    repetidas, palabras clave o kickers repetidos.
 4. Hilo: el «tú» no se pierde más de 3 frases seguidas, hay conectores de causa y tiempo, cada
@@ -128,8 +129,19 @@ def validar(g):
 
     # 2. largo
     total = sum(len(palabras(t)) for t in tx)
-    if not 215 <= total <= 280:
-        E.append(f"el guion tiene {total} palabras; debe tener 215-280")
+    # Duración (pedido del usuario, 09-12-2026): mínimo 61 s y máximo 150 s; objetivo 65-70 s (~195-230 palabras con Alex).
+    # La calidad manda: un guion más largo se acepta si la obra lo necesita, con aviso.
+    if total < 195:
+        E.append(f"el guion tiene {total} palabras; con menos de 195 la voz no llega a 61 s")
+    elif total > 470:
+        E.append(f"el guion tiene {total} palabras; con más de 470 la voz pasa de 150 s")
+    elif total > 250:
+        A.append(f"el guion tiene {total} palabras (~{round(total / 3.25)} s): el objetivo es 65-70 s (195-230 palabras); alarga solo si la obra lo necesita")
+    if tx and not numeros(low[0]):
+        A.append("la primera frase no trae una cifra concreta: los 2 videos patrón la dicen en los primeros 2 s («125 años», «300 veces»)")
+    for i, t in enumerate(low):
+        if re.search(r"\b(dale like|like si|comenta (y|si)|s[ií]gueme (y|para)|comparte si|guarda (este|el) video)\b", t):
+            E.append(f"frase {i + 1} pide interacción a cambio de algo: solo preguntas abiertas y reales")
     for i, t in enumerate(tx):
         k = len(palabras(t))
         if k > 18:
