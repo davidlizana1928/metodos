@@ -1,0 +1,171 @@
+{
+ "titulo": "La guerra de los mundos",
+ "anio": 2005,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#0e0e10",
+  "b": "#2a2a30",
+  "acento": "#e83a2a"
+ },
+ "reparto": {
+  "padre": "hombre pelo=corto colorPelo=castano saco=#3a2a22 guantes=#5a4a3a ropa=#6a7a8a pantalon=#2a2e3a",
+  "hijo": "nino escala=1.15 pelo=corto colorPelo=castano gorra=#1e2a4a ropa=#7a3a3a pantalon=#2a2e3a",
+  "hija": "nina pelo=largo colorPelo=rubio ropa=#e8a8c8 pantalon=#6a5a7a",
+  "exesposa": "mujer pelo=largo colorPelo=castano lentes ropa=#c8b8a8 pantalon=#4a4a5a",
+  "vecino": "hombre pelo=calvo barba ropa=#5a6a4a pantalon=#3a3a3a",
+  "vecina": "mujer pelo=mono colorPelo=negro ropa=#a85a4a pantalon=#3a3a4a",
+  "extrano": "hombre pelo=rizado colorPelo=negro barba lentes ropa=#6a6a5a pantalon=#3a3a32",
+  "soldado": "hombre casco=#4a5a3a chaleco=#4a5a3a ropa=#5a6a4a pantalon=#4a5a3a botas=#2a2a22"
+ },
+ "firma": {
+  "paleta": "gris ceniza, noche y rojo del rayo invasor",
+  "lugares": [
+   "calle",
+   "carretera",
+   "sotano",
+   "ciudad"
+  ],
+  "personajes": [
+   "padre",
+   "hija",
+   "hijo"
+  ],
+  "objetos": [
+   "tripode",
+   "auto"
+  ],
+  "escenas": [
+   {
+    "frase": 6,
+    "momento": "la máquina de 3 patas que sale del suelo"
+   },
+   {
+    "frase": 7,
+    "momento": "el rayo que convierte a la gente en polvo"
+   },
+   {
+    "frase": 10,
+    "momento": "la multitud que roba el único auto"
+   },
+   {
+    "frase": 14,
+    "momento": "el brazo metálico que busca en el sótano"
+   },
+   {
+    "frase": 16,
+    "momento": "la jaula colgando de la máquina"
+   }
+  ]
+ },
+ "frases": [
+  {
+   "texto": "Imagina que en 1 día tu ciudad desaparece y solo te quedan tus 2 hijos.",
+   "clave": "TU CIUDAD",
+   "escena": "ciudad noche | padre:miedo:miedo@-0.1, hija:miedo:miedo@-0.55 | tripode@0.45 | acercar temblor",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "dato 2 hijos"
+  },
+  {
+   "texto": "Eres un padre divorciado, y tus hijos casi no te respetan.",
+   "clave": "SIN RESPETO",
+   "escena": "calle | hijo:parado:enojo@0.35<, padre:hablar:neutral@-0.35> | | general"
+  },
+  {
+   "texto": "Ese fin de semana, tu exesposa te los deja mientras ella se va de viaje.",
+   "clave": "EL FIN DE SEMANA",
+   "escena": "calle | exesposa:hablar:neutral@0.35<, padre:parado:triste@-0.35> | auto@0.85 | general"
+  },
+  {
+   "texto": "De pronto, una tormenta extraña lanza 26 rayos que caen en el mismo punto.",
+   "clave": "LOS RAYOS",
+   "escena": "calle noche | padre:sorpresa:sorpresa@-0.2 | | contrapicado temblor",
+   "kicker": "DE PRONTO",
+   "inserto": "dato 26 rayos"
+  },
+  {
+   "texto": "Corres a ver qué pasa y el suelo se parte en dos frente a todos.",
+   "clave": "EL SUELO",
+   "escena": "calle noche | padre:correr:miedo@-0.25>, vecino:miedo:miedo@0.4< | | general temblor"
+  },
+  {
+   "texto": "Lo peor es que de la tierra sale una máquina gigante de 3 patas.",
+   "clave": "3 PATAS",
+   "escena": "calle noche | padre:miedo:miedo@-0.35 | tripode@0.3 | contrapicado temblor",
+   "kicker": "LO PEOR"
+  },
+  {
+   "texto": "Con un rayo de luz, convierte en polvo a cada persona que toca.",
+   "clave": "POLVO",
+   "escena": "calle noche | vecina:gritar:grito@0.35<, padre:correr:miedo@-0.45> | tripode@0.4 | general temblor",
+   "inserto": "titular CONVIERTE EN POLVO"
+  },
+  {
+   "texto": "Huyes cubierto de ceniza, tomas a tus hijos y robas el único auto que funciona.",
+   "clave": "EL ÚNICO AUTO",
+   "escena": "calle noche | padre:correr:decidido@-0.3>, hija:correr:miedo@-0.7> | auto@0.55 | lateral",
+   "inserto": "documento EL ÚNICO AUTO"
+  },
+  {
+   "texto": "Manejas toda la noche por la carretera, buscando un lugar seguro lejos del ataque.",
+   "clave": "LA HUIDA",
+   "escena": "carretera noche | padre:sentado:decidido@-0.1 | auto@0.0 | lateral"
+  },
+  {
+   "texto": "Pero en el camino, una multitud desesperada te arranca el auto a la fuerza.",
+   "clave": "LA MULTITUD",
+   "escena": "carretera noche | vecino:pelear:enojo@0.35<, padre:pelear:miedo@-0.35> | auto@0.8 | general temblor",
+   "kicker": "EL CAOS"
+  },
+  {
+   "texto": "Tu hijo mayor se escapa para unirse a los soldados que pelean contra las máquinas.",
+   "clave": "TU HIJO",
+   "escena": "carretera noche | hijo:correr:decidido@-0.2>, soldado:parado:decidido@0.4< | tripode@0.85 | general",
+   "inserto": "mensaje UNIRSE A LOS SOLDADOS"
+  },
+  {
+   "texto": "Ahora estás solo con tu hija, escondidos en el sótano de un desconocido.",
+   "clave": "EL SÓTANO",
+   "escena": "sotano | hija:miedo:miedo@-0.15, padre:agachado:miedo@-0.55, extrano:parado:neutral@0.4< | | general",
+   "inserto": "foto UN DESCONOCIDO"
+  },
+  {
+   "texto": "Pero ese hombre pierde la cabeza y sus gritos pueden delatarte.",
+   "clave": "LOS GRITOS",
+   "escena": "sotano | extrano:gritar:grito@0.35<, padre:miedo:miedo@-0.35> | | medio"
+  },
+  {
+   "texto": "Entonces un brazo metálico entra al sótano buscando cualquier rastro de vida.",
+   "clave": "EL BRAZO",
+   "escena": "sotano | padre:agachado:miedo@-0.3 | sombra@0.6 | medio",
+   "kicker": "EL MIEDO"
+  },
+  {
+   "texto": "Contienes la respiración mientras pasa a centímetros de la cara de tu hija.",
+   "clave": "NO RESPIRES",
+   "escena": "sotano | hija:miedo:miedo@0.1, padre:agachado:miedo@-0.45 | sombra@0.7 | primer_plano"
+  },
+  {
+   "texto": "Al salir, uno de esos gigantes te atrapa junto a tu hija en una jaula.",
+   "clave": "LA JAULA",
+   "escena": "calle | padre:miedo:miedo@-0.35, hija:llorar:miedo@-0.7 | tripode@0.35 | contrapicado temblor"
+  },
+  {
+   "texto": "Y justo cuando empieza a arrastrarte hacia su interior…",
+   "clave": "SU INTERIOR",
+   "escena": "calle | padre:gritar:grito@-0.3 | tripode@0.25 | acercar temblor",
+   "kicker": "Y JUSTO…"
+  },
+  {
+   "texto": "Se trata de La guerra de los mundos, ciencia ficción que no te suelta.",
+   "titulo": true,
+   "escena": "ciudad noche | padre:parado:decidido@-0.35, hija:parado:miedo@-0.7 | tripode@0.4 | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿cruzarías un país en ruinas solo para salvar a tus hijos?",
+   "clave": "¿LO HARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "carretera noche | padre:pensar:decidido@-0.1 | | medio"
+  }
+ ]
+}
