@@ -108,7 +108,7 @@ def construir(txt, i, a, dd, P):
                   + f'<text id="{n}d" x="158" y="200" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="70" fill="{A}">{h(s)}</text>'
                   + f'<rect x="40" y="246" width="236" height="14" rx="7" fill="#ffffff" opacity=".15"/>'
                   + f'<rect id="{n}b" x="40" y="246" width="236" height="14" rx="7" fill="{A}"/>')
-        baja = max(30, int(dd * 900))
+        baja = min(max(30, int(dd * 900)), max(1, s // 4))   # nunca baja de cero: con 20:00 descuenta un cuarto
         js.append(f'(() => {{ const o = {{v: {s}}}, el = document.getElementById("{n}d"); '
                   f'tl.to(o, {{v: {s - baja}, duration: {dd - .3:.3f}, ease: "none", onUpdate: () => {{ const v = Math.round(o.v); '
                   f'el.textContent = String(Math.floor(v / 3600)).padStart(2, "0") + ":" + String(Math.floor(v % 3600 / 60)).padStart(2, "0") + ":" + String(v % 60).padStart(2, "0"); }} }}, {t0:.3f}); }})();')
