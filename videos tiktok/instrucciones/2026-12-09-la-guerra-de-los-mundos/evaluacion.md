@@ -52,3 +52,12 @@ Ronda 1: máx. 47. Ronda 2:
 5. Porque tu hijo quiere pelear, se va con los soldados y te quedas solo con tu hija. [carretera → sótano]
 6. Porque el desconocido grita, el brazo de la máquina los busca en el sótano. [sotano]
 7. Corte: al salir, la máquina te atrapa y te arrastra a su interior. [calle]
+
+## Revisión visual
+- 19 frases, 0 errores tras ajustar f07, f08, f11, f12 y f14 (insertos que tapaban caras, brazo cruzando la cara de la hija, sombra del brazo metálico fuera de cuadro).
+- Objeto nuevo en el motor: `tripode` (máquina de 3 patas con cúpula, ojo rojo, tentáculos y rayo). Se bajó la cabeza para que la cúpula y el ojo rojo entren en cuadro.
+- Título completo, claves legibles, lugar y objeto coherentes con lo que narra cada frase; los secundarios no quedan cortados en el borde.
+- revisión visual: ok
+
+## Empaque (yt-package)
+- Título: «En 1 día su ciudad desaparece y solo le quedan sus 2 hijos» · portada «INVASIÓN» · 98/100 (con el título completo en la portada bajaba a 84 por tener 5 palabras).

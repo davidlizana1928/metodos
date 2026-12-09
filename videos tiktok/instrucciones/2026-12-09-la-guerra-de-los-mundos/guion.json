@@ -103,7 +103,7 @@
   {
    "texto": "Huyes cubierto de ceniza, tomas a tus hijos y robas el único auto que funciona.",
    "clave": "EL ÚNICO AUTO",
-   "escena": "calle noche | padre:correr:decidido@-0.4>, hija:correr:miedo@-0.75> | auto@0.45 | general",
+   "escena": "calle noche | padre:caminar:decidido@-0.3>, hija:correr:miedo@-0.75> | auto@0.45 | general",
    "inserto": "documento EL ÚNICO AUTO"
   },
   {
@@ -126,8 +126,7 @@
   {
    "texto": "Ahora estás solo con tu hija, escondidos en el sótano de un desconocido.",
    "clave": "EL SÓTANO",
-   "escena": "sotano | hija:miedo:miedo@0.05, padre:agachado:miedo@-0.3, extrano:parado:neutral@-0.65> | | general",
-   "inserto": "foto UN DESCONOCIDO"
+   "escena": "sotano | padre:agachado:miedo@-0.3, hija:miedo:miedo@-0.65, extrano:parado:neutral@0.4< | | general"
   },
   {
    "texto": "Pero ese hombre pierde la cabeza y sus gritos pueden delatarte.",
