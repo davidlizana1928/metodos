@@ -190,12 +190,12 @@ export function personaje(o, P, sem) {
     ${cabeza}${brazo("D", an + 4)}
   </g>`;
   const capaSVG = o.capa ? Pa(`M${-an - 4},-462 Q0,-476 ${an + 4},-462 L${an + 70},-30 Q${an * 0.4},-6 0,-24 Q${-an * 0.4},-6 ${-an - 70},-30Z`, o.capa, ol(6)) + Pa(`M${-an + 10},-440 L${-an - 40},-40`, "none", `stroke="${osc(o.capa, 0.3)}" stroke-width="6"`) : "";
-  const alasSVG = o.alas ? [-1, 1].map((k) => Pa(`M${k * 30},-420 L${k * (an + 190)},-470 L${k * (an + 200)},-400 L${k * (an + 120)},-330 L${k * 30},-340Z`, o.alas, ol(6)) + Li(k * (an + 40), -430, k * (an + 160), -450, osc(o.alas, 0.3), 5) + Ci(k * (an + 175), -440, 10, o.alasLuz || "#e23b3b", ol(3))).join("") : "";
+  const alasSVG = o.alas ? [-1, 1].map((k) => '<g class="ala">' + Pa(`M${k * 30},-420 L${k * (an + 190)},-470 L${k * (an + 200)},-400 L${k * (an + 120)},-330 L${k * 30},-340Z`, o.alas, ol(6)) + Li(k * (an + 40), -430, k * (an + 160), -450, osc(o.alas, 0.3), 5) + Ci(k * (an + 175), -440, 10, o.alasLuz || "#e23b3b", ol(3)) + "</g>").join("") : "";
   const alasMecSVG = o.alasMec ? [-1, 1].map((k) => {
     const m = o.alasMec, f = osc(m, 0.5);
     let w = Pa(`M${k * 40},-470 L${k * 250},-640 L${k * 470},-700 L${k * 520},-660 L${k * 300},-600 L${k * 60},-430Z`, f, ol(6));
     for (let i = 0; i < 6; i++) { const t = i / 5, x = k * (90 + t * 400), y = -500 - t * 180; w += Pa(`M${x},${y} L${x + k * 70},${y - 10} L${x + k * (40 + t * 60)},${y + 260 - t * 60} L${x + k * 4},${y + 240 - t * 50}Z`, i % 2 ? m : cla(m, 0.12), ol(5)) + Li(x + k * 20, y + 20, x + k * (30 + t * 40), y + 200 - t * 40, osc(m, 0.35), 4); }
-    return w + Ci(k * 120, -470, 52, "#22262c", ol(6)) + Ci(k * 120, -470, 34, glow(o.alasLuz || "#cfe8ff")) + Ci(k * 120, -470, 16, o.alasLuz || "#cfe8ff", ol(3));
+    return `<g class="ala">${w + Ci(k * 120, -470, 52, "#22262c", ol(6)) + Ci(k * 120, -470, 34, glow(o.alasLuz || "#cfe8ff")) + Ci(k * 120, -470, 16, o.alasLuz || "#cfe8ff", ol(3))}</g>`;  // .ala: validar_frames revisa que no tape caras
   }).join("") : "";
   const colaSVG = o.cola ? Pa("M30,-250 C150,-250 200,-160 170,-60", "none", `stroke="${OL}" stroke-width="40" stroke-linecap="round"`) + Pa("M30,-250 C150,-250 200,-160 170,-60", "none", `stroke="${o.cola}" stroke-width="28" stroke-linecap="round"`) : "";
   const auraSVG = o.aura ? El(0, -300, 230, 360, glow(o.aura)) : "";
