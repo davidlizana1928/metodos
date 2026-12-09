@@ -97,13 +97,13 @@
   {
    "texto": "Con un rayo de luz, convierte en polvo a cada persona que toca.",
    "clave": "POLVO",
-   "escena": "calle noche | vecina:gritar:grito@0.35<, padre:correr:miedo@-0.45> | tripode@0.4 | general temblor",
+   "escena": "calle noche | padre:correr:miedo@-0.15>, vecina:gritar:grito@-0.6 | tripode@0.4 | general temblor",
    "inserto": "titular CONVIERTE EN POLVO"
   },
   {
    "texto": "Huyes cubierto de ceniza, tomas a tus hijos y robas el único auto que funciona.",
    "clave": "EL ÚNICO AUTO",
-   "escena": "calle noche | padre:correr:decidido@-0.3>, hija:correr:miedo@-0.7> | auto@0.55 | lateral",
+   "escena": "calle noche | padre:correr:decidido@-0.4>, hija:correr:miedo@-0.75> | auto@0.45 | general",
    "inserto": "documento EL ÚNICO AUTO"
   },
   {
@@ -120,13 +120,13 @@
   {
    "texto": "Tu hijo mayor se escapa para unirse a los soldados que pelean contra las máquinas.",
    "clave": "TU HIJO",
-   "escena": "carretera noche | hijo:correr:decidido@-0.2>, soldado:parado:decidido@0.4< | tripode@0.85 | general",
+   "escena": "carretera noche | hijo:correr:decidido@-0.15>, soldado:parado:decidido@-0.6> | tripode@0.75 | general",
    "inserto": "mensaje UNIRSE A LOS SOLDADOS"
   },
   {
    "texto": "Ahora estás solo con tu hija, escondidos en el sótano de un desconocido.",
    "clave": "EL SÓTANO",
-   "escena": "sotano | hija:miedo:miedo@-0.15, padre:agachado:miedo@-0.55, extrano:parado:neutral@0.4< | | general",
+   "escena": "sotano | hija:miedo:miedo@0.05, padre:agachado:miedo@-0.3, extrano:parado:neutral@-0.65> | | general",
    "inserto": "foto UN DESCONOCIDO"
   },
   {
@@ -137,7 +137,7 @@
   {
    "texto": "Entonces un brazo metálico entra al sótano buscando cualquier rastro de vida.",
    "clave": "EL BRAZO",
-   "escena": "sotano | padre:agachado:miedo@-0.3 | sombra@0.6 | medio",
+   "escena": "sotano | padre:agachado:miedo@-0.35 | sombra@0.35 | medio",
    "kicker": "EL MIEDO"
   },
   {

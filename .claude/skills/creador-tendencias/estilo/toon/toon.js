@@ -580,7 +580,7 @@ const PROPS = {
   // trineo con un saco enorme de regalos robados
   // máquina invasora de 3 patas: cabeza en cúpula, ojo rojo, tentáculos y rayo de luz
   tripode: { capa: "mid", f: (x) => {
-    const hy = PISO - 1250, met = "#8a9098", osc2 = "#4a5058";
+    const hy = PISO - 860, met = "#8a9098", osc2 = "#4a5058";
     let s = [[-420, 0], [60, 140], [380, 0]].map(([dx, dz]) => Pa(`M${x - 40 + dx * 0.15},${hy + 120} Q${x + dx * 0.7},${hy + 520} ${x + dx},${PISO - 120 - dz * 0.2}`, "none", `stroke="${OL}" stroke-width="44" stroke-linecap="round"`) + Pa(`M${x - 40 + dx * 0.15},${hy + 120} Q${x + dx * 0.7},${hy + 520} ${x + dx},${PISO - 120 - dz * 0.2}`, "none", `stroke="${osc2}" stroke-width="28" stroke-linecap="round"`)).join("");
     s += Pa(`M${x - 300},${hy} Q${x - 260},${hy - 220} ${x},${hy - 240} Q${x + 300},${hy - 220} ${x + 340},${hy - 20} Q${x + 200},${hy + 150} ${x},${hy + 150} Q${x - 220},${hy + 140} ${x - 300},${hy}Z`, met, ol(8));
     s += Pa(`M${x - 240},${hy - 40} Q${x},${hy - 120} ${x + 280},${hy - 40}`, "none", `stroke="#b8c0c8" stroke-width="10"`);
