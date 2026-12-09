@@ -578,6 +578,16 @@ const PROPS = {
   // muro de llamas a lo ancho del piso, centrado en x (algo arde: incendio, explosión, fuego que avanza)
   incendio: { capa: "fore", f: (x) => luz(x, PISO - 100, 900, "#ff6a1a", 0.75, 'data-a="parp" data-b=""') + Array.from({ length: 9 }, (_, i) => { const fx = x - 640 + i * 160, h = 260 + ((i * 37) % 5) * 60; return Pa(`M${fx - 90},${PISO + 160} Q${fx - 60},${PISO + 160 - h * 0.6} ${fx},${PISO + 160 - h} Q${fx + 60},${PISO + 160 - h * 0.6} ${fx + 90},${PISO + 160}Z`, "#ff7a1a", anim("llama", "", `data-v="${i}"`)) + Pa(`M${fx - 50},${PISO + 160} Q${fx - 30},${PISO + 160 - h * 0.35} ${fx},${PISO + 160 - h * 0.6} Q${fx + 30},${PISO + 160 - h * 0.35} ${fx + 50},${PISO + 160}Z`, "#ffd84a", anim("llama", "", `data-v="${i + 3}"`)); }).join("") + R(x - 800, PISO + 150, 1600, 400, "#2a0e06") },
   // trineo con un saco enorme de regalos robados
+  // máquina invasora de 3 patas: cabeza en cúpula, ojo rojo, tentáculos y rayo de luz
+  tripode: { capa: "mid", f: (x) => {
+    const hy = PISO - 1250, met = "#8a9098", osc2 = "#4a5058";
+    let s = [[-420, 0], [60, 140], [380, 0]].map(([dx, dz]) => Pa(`M${x - 40 + dx * 0.15},${hy + 120} Q${x + dx * 0.7},${hy + 520} ${x + dx},${PISO - 120 - dz * 0.2}`, "none", `stroke="${OL}" stroke-width="44" stroke-linecap="round"`) + Pa(`M${x - 40 + dx * 0.15},${hy + 120} Q${x + dx * 0.7},${hy + 520} ${x + dx},${PISO - 120 - dz * 0.2}`, "none", `stroke="${osc2}" stroke-width="28" stroke-linecap="round"`)).join("");
+    s += Pa(`M${x - 300},${hy} Q${x - 260},${hy - 220} ${x},${hy - 240} Q${x + 300},${hy - 220} ${x + 340},${hy - 20} Q${x + 200},${hy + 150} ${x},${hy + 150} Q${x - 220},${hy + 140} ${x - 300},${hy}Z`, met, ol(8));
+    s += Pa(`M${x - 240},${hy - 40} Q${x},${hy - 120} ${x + 280},${hy - 40}`, "none", `stroke="#b8c0c8" stroke-width="10"`);
+    s += El(x + 170, hy + 30, 70, 36, "#ff2a2a", ol(5)) + luz(x + 170, hy + 30, 160, "#ff3a2a", 0.9, 'data-a="parp" data-b=""');
+    s += [-120, -40, 40].map((dx) => Pa(`M${x + dx},${hy + 140} q-30,120 20,220 q40,80 -10,160`, "none", `stroke="${OL}" stroke-width="16" stroke-linecap="round"`)).join("");
+    return s + Pa(`M${x + 170},${hy + 60} L${x + 520},${PISO} L${x - 60},${PISO}Z`, "#ff5a3a", 'opacity=".18"');
+  } },
   trineo: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, Pa("M-300,-40 L260,-40 Q340,-40 340,-120 L340,-160 L300,-160 L300,-110 Q300,-80 260,-80 L-300,-80Z", "#8a2a2a", ol(6)) + Pa("M-320,0 L300,0 Q380,0 380,-60", "none", `stroke="${OL}" stroke-width="12" stroke-linecap="round"`) + Li(-220, -40, -220, 0, OL, 10) + Li(180, -40, 180, 0, OL, 10)
     + Pa("M-260,-80 Q-300,-420 -40,-460 Q220,-420 180,-80Z", "#a8a090", ol(6)) + Pa("M-60,-450 q20,-60 60,-40", "none", `stroke="${OL}" stroke-width="8"`) + R(-200, -260, 90, 80, "#ff3a3a", ol(4)) + R(-60, -300, 80, 90, "#3aa8ff", ol(4)) + R(60, -230, 80, 70, "#ffd84a", ol(4))) },
   arbol_navidad: { capa: "mid", f: (x) => arbolNavidad(x, PISO - 120, 560) },
