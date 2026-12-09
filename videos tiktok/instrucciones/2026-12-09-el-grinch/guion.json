@@ -1,0 +1,173 @@
+{
+ "titulo": "El Grinch",
+ "anio": 2000,
+ "tipo": "película",
+ "animo": "comedia",
+ "paleta": {
+  "a": "#0e1a12",
+  "b": "#1e3a26",
+  "acento": "#e8302a"
+ },
+ "reparto": {
+  "grinch": "hombre ficticio pelaje=#5a9a32 piel=#6aaa3a brillo=#f4e04a colmillos ropa=#5a9a32 pantalon=#4a8a2a",
+  "grinch_santa": "hombre ficticio pelaje=#5a9a32 piel=#6aaa3a brillo=#f4e04a colmillos ropa=#c0282a pantalon=#c0282a gorro=#c0282a cinturon=#1a1a1a botas=#1a1a1a",
+  "perro": "nino ficticio escala=0.6 orejas=perro orejasColor=#6a4a2a hocico pelaje=#a8865a cola=#a8865a ropa=#a8865a pantalon=#a8865a",
+  "perro_reno": "nino ficticio escala=0.6 orejas=perro orejasColor=#6a4a2a hocico pelaje=#a8865a cola=#a8865a cuernos=#6a4a2a ropa=#a8865a pantalon=#a8865a",
+  "nina": "nina pelo=coletas colorPelo=rubio ropa=#e86a8a pantalon=#c84a6a",
+  "alcalde": "hombre pelo=rizado colorPelo=#2a1a1a saco=#7a2a4a corbata=#e8c84a ropa=#f0e8d8 pantalon=#3a2a3a",
+  "vecino": "hombre pelo=corto colorPelo=gris lentes gorro=#2a7a3a ropa=#c84a3a pantalon=#3a3a5a",
+  "vecina": "mujer pelo=mono colorPelo=rojo gorro=#e8e8f0 ropa=#4a8ac8 pantalon=#2a3a5a",
+  "companero": "nino pelo=corto colorPelo=rubio gorra=#3a5aa8 ropa=#c8a83a pantalon=#2a2a3a",
+  "nino": "nino ficticio pelaje=#5a9a32 piel=#6aaa3a brillo=#f4e04a colmillos ropa=#3a6aa8 pantalon=#2a3a5a"
+ },
+ "firma": {
+  "paleta": "verde peludo, rojo Santa y blanco nieve",
+  "lugares": [
+   "villa",
+   "cueva",
+   "sala"
+  ],
+  "personajes": [
+   "grinch",
+   "grinch_santa",
+   "perro_reno",
+   "nina"
+  ],
+  "objetos": [
+   "trineo",
+   "chimenea",
+   "arbol_navidad"
+  ],
+  "escenas": [
+   {
+    "frase": 2,
+    "momento": "la criatura verde sola en su cueva de la montaña"
+   },
+   {
+    "frase": 12,
+    "momento": "el traje de Santa y el perro disfrazado de reno"
+   },
+   {
+    "frase": 14,
+    "momento": "bajar por la chimenea y llevarse el árbol y los regalos"
+   },
+   {
+    "frase": 15,
+    "momento": "la niña de coletas que lo descubre junto al árbol"
+   },
+   {
+    "frase": 17,
+    "momento": "el trineo cargado al borde del precipicio"
+   }
+  ]
+ },
+ "frases": [
+  {
+   "texto": "Imagina que te disfrazas de Santa y en 1 noche robas la Navidad de todo un pueblo.",
+   "clave": "LA NAVIDAD",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "dato 1 noche",
+   "escena": "villa noche | grinch_santa:caminar:feliz@-0.25> | trineo@0.55 | acercar"
+  },
+  {
+   "texto": "Eres verde, peludo, y vives solo en una cueva en la cima de una montaña.",
+   "clave": "VERDE Y PELUDO",
+   "escena": "cueva | grinch:sentado:enojo@-0.1 | | medio"
+  },
+  {
+   "texto": "Tu única compañía es un perrito fiel que hace todo lo que le pides.",
+   "clave": "TU PERRO",
+   "escena": "cueva | grinch:hablar:neutral@-0.1, perro:parado:feliz@-0.6 | | general"
+  },
+  {
+   "texto": "Abajo, en el pueblo, todos celebran unas fiestas que tú odias con toda el alma.",
+   "clave": "LAS FIESTAS",
+   "escena": "villa | vecina:parado:feliz@0.3<, vecino:caminar:feliz@-0.35> | | general"
+  },
+  {
+   "texto": "Las odias porque de niño, en la escuela, todos se burlaron de ti.",
+   "clave": "LAS BURLAS",
+   "kicker": "EL ORIGEN",
+   "escena": "aula | nino:llorar:triste@-0.25, companero:senalar:feliz@0.4< | | general"
+  },
+  {
+   "texto": "Pero un día, en la villa, una niña curiosa decide que nadie merece pasar diciembre solo.",
+   "clave": "LA NIÑA",
+   "escena": "villa | nina:pensar:feliz@-0.1 | | medio"
+  },
+  {
+   "texto": "Ella sube hasta tu cueva y te invita a la gran fiesta como invitado de honor.",
+   "clave": "LA INVITACIÓN",
+   "inserto": "documento INVITADO",
+   "escena": "cueva | nina:hablar:feliz@0.35<, grinch:sorpresa:sorpresa@-0.35> | | general"
+  },
+  {
+   "texto": "Contra todo pronóstico, aceptas y bajas a la plaza con tu mejor sonrisa.",
+   "clave": "ACEPTAS",
+   "escena": "villa | grinch:caminar:feliz@-0.25> | | lateral"
+  },
+  {
+   "texto": "Lo peor es que el alcalde, que te humillaba desde pequeño, te ridiculiza frente a todos.",
+   "clave": "EL ALCALDE",
+   "kicker": "LO PEOR",
+   "escena": "villa | alcalde:senalar:feliz@0.35<, grinch:parado:triste@-0.35> | | general"
+  },
+  {
+   "texto": "Furioso, pierdes el control y arruinas la fiesta delante de todos los vecinos.",
+   "clave": "FURIOSO",
+   "inserto": "titular ARRUINAS LA FIESTA",
+   "escena": "villa | grinch:gritar:grito@-0.1, vecina:miedo:miedo@-0.6 | | medio temblor"
+  },
+  {
+   "texto": "De vuelta en tu cueva, tienes una idea malvada: robarles hasta el último regalo.",
+   "clave": "LA IDEA",
+   "kicker": "EL PLAN",
+   "escena": "cueva noche | grinch:pensar:decidido@-0.1 | | primer_plano"
+  },
+  {
+   "texto": "Coses un traje rojo de Santa y disfrazas a tu perro de reno.",
+   "clave": "EL DISFRAZ",
+   "inserto": "lista traje rojo;perro de reno",
+   "escena": "cueva noche | grinch_santa:parado:feliz@-0.1, perro_reno:parado:miedo@-0.6 | | general"
+  },
+  {
+   "texto": "Esa noche bajas con tu trineo mientras todos duermen.",
+   "clave": "EL TRINEO",
+   "escena": "villa noche | grinch_santa:caminar:decidido@-0.35>, perro_reno:caminar:miedo@-0.75> | trineo@0.45 | lateral"
+  },
+  {
+   "texto": "Entras por las chimeneas y te llevas regalos, adornos, árboles y hasta el pavo.",
+   "clave": "EL ROBO",
+   "inserto": "lista regalos;adornos;el pavo",
+   "escena": "sala noche | grinch_santa:buscar:feliz@-0.3 | chimenea@0.4 | medio"
+  },
+  {
+   "texto": "Pero en la última sala, una niña despierta y te descubre junto a su arbolito.",
+   "clave": "TE DESCUBRE",
+   "kicker": "DE PRONTO",
+   "escena": "sala noche | nina:sorpresa:sorpresa@0.35<, grinch_santa:miedo:miedo@-0.35> | arbol_navidad@0.0 | general"
+  },
+  {
+   "texto": "Al amanecer, con todo robado, arrastras el trineo hasta la cima.",
+   "clave": "LA CIMA",
+   "escena": "cueva | grinch_santa:caminar:decidido@-0.35> | trineo@0.4 | lateral"
+  },
+  {
+   "texto": "Y justo cuando estás a punto de lanzar la Navidad entera por el precipicio…",
+   "clave": "EL PRECIPICIO",
+   "kicker": "Y JUSTO…",
+   "escena": "cueva | grinch_santa:pelear:grito@-0.3 | trineo@0.4 | acercar temblor"
+  },
+  {
+   "texto": "Se trata de El Grinch, una comedia navideña que todos deberían ver en diciembre.",
+   "titulo": true,
+   "escena": "villa noche | grinch:parado:feliz@-0.3, perro:parado:feliz@-0.75 | arbol_navidad@0.45 | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿le devolverías los regalos al pueblo que se burló de ti?",
+   "clave": "¿LOS DEVOLVERÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "villa noche | grinch:pensar:triste@-0.1 | | medio"
+  }
+ ]
+}
