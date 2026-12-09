@@ -1,0 +1,14 @@
+Forrest Gump · reseña sin spoilers (corto en acuarela, 66 s, 9:16)
+
+Imagen: todo dibujado en código para este corto (acuarela procedural).
+  No se usan fotogramas, rostros ni parecidos de actores, logos ni la banda sonora original.
+Voz: Kokoro TTS (voz em_alex), modelo bajo licencia Apache-2.0.
+Música: partitura original sintetizada (guitarra nailon, contrabajo pizzicato, kalimba
+  modelados físicamente con core/audio/pluck.py). Efectos y ambientes sintetizados.
+Tipografías (SIL Open Font License 1.1, vía @fontsource):
+  Caveat · Cormorant Garamond · IBM Plex Mono
+Herramientas: biblioteca de estilos Lemo-Opuscar (estilo Watercolor Brush), Chromium, ffmpeg.
+
+"Forrest Gump" (1994) es una obra de sus titulares. Este corto es una reseña/crítica
+independiente; los nombres se citan solo con fines informativos.
+El usuario es responsable del uso y publicación de este material.
