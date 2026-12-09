@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
-"""Genera los 12 fondos del carrusel con Gemini en una sola ejecución.
+"""Genera los 12 fondos del carrusel en una sola ejecución (gratis con Cloudflare).
 
 Uso:
-  python3 generar_fondos.py prompts.json fondos/ [--solo 03,07] [--rehacer]
+  python3 generar_fondos.py prompts.json fondos/ [--motor cloudflare|gemini] [--solo 03,07] [--rehacer]
+
+Motores:
+- cloudflare (por defecto, gratis): Workers AI, modelo FLUX.2 klein 4B.
+  Cuenta gratis de Cloudflare: 10.000 neuronas al día (~300 por imagen, sobra para 12).
+  Token: secreto de red del entorno (host api.cloudflare.com, Authorization: Bearer).
+  ID de cuenta: variable CF_ACCOUNT_ID o archivo cloudflare_account_id junto a este script.
+- gemini (pago por imagen): ver más abajo.
 
 prompts.json:
 {
@@ -44,6 +51,74 @@ REGLAS = (
     " No text, no letters, no logos, no watermarks, no recognizable actors or famous characters,"
     " no weapons pointed at people, no blood. Vertical 9:16."
 )
+
+
+CF_MODELO = os.environ.get("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-2-klein-4b")
+CF_TAMANOS = [(1088, 1920), (768, 1344)]
+
+
+def cuenta_cf():
+    c = os.environ.get("CF_ACCOUNT_ID")
+    f = Path(__file__).resolve().parent / "cloudflare_account_id"
+    if not c and f.exists():
+        c = f.read_text().strip()
+    if not c:
+        raise SystemExit("Falta el ID de cuenta de Cloudflare (CF_ACCOUNT_ID o archivo cloudflare_account_id).")
+    return c
+
+
+def multipart(campos):
+    limite = "----carrusel" + base64.b16encode(os.urandom(8)).decode()
+    cuerpo = b""
+    for nombre, valor in campos:
+        cuerpo += f"--{limite}\r\n".encode()
+        if isinstance(valor, bytes):
+            cuerpo += (f'Content-Disposition: form-data; name="{nombre}"; filename="{nombre}.png"\r\n'
+                       "Content-Type: image/png\r\n\r\n").encode() + valor + b"\r\n"
+        else:
+            cuerpo += f'Content-Disposition: form-data; name="{nombre}"\r\n\r\n{valor}\r\n'.encode()
+    cuerpo += f"--{limite}--\r\n".encode()
+    return cuerpo, f"multipart/form-data; boundary={limite}"
+
+
+def referencia_512(ruta):
+    """La referencia de FLUX.2 en Cloudflare debe medir 512x512 o menos."""
+    from io import BytesIO
+    from PIL import Image
+    im = Image.open(ruta).convert("RGB")
+    im.thumbnail((512, 512))
+    b = BytesIO()
+    im.save(b, "PNG")
+    return b.getvalue()
+
+
+def generar_cf(texto, ref):
+    url = f"https://api.cloudflare.com/client/v4/accounts/{cuenta_cf()}/ai/run/{CF_MODELO}"
+    ultimo = None
+    for w, h in CF_TAMANOS:
+        for intento in range(3):
+            campos = [("prompt", texto), ("width", str(w)), ("height", str(h))]
+            if ref:
+                campos.append(("input_image_0", ref))
+            cuerpo, tipo = multipart(campos)
+            req = urllib.request.Request(url, data=cuerpo, headers={
+                "Content-Type": tipo,
+                "Authorization": "Bearer " + os.environ.get("CF_API_TOKEN", "proxy-inyecta-el-token")})
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    datos = json.load(r)
+                return base64.b64decode(datos["result"]["image"]), f"{CF_MODELO} {w}x{h}"
+            except urllib.error.HTTPError as e:
+                ultimo = f"HTTP {e.code} {e.read().decode()[:300]}"
+                if e.code in (401, 403):
+                    raise SystemExit("Cloudflare rechazó el token: " + ultimo)
+                if e.code == 429:
+                    raise SystemExit("Se acabó el cupo gratis de hoy (se renueva a las 00:00 UTC): " + ultimo)
+                if e.code >= 500:
+                    time.sleep(8 * (intento + 1))
+                    continue
+                break   # 400: probar el siguiente tamaño
+    raise SystemExit("Cloudflare no generó la imagen: " + str(ultimo))
 
 
 def llamar(modelo, partes):
@@ -98,6 +173,7 @@ def main():
     if "--solo" in sys.argv:
         solo = {s.zfill(2) for s in sys.argv[sys.argv.index("--solo") + 1].split(",")}
     rehacer = "--rehacer" in sys.argv
+    motor = sys.argv[sys.argv.index("--motor") + 1] if "--motor" in sys.argv else "cloudflare"
 
     imgs = cfg["imagenes"]
     portada = salida / imgs[0]["archivo"]
@@ -110,6 +186,15 @@ def main():
             print("ya existe", destino)
             continue
         texto = cfg["estilo"] + " Scene: " + it["escena"] + REGLAS
+        if motor == "cloudflare":
+            ref = referencia_512(portada) if i > 0 and portada.exists() else None
+            if ref:
+                texto = ("Match the painting style, colors and lighting of the reference image;"
+                         " do not copy its content. " + texto)
+            datos, modelo = generar_cf(texto, ref)
+            destino.write_bytes(datos)
+            print(f"{destino}  ({modelo})")
+            continue
         partes = []
         if i > 0 and portada.exists():
             partes.append({"inlineData": {"mimeType": "image/png",

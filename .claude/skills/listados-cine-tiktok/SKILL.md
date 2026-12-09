@@ -58,10 +58,14 @@ Genera un carrusel de fotos con un listado de películas para la misma cuenta de
   `Moody painterly digital matte painting with soft visible brushwork, dense teal-green atmospheric haze, muted palette with mustard-yellow and crimson accents, dramatic volumetric light. Vertical 9:16 composition. Scene: [...]. The band from 30% to 55% of the image height is calm hazy sky with no important detail, reserved for text added later. No text, no letters, no logos, no watermarks, no recognizable people, no weapons.`
 
 ### Generadores (en orden de preferencia)
-0. **Gemini (un solo paso, recomendado).** Escribir `prompts.json` (formato en la cabecera de `generar_fondos.py`) y ejecutar:
+0. **Cloudflare Workers AI (gratis, un solo paso, recomendado).** Escribir `prompts.json` (formato en la cabecera de `generar_fondos.py`) y ejecutar:
    `python3 .claude/skills/listados-cine-tiktok/generar_fondos.py prompts.json fondos/`
-   Genera la portada y la usa como referencia de estilo para las otras 11. Para rehacer solo algunas: `--solo 03,07`.
-   Requiere una clave de Google AI Studio con facturación activa, guardada como secreto de red del entorno (host `generativelanguage.googleapis.com`, encabezado `x-goog-api-key`). Si responde 401/403, la clave falta o no tiene facturación: avisar al usuario y seguir con el siguiente generador.
+   - Modelo FLUX.2 klein 4B. Genera la portada y la usa como referencia de estilo para las otras 11. Para rehacer solo algunas: `--solo 03,07`.
+   - Cuenta gratis de Cloudflare: 10.000 neuronas al día, se renuevan a las 00:00 UTC. Un carrusel de 12 imágenes usa unas 4.000.
+   - Token de API con permiso «Workers AI», guardado como secreto de red del entorno (host `api.cloudflare.com`, Bearer). ID de cuenta en `CF_ACCOUNT_ID` o en el archivo `cloudflare_account_id` junto al script (no se sube a git).
+   - Si el cupo del día se acaba (error 429), seguir con el siguiente generador o esperar al día siguiente.
+   - `freellmapi` y `OmniRoute` usan estos mismos cupos gratis por detrás; no hacen falta como intermediarios.
+0b. **Gemini (pago por imagen, solo si el usuario lo aprueba):** `--motor gemini`. Requiere clave de Google AI Studio con facturación, como secreto de red (host `generativelanguage.googleapis.com`, encabezado `x-goog-api-key`).
 1. **ElevenLabs** (`creative_create_flow`, `creative_add_flow_node` con `gpt-image-2.5-sunburst`, `aspect_ratio` «9:16», `resolution` «2K», luego `creative_run_flow_nodes` con `generations_count` 1). Si el plan gratis llega a su límite diario (error `free_tier_image_limit_reached`), seguir con el siguiente.
 2. **Canva** (`generate-image` con `aspectRatio` `PORTRAIT_9_16`). Lanzar de a 3 o 4 trabajos; si alguno falla por límite, reintentar ese solo.
 3. Si ninguno tiene cupo, entregar los prompts en el guion para generarlos después y avisar al usuario.
