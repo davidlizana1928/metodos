@@ -205,6 +205,15 @@
     "pudren",
     "sesión espiritista"
    ]
+  },
+  "tratamiento": {
+   "genero": [
+    "comedia",
+    "terror"
+   ],
+   "tono": "macabro, absurdo y travieso, con humor negro",
+   "gancho": "yt-script",
+   "por_que": "es una comedia con fantasmas: el miedo se usa para el chiste, así que conviven la noche y los primeros planos del terror con los planos medios y las situaciones absurdas de la comedia"
   }
  },
  "frases": [
