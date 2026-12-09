@@ -55,6 +55,31 @@ La reseña explica lo importante de la obra, no solo la premisa:
 - **`tema`:** el conflicto de fondo en pocas palabras; se dice en una frase y vuelve en la pregunta final.
 - **`spoilers`:** lo que se omite a propósito (giros, identidades reveladas, muertes, el último acto, el final). A lo más se insinúa en «Y justo cuando…» sin revelarlo.
 
+## Ficha experta (conocer la obra entera, contar sin spoiler)
+
+Va en `firma.ficha`. Es de uso interno: demuestra que se conoce la obra completa y decide qué se cuenta.
+
+```json
+"ficha": {
+  "actos": ["Acto 1: …", "Acto 2: …", "Acto 3 y final (uso interno, nunca en la voz): …"],
+  "hitos": [
+    {"hito": "el ferry partido en dos", "acto": 2, "tipo": "seguro", "frases": [14, 15, 16]},
+    {"hito": "llega a casa de su cita para el baile", "acto": 3, "tipo": "insinuado", "frases": [19]},
+    {"hito": "quién abre la puerta", "acto": 3, "tipo": "spoiler", "frases": []}
+  ],
+  "personajes": {"buitre": "quién es, qué quiere y sus rasgos de firma (10 palabras o más)"},
+  "fuentes": ["Wikipedia: …", "prensa: …"],
+  "palabras_spoiler": ["padre", "tía", "Vengadores"]
+}
+```
+
+- **`actos`:** 3, de 15 palabras o más cada uno, el final incluido.
+- **`hitos`:** 6 o más, de principio a fin. **Seguro:** primer y segundo acto, con sus frases (4 o más). **Insinuado:** solo en la frase «Y justo cuando…». **Spoiler:** sin frases (2 o más). Ningún hito del acto 3 es seguro.
+- **`personajes`:** cada personaje de `firma.personajes`, con los mismos rasgos que lleva en el `reparto`.
+- **`palabras_spoiler`:** 3 o más; `construir.py` las busca en voz, claves e insertos y se detiene si aparece una.
+- Cada momento de `claves` necesita un detalle concreto: una cifra, un inserto o un objeto en la escena.
+- Ejemplos completos: `patron-aprobado.json` (Beetlejuice) y `ejemplo-guion.json` (Prisioneros).
+
 ## Motores de apoyo (mismo diseño, más detalle)
 
 El estilo sigue siendo el Toon de cine. Estas skills ayudan a dibujar mejor lo característico de cada obra:

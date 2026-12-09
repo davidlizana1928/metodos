@@ -29,6 +29,11 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
 - 🎞️ **Sin material de las obras** (derechos de autor): ni escenas, ni pósters, ni logos, ni música de la película. El video es tipografía, luz y sonido propios.
 - 🧾 **Sin nombres de personas reales** (actores, directores) ni de personajes en la voz o en pantalla; un personaje icónico se describe. Los nombres de personajes solo pueden ir en la descripción.
 - 🎭 **Se reconoce la obra sin nombrarla.** Lugares, personajes, objetos y escenas característicos de la película o serie, con su paleta, aludiendo sin copiar (`firma` en `guion.json`; ver `estilo/ESTILO.md` § Firma visual).
+- 🎓 **Experto en la obra, de principio a fin.** Pedido del usuario, 09-12-2026: quien hace la reseña conoce la película o serie completa, final incluido, para saber de qué habla; la voz nunca lo cuenta.
+  - Antes del hilo, arma la **ficha experta** (`firma.ficha` en `guion.json` y § Ficha experta en `evaluacion.md`): los 3 actos con el final, 6 hitos o más de principio a fin, cada personaje de la firma descrito (quién es, qué quiere, rasgos de firma), 2 fuentes o más y las palabras que delatan el giro.
+  - Cada hito se marca: **seguro** (se cuenta con detalle en sus frases), **insinuado** (solo en el «Y justo cuando…», sin revelarlo) o **spoiler** (no se cuenta). Ningún hito del tercer acto es seguro.
+  - El nivel de detalle se mide: 4 hitos seguros contados o más, 2 spoilers marcados o más, y cada momento clave con un dato concreto (cifra, inserto u objeto en escena).
+  - `construir.py` se detiene si falta la ficha, si un spoiler aparece en una frase o si el guion dice una palabra de `palabras_spoiler`.
 - 🧪 **Rigurosidad Marvel (y toda saga con fans atentos).** Pedido del usuario, 09-12-2026: máximo detalle y coherencia en todo el video.
   - Cada dato de trama, cifra o escena se verifica con una fuente antes del guion (búsqueda web; máx. 6). Lo que no se confirma no entra: se cambia la frase, aunque el gancho pierda puntos.
   - Anota en `evaluacion.md` § Rigurosidad qué se verificó y qué se descartó por dudoso o por spoiler.
@@ -115,6 +120,7 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
 Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpeta>`).
 
 1. **Ficha:** título en Chile (o el original si no hay), título original, año, tipo (película o serie), género. Basta una fuente confiable por dato; máx. 6 búsquedas web.
+1 b. **Ficha experta (§0, 🎓):** investiga la obra completa (hasta 6 búsquedas web más, aparte de las de la ficha) y escribe en `evaluacion.md` § Ficha experta: sinopsis por actos con el final, la lista de hitos con su tipo (seguro, insinuado o spoiler), la ficha de cada personaje y las fuentes. Si no puedes confirmar el final o un hito, búscalo; si sigue dudoso, ese hito no entra al guion.
 2. **Firma visual primero:** anota en `evaluacion.md` lo que hace reconocible la obra: 2 o más lugares, 2 o más personajes con sus rasgos de firma, 1 o más objetos, 3 o más escenas recordadas y la paleta. Si un lugar u objeto no existe en el motor, dibújalo ahora (apóyate en `hyperframes-registry` para efectos). El hilo y las escenas se construyen para mostrar esas piezas.
 2 b. **Momentos clave:** con la firma lista, elige los 2 o 3 momentos seguros que se contarán con detalle y anota los spoilers que se omiten (§0, 🎯). El hilo les da espacio: cada uno ocupa 2 o 3 frases.
 3. **Hilo:** antes de redactar, escribe en `evaluacion.md` el hilo en 6 a 8 pasos de causa y efecto (uno por línea: «porque pasa A, el protagonista hace B») y, al final de cada paso, **dónde ocurre** entre corchetes con el lugar del motor (`[aeropuerto]`, `[avion]`, `[pista]`, `[templo]`…). Si un lugar no existe en el motor, anótalo como «falta dibujar» y dibújalo antes del guion. Todas las frases salen de ese hilo, en ese orden. Una sola historia, un solo protagonista (el «tú»); los demás personajes entran solo si mueven ese hilo.
@@ -145,6 +151,7 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
    - ¿Se lee completo el título de la obra y cada palabra clave?
    - ¿El lugar, los personajes y el objeto son los que dice la frase? ¿El mismo personaje se ve igual en todo el video?
    - **Momentos clave:** ¿se entiende qué pasa en cada uno, qué está en juego y qué hace el protagonista? ¿Alguna frase o imagen revela un spoiler?
+   - **Experto:** ¿cada hito seguro de la ficha se ve y se entiende en su frase? ¿Los personajes llevan los rasgos de su ficha en todas sus escenas? ¿Alguna imagen insinúa un hito marcado como spoiler?
    - **Prueba de reconocimiento:** tapando el título, ¿alguien que vio la obra la reconoce por la hoja? Anota los 3 elementos que la delatan.
    - ¿El fondo es el lugar que nombra la voz (o el último que nombró)? ¿Se ve la entrada o el movimiento que narra (subir al avión, cruzar la muralla, caminar por el aeropuerto)?
    - ¿El inserto muestra lo que se narra y se entiende?

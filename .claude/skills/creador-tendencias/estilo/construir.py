@@ -296,6 +296,80 @@ def revisar_firma(g, esc):
         err.append("firma: anota en «spoilers» lo que se omitió a propósito (giros, revelaciones, final)")
     if not f.get("paleta"):
         err.append("firma: anota la paleta de la obra (colores con que se recuerda)")
+    err += revisar_ficha(g, f, reparto)
+    return err
+
+
+def _plano(s):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", str(s).lower()) if unicodedata.category(c) != "Mn")
+
+
+def revisar_ficha(g, f, reparto):
+    """Ficha experta: quien escribe conoce la obra de principio a fin (final incluido, solo para uso interno),
+    cuenta con detalle los hitos seguros y deja fuera los spoilers. Ver SKILL.md § 0 (🎓) y ESTILO.md § Ficha experta."""
+    fi = f.get("ficha")
+    if not isinstance(fi, dict):
+        return ["ficha: falta «firma.ficha» (actos, hitos, personajes, fuentes y palabras_spoiler): conoce la obra de principio a fin antes de escribir (ver ESTILO.md § Ficha experta)"]
+    err, fr = [], g["frases"]
+    n, ult = len(fr), len(fr)
+    actos = fi.get("actos") or []
+    if len(actos) < 3 or any(len(str(a).split()) < 15 for a in actos):
+        err.append("ficha: «actos» necesita los 3 actos de la obra, final incluido, con 15 palabras o más cada uno (uso interno: nunca va a la voz)")
+    hitos = fi.get("hitos") or []
+    if len(hitos) < 6:
+        err.append(f"ficha: anota al menos 6 «hitos» de la obra de principio a fin (hay {len(hitos)})")
+    seg = spo = 0
+    justo = [i + 1 for i, x in enumerate(fr) if "y justo cuando" in _plano(x.get("texto", ""))]
+    for h in hitos:
+        if not isinstance(h, dict) or not h.get("hito"):
+            err.append(f"ficha: hito mal indicado: {h}")
+            continue
+        t, a, fs = h.get("tipo"), h.get("acto"), h.get("frases") or []
+        nom = h["hito"]
+        if t not in ("seguro", "insinuado", "spoiler") or a not in (1, 2, 3):
+            err.append(f"ficha: el hito «{nom}» necesita tipo (seguro, insinuado o spoiler) y acto (1, 2 o 3)")
+            continue
+        if any(not isinstance(x, int) or not 1 <= x <= n or fr[x - 1].get("titulo") for x in fs):
+            err.append(f"ficha: el hito «{nom}» apunta a frases que no existen o al título: {fs}")
+            continue
+        if t == "seguro":
+            seg += 1
+            if a == 3:
+                err.append(f"ficha: el hito «{nom}» es del tercer acto: es spoiler (cuéntalo como «insinuado» en el «Y justo cuando…» o déjalo fuera)")
+            if not fs:
+                err.append(f"ficha: el hito seguro «{nom}» no se cuenta en ninguna frase: cuéntalo o márcalo como omitido (spoiler)")
+        elif t == "insinuado":
+            if any(x not in justo for x in fs):
+                err.append(f"ficha: el hito insinuado «{nom}» solo puede ir en la frase «Y justo cuando…» (sin revelarlo)")
+        else:
+            spo += 1
+            if fs:
+                err.append(f"ficha: el hito «{nom}» es spoiler y aparece en las frases {fs}: sácalo del guion")
+    if hitos and seg < 4:
+        err.append(f"ficha: solo {seg} hitos seguros contados; la reseña necesita 4 o más con detalle")
+    if hitos and spo < 2:
+        err.append("ficha: marca al menos 2 hitos «spoiler» (giro, revelación, clímax, final): demuestra que se conoce la obra completa y qué se omite")
+    pj = fi.get("personajes") or {}
+    for x in f.get("personajes") or []:
+        d = pj.get(x) if isinstance(pj, dict) else None
+        if not d or len(str(d).split()) < 10:
+            err.append(f"ficha: describe a «{x}» en «personajes» con 10 palabras o más: quién es, qué quiere y sus rasgos de firma (traje, colores, accesorio)")
+    fu = fi.get("fuentes") or []
+    if len(fu) < 2:
+        err.append("ficha: anota 2 «fuentes» o más con que se verificaron la trama y las cifras")
+    pal = [w for w in (fi.get("palabras_spoiler") or []) if str(w).strip()]
+    if len(pal) < 3:
+        err.append("ficha: anota 3 «palabras_spoiler» o más (nombres, objetos o hechos que delatan el giro); el guion no puede decirlas")
+    texto = _plano(" ".join(str(x.get("texto", "")) + " " + str(x.get("inserto", "")) + " " + str(x.get("clave", "")) for x in fr))
+    for w in pal:
+        if re.search(rf"\b{re.escape(_plano(w).strip())}\b", texto):
+            err.append(f"ficha: el guion dice «{w}», que está en palabras_spoiler: reescribe esa frase")
+    # Detalle en los momentos clave: al menos un dato concreto (cifra, inserto u objeto en escena) por momento.
+    for c in f.get("claves") or []:
+        fs = [x for x in (c.get("frases") or []) if isinstance(x, int) and 1 <= x <= n] if isinstance(c, dict) else []
+        if fs and not any(re.search(r"\d", fr[x - 1].get("texto", "")) or fr[x - 1].get("inserto") or len(str(fr[x - 1].get("escena", "")).split("|")) > 2 and str(fr[x - 1].get("escena", "")).split("|")[2].strip() for x in fs):
+            err.append(f"ficha: el momento clave «{c.get('momento')}» no tiene ningún detalle concreto (cifra, inserto u objeto en escena)")
     return err
 
 
