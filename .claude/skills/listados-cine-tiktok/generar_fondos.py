@@ -190,6 +190,7 @@ def main():
             ref = referencia_512(portada) if i > 0 and portada.exists() else None
             if ref:
                 texto = ("Match the painting style, colors and lighting of the reference image;"
+                         " never copy its objects: no movie theater, projector, light beam or cinema screen unless the scene asks for it;"
                          " do not copy its content. " + texto)
             datos, modelo = generar_cf(texto, ref)
             destino.write_bytes(datos)
