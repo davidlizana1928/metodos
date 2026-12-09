@@ -1,18 +1,18 @@
 ---
 name: "creador-tendencias"
-description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (yt-viral y lo que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe su propio guion y produce el video con su estilo propio «Toon de cine» (animación 2D cartoon con los personajes y lugares de la historia en cada frase, insertos gráficos ligados al guion y validación de cada cuadro antes del render, HyperFrames, voz Alex), con yt-script, yt-package y yt-seo para gancho y empaque. Cualquier película o serie, de cualquier género, con el mismo nivel de detalle: conoce la obra entera, cuenta sus momentos clave sin spoiler y verifica cada dato. Entrega el MP4 y el texto de publicación. No usa guion-pelicula, video-pelicula ni motor-toon. Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada «2 Videos YouTube»."
+description: "Creador autónomo de contenido para el canal de reseñas de películas y series en TikTok. Analiza tendencias (yt-viral y lo que deja el usuario en videos tiktok/tendencias/), propone ideas, se autoevalúa hasta lograr potencial viral, escribe su propio guion y produce el video con su estilo propio «Toon de cine» (animación 2D cartoon con los personajes y lugares de la historia en cada frase, insertos gráficos ligados al guion y validación de cada cuadro antes del render, HyperFrames, voz Alex), con yt-script, yt-package y yt-seo para gancho y empaque. Cualquier película o serie, de cualquier género, con el mismo nivel de detalle: conoce la obra entera, cuenta sus momentos clave sin spoiler y verifica cada dato. Entrega el MP4 y, en el chat, la descripción y 5 hashtags listos para copiar. Usa guion-pelicula solo como guía de una segunda validación; no usa video-pelicula ni motor-toon. Usar al pedir «crea el contenido de hoy», «lote de tendencias», «idea viral» o en la ejecución programada «3 Videos YouTube»."
 ---
 
 # Creador de tendencias
 
-Hace la producción completa de un video, de punta a punta y con estilo propio: elegir, evaluar, escribir, producir y empaquetar. **No usa `guion-pelicula`, `video-pelicula` ni `motor-toon`** (decisión del usuario, 07-12-2026). Orden:
+Hace la producción completa de una **reseña de película o serie** (el único tipo de video del canal), de punta a punta y con estilo propio: elegir, evaluar, escribir, producir y empaquetar. **No usa `video-pelicula` ni `motor-toon`** (decisión del usuario, 07-12-2026). **`guion-pelicula` se usa como guía de una segunda validación del guion, no como estructura** (§4 a b; decisión del usuario, 09-12-2026). Orden:
 
-1. `yt-viral`: qué está funcionando (§2).
+1. Tendencias en varias redes y `yt-viral`: qué está funcionando y qué atacar (§2).
 2. Ideas y autoevaluación (§3).
 3. `yt-script`: el gancho que más puntúa (§3 b).
-4. Guion propio con hilo único, validado por `validar_guion.py` (§4 y §4 a).
-5. Video con el estilo «Toon de cine», con insertos ligados al guion y cuadros validados por `validar_frames.mjs` (§4 b y `estilo/ESTILO.md`).
-6. `yt-package` y `yt-seo`: primera línea, portada, descripción y hashtags (§4 c).
+4. Guion propio con hilo único, validado por `validar_guion.py` y por una segunda validación con `guion-pelicula` como guía (§4, §4 a y §4 a b).
+5. Video con el estilo «Toon de cine», con insertos ligados al guion, cuadros validados por `validar_frames.mjs` y autoevaluados uno a uno (§4 b y `estilo/ESTILO.md`).
+6. `yt-package` y `yt-seo`: primera línea, portada, descripción y hashtags (§4 c), entregados en el chat junto al MP4.
 
 **Modo autónomo:** las skills `yt-*` terminan preguntando «ship it, or change it?». Aquí no se pregunta: se toma la opción que más puntúa y la ejecución sigue sola.
 
@@ -26,8 +26,11 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   - Al elegir, reserva de inmediato: `python3 -I "videos tiktok/registro.py" reservar "<Título en Chile> | <Título original> | <Año>" "<AAAA-MM-DD HH:MM>"`, y haz commit y push solo de ese archivo antes del guion.
   - Al terminar: `python3 -I "videos tiktok/registro.py" estado "<Título en Chile>" "video ok <AAAA-MM-DD HH:MM>"` (o «sin video: <motivo>»).
 - 🦸 **Todo tipo de personaje** (humanos, juguetes, superhéroes, mutantes, robots, criaturas, animales). Los ficticios van con **arquetipo detallado**: al menos 4 rasgos entre silueta, colores, accesorio y rostro, para que no parezcan una persona común. **Aluden sin copiar:** nunca logos, nombres ni diseños exactos del original.
-- 🎞️ **Sin material de las obras** (derechos de autor): ni escenas, ni pósters, ni logos, ni música de la película. El video es tipografía, luz y sonido propios.
-- 🧾 **Sin nombres de personas reales** (actores, directores) ni de personajes en la voz o en pantalla; un personaje icónico se describe. Los nombres de personajes solo pueden ir en la descripción.
+- 🎞️ **Nada literal de la obra; alusión al máximo detalle.** Cambio del usuario, 09-12-2026.
+  - **No va literal:** fotogramas, escenas filmadas, tráileres, pósters, logos ni música de la película (derechos de autor), ni nombres de personajes, actores o directores en la voz o en pantalla.
+  - **Sí va, con el máximo detalle:** todo lo que permite reconocer la obra por alusión. Vestuario y colores de cada personaje, objetos, lugares, criaturas, escenas icónicas, cifras y frases recordadas (parafraseadas), la luz y la paleta. Todo lo dibuja el motor toon.
+  - **Meta:** quien vio la película la reconoce sin que se diga un nombre.
+- 🧾 **Sin nombres de personas reales** (actores, directores) ni de personajes en la voz o en pantalla; un personaje icónico se describe con tanto detalle que se reconoce. Los nombres de personajes solo pueden ir en la descripción.
 - 🎭 **Se reconoce la obra sin nombrarla.** Lugares, personajes, objetos y escenas característicos de la película o serie, con su paleta, aludiendo sin copiar (`firma` en `guion.json`; ver `estilo/ESTILO.md` § Firma visual).
 - 🎓 **Experto en la obra, de principio a fin.** Pedido del usuario, 09-12-2026: quien hace la reseña conoce la película o serie completa, final incluido, para saber de qué habla; la voz nunca lo cuenta.
   - Antes del hilo, arma la **ficha experta** (`firma.ficha` en `guion.json` y § Ficha experta en `evaluacion.md`): los 3 actos con el final, 6 hitos o más de principio a fin, cada personaje de la firma descrito (quién es, qué quiere, rasgos de firma), 2 fuentes o más y las palabras que delatan el giro.
@@ -45,8 +48,12 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   - **Spoiler:** giros, identidades reveladas, muertes, quién está detrás, el último acto y el final. No se cuenta; a lo más se insinúa en el «Y justo cuando…» sin revelarlo. Ej.: cuando la tía descubre quién es el héroe; quién se llevó a las niñas; qué pasa al llamar al demonio.
   - El **tema** de la obra (el conflicto de fondo) se dice en una frase y vuelve en la pregunta final.
   - Va en `firma`: `claves` (2 o más, cada una en 2 frases seguidas o más), `tema` y `spoilers` (lo que se omitió). `construir.py` se detiene si falta.
-- 🗺️ **El fondo es el lugar que narra la voz.** Si la voz dice aeropuerto, avión, templo o base, eso se ve: el lugar, la entrada (subir al avión, cruzar el portón) y el movimiento dentro de él. La frase siguiente sigue ahí hasta que la voz nombre otro lugar. Si el motor no tiene el lugar, se dibuja antes del render (`estilo/ESTILO.md`, final).
-- ⏱️ **Duración:** 70–90 s, 9:16. Un video de menos de 61 s no se entrega.
+- 🗺️ **Todo lo que se ve sale de lo que narra la voz.** Ampliado por el usuario, 09-12-2026.
+  - **El lugar:** si la voz dice aeropuerto, avión, templo o base, eso se ve: el lugar, la entrada (subir al avión, cruzar el portón) y el movimiento dentro de él. La frase siguiente sigue ahí hasta que la voz nombre otro lugar. Si el motor no tiene el lugar, se dibuja antes del render (`estilo/ESTILO.md`, final).
+  - **El ambiente:** también siguen a la voz los elementos gráficos, la hora (día, tarde o noche), el clima, los colores y las tonalidades del lugar y del momento de la historia.
+  - **El apoyo visual:** el video gira en torno al guion narrativo y se apoya en movimiento, detalle, escenas, destellos, insertos y temblor en los picos. Nada decorativo que no salga de la historia.
+  - **Se mantiene la tarjeta del título:** casi al final, sobre fondo oscuro y con letras legibles.
+- ⏱️ **Duración:** 9:16, **mínimo 61 s y máximo 150 s**. Objetivo de **65 a 70 s** (195 a 230 palabras con Alex). Es una guía, no una regla rígida: **la calidad va antes que la duración**. Si la obra necesita más tiempo para entenderse, se alarga y se dice por qué. Un video de menos de 61 s no se entrega.
 
 ## 0 b. Estilo aprobado y gustos del usuario
 
@@ -59,7 +66,17 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   - la ficha experta, los datos verificados y la revisión visual cuadro por cuadro.
   - y, sobre todo eso, **cada obra a su manera**: el tratamiento por género cambia la cámara, la luz, el temblor, la música, los insertos y qué empuja el hilo (`estilo/ESTILO.md` § Tratamiento por género).
 
-- 🏆 **Video patrón: *Beetlejuice* (07-12-2026), aprobado por el usuario como «el resultado que busco».** Su guion está en `estilo/patron-aprobado.json`. Cada video nuevo sigue ese nivel: «Imagina que…» con cifra concreta, hilo de causa y efecto, una escena por frase con cambio de cámara, 8 insertos ligados, personajes ficticios detallados, título completo, 75-85 s. Las referencias **suman detalles, no cambian el estilo**.
+- 🏆 **Videos patrón: *Beetlejuice* (07-12-2026) y *Al filo del mañana* (08-12-2026).** Son los de más vistas del canal y el usuario los fijó como patrón. Sus guiones están en `estilo/patron-aprobado.json` y `estilo/patron-aprobado-2.json`; el MP4 de *Al filo del mañana* es la referencia `ref11`. Las referencias **suman detalles, no cambian el estilo**.
+- 📈 **Qué retiene en los 2 patrones** (medido el 09-12-2026; cada guion nuevo lo revisa en `evaluacion.md` § Retención):
+  1. **Cifra imposible en los primeros 2 s**, dicha y en pantalla como palabra clave: «125 AÑOS», «300 VECES».
+  2. **Premisa de alto concepto con una regla del mundo** («estás muerto y nadie te ve», «cada vez que mueres, el día vuelve»), explicada en las primeras 9 frases, antes de usarla.
+  3. **Protagonista ancla**, siempre igual y casi siempre en cuadro, reaccionando (boca abierta, manos a la cabeza).
+  4. **Cambio de escena y de palabra clave en cada frase** (una cada 3,5 a 4 s) y un kicker por tramo: IMAGINA QUE…, EL DETONANTE o EL PROBLEMA, LO PEOR, SI FUERAS TÚ.
+  5. **Insertos que explican la regla:** la cifra, el documento y la lista de reglas («no salir; asustar; esperar», «esquivar; disparar; correr»). Son 5 a 8.
+  6. **Escalada sin relleno:** cada frase nace de la anterior (pero, entonces, por eso, lo peor es que).
+  7. **Corte en suspenso en una acción a punto de pasar:** «cuando su nombre sale por tercera vez», «cuando por fin sabes dónde se esconde».
+  8. **Pregunta final como dilema personal de sí o no:** «¿llamarías al demonio para recuperar tu hogar?», «¿morirías mil veces para salvar a todos?».
+  9. **Medidas:** 19 a 22 frases, 230 a 257 palabras, 73 a 80 s, más escenas de día que de noche en acción. La meta nueva de 65 a 70 s se logra con 18 a 20 frases más cortas, sin perder ninguno de los 8 puntos.
 - 📂 **Referencias:** `videos tiktok/referencias/` (videos que sube el usuario) y `referencias/GUSTOS.md` (qué le gusta de cada uno). Léelo antes de las ideas. Lo que ya se aplica en este estilo:
   - Estructura «Imagina que…» → «Se trata de…», sin nombres de personajes, sin spoilers (ref01, ref06).
   - Explicar con la paradoja o el resultado primero y luego el porqué, un hecho por frase con giros en «pero» (ref02).
@@ -75,21 +92,9 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   3. Muestra cuadros de prueba antes de cambiar la skill; el cambio va por pull request a `main`.
 - 🎞️ **Películas ya reseñadas:** cada video terminado queda en `videos tiktok/peliculas-usadas.txt` (`registro.py reservar` y `estado`) y en su carpeta de `instrucciones/`. Si el usuario avisa de un video hecho fuera de la skill, agrégalo al registro con «reseñada».
 
-## 1. Formato: 80% fijo, 20% variable
-
-De cada **5 videos**, 4 son fijos y 1 es variable.
-
-- 🔒 **Fijo (80%):** reseña sin spoilers, «Imagina que…» al abrir, «Se trata de…» en la tarjeta del título, pregunta final «Si fueras tú, ¿…?», estilo Toon de cine.
-- 🔀 **Variable (20%):** rota entre estos formatos, sin repetir el mismo dos veces seguidas:
-  - 🏆 Top 3 de una lista (ej. «3 películas que te dejan sin palabras»).
-  - ❓ «¿Qué pasaría si…?» sobre una premisa real de una obra.
-  - ⚖️ Comparación de dos películas o series con el mismo tema.
-  - ⏳ La misma historia contada en 60 s, sin spoilers.
-  - 🎯 Recomendación según el estado de ánimo (ej. «si hoy estás cansado de…»).
-
-Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este video es fijo o variable.
-
 ## 2. Lectura de tendencias
+
+El canal hace un solo tipo de video: la reseña de una película o serie (se eliminó el formato 80 % fijo y 20 % variable el 09-12-2026). Las tendencias deciden **qué obra y qué ángulo atacar**, y **cómo viralizarlo**.
 
 1. Lee `videos tiktok/tendencias/` (lo más reciente manda; lo de más de 14 días está vencido).
 2. **yt-viral (lo que funciona en el nicho):**
@@ -99,8 +104,19 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
    - Descarta del top lo que no es cine ni series de imagen real (deportes, animación infantil, videojuegos).
    - El nombre de fórmula suele salir «Unclassified» con títulos en español: importan el múltiplo y el título. Toma los 5 de mayor múltiplo y la estructura que comparten; eso alimenta las ideas y el criterio «Encaje con una tendencia real».
    - Si no hay lista ni red, sigue sin este paso y dilo en la entrega.
-3. Si no hay nada nuevo, usa tu criterio de creador y dilo en la entrega: «sin tendencias nuevas, lote con criterio propio».
-4. Anota en `evaluacion.md` qué tendencia se usó y por qué.
+3. **Otras redes (siempre, máx. 6 búsquedas web):** busca qué películas y series se mueven esta semana y cómo se cuentan:
+   - **TikTok:** hashtags y sonidos de cine en tendencia, reseñas virales de la semana (Creative Center, notas de prensa sobre tendencias).
+   - **Instagram Reels y X:** películas y series de las que se habla esta semana.
+   - **Reddit** (r/movies, r/television, r/peliculas): lo más comentado.
+   - **Plataformas en Chile:** Top 10 de Netflix Chile y lo más visto en otras plataformas (FlixPatrol), estrenos de cine de la semana.
+   - **Google Trends** o notas de búsquedas en alza sobre cine.
+   - Usa solo fuentes públicas y anota la fuente y la fecha de cada dato. Si una red no responde (hoy la red del entorno bloquea TikTok, Netflix Top 10, FlixPatrol y Reddit directos), usa la búsqueda web y dilo en la entrega.
+4. **Qué atacar y cómo viralizar:** cruza las 3 fuentes (yt-viral, otras redes, historial del canal) y escribe en `evaluacion.md` § Tendencias:
+   - 3 obras o temas en alza y por qué;
+   - el ángulo que más se repite en lo que funciona (premisa imposible, cifra, dilema, «nadie habla de…»);
+   - los hashtags y palabras que están ganando;
+   - qué de eso calza con los 8 puntos de retención de los patrones (§0 b).
+5. Si no hay nada nuevo, usa tu criterio de creador y dilo en la entrega: «sin tendencias nuevas, lote con criterio propio». **Nunca inventes datos de tendencias.**
 
 ## 3. Generar y autoevaluar ideas
 
@@ -110,18 +126,19 @@ Antes de elegir, mira las últimas 5 líneas de `historial.md` y define si este 
    - 📈 Encaje con una tendencia real (0–20)
    - 🆕 Novedad frente al historial (0–20)
    - 🦸 Personajes dibujables (ficticios con arquetipo detallado) y sin spoilers (0–15)
-   - 🔁 Encaje con el formato del día (0–10)
+   - 🔁 Encaje con los patrones de retención: cifra imposible, regla del mundo, dilema final (0–10)
    - 💬 Probabilidad de comentario o guardado (0–10)
 3. **Umbral: 80 puntos.** Si ninguna llega, reescribe las 3 mejores y vuelve a puntuar. Máximo 3 rondas.
 4. Si después de 3 rondas nada llega a 80, elige la mejor y escribe en la entrega cuál es su punto débil.
 5. Guarda la evaluación en `videos tiktok/instrucciones/AAAA-MM-DD-titulo/evaluacion.md` (todas las ideas, puntajes y la elegida).
+6. **Autocrítica de la elegida:** antes del guion, escribe sus 2 riesgos (ej. «la premisa necesita mucho contexto», «el personaje principal es difícil de dibujar») y cómo los vas a resolver.
 
 ## 3 b. Gancho con yt-script (se queda el que más puntúa)
 
-Plantillas extra en `ganchos-plantillas.md` (curiosidad, identidad, valor, pregunta y giro, guardadas a pedido del usuario): úsalas cuando ayuden, sobre todo en los formatos variables, la primera línea y el comentario fijado. En formato fijo van después de «Imagina que…».
+Plantillas extra en `ganchos-plantillas.md` (curiosidad, identidad, valor, pregunta y giro, guardadas a pedido del usuario): úsalas cuando ayuden, también en la primera línea y el comentario fijado. En el gancho van después de «Imagina que…».
 
 1. **Voz:** copia `videos tiktok/voz-alex.md` a `~/.claude/youtube/voice.md` (crea la carpeta si falta). Así `yt-script` no pide tres videos: el resultado final siempre va en voz Alex.
-2. **Cinco ganchos** para la idea elegida, con las 21 fórmulas de `.claude/skills/yt-script/hooks.json`. En formato fijo, todos empiezan con «Imagina que…» y traen la promesa completa en las primeras 10 palabras.
+2. **Cinco ganchos** para la idea elegida, con las 21 fórmulas de `.claude/skills/yt-script/hooks.json`. Todos empiezan con «Imagina que…», traen la promesa completa en las primeras 10 palabras y, si la obra lo permite, una cifra.
 3. Escribe cada gancho en `ganchos.txt` como `español | traducción fiel al inglés`. La traducción es necesaria porque `hookscore.py` solo lee inglés.
 4. Corre `python3 .claude/skills/creador-tendencias/ganchos.py --json ganchos.txt`.
 5. **Se usa solo el ganador** (el de mayor puntaje), palabra por palabra, como primera frase del guion. Guarda el ranking en `evaluacion.md`.
@@ -136,8 +153,8 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 2 a. **Análisis y tratamiento:** con la ficha lista, define cómo se cuenta **esta** obra (género, tono, familia de gancho y por qué) en `firma.tratamiento` y en `evaluacion.md` § Tratamiento. Sigue `estilo/ESTILO.md` § Tratamiento por género: cámaras, luz, temblor, música, insertos y qué empuja el hilo. Dos películas de géneros distintos no se ven ni se sienten igual.
 2 b. **Momentos clave:** con la firma lista, elige los 2 o 3 momentos seguros que se contarán con detalle y anota los spoilers que se omiten (§0, 🎯). El hilo les da espacio: cada uno ocupa 2 o 3 frases.
 3. **Hilo:** antes de redactar, escribe en `evaluacion.md` el hilo en 6 a 8 pasos de causa y efecto (uno por línea: «porque pasa A, el protagonista hace B») y, al final de cada paso, **dónde ocurre** entre corchetes con el lugar del motor (`[aeropuerto]`, `[avion]`, `[pista]`, `[templo]`…). Si un lugar no existe en el motor, anótalo como «falta dibujar» y dibújalo antes del guion. Todas las frases salen de ese hilo, en ese orden. Una sola historia, un solo protagonista (el «tú»); los demás personajes entran solo si mueven ese hilo.
-4. **Estructura (formato fijo):** «Imagina que…» con el gancho ganador → mundo normal → detonante («Pero un día…») → 2 o 3 escaladas («y lo peor es que…») → «Y justo cuando…» (corte en suspenso, sin spoiler) → «Se trata de <título>, <una línea de por qué verla>.» → «Si fueras tú, ¿…?».
-5. **Escritura:** segunda persona, presente, un hecho por frase de 12 palabras o menos, una sola línea causal (por eso, pero, entonces, mientras). Cada frase avanza la historia: nada se dice dos veces, ninguna frase arranca igual que la anterior y no hay preguntas sueltas antes de la final. **215 a 280 palabras** (70 a 90 s con Alex). Nada del final de la historia.
+4. **Estructura de la reseña:** «Imagina que…» con el gancho ganador → mundo normal → detonante («Pero un día…») → 2 o 3 escaladas («y lo peor es que…») → «Y justo cuando…» (corte en suspenso, sin spoiler) → «Se trata de <título>, <una línea de por qué verla>.» → «Si fueras tú, ¿…?».
+5. **Escritura:** segunda persona, presente, un hecho por frase de 12 palabras o menos, una sola línea causal (por eso, pero, entonces, mientras). Cada frase avanza la historia: nada se dice dos veces, ninguna frase arranca igual que la anterior y no hay preguntas sueltas antes de la final. **195 a 230 palabras** (65 a 70 s con Alex); hasta 470 (150 s) solo si la obra lo necesita. Nada del final de la historia.
 6. **Palabra clave por frase:** 1 a 3 palabras en mayúsculas, la imagen de la frase. Un **kicker** cada 3 a 5 frases para marcar el tramo (IMAGINA QUE…, EL PROBLEMA, LO PEOR, SI FUERAS TÚ).
 7. **Reparto y escenas (coherencia con la sinopsis):** define una vez el `reparto` con los personajes reales de la historia (edad, sexo, rasgos: barba, lentes, placa de policía…). Cada frase lleva una `escena` de una línea que muestra **su lugar, su acción y su objeto clave** («comparten la cena» → `comedor`; «una casa rodante» → `casa_rodante`; «vives dentro de un avión» → `avion`; «la llevas a tu avión» → `pista` con los personajes caminando hacia la escalerilla). El lugar sale del hilo: si la voz no nombra un lugar nuevo, la escena sigue en el último lugar narrado. Cambia de cámara en cada frase. Formato y opciones en `estilo/ESTILO.md`; ejemplo completo en `estilo/ejemplo-guion.json`.
    - **Ficha de personajes ficticios:** antes del reparto, anota en `evaluacion.md` cada personaje no humano con sus rasgos de firma (silueta, colores dominantes, accesorio, rostro) y el atributo que lo dibuja (`juguete`, `capa=`, `mascara=`, `armadura=`, `orejas=`, `un_ojo`…). Usa `ficticio` en su descriptor. `construir.py` se detiene si tiene menos de 4 rasgos.
@@ -149,9 +166,28 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 ## 4 a. Validar el guion (obligatorio, antes del video)
 
 1. `python3 -I .claude/skills/creador-tendencias/validar_guion.py <carpeta>/guion.json`
-2. Revisa estructura y orden del formato fijo, largo (215-280 palabras, frases de 16 palabras o menos), repeticiones (frases parecidas, arranques iguales, palabras repetidas, claves o kickers repetidos), hilo (el «tú» no desaparece más de 3 frases, conectores, personajes del reparto, sin preguntas sueltas ni spoilers) e insertos (cantidad, ligados a su frase, sin tipo repetido seguido).
+2. Revisa estructura y orden de la reseña, largo (195-470 palabras, objetivo 195-230; frases de 16 palabras o menos), repeticiones (frases parecidas, arranques iguales, palabras repetidas, claves o kickers repetidos), hilo (el «tú» no desaparece más de 3 frases, conectores, personajes del reparto, sin preguntas sueltas ni spoilers) e insertos (cantidad, ligados a su frase, sin tipo repetido seguido).
 3. Corrige y vuelve a correr hasta que diga `guion ok` (0 errores y 2 avisos como máximo). Al corregir, reescribe la frase desde el hilo; no la parches con sinónimos.
 4. `construir.py` corre el mismo validador y se detiene si el guion no pasa.
+
+## 4 a b. Segunda validación (guía: `guion-pelicula`)
+
+`guion-pelicula` no da la estructura ni el formato: se usa su checklist como **segunda revisión**. Lee `.claude/skills/guion-pelicula/SKILL.md` (§2 y §3) y responde en `evaluacion.md` § Segunda validación, punto por punto, con ✅ o con la corrección hecha:
+
+1. **Prueba de claridad:** ¿se entiende quién soy, qué quiero, qué me lo impide y qué debo decidir?
+2. **Reglas del mundo:** ¿se explican antes de usarse? ¿El detalle del inicio (la cifra, el objeto) vuelve cerca del final?
+3. **Pregunta abierta y escaladas:** ¿hay siempre una pregunta abierta y una escalada cada 10 a 15 s?
+4. **Imagen literal:** ¿cada frase se puede dibujar tal cual («cada día hay más sillas», no «la situación empeora»)?
+5. **Ritmo según el género:** frases más cortas en acción y suspenso, más respiradas en drama, lentas hasta el susto en terror.
+6. **Personaje icónico:** nunca «Imagina que eres [nombre]»; se describe quién es y qué lo hace único en 10 palabras o menos.
+7. **Contenido:**
+   - nadie menor de 18 años ligado a muerte o violencia;
+   - nunca pedir interacción a cambio de algo;
+   - español latinoamericano neutro;
+   - temas sensibles (suicidio, abuso, violencia sexual, TCA) como tragedia, sin métodos, y en la descripción: «Si estás pasando por un momento difícil, en Chile puedes llamar gratis al *4141, las 24 horas.»
+8. **Datos:** ¿cada dato sale de una fuente anotada? Lo que no se puede confirmar no entra.
+
+Lo que no se toma de `guion-pelicula`: su estructura fija, el guion visual en `.txt`, los hashtags fijos, la sala de cine y el motor Sci-Fi Sitcom Toon.
 
 ## 4 b. Video (estilo Toon de cine)
 
@@ -170,10 +206,19 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
    - ¿El inserto muestra lo que se narra y se entiende?
    - ¿Cada personaje ficticio se distingue de un humano a primera vista y recuerda al original sin copiarlo?
    - ¿Alguna cara tapada, cortada o personaje fuera de cuadro?
+   - **Ambiente:** ¿los colores, la hora, el clima y los elementos gráficos son los del lugar y el momento que narra la voz?
    - Si algo falla, corrige y vuelve al paso 3. Escribe «revisión visual: ok» cuando no quede nada.
+5 b. **Autoevaluación de cuadros (puntaje):** abre uno a uno, a tamaño completo, los cuadros de `frames/` del gancho, el detonante, cada momento clave, el «Y justo cuando…», el título y la pregunta final (8 o más). Puntúa cada uno de 0 a 10, 2 puntos por criterio:
+   1. **Coherencia:** muestra exactamente lo que dice su frase (lugar, acción, objeto).
+   2. **Detalle y reconocimiento:** rasgos de firma completos; alguien que vio la obra la reconoce.
+   3. **Legibilidad:** palabra clave, subtítulos e inserto se leen sin esfuerzo.
+   4. **Composición:** caras visibles, nadie cortado, el protagonista al frente.
+   5. **Ambiente y género:** luz, colores y cámara del tratamiento.
+   - Anota la tabla de puntajes en `evaluacion.md` § Autoevaluación de cuadros (una línea por cuadro). **Un cuadro con menos de 8 se corrige** y se vuelve al paso 3. El promedio final va en la entrega.
 6. Recién entonces, el render: `construir.py <carpeta>` (repite la validación y renderiza).
 7. Si el render falla dos veces por una causa técnica, detente y di en qué paso falló.
-8. Copia el MP4 a `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`. Las carpetas `proyecto/` y `frames/` no se suben a git (pesan); sí `guion.json`, `guion.txt` y `evaluacion.md`.
+8. **Revisión del MP4 final:** saca un cuadro cada 2 s (`ffmpeg -i video.mp4 -vf "fps=1/2,scale=180:-1,tile=9x5" -frames:v 1 hoja.jpg`) y míralo. Busca lo que la validación por frase no ve: caras tapadas a mitad de plano, textos que se pisan en la transición, voz y subtítulo distintos. Si algo falla, corrige y vuelve a renderizar.
+9. Copia el MP4 a `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`. Las carpetas `proyecto/` y `frames/` no se suben a git (pesan); sí `guion.json`, `guion.txt` y `evaluacion.md`.
 
 ## 4 c. Empaque con yt-package y yt-seo
 
@@ -185,25 +230,32 @@ En TikTok, el «título» es la **primera línea de la descripción** y la «min
 2. **yt-seo:** escribe las 3 búsquedas que este video debería ganar (ej. «película de suspenso en Netflix», «serie parecida a…»). Las dos primeras líneas de la descripción deben contener sus palabras.
 3. **Hashtags:** 5 exactos: el título sin espacios, 2 de nicho (#reseñadepeliculas, #peliculasrecomendadas o #seriesrecomendadas), el género y la plataforma en Chile si está confirmada (si no, otro de género).
 4. **Comentario fijado:** una pregunta corta que invite a responder (ej. «¿Qué película o serie reseño ahora?»).
-5. Escribe `videos tiktok/exportables/AAAA-MM-DD-titulo.txt` con DESCRIPCIÓN, HASHTAGS (5) y COMENTARIO FIJADO, y guarda el ranking en `evaluacion.md`.
+5. Guarda en `evaluacion.md` § Publicación la primera línea, la portada, la descripción, los 5 hashtags, el comentario fijado y el ranking. **No se crea el `.txt`**: el texto va en el chat (§5).
 
 ## 5. Entrega
 
 Para cada video:
 
-- 🎬 El MP4 en `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`, enviado por el chat (los MP4 no se suben a git).
-- 📝 El texto de publicación en `videos tiktok/exportables/AAAA-MM-DD-titulo.txt`.
+- 🎬 **Solo el MP4** (`videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`), enviado por el chat con `SendUserFile` (los MP4 no se suben a git). No se envía `.txt`.
+- 📋 En el chat, en un solo bloque para copiar: la descripción (con su primera línea) y los 5 hashtags. Aparte: portada y comentario fijado.
+- 📌 Un resumen corto:
+  - qué obra y por qué (puntaje, tendencia y fuente);
+  - el tratamiento;
+  - los momentos clave contados y los spoilers omitidos;
+  - la duración y el promedio de la autoevaluación de cuadros;
+  - los avisos que quedaron.
 - 🧾 Una línea nueva en `videos tiktok/historial.md`.
-- 📌 Un resumen de 3 líneas: qué se publicó, por qué (puntaje y tendencia) y qué avisos quedaron.
 
-## 6. Ejecución programada («2 Videos YouTube»: 5:42 y 6:42, hora de Chile)
+## 6. Ejecución programada («3 Videos YouTube»: 5:46, 6:46 y 7:46, hora de Chile)
 
 - Cada ejecución produce **un video**.
 - Si no hay tendencias nuevas, la ejecución sigue con criterio propio y lo dice.
 - Si el lote no llega a 80 puntos después de 3 rondas, la ejecución no se detiene: usa la mejor idea y escribe la advertencia.
 - No publica en TikTok. Deja los archivos listos para que el usuario los suba.
-- Al terminar: envía el MP4 y el `.txt` por el chat, y hace commit y push de `peliculas-usadas.txt`, `historial.md`, el `.txt` y la carpeta de `instrucciones/` (sin `proyecto/`) en la rama de trabajo.
+- Al terminar: envía el MP4 por el chat con la descripción y los hashtags para copiar, y hace commit y push de `peliculas-usadas.txt`, `historial.md` y la carpeta de `instrucciones/` (sin `proyecto/`, `frames/` ni el MP4) en la rama de trabajo.
 
 ## 7. Pedir conexiones
 
-Si necesitas algo que no tienes (una fuente de tendencias, imágenes, acceso a un servicio), pídelo en la entrega con una línea concreta. No inventes datos de tendencias.
+- **Toda la información es verídica.** Cada dato de trama, cifra o tendencia sale de una fuente que se anota. Lo que no se encuentra no se inventa: se busca en otra fuente o se deja fuera.
+- **Proactividad:** antes de escribir, busca las fuentes (ficha, trama completa, escenas, tendencias). Con la red de hoy funcionan la búsqueda web y YouTube; TikTok, Top 10 de Netflix, FlixPatrol y Reddit directos están bloqueados.
+- **Si falta algo** (una red de tendencias, una fuente, un acceso), pídelo en la entrega con una línea concreta: qué conexión o qué sitio, y para qué.

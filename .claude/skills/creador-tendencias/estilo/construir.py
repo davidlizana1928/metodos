@@ -34,7 +34,7 @@ Escena: "lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], ... | ob
 Inserto (opcional, uno por frase): "<tipo> <dato>", tipos en insertos.py (contador, mapa, documento, titular,
 telefono, mensaje, numero, pasaportes, foto, pulso, dato, lista, mira).
 """
-import html, json, math, os, pathlib, random, re, shutil, subprocess, sys
+import hashlib, html, json, math, os, pathlib, random, re, shutil, subprocess, sys
 
 import numpy as np
 import soundfile as sf
@@ -78,7 +78,9 @@ def voz(frases, d):
     piezas, t, tiempos = [], 0.0, []
     for i, f in enumerate(frases):
         texto = f["texto"].strip()
-        crudo, norm = tmp / f"{i:02d}.wav", tmp / f"{i:02d}n.wav"
+        # La caché lleva el texto en el nombre: si la frase cambia, la voz se vuelve a generar (antes quedaba la voz vieja).
+        h = hashlib.sha1(f"{texto}|em_alex|1.1".encode()).hexdigest()[:10]
+        crudo, norm = tmp / f"{i:02d}-{h}.wav", tmp / f"{i:02d}-{h}n.wav"
         if not norm.exists():
             run(["npx", "--yes", HF_VOZ, "tts", texto.rstrip("…").strip() + ("." if texto.endswith("…") else ""),
                  "--voice", "em_alex", "--lang", "es", "--speed", "1.1", "-o", str(crudo)])
@@ -808,8 +810,10 @@ def main():
     shutil.copytree(AQUI / "toon", proy / "toon", dirs_exist_ok=True)
     (proy / "index.html").write_text(construir_html(g, tiempos, total), encoding="utf-8")
     print(f"voz {fin_voz:.1f} s · video {total:.1f} s · {sum(len(f['texto'].split()) for f in g['frases'])} palabras")
+    if fin_voz > 150:
+        print("AVISO: la voz dura más de 150 s; acorta el guion (objetivo 65-70 s).")
     if fin_voz < 61:
-        print("AVISO: la voz dura menos de 61 s; alarga el guion (objetivo 70-90 s).")
+        print("AVISO: la voz dura menos de 61 s; alarga el guion (objetivo 65-70 s, máximo 150 s).")
     chk = subprocess.run(["node", str(CLI), "check", "--json"], cwd=proy, capture_output=True, text=True)
     (d / "check.json").write_text(chk.stdout or chk.stderr, encoding="utf-8")
     print("check:", "ok" if chk.returncode == 0 else f"con avisos/errores (ver {d / 'check.json'})")
