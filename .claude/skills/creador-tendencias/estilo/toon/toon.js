@@ -190,12 +190,12 @@ export function personaje(o, P, sem) {
     ${cabeza}${brazo("D", an + 4)}
   </g>`;
   const capaSVG = o.capa ? Pa(`M${-an - 4},-462 Q0,-476 ${an + 4},-462 L${an + 70},-30 Q${an * 0.4},-6 0,-24 Q${-an * 0.4},-6 ${-an - 70},-30Z`, o.capa, ol(6)) + Pa(`M${-an + 10},-440 L${-an - 40},-40`, "none", `stroke="${osc(o.capa, 0.3)}" stroke-width="6"`) : "";
-  const alasSVG = o.alas ? [-1, 1].map((k) => Pa(`M${k * 30},-420 L${k * (an + 190)},-470 L${k * (an + 200)},-400 L${k * (an + 120)},-330 L${k * 30},-340Z`, o.alas, ol(6)) + Li(k * (an + 40), -430, k * (an + 160), -450, osc(o.alas, 0.3), 5) + Ci(k * (an + 175), -440, 10, o.alasLuz || "#e23b3b", ol(3))).join("") : "";
+  const alasSVG = o.alas ? [-1, 1].map((k) => '<g class="ala">' + Pa(`M${k * 30},-420 L${k * (an + 190)},-470 L${k * (an + 200)},-400 L${k * (an + 120)},-330 L${k * 30},-340Z`, o.alas, ol(6)) + Li(k * (an + 40), -430, k * (an + 160), -450, osc(o.alas, 0.3), 5) + Ci(k * (an + 175), -440, 10, o.alasLuz || "#e23b3b", ol(3)) + "</g>").join("") : "";
   const alasMecSVG = o.alasMec ? [-1, 1].map((k) => {
     const m = o.alasMec, f = osc(m, 0.5);
     let w = Pa(`M${k * 40},-470 L${k * 250},-640 L${k * 470},-700 L${k * 520},-660 L${k * 300},-600 L${k * 60},-430Z`, f, ol(6));
     for (let i = 0; i < 6; i++) { const t = i / 5, x = k * (90 + t * 400), y = -500 - t * 180; w += Pa(`M${x},${y} L${x + k * 70},${y - 10} L${x + k * (40 + t * 60)},${y + 260 - t * 60} L${x + k * 4},${y + 240 - t * 50}Z`, i % 2 ? m : cla(m, 0.12), ol(5)) + Li(x + k * 20, y + 20, x + k * (30 + t * 40), y + 200 - t * 40, osc(m, 0.35), 4); }
-    return w + Ci(k * 120, -470, 52, "#22262c", ol(6)) + Ci(k * 120, -470, 34, glow(o.alasLuz || "#cfe8ff")) + Ci(k * 120, -470, 16, o.alasLuz || "#cfe8ff", ol(3));
+    return `<g class="ala">${w + Ci(k * 120, -470, 52, "#22262c", ol(6)) + Ci(k * 120, -470, 34, glow(o.alasLuz || "#cfe8ff")) + Ci(k * 120, -470, 16, o.alasLuz || "#cfe8ff", ol(3))}</g>`;  // .ala: validar_frames revisa que no tape caras
   }).join("") : "";
   const colaSVG = o.cola ? Pa("M30,-250 C150,-250 200,-160 170,-60", "none", `stroke="${OL}" stroke-width="40" stroke-linecap="round"`) + Pa("M30,-250 C150,-250 200,-160 170,-60", "none", `stroke="${o.cola}" stroke-width="28" stroke-linecap="round"`) : "";
   const auraSVG = o.aura ? El(0, -300, 230, 360, glow(o.aura)) : "";
@@ -678,7 +678,7 @@ export function crearToon(svg, spec) {
       const sc = (/^nin/.test(o.tipo) ? 0.7 : /ancian/.test(o.tipo) ? 0.94 : 1) * (o.escala || 1);
       return { o, x, sc, id: `pl${i}pj${k}`, svg: personaje(o, P, o.rol ? [...o.rol].reduce((h, c) => h * 31 + c.charCodeAt(0), 7) % 997 : i * 7 + k + (o.semilla || 0)) };  // mismo rol = mismo tono de piel en todo el video
     });
-    const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? pjs.map((p) => `<g id="${p.id}">${p.svg}</g>`).join("") + extra.sobre : ""}</g>`;
+    const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? [...pjs.slice(1), ...pjs.slice(0, 1)].map((p) => `<g id="${p.id}">${p.svg}</g>`).join("")  /* el protagonista (el primero de la lista) se dibuja al final: queda al frente */ + extra.sobre : ""}</g>`;
     const lluvia = e.lluvia ? `<g class="lluvia" data-a="lluvia" data-b="">${(() => { let s = ""; const rr = rng(77 + i); for (let k = 0; k < 170; k++) { const x = rr() * 1300 - 100, y = rr() * 1920; s += Li(x, y, x - 14, y + 60, "#b8c8e8", 3, 'opacity=".5"') + Li(x, y - 1920, x - 14, y - 1860, "#b8c8e8", 3, 'opacity=".5"'); } return s; })()}</g>` : "";
     const tinte = e.noche && !["sotano", "interrogatorio", "nave", "espacio"].includes(e.lugar) ? R(0, 0, W, H, P.a, 'opacity=".18"') : "";
     return { pl, e, pjs, html: `<g class="plano" id="pl${i}" style="display:none">${CAPAS.map(([c]) => capa(c)).join("")}<g class="pant">${lluvia}${tinte}</g></g>` };

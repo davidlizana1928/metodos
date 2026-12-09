@@ -331,7 +331,7 @@
   {
    "texto": "Luego, en un ferry repleto de pasajeros, un arma del villano lo parte en dos.",
    "clave": "EL FERRY",
-   "escena": "ferry noche | arana:pelear:miedo@-0.2>, buitre:flotar:enojo@-0.65 | grieta@0.45 | general temblor",
+   "escena": "ferry noche | arana:pelear:miedo@0.1<, buitre:flotar:enojo@-0.6> | grieta@0.45 | general temblor",
    "kicker": "LO PEOR DE TODO",
    "inserto": "titular LO PARTE EN DOS"
   },

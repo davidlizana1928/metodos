@@ -115,10 +115,11 @@ for (const [i, p] of planos.entries()) {
       for (const tx of el.querySelectorAll("svg text")) if (tx.textContent.trim()) o.insTextos.push({ r: R(tx), txt: tx.textContent });
     }
     const pl = document.getElementById("pl" + i);
-    o.brazos = [];
-    if (pl) for (const g of pl.querySelectorAll(`g[id^="pl${i}pj"]`)) {
+    o.brazos = []; o.alas = [];
+    if (pl) for (const g of [...pl.querySelectorAll(`g[id^="pl${i}pj"]`)].sort((x, y) => +x.id.split("pj")[1] - +y.id.split("pj")[1])) {  // orden de la lista (el DOM pone al protagonista al final)
       const c = g.querySelector(".cab"); if (c) o.caras.push(R(c));
       o.brazos.push([...g.querySelectorAll(".cI, .cD")].map(R));  // antebrazos con la mano
+      o.alas.push([...g.querySelectorAll(".ala > path")].map(R));  // hojas de alas (alas, alasMec)
     }
     return o;
   }, { i, t });
@@ -146,6 +147,10 @@ for (const [i, p] of planos.entries()) {
     if (r.ins && inter(c, r.ins) / (area(c) || 1) > 0.12) (k === 0 ? err : av)(`el inserto tapa la cara de «${rol}»`);
     for (const [j, bs] of (r.brazos || []).entries()) if (j !== k) for (const b of bs)
       if (inter(c, b) / (area(c) || 1) > 0.1) { (k === 0 ? err : av)(`el brazo de «${p.roles[j] || "otro"}» cruza la cara de «${rol}»: cambia la pose o la posición`); break; }
+    // Un ala dibujada después tapa la cara. Orden de dibujo: la lista, salvo el protagonista, que va al frente.
+    const z = (q) => (q === 0 ? 1e9 : q);  // orden de dibujo: el protagonista va al frente
+    for (const [j, bs] of (r.alas || []).entries()) if (z(j) > z(k)) for (const b of bs)
+      if (inter(c, b) / (area(c) || 1) > 0.2) { (k === 0 ? err : av)(`el ala de «${p.roles[j] || "otro"}» tapa la cara de «${rol}»: aléjalos o pon a «${rol}» primero en la lista (el protagonista se dibuja al frente)`); break; }
     if (k === 0) {
       const cl = tipos("clave").reduce((s, b) => s + inter(c, b), 0) / (area(c) || 1);
       const sb = tipos("subtítulo").reduce((s, b) => s + inter(c, b), 0) / (area(c) || 1);
