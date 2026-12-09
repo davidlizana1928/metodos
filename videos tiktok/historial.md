@@ -14,3 +14,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 2026-12-08 · 06:08 · fijo · Doctor Strange: Hechicero supremo (2016) · cirujano pierde sus manos y termina protegiendo la Tierra · Doctor Strange en Avengers Doomsday (×10,10)
 2026-12-08 · 07:09 · fijo · Mi novio es un zombie (2013) · zombi que todavía piensa y vuelve a sentir su corazón · zombis que conservan la mente (×33,10)
 2026-12-08 · 08:06 · fijo · Al filo del mañana (2014) · mueres 300 veces y cada muerte te enseña a ganar · protagonista que muere y vuelve (×5,83, ×3,24)
+2026-12-09 · 09:14 · fijo · Non-Stop: Sin escalas (2014) · un asesino escribe desde un asiento cada 20 minutos · sin tendencias (yt-dlp sin acceso), criterio propio

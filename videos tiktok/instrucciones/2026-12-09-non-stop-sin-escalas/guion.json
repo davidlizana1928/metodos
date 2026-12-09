@@ -1,0 +1,173 @@
+{
+ "titulo": "Non-Stop: Sin escalas",
+ "anio": 2014,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#0f1a2a",
+  "b": "#3e5c7a",
+  "acento": "#ff5a36"
+ },
+ "reparto": {
+  "agente": "hombre colorPelo=gris pelo=corto barba saco=#3a3e46 ropa=#d8d4c8 corbata=#7a1f2a pantalon=#2a2e36 placa piel=#e8c0a0",
+  "vecina": "mujer pelo=corto colorPelo=rojo ropa=#2f5f7a saco=#c8a46a pantalon=#3a3a42 piel=#f3d0b4",
+  "azafata": "mujer pelo=mono colorPelo=castano ropa=#e8e4da saco=#1e2a4a pantalon=#1e2a4a piel=#e0b090",
+  "sospechoso": "hombre pelo=rizado colorPelo=negro gorra=#4a6a3a ropa=#8a8a5a pantalon=#3a3a3a piel=#c89070 lentes"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que cuidas un avión entero y el asesino te escribe desde un asiento.",
+   "clave": "UN ASESINO A BORDO",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "mensaje te escribo desde un asiento",
+   "escena": "avion noche | agente:telefono:miedo@-0.45 | | general temblor"
+  },
+  {
+   "texto": "Eres agente secreto de vuelos, aunque odias subir a uno.",
+   "clave": "AGENTE SECRETO",
+   "escena": "aeropuerto noche | agente:caminar:triste@-0.3> | | lateral"
+  },
+  {
+   "texto": "Antes de embarcar, escondes tu placa bajo un saco gastado.",
+   "clave": "LA PLACA",
+   "escena": "aeropuerto noche | agente:parado:neutral@-0.4 | | primer_plano"
+  },
+  {
+   "texto": "Por eso nadie sospecha cuando subes al vuelo de Nueva York a Londres.",
+   "clave": "NADIE SOSPECHA",
+   "inserto": "mapa Nueva York>Londres",
+   "escena": "pista noche | agente:caminar:decidido@-0.2> | avion@0.6 | aerea"
+  },
+  {
+   "texto": "Junto a tu asiento, una vecina charlatana no para de preguntarte cosas.",
+   "clave": "TU VECINA",
+   "kicker": "EL VUELO",
+   "escena": "avion noche | agente:sentado:neutral@-0.45, vecina:hablar:feliz@0.35< | | orbitar"
+  },
+  {
+   "texto": "Pero de pronto, ya en el aire, tu teléfono seguro vibra.",
+   "clave": "VIBRA",
+   "inserto": "telefono teléfono seguro",
+   "escena": "avion noche | agente:telefono:sorpresa@-0.4 | | acercar"
+  },
+  {
+   "texto": "Un desconocido exige 150 millones de dólares en una cuenta.",
+   "clave": "150 MILLONES",
+   "kicker": "EL PROBLEMA",
+   "inserto": "dato 150 millones",
+   "escena": "avion noche | agente:telefono:miedo@-0.4 | | primer_plano"
+  },
+  {
+   "texto": "Si no pagan, morirá alguien a bordo cada veinte minutos.",
+   "clave": "CADA 20 MINUTOS",
+   "inserto": "contador 00:20:00",
+   "escena": "avion noche | agente:parado:miedo@-0.4 | reloj@0.7 | contrapicado temblor"
+  },
+  {
+   "texto": "Entonces recorres la cabina mirando cada rostro, fila por fila.",
+   "clave": "FILA POR FILA",
+   "escena": "avion noche | agente:buscar:decidido@-0.3>, sospechoso:sentado:neutral@0.5< | | lateral"
+  },
+  {
+   "texto": "Cualquier pasajero que toca su celular se vuelve sospechoso.",
+   "clave": "SOSPECHOSO",
+   "escena": "avion noche | agente:senalar:enojo@-0.35>, sospechoso:sentado:miedo@0.5< | | primer_plano"
+  },
+  {
+   "texto": "Tu vecina vigila las pantallas mientras la azafata te cubre.",
+   "clave": "VIGILAN",
+   "escena": "avion noche | vecina:buscar:decidido@-0.3, azafata:caminar:miedo@0.4< | | medio"
+  },
+  {
+   "texto": "Y lo peor es que, al minuto veinte exacto, alguien cae muerto.",
+   "clave": "MINUTO VEINTE",
+   "kicker": "LO PEOR",
+   "inserto": "pulso",
+   "escena": "avion noche | agente:sorpresa:grito@-0.3 | | acercar temblor"
+  },
+  {
+   "texto": "El asesino conoce tus pasos antes de que los des.",
+   "clave": "TE CONOCE",
+   "escena": "avion noche | agente:pensar:miedo@-0.35, sospechoso:parado:neutral@0.5< | sombra@0.85 | picado"
+  },
+  {
+   "texto": "Cada mensaje nuevo describe lo que acabas de hacer.",
+   "clave": "LO SABE TODO",
+   "escena": "avion noche | agente:caminar:miedo@-0.3>, azafata:parado:neutral@0.45< | | lateral"
+  },
+  {
+   "texto": "Después descubres que la cuenta del rescate está a tu nombre.",
+   "clave": "A TU NOMBRE",
+   "inserto": "documento A TU NOMBRE",
+   "escena": "avion noche | agente:telefono:sorpresa@-0.4 | | primer_plano"
+  },
+  {
+   "texto": "En tierra, te acusan de secuestro en las noticias.",
+   "clave": "SECUESTRO",
+   "inserto": "titular SECUESTRO EN EL AIRE",
+   "escena": "avion noche | agente:parado:enojo@-0.4 | | contrapicado"
+  },
+  {
+   "texto": "Los pasajeros te graban y ya nadie confía en ti.",
+   "clave": "NADIE TE CREE",
+   "escena": "avion noche | agente:parado:triste@-0.3, azafata:miedo:miedo@0.4< | | orbitar"
+  },
+  {
+   "texto": "Ahora cualquiera puede ser culpable, y el primero eres tú.",
+   "clave": "EL PRIMERO ERES TÚ",
+   "escena": "avion noche | agente:parado:decidido@0, sospechoso:sentado:enojo@0.55< | | general"
+  },
+  {
+   "texto": "Solo tu vecina sigue creyendo en tu palabra.",
+   "clave": "SOLO ELLA",
+   "escena": "avion noche | agente:sentado:triste@-0.4, vecina:hablar:decidido@0.35< | | medio"
+  },
+  {
+   "texto": "Y justo cuando el reloj vuelve a marcar veinte…",
+   "clave": "OTRA VEZ",
+   "inserto": "contador 00:20:00",
+   "escena": "avion noche | agente:parado:miedo@-0.55, vecina:miedo:miedo@-0.9 | reloj@-0.2 | medio temblor"
+  },
+  {
+   "texto": "Se trata de Non-Stop: Sin escalas, un thriller que no te deja respirar.",
+   "titulo": true,
+   "escena": "pista noche | agente:parado:decidido@-0.3 | avion@0.5 | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿confiarías en alguien dentro de ese avión?",
+   "clave": "¿EN QUIÉN CONFÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "avion noche | agente:pensar:decidido@-0.2, vecina:parado:neutral@0.4 | | acercar"
+  }
+ ],
+ "firma": {
+  "paleta": "azul noche de cabina, gris acero y rojo de alarma",
+  "lugares": [
+   "avion",
+   "aeropuerto",
+   "pista"
+  ],
+  "personajes": [
+   "agente",
+   "vecina"
+  ],
+  "objetos": [
+   "reloj",
+   "avion"
+  ],
+  "escenas": [
+   {
+    "frase": 6,
+    "momento": "el primer mensaje en el teléfono seguro, ya en el aire"
+   },
+   {
+    "frase": 8,
+    "momento": "el plazo de veinte minutos que empieza a correr"
+   },
+   {
+    "frase": 15,
+    "momento": "la cuenta del rescate a nombre del agente"
+   }
+  ]
+ }
+}
