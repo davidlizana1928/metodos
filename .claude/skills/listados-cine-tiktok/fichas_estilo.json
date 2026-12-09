@@ -1,0 +1,78 @@
+{
+  "_nota": "Dirección de arte por película. El estilo sale de la película, nunca de una paleta fija. Verificar cada ficha en 2 fuentes (crítica, making-of, tráiler oficial o reseñas de arte). Sin nombres de personas ni elementos de póster en el texto del estilo. Portada y cierre usan el look del canal.",
+  "canal": {
+    "estilo": "Moody painterly digital matte painting with soft visible brushwork, dense teal-green atmospheric haze, muted palette with mustard-yellow and crimson accents, dramatic volumetric light. Vertical 9:16."
+  },
+  "peliculas": {
+    "Caminos del crimen": {
+      "tecnica": "thriller realista de acción, fotografía de cine",
+      "paleta": "azul acero, grises húmedos, rojo de luces traseras",
+      "luz": "noche con reflejos de lluvia y faros",
+      "epoca": "California contemporánea",
+      "estilo": "Gritty contemporary crime-thriller look, cinematic 35mm film grain, steel-blue and wet-asphalt grey palette with red taillight accents, rain reflections and headlight glow. Vertical 9:16."
+    },
+    "El día de la revelación": {
+      "tecnica": "ciencia ficción realista, drama íntimo",
+      "paleta": "ocres cálidos, azul cielo y crema suave",
+      "luz": "día natural y atardecer dorado, nubes amplias",
+      "epoca": "pueblos y ciudades pequeñas, presente",
+      "estilo": "Warm, wonder-filled sci-fi drama look, natural live-action light, soft golden dusk, cloudy skies, palette of warm ochre, sky blue and cream. Vertical 9:16."
+    },
+    "The Mandalorian and Grogu": {
+      "tecnica": "space opera de estilo western, fotografía de cine",
+      "paleta": "arena, naranja quemado y marrón polvoriento",
+      "luz": "sol bajo y cielo con bruma de polvo, dos soles",
+      "epoca": "frontera lejana de la galaxia",
+      "estilo": "Dusty space-western look, live-action cinematic, sun-bleached sand, burnt orange and weathered brown palette, hazy sky with dust, worn metal textures. Vertical 9:16."
+    },
+    "Exterminio: El templo de huesos": {
+      "tecnica": "terror digital de estilo documental, grano visible",
+      "paleta": "verdes apagados, gris pardo, ocre enfermizo",
+      "luz": "cielo nublado, neblina y fuegos pequeños",
+      "epoca": "campiña inglesa en ruinas, tras un colapso",
+      "estilo": "Gritty digital horror look, handheld grain, desaturated moss green and grey-brown palette, overcast English countryside, sickly haze, a sense of decay. No gore. Vertical 9:16."
+    },
+    "Toy Story 5": {
+      "tecnica": "animación 3D de estudio, render suave",
+      "paleta": "colores vivos pero amables, madera, tela y plástico",
+      "luz": "luz cálida de lámpara y luz de tablet fría",
+      "epoca": "casa familiar contemporánea",
+      "estilo": "Bright family-friendly 3D CGI animation look, soft warm lamp light mixed with a cool tablet glow, toy plastic, fabric and wood textures, cozy bedroom atmosphere. Vertical 9:16."
+    },
+    "Hoppers: Operación Castor": {
+      "tecnica": "animación 3D con paisajes naturalistas",
+      "paleta": "verdes frescos, agua clara, dorado de atardecer",
+      "luz": "atardecer con luz de contorno y luciérnagas",
+      "epoca": "bosque y humedal de hoy",
+      "estilo": "Vibrant 3D animation look with lush naturalistic greens, clear shallow water, golden sunset rim light, fireflies, cheerful and wondrous mood. No people. Vertical 9:16."
+    },
+    "Spider-Man: Un nuevo día": {
+      "tecnica": "acción urbana con estética de cómic, alto contraste",
+      "paleta": "rojos y azules saturados, reflejos de asfalto mojado",
+      "luz": "noche urbana con luces de emergencia y neón",
+      "epoca": "Nueva York contemporánea",
+      "estilo": "Comic-book-inspired urban night, saturated red and blue neon accents, wet street reflections, high-contrast cinematic lighting, dynamic high-angle perspective. No costume, no masks, no emblems. Vertical 9:16."
+    },
+    "Proyecto Fin del Mundo": {
+      "tecnica": "ciencia ficción dura, luminosa y limpia",
+      "paleta": "azules profundos del espacio, blanco frío, destellos ámbar",
+      "luz": "sol moribundo con estelas de partículas brillantes",
+      "epoca": "espacio profundo, futuro cercano",
+      "estilo": "Hard science-fiction look, clean cinematic realism, deep space blues and blacks, a dimming warm sun with bright shimmering plasma streams, soft lens flare. Vertical 9:16."
+    },
+    "La Odisea": {
+      "tecnica": "épica histórica y mítica, película de gran escala",
+      "paleta": "bronce desaturado, ocre, gris tormenta y verde azulado oscuro",
+      "luz": "sol bajo entre relámpagos y espuma de mar",
+      "epoca": "Grecia antigua y mar Egeo",
+      "estilo": "Epic mythic live-action look, grand scale, desaturated bronze and ochre palette, storm grey and dark teal sea, spray textures, low dramatic sun. Vertical 9:16."
+    },
+    "Wildwood: El bosque salvaje": {
+      "tecnica": "stop motion artesanal con texturas de miniatura visibles",
+      "paleta": "ocre, óxido, verde bosque profundo y dorado de farol",
+      "luz": "neblina de atardecer y faroles cálidos",
+      "epoca": "fábula de bosque en el borde de una ciudad",
+      "estilo": "Handcrafted stop-motion look with visible puppet-like textures, autumn palette of ochre, rust, deep forest green and lantern gold, misty dusk, gentle eerie fairy-tale mood. Vertical 9:16."
+    }
+  }
+}

@@ -1,34 +1,34 @@
 #!/usr/bin/env python3
-"""Genera los 12 fondos del carrusel en una sola ejecución (gratis con Cloudflare).
+"""Genera los fondos del carrusel en una sola ejecución (gratis con Cloudflare).
 
 Uso:
-  python3 generar_fondos.py prompts.json fondos/ [--motor cloudflare|gemini] [--solo 03,07] [--rehacer]
+  python3 generar_fondos.py prompts.json fondos/ --autorizado [--max N] [--solo 03,07]
+      [--rehacer] [--referencia] [--motor cloudflare|gemini]
 
-Motores:
-- cloudflare (por defecto, gratis): Workers AI, modelo FLUX.2 klein 4B.
-  Cuenta gratis de Cloudflare: 10.000 neuronas al día (~300 por imagen, sobra para 12).
-  Token: secreto de red del entorno (host api.cloudflare.com, Authorization: Bearer).
-  ID de cuenta: variable CF_ACCOUNT_ID o archivo cloudflare_account_id junto a este script.
-- gemini (pago por imagen): ver más abajo.
+Reglas:
+- --autorizado es obligatorio. Sin él, el script no llama a ningún servicio.
+  Úsalo solo cuando la persona usuaria autorice generar en la sesión.
+- --max N corta después de N imágenes nuevas, para repartir el cupo gratis del día.
+  Cada imagen se guarda al terminar: al volver a ejecutar, salta las que ya existen.
+- Cada imagen usa su campo "estilo" (el de su película). Si una imagen no lo trae,
+  usa el "estilo" general del archivo.
+- Con --referencia, o con "referencia_portada": true en una imagen, la portada se
+  pasa como referencia visual. Úsalo solo para series que deban verse iguales.
 
 prompts.json:
 {
+  "estilo": "respaldo general (opcional)",
   "imagenes": [
-    {"archivo": "01.png", "estilo": "look del canal (sala de cine)", "escena": "Interior of an old movie theater ..."},
-    {"archivo": "02.png", "estilo": "look propio de ESA película: técnica, paleta, luz, época", "escena": "..."},
-    ...
+    {"archivo": "01.png", "estilo": "look del canal", "escena": "..."},
+    {"archivo": "02.png", "estilo": "look propio de la película", "escena": "..."}
   ]
 }
 
-- Cada imagen usa su propio "estilo" (el de su película). Si una imagen no
-  lo trae, usa el "estilo" general del archivo. Con --referencia, la portada
-  se usa como referencia de estilo (solo para series que deban verse iguales,
-  como portada y cierre).
-- Formato 9:16. El texto lo pone después componer_carrusel.py.
-- Clave: el proxy del entorno agrega la clave guardada como secreto de red
-  (host generativelanguage.googleapis.com, encabezado x-goog-api-key).
-  Fuera de la nube, exporta GEMINI_API_KEY.
-- Modelo: GEMINI_IMAGE_MODEL (por defecto prueba la lista MODELOS en orden).
+Motores:
+- cloudflare (por defecto, gratis): Workers AI, FLUX.2 klein 4B.
+  Token: secreto de red del entorno (api.cloudflare.com, Bearer).
+  ID de cuenta: variable CF_ACCOUNT_ID o archivo cloudflare_account_id junto a este script.
+- gemini (pago por imagen): solo si la persona usuaria lo aprueba.
 """
 import base64
 import json
@@ -37,6 +37,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from io import BytesIO
 from pathlib import Path
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
@@ -52,15 +53,14 @@ REGLAS = (
     " No text, no letters, no logos, no watermarks, no recognizable actors or famous characters,"
     " no weapons pointed at people, no blood. Vertical 9:16."
 )
-
-
 CF_MODELO = os.environ.get("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-2-klein-4b")
 CF_TAMANOS = [(1088, 1920), (768, 1344)]
+CARPETA_SCRIPT = Path(__file__).resolve().parent
 
 
 def cuenta_cf():
     c = os.environ.get("CF_ACCOUNT_ID")
-    f = Path(__file__).resolve().parent / "cloudflare_account_id"
+    f = CARPETA_SCRIPT / "cloudflare_account_id"
     if not c and f.exists():
         c = f.read_text().strip()
     if not c:
@@ -84,7 +84,6 @@ def multipart(campos):
 
 def referencia_512(ruta):
     """La referencia de FLUX.2 en Cloudflare debe medir 512x512 o menos."""
-    from io import BytesIO
     from PIL import Image
     im = Image.open(ruta).convert("RGB")
     im.thumbnail((512, 512))
@@ -114,7 +113,8 @@ def generar_cf(texto, ref):
                 if e.code in (401, 403):
                     raise SystemExit("Cloudflare rechazó el token: " + ultimo)
                 if e.code == 429:
-                    raise SystemExit("Se acabó el cupo gratis de hoy (se renueva a las 00:00 UTC): " + ultimo)
+                    raise SystemExit("Se acabó el cupo gratis de hoy (se renueva a las 00:00 UTC). "
+                                     "Vuelve a ejecutar el mismo comando después: lo que falta se genera.")
                 if e.code >= 500:
                     time.sleep(8 * (intento + 1))
                     continue
@@ -122,19 +122,14 @@ def generar_cf(texto, ref):
     raise SystemExit("Cloudflare no generó la imagen: " + str(ultimo))
 
 
-def llamar(modelo, partes):
+def llamar_gemini(modelo, partes):
     cuerpo = {
         "contents": [{"role": "user", "parts": partes}],
-        "generationConfig": {
-            "responseModalities": ["IMAGE"],
-            "imageConfig": {"aspectRatio": "9:16"},
-        },
+        "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "9:16"}},
     }
     req = urllib.request.Request(
-        API.format(m=modelo),
-        data=json.dumps(cuerpo).encode(),
-        headers={"Content-Type": "application/json", "x-goog-api-key": CLAVE},
-    )
+        API.format(m=modelo), data=json.dumps(cuerpo).encode(),
+        headers={"Content-Type": "application/json", "x-goog-api-key": CLAVE})
     with urllib.request.urlopen(req, timeout=180) as r:
         datos = json.load(r)
     for cand in datos.get("candidates", []):
@@ -144,75 +139,85 @@ def llamar(modelo, partes):
     raise RuntimeError("sin imagen en la respuesta: " + json.dumps(datos)[:400])
 
 
-def generar(partes):
-    """Prueba los modelos en orden; devuelve (bytes, modelo)."""
+def generar_gemini(partes):
     ultimo = None
     for m in MODELOS:
         for intento in range(3):
             try:
-                return llamar(m, partes), m
+                return llamar_gemini(m, partes), m
             except urllib.error.HTTPError as e:
-                msg = e.read().decode()[:300]
-                ultimo = f"{m}: HTTP {e.code} {msg}"
-                if e.code == 404:      # modelo no existe: siguiente
+                ultimo = f"{m}: HTTP {e.code} {e.read().decode()[:300]}"
+                if e.code == 404:
                     break
                 if e.code in (429, 500, 503):
                     time.sleep(10 * (intento + 1))
                     continue
-                raise SystemExit(ultimo)   # 400/401/403: clave o facturación
+                raise SystemExit(ultimo)
             except RuntimeError as e:
                 ultimo = f"{m}: {e}"
                 time.sleep(3)
-    raise SystemExit("No se pudo generar: " + str(ultimo))
+    raise SystemExit("No se pudo generar con Gemini: " + str(ultimo))
 
 
 def main():
-    cfg = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
-    salida = Path(sys.argv[2])
+    args = sys.argv[1:]
+    if len(args) < 2:
+        raise SystemExit(__doc__)
+    if "--autorizado" not in args:
+        raise SystemExit("Falta --autorizado: no se genera nada sin permiso explícito de la persona usuaria.")
+
+    def valor(flag, por_defecto=None):
+        return args[args.index(flag) + 1] if flag in args else por_defecto
+
+    prompts, salida = Path(args[0]), Path(args[1])
+    motor = valor("--motor", "cloudflare")
+    solo = {s.zfill(2) for s in valor("--solo", "").split(",") if s} or None
+    maximo = int(valor("--max", "0")) or None
+    rehacer = "--rehacer" in args
+    ref_global = "--referencia" in args
+
+    cfg = json.loads(prompts.read_text(encoding="utf-8"))
     salida.mkdir(parents=True, exist_ok=True)
-    solo = None
-    if "--solo" in sys.argv:
-        solo = {s.zfill(2) for s in sys.argv[sys.argv.index("--solo") + 1].split(",")}
-    rehacer = "--rehacer" in sys.argv
-    ref_global = "--referencia" in sys.argv
+    portada = salida / cfg["imagenes"][0]["archivo"]
+    generadas, pendientes = 0, []
 
-    def usar_ref(i, it):
-        return i > 0 and portada.exists() and (ref_global or it.get("referencia_portada", False))
-
-    motor = sys.argv[sys.argv.index("--motor") + 1] if "--motor" in sys.argv else "cloudflare"
-
-    imgs = cfg["imagenes"]
-    portada = salida / imgs[0]["archivo"]
-    for i, it in enumerate(imgs):
+    for i, it in enumerate(cfg["imagenes"]):
         destino = salida / it["archivo"]
-        clave = Path(it["archivo"]).stem.zfill(2)
-        if solo and clave not in solo:
+        if solo and Path(it["archivo"]).stem.zfill(2) not in solo:
             continue
         if destino.exists() and not rehacer and not solo:
             print("ya existe", destino)
             continue
-        texto = it.get("estilo", cfg.get("estilo", "")) + " Scene: " + it["escena"] + REGLAS
-        if motor == "cloudflare":
-            ref = referencia_512(portada) if usar_ref(i, it) else None
-            if ref:
-                texto = ("Match the painting style, colors and lighting of the reference image;"
-                         " never copy its objects: no movie theater, projector, light beam or cinema screen unless the scene asks for it;"
-                         " do not copy its content. " + texto)
-            datos, modelo = generar_cf(texto, ref)
-            destino.write_bytes(datos)
-            print(f"{destino}  ({modelo})")
+        if maximo and generadas >= maximo:
+            pendientes.append(it["archivo"])
             continue
-        partes = []
-        if usar_ref(i, it):
-            partes.append({"inlineData": {"mimeType": "image/png",
-                                          "data": base64.b64encode(portada.read_bytes()).decode()}})
-            texto = ("Use the attached image only as the style reference: match its painting technique,"
-                     " teal-green haze, mustard and crimson accents and lighting. Do not copy its content. "
-                     + texto)
-        partes.append({"text": texto})
-        datos, modelo = generar(partes)
+
+        estilo = it.get("estilo", cfg.get("estilo", ""))
+        texto = estilo + " Scene: " + it["escena"] + REGLAS
+        usa_ref = i > 0 and portada.exists() and (ref_global or it.get("referencia_portada", False))
+
+        if motor == "cloudflare":
+            ref = referencia_512(portada) if usa_ref else None
+            if ref:
+                texto = ("Match the painting style, colors and lighting of the reference image; never copy its"
+                         " objects: no movie theater, projector, light beam or cinema screen unless the scene"
+                         " asks for it. " + texto)
+            datos, modelo = generar_cf(texto, ref)
+        else:
+            partes = []
+            if usa_ref:
+                partes.append({"inlineData": {"mimeType": "image/png",
+                                              "data": base64.b64encode(portada.read_bytes()).decode()}})
+            partes.append({"text": texto})
+            datos, modelo = generar_gemini(partes)
+
         destino.write_bytes(datos)
+        generadas += 1
         print(f"{destino}  ({modelo})")
+
+    if pendientes:
+        print(f"Cupo de esta corrida agotado. Pendientes ({len(pendientes)}): {', '.join(pendientes)}. "
+              "Vuelve a ejecutar el mismo comando cuando haya cupo.")
 
 
 if __name__ == "__main__":
