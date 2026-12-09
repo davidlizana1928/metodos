@@ -9,8 +9,8 @@
   "acento": "#e8302a"
  },
  "reparto": {
-  "grinch": "hombre ficticio pelaje=#5a9a32 piel=#6aaa3a brillo=#f4e04a colmillos ropa=#5a9a32 pantalon=#4a8a2a",
-  "grinch_santa": "hombre ficticio pelaje=#5a9a32 piel=#6aaa3a brillo=#f4e04a colmillos ropa=#c0282a pantalon=#c0282a gorro=#c0282a cinturon=#1a1a1a botas=#1a1a1a",
+  "grinch": "hombre ficticio pelaje=#5a9a32 piel=#6aaa3a brillo=#f4e04a colmillos ropa=#5a9a32 pantalon=#4a8a2a pelo=ninguno",
+  "grinch_santa": "hombre ficticio pelaje=#5a9a32 piel=#6aaa3a brillo=#f4e04a colmillos ropa=#c0282a pantalon=#c0282a gorro=#c0282a cinturon=#1a1a1a botas=#1a1a1a pelo=ninguno",
   "perro": "nino ficticio escala=0.6 orejas=perro orejasColor=#6a4a2a hocico pelaje=#a8865a cola=#a8865a ropa=#a8865a pantalon=#a8865a",
   "perro_reno": "nino ficticio escala=0.6 orejas=perro orejasColor=#6a4a2a hocico pelaje=#a8865a cola=#a8865a cuernos=#6a4a2a ropa=#a8865a pantalon=#a8865a",
   "nina": "nina pelo=coletas colorPelo=rubio ropa=#e86a8a pantalon=#c84a6a",
@@ -18,7 +18,7 @@
   "vecino": "hombre pelo=corto colorPelo=gris lentes gorro=#2a7a3a ropa=#c84a3a pantalon=#3a3a5a",
   "vecina": "mujer pelo=mono colorPelo=rojo gorro=#e8e8f0 ropa=#4a8ac8 pantalon=#2a3a5a",
   "companero": "nino pelo=corto colorPelo=rubio gorra=#3a5aa8 ropa=#c8a83a pantalon=#2a2a3a",
-  "nino": "nino ficticio pelaje=#5a9a32 piel=#6aaa3a brillo=#f4e04a colmillos ropa=#3a6aa8 pantalon=#2a3a5a"
+  "nino": "nino ficticio pelaje=#5a9a32 piel=#6aaa3a brillo=#f4e04a colmillos ropa=#3a6aa8 pantalon=#2a3a5a pelo=ninguno"
  },
  "firma": {
   "paleta": "verde peludo, rojo Santa y blanco nieve",
@@ -88,7 +88,7 @@
    "texto": "Las odias porque de niño, en la escuela, todos se burlaron de ti.",
    "clave": "LAS BURLAS",
    "kicker": "EL ORIGEN",
-   "escena": "aula | nino:llorar:triste@-0.25, companero:senalar:feliz@0.4< | | general"
+   "escena": "aula | nino:sentado:triste@-0.25, companero:senalar:feliz@0.4< | | general"
   },
   {
    "texto": "Pero un día, en la villa, una niña curiosa decide que nadie merece pasar diciembre solo.",
@@ -99,7 +99,7 @@
    "texto": "Ella sube hasta tu cueva y te invita a la gran fiesta como invitado de honor.",
    "clave": "LA INVITACIÓN",
    "inserto": "documento INVITADO",
-   "escena": "cueva | nina:hablar:feliz@0.35<, grinch:sorpresa:sorpresa@-0.35> | | general"
+   "escena": "cueva | nina:hablar:feliz@0.35<, grinch:sorpresa:sorpresa@-0.3> | | general"
   },
   {
    "texto": "Contra todo pronóstico, aceptas y bajas a la plaza con tu mejor sonrisa.",
