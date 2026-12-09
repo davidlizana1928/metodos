@@ -89,3 +89,4 @@ Pedido del usuario: explicar lo importante de la obra, sin spoiler.
 - Búsquedas objetivo: «reseña Spider-Man De regreso a casa», «película de Marvel de superhéroe adolescente», «Spider-Man Buitre ferry película».
 - Plataforma en Chile sin confirmar: el quinto hashtag es de género (#superheroes).
 - Revisión del MP4 final (un cuadro cada 2 s): en el ferry, el ala mecánica tapaba la cara del héroe. El validador solo revisaba brazos. Arreglo en la skill: el protagonista se dibuja siempre al frente y `validar_frames.mjs` marca error si un ala tapa una cara. Se volvió a renderizar: ok.
+- 09-12-2026 14:26: se volvió a renderizar porque la caché de voz mantenía el texto antiguo de las frases 4, 6, 13 y 15 a 18 (bug corregido en construir.py). Voz nueva: 87,8 s; video: 89,8 s. Revisión del MP4 cada 2 s: ok.
