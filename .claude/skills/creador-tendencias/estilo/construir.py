@@ -163,7 +163,7 @@ POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
-         "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea"}
+         "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode"}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+))?([<>])?$")
 
@@ -400,6 +400,7 @@ REGLAS = [
     (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
     (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
     (r"\bfuego\b|incendi|llamas|\barde\b|\barda\b|en llamas", lambda e: _tiene(e, props=("fogata", "incendio")), "el fuego (objeto incendio o fogata)"),
+    (r"tr[ií]pode|m[aá]quinas? (gigantes?|de 3 patas|de tres patas)|las m[aá]quinas", lambda e: _tiene(e, props=("tripode",)), "la máquina de 3 patas (objeto tripode)"),
     (r"trineo", lambda e: _tiene(e, props=("trineo",)), "el trineo (objeto trineo)"),
     (r"chimenea", lambda e: _tiene(e, props=("chimenea",)), "la chimenea (objeto chimenea)"),
     (r"[aá]rbol de navidad|arbolito", lambda e: _tiene(e, ("villa",), ("arbol_navidad",)), "el árbol de Navidad (objeto arbol_navidad o lugar villa)"),
