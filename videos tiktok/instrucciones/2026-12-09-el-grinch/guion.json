@@ -88,7 +88,7 @@
    "texto": "Las odias porque de niño, en la escuela, todos se burlaron de ti.",
    "clave": "LAS BURLAS",
    "kicker": "EL ORIGEN",
-   "escena": "aula | nino:sentado:triste@-0.25, companero:senalar:feliz@0.4< | | general"
+   "escena": "aula | nino:llorar:triste@-0.2, companero:senalar:feliz@0.45< | | medio"
   },
   {
    "texto": "Pero un día, en la villa, una niña curiosa decide que nadie merece pasar diciembre solo.",
