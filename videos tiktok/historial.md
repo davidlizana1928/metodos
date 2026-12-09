@@ -16,3 +16,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 2026-12-08 · 08:06 · fijo · Al filo del mañana (2014) · mueres 300 veces y cada muerte te enseña a ganar · protagonista que muere y vuelve (×5,83, ×3,24)
 2026-12-09 · 06:18 · fijo · Thunderbolts* (2025) · tu jefa te encierra con 3 asesinos que deben matarte · Marvel antes de Doomsday (×9,24, Thunderbolts ×3,62)
 2026-12-09 · 07:20 · fijo · El Grinch (2000) · te disfrazas de Santa y robas la Navidad de todo un pueblo · escenas del Grinch y Navidad (×8,88)
+2026-12-09 · 08:09 · fijo · La guerra de los mundos (2005) · en 1 día tu ciudad desaparece y solo te quedan tus 2 hijos · padre que salva a su hija (×4,51)
