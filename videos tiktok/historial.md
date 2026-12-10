@@ -21,3 +21,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 2026-12-09 · 09:14 · fijo · Non-Stop: Sin escalas (2014) · un asesino escribe desde un asiento cada 20 minutos · sin tendencias (yt-dlp sin acceso), criterio propio
 2026-12-10 · 06:20 · fijo · Interestelar (2014) · una hora en un planeta equivale a siete años para tus hijos · ciencia ficción con drama familiar (1 HORA = 7 AÑOS, ola gigante, regreso con 23 años)
 2026-12-10 · 07:20 · fijo · Titanic (1997) · 2.200 personas y botes para solo 1.178 · drama romántico e histórico (2.200 VS 1.178, bote 7 con 27 de 65, choque a las 23:40)
+2026-12-10 08:07 · fijo · Rocky (1976) · un cobrador de deudas de barrio pelea 15 asaltos contra el campeón · drama deportivo (15 ASALTOS, escalinata de entrenamiento, última campana)
