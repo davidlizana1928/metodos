@@ -48,6 +48,10 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   - **Spoiler:** giros, identidades reveladas, muertes, quién está detrás, el último acto y el final. No se cuenta; a lo más se insinúa en el «Y justo cuando…» sin revelarlo. Ej.: cuando la tía descubre quién es el héroe; quién se llevó a las niñas; qué pasa al llamar al demonio.
   - El **tema** de la obra (el conflicto de fondo) se dice en una frase y vuelve en la pregunta final.
   - Va en `firma`: `claves` (2 o más, cada una en 2 frases seguidas o más), `tema` y `spoilers` (lo que se omitió). `construir.py` se detiene si falta.
+- 🌄 **Ambiente y caracterización por escenario (pedido del usuario, 10-12-2026).** Cada lugar que se repite en la obra se ve con **su** ambiente, y cada personaje cambia de aspecto según el lugar donde está.
+  - Ejemplo de *Interestelar*: la granja polvorienta con luz amarillenta y polvo en el aire; el interior de las naves, estrecho, metálico y lleno de controles; el espacio oscuro con el anillo de luz; los planetas desolados (océano de olas gigantes o desierto de hielo); el cuarto de la hija con su biblioteca.
+  - Cada personaje lleva `rasgos_en_escena` por ambiente: ropa, peinado y estado (polvo, traje, abrigo) según el lugar.
+  - **Ningún video se genera sin el ambiente y los personajes validados (§ 4 a c).**
 - 🗺️ **Todo lo que se ve sale de lo que narra la voz.** Ampliado por el usuario, 09-12-2026.
   - **El lugar:** si la voz dice aeropuerto, avión, templo o base, eso se ve: el lugar, la entrada (subir al avión, cruzar el portón) y el movimiento dentro de él. La frase siguiente sigue ahí hasta que la voz nombre otro lugar. Si el motor no tiene el lugar, se dibuja antes del render (`estilo/ESTILO.md`, final).
   - **El ambiente:** también siguen a la voz los elementos gráficos, la hora (día, tarde o noche), el clima, los colores y las tonalidades del lugar y del momento de la historia.
@@ -152,6 +156,7 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 2. **Firma visual primero:** anota en `evaluacion.md` lo que hace reconocible la obra: 2 o más lugares, 2 o más personajes con sus rasgos de firma, 1 o más objetos, 3 o más escenas recordadas y la paleta. Si un lugar u objeto no existe en el motor, dibújalo ahora (apóyate en `hyperframes-registry` para efectos). El hilo y las escenas se construyen para mostrar esas piezas.
 2 a. **Análisis y tratamiento:** con la ficha lista, define cómo se cuenta **esta** obra (género, tono, familia de gancho y por qué) en `firma.tratamiento` y en `evaluacion.md` § Tratamiento. Sigue `estilo/ESTILO.md` § Tratamiento por género: cámaras, luz, temblor, música, insertos y qué empuja el hilo. Dos películas de géneros distintos no se ven ni se sienten igual.
 2 b. **Momentos clave:** con la firma lista, elige los 2 o 3 momentos seguros que se contarán con detalle y anota los spoilers que se omiten (§0, 🎯). El hilo les da espacio: cada uno ocupa 2 o 3 frases.
+2 c. **Ambiente y personajes (pedido del usuario, 10-12-2026):** antes del hilo, lista en `evaluacion.md` § Ambiente los escenarios que se repiten en la obra y, para cada uno, su luz, clima, color y textura. Luego define `firma.ambiente` (uno por lugar de la firma) y `firma.caracterizacion` (uno por personaje de la firma, con su `ambiente` y sus `rasgos_en_escena`). Las escenas de la reseña deben mostrar ese ambiente, no solo el lugar.
 3. **Hilo:** antes de redactar, escribe en `evaluacion.md` el hilo en 6 a 8 pasos de causa y efecto (uno por línea: «porque pasa A, el protagonista hace B») y, al final de cada paso, **dónde ocurre** entre corchetes con el lugar del motor (`[aeropuerto]`, `[avion]`, `[pista]`, `[templo]`…). Si un lugar no existe en el motor, anótalo como «falta dibujar» y dibújalo antes del guion. Todas las frases salen de ese hilo, en ese orden. Una sola historia, un solo protagonista (el «tú»); los demás personajes entran solo si mueven ese hilo.
 4. **Estructura de la reseña:** «Imagina que…» con el gancho ganador → mundo normal → detonante («Pero un día…») → 2 o 3 escaladas («y lo peor es que…») → «Y justo cuando…» (corte en suspenso, sin spoiler) → «Se trata de <título>, <una línea de por qué verla>.» → «Si fueras tú, ¿…?».
 5. **Escritura:** segunda persona, presente, un hecho por frase de 12 palabras o menos, una sola línea causal (por eso, pero, entonces, mientras). Cada frase avanza la historia: nada se dice dos veces, ninguna frase arranca igual que la anterior y no hay preguntas sueltas antes de la final. **195 a 230 palabras** (65 a 70 s con Alex); hasta 470 (150 s) solo si la obra lo necesita. Nada del final de la historia.
@@ -189,7 +194,21 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 
 Lo que no se toma de `guion-pelicula`: su estructura fija, el guion visual en `.txt`, los hashtags fijos, la sala de cine y el motor Sci-Fi Sitcom Toon.
 
+## 4 a c. Validar ambiente y personajes (obligatorio, antes de cualquier video)
+
+Pedido del usuario (10-12-2026): ninguna reseña se renderiza sin que el ambiente y los personajes estén validados. Responde en `evaluacion.md` § Validación de ambiente, punto por punto, con ✅ o con la corrección hecha:
+
+1. **Escenarios de la obra:** ¿cada escenario recurrente tiene su luz, clima, color y textura en `firma.ambiente`? ¿Se ve en al menos una escena?
+2. **Lo característico se ve:** en `contactos.jpg`, ¿el ambiente de cada escenario se distingue de un fondo genérico (polvo, cabina, espacio oscuro, olas, biblioteca…)? Si es genérico, corrige la escena o dibuja el ambiente en `toon/toon.js` antes del render.
+3. **Personajes por ambiente:** ¿cada personaje tiene `rasgos_en_escena` en el lugar donde aparece, y su aspecto cambia según el ambiente (polvo, traje, abrigo)?
+4. **Coherencia del tiempo y del clima:** ¿la hora (día o noche), el clima y la luz de cada frase coinciden con el ambiente que narra la voz?
+5. **Paleta:** ¿la paleta del video sigue la paleta de cada escenario y la de la obra?
+
+Si algún punto falla, corrige `guion.json` y vuelve a correr `construir.py <carpeta> --sin-render`. `construir.py` se detiene si falta `firma.ambiente` o `firma.caracterizacion`. Escribe «ambiente y personajes: ok» en `evaluacion.md` antes de seguir con § 4 b.
+
 ## 4 b. Video (estilo Toon de cine)
+
+Ningún video se genera sin « ambiente y personajes: ok » (§ 4 a c).
 
 1. `python3 -I .claude/skills/creador-tendencias/estilo/construir.py <carpeta>` hace voz Alex, música, proyecto, chequeo y render. Deja `<carpeta>/video.mp4`.
 2. Si avisa que la voz dura menos de 61 s, alarga el guion y corre de nuevo.
