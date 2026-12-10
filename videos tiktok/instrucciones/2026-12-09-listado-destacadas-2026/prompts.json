@@ -3,7 +3,7 @@
   "imagenes": [
     {
       "archivo": "01.png",
-      "escena": "The interior of an old, empty movie theater. One lone adult man in a mustard-yellow jacket sits in the middle of rows of worn crimson velvet seats, seen from behind, small in the lower third, facing a large glowing blank cinema screen. A projector beam cuts diagonally through the haze from a booth in the upper left.",
+      "escena": "The interior of an old, empty movie theater. One lone adult man in a mustard-yellow jacket sits in the middle of rows of worn crimson velvet seats, seen from behind, small in the lower third, facing a large glowing blank cinema screen. A projector beam cuts diagonally through the haze from a booth in the upper left. Any person: full body and head fully visible, not cropped.",
       "estilo": "Moody painterly digital matte painting with soft visible brushwork, dense teal-green atmospheric haze, muted palette with mustard-yellow and crimson accents, dramatic volumetric light. Vertical 9:16."
     },
     {
@@ -13,12 +13,12 @@
     },
     {
       "archivo": "03.png",
-      "escena": "A small rural town at night; in a wide field a scattered crowd of tiny silhouetted adults stand looking up; high above, inside the clouds, an immense faint luminous shape of unknown origin glows behind the haze; old television antennas and a water tower.",
+      "escena": "A small rural town at night; in a wide field a scattered crowd of tiny silhouetted adults stand looking up; high above, inside the clouds, an immense faint luminous shape of unknown origin glows behind the haze; old television antennas and a water tower. Any person: full body and head fully visible, not cropped.",
       "estilo": "Warm, wonder-filled sci-fi drama look, natural live-action light, soft golden dusk, cloudy skies, palette of warm ochre, sky blue and cream. Vertical 9:16."
     },
     {
       "archivo": "04.png",
-      "escena": "An alien desert world with two suns setting low over rolling dunes; a battered, generic small starship rests on the sand; a lone cloaked traveler in plain weathered armor walks toward it, tiny and seen from behind. Generic sci-fi design only: no iconic helmets, no famous ships, no emblems, no recognizable creatures.",
+      "escena": "An alien desert world with two suns setting low over rolling dunes; a battered, generic small starship rests on the sand; a lone cloaked traveler in plain weathered armor walks toward it, tiny and seen from behind. Generic sci-fi design only: no iconic helmets, no famous ships, no emblems, no recognizable creatures. Any person: full body and head fully visible, not cropped.",
       "estilo": "Dusty space-western look, live-action cinematic, sun-bleached sand, burnt orange and weathered brown palette, hazy sky with dust, worn metal textures. Vertical 9:16."
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "archivo": "08.png",
-      "escena": "A vast New York-style skyline at night after rain, seen from high above; a tiny anonymous silhouette of an adult crouches on the edge of a gargoyle-topped rooftop, looking down at wet avenues streaked with red taillights and flashing emergency lights. No costume details, no masks, no emblems, no webs, no billboards with words.",
+      "escena": "A vast New York-style skyline at night after rain, seen from high above; in the lower third, a single large adult silhouette, full body and head fully visible, stands on the edge of a gargoyle-topped rooftop, seen from behind at medium distance and filling about a third of the frame height, looking down at wet avenues streaked with red taillights and flashing emergency lights. No costume details, no masks, no emblems, no webs, no billboards with words.",
       "estilo": "Comic-book-inspired urban night, saturated red and blue neon accents, wet street reflections, high-contrast cinematic lighting, dynamic high-angle perspective. No costume, no masks, no emblems. Vertical 9:16."
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "archivo": "12.png",
-      "escena": "The interior of the same old movie theater; one lone adult man in a mustard-yellow jacket sits in rows of worn crimson velvet seats, seen from behind, small in the lower third, facing a huge cinema screen that now glows brightly with warm white light; a strong projector beam from the upper left fills the haze, the feeling that the show is about to begin.",
+      "escena": "The interior of the same old movie theater; one lone adult man in a mustard-yellow jacket sits in rows of worn crimson velvet seats, seen from behind, small in the lower third, facing a huge cinema screen that now glows brightly with warm white light; a strong projector beam from the upper left fills the haze, the feeling that the show is about to begin. Any person: full body and head fully visible, not cropped.",
       "estilo": "Moody painterly digital matte painting with soft visible brushwork, dense teal-green atmospheric haze, muted palette with mustard-yellow and crimson accents, dramatic volumetric light. Vertical 9:16."
     }
   ]

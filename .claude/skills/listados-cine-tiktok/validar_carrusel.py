@@ -100,6 +100,14 @@ def main():
         if not it.get("fondo") or not ruta.exists():
             errores.append(f"Falta el fondo {it.get('fondo', '(sin ruta)')}.")
 
+    # Revisión visual de los fondos: obligatoria antes de componer.
+    from revisar_fondos import estado
+    aprob, rech, pend = estado(carpeta)
+    if rech:
+        errores.append(f"Fondos rechazados en la revisión visual: {', '.join(r[:2] for r in rech)}.")
+    if pend:
+        errores.append(f"Fondos sin revisión visual: {', '.join(p[:2] for p in pend)} (revisar_fondos.py --aprobar).")
+
     if prompts is None:
         avisos.append("No hay prompts.json: los fondos no se pueden regenerar con su estilo.")
     else:

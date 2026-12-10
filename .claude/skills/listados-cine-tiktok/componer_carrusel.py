@@ -158,6 +158,15 @@ def main():
     cfg = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     base = Path(sys.argv[1]).resolve().parent
     salida = Path(sys.argv[2])
+    if "--sin-revision" not in sys.argv:
+        from revisar_fondos import estado
+        aprobados, rechazados, pendientes = estado(base)
+        if rechazados or pendientes or not aprobados:
+            raise SystemExit(
+                "❌ No componer: falta la revisión visual de los fondos.\n"
+                f"   Rechazados: {rechazados or '-'}\n   Pendientes: {pendientes or '-'}\n"
+                "   Revisa cada fondo y usa revisar_fondos.py --aprobar NN,NN."
+            )
     salida.mkdir(parents=True, exist_ok=True)
     for i, it in enumerate(cfg["imagenes"], 1):
         img = fondo_916(base / it["fondo"]).convert("RGBA")

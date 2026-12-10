@@ -56,7 +56,11 @@ Genera un carrusel de fotos con un listado de películas para la misma cuenta de
 ## Flujo de producción (en orden)
 1. **Listado verificado:** llenar `carrusel.json` (con `titulo_carrusel`, `gancho_descripcion`, `comentario_fijado`, `hashtags`, y por película `nota`, `fecha_nota`, `fuentes_nota`, `plataforma` si está verificada, `aviso` si aplica).
 2. **Fichas de estilo:** completar `fichas_estilo.json` para las películas nuevas y ejecutar `python3 .claude/skills/listados-cine-tiktok/aplicar_fichas.py CARPETA`.
+2b. **Revisión de prompts (antes de gastar cupo):** `python3 .claude/skills/listados-cine-tiktok/revisar_prompts.py CARPETA/prompts.json`. Un ❌ (persona sin cuerpo completo ni cabeza visible) detiene la generación. Los ⚠️ (persona pequeña, de espaldas, manos, caras, multitudes) se revisan a mano. Con `--solo NN` se revisa solo una imagen.
 3. **Fondos** (solo con autorización): `python3 .claude/skills/listados-cine-tiktok/generar_fondos.py CARPETA/prompts.json CARPETA/fondos/ --autorizado --max 4` y repetir hasta completar las 12. Motor por defecto: Cloudflare Workers AI (gratis). Gemini (`--motor gemini`) solo si la persona usuaria lo aprueba, porque cobra por imagen.
+3b. **Revisión visual (obligatoria):** abrir cada fondo y revisar que las personas tengan cabeza, manos y cuerpo completos; que los objetos tengan forma coherente; que no haya letras, logos ni personajes reconocibles; que la zona 30–55 % esté calma y que el estilo corresponda a la película. Registrar con `python3 .claude/skills/listados-cine-tiktok/revisar_fondos.py CARPETA --aprobar NN,NN` o `--rechazar NN --nota "motivo"`. Consultar el estado con `revisar_fondos.py CARPETA`.
+   - Un fondo rechazado se regenera con su prompt corregido: `generar_fondos.py ... --autorizado --rehacer --solo NN`. Al regenerarlo vuelve a quedar sin revisar.
+   - La persona usuaria también puede hacer su revisión propia antes de componer, como hasta ahora.
 4. **Texto:** `python3 .claude/skills/listados-cine-tiktok/componer_carrusel.py CARPETA/carrusel.json CARPETA/salida/`
 5. **Validación:** `python3 .claude/skills/listados-cine-tiktok/validar_carrusel.py CARPETA`. Corregir cada ❌ y revisar cada ⚠️.
 6. **Descripción:** `python3 .claude/skills/listados-cine-tiktok/generar_descripcion.py CARPETA` genera `titulo.txt`, `descripcion.txt` y `comentario.txt`, con el listado en el mismo orden que las imágenes.
@@ -73,6 +77,8 @@ Dependencias opcionales: `tesseract-ocr` y `tesseract-ocr-spa` (para revisar let
 - `validar_carrusel.py`: revisa cantidad, orden, notas, fuentes, estilos, archivos, tamaños y letras en los fondos.
 - `generar_descripcion.py`: título, descripción y comentario desde `carrusel.json`.
 - `aplicar_fichas.py`: pasa el estilo de `fichas_estilo.json` a `prompts.json`.
+- `revisar_prompts.py`: revisa las escenas antes de generar (personas sin cabeza o cuerpo completo, riesgos de deformación).
+- `revisar_fondos.py`: registra la revisión visual de cada fondo (`revision_fondos.json`). `componer_carrusel.py` no compone sin ella (salvo `--sin-revision`).
 - `lista-revision.md`: la lista final antes de publicar.
 - `cloudflare_account_id`: ID de la cuenta de Cloudflare (no se sube a git; ver `.gitignore`).
 

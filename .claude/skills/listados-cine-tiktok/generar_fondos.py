@@ -178,6 +178,20 @@ def main():
 
     cfg = json.loads(prompts.read_text(encoding="utf-8"))
     salida.mkdir(parents=True, exist_ok=True)
+
+    # Revisión de prompts ANTES de gastar cupo: ❌ detiene la generación.
+    from revisar_prompts import revisar_escena
+    bloqueos = []
+    for it in cfg["imagenes"]:
+        if solo and Path(it["archivo"]).stem.zfill(2) not in solo:
+            continue
+        errores, _ = revisar_escena(it.get("escena", ""))
+        bloqueos += [f"{it['archivo']}: {e}" for e in errores]
+    if bloqueos and "--forzar-prompt" not in args:
+        print("❌ Prompts con riesgo. No se genera nada hasta corregirlos:")
+        for b in bloqueos:
+            print("  -", b)
+        raise SystemExit(1)
     portada = salida / cfg["imagenes"][0]["archivo"]
     generadas, pendientes = 0, []
 
@@ -191,6 +205,13 @@ def main():
         if maximo and generadas >= maximo:
             pendientes.append(it["archivo"])
             continue
+
+        # La imagen regenerada vuelve a estar sin revisar.
+        registro = salida.parent / "revision_fondos.json"
+        if registro.exists():
+            datos = json.loads(registro.read_text(encoding="utf-8"))
+            if datos.pop(it["archivo"], None) is not None:
+                registro.write_text(json.dumps(datos, ensure_ascii=False, indent=2), encoding="utf-8")
 
         estilo = it.get("estilo", cfg.get("estilo", ""))
         texto = estilo + " Scene: " + it["escena"] + REGLAS
