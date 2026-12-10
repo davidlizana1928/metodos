@@ -26,6 +26,8 @@ Cada video se parece a su película: quien la vio la reconoce por la hoja de con
 - **Objetos característicos (1 o más):** el objeto que identifica la trama (la reliquia, el manual, la casa rodante), como objeto del motor o como inserto.
 - **Escenas características (3 o más):** momentos que recuerda quien vio la obra, recreados en la frase que los narra (el baile poseído en la cena, subir al avión, la playa de la invasión).
 - **Paleta de la obra:** los colores con que se recuerda; va en `paleta` y se anota en palabras.
+- **Ambiente de cada lugar característico (obligatorio, pedido del usuario, 10-12-2026):** no basta con nombrar el lugar; cada escenario recurrente de la obra se ve con **su** luz, clima, color y textura (ver § Ambiente y caracterización).
+- **Personajes caracterizados según el ambiente:** el vestuario, el peinado y el estado del personaje cambian con el lugar donde está (polvo en la ropa, cabinas, mojado, abrigo, etc.).
 
 Va en `guion.json` como `firma` (lo revisa `construir.py` y se detiene si falta algo):
 
@@ -181,6 +183,7 @@ Una tarjeta animada a la derecha del cuadro (x 520-892, y 615-1015) que muestra 
 Corre sola dentro de `construir.py`, después del chequeo y antes del render (unos 10 s). Abre el video con las mismas fuentes, se para en cada frase y en la tarjeta del título, y mide:
 
 - **ERROR (detiene el render):** texto cortado (título, clave, subtítulos de más de 3 líneas, texto del inserto fuera de su tarjeta), texto fuera de la zona segura, clave y subtítulos que se pisan, inserto sobre la cara del protagonista o sobre el texto, cara del protagonista fuera de cuadro.
+- **ERROR de luz:** cuadro con luz menor a 55, o video con luz media menor a 78 o saturación menor a 16 (la tarjeta del título no cuenta).
 - **AVISO:** clave o subtítulos sobre más del 30 % de la cara, inserto sobre otro personaje, personaje secundario fuera de cuadro en un plano abierto, cabeza de más de 720 px.
 - Deja `<carpeta>/frames/`: una captura por frase con su texto (`fNN.png`), `contactos.jpg` (hoja de contactos) e `informe.json`.
 
@@ -189,10 +192,16 @@ Corre sola dentro de `construir.py`, después del chequeo y antes del render (un
 ```json
 "reparto": {"padre": "hombre barba colorPelo=castano ropa=#7a3a2e gorra=#3a3e46",
             "hija": "nina pelo=coletas ropa=#c43b3b"},
-"escena": "calle tarde lluvia | hija:caminar:feliz@-0.3> | casa_rodante@0.8 | lateral"
+"escena": "calle tarde lluvia | hija:caminar:feliz@-0.3> | casa_rodante@0.8 | lateral",
+"ve": {"hija": "hija", "lluvia": "lluvia", "rodante": "casa_rodante"}
 ```
 
-Escena = `lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], … | objeto[@x], … | cámara [temblor]`.
+Escena = `lugar [noche|dia|tarde] [lluvia] [extrasN] | rol:pose:emoción[@x[~x2]][<|>], … | objeto[@x][+], … | cámara[>cámara2] [temblor]`.
+
+- `@x~x2` = **recorrido**: el personaje va de `x` a `x2` durante la frase y la cámara lo sigue. Fuera de cuadro es ±1,3 (`@-1.3~0` entra por la izquierda; `@0~1.4` sale por la derecha). Con `caminar` o `correr` mueve las piernas; al llegar se queda parado.
+- `extrasN` = N figurantes (1 a 6; `extras` = 3) que cruzan el fondo caminando: calle, ciudad, aeropuerto, base, aula, hospital, bar.
+- `objeto@x+` = el objeto **aparece** a mitad de frase con un salto (la maleta al decidir quedarte, el reloj cuando empieza la cuenta).
+- `cámara>cámara2` = **dos planos en la frase**: corta a la mitad (`general>primer_plano`, `detalle>medio`).
 
 - Por defecto es de noche. `x` va de −1 (izquierda) a 1 (derecha). `>` o `<` = mira y camina hacia ese lado.
 - Máximo 3 personajes por plano. Si una frase no trae escena, repite la anterior con otra cámara.
@@ -214,31 +223,63 @@ Escena = `lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], … | o
     - Coherencia: si la frase dice juguete, robot, héroe, mutante, criatura o un animal, la escena muestra ese rasgo.
 - **Poses:** parado, caminar, correr, sentado, senalar, sorpresa, miedo, llorar, hablar, telefono, pelear, agachado, acostado (va con el objeto cama), buscar, linterna, abrazar, pensar, gritar, flotar.
 - **Emociones:** neutral, feliz, triste, miedo, enojo, sorpresa, decidido, grito.
-- **Objetos:** casa_rodante, patrulla (sirena), auto, cama, mesa, laberinto (dibujos en la pared), serpientes, reloj (agujas que corren), cartel («SE BUSCA»), pizarra (fotos e hilo rojo), puerta (luz que se cuela), sombra (silueta que acecha), arbol, fogata, avion (avión con la puerta abierta en `x` y la escalerilla al piso, en cualquier exterior), incendio (muro de llamas a lo ancho del piso: algo arde), trineo (con saco de regalos), arbol_navidad (árbol decorado con luces y estrella), chimenea (de ladrillo con fuego y calcetines), tripode (máquina invasora gigante de 3 patas con ojo rojo y tentáculos), cajero (cajero de banco atacado con armas alienígenas), restos (escombros con metal alienígena morado), nucleo (núcleo de energía morado), bloques (esfera de bloques de juguete a medio armar), grieta (cubierta partida en dos con luz morada).
-- **Cámaras:** general, medio, primer_plano, acercar, orbitar, lateral, picado, contrapicado, aerea. Más `temblor` en los picos de tensión.
+- **Objetos** (agrega `+` para que aparezca a mitad de frase): nubes (cruzan el cielo), pajaros (bandada que cruza), estante, libros_caen, polvo, maizal, cohete, planeta, tierra, agujero_negro, agujero_gusano, ola, maleta, dinero, pantalla, luces (ver § La voz manda), casa_rodante, patrulla (sirena), auto, cama, mesa, laberinto (dibujos en la pared), serpientes, reloj (agujas que corren), cartel («SE BUSCA»), pizarra (fotos e hilo rojo), puerta (luz que se cuela), sombra (silueta que acecha), arbol, fogata, avion (avión con la puerta abierta en `x` y la escalerilla al piso, en cualquier exterior), incendio (muro de llamas a lo ancho del piso: algo arde), trineo (con saco de regalos), arbol_navidad (árbol decorado con luces y estrella), chimenea (de ladrillo con fuego y calcetines), tripode (máquina invasora gigante de 3 patas con ojo rojo y tentáculos), cajero (cajero de banco atacado con armas alienígenas), restos (escombros con metal alienígena morado), nucleo (núcleo de energía morado), bloques (esfera de bloques de juguete a medio armar), grieta (cubierta partida en dos con luz morada).
+- **Cámaras:** general, medio, primer_plano, acercar, orbitar, lateral, picado, contrapicado, aerea, **detalle** (manos u objeto dentro de un foco circular, como ref08). Dos en la frase con `a>b`. Más `temblor` en los picos de tensión.
   - Cambiar de cámara en cada frase; `primer_plano` en el giro emocional.
   - La cámara sigue al primer personaje de la lista.
 
 ## Cuadro (1080×1920, 30 fps)
 
-- **Animación a pantalla completa**, con viñeta y degradados negros arriba y abajo para leer el texto.
+- **Animación a pantalla completa con luz plana y color vivo** (ref08): degradados suaves (30 %) solo donde va el texto, viñeta leve (18 %) y el mundo con más saturación y brillo. El texto se lee por su propia sombra, no oscureciendo la escena.
 - **Kicker:** Oswald 600, 40 px, espaciado 0,32 em, acento, en y=300.
 - **Palabra clave:** League Gothic hasta 140 px, blanca con sombra, en y=370–600. Entra con golpe: escala 1,5 → 1 y desenfoque 14 → 0 px en 0,28 s.
 - **Subtítulos:** Montserrat 800, 62 px, mayúsculas, grupos de 4 palabras en y=1010–1240, con píldora de acento en la palabra que suena.
-- **Tarjeta del título:** velo oscuro, título en League Gothic 168 px en acento, letra por letra; debajo «AÑO · TIPO · RESEÑA SIN SPOILERS».
+- **Tarjeta del título:** velo oscuro, título en League Gothic 168 px en acento, letra por letra; debajo «AÑO · TIPO · GÉNERO» (ej. «2014 · PELÍCULA · CIENCIA FICCIÓN»; el género es el principal de `firma.tratamiento.genero`; ya no dice «reseña sin spoilers»).
 - **Barra de progreso:** 8 px arriba. **Zona segura de TikTok:** texto entre x=120 y 888, y entre y=288 y 1248.
 
-## Movimiento
+## Dirección de escena (ref08: escenas que se mueven)
 
-- Un plano por frase, con la cámara en movimiento todo el plano y paralaje entre capas.
-- Vida constante: respiración, parpadeo, mirada, ciclos de caminar o correr, bocas que hablan, lágrimas, lluvia, sirenas, foco que titila, agujas del reloj.
-- **Destello blanco** de 0,22 s con whoosh al cambiar de lugar, cada 3 frases y en el título.
-- **Fuga de luz** en el segundo 0 y antes del título. **Grano** al 10 %.
+La referencia (*The Discovery*, la de más vistas del canal) cambia algo en pantalla cada 2,1 s y solo 3 de sus 92 segundos están quietos. Nuestros videos de Interestelar, Titanic y Rocky tenían 0 frases con movimiento real: el personaje parado en el centro y la cámara solo deriva. Desde ahora cada frase se **dirige**, no solo se ilustra.
+
+1. **Alguien entra, cruza o sale.** El protagonista llega caminando al lugar (`@-1.3~0`), corre por el pasillo (`correr @-1.3~0.4`), el padre entra desde un lado a la sala, el robot cruza la nave. La cámara lo sigue.
+2. **Dos planos por frase en los momentos fuertes:** abre en `general` (el lugar entero, cuerpo completo) y corta a `primer_plano` o `medio` en la reacción (`general>primer_plano`).
+3. **Planos abiertos con el lugar lleno** en al menos el 40 % de las frases: personajes de cuerpo entero y pequeños, el escenario se ve (en ref08 el protagonista ocupa un tercio del alto).
+4. **Figurantes** en los lugares públicos (`extras3`): gente que pasa por la calle, la base, el aula o el aeropuerto.
+5. **Plano detalle** (`detalle`) de manos u objetos en un foco circular para el gesto clave: la mano que toma la carta, el botón, la llave.
+6. **Objetos que aparecen** (`objeto@x+`) cuando la voz los nombra, y **fondo vivo** (`nubes`, `pajaros`) en los exteriores de día.
+7. **Rapidez y cosas que parpadean:** recorridos de 0,6 s, figurantes veloces, estrellas, ventanas y luces que titilan. Se toma el *espíritu* de la referencia, nunca una copia literal.
+8. **Muchos lugares:** 6 o más lugares distintos en el video, cada uno con su color plano.
+
+**Mínimos de dirección (revisa `construir.py`; frases sin la tarjeta del título):
+- ERROR: menos del 60 % de frases con movimiento real (recorrido, caminar con `<`/`>`, corte `a>b`, figurantes, objeto que aparece, nubes o pájaros, detalle); más de 2 frases quietas seguidas; menos de 4 recorridos; menos de 3 cortes `a>b`; menos del 40 % de planos abiertos.
+- AVISO: menos de 2 escenas con figurantes, ningún plano detalle, menos de 2 objetos que aparecen o fondos vivos, menos de 4 lugares.
+
+**Vida constante** (ya estaba): respiración, parpadeo, mirada, ciclos de caminar o correr, bocas que hablan, lágrimas, lluvia, sirenas, foco que titila, agujas del reloj. **Destello blanco** de 0,22 s con whoosh al cambiar de lugar, cada 3 frases y en el título. **Fuga de luz** en el segundo 0 y antes del título. **Grano** al 10 %.
+
+**Lo que NO cambia:** el texto (kicker, palabra clave, subtítulos con píldora, tarjeta del título). Solo cambian escenas, cámaras, personajes y movimiento.
+
+## La voz manda (cada palabra se ve)
+
+La voz es la autoridad. Se escucha **cada palabra** y se retrata con el máximo detalle: si dice «libros», se ve una librería y los libros caen; si dice «tormentas de polvo», se ve la tormenta; si dice «agujero de gusano», se ve el agujero.
+
+- **Campo `ve` en cada frase** (obligatorio salvo en la tarjeta del título): `{"palabra de la voz": "elemento de la escena"}`. 1 palabra en frases de hasta 6 palabras, 2 en frases de hasta 12, 3 en las más largas. El elemento es un objeto, el lugar, un personaje (su rol), una pose, un rasgo, `inserto`, `recorrido` o la cámara. Varios elementos posibles con `+`.
+- `construir.py` se detiene si la palabra no está en la frase, si el elemento no está en la escena, o si la voz nombra un objeto que el motor no dibuja (`SIN_OBJETO`: cuchillo, bomba, corona, anillo, guitarra, bicicleta, caballo, carta, vela…). **Esos objetos se dibujan en `toon.js` antes del video**, o se muestran en un inserto.
+- Además, reglas por palabra: libros, fantasma, polvo, maíz o cosecha, despegue, planeta, la Tierra, agujero negro, agujero de gusano, ola, maleta, dinero, pantalla. Si la voz las dice y la escena no las muestra, no hay video.
+- **Objetos animados que ya existen:** `estante` (librería llena), `libros_caen` (caen uno tras otro), `polvo` (tormenta que cruza), `maizal` (se mece), `cohete` (despega), `planeta` (anillos), `tierra` (se achica), `agujero_negro` (disco que gira), `agujero_gusano` (esfera que fluye), `ola` (se levanta), `maleta`, `dinero` (billetes que caen), `pantalla` (señal que corre), `luces` (focos que parpadean), `nubes`, `pajaros`.
+- Si la frase pide algo que no existe, se **dibuja primero** (una función en `PROPS` con su `data-a` de animación) y se prueba con cuadros en secuencia. Nunca se cambia la frase para esquivarlo.
+
+## Luz y color (las escenas no pueden verse apagadas)
+
+- **Regla de oro: no se copia nada de la referencia que quede mal.** Un efecto que no sale bien (el remolino quedó como anillos) se quita, no se entrega. Se toma el estilo, el color y la rapidez, no un efecto literal.
+- Medido: ref08 tiene luz media 87 y saturación 24; nuestros videos de Interestelar, Titanic y Rocky daban luz 62 y saturación 7. Causas: degradados negros del 72-78 %, viñeta del 55 %, noche por defecto con cielo casi negro y paletas oscuras.
+- Ahora: noche en azul de color plano (no negro), degradados y viñeta suaves, filtro de saturación y brillo en el mundo. Con el guion de Interestelar sin cambios, la luz subió de 62 a 97 y la saturación de 7 a 23.
+- **Prefiere `dia` o `tarde`** salvo que la escena de la obra sea de noche. Cada lugar con un color plano propio y vivo.
+- `validar_frames.mjs` **mide cada cuadro**: ERROR si un cuadro tiene luz menor a 55, o si el video promedia luz menor a 78 o saturación menor a 16 (la tarjeta del título no cuenta: su velo oscuro se queda).
 
 ## Paleta por obra
 
-- `a`: oscuro dominante (cielo de noche, tinte). `b`: segundo tono (casas, muebles). `acento`: saturado y claro (texto, barra, borde de luz).
-- Ejemplos: suspenso frío `#14232e / #6b7d86 / #e9b44c`; drama cálido `#2a1712 / #9c5a3c / #ffcf8a`; acción `#1a0f0f / #8a2b1f / #ff5a36`; ciencia ficción `#0b1830 / #2f6f9f / #59e1ff`; terror `#0e0a0a / #4a1c1c / #e23b3b`; comedia `#1d1630 / #7a4fbf / #ffd23f`.
+- `a`: tono dominante **de color, no casi negro** (cielo de noche, tinte). `b`: segundo tono (casas, muebles). `acento`: saturado y claro (texto, barra, borde de luz).
+- Ejemplos: suspenso frío `#24506e / #6b9aa6 / #ffc94c`; drama cálido `#6a3422 / #c0784c / #ffcf8a`; acción `#5a1e1a / #b83a26 / #ff6a3a`; ciencia ficción `#1a3a70 / #3a8ac8 / #59e1ff`; terror `#3a1420 / #7a2a2a / #ff4a4a`; comedia `#4a2a80 / #a070e0 / #ffd23f`.
 
 ## Sonido
 
@@ -249,3 +290,19 @@ Escena = `lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], … | o
 ## Ampliar el motor
 
 Si una obra necesita un lugar u objeto que no existe, se agrega en `toon/toon.js` (`LUG`, `PROPS`), se suma a las listas de `construir.py` (`LUGARES` y `LUGAR_REGLAS` con las palabras que lo nombran; si estaba en `SIN_DIBUJO`, se saca de ahí) y se anota aquí. El lugar nuevo se prueba con `--sin-render` y se mira su cuadro antes del render. Un inserto nuevo se agrega en `insertos.py` (`TIPOS` y su dibujo) y en la lista de arriba.
+
+## Ambiente y caracterización (cada escenario tiene su propio clima)
+
+Pedido del usuario (10-12-2026), a partir de *Interestelar*: el video sacó la granja, las naves, el espacio y el cuarto de la hija, pero ninguno se vio **característico**. Un escenario recurrente de la obra se reconoce por su ambiente, no solo por el lugar.
+
+- **Ambiente por lugar (`firma.ambiente`):** para cada lugar de `firma.lugares`, anota:
+  - `luz`: de dónde viene y de qué color (ej.: «luz amarillenta de tormenta», «oscuridad absoluta con anillo de luz»);
+  - `clima`: polvo, humedad, frío, niebla, silencio, viento (ej.: «polvo que flota en el aire»);
+  - `color`: la paleta del lugar (ej.: «ocre y marrón»);
+  - `textura` (opcional): metal, madera, arena, hielo, papel.
+- **Caracterización por ambiente (`firma.caracterizacion`):** para cada personaje de `firma.personajes`, anota:
+  - `ambiente`: el lugar de la firma donde más aparece;
+  - `rasgos_en_escena`: cómo cambia su aspecto en ese lugar (ej.: «ropa manchada de polvo y pelo recogido en la granja», «traje ajustado y casco en la nave»).
+- **Escenarios que se repiten en la obra:** se listan en `evaluacion.md` § Ambiente antes del guion. Cada uno debe aparecer en al menos una escena con su ambiente visible (no solo el lugar).
+- **Qué no sirve:** un fondo genérico con el lugar correcto pero sin clima, luz ni color propio no cuenta como característico.
+- **Antes de generar el video:** `construir.py` se detiene si falta `firma.ambiente` o `firma.caracterizacion`, y `SKILL.md` § 4 a c exige la revisión del ambiente y de los personajes antes de cualquier render.

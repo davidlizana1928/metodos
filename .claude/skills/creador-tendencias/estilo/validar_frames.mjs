@@ -74,9 +74,18 @@ await page.waitForFunction(() => window.__timelines && window.__timelines.main &
 await page.evaluate(async () => { await document.fonts.ready; await Promise.all(Object.values(window.__hf.buildReady || {})); });
 
 const planos = await page.evaluate(() => window.__SPEC.planos.map((p) => ({ a: p.a, d: p.d, texto: p.texto, titulo: p.titulo, ins: p.ins,
-  camara: p.escena.camara, roles: (p.escena.personajes || []).map((o) => o.rol || o.tipo) })));
+  camara: p.escena.camara2 || p.escena.camara, roles: (p.escena.personajes || []).map((o) => o.rol || o.tipo) })));
 
 const E = [], A = [], frames = [];
+const LUZ_MIN = 78, SAT_MIN = 16, LUZ_MIN_CUADRO = 55;
+// luz (Y media) y saturación media de la captura, sin el rótulo de abajo
+function medirLuz(png) {
+  try {
+    const o = execFileSync("ffmpeg", ["-v", "info", "-i", png, "-vf", "crop=1080:1780:0:0,scale=216:356,signalstats,metadata=print:file=-", "-f", "null", "-"], { stdio: ["ignore", "pipe", "pipe"] }).toString();
+    const v = (k) => Math.round(+(o.match(new RegExp(`signalstats\\.${k}=([\\d.]+)`)) || [0, 0])[1]);
+    return { y: v("YAVG"), sat: v("SATAVG") };
+  } catch { return null; }
+}
 for (const [i, p] of planos.entries()) {
   const t = p.titulo ? p.a + Math.min(p.d - 0.1, 1.5) : p.a + Math.min(p.d - 0.25, Math.max(0.95, p.d * 0.55));
   const r = await page.evaluate(async ({ i, t }) => {
@@ -142,7 +151,7 @@ for (const [i, p] of planos.entries()) {
   if (!p.titulo) r.caras.forEach((c, k) => {
     const visible = area({ w: Math.min(c.x + c.w, 1080) - Math.max(c.x, 0), h: Math.min(c.y + c.h, 1920) - Math.max(c.y, 0) }) / (area(c) || 1);
     const rol = p.roles[k] || `personaje ${k + 1}`;
-    if (k === 0 && visible < 0.75) err(`la cara de «${rol}» (protagonista del plano) queda fuera de cuadro (${Math.round(visible * 100)} % visible)`);
+    if (k === 0 && visible < 0.75 && p.camara !== "detalle") err(`la cara de «${rol}» (protagonista del plano) queda fuera de cuadro (${Math.round(visible * 100)} % visible)`);
     else if (k > 0 && visible < 0.4 && !["primer_plano", "medio"].includes(p.camara)) av(`«${rol}» casi fuera de cuadro`);
     if (r.ins && inter(c, r.ins) / (area(c) || 1) > 0.12) (k === 0 ? err : av)(`el inserto tapa la cara de «${rol}»`);
     for (const [j, bs] of (r.brazos || []).entries()) if (j !== k) for (const b of bs)
@@ -169,11 +178,19 @@ for (const [i, p] of planos.entries()) {
   const png = path.join(out, `f${String(n).padStart(2, "0")}.png`);
   await page.screenshot({ path: png });
   await page.evaluate(() => document.getElementById("__rotulo")?.remove());
-  frames.push({ frase: n, t: +t.toFixed(2), png });
+  // luz y color (ref08: luz 87, saturación 24; los videos apagados daban luz 62 y saturación 7)
+  const luz = medirLuz(png);
+  if (!p.titulo && luz && luz.y < LUZ_MIN_CUADRO) err(`cuadro apagado (luz ${luz.y} de 255, mínimo ${LUZ_MIN_CUADRO}): usa dia o tarde, un lugar de color vivo o una paleta más clara`);
+  frames.push({ frase: n, t: +t.toFixed(2), png, titulo: !!p.titulo, luz });
 }
 await browser.close();
 srv.close();
 
+const conLuz = frames.filter((f) => f.luz && !f.titulo);
+const prom = (k) => Math.round(conLuz.reduce((s, f) => s + f.luz[k], 0) / (conLuz.length || 1));
+const luzVideo = { y: prom("y"), sat: prom("sat") };
+if (conLuz.length && luzVideo.y < LUZ_MIN) E.push(`video apagado: luz media ${luzVideo.y} (mínimo ${LUZ_MIN}; la referencia ref08 tiene 87)`);
+if (conLuz.length && luzVideo.sat < SAT_MIN) E.push(`video sin color: saturación media ${luzVideo.sat} (mínimo ${SAT_MIN}; la referencia ref08 tiene 24)`);
 let contactos = null;
 try {
   const cols = 6, filas = Math.ceil(frames.length / cols);
@@ -182,8 +199,9 @@ try {
     "-vf", `scale=270:480,tile=${cols}x${filas}:padding=6:color=0x202020`, "-frames:v", "1", "-q:v", "3", contactos]);
 } catch { contactos = null; }
 if (consola.length) E.push(...consola.slice(0, 3).map((x) => `error de la página: ${x.slice(0, 160)}`));
-fs.writeFileSync(path.join(out, "informe.json"), JSON.stringify({ errores: E, avisos: A, frames, contactos }, null, 1));
+fs.writeFileSync(path.join(out, "informe.json"), JSON.stringify({ errores: E, avisos: A, luz: luzVideo, frames, contactos }, null, 1));
 for (const x of E) console.log("ERROR CUADRO:", x);
 for (const x of A) console.log("AVISO CUADRO:", x);
+console.log(`luz media ${luzVideo.y} · saturación ${luzVideo.sat} (mínimos ${LUZ_MIN} y ${SAT_MIN})`);
 console.log(E.length ? `cuadros con ${E.length} errores y ${A.length} avisos` : `cuadros ok (${frames.length} frases, ${A.length} avisos) · hoja: ${contactos}`);
 process.exit(E.length ? 1 : 0);

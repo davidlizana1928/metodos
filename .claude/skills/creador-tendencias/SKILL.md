@@ -48,12 +48,18 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   - **Spoiler:** giros, identidades reveladas, muertes, quién está detrás, el último acto y el final. No se cuenta; a lo más se insinúa en el «Y justo cuando…» sin revelarlo. Ej.: cuando la tía descubre quién es el héroe; quién se llevó a las niñas; qué pasa al llamar al demonio.
   - El **tema** de la obra (el conflicto de fondo) se dice en una frase y vuelve en la pregunta final.
   - Va en `firma`: `claves` (2 o más, cada una en 2 frases seguidas o más), `tema` y `spoilers` (lo que se omitió). `construir.py` se detiene si falta.
+- 🌄 **Ambiente y caracterización por escenario (pedido del usuario, 10-12-2026).** Cada lugar que se repite en la obra se ve con **su** ambiente, y cada personaje cambia de aspecto según el lugar donde está.
+  - Ejemplo de *Interestelar*: la granja polvorienta con luz amarillenta y polvo en el aire; el interior de las naves, estrecho, metálico y lleno de controles; el espacio oscuro con el anillo de luz; los planetas desolados (océano de olas gigantes o desierto de hielo); el cuarto de la hija con su biblioteca.
+  - Cada personaje lleva `rasgos_en_escena` por ambiente: ropa, peinado y estado (polvo, traje, abrigo) según el lugar.
+  - **Ningún video se genera sin el ambiente y los personajes validados (§ 4 a c).**
 - 🗺️ **Todo lo que se ve sale de lo que narra la voz.** Ampliado por el usuario, 09-12-2026.
   - **El lugar:** si la voz dice aeropuerto, avión, templo o base, eso se ve: el lugar, la entrada (subir al avión, cruzar el portón) y el movimiento dentro de él. La frase siguiente sigue ahí hasta que la voz nombre otro lugar. Si el motor no tiene el lugar, se dibuja antes del render (`estilo/ESTILO.md`, final).
   - **El ambiente:** también siguen a la voz los elementos gráficos, la hora (día, tarde o noche), el clima, los colores y las tonalidades del lugar y del momento de la historia.
   - **El apoyo visual:** el video gira en torno al guion narrativo y se apoya en movimiento, detalle, escenas, destellos, insertos y temblor en los picos. Nada decorativo que no salga de la historia.
   - **Se mantiene la tarjeta del título:** casi al final, sobre fondo oscuro y con letras legibles.
 - ⏱️ **Duración:** 9:16, **mínimo 61 s y máximo 150 s**. Objetivo de **65 a 70 s** (195 a 230 palabras con Alex). Es una guía, no una regla rígida: **la calidad va antes que la duración**. Si la obra necesita más tiempo para entenderse, se alarga y se dice por qué. Un video de menos de 61 s no se entrega.
+
+- 🎥 **Escenas que se mueven y con luz** (pedido del usuario, 10-12-2026: «las escenas se volvieron muy estáticas» y «se ven más apagadas»). Cada frase se dirige como en ref08 (*The Discovery*, la más vista del canal): alguien entra, cruza o sale (`@x~x2`), cortes de dos planos en los momentos fuertes (`general>primer_plano`), planos abiertos con el lugar lleno, figurantes, plano detalle, objetos que aparecen y color plano vivo por lugar. **La voz manda:** se escucha cada palabra y se retrata con el máximo detalle; cada frase lleva un campo `ve` que dice qué palabras de la voz se ven y con qué elemento de su escena (libros que caen de una librería, tormenta de polvo, cohete que despega, ola que se levanta…). Si la voz nombra algo que el motor no dibuja, **se dibuja antes del video**. De la referencia se toma el espíritu (color, rapidez, elementos que parpadean), **nunca una copia literal**: un efecto que queda mal se quita. **El texto no cambia.** Reglas y cuotas en `estilo/ESTILO.md` § Dirección de escena y § Luz y color; `construir.py` y `validar_frames.mjs` detienen el video si no se cumplen.
 
 ## 0 b. Estilo aprobado y gustos del usuario
 
@@ -77,7 +83,7 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   7. **Corte en suspenso en una acción a punto de pasar:** «cuando su nombre sale por tercera vez», «cuando por fin sabes dónde se esconde».
   8. **Pregunta final como dilema personal de sí o no:** «¿llamarías al demonio para recuperar tu hogar?», «¿morirías mil veces para salvar a todos?».
   9. **Medidas:** 19 a 22 frases, 230 a 257 palabras, 73 a 80 s, más escenas de día que de noche en acción. La meta nueva de 65 a 70 s se logra con 18 a 20 frases más cortas, sin perder ninguno de los 8 puntos.
-- 📂 **Referencias:** `videos tiktok/referencias/` (videos que sube el usuario) y `referencias/GUSTOS.md` (qué le gusta de cada uno). Léelo antes de las ideas. Lo que ya se aplica en este estilo:
+- 📂 **Referencias:** `videos tiktok/referencias/` (videos que sube el usuario), `referencias/GUSTOS.md` (qué le gusta de cada uno) y `referencias/RENDIMIENTO.md` (qué videos rinden en TikTok y quién los ve). Léelos antes de las ideas. Lo que ya se aplica en este estilo:
   - Estructura «Imagina que…» → «Se trata de…», sin nombres de personajes, sin spoilers (ref01, ref06).
   - Explicar con la paradoja o el resultado primero y luego el porqué, un hecho por frase con giros en «pero» (ref02).
   - Una imagen literal por frase y apoyos gráficos que explican: insertos con cifras, reloj, ruta, documento (ref02, ref06, ref08).
@@ -120,7 +126,7 @@ El canal hace un solo tipo de video: la reseña de una película o serie (se eli
 
 ## 3. Generar y autoevaluar ideas
 
-1. **Genera 10 ideas**: título (película o serie), gancho de los primeros 2 s, ángulo y por qué ahora.
+1. **Genera 10 ideas**: título (película o serie), gancho de los primeros 2 s, ángulo y por qué ahora. Antes, lee `referencias/RENDIMIENTO.md`: el público es 83 % hombres, 85 % de 18 a 34 años, 92,6 % de Chile y 100 % no seguidores (llega por «Para ti»). Lo que más rinde: premisa con cifra imposible o regla extrema (una hora = siete años, 125 años, 456 personas, enterrado vivo), ciencia ficción, sobrenatural, supervivencia y suspenso.
 2. **Puntúa cada idea de 0 a 100** con esta rúbrica:
    - 🪝 Gancho en 2 s (0–25)
    - 📈 Encaje con una tendencia real (0–20)
@@ -128,6 +134,7 @@ El canal hace un solo tipo de video: la reseña de una película o serie (se eli
    - 🦸 Personajes dibujables (ficticios con arquetipo detallado) y sin spoilers (0–15)
    - 🔁 Encaje con los patrones de retención: cifra imposible, regla del mundo, dilema final (0–10)
    - 💬 Probabilidad de comentario o guardado (0–10)
+   - Para puntuar «Gancho» y «tendencia», compara con los 6 videos de más me gusta de `RENDIMIENTO.md`: una idea que no tenga una cifra o una regla tan fuerte como ellos no pasa de 15 en Gancho.
 3. **Umbral: 80 puntos.** Si ninguna llega, reescribe las 3 mejores y vuelve a puntuar. Máximo 3 rondas.
 4. Si después de 3 rondas nada llega a 80, elige la mejor y escribe en la entrega cuál es su punto débil.
 5. Guarda la evaluación en `videos tiktok/instrucciones/AAAA-MM-DD-titulo/evaluacion.md` (todas las ideas, puntajes y la elegida).
@@ -152,11 +159,12 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 2. **Firma visual primero:** anota en `evaluacion.md` lo que hace reconocible la obra: 2 o más lugares, 2 o más personajes con sus rasgos de firma, 1 o más objetos, 3 o más escenas recordadas y la paleta. Si un lugar u objeto no existe en el motor, dibújalo ahora (apóyate en `hyperframes-registry` para efectos). El hilo y las escenas se construyen para mostrar esas piezas.
 2 a. **Análisis y tratamiento:** con la ficha lista, define cómo se cuenta **esta** obra (género, tono, familia de gancho y por qué) en `firma.tratamiento` y en `evaluacion.md` § Tratamiento. Sigue `estilo/ESTILO.md` § Tratamiento por género: cámaras, luz, temblor, música, insertos y qué empuja el hilo. Dos películas de géneros distintos no se ven ni se sienten igual.
 2 b. **Momentos clave:** con la firma lista, elige los 2 o 3 momentos seguros que se contarán con detalle y anota los spoilers que se omiten (§0, 🎯). El hilo les da espacio: cada uno ocupa 2 o 3 frases.
+2 c. **Ambiente y personajes (pedido del usuario, 10-12-2026):** antes del hilo, lista en `evaluacion.md` § Ambiente los escenarios que se repiten en la obra y, para cada uno, su luz, clima, color y textura. Luego define `firma.ambiente` (uno por lugar de la firma) y `firma.caracterizacion` (uno por personaje de la firma, con su `ambiente` y sus `rasgos_en_escena`). Las escenas de la reseña deben mostrar ese ambiente, no solo el lugar.
 3. **Hilo:** antes de redactar, escribe en `evaluacion.md` el hilo en 6 a 8 pasos de causa y efecto (uno por línea: «porque pasa A, el protagonista hace B») y, al final de cada paso, **dónde ocurre** entre corchetes con el lugar del motor (`[aeropuerto]`, `[avion]`, `[pista]`, `[templo]`…). Si un lugar no existe en el motor, anótalo como «falta dibujar» y dibújalo antes del guion. Todas las frases salen de ese hilo, en ese orden. Una sola historia, un solo protagonista (el «tú»); los demás personajes entran solo si mueven ese hilo.
 4. **Estructura de la reseña:** «Imagina que…» con el gancho ganador → mundo normal → detonante («Pero un día…») → 2 o 3 escaladas («y lo peor es que…») → «Y justo cuando…» (corte en suspenso, sin spoiler) → «Se trata de <título>, <una línea de por qué verla>.» → «Si fueras tú, ¿…?».
 5. **Escritura:** segunda persona, presente, un hecho por frase de 12 palabras o menos, una sola línea causal (por eso, pero, entonces, mientras). Cada frase avanza la historia: nada se dice dos veces, ninguna frase arranca igual que la anterior y no hay preguntas sueltas antes de la final. **195 a 230 palabras** (65 a 70 s con Alex); hasta 470 (150 s) solo si la obra lo necesita. Nada del final de la historia.
 6. **Palabra clave por frase:** 1 a 3 palabras en mayúsculas, la imagen de la frase. Un **kicker** cada 3 a 5 frases para marcar el tramo (IMAGINA QUE…, EL PROBLEMA, LO PEOR, SI FUERAS TÚ).
-7. **Reparto y escenas (coherencia con la sinopsis):** define una vez el `reparto` con los personajes reales de la historia (edad, sexo, rasgos: barba, lentes, placa de policía…). Cada frase lleva una `escena` de una línea que muestra **su lugar, su acción y su objeto clave** («comparten la cena» → `comedor`; «una casa rodante» → `casa_rodante`; «vives dentro de un avión» → `avion`; «la llevas a tu avión» → `pista` con los personajes caminando hacia la escalerilla). El lugar sale del hilo: si la voz no nombra un lugar nuevo, la escena sigue en el último lugar narrado. Cambia de cámara en cada frase. Formato y opciones en `estilo/ESTILO.md`; ejemplo completo en `estilo/ejemplo-guion.json`.
+7. **Reparto y escenas (coherencia con la sinopsis):** define una vez el `reparto` con los personajes reales de la historia (edad, sexo, rasgos: barba, lentes, placa de policía…). Cada frase lleva una `escena` de una línea que muestra **su lugar, su acción y su objeto clave** («comparten la cena» → `comedor`; «una casa rodante» → `casa_rodante`; «vives dentro de un avión» → `avion`; «la llevas a tu avión» → `pista` con los personajes caminando hacia la escalerilla). El lugar sale del hilo: si la voz no nombra un lugar nuevo, la escena sigue en el último lugar narrado. Cambia de cámara en cada frase. **Dirige cada escena palabra por palabra** (ESTILO § La voz manda y § Dirección de escena), con su campo `ve`: quién entra o cruza (`@-1.3~0`), dónde corta la cámara (`general>primer_plano`), qué figurantes pasan (`extras3`), qué objeto aparece (`maleta@0.4+`) y qué gesto va en `detalle`. Prefiere `dia` o `tarde` salvo que la escena de la obra sea de noche. Formato y opciones en `estilo/ESTILO.md`; ejemplo completo en `estilo/ejemplo-guion.json`.
    - **Ficha de personajes ficticios:** antes del reparto, anota en `evaluacion.md` cada personaje no humano con sus rasgos de firma (silueta, colores dominantes, accesorio, rostro) y el atributo que lo dibuja (`juguete`, `capa=`, `mascara=`, `armadura=`, `orejas=`, `un_ojo`…). Usa `ficticio` en su descriptor. `construir.py` se detiene si tiene menos de 4 rasgos.
 8. **Insertos (peso a la trama):** marca con `"inserto": "<tipo> <dato>"` las 5 a 10 frases que mueven el hilo (detonante, pistas, escaladas): el reloj que corre, la ruta del viaje, el expediente, el titular, la llamada. El dato sale de la frase: si muestra una cifra o palabras, la frase las dice. Tipos y reglas en `estilo/ESTILO.md` § Insertos. En esas escenas, el protagonista va primero y con un solo acompañante a su izquierda.
 9. **Paleta y ánimo** según la obra (reglas en `estilo/ESTILO.md`).
@@ -189,7 +197,21 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 
 Lo que no se toma de `guion-pelicula`: su estructura fija, el guion visual en `.txt`, los hashtags fijos, la sala de cine y el motor Sci-Fi Sitcom Toon.
 
+## 4 a c. Validar ambiente y personajes (obligatorio, antes de cualquier video)
+
+Pedido del usuario (10-12-2026): ninguna reseña se renderiza sin que el ambiente y los personajes estén validados. Responde en `evaluacion.md` § Validación de ambiente, punto por punto, con ✅ o con la corrección hecha:
+
+1. **Escenarios de la obra:** ¿cada escenario recurrente tiene su luz, clima, color y textura en `firma.ambiente`? ¿Se ve en al menos una escena?
+2. **Lo característico se ve:** en `contactos.jpg`, ¿el ambiente de cada escenario se distingue de un fondo genérico (polvo, cabina, espacio oscuro, olas, biblioteca…)? Si es genérico, corrige la escena o dibuja el ambiente en `toon/toon.js` antes del render.
+3. **Personajes por ambiente:** ¿cada personaje tiene `rasgos_en_escena` en el lugar donde aparece, y su aspecto cambia según el ambiente (polvo, traje, abrigo)?
+4. **Coherencia del tiempo y del clima:** ¿la hora (día o noche), el clima y la luz de cada frase coinciden con el ambiente que narra la voz?
+5. **Paleta:** ¿la paleta del video sigue la paleta de cada escenario y la de la obra?
+
+Si algún punto falla, corrige `guion.json` y vuelve a correr `construir.py <carpeta> --sin-render`. `construir.py` se detiene si falta `firma.ambiente` o `firma.caracterizacion`. Escribe «ambiente y personajes: ok» en `evaluacion.md` antes de seguir con § 4 b.
+
 ## 4 b. Video (estilo Toon de cine)
+
+Ningún video se genera sin « ambiente y personajes: ok » (§ 4 a c).
 
 1. `python3 -I .claude/skills/creador-tendencias/estilo/construir.py <carpeta>` hace voz Alex, música, proyecto, chequeo y render. Deja `<carpeta>/video.mp4`.
 2. Si avisa que la voz dura menos de 61 s, alarga el guion y corre de nuevo.
@@ -207,6 +229,8 @@ Lo que no se toma de `guion-pelicula`: su estructura fija, el guion visual en `.
    - ¿Cada personaje ficticio se distingue de un humano a primera vista y recuerda al original sin copiarlo?
    - ¿Alguna cara tapada, cortada o personaje fuera de cuadro?
    - **Ambiente:** ¿los colores, la hora, el clima y los elementos gráficos son los del lugar y el momento que narra la voz?
+   - **La voz manda:** frase por frase, escucha cada palabra: ¿cada cosa que dice se ve, con detalle (si dice «libros» hay una librería y caen; si dice «polvo» hay tormenta)? Mira también la secuencia de 6 instantes de las frases con animación para confirmar que se mueven. ¿Algún efecto quedó mal o no se entiende? Se quita o se rehace.
+   - **Movimiento y luz:** ¿se ve un video vivo, como ref08 (alguien llega, cruza o sale; la cámara corta; el fondo tiene gente u objetos que se mueven)? ¿Algún cuadro se ve oscuro o gris? Mira la línea «luz media · saturación» que imprime `validar_frames.mjs` y los planos abiertos: el personaje de cuerpo entero con el lugar lleno.
    - Si algo falla, corrige y vuelve al paso 3. Escribe «revisión visual: ok» cuando no quede nada.
 5 b. **Autoevaluación de cuadros (puntaje):** abre uno a uno, a tamaño completo, los cuadros de `frames/` del gancho, el detonante, cada momento clave, el «Y justo cuando…», el título y la pregunta final (8 o más). Puntúa cada uno de 0 a 10, 2 puntos por criterio:
    1. **Coherencia:** muestra exactamente lo que dice su frase (lugar, acción, objeto).
@@ -227,9 +251,10 @@ En TikTok, el «título» es la **primera línea de la descripción** y la «min
 1. **yt-package:** escribe 10 primeras líneas y córrelas con `python3 .claude/skills/yt-package/title.py <archivo>.txt --thumb "<texto de portada>"`. Se queda la que más puntúa.
    - La portada es el título de la obra y no debe repetir palabras de la primera línea.
    - Ni nombres de personajes ni de personas reales en la primera línea; solo el título de la obra.
+   - Las 10 incluyen las formas que más rinden en el canal (`RENDIMIENTO.md`): premisa directa con la cifra («Una hora en otro planeta equivale a siete años para tus hijos.»), «Título (año) | premisa con cifra» y premisa + «¿Qué harías?».
 2. **yt-seo:** escribe las 3 búsquedas que este video debería ganar (ej. «película de suspenso en Netflix», «serie parecida a…»). Las dos primeras líneas de la descripción deben contener sus palabras.
 3. **Hashtags:** 5 exactos: el título sin espacios, 2 de nicho (#reseñadepeliculas, #peliculasrecomendadas o #seriesrecomendadas), el género y la plataforma en Chile si está confirmada (si no, otro de género).
-4. **Comentario fijado:** una pregunta corta que invite a responder (ej. «¿Qué película o serie reseño ahora?»).
+4. **Comentario fijado:** una pregunta corta y fácil de responder (ej. «¿Aguantarías 23 años lejos? ¿Sí o no?» o «¿Qué película o serie reseño ahora?»). Los comentarios siguen en 0: si llega un comentario con pregunta, propón responderlo con un video (como Spider-Man).
 5. Guarda en `evaluacion.md` § Publicación la primera línea, la portada, la descripción, los 5 hashtags, el comentario fijado y el ranking. **No se crea el `.txt`**: el texto va en el chat (§5).
 
 ## 5. Entrega
