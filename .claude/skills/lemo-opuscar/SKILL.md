@@ -13,6 +13,19 @@ The styles, guides and tools live in the Lemo-Opuscar library (github.com/lemomo
 2. **Install the core tools early.** Start `sh "<skill base directory>/scripts/setup.sh" deps` right away, in the background if you can: it takes a few minutes the first time. Add `deps voice` or `deps music` later, only if the film needs them (`$LIB/TECHNIQUE.md` §1). Report missing system tools (Node, ffmpeg, Python) in your one round of questions; don't install system software yourself. A style marked ✦ also needs an image generator the user provides (`$LIB/AGENTS.md`, Workflow, Brief). Packages a style needs (its `STYLE.md` lists them) you install yourself, into the project folder.
 3. **Follow the library.** Read `$LIB/AGENTS.md` and do what it says, starting with **Start** (the user's own styles in `~/lemo-my-styles/`; when they started the skill without writing anything, the language question first, then the ways in): finding the style or making their own, the one round of questions, the treatment, production and delivery.
 
+## User defaults (always apply; they replace the questions they answer)
+
+The user set these as standing defaults. Do not ask about them; apply them unless the request itself says otherwise.
+
+1. **Style: you choose.** Never ask the user to pick. Analyse the content first (genre, tone, era, emotional arc, key imagery, audience), pick the best-fitting library style (never one marked ✦ unless an image generator passes `--check`), and state the choice with a one-line reason in the brief summary.
+2. **Approach: spoiler-free review.** For a film or series, make a review/recommendation without spoilers: premise, tone, why it is worth watching; never the ending or late twists.
+3. **Format: vertical 9:16 for TikTok, at least 61 seconds** (aim 61–90 s).
+4. **Voice: Alex, fluent Spanish** (Kokoro `em_alex`, Spanish, natural pace). Subtitles and on-screen text in Spanish.
+5. **Storyboard and approvals: automatic.** Never stop for approval. Replace each approval with an automatic re-validation (style frames against `STYLE.md`, speech check, timing, DIRECTOR.md §11 self-check); fix and re-check until it passes, then continue.
+6. **Rights:** never use frames, actors' faces or likenesses, logos or the original score of the work reviewed; draw and compose everything from scratch.
+
+With these defaults the brief round of questions is skipped entirely: ask only for something that only the user can provide (and nothing else), otherwise sum up the brief in a few lines and start.
+
 What changes in skill mode:
 
 | | |
