@@ -17,7 +17,7 @@
    "inserto": "dato 15 asaltos"
   },
   {
-   "texto": "Eres un boxeador sin fama, y cobras deudas para sobrevivir cada semana.",
+   "texto": "Eres un boxeador sin fama, y cobras deudas cada semana en tu barrio.",
    "escena": "calle dia | boxeador:parado:triste@-0.2 | | medio",
    "clave": "SIN FAMA"
   },
@@ -38,7 +38,7 @@
    "inserto": "documento Dinero"
   },
   {
-   "texto": "Por eso subes una escalinata de piedra cada mañana, con las manos levantadas.",
+   "texto": "Por eso subes una escalinata de piedra cada mañana, antes del sol, con las manos arriba.",
    "escena": "monumento dia | boxeador:correr:decidido@-0.2 | | contrapicado",
    "clave": "ESCALINATA",
    "kicker": "EL PROBLEMA",
@@ -57,19 +57,19 @@
   },
   {
    "texto": "Tu cara recibe cada golpe en el ring, y tú sigues avanzando.",
-   "escena": "calle noche | boxeador:pelear:miedo@-0.2, campeon:pelear:decidido@0.35 | | primer_plano",
+   "escena": "calle noche | boxeador:pelear:miedo@-0.65, campeon:pelear:decidido@0.65 | | primer_plano",
    "clave": "EL RING",
    "inserto": "titular Quince asaltos"
   },
   {
    "texto": "Y lo peor es que cada asalto cuesta más que el anterior.",
-   "escena": "calle noche | boxeador:agachado:miedo@-0.2 | reloj@0.75 | primer_plano",
+   "escena": "calle noche | boxeador:agachado:miedo@-0.65 | reloj@0.75 | primer_plano",
    "clave": "CADA ASALTO",
    "kicker": "LO PEOR",
    "inserto": "documento Asalto"
   },
   {
-   "texto": "Te levantas una y otra vez, mientras la multitud grita tu nombre de barrio.",
+   "texto": "Te levantas una y otra vez, mientras la multitud grita tu nombre sin parar.",
    "escena": "calle noche | boxeador:gritar:decidido@-0.2, entrenadora:gritar:miedo@0.4 | | contrapicado",
    "clave": "LEVANTARSE"
   },
