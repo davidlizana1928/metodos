@@ -65,8 +65,7 @@
    "texto": "Y lo peor es que cada asalto cuesta más que el anterior.",
    "escena": "calle noche | boxeador:agachado:miedo@-0.8 | reloj@0.7 | medio",
    "clave": "CADA ASALTO",
-   "kicker": "LO PEOR",
-   "inserto": "documento Asalto"
+   "kicker": "LO PEOR"
   },
   {
    "texto": "Te levantas una y otra vez, mientras la multitud grita tu nombre sin parar.",
