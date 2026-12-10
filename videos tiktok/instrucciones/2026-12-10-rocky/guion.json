@@ -1,0 +1,269 @@
+{
+ "titulo": "Rocky",
+ "anio": 1976,
+ "tipo": "película",
+ "animo": "emocion",
+ "paleta": {
+  "a": "#2b1d12",
+  "b": "#d48a3c",
+  "acento": "#ffd27a"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que un cobrador de deudas de barrio pelea 15 asaltos contra el campeón del mundo.",
+   "escena": "calle dia | boxeador:parado:decidido@-0.2 | | general",
+   "clave": "15 ASALTOS",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "dato 15 asaltos"
+  },
+  {
+   "texto": "Eres un boxeador sin fama, y cobras deudas para sobrevivir cada semana.",
+   "escena": "calle dia | boxeador:parado:triste@-0.2 | | medio",
+   "clave": "SIN FAMA"
+  },
+  {
+   "texto": "Pero el campeón busca un rival sin nombre, y tú eres el elegido.",
+   "escena": "sala dia | boxeador:parado:sorpresa@-0.35, campeon:hablar:decidido@0.35 | | medio",
+   "clave": "ELEGIDO"
+  },
+  {
+   "texto": "Tienes poco tiempo para prepararte, y empiezas desde cero con tu entrenadora.",
+   "escena": "calle dia | boxeador:correr:decidido@-0.2, entrenadora:parado:feliz@0.4 | reloj@0.75 | lateral",
+   "clave": "DESDE CERO"
+  },
+  {
+   "texto": "Cada día, el dinero que ganas apenas alcanza para la comida y el gimnasio.",
+   "escena": "calle dia | boxeador:parado:triste@-0.2 | | medio",
+   "clave": "DINERO",
+   "inserto": "documento Dinero"
+  },
+  {
+   "texto": "Por eso subes una escalinata de piedra cada mañana, con las manos levantadas.",
+   "escena": "monumento dia | boxeador:correr:decidido@-0.2 | | contrapicado",
+   "clave": "ESCALINATA",
+   "kicker": "EL PROBLEMA",
+   "inserto": "foto Escalinata"
+  },
+  {
+   "texto": "Cada mañana subes más rápido, y tu cuerpo empieza a responder con más fuerza cada semana.",
+   "escena": "monumento dia | boxeador:caminar:feliz@-0.2 | | acercar",
+   "clave": "SUBIR"
+  },
+  {
+   "texto": "Pero la pelea llega, y el campeón no te toma en serio.",
+   "escena": "calle noche | boxeador:parado:decidido@-0.3, campeon:hablar:enojo@0.35 | | medio",
+   "clave": "SUBESTIMADO",
+   "kicker": "EL DETONANTE"
+  },
+  {
+   "texto": "Tu cara recibe cada golpe en el ring, y tú sigues avanzando.",
+   "escena": "calle noche | boxeador:pelear:miedo@-0.2, campeon:pelear:decidido@0.35 | | primer_plano",
+   "clave": "EL RING",
+   "inserto": "titular Quince asaltos"
+  },
+  {
+   "texto": "Y lo peor es que cada asalto cuesta más que el anterior.",
+   "escena": "calle noche | boxeador:agachado:miedo@-0.2 | reloj@0.75 | primer_plano",
+   "clave": "CADA ASALTO",
+   "kicker": "LO PEOR",
+   "inserto": "documento Asalto"
+  },
+  {
+   "texto": "Te levantas una y otra vez, mientras la multitud grita tu nombre de barrio.",
+   "escena": "calle noche | boxeador:gritar:decidido@-0.2, entrenadora:gritar:miedo@0.4 | | contrapicado",
+   "clave": "LEVANTARSE"
+  },
+  {
+   "texto": "Pero tú sigues en pie, porque algo dentro de ti no se rinde.",
+   "escena": "calle noche | boxeador:parado:decidido@-0.25 | | acercar",
+   "clave": "EN PIE"
+  },
+  {
+   "texto": "Y justo cuando suena la última campana, la decisión queda en manos de los jueces…",
+   "escena": "calle noche | boxeador:parado:miedo@-0.3, campeon:parado:miedo@0.35 | reloj@0.8 | acercar",
+   "clave": "LA DECISIÓN",
+   "kicker": "Y JUSTO CUANDO"
+  },
+  {
+   "texto": "Se trata de Rocky, una historia sobre el valor de llegar hasta el final.",
+   "escena": "calle noche | boxeador:parado:decidido@-0.3 | | general",
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿te rendirías antes de la última campana?",
+   "escena": "calle noche | boxeador:parado:decidido@-0.3, entrenadora:parado:triste@0.35 | | acercar",
+   "clave": "¿TE RENDIRÍAS?",
+   "kicker": "SI FUERAS TÚ"
+  }
+ ],
+ "reparto": {
+  "boxeador": "hombre colorPelo=castano ropa=#7a4a2a pantalon=#2b2b33 gorra=#2b2b33 cicatriz",
+  "entrenadora": "mujer lentes colorPelo=rubio ropa=#5a4a3a saco=#2e3440",
+  "campeon": "hombre colorPelo=negro saco=#e9e4d5 corbata=#5a1a1a"
+ },
+ "firma": {
+  "paleta": "ámbar de la ciudad de noche, marrón del cuero y blanco de la luz del ring",
+  "lugares": [
+   "calle",
+   "monumento",
+   "sala"
+  ],
+  "personajes": [
+   "boxeador",
+   "entrenadora",
+   "campeon"
+  ],
+  "objetos": [
+   "reloj"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el cobrador de deudas de barrio en la calle"
+   },
+   {
+    "frase": 6,
+    "momento": "la escalinata de piedra que sube cada mañana"
+   },
+   {
+    "frase": 8,
+    "momento": "la pelea de 15 asaltos en la ciudad"
+   },
+   {
+    "frase": 11,
+    "momento": "la campana que marca cada asalto"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2,
+     3
+    ],
+    "momento": "el barrio, la pelea y la oportunidad"
+   },
+   {
+    "frases": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "momento": "el entrenamiento y la escalinata"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10
+    ],
+    "momento": "la subestimación y los 15 asaltos"
+   }
+  ],
+  "tema": "el valor de no rendirse cuando nadie cree en ti",
+  "spoilers": [
+   "el resultado de la decisión",
+   "la relación final entre los boxeadores",
+   "el último plano"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un cobrador de deudas sin fama de un barrio obrero recibe la oportunidad de pelear por el título mundial de peso pesado contra un campeón que busca un rival sin nombre; el protagonista acepta y se prepara con poco tiempo.",
+    "Acto 2: el entrenamiento incluye subir una escalinata de piedra cada mañana; la pelea se disputa a 15 asaltos en la ciudad, con golpes que se acumulan y un campeón que lo subestima al principio.",
+    "Acto 3 y final (uso interno, nunca en la voz): el combate llega a la última campana y la decisión queda en manos de los jueces; el resultado y la relación final con el campeón no se cuentan en el guion."
+   ],
+   "hitos": [
+    {
+     "hito": "el cobrador de deudas sin fama que sobrevive con trabajos de barrio",
+     "tipo": "seguro",
+     "acto": 1,
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "el campeón busca un rival sin nombre y elige al protagonista",
+     "tipo": "seguro",
+     "acto": 1,
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "el entrenamiento con poco tiempo y la escalinata de piedra cada mañana",
+     "tipo": "seguro",
+     "acto": 2,
+     "frases": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "la pelea a 15 asaltos y el campeón que subestima al protagonista",
+     "tipo": "seguro",
+     "acto": 2,
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "el protagonista sigue en pie aunque cada asalto cuesta más",
+     "tipo": "seguro",
+     "acto": 2,
+     "frases": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "la última campana y la decisión de los jueces",
+     "tipo": "insinuado",
+     "acto": 3,
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "el resultado de la decisión",
+     "tipo": "spoiler",
+     "acto": 3,
+     "frases": []
+    },
+    {
+     "hito": "la relación final entre los dos boxeadores",
+     "tipo": "spoiler",
+     "acto": 3,
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "boxeador": "Es el protagonista, un cobrador de deudas de barrio con poca fama y mucho corazón. Lleva gorra oscura, pantalón gris, una cicatriz en la ceja y una mirada que no se rinde.",
+    "entrenadora": "Es una mujer tímida que trabaja en una tienda de mascotas y acompaña al protagonista en su preparación. Usa lentes, cabello rubio recogido y un saco oscuro, y su gesto cambia de miedo a orgullo.",
+    "campeon": "Es el campeón mundial de peso pesado, seguro de sí mismo, con saco claro, corbata roja y cabello negro peinado hacia atrás. Mira con desprecio al rival y se confía demasiado."
+   },
+   "fuentes": [
+    "Wikipedia (Rocky, film): premisa, pelea a 15 asaltos y entrenamiento en la escalinata",
+    "Filmsite (filmsite.org/rocky.html): trama, escalinata del museo y tono de la película",
+    "TCM (tcm.com, ficha de la película): reparto y datos generales"
+   ],
+   "palabras_spoiler": [
+    "split decision",
+    "decisión dividida",
+    "relación final",
+    "resultado de la pelea"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "drama"
+   ],
+   "tono": "esforzado, cálido y con tensión de deporte en el ring",
+   "gancho": "yt-script",
+   "por_que": "es drama deportivo: la cámara sube con el protagonista en planos contrapicados y se cierra en primeros planos del rostro en cada golpe"
+  }
+ }
+}
