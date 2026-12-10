@@ -28,7 +28,7 @@
     },
     {
       "archivo": "06.png",
-      "escena": "An empty bedroom at night seen from floor level; a small group of old-fashioned generic toys (a wooden pull-along horse, a tin robot, a rag doll, a toy truck) stand together facing a glowing tablet lying on the rug, its cold light washing over them; moonlight through a window. Generic toys only, none resembling famous characters. No people, no screen content. Not a theater: no projector, no light beam, no cinema screen.",
+      "escena": "A cozy, lived-in child's bedroom at night, seen from floor level; a small crew of worn, mismatched toys gathered on a rug: a plastic cowboy-style rider on a wooden pull-along horse with faded paint and a chipped saddle, a tin space-ranger figure with a dented chest plate and folding wings, a rag doll with stitched seams, and a toy truck, all with scuffs, dust, paint wear and a visible toy-plastic sheen, frozen mid-adventure and facing a glowing tablet on the rug whose cold light washes over them; moonlight through the window. Any figure: full body and head fully visible, not cropped. Bright cheerful 3D animation look. No people, no screen content, no logos, no text. Not a theater: no projector, no light beam, no rows of seats.",
       "estilo": "Bright family-friendly 3D CGI animation look, soft warm lamp light mixed with a cool tablet glow, toy plastic, fabric and wood textures, cozy bedroom atmosphere. Vertical 9:16."
     },
     {
@@ -55,11 +55,6 @@
       "archivo": "11.png",
       "escena": "The edge of a rainy city at dusk where an immense, ancient, forbidden forest begins; giant twisted trees with gnarled roots, a narrow path lit by small lanterns disappearing into the woods; a flock of crows bursting from the canopy; a slightly handcrafted miniature texture to the leaves and bark. No people.",
       "estilo": "Handcrafted stop-motion look with visible puppet-like textures, autumn palette of ochre, rust, deep forest green and lantern gold, misty dusk, gentle eerie fairy-tale mood. Vertical 9:16."
-    },
-    {
-      "archivo": "12.png",
-      "escena": "The interior of the same old movie theater; one lone adult man in a mustard-yellow jacket sits in rows of worn crimson velvet seats, seen from behind, small in the lower third, facing a huge cinema screen that now glows brightly with warm white light; a strong projector beam from the upper left fills the haze, the feeling that the show is about to begin. Any person: full body and head fully visible, not cropped.",
-      "estilo": "Moody painterly digital matte painting with soft visible brushwork, dense teal-green atmospheric haze, muted palette with mustard-yellow and crimson accents, dramatic volumetric light. Vertical 9:16."
     }
   ]
 }

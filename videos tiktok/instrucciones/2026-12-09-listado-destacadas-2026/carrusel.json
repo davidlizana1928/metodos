@@ -14,12 +14,13 @@
       "titulo": "Caminos del crimen",
       "anio": 2026,
       "nota": "6,8",
-      "fecha_nota": "2026-12-09",
+      "fecha_nota": "2026-12-10",
       "fuentes_nota": [
-        "Yidio",
-        "MovieMeter",
-        "Ratingraph",
-        "CinemaHook"
+        "Yidio 6,8",
+        "Simkl 6,8",
+        "RatingGraph 6,8",
+        "MovieMeter 6,8",
+        "CinemaHook 6,8"
       ]
     },
     {
@@ -28,11 +29,12 @@
       "titulo": "El día de la revelación",
       "anio": 2026,
       "nota": "6,9",
-      "fecha_nota": "2026-12-09",
+      "fecha_nota": "2026-12-10",
       "fuentes_nota": [
-        "DKNetwork",
-        "reseña de junio 2026"
-      ]
+        "DKNetwork 6,9",
+        "Criterion Forum (promedio 6,9, 20 mil votos)"
+      ],
+      "aviso": "Simkl muestra 6,5 sin indicar la fuente: no se usó. Confirmar en IMDb."
     },
     {
       "fondo": "fondos/04.png",
@@ -40,11 +42,13 @@
       "titulo": "The Mandalorian and Grogu",
       "anio": 2026,
       "nota": "7,0",
-      "fecha_nota": "2026-12-09",
+      "fecha_nota": "2026-12-10",
       "fuentes_nota": [
-        "Ratingraph",
-        "CinemaHook (6,9)"
-      ]
+        "RatingGraph 7,0 (67 mil votos)",
+        "CinemaHook 6,9",
+        "pvhsecho 7,1"
+      ],
+      "aviso": "Las fuentes dan 6,9, 7,0 y 7,1. Confirmar en IMDb antes de publicar."
     },
     {
       "fondo": "fondos/05.png",
@@ -52,10 +56,11 @@
       "titulo": "Exterminio: El templo de huesos",
       "anio": 2026,
       "nota": "7,2",
-      "fecha_nota": "2026-12-09",
+      "fecha_nota": "2026-12-10",
       "fuentes_nota": [
-        "Hot UK Deals",
-        "Flixxe"
+        "Deals (IMDb 7,2)",
+        "MUBI 7,0 (no es IMDb)",
+        "FilmAffinity 6,6 (no es IMDb)"
       ]
     },
     {
@@ -64,11 +69,12 @@
       "titulo": "Toy Story 5",
       "anio": 2026,
       "nota": "7,4",
-      "fecha_nota": "2026-12-09",
+      "fecha_nota": "2026-12-10",
       "fuentes_nota": [
-        "Yidio",
-        "Otakukart"
-      ]
+        "Yidio 7,4 (81 mil votos)",
+        "OtakuKart 7,4"
+      ],
+      "aviso": "Puntuación aún inestable según algunas fuentes. Confirmar en IMDb."
     },
     {
       "fondo": "fondos/07.png",
@@ -76,10 +82,11 @@
       "titulo": "Hoppers: Operación Castor",
       "anio": 2026,
       "nota": "7,7",
-      "fecha_nota": "2026-12-09",
+      "fecha_nota": "2026-12-10",
       "fuentes_nota": [
-        "CU Independent"
-      ]
+        "CU Independent 7,7"
+      ],
+      "aviso": "Nota con una sola fuente. Confirmar en IMDb."
     },
     {
       "fondo": "fondos/08.png",
@@ -87,11 +94,12 @@
       "titulo": "Spider-Man: Un nuevo día",
       "anio": 2026,
       "nota": "8,2",
-      "fecha_nota": "2026-12-09",
+      "fecha_nota": "2026-12-10",
       "fuentes_nota": [
-        "ComicBasics",
-        "DKNetwork"
-      ]
+        "ComicBasics 8,2",
+        "DKNetwork (ficha de ratings)"
+      ],
+      "aviso": "RatingGraph da 7,9 con 356 mil votos. Confirmar en IMDb."
     },
     {
       "fondo": "fondos/09.png",
@@ -99,11 +107,12 @@
       "titulo": "Proyecto Fin del Mundo",
       "anio": 2026,
       "nota": "8,3",
-      "fecha_nota": "2026-12-09",
+      "fecha_nota": "2026-12-10",
       "fuentes_nota": [
-        "Koimoi",
-        "Flixxe"
-      ]
+        "Koimoi 8,3",
+        "Flixxe 8,3"
+      ],
+      "aviso": "Un Substack cita 8,5. Confirmar en IMDb."
     },
     {
       "fondo": "fondos/10.png",
@@ -111,10 +120,10 @@
       "titulo": "La Odisea",
       "anio": 2026,
       "nota": "8,5",
-      "fecha_nota": "2026-12-09",
+      "fecha_nota": "2026-12-10",
       "fuentes_nota": [
-        "ComicBasics",
-        "Simkl"
+        "Simkl 8,5 (167 mil votos)",
+        "ComicBasics (cita IMDb 8,5)"
       ]
     },
     {
@@ -123,19 +132,12 @@
       "titulo": "Wildwood: El bosque salvaje",
       "anio": 2026,
       "nota": "8,6",
-      "fecha_nota": "2026-12-09",
+      "fecha_nota": "2026-12-10",
       "fuentes_nota": [
-        "IMDb: lista Ranking 2026 Movies (36 mil votos)"
+        "IMDb lista Ranking 2026 (8,6, 36 mil votos)",
+        "RatingGraph 8,7 (6.978 votos)"
       ],
-      "aviso": "Trama con un menor en peligro (una niña busca a su hermano secuestrado): avisar al proponerla."
-    },
-    {
-      "fondo": "fondos/12.png",
-      "lineas": [
-        "¿Cuál ves primero?"
-      ],
-      "sub": "¿O cuál le falta a la lista?",
-      "tipo": "cierre"
+      "aviso": "Hay 8,6 y 8,7 según la fuente. Confirmar en IMDb."
     }
   ],
   "titulo_carrusel": "Las 10 mejores películas de 2026 según IMDb",
