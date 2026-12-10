@@ -19,3 +19,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 2026-12-09 · 08:09 · fijo · La guerra de los mundos (2005) · en 1 día tu ciudad desaparece y solo te quedan tus 2 hijos · padre que salva a su hija (×4,51)
 2026-12-09 · 12:31 · fijo · Spider-Man: De regreso a casa (2017) · 15 años, un traje de millonario y nadie te deja ser héroe · pedido del usuario: rigurosidad Marvel y momentos clave sin spoiler
 2026-12-09 · 09:14 · fijo · Non-Stop: Sin escalas (2014) · un asesino escribe desde un asiento cada 20 minutos · sin tendencias (yt-dlp sin acceso), criterio propio
+2026-12-10 · 06:20 · fijo · Interestelar (2014) · una hora en un planeta equivale a siete años para tus hijos · ciencia ficción con drama familiar (1 HORA = 7 AÑOS, ola gigante, regreso con 23 años)
