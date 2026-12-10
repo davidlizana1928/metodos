@@ -1,0 +1,304 @@
+{
+ "titulo": "Interestelar",
+ "anio": 2014,
+ "tipo": "película",
+ "animo": "emocion",
+ "paleta": {
+  "a": "#0b1d33",
+  "b": "#c98a3a",
+  "acento": "#7fd3ff"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que una hora en otro planeta equivale a siete años para tus hijos.",
+   "escena": "desierto dia | padre:parado:decidido@-0.2 | reloj@0.75 | general",
+   "clave": "1 HORA = 7 AÑOS",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "contador 7 años"
+  },
+  {
+   "texto": "Eres un expiloto que hoy cultiva maíz en un campo que se muere.",
+   "escena": "desierto dia | padre:parado:triste@-0.2 | | medio",
+   "clave": "GRANJERO"
+  },
+  {
+   "texto": "Pero las tormentas de polvo llegan cada día, y las cosechas ya no crecen.",
+   "escena": "desierto dia | padre:senalar:enojo@-0.4 | | lateral",
+   "clave": "POLVO"
+  },
+  {
+   "texto": "Tu hija cree que un fantasma tira los libros de su cuarto cada noche.",
+   "escena": "dormitorio noche | hija:miedo:miedo@-0.3, padre:sorpresa:sorpresa@0.4 | | acercar",
+   "clave": "FANTASMA"
+  },
+  {
+   "texto": "Pero el polvo del suelo forma números, y esos números son coordenadas.",
+   "escena": "dormitorio noche | hija:senalar:decidido@0.4, padre:pensar:decidido@-0.7 | | primer_plano",
+   "clave": "COORDENADAS",
+   "inserto": "documento coordenadas"
+  },
+  {
+   "texto": "Por eso las coordenadas te llevan a una base secreta de la NASA, en pleno campo.",
+   "escena": "base dia | padre:caminar:sorpresa@0.1, robot:parado:neutral@0.6 | | contrapicado",
+   "clave": "BASE SECRETA"
+  },
+  {
+   "texto": "Entonces te ofrecen una misión: buscar un nuevo mundo para toda la humanidad.",
+   "escena": "base dia | padre:hablar:decidido@0.0, doctora:hablar:decidido@0.5 | | medio",
+   "clave": "MISIÓN",
+   "kicker": "EL DETONANTE"
+  },
+  {
+   "texto": "Despegas en una nave de exploración, con la Tierra cada vez más pequeña.",
+   "escena": "nave dia | padre:parado:decidido@-0.2, robot:parado:neutral@0.6 | | medio",
+   "clave": "DESPEGUE",
+   "inserto": "mapa Tierra > Saturno"
+  },
+  {
+   "texto": "Mientras atraviesas un agujero de gusano cerca de Saturno, el viaje se vuelve irreal.",
+   "escena": "espacio noche | padre:miedo:miedo@-0.2 | | acercar",
+   "clave": "AGUJERO DE GUSANO"
+  },
+  {
+   "texto": "Llegas a un planeta con olas gigantes, y una de ellas se traga a un compañero.",
+   "escena": "espacio noche | padre:gritar:miedo@-0.4, doctora:miedo:miedo@0.4 | | contrapicado",
+   "clave": "OLA GIGANTE",
+   "kicker": "LO PEOR",
+   "inserto": "titular Una hora = 7 años"
+  },
+  {
+   "texto": "Y lo peor es que cada hora allí equivale a siete años de vida allá abajo.",
+   "escena": "nave noche | padre:parado:miedo@0.6 | reloj@0.8 | primer_plano",
+   "clave": "7 AÑOS"
+  },
+  {
+   "texto": "Al volver, tu nave descubre que han pasado 23 años en casa.",
+   "escena": "nave noche | padre:sorpresa:sorpresa@0.0, robot:parado:neutral@0.6 | | acercar",
+   "clave": "23 AÑOS",
+   "inserto": "dato 23 años en casa"
+  },
+  {
+   "texto": "Pero tu hija ya es adulta, y tú sientes que la dejaste ayer.",
+   "escena": "sala dia | hija:parado:triste@0.35, padre:parado:triste@-0.35 | | medio",
+   "clave": "ADULTA"
+  },
+  {
+   "texto": "Y justo cuando tu nave se acerca al agujero negro, algo te llama desde el pasado…",
+   "escena": "espacio noche | padre:gritar:miedo@-0.3, robot:parado:neutral@0.6 | | acercar",
+   "clave": "EL LLAMADO",
+   "kicker": "Y JUSTO CUANDO"
+  },
+  {
+   "texto": "Se trata de Interestelar, una historia sobre el tiempo y el amor de un padre.",
+   "escena": "espacio noche | padre:parado:decidido | | general",
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿cuánto tiempo pasarías lejos de quienes amas?",
+   "escena": "desierto dia | padre:parado:decidido@-0.3, hija:parado:triste@0.35 | | acercar",
+   "clave": "¿CUÁNTO TIEMPO?",
+   "kicker": "SI FUERAS TÚ"
+  }
+ ],
+ "reparto": {
+  "padre": "hombre barba pelo=corto colorPelo=castano ropa=#7a3a2e pantalon=#2e3440 gorra=#3a3e46",
+  "hija": "nina pelo=coletas colorPelo=castano ropa=#c43b3b lentes",
+  "doctora": "mujer colorPelo=castano ropa=#2e3b4e saco=#2b2b33 lentes",
+  "robot": "hombre ficticio armadura=#8a8f99 un_ojo antena=#d8d8d8 panel=#3b3f48"
+ },
+ "firma": {
+  "paleta": "azul profundo, ámbar de la granja y blanco frío del espacio",
+  "lugares": [
+   "desierto",
+   "base",
+   "nave",
+   "espacio",
+   "dormitorio"
+  ],
+  "personajes": [
+   "padre",
+   "hija",
+   "doctora",
+   "robot"
+  ],
+  "objetos": [
+   "reloj",
+   "coordenadas",
+   "mapa"
+  ],
+  "escenas": [
+   {
+    "frase": 5,
+    "momento": "el polvo que forma coordenadas en el cuarto de la hija"
+   },
+   {
+    "frase": 6,
+    "momento": "la base secreta escondida en el campo"
+   },
+   {
+    "frase": 9,
+    "momento": "el agujero de gusano cerca de Saturno"
+   },
+   {
+    "frase": 10,
+    "momento": "la ola gigante que se traga a un compañero"
+   },
+   {
+    "frase": 11,
+    "momento": "el contador de siete años por cada hora"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2,
+     3
+    ],
+    "momento": "la granja y la tormenta que empuja a la misión"
+   },
+   {
+    "frases": [
+     9,
+     10,
+     11
+    ],
+    "momento": "el viaje y la ola gigante que cambia el tiempo"
+   },
+   {
+    "frases": [
+     12,
+     13
+    ],
+    "momento": "el regreso con veintitrés años de diferencia"
+   }
+  ],
+  "tema": "hasta dónde llegas por tus hijos cuando el tiempo no espera a nadie",
+  "spoilers": [
+   "la traición en el tercer planeta",
+   "el interior del agujero negro",
+   "el final en la Tierra"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en una granja con tormentas de polvo y cosechas perdidas, un expiloto ve cómo su hija cree en un fantasma; el polvo en su cuarto forma coordenadas que llevan a una base secreta de la NASA, donde le ofrecen una misión para buscar un nuevo hogar entre las estrellas.",
+    "Acto 2: la tripulación cruza un agujero de gusano cerca de Saturno y visita tres planetas; en el primero, una ola gigante se traga a un compañero; en el segundo, una hora equivale a siete años en la Tierra, y al regresar han pasado veintitrés años, con una hija que ya es adulta.",
+    "Acto 3 y final (uso interno, nunca en la voz): la nave se acerca a un agujero negro donde el protagonista descubre un mensaje oculto en el tiempo; el desenlace se resuelve en la Tierra y en el espacio, y no se cuenta en el guion."
+   ],
+   "hitos": [
+    {
+     "hito": "el polvo forma coordenadas en el cuarto de la hija",
+     "tipo": "seguro",
+     "acto": 1,
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "la base secreta de la NASA escondida en el campo",
+     "tipo": "seguro",
+     "acto": 1,
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "la misión para buscar un nuevo hogar entre las estrellas",
+     "tipo": "seguro",
+     "acto": 1,
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "el agujero de gusano cerca de Saturno",
+     "tipo": "seguro",
+     "acto": 2,
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "la ola gigante en el primer planeta",
+     "tipo": "seguro",
+     "acto": 2,
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "una hora en el planeta equivale a siete años en la Tierra",
+     "tipo": "seguro",
+     "acto": 2,
+     "frases": [
+      1,
+      11
+     ]
+    },
+    {
+     "hito": "al volver han pasado veintitrés años",
+     "tipo": "seguro",
+     "acto": 2,
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "el mensaje oculto en el tiempo, cerca del agujero negro",
+     "tipo": "insinuado",
+     "acto": 3,
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el giro de traición en el tercer planeta",
+     "tipo": "spoiler",
+     "acto": 2,
+     "frases": []
+    },
+    {
+     "hito": "el interior del agujero negro y el mensaje completo",
+     "tipo": "spoiler",
+     "acto": 3,
+     "frases": []
+    },
+    {
+     "hito": "el final en la Tierra y el destino de la misión",
+     "tipo": "spoiler",
+     "acto": 3,
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "padre": "Es el protagonista, un expiloto convertido en granjero que siente el peso de no haber podido seguir volando. Quiere proteger a su familia, pero su decisión lo aleja de sus hijos. Lleva una gorra y una camisa roja, y su gesto de cansancio lo delata.",
+    "hija": "Es la hija menor, curiosa y testaruda, que cree que un fantasma mueve sus libros. Tiene coletas castañas y una camiseta roja, y su mirada es la que guía la búsqueda de respuestas.",
+    "doctora": "Es una científica de la misión, serena y pragmática, con el pelo castaño recogido y un traje azul oscuro. Habla con calma y toma las decisiones difíciles con la vista puesta en el objetivo.",
+    "robot": "Es un robot de la misión, de forma rectangular, con armadura gris y un solo ojo luminoso. Tiene una antena blanca, un panel oscuro en el pecho y una voz que siempre suena neutral."
+   },
+   "fuentes": [
+    "Wikipedia (Interstellar, film), entrada en inglés y en español: trama, tiempos de dilatación y reparto",
+    "NoFilmSchool, «Interstellar Explained» (nofilmschool.com): cronología, tiempo en el planeta y el regreso",
+    "IMDb, plot summary y goofs: el reloj de la hija y la continuidad de la escena del regreso"
+   ],
+   "palabras_spoiler": [
+    "Mann",
+    "traidor",
+    "traición",
+    "quinta dimensión",
+    "tesseract",
+    "mensaje completo"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia_ficcion",
+    "drama"
+   ],
+   "tono": "solemne, íntimo y expansivo, con la angustia del tiempo",
+   "gancho": "yt-script",
+   "por_que": "es ciencia ficción con un núcleo familiar: la cámara abre el espacio con planos generales y orbitales, y cierra en primeros planos de los personajes en los momentos de dolor"
+  }
+ }
+}
