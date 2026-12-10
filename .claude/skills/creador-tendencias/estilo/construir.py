@@ -166,15 +166,15 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry"}
+           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
-         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces"}
-TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana"}
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha"}
+TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
 
 
@@ -193,7 +193,7 @@ def parse_pj(desc):
 DISTINTIVOS = {"capa", "antifaz", "mascara", "emblema", "forma", "armadura", "reactor", "aura", "brillo", "guantes", "botas",
                "cinturon", "sombrero", "panuelo", "estampado", "juguete", "robot", "alas", "cola", "orejas", "hocico",
                "bigotes", "cuernos", "colmillos", "un_ojo", "antena", "capucha", "cicatriz", "arma", "panel", "pelaje", "casco",
-               "careta", "yelmo", "alasMec"}
+               "careta", "yelmo", "alasMec", "lana", "cara", "campana"}
 FANTASIA = DISTINTIVOS - {"guantes", "botas", "cinturon", "sombrero", "panuelo", "estampado", "cicatriz", "casco", "capucha", "careta"}
 MIN_RASGOS = 4
 
@@ -639,7 +639,8 @@ LUGAR_REGLAS = [
     (r"carretera|autopista", ("carretera",), (), "carretera"),
     (r"\bautos?\b|al volante|conduc[eií]|manej|barranco|choque", ("carretera", "calle", "ciudad"), ("auto", "patrulla", "casa_rodante"), "el auto en la calle o la carretera"),
     (r"b[oó]veda|b[uú]nker|instalaci[oó]n secreta", ("boveda",), (), "la bóveda (lugar boveda)"),
-    (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle"), (), "el pueblo (villa o calle)"),
+    (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle", "aldea"), (), "el pueblo (aldea, villa o calle)"),
+    (r"\bgranja\b|\bprado\b|pradera|pastizal|\bpasto\b|colinas?\b|campiña", ("prado",), ("maizal",), "el prado (lugar prado) o el cultivo (maizal)"),
     (r"\bcueva\b|monta[ñn]a|\bcima\b", ("cueva",), (), "la cueva de la montaña (lugar cueva)"),
     (r"monumento|obelisco|washington", ("monumento",), (), "el monumento (lugar monumento: el gran obelisco)"),
     (r"\bferry\b|transbordador", ("ferry",), (), "el ferry (lugar ferry)"),
@@ -655,7 +656,7 @@ LUGAR_REGLAS = [
     (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
 ]
 # Lugares que el motor todavía no dibuja: si la voz los nombra, se agregan a toon.js (LUG) antes de seguir.
-SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|\bisla\b|selva|\bmina\b|submarino|museo|laboratorio|\bgranja\b|\bhotel\b|casino|estadio|\bcirco\b|cementerio|\bpalacio\b"
+SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|\bisla\b|selva|\bmina\b|submarino|museo|laboratorio|\bhotel\b|casino|estadio|\bcirco\b|cementerio|\bpalacio\b"
 
 
 # La voz anuncia que la acción salta a otra parte: el fondo puede cambiar sin nombrar el lugar.
@@ -671,7 +672,9 @@ REGLAS = [
     (r"\bcena|acción de gracias|almuerzo", lambda e: _tiene(e, ("comedor",), ("mesa",)), "comedor o mesa"),
     (r"casa rodante|caravana|motorhome", lambda e: _tiene(e, props=("casa_rodante",)), "casa_rodante"),
     (r"polic[ií]a|patrulla|comisar", lambda e: _tiene(e, ("comisaria", "interrogatorio"), ("patrulla",), attr="placa"), "comisaria, patrulla o alguien con placa"),
-    (r"detective|inspector", lambda e: _tiene(e, attr="placa") or _tiene(e, attr="saco"), "personaje con placa o saco"),
+    (r"detective|inspector", lambda e: _tiene(e, props=("lupa", "huellas", "libro"), attr="placa") or _tiene(e, attr="saco"), "personaje con placa o saco, la investigación (lupa o huellas) o la novela de detectives (libro)"),
+    (r"ovejas?\b|reba[ñn]o|cordero|carnero", lambda e: _tiene(e, tipos=("oveja",)), "las ovejas (personaje tipo oveja)"),
+    (r"\bpistas\b|rastro|huellas?\b|investiga", lambda e: _tiene(e, props=("lupa", "huellas")) or bool(e.get("inserto")), "la pista (objeto lupa o huellas, o un inserto)"),
     (r"\bcama\b", lambda e: _tiene(e, ("hospital",), ("cama",)), "cama"),
     (r"serpiente", lambda e: _tiene(e, props=("serpientes",)), "serpientes"),
     (r"laberint", lambda e: _tiene(e, props=("laberinto",)), "laberinto"),
@@ -700,7 +703,7 @@ REGLAS = [
     (r"noche", lambda e: e["noche"], "de noche"),
     (r"llor", lambda e: _tiene(e, pose="llorar"), "alguien llorando"),
     (r"tel[eé]fono|llamada", lambda e: _tiene(e, pose="telefono"), "alguien al teléfono"),
-    (r"\blibros?\b|librer[ií]a|estanter[ií]a|biblioteca", lambda e: _tiene(e, props=("estante", "libros_caen")), "los libros (objeto estante o libros_caen)"),
+    (r"\blibros?\b|librer[ií]a|estanter[ií]a|biblioteca|novelas?\b", lambda e: _tiene(e, props=("estante", "libros_caen", "libro")), "los libros (objeto libro, estante o libros_caen)"),
     (r"(caen?|tira[ns]?|bota[ns]?|derrumba[ns]?)\b[^.,;]{0,25}\blibros?|\blibros?\b[^.,;]{0,15}\b(caen?|vuelan)", lambda e: _tiene(e, props=("libros_caen",)), "los libros cayendo (objeto libros_caen)"),
     (r"fantasma|esp[ií]ritu|presencia invisible", lambda e: _tiene(e, props=("sombra", "libros_caen"), attr="aura"), "el fantasma (objeto sombra, un personaje con aura o lo que provoca: libros_caen)"),
     (r"\bpolvo\b|tormentas? de (polvo|arena)", lambda e: _tiene(e, props=("polvo",)), "el polvo (objeto polvo)"),

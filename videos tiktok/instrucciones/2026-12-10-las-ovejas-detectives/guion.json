@@ -1,0 +1,455 @@
+{
+ "titulo": "Las ovejas detectives",
+ "anio": 2026,
+ "tipo": "película",
+ "animo": "misterio",
+ "paleta": {
+  "a": "#3a8a4a",
+  "b": "#8ac8e8",
+  "acento": "#ffd84a"
+ },
+ "reparto": {
+  "tu": "oveja ficticio lana=#f8f4ea cara=#2e2622 orejas hocico",
+  "memoria": "oveja ficticio lana=#fbf7ee cara=#f0d4c0 orejas hocico escala=1.15",
+  "carnero": "oveja ficticio lana=#d4cec2 cara=#5a4a40 orejas hocico cuernos=#c8b088",
+  "negro": "oveja ficticio lana=#4a4446 cara=#1e1a1a orejas hocico cuernos=#a89a7a",
+  "pastor": "anciano barba colorPelo=gris sombrero=#5a4a3a ropa=#6a7a4a chaleco=#8a6a4a pantalon=#4a3a2e",
+  "policia": "hombre placa gorra=#1e2a4a ropa=#2a3a5a pantalon=#1e2430 colorPelo=castano",
+  "abogada": "mujer lentes saco=#2a2a3a ropa=#e8e4dc colorPelo=rubio pelo=mono",
+  "carnicero": "hombre barba ropa=#f0eee8 pantalon=#3a3a40 colorPelo=negro panuelo=#c83a3a",
+  "vecino": "hombre gorra=#4a5a3a ropa=#7a5a3a pantalon=#3a3428 colorPelo=castano",
+  "hija": "mujer colorPelo=castano pelo=largo ropa=#c86a4a pantalon=#2e3440"
+ },
+ "firma": {
+  "paleta": "verde vivo del prado inglés, blanco de la lana, piedra dorada de la aldea y azul de cielo",
+  "lugares": [
+   "prado",
+   "aldea"
+  ],
+  "personajes": [
+   "tu",
+   "memoria",
+   "pastor"
+  ],
+  "objetos": [
+   "libro",
+   "mancha",
+   "huellas"
+  ],
+  "escenas": [
+   {
+    "frase": 2,
+    "momento": "el pastor lee novelas de detectives al rebaño de noche"
+   },
+   {
+    "frase": 5,
+    "momento": "el pastor tendido en el pasto con las manos manchadas de verde"
+   },
+   {
+    "frase": 12,
+    "momento": "la lectura del testamento ante el pueblo"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "momento": "el pastor aparece sin vida con una mancha verde y el policía lo da por infarto"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "momento": "el rebaño investiga por su cuenta, aunque nadie las entiende"
+   },
+   {
+    "frases": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "momento": "el testamento, la fortuna y los sospechosos con motivo"
+   }
+  ],
+  "tema": "la verdad y la lealtad cuando nadie escucha a los que la saben",
+  "spoilers": [
+   "quién mató al pastor",
+   "de dónde sale la mancha verde",
+   "qué hacen el carnicero y el vecino con las ovejas",
+   "el final del rebaño"
+  ],
+  "tratamiento": {
+   "genero": [
+    "comedia",
+    "misterio"
+   ],
+   "tono": "acogedor, luminoso y con humor tierno, con suspenso de novela de detectives",
+   "gancho": "yt-script",
+   "por_que": "es una comedia de misterio familiar: planos medios y laterales luminosos para el humor del rebaño, y acercamientos con temblor solo en las pistas"
+  },
+  "ambiente": {
+   "prado": {
+    "luz": "sol suave de mañana y cielo estrellado en las lecturas nocturnas",
+    "clima": "despejado, brisa y nubes blancas",
+    "color": "verde vivo, flores blancas y amarillas, muro de piedra gris",
+    "textura": "pasto ondulado, cerco de madera y casita del pastor"
+   },
+   "aldea": {
+    "luz": "sol cálido de tarde sobre piedra dorada",
+    "clima": "despejado y templado",
+    "color": "piedra miel, techos de paja dorada, puertas azules y rojas, flores",
+    "textura": "calle empedrada, casitas de piedra y campanario"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "prado",
+    "rasgos_en_escena": "lana blanca esponjosa, cara negra, ojos grandes y curiosos; en la aldea camina alerta olfateando el empedrado"
+   },
+   "memoria": {
+    "ambiente": "prado",
+    "rasgos_en_escena": "más redonda y grande, cara clara, sonrisa tranquila; sigue a la protagonista recordándolo todo"
+   },
+   "pastor": {
+    "ambiente": "prado",
+    "rasgos_en_escena": "pastor mayor con barba gris, sombrero café y chaleco; de noche sentado leyendo un libro, de día tendido en el pasto"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: en la aldea inglesa de Denbrook, el pastor George vive solo con su rebaño y cada noche les lee novelas de detectives; una mañana lo encuentran tendido en el prado con una sustancia verde en las manos y el policía local dice que fue un infarto; Lily, la oveja más lista, decide que fue un asesinato.",
+    "Acto 2: el rebaño (Mopple, que nunca olvida; Sir Ritchfield, el carnero más viejo; Sebastian, el carnero negro; los gemelos y otras) investiga oliendo pistas e interrogando a vecinos que solo oyen balidos; la abogada lee el testamento ante el pueblo y revela una fortuna; el carnicero Ham y el pastor Caleb querían las tierras; vuelve la hija Rebecca, a quien George no veía hace años; un periodista llega al pueblo.",
+    "Acto 3 y final (uso interno, nunca en la voz): el periodista es en realidad el hijo de George disfrazado, que lo mató para quedarse con la herencia e inculpar a la hermana; la mancha verde es medicina azul mezclada con tinte amarillo; Rebecca es detenida y luego liberada; el carnicero y Caleb vendían carne de oveja; una oveja leal muere; Rebecca hereda, cuida el prado y lee cuentos al rebaño."
+   ],
+   "hitos": [
+    {
+     "hito": "el pastor lee novelas de detectives al rebaño cada noche",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "el pastor aparece tendido en el prado con una mancha verde",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "el policía local lo declara infarto y cierra el caso",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "el rebaño investiga por su cuenta y nadie lo entiende",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "la abogada lee el testamento y revela una fortuna",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "el carnicero y el pastor vecino querían sus tierras",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "vuelve la hija a quien no veía hace años",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      15,
+      16
+     ]
+    },
+    {
+     "hito": "una pista cambia al sospechoso",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      17
+     ]
+    },
+    {
+     "hito": "el periodista es el hijo disfrazado y el asesino",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el origen de la mancha verde",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la hija detenida y liberada",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el negocio de carne de oveja del carnicero y el vecino",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la muerte de una oveja del rebaño",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la hija hereda y lee cuentos al rebaño",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Lily, la oveja más lista del rebaño; quiere descubrir quién mató a su pastor; lana blanca, cara negra y mirada curiosa",
+    "memoria": "Mopple, la oveja que nunca olvida nada; quiere ayudar recordando cada detalle; más grande, redonda y de cara clara",
+    "pastor": "George, pastor solitario de la aldea que cada noche lee novelas de detectives a su rebaño; barba gris, sombrero y chaleco de campo"
+   },
+   "fuentes": [
+    "Filmaffinity y La Tercera: ficha, estreno en Chile en mayo de 2026 y premisa",
+    "Common Sense Media y reseñas (Scroll.in, Creators): tono familiar, rebaño y trama sin spoilers",
+    "Highonfilms, The Cinemaholic y JustWatch (finales explicados): tercer acto y final, solo para uso interno"
+   ],
+   "palabras_spoiler": [
+    "periodista",
+    "disfrazado",
+    "tinte",
+    "carne de oveja",
+    "medicina azul"
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que eres una oveja y tu pastor aparece muerto en el prado.",
+   "escena": "prado dia | tu:caminar:sorpresa@-1.4~-0.75, pastor:acostado:neutral@0.1 | nubes, pajaros | general>acercar",
+   "clave": "PASTOR MUERTO",
+   "kicker": "IMAGINA QUE…",
+   "ve": {
+    "oveja": "tu",
+    "pastor": "pastor",
+    "prado": "prado"
+   }
+  },
+  {
+   "texto": "Durante años, te leyó novelas de detectives bajo las estrellas.",
+   "escena": "prado noche | tu:caminar:feliz@-1.3~-0.4, pastor:sentado:feliz@0.4 | libro@0.4 | general>medio",
+   "clave": "NOVELAS DE DETECTIVES",
+   "ve": {
+    "novelas": "libro",
+    "estrellas": "noche"
+   }
+  },
+  {
+   "texto": "Así aprendiste cómo piensa un detective: pistas, sospechosos y culpable.",
+   "escena": "prado noche | tu:pensar:decidido@-0.15 | lupa@0.4+ | medio",
+   "clave": "PIENSA COMO DETECTIVE",
+   "ve": {
+    "detective": "lupa",
+    "pistas": "lupa",
+    "piensa": "pensar"
+   }
+  },
+  {
+   "texto": "Pero una mañana lo encuentras tendido en el pasto, sin moverse.",
+   "escena": "prado dia | tu:correr:miedo@-1.5~-0.8, pastor:acostado:neutral@0.1 | pajaros | lateral",
+   "clave": "SIN MOVERSE",
+   "kicker": "EL DETONANTE",
+   "ve": {
+    "mañana": "dia",
+    "tendido": "acostado",
+    "pasto": "prado"
+   }
+  },
+  {
+   "texto": "En sus manos ves una extraña mancha verde.",
+   "escena": "prado dia | pastor:acostado:neutral@0.05, tu:agachado:sorpresa@-0.8 | mancha@0.1+ | medio",
+   "clave": "MANCHA VERDE",
+   "ve": {
+    "manos": "pastor",
+    "mancha": "mancha"
+   }
+  },
+  {
+   "texto": "El policía local llega, lo mira y dice: fue el corazón.",
+   "escena": "prado dia | tu:parado:enojo@0.25<, policia:caminar:neutral@-1.6~-0.8 | | general",
+   "clave": "FUE EL CORAZÓN",
+   "inserto": "titular Fue el corazón",
+   "ve": {
+    "policía": "policia",
+    "llega": "recorrido",
+    "corazón": "titular"
+   }
+  },
+  {
+   "texto": "Caso cerrado. Pero tú, la oveja más lista, sabes que fue un asesinato.",
+   "escena": "prado dia | tu:senalar:decidido@-0.05<, policia:caminar:neutral@-0.7~-1.7 | | general temblor",
+   "clave": "ASESINATO",
+   "kicker": "EL PROBLEMA",
+   "inserto": "documento CASO CERRADO",
+   "ve": {
+    "oveja": "tu",
+    "lista": "senalar",
+    "cerrado": "documento"
+   }
+  },
+  {
+   "texto": "Entonces reúnes al rebaño para investigar por tu cuenta.",
+   "escena": "prado dia | tu:hablar:decidido@-0.25, memoria:caminar:feliz@-1.4~-0.8, carnero:parado:neutral@0.5, negro:caminar:neutral@1.5~1.05 | huellas | picado",
+   "clave": "EL REBAÑO",
+   "ve": {
+    "rebaño": "memoria",
+    "investigar": "huellas"
+   }
+  },
+  {
+   "texto": "Una oveja que nunca olvida nada, y un carnero viejo y sabio.",
+   "escena": "prado dia | memoria:hablar:feliz@-0.4, carnero:caminar:neutral@1.3~0.45 | nubes | medio>lateral",
+   "clave": "MEMORIA Y SABIDURÍA",
+   "ve": {
+    "oveja": "memoria",
+    "carnero": "carnero",
+    "viejo": "cuernos"
+   }
+  },
+  {
+   "texto": "Siguen huellas del prado hasta el pueblo, olfateando cada pista.",
+   "escena": "aldea dia extras3 | tu:caminar:decidido@-1.3~-0.55, memoria:caminar:feliz@-1.7~-1.05 | huellas | general",
+   "clave": "TRAS LA PISTA",
+   "inserto": "mapa Prado>Pueblo",
+   "ve": {
+    "huellas": "huellas",
+    "prado": "mapa",
+    "pueblo": "aldea"
+   }
+  },
+  {
+   "texto": "Pero los humanos no entienden ni una palabra de lo que dices.",
+   "escena": "aldea dia extras2 | tu:hablar:enojo@-0.4, carnicero:parado:sorpresa@0.75 | | medio>primer_plano",
+   "clave": "NADIE TE ENTIENDE",
+   "ve": {
+    "humanos": "carnicero",
+    "dices": "hablar"
+   }
+  },
+  {
+   "texto": "Lo peor: una abogada lee el testamento ante todo el pueblo.",
+   "escena": "aldea dia extras4 | tu:sorpresa:sorpresa@0.25<, abogada:hablar:neutral@-0.8 | | general>acercar",
+   "clave": "EL TESTAMENTO",
+   "kicker": "LO PEOR",
+   "inserto": "documento TESTAMENTO",
+   "ve": {
+    "abogada": "abogada",
+    "testamento": "documento",
+    "pueblo": "aldea"
+   }
+  },
+  {
+   "texto": "Tu pastor deja una fortuna, y de pronto todos tienen un motivo.",
+   "escena": "aldea dia | tu:parado:sorpresa@0.25<, carnicero:sorpresa:feliz@-0.8 | dinero@-0.25+ | picado",
+   "clave": "UNA FORTUNA",
+   "ve": {
+    "fortuna": "dinero",
+    "todos": "carnicero",
+    "motivo": "picado"
+   }
+  },
+  {
+   "texto": "El carnicero y un pastor vecino querían comprarle sus tierras.",
+   "escena": "prado tarde | tu:parado:miedo@-0.45, carnicero:caminar:enojo@1.3~0.5, vecino:caminar:enojo@1.7~1.1 | maizal | lateral",
+   "clave": "SUS TIERRAS",
+   "ve": {
+    "carnicero": "carnicero",
+    "vecino": "vecino",
+    "tierras": "prado"
+   }
+  },
+  {
+   "texto": "Y su hija, a quien no veía hace años, vuelve al pueblo.",
+   "escena": "aldea tarde extras2 | hija:caminar:neutral@-1.4~-0.35, tu:parado:sorpresa@0.45 | maleta@-0.2+ | lateral>medio",
+   "clave": "LA HIJA VUELVE",
+   "ve": {
+    "hija": "hija",
+    "vuelve": "recorrido",
+    "pueblo": "aldea"
+   }
+  },
+  {
+   "texto": "Carnicero, vecino, hija: tu rebaño los vigila uno por uno.",
+   "escena": "aldea tarde extras2 | tu:pensar:decidido@0.25<, hija:parado:neutral@-0.8 | lupa@-0.3+ | general>acercar",
+   "clave": "SOSPECHOSOS",
+   "inserto": "lista carnicero;vecino;hija",
+   "ve": {
+    "carnicero": "lista",
+    "hija": "hija",
+    "vigila": "lupa"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees tener al culpable, una pista lo cambia todo…",
+   "escena": "prado noche | tu:sorpresa:sorpresa@-0.3, memoria:sorpresa:miedo@-1.2~-0.75 | huellas | acercar temblor",
+   "clave": "UNA PISTA",
+   "kicker": "Y JUSTO CUANDO",
+   "ve": {
+    "crees": "sorpresa",
+    "pista": "huellas"
+   }
+  },
+  {
+   "texto": "Se trata de Las ovejas detectives, una comedia de misterio con mucho corazón.",
+   "escena": "prado dia | tu:parado:feliz@-0.3 | nubes | general",
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿resolverías un crimen sin poder decir una palabra?",
+   "escena": "prado tarde | tu:pensar:decidido@-0.2, memoria:caminar:feliz@1.3~0.55 | pajaros | medio",
+   "clave": "¿LO RESOLVERÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "ve": {
+    "tú": "tu",
+    "palabra": "pensar",
+    "crimen": "medio"
+   }
+  }
+ ]
+}
