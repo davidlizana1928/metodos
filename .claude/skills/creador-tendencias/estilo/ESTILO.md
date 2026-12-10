@@ -192,7 +192,8 @@ Corre sola dentro de `construir.py`, después del chequeo y antes del render (un
 ```json
 "reparto": {"padre": "hombre barba colorPelo=castano ropa=#7a3a2e gorra=#3a3e46",
             "hija": "nina pelo=coletas ropa=#c43b3b"},
-"escena": "calle tarde lluvia | hija:caminar:feliz@-0.3> | casa_rodante@0.8 | lateral"
+"escena": "calle tarde lluvia | hija:caminar:feliz@-0.3> | casa_rodante@0.8 | lateral",
+"ve": {"hija": "hija", "lluvia": "lluvia", "rodante": "casa_rodante"}
 ```
 
 Escena = `lugar [noche|dia|tarde] [lluvia] [extrasN] | rol:pose:emoción[@x[~x2]][<|>], … | objeto[@x][+], … | cámara[>cámara2] [temblor]`.
@@ -222,7 +223,7 @@ Escena = `lugar [noche|dia|tarde] [lluvia] [extrasN] | rol:pose:emoción[@x[~x2]
     - Coherencia: si la frase dice juguete, robot, héroe, mutante, criatura o un animal, la escena muestra ese rasgo.
 - **Poses:** parado, caminar, correr, sentado, senalar, sorpresa, miedo, llorar, hablar, telefono, pelear, agachado, acostado (va con el objeto cama), buscar, linterna, abrazar, pensar, gritar, flotar.
 - **Emociones:** neutral, feliz, triste, miedo, enojo, sorpresa, decidido, grito.
-- **Objetos** (agrega `+` para que aparezca a mitad de frase): nubes (cruzan el cielo), pajaros (bandada que cruza), casa_rodante, patrulla (sirena), auto, cama, mesa, laberinto (dibujos en la pared), serpientes, reloj (agujas que corren), cartel («SE BUSCA»), pizarra (fotos e hilo rojo), puerta (luz que se cuela), sombra (silueta que acecha), arbol, fogata, avion (avión con la puerta abierta en `x` y la escalerilla al piso, en cualquier exterior), incendio (muro de llamas a lo ancho del piso: algo arde), trineo (con saco de regalos), arbol_navidad (árbol decorado con luces y estrella), chimenea (de ladrillo con fuego y calcetines), tripode (máquina invasora gigante de 3 patas con ojo rojo y tentáculos), cajero (cajero de banco atacado con armas alienígenas), restos (escombros con metal alienígena morado), nucleo (núcleo de energía morado), bloques (esfera de bloques de juguete a medio armar), grieta (cubierta partida en dos con luz morada).
+- **Objetos** (agrega `+` para que aparezca a mitad de frase): nubes (cruzan el cielo), pajaros (bandada que cruza), estante, libros_caen, polvo, maizal, cohete, planeta, tierra, agujero_negro, agujero_gusano, ola, maleta, dinero, pantalla, luces (ver § La voz manda), casa_rodante, patrulla (sirena), auto, cama, mesa, laberinto (dibujos en la pared), serpientes, reloj (agujas que corren), cartel («SE BUSCA»), pizarra (fotos e hilo rojo), puerta (luz que se cuela), sombra (silueta que acecha), arbol, fogata, avion (avión con la puerta abierta en `x` y la escalerilla al piso, en cualquier exterior), incendio (muro de llamas a lo ancho del piso: algo arde), trineo (con saco de regalos), arbol_navidad (árbol decorado con luces y estrella), chimenea (de ladrillo con fuego y calcetines), tripode (máquina invasora gigante de 3 patas con ojo rojo y tentáculos), cajero (cajero de banco atacado con armas alienígenas), restos (escombros con metal alienígena morado), nucleo (núcleo de energía morado), bloques (esfera de bloques de juguete a medio armar), grieta (cubierta partida en dos con luz morada).
 - **Cámaras:** general, medio, primer_plano, acercar, orbitar, lateral, picado, contrapicado, aerea, **detalle** (manos u objeto dentro de un foco circular, como ref08). Dos en la frase con `a>b`. Más `temblor` en los picos de tensión.
   - Cambiar de cámara en cada frase; `primer_plano` en el giro emocional.
   - La cámara sigue al primer personaje de la lista.
@@ -246,10 +247,10 @@ La referencia (*The Discovery*, la de más vistas del canal) cambia algo en pant
 4. **Figurantes** en los lugares públicos (`extras3`): gente que pasa por la calle, la base, el aula o el aeropuerto.
 5. **Plano detalle** (`detalle`) de manos u objetos en un foco circular para el gesto clave: la mano que toma la carta, el botón, la llave.
 6. **Objetos que aparecen** (`objeto@x+`) cuando la voz los nombra, y **fondo vivo** (`nubes`, `pajaros`) en los exteriores de día.
-7. **Remolino de colores** automático al cambiar de lugar (0,5 s), como el portal caramelo de ref08.
+7. **Rapidez y cosas que parpadean:** recorridos de 0,6 s, figurantes veloces, estrellas, ventanas y luces que titilan. Se toma el *espíritu* de la referencia, nunca una copia literal.
 8. **Muchos lugares:** 6 o más lugares distintos en el video, cada uno con su color plano.
 
-**Cuotas que revisa `construir.py`** (frases sin la tarjeta del título):
+**Mínimos de dirección (revisa `construir.py`; frases sin la tarjeta del título):
 - ERROR: menos del 60 % de frases con movimiento real (recorrido, caminar con `<`/`>`, corte `a>b`, figurantes, objeto que aparece, nubes o pájaros, detalle); más de 2 frases quietas seguidas; menos de 4 recorridos; menos de 3 cortes `a>b`; menos del 40 % de planos abiertos.
 - AVISO: menos de 2 escenas con figurantes, ningún plano detalle, menos de 2 objetos que aparecen o fondos vivos, menos de 4 lugares.
 
@@ -257,8 +258,19 @@ La referencia (*The Discovery*, la de más vistas del canal) cambia algo en pant
 
 **Lo que NO cambia:** el texto (kicker, palabra clave, subtítulos con píldora, tarjeta del título). Solo cambian escenas, cámaras, personajes y movimiento.
 
+## La voz manda (cada palabra se ve)
+
+La voz es la autoridad. Se escucha **cada palabra** y se retrata con el máximo detalle: si dice «libros», se ve una librería y los libros caen; si dice «tormentas de polvo», se ve la tormenta; si dice «agujero de gusano», se ve el agujero.
+
+- **Campo `ve` en cada frase** (obligatorio salvo en la tarjeta del título): `{"palabra de la voz": "elemento de la escena"}`. 1 palabra en frases de hasta 6 palabras, 2 en frases de hasta 12, 3 en las más largas. El elemento es un objeto, el lugar, un personaje (su rol), una pose, un rasgo, `inserto`, `recorrido` o la cámara. Varios elementos posibles con `+`.
+- `construir.py` se detiene si la palabra no está en la frase, si el elemento no está en la escena, o si la voz nombra un objeto que el motor no dibuja (`SIN_OBJETO`: cuchillo, bomba, corona, anillo, guitarra, bicicleta, caballo, carta, vela…). **Esos objetos se dibujan en `toon.js` antes del video**, o se muestran en un inserto.
+- Además, reglas por palabra: libros, fantasma, polvo, maíz o cosecha, despegue, planeta, la Tierra, agujero negro, agujero de gusano, ola, maleta, dinero, pantalla. Si la voz las dice y la escena no las muestra, no hay video.
+- **Objetos animados que ya existen:** `estante` (librería llena), `libros_caen` (caen uno tras otro), `polvo` (tormenta que cruza), `maizal` (se mece), `cohete` (despega), `planeta` (anillos), `tierra` (se achica), `agujero_negro` (disco que gira), `agujero_gusano` (esfera que fluye), `ola` (se levanta), `maleta`, `dinero` (billetes que caen), `pantalla` (señal que corre), `luces` (focos que parpadean), `nubes`, `pajaros`.
+- Si la frase pide algo que no existe, se **dibuja primero** (una función en `PROPS` con su `data-a` de animación) y se prueba con cuadros en secuencia. Nunca se cambia la frase para esquivarlo.
+
 ## Luz y color (las escenas no pueden verse apagadas)
 
+- **Regla de oro: no se copia nada de la referencia que quede mal.** Un efecto que no sale bien (el remolino quedó como anillos) se quita, no se entrega. Se toma el estilo, el color y la rapidez, no un efecto literal.
 - Medido: ref08 tiene luz media 87 y saturación 24; nuestros videos de Interestelar, Titanic y Rocky daban luz 62 y saturación 7. Causas: degradados negros del 72-78 %, viñeta del 55 %, noche por defecto con cielo casi negro y paletas oscuras.
 - Ahora: noche en azul de color plano (no negro), degradados y viñeta suaves, filtro de saturación y brillo en el mundo. Con el guion de Interestelar sin cambios, la luz subió de 62 a 97 y la saturación de 7 a 23.
 - **Prefiere `dia` o `tarde`** salvo que la escena de la obra sea de noche. Cada lugar con un color plano propio y vivo.

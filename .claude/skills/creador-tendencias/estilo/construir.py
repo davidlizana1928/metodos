@@ -172,7 +172,8 @@ POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
-         "nubes", "pajaros"}
+         "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces"}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
 
@@ -664,8 +665,8 @@ REGLAS = [
     (r"serpiente", lambda e: _tiene(e, props=("serpientes",)), "serpientes"),
     (r"laberint", lambda e: _tiene(e, props=("laberinto",)), "laberinto"),
     (r"reloj|(menos|sin|poco|contra el) tiempo|tiempo se (acaba|agota)|\bhoras?\b", lambda e: _tiene(e, props=("reloj",)) or e["camara"] in ("aerea",), "reloj"),
-    (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",), roles=("hija", "nina", "hijas")), "la hija o una niña en escena"),
-    (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",), roles=("hijo", "nino")), "el hijo o un niño en escena"),
+    (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",), roles=("hija", "nina", "hijas", "hija_adulta")), "la hija (o hija_adulta) o una niña en escena"),
+    (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",), roles=("hijo", "nino", "hijo_adulto")), "el hijo (o hijo_adulto) o un niño en escena"),
     (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
     (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
     (r"\bfuego\b|incendi|llamas|\barde\b|\barda\b|en llamas", lambda e: _tiene(e, props=("fogata", "incendio")), "el fuego (objeto incendio o fogata)"),
@@ -688,7 +689,72 @@ REGLAS = [
     (r"noche", lambda e: e["noche"], "de noche"),
     (r"llor", lambda e: _tiene(e, pose="llorar"), "alguien llorando"),
     (r"tel[eé]fono|llamada", lambda e: _tiene(e, pose="telefono"), "alguien al teléfono"),
+    (r"\blibros?\b|librer[ií]a|estanter[ií]a|biblioteca", lambda e: _tiene(e, props=("estante", "libros_caen")), "los libros (objeto estante o libros_caen)"),
+    (r"(caen?|tira[ns]?|bota[ns]?|derrumba[ns]?)\b[^.,;]{0,25}\blibros?|\blibros?\b[^.,;]{0,15}\b(caen?|vuelan)", lambda e: _tiene(e, props=("libros_caen",)), "los libros cayendo (objeto libros_caen)"),
+    (r"fantasma|esp[ií]ritu|presencia invisible", lambda e: _tiene(e, props=("sombra", "libros_caen"), attr="aura"), "el fantasma (objeto sombra, un personaje con aura o lo que provoca: libros_caen)"),
+    (r"\bpolvo\b|tormentas? de (polvo|arena)", lambda e: _tiene(e, props=("polvo",)), "el polvo (objeto polvo)"),
+    (r"ma[ií]z|cosechas?|cultiv|plantaci[oó]n|siembra", lambda e: _tiene(e, props=("maizal",)), "el cultivo (objeto maizal)"),
+    (r"despeg|cohete|lanzamiento", lambda e: _tiene(e, props=("cohete",)), "el despegue (objeto cohete)"),
+    (r"\bplanetas?\b", lambda e: _tiene(e, props=("planeta", "tierra", "agujero_negro")) or e["lugar"] in ("desierto", "playa"), "el planeta (objeto planeta o tierra; en su superficie, desierto o playa)"),
+    (r"\bla tierra\b|nuestro planeta", lambda e: _tiene(e, props=("tierra", "maizal")) or e["lugar"] in ("desierto", "calle", "villa"), "la Tierra (objeto tierra desde el espacio)"),
+    (r"agujero negro", lambda e: _tiene(e, props=("agujero_negro",)), "el agujero negro (objeto agujero_negro)"),
+    (r"agujero de gusano|\bportal\b", lambda e: _tiene(e, props=("agujero_gusano",)), "el agujero de gusano (objeto agujero_gusano)"),
+    (r"\bolas?\b|tsunami|maremoto", lambda e: _tiene(e, props=("ola",)), "la ola (objeto ola)"),
+    (r"maleta|equipaje", lambda e: _tiene(e, props=("maleta",)), "la maleta (objeto maleta)"),
+    (r"dinero|billetes|fortuna|millones de (pesos|d[oó]lares)", lambda e: _tiene(e, props=("dinero",)) or "dato" in str(e.get("inserto", "")), "el dinero (objeto dinero o inserto dato)"),
+    (r"computador|ordenador|monitor|pantalla|televis", lambda e: _tiene(e, props=("pantalla",)), "la pantalla (objeto pantalla)"),
 ]
+# Objetos que el motor todavía no dibuja: si la voz los nombra, se dibujan en toon.js (PROPS) antes de seguir,
+# salvo que un inserto los muestre (una carta como mensaje o documento, una foto).
+SIN_OBJETO = (r"cuchillo|\bbomba\b|corona|anillo|diamante|\bjoyas?\b|guitarra|micr[oó]fono|\bpiano\b|bicicleta|\bmotos?\b|helic[oó]ptero"
+              r"|caballo|tibur[oó]n|dinosaurio|pelota|bal[oó]n|botella|\bcarta\b|caja fuerte|\bvelas?\b|\bespada|escopeta|rifle|jeringa|\bp[ií]ldora")
+
+
+def _norm(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", str(t).lower()) if unicodedata.category(c) != "Mn")
+
+
+def elementos(e):
+    """Todo lo que se ve en la escena, por nombre: lugar, hora, objetos, poses, personajes y sus rasgos, inserto, cámara."""
+    v = {e["lugar"], "noche" if e["noche"] else ("tarde" if e.get("tarde") else "dia")}
+    v |= {"lluvia"} if e.get("lluvia") else set()
+    v |= {"extras"} if e.get("extras") else set()
+    v |= {p["nombre"] for p in e["props"]}
+    for o in e["personajes"]:
+        v |= {o.get("rol", ""), o["tipo"], o["pose"], o.get("emocion", "")} | {k for k, x in o.items() if x is True or k in DISTINTIVOS}
+        if "x2" in o:
+            v.add("recorrido")
+    if e.get("inserto"):
+        v |= {"inserto", str(e["inserto"]).split()[0]}
+    v |= {e.get("camara", ""), e.get("camara2", "")}
+    return {x for x in v if x}
+
+
+def revisar_ve(g, esc):
+    """La voz manda: cada frase dice qué palabras de la voz se ven y con qué elemento de su escena («ve»)."""
+    err = []
+    for i, (f, e) in enumerate(zip(g["frases"], esc)):
+        if f.get("titulo"):
+            continue
+        cab = f"frase {i + 1} («{f['texto'][:40]}…»)"
+        ve, pal = f.get("ve"), [_norm(w) for w in re.findall(r"\w+", f["texto"])]
+        minimo = 1 if len(pal) <= 6 else 2 if len(pal) <= 12 else 3
+        if not isinstance(ve, dict) or len(ve) < minimo:
+            err.append(f"{cab}: «ve» debe decir qué {minimo} o más palabras de la voz se ven y con qué elemento "
+                       f"(ej. {{\"libros\": \"libros_caen\", \"cuarto\": \"dormitorio\"}})")
+            continue
+        hay = elementos(e)
+        for palabra, elem in ve.items():
+            raiz = _norm(palabra)[:5]
+            if not any(w.startswith(raiz) for w in pal):
+                err.append(f"{cab}: «ve» nombra «{palabra}», que la voz no dice en esta frase")
+            if not any(x in hay for x in str(elem).split("+")):
+                err.append(f"{cab}: «{palabra}» debe verse con «{elem}», que no está en la escena (hay: {', '.join(sorted(hay))})")
+        m = re.search(SIN_OBJETO, f["texto"].lower())
+        if m and m.group(0).split()[0][:4] not in _norm(e.get("inserto", "")):
+            err.append(f"{cab}: la voz nombra «{m.group(0)}» y el motor no lo dibuja: agrégalo a toon/toon.js (PROPS) o muéstralo en un inserto")
+    return err
 
 
 def coherencia(g, esc):
@@ -906,7 +972,7 @@ def main():
     errores += revisar_firma(g, esc)
     errores += revisar_tratamiento(g, esc)
     em, am = revisar_movimiento(g, esc)
-    errores += em
+    errores += em + revisar_ve(g, esc)
     for x in am:
         print("AVISO:", x)
     avisos = coherencia(g, esc)
