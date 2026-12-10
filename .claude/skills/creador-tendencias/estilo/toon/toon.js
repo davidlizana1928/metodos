@@ -99,7 +99,40 @@ function orejas(tipo, c, dentro) {
   }[tipo] || "";
 }
 
+// ───────────── oveja (personaje de cuatro patas: mismas clases que un humano para animarse igual) ─────────────
+function oveja(o, P) {
+  const lana = o.lana || "#f6f1e6", cara = o.cara || "#2e2622", pata = o.patas || (o.cara ? osc(cara, 0.1) : "#3a302a"), emo = o.emocion || "neutral";
+  const claro = (parseInt(cara.slice(1, 3), 16) + parseInt(cara.slice(3, 5), 16) + parseInt(cara.slice(5, 7), 16)) / 3 > 140;
+  const leg = (x, c) => G(`translate(${x},0)`, limb(150, 24, c) + El(0, 150, 17, 10, "#1a1410", ol(4)));
+  const pI = `<g class="pI" data-b="translate(0,-150)" transform="translate(0,-150)">${leg(-100, pata)}${leg(60, pata)}</g>`;
+  const pD = `<g class="pD" data-b="translate(0,-150)" transform="translate(0,-150)">${leg(-60, osc(pata, 0.25))}${leg(100, osc(pata, 0.25))}</g>`;
+  let bultos = ""; for (let i = 0; i < 16; i++) { const a = (i / 16) * Math.PI * 2; bultos += Ci(Math.cos(a) * 158, -250 + Math.sin(a) * 100, 44, lana, ol(6)); }
+  const rizos = [[-90, -300], [-20, -320], [60, -290], [-60, -220], [20, -240], [100, -230]].map(([x, y]) => Pa(`M${x - 16},${y} q16,-18 32,0`, "none", `stroke="${osc(lana, 0.18)}" stroke-width="5" stroke-linecap="round"`)).join("");
+  const cuerpo = bultos + El(0, -250, 160, 100, lana) + rizos + El(-40, -300, 60, 26, "#fff", 'opacity=".35"') + Ci(-185, -270, 30, lana, ol(5));
+  const [cr, cy] = CEJAS[emo] || [0, 0];
+  const ojo = (k, x) => {
+    const lid = emo === "triste" ? Pa(`M-22,-28 L22,-28 L22,${-8 + (x < 0 ? -8 : 8)} L-22,${-8 - (x < 0 ? -8 : 8)}Z`, cara) : (emo === "enojo" || emo === "decidido") ? Pa(`M-22,-28 L22,-28 L22,${-6 + (x < 0 ? 8 : -8)} L-22,${-6 - (x < 0 ? 8 : -8)}Z`, cara) : "";
+    return `<g class="o${k}" data-b="translate(${x},-14)" transform="translate(${x},-14)">${El(0, 0, 21, 25, "#fff", ol(4))}<g class="pu">${Ci(2, 3, emo === "miedo" ? 7 : 11, "#1a1210")}${Ci(5, -2, 4, "#fff")}</g>${lid}</g>`;
+  };
+  const cuernos = o.cuernos ? [-1, 1].map((k) => Ci(k * 62, -46, 34, "none", `stroke="${OL}" stroke-width="26"`) + Ci(k * 62, -46, 34, "none", `stroke="${o.cuernos}" stroke-width="16"`) + Ci(k * 62, -46, 14, "none", `stroke="${osc(o.cuernos, 0.3)}" stroke-width="6"`)).join("") : "";
+  const oreja = (k) => G(`translate(${k * 66},-30) rotate(${k * 24})`, El(k * 34, 0, 42, 17, cara, ol(5)) + El(k * 36, 0, 26, 8, "#e0909a", 'opacity=".7"'));
+  const cabeza = `<g class="cab" data-b="translate(150,-300)" transform="translate(150,-300)">
+    ${oreja(-1)}${oreja(1)}${cuernos}
+    ${El(0, 8, 66, 86, cara, ol(6))}${El(0, 56, 44, 32, claro ? osc(cara, 0.08) : cla(cara, 0.12))}${El(-14, 52, 6, 4, "#120c0a")}${El(14, 52, 6, 4, "#120c0a")}
+    ${[-34, -8, 18, 40].map((x, i) => Ci(x, -70 - (i % 2) * 10, 24, lana, ol(4))).join("")}${El(0, -66, 48, 16, lana)}
+    ${ojo("I", -26)}${ojo("D", 26)}
+    ${[-1, 1].map((k) => G(`translate(${k * 26},${-46 + cy}) rotate(${cr * -k})`, Li(-14, 0, 14, 0, claro ? "#5a4a40" : "#e8e0d0", 7))).join("")}
+    <g class="boca">${Pa("M-14,72 Q0,82 14,72", "none", `stroke="${claro ? OL : "#e8e0d0"}" stroke-width="5" stroke-linecap="round"`)}</g><g class="bocaA" style="display:none">${El(0, 76, 12, 14, "#4a1418", ol(4))}</g>
+    ${o.lentes ? Ci(-26, -14, 28, "none", ol(5)) + Ci(26, -14, 28, "none", ol(5)) + Li(-2, -16, 2, -16, OL, 5) : ""}
+    <g class="lagr" style="display:none">${El(-30, 18, 7, 11, "#8fd0ff", ol(3))}${El(30, 18, 7, 11, "#8fd0ff", ol(3))}</g>
+  </g>`;
+  const panuelo = o.panuelo ? Pa("M100,-250 Q150,-200 196,-250 L170,-196 Q150,-180 128,-196Z", o.panuelo, ol(4)) : "";
+  const campana = o.campana ? Li(150, -230, 150, -200, OL, 4) + Pa("M134,-200 L166,-200 L172,-166 L128,-166Z", o.campana, ol(4)) : "";
+  return `${El(0, 0, 175, 24, "#000", 'opacity=".3"')}<g class="cad" data-b="" transform="">${pD}<g class="tor" data-b="" transform="">${cuerpo}${panuelo}${campana}${cabeza}</g>${pI}</g>`;
+}
+
 export function personaje(o, P, sem) {
+  if (o.tipo === "oveja") return oveja(o, P);
   const tipo = o.tipo || "hombre", nino = /^nin/.test(tipo), mujer = /mujer|nina|anciana/.test(tipo), viejo = /ancian/.test(tipo);
   const robot = !!o.robot, juguete = !!o.juguete;
   const piel = o.piel || o.pelaje || (robot ? "#b9c2cc" : PIELES[sem % PIELES.length]), ropa = o.ropa || "#3b5a7a", pant = o.pantalon || "#2b2b36";
@@ -556,6 +589,49 @@ const LUG = {
     const main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#2a3a26" : "#8ab866"], [1, n ? "#141c12" : "#4a7a3a"]])) + Pa(`M${ox - 200},${PISO - 140} L${ox + 200},${PISO - 140} L${ox + 900},2400 L${ox - 900},2400Z`, n ? "#4a4842" : "#d8ccb0", 'opacity=".9"');
     return { far, mid, main, fore: El(-520, PISO + 160, 280, 150, n ? "#10180f" : "#3e6a34", ol(6)) + El(1640, PISO + 180, 300, 160, n ? "#10180f" : "#3e6a34", ol(6)) };
   },
+  // prado de la campiña inglesa: colinas verdes, muro de piedra seca, cerco de madera y una casita a lo lejos
+  // aldea inglesa: casitas de piedra con techo de paja, flores en las ventanas, campanario y calle empedrada
+  aldea(op, P, r) {
+    const n = op.noche;
+    const far = cielo(n, P, op.tarde) + (n ? estrellas(r, 60, 500) + luna(860, 300) : sol(880, 330, op.tarde ? "#ffd08a" : "#fff2b0"))
+      + Pa("M-800,1060 Q-300,860 250,1000 Q700,880 1200,990 Q1600,900 1900,1010 L1900,1400 L-800,1400Z", n ? "#2e5a4a" : "#9ad07a", ol(5))
+      + G("translate(240,1000)", R(-40, -260, 80, 260, n ? "#6a6a74" : "#c8c0b0", ol(5)) + Pa("M-52,-258 L0,-400 L52,-258Z", n ? "#4a4a54" : "#7a6a5a", ol(5)) + R(-14, -200, 28, 40, n ? "#ffd86a" : "#4a4a54"));
+    let mid = "";
+    const piedras = ["#d8c8a8", "#c8b898", "#e0d0b0", "#cdbd9a"], puertas = ["#2a5a8a", "#8a2a2a", "#2a6a4a", "#6a4a8a"];
+    for (let i = 0; i < 5; i++) {
+      const x = -760 + i * 520, base = PISO - 140, w = 420, h = 300, c = piedras[i % 4];
+      let k = R(x, base - h, w, h, c, ol(6));
+      for (let j = 0; j < 14; j++) k += El(x + 30 + ((j * 67) % (w - 60)), base - h + 30 + ((j * 41) % (h - 60)), 26, 14, osc(c, 0.12), 'opacity=".6"');
+      k += Pa(`M${x - 40},${base - h + 10} Q${x + w / 2},${base - h - 230} ${x + w + 40},${base - h + 10} Q${x + w / 2},${base - h - 20} ${x - 40},${base - h + 10}Z`, n ? "#8a7a4a" : "#d8b45a", ol(6));
+      for (let j = 0; j < 8; j++) k += Li(x + j * 55, base - h - 10, x + 20 + j * 55, base - h - 80 - (j % 3) * 20, n ? "#6a5a3a" : "#b8943a", 4);
+      k += R(x + 50, base - h + 70, 100, 90, n ? "#ffd86a" : "#bfe0f0", ol(4)) + R(x + w - 150, base - h + 70, 100, 90, n ? "#ffd86a" : "#bfe0f0", ol(4))
+        + Li(x + 100, base - h + 70, x + 100, base - h + 160, OL, 4) + Li(x + w - 100, base - h + 70, x + w - 100, base - h + 160, OL, 4)
+        + R(x + 40, base - h + 160, 120, 34, "#5a3a22", ol(4)) + R(x + w - 160, base - h + 160, 120, 34, "#5a3a22", ol(4))
+        + [0, 1, 2, 3, 4, 5].map((q) => Ci(x + 52 + q * 20, base - h + 156, 12, ["#ff5a8a", "#ffd84a", "#ff8a3a", "#c85aff"][q % 4], ol(2)) + Ci(x + w - 148 + q * 20, base - h + 156, 12, ["#ffd84a", "#ff5a8a", "#c85aff", "#ff8a3a"][q % 4], ol(2))).join("")
+        + R(x + w / 2 - 50, base - 170, 100, 170, puertas[i % 4], `rx="12" ${ol(5)}`) + Ci(x + w / 2 + 30, base - 85, 7, "#e8c84a");
+      mid += k;
+    }
+    let main = R(-800, PISO - 140, 2700, 1400, n ? "#5a5650" : "#b8ac98");
+    for (let f = 0; f < 9; f++) for (let c = 0; c < 22; c++) main += El(-800 + c * 125 + (f % 2) * 60, PISO - 100 + f * 70, 54, 26, f % 2 ? (n ? "#6a665e" : "#c8bca6") : (n ? "#625e56" : "#d0c4ae"), ol(3));
+    const fore = R(-800, PISO + 260, 2700, 30, n ? "#3a5a3a" : "#5a9a4a") + Array.from({ length: 10 }, (_, i) => El(-700 + i * 280, PISO + 270, 70, 34, n ? "#2a4a2a" : "#4a8a3a", ol(4)) + Ci(-700 + i * 280 + 20, PISO + 250, 9, ["#ff5a8a", "#ffd84a", "#ffffff"][i % 3])).join("");
+    return { far, mid, main, fore };
+  },
+  prado(op, P, r) {
+    const n = op.noche, v1 = n ? "#2e6a4a" : "#7acc5a", v2 = n ? "#235a3c" : "#5ab048", v3 = n ? "#1c4a32" : "#48a03c";
+    const far = cielo(n, P, op.tarde) + (n ? estrellas(r, 70, 600) + luna(860, 300) : sol(860, 330, op.tarde ? "#ffd08a" : "#fff2b0"))
+      + Pa("M-800,1000 Q-350,780 150,960 Q600,820 1080,950 Q1500,840 1900,980 L1900,1500 L-800,1500Z", n ? "#3a6a6a" : "#a8dc8a", ol(5))
+      + Array.from({ length: 5 }, (_, i) => Pa(`M${-700 + i * 560},${930 + (i % 2) * 30} q140,-60 300,10`, "none", `stroke="${n ? "#2a5050" : "#8ac870"}" stroke-width="6"`)).join("");
+    let mid = Pa("M-800,1180 Q-200,1020 400,1150 Q900,1040 1900,1160 L1900,1600 L-800,1600Z", v2, ol(6));
+    for (let i = 0; i < 7; i++) mid += Pa(`M${-760 + i * 380},${1150 - (i % 3) * 20} Q${-560 + i * 380},${1230} ${-380 + i * 380},${1160}`, "none", `stroke="${osc(v2, 0.35)}" stroke-width="10" stroke-linecap="round"`);
+    mid += G("translate(980,1040)", R(-70, -90, 140, 90, "#f0e6d2", ol(5)) + Pa("M-84,-88 L0,-150 L84,-88Z", "#8a4a3a", ol(5)) + R(30, -150, 22, 50, "#6a4a3a", ol(4)) + R(-20, -60, 30, 30, n ? "#ffd86a" : "#8ab8d8", ol(3)));
+    for (let i = 0; i < 26; i++) { const x = -800 + i * 105; mid += El(x, PISO - 200, 58, 30, ["#a8a49a", "#8e8a80", "#b8b2a6"][i % 3], ol(4)) + El(x + 50, PISO - 236, 54, 26, ["#9a968c", "#b0aa9e", "#868278"][i % 3], ol(4)); }
+    let main = R(-800, PISO - 170, 2700, 1400, grad([[0, v1], [1, v3]]));
+    for (let i = 0; i < 40; i++) { const x = -780 + r() * 2660, y = PISO - 120 + r() * 420; main += Pa(`M${x - 14},${y} l6,-24 l8,20 l6,-28 l8,32`, "none", `stroke="${osc(v1, 0.3)}" stroke-width="5" stroke-linecap="round"`); }
+    for (let i = 0; i < 18; i++) { const x = -700 + r() * 2500, y = PISO - 90 + r() * 360, c = ["#ffffff", "#ffe04a", "#ff9ad0"][i % 3]; main += [0, 1, 2, 3, 4].map((k) => Ci(x + Math.cos(k * 1.26) * 10, y + Math.sin(k * 1.26) * 10, 7, c)).join("") + Ci(x, y, 6, "#f0b020") ; }
+    const fore = Array.from({ length: 7 }, (_, i) => R(1180 + i * 150, PISO - 40, 22, 260, "#8a6440", ol(4))).join("") + R(1160, PISO + 10, 1200, 20, "#9a7450", ol(4)) + R(1160, PISO + 90, 1200, 20, "#9a7450", ol(4))
+      + Array.from({ length: 6 }, (_, i) => Pa(`M${-700 + i * 60},${PISO + 420} q10,-120 30,-150 q-4,80 20,150Z`, v3, ol(3))).join("");
+    return { far, mid, main, fore };
+  },
   ferry(op, P, r) {
     // cubierta del ferry naranja de noche: cabina con ventanas a la derecha, baranda, agua y la ciudad con la estatua de la antorcha
     const n = op.noche !== false, nar = "#e8742a";
@@ -690,6 +766,14 @@ const PROPS = {
     + Array.from({ length: 5 }, (_, i) => R(x - 180, 660 + i * 22, 80 + ((i * 47) % 90), 10, "#5affb0", `opacity=".6" data-a="titila" data-v="${2 + i}"`)).join("") + R(x - 20, 920, 40, 120, "#3a3e46", ol(5)) + R(x - 110, 1036, 220, 24, "#3a3e46", ol(5)) },
   // luces que parpadean (guirnalda de focos de colores)
   luces: { capa: "mid", f: (x) => { let s = Pa(`M${x - 900},420 Q${x},520 ${x + 900},420`, "none", `stroke="${OL}" stroke-width="5"`); for (let i = 0; i < 18; i++) { const k = i / 17, lx = x - 900 + 1800 * k, ly = 420 + Math.sin(k * Math.PI) * 74, c = ["#ff4a4a", "#ffd84a", "#4affa0", "#4ab0ff", "#ff7ae0"][i % 5]; s += Ci(lx, ly + 18, 16, c, `${ol(3)} data-a="titila" data-v="${3 + (i % 4)}"`) + luz(lx, ly + 18, 60, c, 0.7, `data-a="titila" data-v="${3 + (i % 4)}"`); } return s; } },
+  // mancha verde brillante en el pasto (la pista extraña): charco con salpicaduras que late
+  mancha: { capa: "main", f: (x) => G(`translate(${x},${PISO + 120})`, `<g data-a="titila" data-b="" data-v="2.5">${El(0, 0, 130, 46, "#4ae04a", ol(5))}${El(-30, -8, 70, 20, "#9aff6a", 'opacity=".8"')}${[[-170, 10, 22], [160, -6, 18], [120, 40, 12], [-110, 44, 14], [200, 30, 10]].map(([a, b, c]) => Ci(a, b, c, "#4ae04a", ol(3))).join("")}${luz(0, 0, 220, "#7aff5a", 0.6)}</g>`) },
+  // libro abierto (la novela que se lee en voz alta)
+  libro: { capa: "main", f: (x) => G(`translate(${x},${PISO - 330}) rotate(-8)`, Pa("M0,0 Q-70,-24 -130,-6 L-130,90 Q-70,72 0,96Z", "#fbf6ea", ol(5)) + Pa("M0,0 Q70,-24 130,-6 L130,90 Q70,72 0,96Z", "#f4eedc", ol(5)) + R(-6, -2, 12, 100, "#8a2a2a") + Array.from({ length: 5 }, (_, i) => Li(-110, 14 + i * 14, -20, 18 + i * 14, "#9a9080", 4) + Li(20, 18 + i * 14, 110, 14 + i * 14, "#9a9080", 4)).join("") + Pa("M-140,94 Q-70,80 0,104 Q70,80 140,94", "none", `stroke="#8a2a2a" stroke-width="10"`)) },
+  // huellas que aparecen una tras otra en el suelo (un rastro que se sigue)
+  huellas: { capa: "main", f: (x) => Array.from({ length: 8 }, (_, i) => { const hx = x - 420 + i * 120, hy = PISO + 60 + (i % 2) * 50; return `<g data-a="huella" data-b="" data-v="${i}" opacity="0">${El(hx - 12, hy, 12, 20, "#5a3a22", 'opacity=".75"')}${El(hx + 12, hy, 12, 20, "#5a3a22", 'opacity=".75"')}</g>`; }).join("") },
+  // lupa que barre el suelo buscando pistas
+  lupa: { capa: "fore", f: (x) => `<g data-a="barre" data-b="translate(${x},${PISO - 40})" transform="translate(${x},${PISO - 40})">${Li(60, 60, 170, 170, "#6a4426", 30)}${Li(60, 60, 170, 170, OL, 6, 'opacity=".5"')}${Ci(0, 0, 92, "#cfeaff", `opacity=".35"`)}${Ci(0, 0, 92, "none", `stroke="${OL}" stroke-width="20"`)}${Ci(0, 0, 92, "none", 'stroke="#c8a040" stroke-width="12"')}${Pa("M-50,-40 q20,-30 54,-34", "none", 'stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8"')}</g>` },
   arbol: { capa: "fore", f: (x) => pino(x, PISO + 200, 1300, "#0e1a12") },
   fogata: { capa: "main", f: (x) => luz(x, PISO - 80, 500, "#ff9a3a", 0.8, 'data-a="parp" data-b=""') + Pa(`M${x - 60},${PISO} Q${x},${PISO - 220} ${x + 60},${PISO}Z`, "#ffb03a", anim("llama", "")) + Li(x - 80, PISO, x + 80, PISO - 20, "#5a3a20", 22) },
 };
@@ -702,10 +786,10 @@ const pajaro = (x, y) => Pa(`M${x - 26},${y} q13,-16 26,0 q13,-16 26,0`, "none",
 // La cara queda en la franja libre entre la palabra clave (y 370-600) y los subtítulos (y 1010-1240): y ≈ 800.
 const CARA = 850, ojo = (F, z, ys = CARA) => F.y + (960 - ys) / z;
 const CAMARAS = {
-  general: (k, F) => ({ x: lerp(540, F.gx, 0.5), y: 1010 - k * 20, z: lerp(1, 1.08, k) }),
+  general: (k, F) => ({ x: lerp(540, F.gx, 0.5), y: 1010 + (F.oy || 0) - k * 20, z: lerp(1, 1.08, k) }),
   medio: (k, F) => { const z = lerp(1.55, 1.7, k); return { x: F.x, y: ojo(F, z), z }; },
   primer_plano: (k, F) => { const z = lerp(2.05, 2.25, k); return { x: F.x, y: ojo(F, z, 860), z }; },
-  acercar: (k, F) => { const z = lerp(1.02, 2.1, k); return { x: lerp(F.gx, F.x, k), y: lerp(1010, ojo(F, z), k), z }; },
+  acercar: (k, F) => { const z = lerp(1.02, 2.1, k); return { x: lerp(F.gx, F.x, k), y: lerp(1010 + (F.oy || 0), ojo(F, z), k), z }; },
   orbitar: (k, F) => ({ x: F.gx + lerp(-170, 170, k), y: ojo(F, 1.45), z: 1.45 }),
   lateral: (k, F) => ({ x: F.gx + lerp(-280, 280, k), y: ojo(F, 1.3), z: 1.3 }),
   picado: (k, F) => { const z = lerp(1.25, 1.42, k); return { x: F.gx, y: lerp(ojo(F, z, 980), ojo(F, z, 840), k), z }; },
@@ -727,7 +811,7 @@ export function crearToon(svg, spec) {
     const pjs = (e.personajes || []).map((o, k) => {
       const n = e.personajes.length, x = o.x !== undefined ? x0(o.x) : x0(n === 1 ? 0 : (k - (n - 1) / 2) * (n > 2 ? 0.75 : 0.95));
       const sc = (/^nin/.test(o.tipo) ? 0.7 : /ancian/.test(o.tipo) ? 0.94 : 1) * (o.escala || 1);
-      return { o, x, x2: o.x2 !== undefined ? x0(o.x2) : undefined, sc, id: `pl${i}pj${k}`, svg: personaje(o, P, o.rol ? [...o.rol].reduce((h, c) => h * 31 + c.charCodeAt(0), 7) % 997 : i * 7 + k + (o.semilla || 0)) };  // mismo rol = mismo tono de piel en todo el video
+      return { o, x, x2: o.x2 !== undefined ? x0(o.x2) : undefined, suelo: o.pose === "acostado" && !(e.props || []).some((p) => p.nombre === "cama"), sc, id: `pl${i}pj${k}`, svg: personaje(o, P, o.rol ? [...o.rol].reduce((h, c) => h * 31 + c.charCodeAt(0), 7) % 997 : i * 7 + k + (o.semilla || 0)) };  // mismo rol = mismo tono de piel en todo el video
     });
     const TEX = ["hombre", "mujer", "anciano", "mujer", "hombre", "nina"], ROPA = ["#c8503a", "#3a7ac8", "#e0a83a", "#7a4ac8", "#3aa87a", "#c83a8a"];
     const ext = Array.from({ length: e.extras || 0 }, (_, k) => {
@@ -769,7 +853,7 @@ export function crearToon(svg, spec) {
       return { o, ps, dir, x: x + (ps.temb ? Math.sin(lt * 40) * ps.temb : 0) };
     };
     const postura = (q, o, ps, dir, x, n) => {
-      if (o.pose === "acostado") q.g.setAttribute("transform", `translate(${x + 300},${PISO - 385}) rotate(-90) scale(${q.sc})`);
+      if (o.pose === "acostado") q.g.setAttribute("transform", q.suelo ? `translate(${x - 300 * q.sc},${PISO - 90}) rotate(90) scale(${q.sc})` : `translate(${x + 300},${PISO - 385}) rotate(-90) scale(${q.sc})`);
       else q.g.setAttribute("transform", `translate(${x},${PISO}) scale(${q.sc * dir},${q.sc})`);
       const Q = q.q;
       set(Q.cad, "", `translate(0,${ps.bob})`); set(Q.tor, "", `rotate(${ps.tor})`); set(Q.cab, "", `rotate(${ps.cab})`);
@@ -786,8 +870,9 @@ export function crearToon(svg, spec) {
       const { o, ps, x, dir } = mover(q, n);
       postura(q, o, ps, dir, x, n);
       q.xa = x;
-      const cara = o.pose === "acostado" ? PISO - 385 : PISO + ps.bob * q.sc - 590 * q.sc;
-      if (n === 0) F = { x: o.pose === "acostado" ? x - 290 : x, y: cara, gx: x };
+      const ov = o.tipo === "oveja", suelo = q.suelo;
+      const cara = o.pose === "acostado" ? (suelo ? PISO - 90 : PISO - 385) : PISO + ps.bob * q.sc - (ov ? 300 : 590) * q.sc;
+      if (n === 0) F = { x: o.pose === "acostado" ? (suelo ? x + 290 * q.sc : x - 290) : x + (ov ? 150 * dir * q.sc : 0), y: cara, gx: x, oy: ov ? 200 : 0 };  // oveja: la cara va más abajo, el plano general baja con ella
     });
     if (p.pjs.length > 1) F.gx = p.pjs.reduce((s, q) => s + q.xa, 0) / p.pjs.length;
     // dos planos en una frase («general>primer_plano»): corta a la mitad
@@ -818,6 +903,8 @@ export function crearToon(svg, spec) {
       else if (a === "aleja") el.setAttribute("transform", `${el.dataset.b} scale(${lerp(1, 0.32, ease(Math.min(1, lt / p.pl.d)))})`);
       else if (a === "flujo") el.setAttribute("stroke-dashoffset", (-lt * v).toFixed(1));
       else if (a === "sube") el.setAttribute("transform", `translate(0,${lerp(1100, 0, ease(Math.min(1, lt / Math.max(0.8, p.pl.d * 0.5))))})`);
+      else if (a === "huella") el.setAttribute("opacity", lt > 0.2 + v * 0.28 ? 1 : 0);
+      else if (a === "barre") el.setAttribute("transform", `${el.dataset.b} translate(${Math.sin(lt * 1.6) * 180},${Math.cos(lt * 3.2) * 20})`);
       else if (a === "pop") { const kp = Math.min(1, Math.max(0, (lt - p.pl.d * 0.35) / 0.3)), sc = kp < 1 ? 0.2 + ease(kp) * 0.92 : 1; el.setAttribute("transform", `translate(${v},${PISO}) scale(${sc}) translate(${-v},${-PISO})`); el.setAttribute("opacity", kp > 0 ? 1 : 0); }
       else if (a === "deriva") el.setAttribute("transform", `translate(${((lt * v + 1200) % 2600) - 1300},0)`);
       else if (a === "aleteo") el.setAttribute("transform", `translate(${lt * 80},${Math.sin(lt * 2 + v) * 14})`);
