@@ -29,7 +29,13 @@ guion.json (el reparto se define una vez; cada escena es una línea):
    {"texto": "Si fueras tú, ¿le creerías?", "clave": "¿LE CREERÍAS?", "escena": "..."}
  ]
 }
-Escena: "lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], ... | objeto[@x], ... | cámara [temblor]"
+Escena: "lugar [noche|dia|tarde] [lluvia] [extrasN] | rol:pose:emoción[@x[~x2]][<|>], ... | objeto[@x][+], ... | cámara[>cámara2] [temblor]"
+  @x~x2   recorrido: el personaje entra, cruza o sale del cuadro durante la frase (x de -1.4 a 1.4; fuera de cuadro ±1.3)
+  extrasN figurantes que cruzan el fondo (N de 1 a 6; «extras» = 3)
+  obj@x+  el objeto aparece a mitad de frase (la maleta, la carta, el arma)
+  a>b     dos planos en la frase: corta de la cámara a a la b a la mitad
+  detalle cámara de manos u objeto dentro de un foco circular
+  nubes, pajaros  fondo vivo que cruza el cielo
 (x de -1 a 1; < o > = mira y camina hacia ese lado). Opciones en ESTILO.md.
 Inserto (opcional, uno por frase): "<tipo> <dato>", tipos en insertos.py (contador, mapa, documento, titular,
 telefono, mensaje, numero, pasaportes, foto, pulso, dato, lista, mira).
@@ -165,9 +171,11 @@ POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
-         "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta"}
+         "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
+         "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces"}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana"}
-PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+))?([<>])?$")
+PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
 
 
 def parse_pj(desc):
@@ -254,6 +262,17 @@ GENERO_ALIAS = {"thriller": "suspenso", "crimen": "suspenso", "policial": "suspe
                 "romance": "drama", "biografia": "drama", "musical": "drama", "historica": "drama",
                 "fantasia": "ciencia_ficcion", "familiar": "animacion", "infantil": "animacion"}
 FAMILIAS_GANCHO = {"curiosidad", "identidad", "valor", "pregunta", "giro", "yt-script"}
+
+
+def genero_visible(g):
+    """Género principal para la tarjeta del título (ciencia ficción, terror, comedia…), tal como lo declara la ficha."""
+    gs = ((g.get("firma") or {}).get("tratamiento") or {}).get("genero")
+    gs = [gs] if isinstance(gs, str) else (gs or [])
+    if not gs:
+        return ""
+    g0 = str(gs[0]).replace("_", " ")
+    return {"ciencia ficcion": "ciencia ficción", "accion": "acción", "animacion": "animación", "fantasia": "fantasía",
+            "biografia": "biografía", "belico": "bélico", "historica": "histórica"}.get(_plano(g0), g0)
 
 
 def revisar_tratamiento(g, esc):
@@ -490,7 +509,8 @@ def escenas(g):
         partes = [x.strip() for x in txt.split("|")] + [""] * 4
         lug = partes[0].split()
         e = {"lugar": lug[0] if lug else "calle", "noche": not ({"dia", "tarde"} & set(lug)), "tarde": "tarde" in lug,
-             "lluvia": "lluvia" in lug, "personajes": [], "props": [], "camara": "", "temblor": False}
+             "lluvia": "lluvia" in lug, "personajes": [], "props": [], "camara": "", "temblor": False,
+             "extras": next((int(x[6:] or 3) for x in lug if re.fullmatch(r"extras\d?", x)), 0)}
         if e["lugar"] not in LUGARES:
             errores.append(f"frase {i + 1}: lugar «{e['lugar']}» no existe")
         for tok in [x.strip() for x in partes[1].split(",") if x.strip()]:
@@ -498,7 +518,7 @@ def escenas(g):
             if not m:
                 errores.append(f"frase {i + 1}: personaje mal escrito «{tok}»")
                 continue
-            nombre, pose, emo, x, d = m.groups()
+            nombre, pose, emo, x, x2, d = m.groups()
             base = reparto.get(nombre) or ({"tipo": nombre} if nombre in TIPOS else None)
             if base is None:
                 errores.append(f"frase {i + 1}: «{nombre}» no está en el reparto")
@@ -506,6 +526,8 @@ def escenas(g):
             o = dict(base, pose=pose or "parado", emocion=emo or "neutral", rol=nombre)
             if x is not None:
                 o["x"] = float(x)
+            if x2 is not None:
+                o["x2"] = float(x2)  # recorrido: entra, cruza o sale del cuadro durante la frase
             if d:
                 o["dir"] = d
             if o["pose"] not in POSES:
@@ -514,12 +536,19 @@ def escenas(g):
                 errores.append(f"frase {i + 1}: emoción «{o['emocion']}» no existe")
             e["personajes"].append(o)
         for tok in [x.strip() for x in partes[2].split(",") if x.strip()]:
-            n, _, x = tok.partition("@")
+            aparece = tok.endswith("+")  # «maleta@0.3+»: el objeto aparece a mitad de frase
+            n, _, x = tok.rstrip("+").partition("@")
             if n not in PROPS:
                 errores.append(f"frase {i + 1}: objeto «{n}» no existe")
-            e["props"].append({"nombre": n, **({"x": float(x)} if x else {})})
+            e["props"].append({"nombre": n, **({"x": float(x)} if x else {}), **({"aparece": True} if aparece else {})})
         cam = partes[3].split()
-        e["camara"] = cam[0] if cam and cam[0] in CAMS + ["aerea"] else CAMS[i % len(CAMS)]
+        c1, _, c2 = (cam[0] if cam else "").partition(">")  # «general>primer_plano»: dos planos en la frase
+        e["camara"] = c1 if c1 in CAMS + ["aerea", "detalle"] else CAMS[i % len(CAMS)]
+        if c2:
+            if c2 in CAMS + ["detalle"]:
+                e["camara2"] = c2
+            else:
+                errores.append(f"frase {i + 1}: cámara «{c2}» no existe")
         e["temblor"] = "temblor" in cam
         if f.get("inserto") and not f.get("titulo"):
             e["inserto"] = f["inserto"]
@@ -527,6 +556,67 @@ def escenas(g):
         out.append(e)
         previa = e
     return out, errores
+
+
+# Movimiento (ref08): la escena cambia, alguien entra o cruza, la cámara corta, el fondo vive.
+CAMINAN = {"caminar", "correr"}
+ABIERTAS = {"general", "lateral", "picado", "aerea"}
+
+
+def movimientos(e):
+    """Qué se mueve de verdad en la escena (la deriva lenta de cámara no cuenta)."""
+    m = []
+    if any("x2" in o for o in e.get("personajes", [])):
+        m.append("recorrido")
+    if any(o.get("dir") and o.get("pose") in CAMINAN for o in e.get("personajes", [])):
+        m.append("camina")
+    if e.get("camara2"):
+        m.append("corte")
+    if e.get("extras"):
+        m.append("figurantes")
+    if any(p.get("aparece") or p.get("nombre") in ("nubes", "pajaros") for p in e.get("props", [])):
+        m.append("objeto")
+    if "detalle" in (e.get("camara"), e.get("camara2")):
+        m.append("detalle")
+    return m
+
+
+def revisar_movimiento(g, esc):
+    """Cuotas de escenas dinámicas. Devuelve (errores, avisos)."""
+    err, av = [], []
+    idx = [i for i, f in enumerate(g["frases"]) if not f.get("titulo")]
+    if len(idx) < 6:
+        return err, av
+    mov = {i: movimientos(esc[i]) for i in idx}
+    con = [i for i in idx if mov[i]]
+    if len(con) < 0.6 * len(idx):
+        err.append(f"movimiento: solo {len(con)} de {len(idx)} frases tienen algo que se mueva; pide 60 % o más "
+                   "(recorrido @x~x2, caminar con < o >, corte de cámara a>b, extras, objeto que aparece +, nubes, pájaros, detalle)")
+    racha, peor = 0, (0, 0)
+    for i in idx:
+        racha = 0 if mov[i] else racha + 1
+        if racha > peor[0]:
+            peor = (racha, i + 1)
+    if peor[0] > 2:
+        err.append(f"movimiento: {peor[0]} frases quietas seguidas (hasta la {peor[1]}); máximo 2")
+    cuenta = lambda k: sum(k in mov[i] for i in idx)
+    for k, minimo, como in (("recorrido", 4, "personajes que entran, cruzan o salen (pj:pose:emo@-1.3~0)"),
+                            ("corte", 3, "frases con dos planos (camara «general>primer_plano»)")):
+        if cuenta(k) < minimo:
+            err.append(f"movimiento: {cuenta(k)} {como}; pide {minimo} o más")
+    for k, minimo, como in (("figurantes", 2, "escenas con figurantes (lugar … extras3)"),
+                            ("detalle", 1, "plano detalle de manos u objeto (camara «detalle»)"),
+                            ("objeto", 2, "objetos que aparecen o fondos vivos (prop@x+, nubes, pajaros)")):
+        if cuenta(k) < minimo:
+            av.append(f"movimiento: {cuenta(k)} {como}; conviene {minimo} o más")
+    abiertos = sum(bool({esc[i].get("camara"), esc[i].get("camara2")} & ABIERTAS) for i in idx)
+    if abiertos < 0.4 * len(idx):
+        err.append(f"encuadre: {abiertos} de {len(idx)} frases con plano abierto (general, lateral, picado, aerea); pide 40 % o más: "
+                   "cuerpo entero y el lugar lleno, como ref08 (puede ser la primera mitad de un corte «general>medio»)")
+    lugares = [esc[i]["lugar"] for i in idx]
+    if len(set(lugares)) < 4:
+        av.append(f"movimiento: solo {len(set(lugares))} lugares distintos; la referencia cambia de lugar 6 o más veces")
+    return err, av
 
 
 # Coherencia: si la frase nombra algo, la escena debe mostrarlo.
@@ -586,8 +676,8 @@ REGLAS = [
     (r"serpiente", lambda e: _tiene(e, props=("serpientes",)), "serpientes"),
     (r"laberint", lambda e: _tiene(e, props=("laberinto",)), "laberinto"),
     (r"reloj|(menos|sin|poco|contra el) tiempo|tiempo se (acaba|agota)|\bhoras?\b", lambda e: _tiene(e, props=("reloj",)) or e["camara"] in ("aerea",), "reloj"),
-    (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",), roles=("hija", "nina", "hijas")), "la hija o una niña en escena"),
-    (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",), roles=("hijo", "nino")), "el hijo o un niño en escena"),
+    (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",), roles=("hija", "nina", "hijas", "hija_adulta")), "la hija (o hija_adulta) o una niña en escena"),
+    (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",), roles=("hijo", "nino", "hijo_adulto")), "el hijo (o hijo_adulto) o un niño en escena"),
     (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
     (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
     (r"\bfuego\b|incendi|llamas|\barde\b|\barda\b|en llamas", lambda e: _tiene(e, props=("fogata", "incendio")), "el fuego (objeto incendio o fogata)"),
@@ -610,7 +700,72 @@ REGLAS = [
     (r"noche", lambda e: e["noche"], "de noche"),
     (r"llor", lambda e: _tiene(e, pose="llorar"), "alguien llorando"),
     (r"tel[eé]fono|llamada", lambda e: _tiene(e, pose="telefono"), "alguien al teléfono"),
+    (r"\blibros?\b|librer[ií]a|estanter[ií]a|biblioteca", lambda e: _tiene(e, props=("estante", "libros_caen")), "los libros (objeto estante o libros_caen)"),
+    (r"(caen?|tira[ns]?|bota[ns]?|derrumba[ns]?)\b[^.,;]{0,25}\blibros?|\blibros?\b[^.,;]{0,15}\b(caen?|vuelan)", lambda e: _tiene(e, props=("libros_caen",)), "los libros cayendo (objeto libros_caen)"),
+    (r"fantasma|esp[ií]ritu|presencia invisible", lambda e: _tiene(e, props=("sombra", "libros_caen"), attr="aura"), "el fantasma (objeto sombra, un personaje con aura o lo que provoca: libros_caen)"),
+    (r"\bpolvo\b|tormentas? de (polvo|arena)", lambda e: _tiene(e, props=("polvo",)), "el polvo (objeto polvo)"),
+    (r"ma[ií]z|cosechas?|cultiv|plantaci[oó]n|siembra", lambda e: _tiene(e, props=("maizal",)), "el cultivo (objeto maizal)"),
+    (r"despeg|cohete|lanzamiento", lambda e: _tiene(e, props=("cohete",)), "el despegue (objeto cohete)"),
+    (r"\bplanetas?\b", lambda e: _tiene(e, props=("planeta", "tierra", "agujero_negro")) or e["lugar"] in ("desierto", "playa"), "el planeta (objeto planeta o tierra; en su superficie, desierto o playa)"),
+    (r"\bla tierra\b|nuestro planeta", lambda e: _tiene(e, props=("tierra", "maizal")) or e["lugar"] in ("desierto", "calle", "villa"), "la Tierra (objeto tierra desde el espacio)"),
+    (r"agujero negro", lambda e: _tiene(e, props=("agujero_negro",)), "el agujero negro (objeto agujero_negro)"),
+    (r"agujero de gusano|\bportal\b", lambda e: _tiene(e, props=("agujero_gusano",)), "el agujero de gusano (objeto agujero_gusano)"),
+    (r"\bolas?\b|tsunami|maremoto", lambda e: _tiene(e, props=("ola",)), "la ola (objeto ola)"),
+    (r"maleta|equipaje", lambda e: _tiene(e, props=("maleta",)), "la maleta (objeto maleta)"),
+    (r"dinero|billetes|fortuna|millones de (pesos|d[oó]lares)", lambda e: _tiene(e, props=("dinero",)) or "dato" in str(e.get("inserto", "")), "el dinero (objeto dinero o inserto dato)"),
+    (r"computador|ordenador|monitor|pantalla|televis", lambda e: _tiene(e, props=("pantalla",)), "la pantalla (objeto pantalla)"),
 ]
+# Objetos que el motor todavía no dibuja: si la voz los nombra, se dibujan en toon.js (PROPS) antes de seguir,
+# salvo que un inserto los muestre (una carta como mensaje o documento, una foto).
+SIN_OBJETO = (r"cuchillo|\bbomba\b|corona|anillo|diamante|\bjoyas?\b|guitarra|micr[oó]fono|\bpiano\b|bicicleta|\bmotos?\b|helic[oó]ptero"
+              r"|caballo|tibur[oó]n|dinosaurio|pelota|bal[oó]n|botella|\bcarta\b|caja fuerte|\bvelas?\b|\bespada|escopeta|rifle|jeringa|\bp[ií]ldora")
+
+
+def _norm(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", str(t).lower()) if unicodedata.category(c) != "Mn")
+
+
+def elementos(e):
+    """Todo lo que se ve en la escena, por nombre: lugar, hora, objetos, poses, personajes y sus rasgos, inserto, cámara."""
+    v = {e["lugar"], "noche" if e["noche"] else ("tarde" if e.get("tarde") else "dia")}
+    v |= {"lluvia"} if e.get("lluvia") else set()
+    v |= {"extras"} if e.get("extras") else set()
+    v |= {p["nombre"] for p in e["props"]}
+    for o in e["personajes"]:
+        v |= {o.get("rol", ""), o["tipo"], o["pose"], o.get("emocion", "")} | {k for k, x in o.items() if x is True or k in DISTINTIVOS}
+        if "x2" in o:
+            v.add("recorrido")
+    if e.get("inserto"):
+        v |= {"inserto", str(e["inserto"]).split()[0]}
+    v |= {e.get("camara", ""), e.get("camara2", "")}
+    return {x for x in v if x}
+
+
+def revisar_ve(g, esc):
+    """La voz manda: cada frase dice qué palabras de la voz se ven y con qué elemento de su escena («ve»)."""
+    err = []
+    for i, (f, e) in enumerate(zip(g["frases"], esc)):
+        if f.get("titulo"):
+            continue
+        cab = f"frase {i + 1} («{f['texto'][:40]}…»)"
+        ve, pal = f.get("ve"), [_norm(w) for w in re.findall(r"\w+", f["texto"])]
+        minimo = 1 if len(pal) <= 6 else 2 if len(pal) <= 12 else 3
+        if not isinstance(ve, dict) or len(ve) < minimo:
+            err.append(f"{cab}: «ve» debe decir qué {minimo} o más palabras de la voz se ven y con qué elemento "
+                       f"(ej. {{\"libros\": \"libros_caen\", \"cuarto\": \"dormitorio\"}})")
+            continue
+        hay = elementos(e)
+        for palabra, elem in ve.items():
+            raiz = _norm(palabra)[:5]
+            if not any(w.startswith(raiz) for w in pal):
+                err.append(f"{cab}: «ve» nombra «{palabra}», que la voz no dice en esta frase")
+            if not any(x in hay for x in str(elem).split("+")):
+                err.append(f"{cab}: «{palabra}» debe verse con «{elem}», que no está en la escena (hay: {', '.join(sorted(hay))})")
+        m = re.search(SIN_OBJETO, f["texto"].lower())
+        if m and m.group(0).split()[0][:4] not in _norm(e.get("inserto", "")):
+            err.append(f"{cab}: la voz nombra «{m.group(0)}» y el motor no lo dibuja: agrégalo a toon/toon.js (PROPS) o muéstralo en un inserto")
+    return err
 
 
 def coherencia(g, esc):
@@ -673,7 +828,7 @@ def construir_html(g, tiempos, total):
                              for ln in lineas_titulo(g["titulo"].upper()))
             clips.append(f'<div id="p{i}" class="clip tarjeta" data-start="{a}" data-duration="{dd}" data-track-index="1">'
                          f'<div class="velo"></div><div class="tbox"><div class="titulo ajustar" data-max="168">{lineas}</div>'
-                         f'<div class="ficha">{e(g.get("anio", ""))} · {e(g.get("tipo", "película")).upper()} · RESEÑA SIN SPOILERS</div></div></div>')
+                         f'<div class="ficha">{e(g.get("anio", ""))} · {e(g.get("tipo", "película")).upper()} · {e(genero_visible(g)).upper()}</div></div></div>')
             js.append(f'tl.from("#p{i} .velo", {{opacity: 0, duration: .35}}, {a});')
             js.append(f'tl.from("#p{i} .letra", {{yPercent: 110, opacity: 0, duration: .5, stagger: .035, ease: "power4.out"}}, {a + .1});')
             js.append(f'tl.from("#p{i} .ficha", {{opacity: 0, y: 14, duration: .4, ease: "power2.out"}}, {a + .6});')
@@ -749,7 +904,8 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #050505
 #barra {{ position: absolute; left: 0; top: 0; width: {W}px; height: 8px; background: var(--acento); transform-origin: 0 50%; }}
 #flash {{ position: absolute; inset: 0; background: #fff; opacity: 0; }}
 #grano {{ position: absolute; inset: -60px; opacity: .1; pointer-events: none; background: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }}
-#vineta {{ position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 75% 60% at 50% 50%, transparent 55%, rgba(0,0,0,.55)); }}
+#mundo {{ filter: saturate(1.35) brightness(1.1) contrast(1.04); }}
+#vineta {{ position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 75% 60% at 50% 50%, transparent 70%, rgba(0,0,0,.18)); }}
 .leak {{ position: absolute; inset: 0; overflow: hidden; mix-blend-mode: screen; }}
 .lk {{ position: absolute; inset: -20%; opacity: 0; background: radial-gradient(ellipse 50% 60% at 20% 45%, rgb(255 236 190 / 85%), transparent 50%), radial-gradient(ellipse 60% 50% at 75% 60%, rgb(255 90 60 / 60%), transparent 70%); filter: blur(30px); }}
 </style></head>
@@ -757,8 +913,8 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #050505
 <div id="root" data-composition-id="main" data-start="0" data-duration="{total:.3f}" data-width="{W}" data-height="{H}" data-fps="30" data-layout-allow-overflow data-layout-allow-overlap>
 <svg id="mundo" viewBox="0 0 {W} {H}" width="{W}" height="{H}" xmlns="http://www.w3.org/2000/svg"></svg>
 <div id="vineta"></div>
-<div class="sombra" style="top:0;height:700px;background:linear-gradient(rgba(0,0,0,.72),transparent)"></div>
-<div class="sombra" style="top:880px;height:1040px;background:linear-gradient(transparent,rgba(0,0,0,.78) 45%)"></div>
+<div class="sombra" style="top:0;height:520px;background:linear-gradient(rgba(0,0,0,.30),transparent)"></div>
+<div class="sombra" style="top:1180px;height:740px;background:linear-gradient(transparent,rgba(0,0,0,.30) 60%)"></div>
 {''.join(clips)}
 <div id="flash"></div>
 <div id="leak1" class="clip leak" data-start="0" data-duration="1.6" data-track-index="4"><div class="lk"></div></div>
@@ -826,6 +982,10 @@ def main():
     esc, errores = escenas(g)
     errores += revisar_firma(g, esc)
     errores += revisar_tratamiento(g, esc)
+    em, am = revisar_movimiento(g, esc)
+    errores += em + revisar_ve(g, esc)
+    for x in am:
+        print("AVISO:", x)
     avisos = coherencia(g, esc)
     for x in errores + avisos:
         print("COHERENCIA:" if x in avisos else "ERROR:", x)
