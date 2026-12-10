@@ -4,22 +4,22 @@
  "tipo": "película",
  "animo": "suspenso",
  "paleta": {
-  "a": "#14232e",
-  "b": "#6b7d86",
-  "acento": "#e9b44c"
+  "a": "#24506e",
+  "b": "#6b9aa6",
+  "acento": "#ffc94c"
  },
  "frases": [
   {
    "texto": "Imagina que tu hija sale a jugar un día de lluvia… y nunca vuelve.",
    "clave": "NUNCA VUELVE",
    "kicker": "IMAGINA QUE…",
-   "escena": "calle tarde lluvia | hija:caminar:feliz> | cartel@-0.75 | acercar",
+   "escena": "calle tarde lluvia extras2 | hija:caminar:feliz@-1.3~-0.3 | cartel@-0.75 | general>acercar",
    "inserto": "foto Nunca vuelve"
   },
   {
    "texto": "Es Acción de Gracias y cenas con tu familia en casa de tus vecinos.",
    "clave": "DÍA DE FIESTA",
-   "escena": "comedor tarde | padre:hablar:feliz@-0.55, madre:parado:feliz@0.05, vecino:hablar:feliz@0.6 | | general"
+   "escena": "comedor tarde | padre:hablar:feliz@-0.55, madre:parado:feliz@0.05, vecino:caminar:feliz@1.4~0.6 | | general"
   },
   {
    "texto": "Ríen, comen y brindan juntos, como cada año.",
@@ -29,19 +29,19 @@
   {
    "texto": "Mientras tanto, tu hija y la niña de al lado salen a la calle.",
    "clave": "DOS NIÑAS",
-   "escena": "calle tarde lluvia | hija:caminar:feliz@-0.35>, amiga:caminar:feliz@0.05> | casa_rodante@0.8 | lateral"
+   "escena": "calle tarde lluvia extras3 | hija:caminar:feliz@-0.35>, amiga:caminar:feliz@0.05> | casa_rodante@0.8 | lateral"
   },
   {
    "texto": "Una hora después, ninguna de las dos ha vuelto.",
    "clave": "UNA HORA",
    "kicker": "DESAPARECIDAS",
-   "escena": "sala tarde | padre:buscar:miedo@-0.25, madre:miedo:miedo@0.4 | reloj@0 | acercar",
+   "escena": "sala tarde | padre:buscar:miedo@-0.25, madre:miedo:miedo@0.4 | reloj@0+ | general>acercar",
    "inserto": "contador 01:00:00"
   },
   {
    "texto": "Solo recuerdas una casa rodante vieja estacionada en la esquina.",
    "clave": "LA CASA RODANTE",
-   "escena": "calle tarde lluvia | padre:pensar:miedo@-0.65 | casa_rodante@0.45 | lateral",
+   "escena": "calle tarde lluvia | padre:correr:miedo@-1.3~-0.65 | casa_rodante@0.45 | lateral",
    "inserto": "documento CASA RODANTE"
   },
   {
@@ -52,19 +52,19 @@
   {
    "texto": "Pero no hay pruebas, así que lo dejan libre.",
    "clave": "LIBRE",
-   "escena": "interrogatorio | detective:pensar:enojo@-0.45, sospechoso:sentado:neutral@0.35 | | medio",
+   "escena": "interrogatorio | detective:pensar:enojo@-0.45, sospechoso:sentado:neutral@0.35 | | detalle>medio",
    "inserto": "dato 0 pruebas"
   },
   {
    "texto": "Lo peor es que tú lo oyes decir algo que te hiela la sangre.",
    "clave": "ÉL SABE ALGO",
    "kicker": "LO PEOR",
-   "escena": "calle noche lluvia | padre:sorpresa:miedo@-0.4, sospechoso:parado:neutral@0.4 | casa_rodante@0.9 | contrapicado"
+   "escena": "calle noche lluvia | padre:sorpresa:miedo@-0.4, sospechoso:caminar:neutral@1.4~0.4 | casa_rodante@0.9 | contrapicado"
   },
   {
    "texto": "Por eso dejas de esperar a la justicia.",
    "clave": "SIN ESPERAR",
-   "escena": "comisaria | padre:gritar:grito@-0.35, detective:hablar:decidido@0.4 | | orbitar"
+   "escena": "comisaria | padre:gritar:grito@-0.35, detective:hablar:decidido@0.4 | | general>orbitar"
   },
   {
    "texto": "Decides buscar la verdad con tus propias manos.",
@@ -74,13 +74,13 @@
   {
    "texto": "Tu vecino descubre lo que haces y empieza a dudar de ti.",
    "clave": "DUDAS",
-   "escena": "sotano | vecino:hablar:miedo@-0.4, padre:parado:enojo@0.4 | | orbitar",
+   "escena": "sotano | vecino:caminar:miedo@-1.3~-0.4, padre:parado:enojo@0.4 | | general",
    "inserto": "mensaje Vecino: ¿qué haces?"
   },
   {
    "texto": "En casa, tu esposa, rota por el miedo, ya no sale de la cama.",
    "clave": "SIN FUERZAS",
-   "escena": "dormitorio noche | madre:acostado:triste@0.05 | cama@0.05 | medio"
+   "escena": "dormitorio noche | madre:acostado:triste@0.05 | cama@0.05 | general>medio"
   },
   {
    "texto": "Afuera, todo el pueblo te ayuda a buscar en bosques y ríos.",
@@ -92,25 +92,25 @@
    "texto": "Cada noche que pasa, en algún sótano, tu hija tiene menos tiempo.",
    "clave": "MENOS TIEMPO",
    "kicker": "EL RELOJ",
-   "escena": "sotano | hija:miedo:miedo@-0.25, amiga:miedo:miedo@0.3 | reloj@0 | acercar temblor"
+   "escena": "sotano | hija:correr:miedo@1.4~-0.25, amiga:miedo:miedo@0.3 | reloj@0 | acercar temblor"
   },
   {
    "texto": "Al mismo tiempo, un detective que nunca falla sigue su propio camino.",
    "clave": "EL DETECTIVE",
-   "escena": "carretera noche | detective:caminar:decidido | patrulla@0.75 | acercar",
+   "escena": "carretera noche | detective:caminar:decidido@-1.3~0 | patrulla@0.75 | general",
    "inserto": "documento DETECTIVE"
   },
   {
    "texto": "Sus pistas lo llevan a laberintos dibujados, serpientes y un sótano escondido.",
    "clave": "LABERINTOS",
    "kicker": "LAS PISTAS",
-   "escena": "sotano | detective:linterna:sorpresa@-0.45 | laberinto@0.3, serpientes@0.65 | lateral",
+   "escena": "sotano | detective:linterna:sorpresa@-0.45 | laberinto@0.3, serpientes@0.65+ | lateral",
    "inserto": "lista laberintos;serpientes;sótano"
   },
   {
    "texto": "Cada respuesta que encuentra lo aleja de lo que tú crees.",
    "clave": "OTRA VERDAD",
-   "escena": "sotano | detective:pensar:decidido | | primer_plano"
+   "escena": "sotano | detective:pensar:decidido | | detalle>primer_plano"
   },
   {
    "texto": "Entonces entiendes que cruzaste una línea sin regreso.",
@@ -120,7 +120,7 @@
   {
    "texto": "Y justo cuando crees que tienes al culpable…",
    "clave": "EL CULPABLE",
-   "escena": "calle noche lluvia | padre:senalar:enojo@-0.5, sospechoso:miedo:miedo@0.4 | sombra@0.95 | orbitar"
+   "escena": "calle noche lluvia | padre:senalar:enojo@-0.5, sospechoso:miedo:miedo@0.4 | sombra@0.95+ | general>orbitar"
   },
   {
    "texto": "Se trata de Prisioneros, un thriller que no te suelta hasta el último segundo.",
@@ -131,7 +131,7 @@
    "texto": "Si fueras tú, ¿hasta dónde llegarías por tu hija?",
    "clave": "¿HASTA DÓNDE?",
    "kicker": "SI FUERAS TÚ",
-   "escena": "calle noche lluvia | padre:parado:decidido@-0.3, hija:parado:triste@0.35 | | acercar"
+   "escena": "calle tarde | padre:caminar:decidido@-1.3~-0.3, hija:parado:triste@0.35 | | general>acercar"
   }
  ],
  "reparto": {
