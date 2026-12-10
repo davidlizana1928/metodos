@@ -22,7 +22,7 @@
    "clave": "SIN FAMA"
   },
   {
-   "texto": "Pero el campeón busca un rival sin nombre, y tú eres el elegido.",
+   "texto": "Pero el campeón busca un rival sin nombre, y tú, sin esperarlo, eres el elegido.",
    "escena": "sala dia | boxeador:parado:sorpresa@-0.35, campeon:hablar:decidido@0.35 | | medio",
    "clave": "ELEGIDO"
   },
@@ -50,20 +50,20 @@
    "clave": "SUBIR"
   },
   {
-   "texto": "Pero la pelea llega, y el campeón no te toma en serio.",
+   "texto": "Pero la pelea llega, y el campeón, seguro de sí mismo, no te toma en serio.",
    "escena": "calle noche | boxeador:parado:decidido@-0.3, campeon:hablar:enojo@0.35 | | medio",
    "clave": "SUBESTIMADO",
    "kicker": "EL DETONANTE"
   },
   {
    "texto": "Tu cara recibe cada golpe en el ring, y tú sigues avanzando.",
-   "escena": "calle noche | boxeador:pelear:miedo@-0.65, campeon:pelear:decidido@0.65 | | primer_plano",
+   "escena": "calle noche | boxeador:pelear:miedo@-0.9, campeon:pelear:decidido@0.9 | | primer_plano",
    "clave": "EL RING",
    "inserto": "titular Quince asaltos"
   },
   {
    "texto": "Y lo peor es que cada asalto cuesta más que el anterior.",
-   "escena": "calle noche | boxeador:agachado:miedo@-0.65 | reloj@0.75 | primer_plano",
+   "escena": "calle noche | boxeador:agachado:miedo@-0.9 | reloj@0.7 | primer_plano",
    "clave": "CADA ASALTO",
    "kicker": "LO PEOR",
    "inserto": "documento Asalto"
