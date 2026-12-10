@@ -264,6 +264,17 @@ GENERO_ALIAS = {"thriller": "suspenso", "crimen": "suspenso", "policial": "suspe
 FAMILIAS_GANCHO = {"curiosidad", "identidad", "valor", "pregunta", "giro", "yt-script"}
 
 
+def genero_visible(g):
+    """Género principal para la tarjeta del título (ciencia ficción, terror, comedia…), tal como lo declara la ficha."""
+    gs = ((g.get("firma") or {}).get("tratamiento") or {}).get("genero")
+    gs = [gs] if isinstance(gs, str) else (gs or [])
+    if not gs:
+        return ""
+    g0 = str(gs[0]).replace("_", " ")
+    return {"ciencia ficcion": "ciencia ficción", "accion": "acción", "animacion": "animación", "fantasia": "fantasía",
+            "biografia": "biografía", "belico": "bélico", "historica": "histórica"}.get(_plano(g0), g0)
+
+
 def revisar_tratamiento(g, esc):
     t = (g.get("firma") or {}).get("tratamiento")
     if not isinstance(t, dict):
@@ -817,7 +828,7 @@ def construir_html(g, tiempos, total):
                              for ln in lineas_titulo(g["titulo"].upper()))
             clips.append(f'<div id="p{i}" class="clip tarjeta" data-start="{a}" data-duration="{dd}" data-track-index="1">'
                          f'<div class="velo"></div><div class="tbox"><div class="titulo ajustar" data-max="168">{lineas}</div>'
-                         f'<div class="ficha">{e(g.get("anio", ""))} · {e(g.get("tipo", "película")).upper()} · RESEÑA SIN SPOILERS</div></div></div>')
+                         f'<div class="ficha">{e(g.get("anio", ""))} · {e(g.get("tipo", "película")).upper()} · {e(genero_visible(g)).upper()}</div></div></div>')
             js.append(f'tl.from("#p{i} .velo", {{opacity: 0, duration: .35}}, {a});')
             js.append(f'tl.from("#p{i} .letra", {{yPercent: 110, opacity: 0, duration: .5, stagger: .035, ease: "power4.out"}}, {a + .1});')
             js.append(f'tl.from("#p{i} .ficha", {{opacity: 0, y: 14, duration: .4, ease: "power2.out"}}, {a + .6});')

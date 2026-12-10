@@ -234,7 +234,7 @@ Escena = `lugar [noche|dia|tarde] [lluvia] [extrasN] | rol:pose:emoción[@x[~x2]
 - **Kicker:** Oswald 600, 40 px, espaciado 0,32 em, acento, en y=300.
 - **Palabra clave:** League Gothic hasta 140 px, blanca con sombra, en y=370–600. Entra con golpe: escala 1,5 → 1 y desenfoque 14 → 0 px en 0,28 s.
 - **Subtítulos:** Montserrat 800, 62 px, mayúsculas, grupos de 4 palabras en y=1010–1240, con píldora de acento en la palabra que suena.
-- **Tarjeta del título:** velo oscuro, título en League Gothic 168 px en acento, letra por letra; debajo «AÑO · TIPO · RESEÑA SIN SPOILERS».
+- **Tarjeta del título:** velo oscuro, título en League Gothic 168 px en acento, letra por letra; debajo «AÑO · TIPO · GÉNERO» (ej. «2014 · PELÍCULA · CIENCIA FICCIÓN»; el género es el principal de `firma.tratamiento.genero`; ya no dice «reseña sin spoilers»).
 - **Barra de progreso:** 8 px arriba. **Zona segura de TikTok:** texto entre x=120 y 888, y entre y=288 y 1248.
 
 ## Dirección de escena (ref08: escenas que se mueven)
