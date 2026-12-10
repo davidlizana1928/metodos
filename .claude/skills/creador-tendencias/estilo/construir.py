@@ -358,6 +358,41 @@ def revisar_firma(g, esc):
     if not f.get("paleta"):
         err.append("firma: anota la paleta de la obra (colores con que se recuerda)")
     err += revisar_ficha(g, f, reparto)
+    err += revisar_ambiente(f, lug, pjs)
+    return err
+
+
+CAMPOS_AMBIENTE = ("luz", "clima", "color")
+
+
+def revisar_ambiente(f, lug, pjs):
+    """Ambiente y caracterización por escenario (pedido del usuario, 10-12-2026): cada lugar de la firma
+    tiene su luz, clima y color, y cada personaje dice cómo cambia en el lugar donde aparece.
+    Ver SKILL.md § 4 a c y ESTILO.md § Ambiente y caracterización."""
+    err = []
+    amb = f.get("ambiente")
+    if not isinstance(amb, dict) or not amb:
+        return ["ambiente: falta «firma.ambiente» (luz, clima y color de cada lugar de la firma; ver ESTILO.md § Ambiente y caracterización)"]
+    for x in lug:
+        d = amb.get(x)
+        if not isinstance(d, dict):
+            err.append(f"ambiente: falta el ambiente del lugar «{x}» en «firma.ambiente»")
+            continue
+        falta = [c for c in CAMPOS_AMBIENTE if not str(d.get(c) or "").strip()]
+        if falta:
+            err.append(f"ambiente: el lugar «{x}» necesita {', '.join(falta)} propios (no un fondo genérico)")
+    car = f.get("caracterizacion")
+    if not isinstance(car, dict) or not car:
+        return err + ["ambiente: falta «firma.caracterizacion» (cada personaje de la firma con su «ambiente» y sus «rasgos_en_escena»)"]
+    for x in pjs:
+        c = car.get(x)
+        if not isinstance(c, dict):
+            err.append(f"ambiente: falta la caracterización de «{x}» en «firma.caracterizacion»")
+            continue
+        if c.get("ambiente") not in lug:
+            err.append(f"ambiente: «{x}» necesita un «ambiente» que sea uno de los lugares de la firma")
+        if len(str(c.get("rasgos_en_escena") or "").split()) < 6:
+            err.append(f"ambiente: describe en «rasgos_en_escena» cómo cambia «{x}» en su ambiente (6 palabras o más)")
     return err
 
 

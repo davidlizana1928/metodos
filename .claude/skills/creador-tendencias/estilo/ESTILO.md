@@ -26,6 +26,8 @@ Cada video se parece a su película: quien la vio la reconoce por la hoja de con
 - **Objetos característicos (1 o más):** el objeto que identifica la trama (la reliquia, el manual, la casa rodante), como objeto del motor o como inserto.
 - **Escenas características (3 o más):** momentos que recuerda quien vio la obra, recreados en la frase que los narra (el baile poseído en la cena, subir al avión, la playa de la invasión).
 - **Paleta de la obra:** los colores con que se recuerda; va en `paleta` y se anota en palabras.
+- **Ambiente de cada lugar característico (obligatorio, pedido del usuario, 10-12-2026):** no basta con nombrar el lugar; cada escenario recurrente de la obra se ve con **su** luz, clima, color y textura (ver § Ambiente y caracterización).
+- **Personajes caracterizados según el ambiente:** el vestuario, el peinado y el estado del personaje cambian con el lugar donde está (polvo en la ropa, cabinas, mojado, abrigo, etc.).
 
 Va en `guion.json` como `firma` (lo revisa `construir.py` y se detiene si falta algo):
 
@@ -249,3 +251,19 @@ Escena = `lugar [noche|dia|tarde] [lluvia] | rol:pose:emoción[@x][<|>], … | o
 ## Ampliar el motor
 
 Si una obra necesita un lugar u objeto que no existe, se agrega en `toon/toon.js` (`LUG`, `PROPS`), se suma a las listas de `construir.py` (`LUGARES` y `LUGAR_REGLAS` con las palabras que lo nombran; si estaba en `SIN_DIBUJO`, se saca de ahí) y se anota aquí. El lugar nuevo se prueba con `--sin-render` y se mira su cuadro antes del render. Un inserto nuevo se agrega en `insertos.py` (`TIPOS` y su dibujo) y en la lista de arriba.
+
+## Ambiente y caracterización (cada escenario tiene su propio clima)
+
+Pedido del usuario (10-12-2026), a partir de *Interestelar*: el video sacó la granja, las naves, el espacio y el cuarto de la hija, pero ninguno se vio **característico**. Un escenario recurrente de la obra se reconoce por su ambiente, no solo por el lugar.
+
+- **Ambiente por lugar (`firma.ambiente`):** para cada lugar de `firma.lugares`, anota:
+  - `luz`: de dónde viene y de qué color (ej.: «luz amarillenta de tormenta», «oscuridad absoluta con anillo de luz»);
+  - `clima`: polvo, humedad, frío, niebla, silencio, viento (ej.: «polvo que flota en el aire»);
+  - `color`: la paleta del lugar (ej.: «ocre y marrón»);
+  - `textura` (opcional): metal, madera, arena, hielo, papel.
+- **Caracterización por ambiente (`firma.caracterizacion`):** para cada personaje de `firma.personajes`, anota:
+  - `ambiente`: el lugar de la firma donde más aparece;
+  - `rasgos_en_escena`: cómo cambia su aspecto en ese lugar (ej.: «ropa manchada de polvo y pelo recogido en la granja», «traje ajustado y casco en la nave»).
+- **Escenarios que se repiten en la obra:** se listan en `evaluacion.md` § Ambiente antes del guion. Cada uno debe aparecer en al menos una escena con su ambiente visible (no solo el lugar).
+- **Qué no sirve:** un fondo genérico con el lugar correcto pero sin clima, luz ni color propio no cuenta como característico.
+- **Antes de generar el video:** `construir.py` se detiene si falta `firma.ambiente` o `firma.caracterizacion`, y `SKILL.md` § 4 a c exige la revisión del ambiente y de los personajes antes de cualquier render.
