@@ -1,0 +1,471 @@
+{
+ "titulo": "Wildwood: El bosque salvaje",
+ "anio": 2026,
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#2e5a3a",
+  "b": "#a8743a",
+  "acento": "#ffcf4a"
+ },
+ "reparto": {
+  "nina": "nina pelo=largo colorPelo=#3a2418 saco=#c8572e ropa=#e8d8a8 pantalon=#2e3a4a botas=#5a3a22 piel=#f0c8a4",
+  "nino": "nino lentes chaleco=#c8a46a pelo=rizado colorPelo=rubio ropa=#4a7a3a pantalon=#3a3e46 piel=#f2c8a4",
+  "hermano": "nino escala=0.55 pelo=corto colorPelo=castano ropa=#7ab8e8 piel=#f2c8a4",
+  "coyote": "hombre ficticio orejas=zorro orejasColor=#a87a44 hocico colmillos pelaje=#a87a44 cola=#a87a44 piel=#a87a44 ropa=#7a2a2a cinturon=#3a2a1a botas=#2a2020 gorra=#3a3a5a",
+  "coyote2": "hombre ficticio orejas=zorro orejasColor=#8a6a3a hocico colmillos pelaje=#8a6a3a cola=#8a6a3a piel=#8a6a3a ropa=#5a2a2a cinturon=#3a2a1a botas=#2a2020 gorra=#2a3a2a",
+  "gobernadora": "mujer ficticio capa=#1a1a24 aura=#7a5aff brillo=#b89aff guantes=#2a2a34 cinturon=#c8a040 pelo=largo colorPelo=negro ropa=#2a2440 pantalon=#1a1a24 piel=#f2dcd0"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que tus padres tienen una regla, la rompes y unos cuervos raptan a tu hermano.",
+   "clave": "UNA REGLA",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "dato 1 regla",
+   "escena": "prado dia | nina:correr:miedo@-1.3~-0.35> | cuervos@0.25+, bicicleta@0.55 | general>contrapicado temblor",
+   "ve": {
+    "cuervos": "cuervos",
+    "hermano": "cuervos",
+    "regla": "inserto"
+   }
+  },
+  {
+   "texto": "Tu hermano tiene un año y nunca, nunca debe salir de casa.",
+   "clave": "NUNCA SALE",
+   "inserto": "documento NUNCA SALIR",
+   "escena": "sala dia | nina:parado:sorpresa@0, hermano:parado:feliz@-0.7 | | lateral>medio",
+   "ve": {
+    "hermano": "hermano",
+    "casa": "sala"
+   }
+  },
+  {
+   "texto": "Y desde niña te advierten: jamás entres al bosque de las afueras.",
+   "clave": "PROHIBIDO",
+   "escena": "bosque tarde | nina:caminar:miedo@-1.3~-0.4> | pajaros | orbitar",
+   "ve": {
+    "bosque": "bosque",
+    "niña": "nina"
+   }
+  },
+  {
+   "texto": "Pero un día lo subes al carrito rojo de tu bicicleta y sales de casa.",
+   "clave": "EL CARRITO ROJO",
+   "kicker": "EL DETONANTE",
+   "escena": "calle dia extras2 | nina:caminar:feliz@-1.3~-0.45> | bicicleta@0.3, nubes | detalle>general",
+   "ve": {
+    "carrito": "bicicleta",
+    "bicicleta": "bicicleta",
+    "casa": "calle"
+   }
+  },
+  {
+   "texto": "En el parque, una nube negra de cuervos baja del cielo.",
+   "clave": "CUERVOS",
+   "escena": "prado dia extras2 | nina:sorpresa:sorpresa@-0.5 | bicicleta@0.25, cuervos@0.1+ | contrapicado temblor",
+   "ve": {
+    "parque": "prado",
+    "cuervos": "cuervos"
+   }
+  },
+  {
+   "texto": "Lo arrancan del carrito y se lo llevan volando hacia el bosque.",
+   "clave": "SE LO LLEVAN",
+   "inserto": "mapa Parque>Bosque",
+   "escena": "bosque tarde | nina:correr:grito@-1.3~-0.3> | cuervos@0.2 | general>primer_plano temblor",
+   "ve": {
+    "bosque": "bosque",
+    "volando": "cuervos"
+   }
+  },
+  {
+   "texto": "Tu compañero de curso, el de los lentes, lo vio todo.",
+   "clave": "UN TESTIGO",
+   "escena": "bosque tarde | nino:correr:miedo@1.3~0.3<, nina:parado:triste@-0.45 | | lateral",
+   "ve": {
+    "compañero": "nino",
+    "lentes": "lentes"
+   }
+  },
+  {
+   "texto": "Por eso, sin avisar a nadie, cruzan juntos al bosque prohibido.",
+   "clave": "SIN AVISAR",
+   "kicker": "AL OTRO LADO",
+   "escena": "bosque dia | nina:caminar:decidido@-1.3~-0.1>, nino:caminar:miedo@-1.6~-0.55> | nubes | general>medio",
+   "ve": {
+    "bosque": "bosque",
+    "juntos": "nino"
+   }
+  },
+  {
+   "texto": "Adentro, descubres que los animales hablan, caminan erguidos y visten uniforme.",
+   "clave": "ANIMALES QUE HABLAN",
+   "escena": "bosque dia | nina:sorpresa:sorpresa@-0.45, coyote:caminar:neutral@1.3~0.4< | | orbitar",
+   "ve": {
+    "animales": "coyote",
+    "uniforme": "cinturon"
+   }
+  },
+  {
+   "texto": "Una tropa de coyotes soldados los rodea y los persigue.",
+   "clave": "COYOTES SOLDADOS",
+   "kicker": "EL PROBLEMA",
+   "escena": "bosque tarde | nina:miedo:miedo@0, coyote:correr:enojo@-1.4~-0.6>, coyote2:correr:enojo@1.4~0.6< | | general>contrapicado",
+   "ve": {
+    "coyotes": "coyote",
+    "rodea": "coyote2"
+   }
+  },
+  {
+   "texto": "Corres, pero a tu compañero lo atrapan entre los árboles.",
+   "clave": "ATRAPADO",
+   "escena": "bosque tarde | nino:miedo:grito@0.25, coyote:pelear:enojo@0.8<, coyote2:caminar:enojo@1.4~0.95< | | general>primer_plano",
+   "ve": {
+    "compañero": "nino",
+    "atrapan": "coyote"
+   }
+  },
+  {
+   "texto": "Ahora estás sola: sin tu hermano, sin tu amigo y sin salida.",
+   "clave": "SOLA",
+   "escena": "bosque tarde | nina:caminar:triste@-0.8~0.05> | | aerea>primer_plano",
+   "ve": {
+    "sola": "nina",
+    "salida": "bosque"
+   }
+  },
+  {
+   "texto": "Y lo peor es que una gobernadora desterrada manda a coyotes y cuervos.",
+   "clave": "LA DESTERRADA",
+   "kicker": "LO PEOR",
+   "escena": "sotano | gobernadora:caminar:enojo@0.9~0.1<, coyote:parado:neutral@-0.6 | cuervos@0.2+ | general>contrapicado",
+   "ve": {
+    "gobernadora": "gobernadora",
+    "coyotes": "coyote",
+    "cuervos": "cuervos"
+   }
+  },
+  {
+   "texto": "Vive bajo tierra, en una madriguera húmeda que huele a perro mojado.",
+   "clave": "BAJO TIERRA",
+   "inserto": "documento DESTERRADA",
+   "escena": "sotano | gobernadora:parado:neutral@-0.4<, coyote:caminar:neutral@-1.6~-1.05> | | general",
+   "ve": {
+    "madriguera": "sotano",
+    "perro": "coyote"
+   }
+  },
+  {
+   "texto": "Allí recibe a tu amigo con dulzura, como si fuera su hijo.",
+   "clave": "COMO SU HIJO",
+   "escena": "sotano | nino:parado:sorpresa@-0.3, gobernadora:abrazar:feliz@1.2~0.3< | | general>medio",
+   "ve": {
+    "amigo": "nino",
+    "hijo": "nino"
+   }
+  },
+  {
+   "texto": "Mientras tanto, un águila gigante y dorada te sube a su espalda.",
+   "clave": "EL ÁGUILA",
+   "kicker": "EN EL AIRE",
+   "escena": "bosque dia | nina:flotar:sorpresa@0 | aguila@0, nubes | contrapicado",
+   "ve": {
+    "águila": "aguila",
+    "espalda": "flotar"
+   }
+  },
+  {
+   "texto": "Desde el cielo ves el bosque entero al borde de la guerra.",
+   "clave": "AL BORDE",
+   "inserto": "titular EL BOSQUE AL BORDE DE LA GUERRA",
+   "escena": "bosque dia | nina:flotar:miedo@0 | aguila@0, pajaros | aerea",
+   "ve": {
+    "cielo": "aerea",
+    "guerra": "inserto"
+   }
+  },
+  {
+   "texto": "Y justo cuando por fin sabes dónde esconden a tu hermano…",
+   "clave": "POR FIN",
+   "escena": "bosque noche | nina:caminar:decidido@-1.3~-0.25> | sombra@0.75+ | general>acercar",
+   "ve": {
+    "esconden": "sombra",
+    "sabes": "nina"
+   }
+  },
+  {
+   "texto": "Se trata de Wildwood: El bosque salvaje, la película más larga hecha cuadro a cuadro.",
+   "escena": "bosque dia | nina:parado:decidido@-0.2, nino:parado:neutral@0.4 | | general",
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿entrarías al bosque prohibido para salvar a tu hermano?",
+   "clave": "¿ENTRARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "bosque tarde | nina:caminar:decidido@-1.3~-0.2>, nino:parado:neutral@0.45< | | general>medio",
+   "ve": {
+    "bosque": "bosque",
+    "entrarías": "recorrido"
+   }
+  }
+ ],
+ "firma": {
+  "paleta": "verde musgo del bosque, ocre otoñal, rojo del carrito y negro de los cuervos",
+  "lugares": [
+   "bosque",
+   "sotano",
+   "calle",
+   "prado"
+  ],
+  "personajes": [
+   "nina",
+   "nino",
+   "gobernadora",
+   "coyote"
+  ],
+  "objetos": [
+   "cuervos",
+   "bicicleta"
+  ],
+  "escenas": [
+   {
+    "frase": 5,
+    "momento": "la nube de cuervos que baja sobre el parque"
+   },
+   {
+    "frase": 9,
+    "momento": "los animales del bosque que caminan erguidos y visten uniforme"
+   },
+   {
+    "frase": 14,
+    "momento": "la madriguera húmeda bajo tierra de la gobernadora"
+   },
+   {
+    "frase": 16,
+    "momento": "el vuelo a lomo del águila gigante y dorada"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     5,
+     6
+    ],
+    "momento": "los cuervos raptan al bebé del carrito en el parque y lo llevan al bosque"
+   },
+   {
+    "frases": [
+     13,
+     14,
+     15
+    ],
+    "momento": "la gobernadora desterrada en su madriguera recibe al compañero como a un hijo"
+   },
+   {
+    "frases": [
+     16,
+     17
+    ],
+    "momento": "el vuelo sobre el águila y el bosque al borde de la guerra"
+   }
+  ],
+  "tema": "hasta dónde llega el amor por un hermano y en qué se convierte cuando se pierde a un hijo",
+  "spoilers": [
+   "el trato secreto de los padres",
+   "para qué quiere la gobernadora al bebé",
+   "la batalla del bosque",
+   "quién controla las plantas mágicas",
+   "el final y quién vuelve a casa"
+  ],
+  "tratamiento": {
+   "genero": [
+    "animacion",
+    "ciencia_ficcion"
+   ],
+   "tono": "aventura de fantasía oscura, épica y tierna a la vez",
+   "gancho": "yt-script",
+   "por_que": "es una fantasía animada cuadro a cuadro sobre una hermana que rescata a su hermano: planos generales y aéreos para la escala del bosque, contrapicados para los cuervos y los coyotes, colores otoñales de día y poco temblor"
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: en Portland, Prue debe cuidar a su hermano Mac de un año, que según sus padres jamás puede salir de casa; ella lo saca en el carrito rojo de su bicicleta al parque y una bandada de cuervos se lo lleva al Bosque Impasable; Curtis, su compañero de lentes, la sigue y cruzan juntos al bosque.",
+    "Acto 2: adentro hay animales que hablan y se organizan en facciones; una patrulla de coyotes soldados los separa y Curtis queda en manos de Alexandra, la gobernadora desterrada que manda a coyotes y cuervos desde su madriguera y lo trata como a un hijo; Prue pasa por la burocracia del Bosque del Sur, conoce al Rey Bandido y vuela sobre el águila llamada la General mientras el bosque se acerca a la guerra; Prue descubre que sus padres pactaron con Alexandra entregarle a su segundo hijo.",
+    "Acto 3 y final (uso interno, nunca en la voz): Alexandra quiere a Mac para un ritual que devuelva el alma de su hijo muerto, Alexei; estalla la batalla entre su ejército y la alianza del bosque; Curtis cambia de bando y libera a los prisioneros; Prue descubre que puede controlar las plantas mágicas, derrota a Alexandra y rescata a Mac; Curtis vuelve a casa con Prue y Mac, y Prue empieza a perdonar a sus padres."
+   ],
+   "hitos": [
+    {
+     "hito": "la regla de no sacar al bebé de casa",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2
+     ]
+    },
+    {
+     "hito": "el bosque prohibido de las afueras",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "la salida en bicicleta con el carrito rojo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "los cuervos se llevan a Mac en el parque",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "Curtis lo ve todo y cruzan juntos al bosque",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "los coyotes soldados y la separación",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "la gobernadora desterrada recibe a Curtis en su madriguera",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "hito": "el vuelo sobre el águila con el bosque al borde de la guerra",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      16,
+      17
+     ]
+    },
+    {
+     "hito": "Prue encuentra dónde tienen a Mac",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      18
+     ]
+    },
+    {
+     "hito": "el trato de los padres con la gobernadora",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el ritual para devolver el alma del hijo muerto",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la batalla y Prue controlando las plantas",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la vuelta a casa de los tres",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "nina": "Prue, chica de séptimo básico de Portland, decidida y terca; quiere recuperar a su hermano; pelo corto castaño, abrigo de ciudad rojizo y botas",
+    "nino": "Curtis, compañero de curso torpe y soñador que la sigue; quiere ser útil y pertenecer; lentes, pelo rizado y chaleco",
+    "gobernadora": "Alexandra, antigua gobernadora del bosque desterrada y rota por el duelo; manda a coyotes y cuervos; capa oscura, magia violeta y pelo negro largo",
+    "coyote": "soldado coyote del ejército de la gobernadora; caza intrusos en el bosque; orejas en punta, hocico, colmillos, uniforme rojo con cinturón y gorra"
+   },
+   "fuentes": [
+    "Wikipedia: Wildwood (novel), trama del libro",
+    "RogerEbert.com, Boston Globe, Aleteia, Seven Days y Common Sense Media: reseñas y trama de la película (2026)",
+    "Smithsonian Magazine: la película stop motion más larga de la historia",
+    "Espinof, Fiction Horizon y JustWatch: final explicado",
+    "Ceros/Empire: madriguera de la gobernadora, carrito rojo enganchado a la bicicleta y Curtis con lentes",
+    "Emol (01-11-2026): estreno en cines de Chile"
+   ],
+   "palabras_spoiler": [
+    "pacto",
+    "trato",
+    "ritual",
+    "Alexei",
+    "segundo hijo",
+    "plantas",
+    "alma"
+   ]
+  },
+  "ambiente": {
+   "bosque": {
+    "luz": "sol otoñal que se filtra entre troncos gigantes",
+    "clima": "neblina baja y helechos húmedos",
+    "color": "verde musgo, ocre y café",
+    "textura": "corteza y helechos"
+   },
+   "sotano": {
+    "luz": "penumbra de antorchas y una sola ampolleta",
+    "clima": "humedad, encierro y olor a perro mojado",
+    "color": "café terroso y violeta de la magia",
+    "textura": "tierra y ladrillo"
+   },
+   "calle": {
+    "luz": "día nublado y limpio de Portland",
+    "clima": "aire fresco de otoño",
+    "color": "verde, gris y rojo del carrito",
+    "textura": "vereda y casas de madera"
+   },
+   "prado": {
+    "luz": "sol de tarde en el parque que de golpe se oscurece",
+    "clima": "viento y aleteo de cuervos",
+    "color": "verde pasto, cielo azul y negro",
+    "textura": "pasto"
+   }
+  },
+  "caracterizacion": {
+   "nina": {
+    "ambiente": "bosque",
+    "rasgos_en_escena": "abrigo de ciudad abierto, botas embarradas y pelo corto despeinado por el viento"
+   },
+   "nino": {
+    "ambiente": "bosque",
+    "rasgos_en_escena": "lentes chuecos, chaleco de colegio y cara asustada entre los árboles"
+   },
+   "gobernadora": {
+    "ambiente": "sotano",
+    "rasgos_en_escena": "capa oscura hasta el suelo, guantes negros y aura violeta en la penumbra"
+   },
+   "coyote": {
+    "ambiente": "bosque",
+    "rasgos_en_escena": "uniforme rojo de soldado con cinturón, gorra y pelaje polvoriento"
+   }
+  }
+ }
+}

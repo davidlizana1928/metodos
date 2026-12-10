@@ -173,7 +173,7 @@ EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", 
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
-         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha"}
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila"}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
 
@@ -641,6 +641,7 @@ LUGAR_REGLAS = [
     (r"b[oó]veda|b[uú]nker|instalaci[oó]n secreta", ("boveda",), (), "la bóveda (lugar boveda)"),
     (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle", "aldea"), (), "el pueblo (aldea, villa o calle)"),
     (r"\bgranja\b|\bprado\b|pradera|pastizal|\bpasto\b|colinas?\b|campiña", ("prado",), ("maizal",), "el prado (lugar prado) o el cultivo (maizal)"),
+    (r"\bparques?\b|\bplaza de juegos", ("prado", "calle"), (), "el parque (prado con pasto y árboles, o calle)"),
     (r"\bcueva\b|monta[ñn]a|\bcima\b", ("cueva",), (), "la cueva de la montaña (lugar cueva)"),
     (r"monumento|obelisco|washington", ("monumento",), (), "el monumento (lugar monumento: el gran obelisco)"),
     (r"\bferry\b|transbordador", ("ferry",), (), "el ferry (lugar ferry)"),
@@ -685,6 +686,9 @@ REGLAS = [
     (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
     (r"\bfuego\b|incendi|llamas|\barde\b|\barda\b|en llamas", lambda e: _tiene(e, props=("fogata", "incendio")), "el fuego (objeto incendio o fogata)"),
     (r"tr[ií]pode|m[aá]quinas? (gigantes?|de 3 patas|de tres patas)|las m[aá]quinas", lambda e: _tiene(e, props=("tripode",)), "la máquina de 3 patas (objeto tripode)"),
+    (r"bicicleta|carrito rojo", lambda e: _tiene(e, props=("bicicleta",)), "la bicicleta con el carrito (objeto bicicleta)"),
+    (r"[aá]guila", lambda e: _tiene(e, props=("aguila",)) or any(o.get("alas") for o in e["personajes"]), "el águila (objeto aguila)"),
+    (r"cuervos?\b", lambda e: _tiene(e, props=("cuervos",)), "los cuervos (objeto cuervos)"),
     (r"cajero", lambda e: _tiene(e, props=("cajero",)), "el cajero (objeto cajero)"),
     (r"n[uú]cleo|carga alien", lambda e: _tiene(e, props=("nucleo",)), "el núcleo alienígena (objeto nucleo)"),
     (r"escombros|restos de", lambda e: _tiene(e, props=("restos",)), "los escombros (objeto restos)"),
@@ -720,7 +724,7 @@ REGLAS = [
 ]
 # Objetos que el motor todavía no dibuja: si la voz los nombra, se dibujan en toon.js (PROPS) antes de seguir,
 # salvo que un inserto los muestre (una carta como mensaje o documento, una foto).
-SIN_OBJETO = (r"cuchillo|\bbomba\b|corona|anillo|diamante|\bjoyas?\b|guitarra|micr[oó]fono|\bpiano\b|bicicleta|\bmotos?\b|helic[oó]ptero"
+SIN_OBJETO = (r"cuchillo|\bbomba\b|corona|anillo|diamante|\bjoyas?\b|guitarra|micr[oó]fono|\bpiano\b|\bmotos?\b|helic[oó]ptero"
               r"|caballo|tibur[oó]n|dinosaurio|pelota|bal[oó]n|botella|\bcarta\b|caja fuerte|\bvelas?\b|\bespada|escopeta|rifle|jeringa|\bp[ií]ldora")
 
 
