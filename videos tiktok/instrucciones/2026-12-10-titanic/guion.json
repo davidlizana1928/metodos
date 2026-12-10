@@ -1,0 +1,270 @@
+{
+ "titulo": "Titanic",
+ "anio": 1997,
+ "tipo": "película",
+ "animo": "emocion",
+ "paleta": {
+  "a": "#0b2238",
+  "b": "#e0a86b",
+  "acento": "#9fd6ff"
+ },
+ "frases": [
+  {
+   "texto": "Imagina que un transatlántico lleva 2.200 personas y solo tiene botes para 1.178.",
+   "escena": "ferry noche | joven:parado:miedo@-0.2 | | general",
+   "clave": "2.200 VS 1.178",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "dato 1.178 botes"
+  },
+  {
+   "texto": "Eres una joven de familia rica, atrapada en un compromiso que no elegiste.",
+   "escena": "sala noche | joven:parado:triste@-0.2 | | medio",
+   "clave": "COMPROMISO"
+  },
+  {
+   "texto": "Pero en el puerto conoces a un artista sin dinero, y todo cambia.",
+   "escena": "calle noche | joven:parado:sorpresa@-0.3, artista:parado:feliz@0.35 | | medio",
+   "clave": "ARTISTA"
+  },
+  {
+   "texto": "Él gana un pasaje de los más baratos jugando cartas, y tú lo miras sin creer.",
+   "escena": "sala noche | artista:senalar:feliz@0.3, joven:sorpresa:sorpresa@-0.35 | | acercar",
+   "clave": "POKER"
+  },
+  {
+   "texto": "Por eso tu prometido te vigila, y el transatlántico se vuelve una jaula de lujo.",
+   "escena": "sala noche | prometido:hablar:enojo@0.35, joven:parado:triste@-0.4 | | lateral",
+   "clave": "JAULA"
+  },
+  {
+   "texto": "Mientras tanto, la cubierta se llena de estrellas y de un frío que nadie siente.",
+   "escena": "ferry noche | joven:caminar:feliz@-0.3, artista:caminar:feliz@0.3 | | general",
+   "clave": "FRÍO"
+  },
+  {
+   "texto": "A las 23:40, tu transatlántico choca contra un iceberg, y el metal se abre como papel.",
+   "escena": "ferry noche | joven:sorpresa:miedo@-0.3 | bloques@0.7 | contrapicado",
+   "clave": "ICEBERG",
+   "kicker": "EL DETONANTE",
+   "inserto": "dato 23:40 iceberg"
+  },
+  {
+   "texto": "Pero tú ves que el agua entra más rápido de lo que las bombas pueden sacarla.",
+   "escena": "ferry noche | artista:correr:miedo@0.3, joven:correr:miedo@-0.3 | | acercar",
+   "clave": "AGUA"
+  },
+  {
+   "texto": "Y lo peor es que los botes alcanzan para poco más de la mitad.",
+   "escena": "ferry noche | prometido:hablar:miedo@0.35, joven:parado:miedo@-0.4 | | primer_plano",
+   "clave": "MITAD DE LA GENTE",
+   "kicker": "LO PEOR"
+  },
+  {
+   "texto": "Tú ves el bote número siete salir con 27 personas, aunque caben 65.",
+   "escena": "ferry noche | joven:parado:triste@-0.5, prometido:parado:miedo@0.7 | | medio",
+   "clave": "27 DE 65",
+   "inserto": "dato 27 de 65"
+  },
+  {
+   "texto": "Los demás se quedan en la cubierta, esperando un bote que nunca llega.",
+   "escena": "ferry noche | artista:parado:triste@0.3, joven:parado:miedo@-0.3 | | general",
+   "clave": "ESPERA"
+  },
+  {
+   "texto": "Pero tú no te rindes, y buscas una forma de sobrevivir en medio del frío.",
+   "escena": "ferry noche | joven:correr:decidido@-0.2 | | lateral",
+   "clave": "SOBREVIVIR",
+   "kicker": "EL PROBLEMA",
+   "inserto": "titular Sobrevivir o rendirse"
+  },
+  {
+   "texto": "Y justo cuando el agua te alcanza, el frío decide quién sigue con vida…",
+   "escena": "ferry noche | joven:gritar:miedo@-0.2, artista:gritar:miedo@0.3 | | acercar",
+   "clave": "EL FRÍO",
+   "kicker": "Y JUSTO CUANDO"
+  },
+  {
+   "texto": "Se trata de Titanic, una historia de amor, lujo y valentía frente a un destino imposible.",
+   "escena": "ferry noche | joven:parado:decidido@-0.3 | | general",
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿subirías a un bote, o te quedarías por la persona que amas?",
+   "escena": "ferry noche | joven:parado:decidido@-0.3, artista:parado:triste@0.35 | | acercar",
+   "clave": "¿TE QUEDARÍAS?",
+   "kicker": "SI FUERAS TÚ"
+  }
+ ],
+ "reparto": {
+  "joven": "mujer colorPelo=castano ropa=#2e4a6b saco=#8fb4d6 sombrero=#e0c060 pelo=recogido",
+  "artista": "hombre colorPelo=castano ropa=#4a3a2a gorra=#2b2b33 pelo=despeinado lentes",
+  "prometido": "hombre bigote saco=#2b2b33 corbata=#5a1a1a colorPelo=negro"
+ },
+ "firma": {
+  "paleta": "azul noche, ámbar de las luces del barco y blanco helado",
+  "lugares": [
+   "ferry",
+   "sala",
+   "calle"
+  ],
+  "personajes": [
+   "joven",
+   "artista",
+   "prometido"
+  ],
+  "objetos": [
+   "bloques"
+  ],
+  "escenas": [
+   {
+    "frase": 4,
+    "momento": "la partida de cartas que da el pasaje de tercera clase"
+   },
+   {
+    "frase": 7,
+    "momento": "el choque con el iceberg a las 23:40"
+   },
+   {
+    "frase": 9,
+    "momento": "los botes salvavidas que no alcanzan para todos"
+   },
+   {
+    "frase": 10,
+    "momento": "el bote número siete con 27 personas"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2,
+     3
+    ],
+    "momento": "el barco, el compromiso y el encuentro"
+   },
+   {
+    "frases": [
+     7,
+     8,
+     9
+    ],
+    "momento": "el choque y la vía de agua"
+   },
+   {
+    "frases": [
+     10,
+     11
+    ],
+    "momento": "los botes y la espera en la cubierta"
+   }
+  ],
+  "tema": "hasta dónde llega el amor cuando la clase social decide quién vive",
+  "spoilers": [
+   "la tabla de madera",
+   "el destino final de la pareja",
+   "el relato de la anciana"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en un puerto se embarca en un viaje inaugural una joven de familia poderosa, obligada a casarse con un hombre de su clase; allí conoce a un artista sin dinero que gana un pasaje de tercera clase en una partida de cartas, y la diferencia de clases se vuelve una barrera.",
+    "Acto 2: una noche el barco choca contra un iceberg a las 23:40, la vía de agua avanza y los botes salvavidas solo alcanzan para poco más de la mitad de las personas; el bote número siete sale con muy pocos pasajeros, y el caos separa a las clases en la cubierta.",
+    "Acto 3 y final (uso interno, nunca en la voz): la pareja se enfrenta al frío extremo en el agua, la protagonista se aferra a un trozo de madera y la historia se cierra con una anciana que recuerda aquella noche; el desenlace completo no se cuenta en el guion."
+   ],
+   "hitos": [
+    {
+     "hito": "la joven atrapada en un compromiso con un hombre de su clase",
+     "tipo": "seguro",
+     "acto": 1,
+     "frases": [
+      2,
+      5
+     ]
+    },
+    {
+     "hito": "el artista gana un pasaje de tercera clase en una partida de cartas",
+     "tipo": "seguro",
+     "acto": 1,
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "el choque con el iceberg a las 23:40",
+     "tipo": "seguro",
+     "acto": 2,
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "los botes salvavidas alcanzan para poco más de la mitad de la gente",
+     "tipo": "seguro",
+     "acto": 2,
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "el bote número siete sale con 27 personas, cuando caben 65",
+     "tipo": "seguro",
+     "acto": 2,
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "la protagonista pelea por sobrevivir en el agua",
+     "tipo": "seguro",
+     "acto": 2,
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "el destino de la pareja en el agua helada",
+     "tipo": "insinuado",
+     "acto": 3,
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "la tabla de madera que salva a la protagonista",
+     "tipo": "spoiler",
+     "acto": 3,
+     "frases": []
+    },
+    {
+     "hito": "el relato de la anciana que recuerda la noche",
+     "tipo": "spoiler",
+     "acto": 3,
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "joven": "Es la protagonista, una joven de familia poderosa que siente el peso de un compromiso que no eligió. Viste un vestido azul largo, lleva un collar dorado y su mirada cambia al conocer a alguien distinto.",
+    "artista": "Es un joven pintor sin dinero que gana un pasaje de tercera clase en una partida de cartas. Tiene el pelo despeinado, una gorra oscura y una sonrisa que contagia a todos.",
+    "prometido": "Es el prometido de la joven, un hombre de familia poderosa, con saco oscuro, corbata roja, bigote fino y pelo negro. Vigila cada paso de ella y no soporta que lo desafíen."
+   },
+   "fuentes": [
+    "Royal Museums Greenwich, RMS Titanic fact sheet (rmg.co.uk): 20 botes, capacidad 1.178 personas, hora del choque 23:40",
+    "Britannica, «Titanic»: unas 2.200 personas a bordo y el bote número siete con 27 personas de 65 plazas",
+    "History.com, «Titanic»: cifra de pasajeros y tripulación"
+   ],
+   "palabras_spoiler": [
+    "tabla de madera",
+    "relato de la anciana",
+    "la anciana recuerda",
+    "desenlace completo"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "drama"
+   ],
+   "tono": "romántico, trágico y con la tensión creciente del agua",
+   "gancho": "yt-script",
+   "por_que": "es drama histórico con romance: la cámara abre el barco con planos generales y se cierra en primeros planos de la pareja en los momentos de miedo"
+  }
+ }
+}
