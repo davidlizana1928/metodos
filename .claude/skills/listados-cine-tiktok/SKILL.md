@@ -32,8 +32,15 @@ El cierre ya no va: no se genera imagen de cierre. Nunca pedir interacción a ca
 
 ## Verificación de datos (obligatoria)
 - Título en Chile y Sudamérica, título original y año (cartelera o prensa chilena, JustWatch Chile o «también conocida como» de IMDb).
-- **Nota de IMDb con al menos 2 fuentes**, fecha de consulta del día y, cuando sea posible, una de ellas la propia IMDb. En `carrusel.json`: `nota`, `fecha_nota`, `fuentes_nota` (lista). Con una sola fuente, el validador avisa y hay que confirmar en la app de IMDb.
-- IMDb suele bloquear lecturas automáticas. Orden de fuentes: IMDb directo → Ratingraph, Simkl, Yidio, MovieMeter, CinemaHook → prensa que cite IMDb. Si difieren, usar la más reciente o la de más votos y marcar «a confirmar».
+- **Búsqueda de notas, en este orden:**
+  1. Una búsqueda por película con `WebSearch` en modo estándar: «[título original] [año] IMDb rating».
+  2. Si el resultado es flojo, desactualizado o contradictorio, repetir en modo extendido.
+  3. Cruzar al menos **2 fuentes** distintas (RatingGraph, Simkl, Yidio, MovieMeter, CinemaHook, DKNetwork, ComicBasics, Koimoi, Criterion Forum u otras que citen IMDb). Anotar cada cifra con su fuente en `fuentes_nota`, por ejemplo «Yidio 6,8».
+  4. Usar la nota con **más votos** como principal. Si las fuentes difieren, dejar `aviso` en la ficha con las cifras encontradas y marcar «confirmar en IMDb».
+  5. Sitios que no son IMDb (MUBI, FilmAffinity, Letterboxd, Metacritic) **no** cuentan como nota de IMDb. Se citan aparte o se omiten.
+  6. Fuentes sin cifra o sin atribución (p. ej. Simkl sin indicar de dónde sale) no cuentan.
+- IMDb suele bloquear lecturas automáticas: nunca se verifica IMDb directo desde el script. La confirmación final la hace la persona usuaria en la app.
+- `fecha_nota` es la fecha de consulta (AAAA-MM-DD) de la búsqueda, no la de la película. Las notas cambian: confirmar el mismo día de la entrega.
 - Plataforma en Chile confirmada en 2 fuentes; si no, el campo `plataforma` queda vacío. No va en la imagen, sí en la descripción.
 - Género y premisa confirmados en 2 fuentes (IMDb, Letterboxd, Rotten Tomatoes, FilmAffinity o Wikipedia).
 
@@ -49,9 +56,18 @@ El cierre ya no va: no se genera imagen de cierre. Nunca pedir interacción a ca
 - **Nunca una paleta fija ni un estilo genérico del canal** (la portada sale del tema que pide la persona usuaria). Cada película define su dirección de arte: técnica, paleta, luz, época y género.
 - Las fichas viven en `fichas_estilo.json`, una por película, verificadas en 2 fuentes (crítica, making-of, tráiler oficial).
 - `aplicar_fichas.py` copia cada ficha a `prompts.json`. `validar_carrusel.py` rechaza un carrusel con la paleta genérica del canal en una película, o con el mismo estilo en dos películas.
-- Inspirarse sin copiar: nada de pósters, encuadres icónicos, personajes, trajes, logos ni símbolos de la saga.
-- **Portada:** su estilo sale del tema que pide la persona usuaria, no de una ficha fija. Escribe en `prompts.json` un estilo propio (técnica, paleta, luz, época) y una escena llamativa sobre el tema. Dejar franja libre en el 30–55 % para el gancho.
+- Inspirarse sin copiar: nada de pósters, encuadres icónicos, logos ni símbolos de la saga.
+- **Caracterizar el mundo de la película, no el diseño exacto de sus personajes.** Ejemplo, Toy Story 5: juguetes gastados de vaquero, astronauta de lata y muñeca de tela, en un cuarto de niño. Así se logra un look reconocible sin copiar a Woody o Buzz, que son propiedad de Disney/Pixar y generan riesgo de reclamo o de retiro de la cuenta.
+- Si la persona usuaria pide acercarse más a un personaje protegido, advertir del riesgo antes de generar y pedir su decisión.
+- **Portada:** su estilo sale del tema que pide la persona usuaria, no de la ficha del canal (el validador avisa si detecta la paleta genérica del canal). Escribe en `prompts.json` un estilo propio (técnica, paleta, luz, época) y una escena llamativa sobre el tema. Dejar franja libre en el 30–55 % para el gancho.
 - Un prompt por imagen, en inglés. Cada escena es literal, con franja libre para el texto y prohibiciones (sin texto, sin logos, sin personas reconocibles, sin armas, sin sangre).
+
+## Parámetros vigentes (desde 2026-12-10)
+- **11 imágenes:** portada + top 10. **No hay cierre** ni imagen de cierre.
+- **Portada:** estilo y escena según el tema que pide la persona usuaria.
+- **Notas:** búsqueda reforzada (ver Verificación) y aviso cuando las fuentes difieren.
+- **Personajes:** caracterizar el mundo de la película sin copiar diseños protegidos.
+- **Entrega:** 11 PNG, descripción copiable y 5 hashtags en el chat.
 
 ## Flujo de producción (en orden)
 1. **Listado verificado:** llenar `carrusel.json` (con `titulo_carrusel`, `gancho_descripcion`, `comentario_fijado`, `hashtags`, y por película `nota`, `fecha_nota`, `fuentes_nota`, `plataforma` si está verificada, `aviso` si aplica).
@@ -86,7 +102,7 @@ Dependencias opcionales: `tesseract-ocr` y `tesseract-ocr-spa` (para revisar let
 1. **Las 11 PNG finales** en orden (portada + top 10), enviadas como archivos.
 2. **Listado verificado:** películas en orden, título en Chile, título original, año, nota con fecha y fuentes, género y plataforma si está verificada.
 3. **Guion (.txt):** notas de producción y, por imagen, el texto y el prompt usados.
-4. **Título, descripción y hashtags:** generados con `generar_descripcion.py`.
+4. **Descripción para TikTok y 5 hashtags, en el chat y copiables:** se muestran dentro de un bloque de código, generados con `generar_descripcion.py`. Incluyen el gancho, el listado #10 a #1 con título y año, «Guárdalo para tu próximo maratón.», «Contenido hecho con IA.» y exactamente 5 hashtags.
 5. **Comentario fijado** (`comentario.txt`).
 6. **Audio:** tipo de pista y palabras clave en Sonidos comerciales.
 7. **Lista de revisión** marcada.
