@@ -105,7 +105,7 @@ Promedio: 8,3. Cuadros bajo 8: ninguno tras corregir la frase 13 y el inserto de
 - Primera línea (yt-package): «Interestelar (2014): una hora en un planeta equivale a siete años de tu vida».
 - Portada: «INTERESTELAR».
 - Descripción: ver el chat (entrega).
-- Hashtags (5): #Interestelar #reseñadepeliculas #peliculasrecomendadas #cienciaficcion #NetflixChile (confirmar plataforma antes de publicar; si no, usar #dramas).
+- Hashtags (5): #Interestelar #reseñadepeliculas #peliculasrecomendadas #cienciaficcion #dramafamiliar (plataforma en Chile no confirmada: se usa hashtag de género)
 - Comentario fijado: «¿Qué película o serie reseño ahora?»
 - Búsquedas (yt-seo): «película de ciencia ficción con agujero negro», «película Interestelar explicada», «películas de viajes en el espacio».
 - Aviso de salud mental: no aplica (sin temas sensibles).
