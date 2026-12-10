@@ -57,13 +57,13 @@
   },
   {
    "texto": "Tu cara recibe cada golpe en el ring, y tú sigues avanzando.",
-   "escena": "calle noche | boxeador:pelear:miedo@-0.9, campeon:pelear:decidido@0.9 | | primer_plano",
+   "escena": "calle noche | boxeador:pelear:miedo@-0.8, campeon:pelear:decidido@0.8 | | medio",
    "clave": "EL RING",
    "inserto": "titular Quince asaltos"
   },
   {
    "texto": "Y lo peor es que cada asalto cuesta más que el anterior.",
-   "escena": "calle noche | boxeador:agachado:miedo@-0.9 | reloj@0.7 | primer_plano",
+   "escena": "calle noche | boxeador:agachado:miedo@-0.8 | reloj@0.7 | medio",
    "clave": "CADA ASALTO",
    "kicker": "LO PEOR",
    "inserto": "documento Asalto"
