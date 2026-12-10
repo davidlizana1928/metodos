@@ -1,13 +1,13 @@
 ---
 name: listados-cine-tiktok
-description: "Genera carruseles de fotos para TikTok con listados de películas: datos verificados, nota IMDb, 12 imágenes finales con fondo IA y el texto del canal ya puesto (#, título + año, ⭐ nota IMDb), descripción y hashtags. Usar al pedir «listado de [tema]», «carrusel de [tema]», «top de [tema]» o «/listado tiktok»."
+description: "Genera carruseles de fotos para TikTok con listados de películas: datos verificados, nota IMDb, 11 imágenes finales (portada + top 10) con fondo IA y el texto del canal ya puesto (#, título + año, ⭐ nota IMDb), descripción y hashtags. Usar al pedir «listado de [tema]», «carrusel de [tema]», «top de [tema]» o «/listado tiktok»."
 ---
 
 # Listados de cine para TikTok (carrusel de fotos)
 
 Genera un carrusel de fotos con un listado de películas para la misma cuenta de TikTok de cine 100% IA que publica las reseñas. Es un formato minimalista: entrega lo que el público busca, una lista para elegir qué ver. Su objetivo es el alcance (guardados, compartidos, visitas al perfil y seguidores nuevos que después llegan a las reseñas), no la monetización.
 
-**Se publica como carrusel de imágenes, no como video.** La entrega principal son las 12 PNG finales (1080 x 1920), con el texto ya puesto y listas para subir.
+**Se publica como carrusel de imágenes, no como video.** La entrega principal son las 11 PNG finales (portada + top 10) (1080 x 1920), con el texto ya puesto y listas para subir.
 
 ## Cuándo usar
 - «Listado de [tema]», «Carrusel de [tema]», «Top de [tema]» o «/listado tiktok».
@@ -17,10 +17,10 @@ Genera un carrusel de fotos con un listado de películas para la misma cuenta de
 - **No se generan imágenes sin autorización explícita de la persona usuaria en la sesión.** `generar_fondos.py` exige la bandera `--autorizado` y sin ella no llama a ningún servicio.
 - El cupo gratis de Cloudflare se renueva a las 00:00 UTC. Usar `--max N` para repartir la generación en lotes y volver a ejecutar el mismo comando después: lo que ya existe se salta.
 
-## Estructura fija del carrusel (12 imágenes)
-1. **Portada** (`tipo: portada`): la sala de cine con el Espectador (chaqueta mostaza) de espaldas y el gancho en texto. La cifra del gancho coincide con las películas mostradas.
+## Estructura fija del carrusel (11 imágenes)
+1. **Portada** (`tipo: portada`): una imagen interesante sobre el tema que pide la persona usuaria, con el gancho en texto. No es obligatorio que aparezca la sala de cine ni el Espectador. La cifra del gancho coincide con las películas mostradas.
 2. **#10 al #1:** una película por imagen, en cuenta regresiva y de menor a mayor nota de IMDb. La mejor queda al final. Si dos notas empatan, va arriba la de más votos.
-3. **Cierre** (`tipo: cierre`): la sala con la pantalla encendida y «¿Cuál ves primero?», con la línea pequeña «¿O cuál le falta a la lista?». Nunca pedir interacción a cambio de algo.
+El cierre ya no va: no se genera imagen de cierre. Nunca pedir interacción a cambio de algo.
 
 ## Selección de películas
 - Un solo tema claro: género, sensación, plataforma, época, año o «si te gustó [película]». Conviene enlazar con una reseña reciente del canal.
@@ -40,24 +40,24 @@ Genera un carrusel de fotos con un listado de películas para la misma cuenta de
 ## Texto de cada imagen (igual a la referencia del canal)
 - **Película, 3 líneas:** «#[posición]» / «[Título en Chile]  [año]» (si no cabe, se corta en los dos puntos o a la mitad) / «⭐ [nota] IMDb» con coma decimal (8,5).
 - **Portada:** el gancho en 1 o 2 líneas cortas, en mayúsculas.
-- **Cierre:** «¿Cuál ves primero?» y, en pequeño, «¿O cuál le falta a la lista?».
-- **Estilo fijo del texto:** Lilita One (en `fuentes/`), blanca, inclinada, contorno negro y sombra. Bloque centrado al 43 % del alto, misma altura en las 12.
+- **Estilo fijo del texto:** Lilita One (en `fuentes/`), blanca, inclinada, contorno negro y sombra. Bloque centrado al 43 % del alto, misma altura en las 11.
 - Sin nombres de actores, directores ni personajes en ninguna parte.
 - El texto **nunca** lo escribe el generador de imágenes: lo pone `componer_carrusel.py`.
 - **Zona segura:** el texto va entre el 30 % y el 55 % del alto, lejos de los botones de TikTok y fuera del cuarto inferior.
 
 ## Estilo de cada fondo: lo da la película
-- **Nunca una paleta fija ni un estilo genérico del canal** (salvo en portada y cierre). Cada película define su dirección de arte: técnica, paleta, luz, época y género.
+- **Nunca una paleta fija ni un estilo genérico del canal** (la portada sale del tema que pide la persona usuaria). Cada película define su dirección de arte: técnica, paleta, luz, época y género.
 - Las fichas viven en `fichas_estilo.json`, una por película, verificadas en 2 fuentes (crítica, making-of, tráiler oficial).
 - `aplicar_fichas.py` copia cada ficha a `prompts.json`. `validar_carrusel.py` rechaza un carrusel con la paleta genérica del canal en una película, o con el mismo estilo en dos películas.
 - Inspirarse sin copiar: nada de pósters, encuadres icónicos, personajes, trajes, logos ni símbolos de la saga.
+- **Portada:** su estilo sale del tema que pide la persona usuaria, no de una ficha fija. Escribe en `prompts.json` un estilo propio (técnica, paleta, luz, época) y una escena llamativa sobre el tema. Dejar franja libre en el 30–55 % para el gancho.
 - Un prompt por imagen, en inglés. Cada escena es literal, con franja libre para el texto y prohibiciones (sin texto, sin logos, sin personas reconocibles, sin armas, sin sangre).
 
 ## Flujo de producción (en orden)
 1. **Listado verificado:** llenar `carrusel.json` (con `titulo_carrusel`, `gancho_descripcion`, `comentario_fijado`, `hashtags`, y por película `nota`, `fecha_nota`, `fuentes_nota`, `plataforma` si está verificada, `aviso` si aplica).
 2. **Fichas de estilo:** completar `fichas_estilo.json` para las películas nuevas y ejecutar `python3 .claude/skills/listados-cine-tiktok/aplicar_fichas.py CARPETA`.
 2b. **Revisión de prompts (antes de gastar cupo):** `python3 .claude/skills/listados-cine-tiktok/revisar_prompts.py CARPETA/prompts.json`. Un ❌ (persona sin cuerpo completo ni cabeza visible) detiene la generación. Los ⚠️ (persona pequeña, de espaldas, manos, caras, multitudes) se revisan a mano. Con `--solo NN` se revisa solo una imagen.
-3. **Fondos** (solo con autorización): `python3 .claude/skills/listados-cine-tiktok/generar_fondos.py CARPETA/prompts.json CARPETA/fondos/ --autorizado --max 4` y repetir hasta completar las 12. Motor por defecto: Cloudflare Workers AI (gratis). Gemini (`--motor gemini`) solo si la persona usuaria lo aprueba, porque cobra por imagen.
+3. **Fondos** (solo con autorización): `python3 .claude/skills/listados-cine-tiktok/generar_fondos.py CARPETA/prompts.json CARPETA/fondos/ --autorizado --max 4` y repetir hasta completar las 11. Motor por defecto: Cloudflare Workers AI (gratis). Gemini (`--motor gemini`) solo si la persona usuaria lo aprueba, porque cobra por imagen.
 3b. **Revisión visual (obligatoria):** abrir cada fondo y revisar que las personas tengan cabeza, manos y cuerpo completos; que los objetos tengan forma coherente; que no haya letras, logos ni personajes reconocibles; que la zona 30–55 % esté calma y que el estilo corresponda a la película. Registrar con `python3 .claude/skills/listados-cine-tiktok/revisar_fondos.py CARPETA --aprobar NN,NN` o `--rechazar NN --nota "motivo"`. Consultar el estado con `revisar_fondos.py CARPETA`.
    - Un fondo rechazado se regenera con su prompt corregido: `generar_fondos.py ... --autorizado --rehacer --solo NN`. Al regenerarlo vuelve a quedar sin revisar.
    - La persona usuaria también puede hacer su revisión propia antes de componer, como hasta ahora.
@@ -73,7 +73,7 @@ Dependencias opcionales: `tesseract-ocr` y `tesseract-ocr-spa` (para revisar let
 
 ## Herramientas de la skill
 - `generar_fondos.py`: genera los fondos (`--autorizado`, `--max`, `--solo`, `--rehacer`, `--referencia`, `--motor`).
-- `componer_carrusel.py`: pone el texto sobre los fondos y entrega las 12 PNG.
+- `componer_carrusel.py`: pone el texto sobre los fondos y entrega las 11 PNG.
 - `validar_carrusel.py`: revisa cantidad, orden, notas, fuentes, estilos, archivos, tamaños y letras en los fondos.
 - `generar_descripcion.py`: título, descripción y comentario desde `carrusel.json`.
 - `aplicar_fichas.py`: pasa el estilo de `fichas_estilo.json` a `prompts.json`.
@@ -83,7 +83,7 @@ Dependencias opcionales: `tesseract-ocr` y `tesseract-ocr-spa` (para revisar let
 - `cloudflare_account_id`: ID de la cuenta de Cloudflare (no se sube a git; ver `.gitignore`).
 
 ## Entrega (paquete completo por defecto)
-1. **Las 12 PNG finales** en orden, enviadas como archivos.
+1. **Las 11 PNG finales** en orden (portada + top 10), enviadas como archivos.
 2. **Listado verificado:** películas en orden, título en Chile, título original, año, nota con fecha y fuentes, género y plataforma si está verificada.
 3. **Guion (.txt):** notas de producción y, por imagen, el texto y el prompt usados.
 4. **Título, descripción y hashtags:** generados con `generar_descripcion.py`.

@@ -51,14 +51,14 @@ def main():
     prompts = json.loads(prompts_f.read_text(encoding="utf-8")) if prompts_f.exists() else None
     imgs = cfg["imagenes"]
     peliculas = [it for it in imgs if "posicion" in it]    # vienen de #10 a #1
-    portada, cierre = imgs[0], imgs[-1]
+    portada = imgs[0]
 
-    if len(imgs) != 12:
-        errores.append(f"El carrusel tiene {len(imgs)} imágenes; deben ser 12.")
+    if len(imgs) != 11:
+        errores.append(f"El carrusel tiene {len(imgs)} imágenes; deben ser 11 (portada + top 10).")
+    if any(it.get("tipo") == "cierre" for it in imgs):
+        errores.append("El cierre ya no va: el carrusel termina en la #1.")
     if portada.get("tipo") != "portada":
         errores.append("La primera imagen debe ser la portada.")
-    if cierre.get("tipo") != "cierre":
-        errores.append("La última imagen debe ser el cierre.")
     if len(peliculas) != 10:
         errores.append(f"Hay {len(peliculas)} películas; el formato es de 10.")
 
@@ -112,6 +112,11 @@ def main():
         avisos.append("No hay prompts.json: los fondos no se pueden regenerar con su estilo.")
     else:
         por_archivo = {x["archivo"]: x for x in prompts["imagenes"]}
+        est_portada = por_archivo.get(Path(portada.get("fondo", "")).name, {}).get("estilo", "")
+        if len(est_portada) < 60:
+            errores.append("La portada no tiene estilo propio en prompts.json: escríbelo según el tema del carrusel.")
+        elif any(g in est_portada for g in GENERICO):
+            avisos.append("La portada usa la paleta genérica del canal: confirma que el color salga del tema.")
         usados = {}
         for p in peliculas:
             archivo = Path(p.get("fondo", "")).name

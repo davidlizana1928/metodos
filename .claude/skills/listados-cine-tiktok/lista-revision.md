@@ -18,7 +18,7 @@ Ejecutar: `python3 .claude/skills/listados-cine-tiktok/validar_carrusel.py "vide
 - [ ] Ningún fondo tiene letras, logos, emblemas ni personajes reconocibles.
 - [ ] Ninguna imagen oficial de la película ni rostros de actores.
 - [ ] La franja del texto (30 % a 55 % del alto) está despejada.
-- [ ] Las 12 PNG miden 1080 x 1920.
+- [ ] Las 11 PNG miden 1080 x 1920.
 
 **Publicación**
 - [ ] Etiqueta de contenido IA activada.

@@ -20,8 +20,7 @@ prompts = json.loads(prompts_f.read_text(encoding="utf-8"))
 por_archivo = {x["archivo"]: x for x in prompts["imagenes"]}
 
 faltan = []
-for it in (it for it in cfg["imagenes"] if "posicion" not in it):
-    por_archivo[Path(it["fondo"]).name]["estilo"] = ficha_doc["canal"]["estilo"]
+# La portada no usa ficha: su estilo sale del tema del carrusel y ya está en prompts.json.
 for p in (it for it in cfg["imagenes"] if "posicion" in it):
     ficha = fichas.get(p["titulo"])
     if not ficha:

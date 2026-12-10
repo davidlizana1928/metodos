@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compone las 12 imágenes finales del carrusel: fondo IA + texto del canal.
+"""Compone las 11 imágenes finales del carrusel: portada + top 10, con el texto del canal.
 
 Uso:
   python3 componer_carrusel.py carrusel.json carpeta_salida/
@@ -10,7 +10,6 @@ carrusel.json:
     {"fondo": "fondos/01.png", "lineas": ["10 PELÍCULAS DESTACADAS", "DE 2026"], "tipo": "portada"},
     {"fondo": "fondos/02.png", "posicion": 10, "titulo": "Caminos del crimen", "anio": 2026, "nota": "6,8"},
     ...
-    {"fondo": "fondos/12.png", "lineas": ["¿Cuál ves primero?"], "sub": "¿O cuál le falta a la lista?", "tipo": "cierre"}
   ]
 }
 
