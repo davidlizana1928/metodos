@@ -1,78 +1,131 @@
 ---
 name: "adivina-pelicula"
-description: "Acertijo viral: 3 segundos de escena sin identificar → reseña antigua como respuesta. Extrae clips de tu repositorio TikTok (via HyperFrames), crea Parte 1 (acertijo) sin respuesta en pantalla y Parte 2 (la reseña existente). Reactivación de contenido antiguo con tráfico nuevo. Usar al pedir «crea un acertijo de [película]»."
+description: "Genera 2 videos MP4: Parte 1 (acertijo 3s con detalles característicos) y Parte 2 (respuesta + explicación visual). Estilo Toon de cine. Reactivación de contenido antiguo con tráfico nuevo. Usar: «crea acertijo de [película]»."
 ---
 
-# Adivina la película
+# Adivina la película — 2 videos
 
-**Formato:** acertijo de 3 segundos que redirige al perfil hacia una reseña antigua. Reactivación de contenido con tráfico de «Para ti» nuevo.
+**Formato ejecutable:** genera 2 videos MP4 verticales (9:16) con estilo Toon de cine.
 
-## Flujo
+- **Parte 1 (Acertijo):** 3 s — Escena icónica + voz plantea detalles + pregunta «¿Qué película es?»
+- **Parte 2 (Respuesta):** 10–15 s — Revela película + muestra por qué se reconoce + invita a seguir
 
-1. **Parte 1 — Acertijo** (3 s): clip icónico, sin título ni respuesta en pantalla.
-   - Voz: «La respuesta está en mi perfil» (tono misterio).
-   - Instrucción visual (opcional): «¿Qué película es?»
-   - Duración: 3 s exactos.
+## Flujo de generación
 
-2. **Parte 2 — Respuesta**: la reseña existente de esa película.
-   - Título: `[Película] — La respuesta`
-   - Descripción enlaza con hashtag #AdivinaLaPelicula.
-   - Sin cambios en la reseña existente.
+### 🎬 VIDEO 1: ACERTIJO (3 segundos exactos)
 
-## Requisitos
+**Contenido:**
+- **Visual:** escena más icónica de la película (1 clip o 2 frames máximo).
+- **Voz:** plantea 2–3 detalles característicos en 1.5 s máximo.
+  - Ej: «Personaje con cara verde. Misterio en el espejo. ¿Qué película es?»
+- **Texto en pantalla:** «¿Qué película es?» (últimas 0.5 s).
+- **Música:** sonido corto, gancho (1–2 notas, no la música de la reseña).
 
-- 🎬 **Película ya reseñada** en tu canal (en `videos tiktok/peliculas-usadas.txt`).
-- 📹 **Clip disponible** de la película (en archivos de exportables o referencias).
-- ✏️ **Escena icónica**: una que se reconozca sin sonido y sin texto.
+**Estilo:**
+- Fondo oscuro al inicio (sorpresa).
+- Escena brilla o tiembla (atención).
+- Letra blanca y legible (contraste).
 
-## Proceso
+**Resultado:** MP4 vertical, 1080p, 3 s exactos.
 
-### Paso 1: Elegir película y escena
+---
 
-1. Lee `videos tiktok/peliculas-usadas.txt` y elige una reseña.
-2. Escena que sea:
-   - **Memorable** (todos la reconocen).
-   - **Autónoma** (sin dependencia del contexto anterior).
-   - **Corta** (3 s caben bien).
+### 🎬 VIDEO 2: RESPUESTA (10–15 segundos)
 
-Ej: Beetlejuice (el personaje con cara pintada en el espejo); Interestelar (nave entrando al agujero negro).
+**Contenido:**
+- **Título grande:** nombre de la película (primeros 1.5 s).
+- **Voz:** explica por qué se reconoce (3–5 detalles visuales).
+  - Ej: «Personaje verde + rayas negras + espejo = [Película]. Su firma es el contraste en la cara…»
+- **Visual:** 3–4 frames clave de esa película (vestuario, lugar, personaje, efecto).
+- **Cierre:** «¿La adivinaste? Mira mi perfil para más.»
 
-### Paso 2: Extraer clip con HyperFrames
+**Estilo:**
+- Mismo estilo Toon de cine que creador-tendencias.
+- Cambio de escena cada 2–3 s (mantiene ritmo).
+- Insertos gráficos: nombre del personaje, cifra o dato curioso.
+- Color vivo (igual a la reseña existente de la película).
 
-Usa `video_edits_open_panel` para abrir HyperFrames:
+**Resultado:** MP4 vertical, 1080p, 10–15 s.
 
-1. Sube el MP4 de la reseña existente.
-2. Recorta exactamente 3 segundos de la escena más icónica.
-3. Genéra el clip sin título ni texto en pantalla (solo la escena).
-4. Descarga el MP4 de 3 s.
+## Requisitos antes de generar
 
-### Paso 3: Crear Parte 1 (acertijo)
+- 🎬 **Película elegida:** de cualquier género, conocida en TikTok.
+- 📌 **Sin duplicados:** verificar con `python3 -I registro_acertijos.py buscar "[película]"`.
+- 🖼️ **Escena icónica clara:** reconocible en 3 s sin audio ni contexto.
+- 🎨 **Estilo visual:** usar paleta y personajes del Toon de cine (creador-tendencias).
 
-1. **Voz**: una locutora (distinta a Alex de las reseñas) dice: «La respuesta está en mi perfil. ¿Qué película es?»
-   - Duración: máximo 1.5 s (el resto es clip en silencio).
-   - Tono: curiosidad, misterio, retadora.
+## Proceso de generación
 
-2. **Texto en pantalla** (opcional): «¿Qué película es?» aparece al final de los 3 s.
+### 📋 Paso 1: Ficha de la película
 
-3. **Música**: sonido corto, gancho (no la música de la reseña).
+Antes de crear los videos, prepara:
+- **Título:** nombre exacto de la película.
+- **Escena acertijo:** descripción breve (ej: «personaje verde en espejo»).
+- **3 detalles visuales únicos:** los que todos reconocen de esa película.
+- **Dato curioso o cifra:** para el Video 2 (ej: «125 años», «3 muertes por ciclo»).
 
-4. **Render**: 9:16 vertical, 3 s exactos. Descarga.
+Guarda esto en `/tmp/acertijo-ficha.json`:
+```json
+{
+  "titulo": "[Película]",
+  "escena_acertijo": "descripción corta",
+  "detalles": ["detalle 1", "detalle 2", "detalle 3"],
+  "dato_interesante": "cifra o hecho"
+}
+```
 
-### Paso 4: Publicar
+### 🎥 Paso 2: VIDEO 1 — Acertijo (HyperFrames)
 
-1. **Parte 1 (acertijo):** publica el clip de 3 s con caption:
+**Entrada:** MP4 de la película o referencia visual.
+
+1. Abre HyperFrames con `video_edits_open_panel` (si existe clip o referencia).
+2. Recorta **exactamente 3 segundos** de la escena más icónica.
+3. **Voz:** locutora (tono misterio, no Alex) lee los 2–3 detalles característicos.
+   - Duración: máximo 1.5 s.
+   - Frase: «[Detalle 1]. [Detalle 2]. ¿Qué película es?»
+4. **Texto en pantalla:** 
+   - Fondo oscuro + letra blanca.
+   - «¿Qué película es?» (últimas 0.5 s).
+5. **Música:** sonido corto (1–2 s, gancho viral).
+6. **Render:** 9:16 vertical, 1080p, 3 s exactos.
+
+**Salida:** `acertijo-[película]-video1.mp4`
+
+### 🎬 Paso 3: VIDEO 2 — Respuesta (Toon de cine)
+
+**Entrada:** ficha + paleta de creador-tendencias.
+
+1. **Título (1.5 s):** nombre grande de la película + fondo de su color característico.
+2. **Explicación visual (8 s):** voz explica por qué se reconoce + 3–4 frames.
+   - Voz: «Personaje [nombre] con [vestido] + [lugar] = [película]. Su firma es [dato]…»
+   - Frames: personaje principal, lugar icónico, efecto visual, inserto de dato.
+3. **Cierre (2 s):** «¿La adivinaste? Mira mi perfil para más acertijos.»
+4. **Estilo:**
+   - Cambio de escena cada 2–3 s.
+   - Insertos gráficos (nombre, cifra, lista de rasgos).
+   - Color vivo, mismo que la película.
+
+**Salida:** `acertijo-[película]-video2.mp4` (10–15 s total)
+
+### 📤 Paso 4: Publicación
+
+1. **Video 1 (Acertijo):** publica el MP4 de 3 s.
    ```
-   «La respuesta está en mi perfil 👇🎬 ¿Qué película es?»
+   Caption: «La respuesta está en mi perfil 👇🎬 ¿Qué película es?»
+   Hashtags: #AdivinaLaPelicula #Cine #[Película]
    ```
-   Hashtags: `#AdivinaLaPelicula #Cine #ReseñaPelícula`
 
-2. **Parte 2 (respuesta):** enlaza a la reseña existente con caption:
+2. **Video 2 (Respuesta):** publica el MP4 de 10–15 s.
    ```
-   «Respuesta: [Título]. La reseña completa 👆 (el acertijo está en mi otro video).»
+   Caption: «Respuesta: [Película]. La adivinaste? 🎞️ 
+   El acertijo está 👆 (video anterior).»
+   Hashtags: #AdivinaLaPelicula #Cine #[Película]
    ```
-   Hashtags: `#AdivinaLaPelicula #Cine #[Película]`
 
-3. **Orden en el perfil:** el acertijo queda arriba (más nuevo) y dirige a la reseña abajo (antigua).
+3. **Registro:** ejecuta tras publicar.
+   ```bash
+   python3 -I registro_acertijos.py crear "[película]" "<URL_video1>"
+   ```
 
 ## Escenas sugeridas (patrón)
 
