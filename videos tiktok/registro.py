@@ -6,8 +6,10 @@ Uso:
       Descarta las usadas (o de la misma saga) y sortea una al azar. Exit 1 si no queda ninguna.
   python3 -I "videos tiktok/registro.py" libre "Título Chile" ["Título original"]
       LIBRE (exit 0) o USADA (exit 1) con la línea que coincide.
-  python3 -I "videos tiktok/registro.py" reservar "Título Chile | Título original | Año" "AAAA-MM-DD HH:MM"
+  python3 -I "videos tiktok/registro.py" reservar "Título Chile | Título original | Año" "AAAA-MM-DD HH:MM" [--rehacer]
       Agrega la película con estado «reservada». Exit 1 si ya estaba usada.
+      Con --rehacer (solo si el usuario lo pide: versión nueva de una película ya hecha) no revisa repetidas
+      y la marca «rehecha».
   python3 -I "videos tiktok/registro.py" estado "Título Chile" "video ok 2026-12-04 07:37"
       Cambia el estado de esa película.
 """
@@ -115,13 +117,16 @@ def main(a):
         print(f"ELEGIDA: {random.SystemRandom().choice(libres)}")
         return 0
     if cmd == "reservar":
+        rehacer = "--rehacer" in a
+        a = [x for x in a if x != "--rehacer"]
         campos, nombres = partir(a[1])
         hit = buscar(nombres)
-        if hit:
+        if hit and not rehacer:
             print(f"USADA: {hit}")
             return 1
         hora = a[2] if len(a) > 2 else "-"
-        linea = " | ".join(campos[:3] + [f"reservada {hora}"])
+        marca = "rehecha" if rehacer else "reservada"
+        linea = " | ".join(campos[:3] + [f"{marca} {hora}"])
         with REG.open("a", encoding="utf-8") as f:
             f.write(linea + "\n")
         print(f"RESERVADA: {linea}")
@@ -131,7 +136,8 @@ def main(a):
             sys.exit(__doc__)
         k = claves(a[1].split("/"))
         lineas = REG.read_text(encoding="utf-8").splitlines()
-        for i, l in enumerate(lineas):
+        for i in reversed(range(len(lineas))):  # la reserva más reciente (una remake va después de la original)
+            l = lineas[i]
             kk = claves(partir(l)[1]) if l.strip() and not l.lstrip().startswith("#") else set()
             if k & kk or any(parecidas(x, y) for x in k for y in kk):
                 campos, _ = partir(l)
