@@ -154,6 +154,10 @@ def armar(d, A, parte, flags):
     g["firma"] = {"tratamiento": {"genero": A.get("genero", "")}}
     g["frases"] = A[parte]
     esc, errores = C.escenas(g)
+    if parte == "acertijo":
+        for i, f in enumerate(g["frases"][1:-1], 2):
+            if re.match(r"\s*pista\b", plano(f["texto"])) or re.search(r"pista|\d+ de \d+", plano(f.get("kicker", ""))):
+                errores.append(f"frase {i}: la pista va sin numerar («Pista uno:», «PISTA 1 DE 5»); solo el detalle")
     for x in errores:
         print(f"ERROR {parte}:", x)
     if errores and "--forzar" not in flags:
