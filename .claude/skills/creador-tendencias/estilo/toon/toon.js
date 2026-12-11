@@ -722,6 +722,30 @@ const PROPS = {
   // nubes que cruzan el cielo (exteriores de día o tarde, ferry, playa)
   nubes: { capa: "far", f: (x) => `<g data-a="deriva" data-b="" data-v="60">${nube(x - 300, 180, 1.0) + nube(x + 380, 330, 0.75) + nube(x - 900, 260, 0.85)}</g>` },
   // bandada que cruza el cielo
+  // bicicleta con el carrito rojo enganchado atrás y el bebé envuelto en su manta (la salida prohibida al parque)
+  bicicleta: { capa: "main", f: (x) => El(x, PISO + 10, 460, 34, "#000", 'opacity=".3"') + G(`translate(${x},${PISO})`,
+    [-330, -70].map((cx) => Ci(cx, -100, 96, "none", `stroke="${OL}" stroke-width="16"`) + Ci(cx, -100, 96, "none", `stroke="#3a3e46" stroke-width="8"`) + Ci(cx, -100, 14, "#c8ccd2", ol(3)) + [0, 45, 90, 135].map((a) => Li(cx + 90 * Math.cos(a * Math.PI / 180), -100 + 90 * Math.sin(a * Math.PI / 180), cx - 90 * Math.cos(a * Math.PI / 180), -100 - 90 * Math.sin(a * Math.PI / 180), "#8a8e96", 3)).join("")).join("")
+    + Pa("M-330,-100 L-250,-250 L-110,-250 L-70,-100 L-200,-100 L-250,-250 M-200,-100 L-110,-250", "none", `stroke="${OL}" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"`)
+    + Pa("M-330,-100 L-250,-250 L-110,-250 L-70,-100 L-200,-100 L-250,-250 M-200,-100 L-110,-250", "none", `stroke="#2a8a8a" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"`)
+    + Li(-250, -250, -270, -310, OL, 12) + Pa("M-300,-318 L-236,-306", "none", `stroke="${OL}" stroke-width="12" stroke-linecap="round"`) + El(-110, -268, 46, 14, "#5a3a22", ol(4)) + Li(-110, -250, -110, -262, OL, 8)
+    + Li(-70, -110, 30, -130, OL, 7)
+    + R(20, -230, 330, 120, "#d23a2a", `rx="12" ${ol(7)}`) + R(36, -214, 298, 18, "#ff6a52", 'opacity=".6"') + Ci(90, -86, 34, "#2a2a30", ol(5)) + Ci(290, -86, 34, "#2a2a30", ol(5)) + Ci(90, -86, 10, "#c8ccd2") + Ci(290, -86, 10, "#c8ccd2")
+    + El(185, -240, 92, 48, "#7ab8e8", ol(5)) + Ci(185, -286, 40, "#f2c8a4", ol(5)) + Pa("M172,-322 q10,-18 22,0", "none", `stroke="${OL}" stroke-width="5" stroke-linecap="round"`) + Ci(172, -290, 5, OL) + Ci(198, -290, 5, OL) + Pa("M176,-272 q9,7 18,0", "none", `stroke="${OL}" stroke-width="4" stroke-linecap="round"`) + El(160, -278, 8, 5, "#f08a8a", 'opacity=".7"') + El(210, -278, 8, 5, "#f08a8a", 'opacity=".7"')) },
+  // águila gigante y dorada con las alas abiertas: planea bajo el protagonista (que va encima, pose flotar)
+  aguila: { capa: "main", f: (x) => `<g data-a="planea" data-b="translate(${x},${PISO - 170})" transform="translate(${x},${PISO - 170})">`
+    + [-1, 1].map((k) => `<g data-a="batir" data-b="" data-v="${k > 0 ? 1 : 0}"><g transform="scale(${k},1)">${Pa("M60,-20 Q260,-190 520,-150 L470,-110 L540,-90 L480,-60 L540,-30 L460,-10 Q300,10 60,30Z", "#6a4422", ol(7))}${Pa("M90,-10 Q260,-130 440,-110 Q300,-40 90,20Z", "#8a5a2a")}${[0, 1, 2, 3].map((i) => Li(200 + i * 70, -110 + i * 8, 260 + i * 70, -40 + i * 6, "#4a2e16", 5)).join("")}</g></g>`).join("")
+    + El(0, 0, 150, 80, "#6a4422", ol(7)) + El(-20, -20, 110, 40, "#8a5a2a", 'opacity=".8"') + Pa("M150,10 L260,-20 L260,60Z", "#5a3a1c", ol(6))
+    + Ci(-150, -60, 66, "#c8923a", ol(7)) + Pa("M-176,-104 Q-150,-130 -112,-110 Q-140,-90 -176,-104Z", "#e8b85a") + Ci(-172, -72, 12, "#ffd84a", ol(4)) + Ci(-174, -72, 5, OL)
+    + Pa("M-206,-66 Q-262,-60 -250,-20 Q-236,-38 -212,-38Z", "#f2c23a", ol(5)) + Pa("M-60,70 l-14,50 m30,-50 l-10,52", "none", `stroke="#f2c23a" stroke-width="10" stroke-linecap="round"`)
+    + luz(0, 0, 320, "#ffd84a", 0.35) + `</g>` },
+  // bandada enorme de cuervos negros que baja del cielo y se lleva al bebé envuelto en su manta azul
+  cuervos: { capa: "mid", f: (x) => { const rr = rng(Math.round(x) + 7); let s = "";
+    for (let i = 0; i < 26; i++) { const cx = x - 520 + rr() * 1040, cy = 260 + rr() * 640, sc = 0.7 + rr() * 0.8, k = rr() > 0.5 ? 1 : -1;
+      s += `<g transform="translate(${cx.toFixed(0)},${cy.toFixed(0)}) scale(${(sc * k).toFixed(2)},${sc.toFixed(2)})">${Pa("M-40,4 L-70,-8 L-66,14Z", "#14121a", ol(3))}${El(0, 0, 40, 20, "#1c1a24", ol(4))}${Ci(34, -12, 16, "#1c1a24", ol(4))}${Pa("M46,-16 L70,-8 L46,-4Z", "#4a4650", ol(3))}${Ci(38, -16, 3.5, "#ffd84a")}<g data-a="batir" data-b="" data-v="${i}">${Pa("M-14,-6 Q-30,-70 -80,-64 Q-44,-30 -6,6Z", "#26232e", ol(4))}${Pa("M8,-6 Q20,-66 64,-74 Q36,-30 14,6Z", "#2e2a38", ol(4))}</g></g>`; }
+    const bx = x, by = 640;
+    s += [-60, 0, 60].map((d) => Li(bx + d, by - 120, bx + d * 0.5, by - 30, OL, 5)).join("") + El(bx, by, 74, 56, "#7ab8e8", ol(6)) + Pa(`M${bx - 74},${by} Q${bx},${by + 40} ${bx + 74},${by}`, "none", `stroke="#5a9ad0" stroke-width="8"`) + Ci(bx, by - 34, 34, "#f2c8a4", ol(5)) + Ci(bx - 11, by - 38, 4, OL) + Ci(bx + 11, by - 38, 4, OL) + El(bx, by - 22, 9, 7, OL)
+      + [[-90, -150], [0, -170], [90, -150]].map(([dx, dy], i) => `<g transform="translate(${bx + dx},${by + dy}) scale(1.25)">${El(0, 0, 40, 20, "#1c1a24", ol(4))}${Ci(30, -10, 16, "#1c1a24", ol(4))}${Pa("M42,-14 L66,-6 L42,-2Z", "#4a4650", ol(3))}${Ci(34, -14, 3.5, "#ffd84a")}<g data-a="batir" data-b="" data-v="${i + 3}">${Pa("M-14,-6 Q-30,-70 -80,-64 Q-44,-30 -6,6Z", "#26232e", ol(4))}${Pa("M8,-6 Q20,-66 64,-74 Q36,-30 14,6Z", "#2e2a38", ol(4))}</g></g>`).join("");
+    return `<g data-a="remolino" data-b="" data-v="0">${s}</g>`; } },
   pajaros: { capa: "mid", f: (x) => `<g data-a="aleteo" data-b="" data-v="1">${[[0, 0], [70, -30], [140, 10], [-60, 40], [210, -10]].map(([dx, dy]) => pajaro(x - 700 + dx, 520 + dy)).join("")}</g>` },
   // estantería llena de libros de colores (cuarto, biblioteca, librería)
   estante: { capa: "mid", f: (x) => { const y0 = PISO - 960, w = 460, rr = rng(Math.round(x)); let s = R(x - w / 2 - 22, y0 - 24, w + 44, 870, "#7a4e2c", ol(7));
@@ -907,6 +931,9 @@ export function crearToon(svg, spec) {
       else if (a === "barre") el.setAttribute("transform", `${el.dataset.b} translate(${Math.sin(lt * 1.6) * 180},${Math.cos(lt * 3.2) * 20})`);
       else if (a === "pop") { const kp = Math.min(1, Math.max(0, (lt - p.pl.d * 0.35) / 0.3)), sc = kp < 1 ? 0.2 + ease(kp) * 0.92 : 1; el.setAttribute("transform", `translate(${v},${PISO}) scale(${sc}) translate(${-v},${-PISO})`); el.setAttribute("opacity", kp > 0 ? 1 : 0); }
       else if (a === "deriva") el.setAttribute("transform", `translate(${((lt * v + 1200) % 2600) - 1300},0)`);
+      else if (a === "batir") el.setAttribute("transform", `scale(1,${(0.35 + 0.65 * Math.abs(Math.sin(lt * 9 + v))).toFixed(3)})`);
+      else if (a === "planea") el.setAttribute("transform", `${el.dataset.b} translate(${(Math.sin(lt * 0.9) * 30).toFixed(1)},${(Math.sin(lt * 1.7) * 22).toFixed(1)}) rotate(${(Math.sin(lt * 1.1) * 3).toFixed(2)})`);
+      else if (a === "remolino") el.setAttribute("transform", `translate(${(lt * 70 + Math.sin(lt * 1.3) * 40).toFixed(1)},${(-lt * 45 + Math.sin(lt * 2.1) * 26).toFixed(1)})`);
       else if (a === "aleteo") el.setAttribute("transform", `translate(${lt * 80},${Math.sin(lt * 2 + v) * 14})`);
       else if (a === "monitor") el.setAttribute("transform", `translate(${(lt * 120) % 60 - 30},0)`);
     }
