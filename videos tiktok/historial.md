@@ -24,3 +24,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 2026-12-10 08:07 · fijo · Rocky (1976) · un cobrador de deudas de barrio pelea 15 asaltos contra el campeón · drama deportivo (15 ASALTOS, escalinata de entrenamiento, última campana)
 2026-12-10 16:40 · prueba · Las ovejas detectives (2026) · tu pastor aparece muerto y solo el rebaño sospecha · comedia de misterio (oveja, prado y aldea nuevos; mancha verde, huellas, testamento)
 - 2026-12-11 · Exit 8 (2025) · suspenso/terror · regla extrema «8 aciertos, un error vuelve a cero» · 63,8 s · tarea 5:46 (pedido del usuario)
+- 2026-12-11 · Adolescencia, sexo y muerte en Campamento Miasma (2026) · terror/suspenso · «la chica final y el asesino del lago» · 67,9 s · tarea 6:46 (pedido del usuario)

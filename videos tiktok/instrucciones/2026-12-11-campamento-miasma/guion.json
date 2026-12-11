@@ -1,0 +1,407 @@
+{
+ "titulo": "Campamento Miasma",
+ "anio": 2026,
+ "tipo": "película",
+ "animo": "terror",
+ "paleta": {
+  "a": "#1f4a30",
+  "b": "#2a6a8a",
+  "acento": "#c8582a"
+ },
+ "reparto": {
+  "tu": "mujer piel=#f0cfb0 colorPelo=#3a2418 saco=#3a5a4a ropa=#e8e0d0 pantalon=#2a2a30",
+  "billy": "mujer piel=#f4d8c0 colorPelo=rubio pelo=largo chaleco=#8a6a4a ropa=#d8c8b0 pantalon=#4a4a3a",
+  "muerte": "hombre ficticio careta=#8a8a80 careta2=#5a5a52 capucha=#2a2a2e guantes=#1a1a1a botas=#1a1a1a arma=lanza armaColor=#b8c0c8 ropa=#3a3a36 pantalon=#2a2a28"
+ },
+ "firma": {
+  "paleta": "verde oscuro de pinos, azul profundo del lago, madera rojiza de cabañas y la canoa naranja; luz de VHS en la sala",
+  "lugares": [
+   "lago",
+   "sala"
+  ],
+  "personajes": [
+   "tu",
+   "billy",
+   "muerte"
+  ],
+  "objetos": [
+   "vhs",
+   "agujero_lago"
+  ],
+  "escenas": [
+   {
+    "frase": 5,
+    "momento": "el asesino con máscara de rejilla y lanza de dos puntas junto al lago"
+   },
+   {
+    "frase": 12,
+    "momento": "la actriz habla del agujero en el lago"
+   },
+   {
+    "frase": 13,
+    "momento": "dice que el asesino volverá y se ríe como si fuera broma"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "momento": "el estudio le pide revivir la saga del campamento, con su asesino y su chica final"
+   },
+   {
+    "frases": [
+     9,
+     10,
+     11
+    ],
+    "momento": "la actriz vive aislada y la recibe con desconfianza tras una noche en una pieza de carretera"
+   },
+   {
+    "frases": [
+     12,
+     13,
+     14
+    ],
+    "momento": "el agujero en el lago y el asesino que volverá, y la frontera entre rodaje y realidad que se borra"
+   }
+  ],
+  "tema": "la obsesión por un ídolo y el miedo a mirarse de verdad",
+  "spoilers": [
+   "si el asesino es real",
+   "qué pasa en la cabaña original",
+   "si la directora y la actriz sobreviven",
+   "la cinta que sale del lago al final"
+  ],
+  "tratamiento": {
+   "genero": [
+    "terror",
+    "suspenso"
+   ],
+   "tono": "extraño, nostálgico y onírico, con terror de campamento ochentero y calma inquietante",
+   "gancho": "yt-script",
+   "por_que": "es un slasher de autor sobre una saga de terror: noches junto al lago, picados y acercamientos con temblor cuando aparece el asesino, y colores de cinta VHS"
+  },
+  "ambiente": {
+   "lago": {
+    "luz": "luna fría sobre el agua de noche y sol bajo de tarde",
+    "clima": "verano húmedo, aire quieto, niebla sobre el agua",
+    "color": "verde pino, azul profundo, madera rojiza y canoa naranja",
+    "textura": "muelle de madera, cabaña con letrero del campamento y agua oscura"
+   },
+   "sala": {
+    "luz": "brillo azul del televisor",
+    "clima": "interior cerrado de noche",
+    "color": "tonos cálidos con el azul de la pantalla",
+    "textura": "cintas VHS y televisor"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "lago",
+    "rasgos_en_escena": "directora joven de pelo castaño oscuro, chaqueta verde y camisa clara, cada vez más inquieta junto al lago"
+   },
+   "billy": {
+    "ambiente": "lago",
+    "rasgos_en_escena": "actriz mayor de pelo rubio largo, chaleco café, desconfiada y con una risa nerviosa"
+   },
+   "muerte": {
+    "ambiente": "lago",
+    "rasgos_en_escena": "asesino con capucha oscura, máscara gris de rejilla y lanza de dos puntas, que camina lento por la orilla"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: Kris, una cineasta de 29 años, es contratada por un estudio para revivir la vieja saga slasher Camp Miasma en una versión elevada; está obsesionada con Billy, la actriz que interpretó a la chica final original, y va a buscarla.",
+    "Acto 2: Kris pasa por un motel y llega hasta Billy, que vive aislada; Billy la recibe con desconfianza, dice que Little Death volverá y habla de un agujero en el lago, y luego finge que era broma; más tarde explica que Little Death es una entidad real que vive en el fondo del lago; la relación entre ambas crece y la frontera entre ficción y realidad se borra.",
+    "Acto 3 y final (uso interno, nunca en la voz): Little Death parece matarlas juntas en la cabaña original, luego aparecen vivas afuera sonriendo, sin huir; Kris advierte que el asesino sigue bajo el lago; la última imagen es una cinta VHS nueva saliendo del lago con ambas en la carátula; final ambiguo (lectura de sueño desde el motel)."
+   ],
+   "hitos": [
+    {
+     "hito": "el estudio le pide revivir la saga en versión elegante",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "la saga del campamento junto al lago, su asesino y la chica final",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "su obsesión por la actriz y la decisión de buscarla",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "la actriz aislada la recibe con desconfianza tras una noche en el camino",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "el agujero en el lago y el asesino que volverá, dicho como broma",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "la frontera entre rodaje y realidad se borra",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14,
+      15
+     ]
+    },
+    {
+     "hito": "la actriz confiesa que el asesino vive bajo el lago",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "el ataque en la cabaña original",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "si sobreviven o todo fue un sueño",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la cinta VHS que sale del lago",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Kris, cineasta de 29 años contratada para revivir la saga; quiere hacer su versión y conocer a su ídola; chaqueta verde, pelo castaño oscuro",
+    "billy": "Billy, la actriz que fue la chica final original y hoy vive aislada; desconfiada, ambigua, sabe algo del lago; pelo rubio largo y ropa de campo",
+    "muerte": "Little Death, el asesino de la saga, con máscara como de rejilla de ventilación y lanza de dos puntas; vive en un agujero del lago según la actriz"
+   },
+   "fuentes": [
+    "Festival de Cannes 2026 (Un Certain Regard), Box Office Mojo, FilmAffinity y MUBI: ficha, reparto y premisa",
+    "El Desconcierto (27-10-2026) y Sensacine: título en español y estreno en MUBI Chile",
+    "JustWatch, Comic Basics y Find This Movie (finales explicados): agujero del lago, máscara, lanza, motel y final, solo para uso interno"
+   ],
+   "palabras_spoiler": [
+    "cabaña original",
+    "sueño",
+    "carátula",
+    "sobreviven",
+    "matarlas"
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que conoces a la chica final de tu película de terror favorita.",
+   "escena": "lago noche | tu:miedo:miedo@-0.7, muerte:caminar:neutral@1.6~0.7 | agujero_lago@0.3 | general>acercar temblor",
+   "clave": "LA CHICA FINAL",
+   "kicker": "IMAGINA QUE…",
+   "ve": {
+    "terror": "noche",
+    "chica": "agujero_lago",
+    "película": "muerte"
+   }
+  },
+  {
+   "texto": "Eres una directora joven, fanática de una vieja saga de miedo.",
+   "escena": "sala tarde | tu:sentado:feliz@-0.4 | vhs@0.45+, pantalla | medio",
+   "clave": "DIRECTORA FAN",
+   "ve": {
+    "directora": "tu",
+    "saga": "vhs",
+    "fanática": "pantalla"
+   }
+  },
+  {
+   "texto": "Un estudio te pide revivirla, pero más elegante y moderna.",
+   "escena": "sala dia | tu:telefono:sorpresa@-0.1< | vhs@-0.7 | acercar",
+   "clave": "REVIVIR LA SAGA",
+   "kicker": "EL DETONANTE",
+   "inserto": "titular Estudio revive la vieja saga de terror",
+   "ve": {
+    "estudio": "titular",
+    "revivirla": "vhs"
+   }
+  },
+  {
+   "texto": "La saga ocurre en un campamento de verano junto a un lago.",
+   "escena": "lago dia extras3 | tu:caminar:feliz@-1.5~-0.4 | | general",
+   "clave": "CAMPAMENTO MIASMA",
+   "ve": {
+    "campamento": "lago",
+    "lago": "lago",
+    "verano": "dia"
+   }
+  },
+  {
+   "texto": "Ahí, en tu película favorita, acecha un asesino con máscara de rejilla y doble lanza.",
+   "escena": "lago noche | muerte:caminar:neutral@1.5~0.3 | | picado temblor",
+   "clave": "MÁSCARA DE REJILLA",
+   "ve": {
+    "asesino": "muerte",
+    "máscara": "careta",
+    "lanza": "arma"
+   }
+  },
+  {
+   "texto": "Solo una chica escapó con vida: la última en pie.",
+   "escena": "lago noche | tu:pensar:sorpresa@0.1< | | medio>primer_plano",
+   "clave": "LA ÚLTIMA EN PIE",
+   "inserto": "documento CHICA FINAL",
+   "ve": {
+    "chica": "documento",
+    "escapó": "lago"
+   }
+  },
+  {
+   "texto": "Por eso decides buscar a la actriz que la interpretó.",
+   "escena": "carretera dia | tu:caminar:decidido@-1.4~-0.3 | | lateral",
+   "clave": "BUSCAR A LA ACTRIZ",
+   "ve": {
+    "buscar": "recorrido",
+    "decides": "decidido"
+   }
+  },
+  {
+   "texto": "Para ti, ella no es solo una actriz: es tu heroína.",
+   "escena": "sala noche | tu:sentado:feliz@-0.5 | vhs@0.4, pantalla | primer_plano",
+   "clave": "TU HEROÍNA",
+   "ve": {
+    "heroína": "pantalla",
+    "actriz": "vhs"
+   }
+  },
+  {
+   "texto": "Hoy es una actriz mayor que vive aislada, lejos de todos.",
+   "escena": "lago tarde | billy:caminar:neutral@1.5~0.5 | | general>acercar",
+   "clave": "VIVE AISLADA",
+   "ve": {
+    "actriz": "billy",
+    "aislada": "lago",
+    "lejos": "general"
+   }
+  },
+  {
+   "texto": "Antes de verla, pasas la noche en una pieza de carretera.",
+   "escena": "dormitorio noche | tu:parado:miedo@0.2< | cama@-0.75 | picado",
+   "clave": "UNA NOCHE",
+   "inserto": "mapa Estudio>Carretera",
+   "ve": {
+    "pieza": "dormitorio",
+    "noche": "noche",
+    "carretera": "mapa"
+   }
+  },
+  {
+   "texto": "Al día siguiente llegas al lago, y te recibe con desconfianza.",
+   "escena": "lago dia | tu:caminar:feliz@-1.5~-0.6, billy:parado:enojo@0.45 | | lateral>medio",
+   "clave": "DESCONFIANZA",
+   "ve": {
+    "día": "dia",
+    "lago": "lago",
+    "desconfianza": "enojo"
+   }
+  },
+  {
+   "texto": "Le ofreces volver a la saga, y ella habla de un agujero en el lago.",
+   "escena": "lago dia | tu:sorpresa:sorpresa@0.05<, billy:hablar:miedo@-0.7 | agujero_lago@-0.2+ | general",
+   "clave": "UN AGUJERO",
+   "inserto": "foto Agujero en el lago",
+   "ve": {
+    "agujero": "agujero_lago",
+    "lago": "lago",
+    "habla": "hablar"
+   }
+  },
+  {
+   "texto": "Dice que el asesino va a volver… y luego se ríe, como si fuera broma.",
+   "escena": "lago tarde | billy:hablar:feliz@-0.05<, tu:miedo:miedo@-0.8 | | primer_plano",
+   "clave": "VA A VOLVER",
+   "inserto": "documento ES BROMA",
+   "ve": {
+    "asesino": "documento",
+    "ríe": "feliz",
+    "broma": "documento"
+   }
+  },
+  {
+   "texto": "Lo peor: cuanto más te acercas a ella, menos distingues el rodaje de la realidad.",
+   "escena": "lago noche | tu:pensar:miedo@-0.4, billy:parado:neutral@0.6 | agujero_lago@0.1 | picado temblor",
+   "clave": "¿REAL O RODAJE?",
+   "kicker": "LO PEOR",
+   "ve": {
+    "acercas": "billy",
+    "realidad": "agujero_lago",
+    "rodaje": "picado"
+   }
+  },
+  {
+   "texto": "Ahora tú ya no sabes si viniste a dirigir… o a sobrevivir.",
+   "escena": "lago noche | tu:miedo:miedo@-1.2~-0.3, muerte:parado:neutral@0.9 | | lateral",
+   "clave": "¿DIRIGIR O SOBREVIVIR?",
+   "ve": {
+    "sobrevivir": "muerte",
+    "tú": "tu"
+   }
+  },
+  {
+   "texto": "Y justo cuando ella confiesa que el asesino vive bajo el lago, el agua se mueve…",
+   "escena": "lago noche | tu:sorpresa:grito@-0.5, billy:miedo:miedo@-1.2 | agujero_lago@0.4+ | general>acercar temblor",
+   "clave": "BAJO EL LAGO",
+   "kicker": "Y JUSTO CUANDO",
+   "ve": {
+    "asesino": "agujero_lago",
+    "lago": "lago",
+    "agua": "agujero_lago"
+   }
+  },
+  {
+   "texto": "Se trata de Campamento Miasma, un terror extraño que te va a dejar pensando.",
+   "escena": "lago noche | tu:parado:decidido@-0.3 | | general",
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿buscarías a tu ídolo aunque te arrastre a su pesadilla?",
+   "escena": "lago tarde | tu:pensar:decidido@-0.3, billy:parado:neutral@0.7 | | medio",
+   "clave": "¿LA BUSCARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "ve": {
+    "ídolo": "billy",
+    "pesadilla": "lago",
+    "fueras": "pensar"
+   }
+  }
+ ]
+}
