@@ -263,7 +263,9 @@ En TikTok, el «título» es la **primera línea de la descripción** y la «min
 Para cada video:
 
 - 🎬 **Solo el MP4** (`videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`), enviado por el chat con `SendUserFile` (los MP4 no se suben a git). No se envía `.txt`.
-- 📋 En el chat, en un solo bloque para copiar: la descripción (con su primera línea) y los 5 hashtags. Aparte: portada y comentario fijado.
+- 📋 En el chat, el texto va en **dos partes**:
+  - **1. Descripción y hashtags:** un bloque para copiar con la descripción (con su primera línea) y los 5 hashtags, más la portada.
+  - **2. Comentarios y respuestas posibles:** el comentario fijado y 3 a 5 comentarios probables de la audiencia (ej. «Primer comentario», «¿Dónde la veo?», «¿Es para mayores?»), cada uno con una respuesta corta que termine en pregunta. Las respuestas son sugerencias: no incluyen datos que no estén verificados (si no se confirmó la plataforma, se dice).
 - 📌 Un resumen corto:
   - qué obra y por qué (puntaje, tendencia y fuente);
   - el tratamiento;
