@@ -1,0 +1,39 @@
+{
+  "titulo": "El renacido",
+  "anio": 2015,
+  "tipo": "película",
+  "genero": "drama",
+  "animo": "drama",
+  "paleta": {"a": "#1B2430", "b": "#E9EEF2", "acento": "#C8562E"},
+  "reparto": {
+    "guia": "hombre barba pelo=largo colorPelo=#3B2A1E piel=#C99B78 ropa=#6B4A2F panuelo=#C8562E botas=#3a2a1e",
+    "cazador": "hombre barba colorPelo=castano ropa=#33452F gorro=#7A7A72",
+    "traidor": "hombre pelo=corto colorPelo=rubio piel=#E2C4A8 gorro=#7A7A72 ropa=#2F4A63",
+    "osa": "oso pelaje=#5A3A22 erguido",
+    "osa4": "oso pelaje=#5A3A22"
+  },
+  "acertijo": [
+    {"texto": "Adivina la película antes de que se acabe el tiempo.", "kicker": "ADIVINA LA PELÍCULA", "clave": "¿CUÁL ES?",
+     "escena": "bosque tarde nieve | guia:caminar:decidido@-1.3~0> | | general"},
+    {"texto": "Pista uno: el invierno de mil ochocientos veintitrés.", "kicker": "PISTA 1 DE 5", "clave": "1823",
+     "escena": "bosque tarde nieve | guia:caminar:neutral@-1.2~0.2> | huellas@-0.5 | lateral"},
+    {"texto": "Pista dos: un grupo de cazadores de pieles.", "kicker": "PISTA 2 DE 5", "clave": "CAZADORES DE PIELES",
+     "escena": "bosque tarde nieve | guia:parado:decidido@-0.55, cazador:sentado:neutral@0.55 | fogata@0 | general"},
+    {"texto": "Pista tres: lo dan por muerto… y lo entierran respirando.", "kicker": "PISTA 3 DE 5", "clave": "ENTERRADO VIVO",
+     "escena": "bosque tarde nieve | guia:acostado:miedo@-0.3, traidor:caminar:enojo@0.3~1.4> | | picado"},
+    {"texto": "Pista cuatro: se arrastra cientos de kilómetros por la nieve.", "kicker": "PISTA 4 DE 5", "clave": "SE ARRASTRA",
+     "escena": "bosque tarde nieve | guia:agachado:decidido@-1.1~0.1> | huellas@-0.7 | lateral temblor"},
+    {"texto": "Pista cinco: una osa gigante sale del bosque.", "kicker": "PISTA 5 DE 5", "clave": "UNA OSA",
+     "escena": "bosque tarde nieve | osa:parado:grito@0.4<, guia:miedo:miedo@-0.6> | | general>primer_plano temblor"},
+    {"texto": "¿La adivinaste? Te leo en comentarios.", "kicker": "TE LEO EN COMENTARIOS", "clave": "¿LA ADIVINASTE?",
+     "escena": "bosque tarde nieve | guia:pensar:neutral | fogata@0.45 | acercar"}
+  ],
+  "respuesta": [
+    {"texto": "¡Sííí! Se trata de El renacido.", "titulo": true,
+     "escena": "bosque tarde nieve | guia:parado:decidido | | general"},
+    {"texto": "El guía que sobrevive a una osa y se arrastra por la nieve para hacer justicia.", "clave": "SUPERVIVENCIA",
+     "escena": "bosque tarde nieve | guia:agachado:decidido@-1.1~-0.2>, osa4:parado:enojo@0.75< | | lateral"},
+    {"texto": "La reseña completa ya está en mi perfil, en el video anclado.", "perfil": true, "clave": "VIDEO ANCLADO",
+     "escena": "bosque tarde nieve | guia:senalar:feliz@-0.6> | fogata@0.35 | general"}
+  ]
+}
