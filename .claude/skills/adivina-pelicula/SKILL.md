@@ -1,170 +1,75 @@
 ---
 name: "adivina-pelicula"
-description: "Genera 2 videos MP4: Parte 1 (acertijo 3s con detalles característicos) y Parte 2 (respuesta + explicación visual). Estilo Toon de cine. Reactivación de contenido antiguo con tráfico nuevo. Usar: «crea acertijo de [película]»."
+description: "Formato «Adivina la película» para la cuenta de cine en TikTok: produce 2 MP4 verticales con el motor Toon de cine de creador-tendencias (voz Alex, sin imágenes de la obra). Video 1: 5 pistas dibujadas con cronómetro y tictac hasta 0, cierre «¿La adivinaste? Te leo en comentarios». Video 2: «¡Sí! Se trata de…» y llamado al perfil, donde la reseña está en el video anclado. Solo para obras ya reseñadas en el canal. Usar al pedir «adivina la película», «acertijo de [obra]» o /adivina-pelicula <obra>."
 ---
 
-# Adivina la película — 2 videos
+# Adivina la película
 
-**Formato ejecutable:** genera 2 videos MP4 verticales (9:16) con estilo Toon de cine.
+Dos videos cortos que mandan tráfico nuevo a una **reseña que ya existe** en el canal.
 
-- **Parte 1 (Acertijo):** 3 s — Escena icónica + voz plantea detalles + pregunta «¿Qué película es?»
-- **Parte 2 (Respuesta):** 10–15 s — Revela película + muestra por qué se reconoce + invita a seguir
+- 🧩 **Video 1 · Acertijo (16–30 s):** 5 pistas dibujadas, de la más difícil a la más fácil, con un **cronómetro** que baja hasta 0 y suena (tictac, más rápido en los últimos 3 s, alarma al final). Cierra con «¿La adivinaste? Te leo en comentarios». **Nunca dice el título.**
+- ✅ **Video 2 · Respuesta (9–20 s):** asume que el espectador acertó: «¡Sííí! Se trata de…», un recuerdo de la premisa y «La reseña completa ya está en mi perfil, en el video anclado», con la tarjeta 📌 ANCLADO y una flecha hacia el perfil.
 
-## Flujo de generación
+Comando: `python3 -I .claude/skills/adivina-pelicula/construir_acertijo.py <carpeta>` lee `<carpeta>/acertijo.json` y deja `<carpeta>/acertijo.mp4` y `<carpeta>/respuesta.mp4`.
 
-### 🎬 VIDEO 1: ACERTIJO (3 segundos exactos)
+## 0. Reglas
 
-**Contenido:**
-- **Visual:** escena más icónica de la película (1 clip o 2 frames máximo).
-- **Voz:** plantea 2–3 detalles característicos en 1.5 s máximo.
-  - Ej: «Personaje con cara verde. Misterio en el espejo. ¿Qué película es?»
-- **Texto en pantalla:** «¿Qué película es?» (últimas 0.5 s).
-- **Música:** sonido corto, gancho (1–2 notas, no la música de la reseña).
+- 📌 **Solo obras ya reseñadas.** La respuesta manda al video anclado: la obra debe figurar con «video ok» o «reseñada» en `videos tiktok/peliculas-usadas.txt`. El constructor se detiene si no está. Si no hay reseña, se hace primero con `creador-tendencias`.
+- 🔁 **Un acertijo por obra:** `python3 -I .claude/skills/adivina-pelicula/registro_acertijos.py buscar "<obra>"` antes de empezar.
+- 🎞️ **Nada literal de la obra** (las mismas reglas de `creador-tendencias` §0): ni fotogramas, ni grabaciones de pantalla, ni pósters, logos, música original, ni nombres de actores o personajes. Todo lo dibuja el motor toon. Si el usuario sube un clip de la película, no se usa en el video: sirve solo para mirar la escena y describirla.
+- 🧑‍🎨 **Mismo reparto que la reseña.** Copia rasgos y paleta de `videos tiktok/instrucciones/<fecha>-<obra>/` (`guion.json` o `guion-visual.txt`): quien vio la reseña reconoce al protagonista.
+- 🚫 **Sin spoilers:** las pistas salen de la presentación y la mitad de la obra, igual que en la reseña.
+- 🎙️ **Voz Alex** (la del canal) en los dos videos.
 
-**Estilo:**
-- Fondo oscuro al inicio (sorpresa).
-- Escena brilla o tiembla (atención).
-- Letra blanca y legible (contraste).
+## 1. Ficha y pistas
 
-**Resultado:** MP4 vertical, 1080p, 3 s exactos.
+1. Lee la reseña de la obra (`ficha.txt`, `guion-voz.txt` o `guion.json`) y elige **5 pistas** visuales, cada una dibujable en una escena:
+   - Pistas 1–2, **difíciles:** época, lugar, oficio, una cifra («1823», «cazadores de pieles»).
+   - Pistas 3–4, **medias:** el conflicto o la regla del mundo («enterrado vivo», «se arrastra por la nieve»).
+   - Pista 5, **la que la delata:** la escena icónica («una osa gigante sale del bosque»).
+2. Cada pista es una frase corta (5–10 palabras) que empieza con «Pista uno: …». Las 5 juntas suman 12–16 s de voz.
+3. Escribe `acertijo.json` en una carpeta de trabajo (`videos tiktok/acertijos/AAAA-MM-DD-obra/`, que no se sube a git salvo `acertijo.json`). Ejemplo completo: `ejemplos/el-renacido.json`.
 
----
+## 2. acertijo.json
 
-### 🎬 VIDEO 2: RESPUESTA (10–15 segundos)
-
-**Contenido:**
-- **Título grande:** nombre de la película (primeros 1.5 s).
-- **Voz:** explica por qué se reconoce (3–5 detalles visuales).
-  - Ej: «Personaje verde + rayas negras + espejo = [Película]. Su firma es el contraste en la cara…»
-- **Visual:** 3–4 frames clave de esa película (vestuario, lugar, personaje, efecto).
-- **Cierre:** «¿La adivinaste? Mira mi perfil para más.»
-
-**Estilo:**
-- Mismo estilo Toon de cine que creador-tendencias.
-- Cambio de escena cada 2–3 s (mantiene ritmo).
-- Insertos gráficos: nombre del personaje, cifra o dato curioso.
-- Color vivo (igual a la reseña existente de la película).
-
-**Resultado:** MP4 vertical, 1080p, 10–15 s.
-
-## Requisitos antes de generar
-
-- 🎬 **Película elegida:** de cualquier género, conocida en TikTok.
-- 📌 **Sin duplicados:** verificar con `python3 -I registro_acertijos.py buscar "[película]"`.
-- 🖼️ **Escena icónica clara:** reconocible en 3 s sin audio ni contexto.
-- 🎨 **Estilo visual:** usar paleta y personajes del Toon de cine (creador-tendencias).
-
-## Proceso de generación
-
-### 📋 Paso 1: Ficha de la película
-
-Antes de crear los videos, prepara:
-- **Título:** nombre exacto de la película.
-- **Escena acertijo:** descripción breve (ej: «personaje verde en espejo»).
-- **3 detalles visuales únicos:** los que todos reconocen de esa película.
-- **Dato curioso o cifra:** para el Video 2 (ej: «125 años», «3 muertes por ciclo»).
-
-Guarda esto en `/tmp/acertijo-ficha.json`:
 ```json
 {
-  "titulo": "[Película]",
-  "escena_acertijo": "descripción corta",
-  "detalles": ["detalle 1", "detalle 2", "detalle 3"],
-  "dato_interesante": "cifra o hecho"
+  "titulo": "El renacido", "anio": 2015, "tipo": "película", "genero": "drama", "animo": "drama",
+  "paleta": {"a": "#1B2430", "b": "#E9EEF2", "acento": "#C8562E"},
+  "reparto": {"guia": "hombre barba pelo=largo ...", "osa": "oso pelaje=#5A3A22 erguido"},
+  "acertijo": [
+    {"texto": "Adivina la película antes de que se acabe el tiempo.", "kicker": "ADIVINA LA PELÍCULA", "clave": "¿CUÁL ES?", "escena": "..."},
+    {"texto": "Pista uno: ...", "kicker": "PISTA 1 DE 5", "clave": "1823", "escena": "..."},
+    "... pistas 2 a 5 ...",
+    {"texto": "¿La adivinaste? Te leo en comentarios.", "kicker": "TE LEO EN COMENTARIOS", "clave": "¿LA ADIVINASTE?", "escena": "..."}
+  ],
+  "respuesta": [
+    {"texto": "¡Sííí! Se trata de <obra>.", "titulo": true, "escena": "..."},
+    {"texto": "<la premisa en una frase>", "clave": "<palabra>", "escena": "..."},
+    {"texto": "La reseña completa ya está en mi perfil, en el video anclado.", "perfil": true, "clave": "VIDEO ANCLADO", "escena": "..."}
+  ]
 }
 ```
 
-### 🎥 Paso 2: VIDEO 1 — Acertijo (HyperFrames)
+- **Escenas, reparto, poses y cámaras:** la misma sintaxis de `creador-tendencias/estilo/ESTILO.md` (lugares, `nieve`, `lluvia`, `@x~x2`, `general>primer_plano`, `temblor`…). Si una pista necesita un lugar, animal u objeto que el motor no tiene, se dibuja primero en `estilo/toon/toon.js` y se documenta en `ESTILO.md`.
+- **Acertijo:** la primera frase es el gancho; el cronómetro arranca con la pista 1 y llega a 0 justo cuando empieza la última frase.
+- **Respuesta:** la frase con `"titulo": true` muestra la tarjeta del título; la frase con `"perfil": true` muestra la tarjeta 📌 ANCLADO a la derecha (pon al protagonista a la izquierda, `@-0.6`, con cámara `general`, para que la tarjeta no le tape la cara).
 
-**Entrada:** MP4 de la película o referencia visual.
+## 3. Producción
 
-1. Abre HyperFrames con `video_edits_open_panel` (si existe clip o referencia).
-2. Recorta **exactamente 3 segundos** de la escena más icónica.
-3. **Voz:** locutora (tono misterio, no Alex) lee los 2–3 detalles característicos.
-   - Duración: máximo 1.5 s.
-   - Frase: «[Detalle 1]. [Detalle 2]. ¿Qué película es?»
-4. **Texto en pantalla:** 
-   - Fondo oscuro + letra blanca.
-   - «¿Qué película es?» (últimas 0.5 s).
-5. **Música:** sonido corto (1–2 s, gancho viral).
-6. **Render:** 9:16 vertical, 1080p, 3 s exactos.
+1. **Sin render primero:** `construir_acertijo.py <carpeta> --sin-render`. Genera voz, música, tictac y proyecto, y corre `validar_frames.mjs`. Deja `frames-acertijo/contactos.jpg` y `frames-respuesta/contactos.jpg`.
+2. **Revisión visual** de las dos hojas, cuadro por cuadro:
+   - ¿El número del cronómetro baja y se lee sobre el cielo?
+   - ¿Cada pista muestra lo que dice su frase? ¿El título **no** aparece en ningún cuadro del acertijo?
+   - ¿Caras visibles, nadie cortado, la tarjeta ANCLADO sin tapar al protagonista?
+   - ¿Hay `ERROR CUADRO` (texto cortado, video sin color)? Corrige `acertijo.json` y repite.
+3. **Render:** `construir_acertijo.py <carpeta>` (o `--solo acertijo|respuesta`).
+4. Revisa cada MP4 con una hoja de cuadros: `ffmpeg -i acertijo.mp4 -vf "fps=1,scale=180:-1,tile=8x3" -frames:v 1 hoja.jpg`.
+5. Entrega los dos MP4 en el chat (SendUserFile) y copia ambos a `videos tiktok/exportables/AAAA-MM-DD-obra-acertijo.mp4` y `-respuesta.mp4`.
 
-**Salida:** `acertijo-[película]-video1.mp4`
+## 4. Publicación (en el chat, listo para copiar)
 
-### 🎬 Paso 3: VIDEO 2 — Respuesta (Toon de cine)
-
-**Entrada:** ficha + paleta de creador-tendencias.
-
-1. **Título (1.5 s):** nombre grande de la película + fondo de su color característico.
-2. **Explicación visual (8 s):** voz explica por qué se reconoce + 3–4 frames.
-   - Voz: «Personaje [nombre] con [vestido] + [lugar] = [película]. Su firma es [dato]…»
-   - Frames: personaje principal, lugar icónico, efecto visual, inserto de dato.
-3. **Cierre (2 s):** «¿La adivinaste? Mira mi perfil para más acertijos.»
-4. **Estilo:**
-   - Cambio de escena cada 2–3 s.
-   - Insertos gráficos (nombre, cifra, lista de rasgos).
-   - Color vivo, mismo que la película.
-
-**Salida:** `acertijo-[película]-video2.mp4` (10–15 s total)
-
-### 📤 Paso 4: Publicación
-
-1. **Video 1 (Acertijo):** publica el MP4 de 3 s.
-   ```
-   Caption: «La respuesta está en mi perfil 👇🎬 ¿Qué película es?»
-   Hashtags: #AdivinaLaPelicula #Cine #[Película]
-   ```
-
-2. **Video 2 (Respuesta):** publica el MP4 de 10–15 s.
-   ```
-   Caption: «Respuesta: [Película]. La adivinaste? 🎞️ 
-   El acertijo está 👆 (video anterior).»
-   Hashtags: #AdivinaLaPelicula #Cine #[Película]
-   ```
-
-3. **Registro:** ejecuta tras publicar.
-   ```bash
-   python3 -I registro_acertijos.py crear "[película]" "<URL_video1>"
-   ```
-
-## Escenas sugeridas (patrón)
-
-- **Entrada icónica** de un personaje (vestuario, silueta, primer plano).
-- **Momento de tensión visual** (luz, posición, objeto).
-- **Transformación o efecto** (el instante que todos recuerdan).
-- **Lugar característico** (ventana, nave, castillo, mundo).
-
-**Lo que NO funciona:**
-- Escenas con otro actor o película de fondo.
-- Planos que necesitan contexto previo.
-- Clips que revelan el final.
-- Efectos que confunden con otra película.
-
-## Validación antes de render
-
-- ✅ El clip es reconocible en 3 s, sin audio.
-- ✅ La reseña antigua existe en el canal.
-- ✅ La película no se repite en acertijos (máx. 1 por película).
-- ✅ Voz clara en Parte 1; duración exacta.
-- ✅ Formato 9:16, calidad mínima 1080p.
-
-## Reglas que no se negocian
-
-- 🎬 **Una película, un acertijo.** No repitas escenas ni películas.
-- 🤐 **Sin respuesta en Parte 1.** La magia es el misterio.
-- 📌 **Reseña existente.** No crees videos nuevos; redirige a viejos.
-- 🔗 **Enlace evidente.** El perfil conecta fácilmente ambas partes.
-- ⏱️ **3 segundos exactos.** La métrica es la corta duración.
-
-## Resultado esperado
-
-- Parte 1 genera curiosidad → profundiza el perfil.
-- Visitantes llegan a Parte 2 → ven la reseña completa.
-- Reseña antigua gana vistas (retención de tu archivo).
-- Nuevo tráfico a través de un formato contenedor (el acertijo).
-
----
-
-**Uso:**
-- `/adivina-pelicula Beetlejuice 0:15 a 0:18` (película y timecode del clip).
-- O simplemente: `crea un acertijo de [película]` (elige la escena tú).
+1. **Video 1 primero.** Primera línea: «Adivina la película en 15 segundos ⏱️ ¿Cuál es?». Comentario fijado: «Escribe tu respuesta 👇 mañana subo la solución». Hashtags: `#adivinalapelicula #reto #peliculas #cine #<género>` (sin el título: delataría la respuesta).
+2. **Video 2 al día siguiente** (o cuando el Video 1 tenga comentarios). Primera línea: «Respuesta: <obra> 🎬 La reseña completa está anclada en mi perfil». Hashtags: `#<obra sin espacios> #adivinalapelicula #reseñadepeliculas #peliculasrecomendadas #<género>`.
+3. **Ancla la reseña** de esa obra en el perfil mientras dure el reto.
+4. Registra: `python3 -I .claude/skills/adivina-pelicula/registro_acertijos.py crear "<obra>" "<URL del video 1>"`.

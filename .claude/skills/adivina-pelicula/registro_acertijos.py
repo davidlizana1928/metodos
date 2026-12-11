@@ -11,9 +11,10 @@ Uso:
 import sys
 import json
 import os
+import pathlib
 from datetime import datetime
 
-REGISTRO_FILE = "videos tiktok/acertijos-registro.json"
+REGISTRO_FILE = str(pathlib.Path(__file__).resolve().parents[3] / "videos tiktok" / "acertijos-registro.json")
 
 def cargar_registro():
     if os.path.exists(REGISTRO_FILE):

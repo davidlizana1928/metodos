@@ -131,8 +131,31 @@ function oveja(o, P) {
   return `${El(0, 0, 175, 24, "#000", 'opacity=".3"')}<g class="cad" data-b="" transform="">${pD}<g class="tor" data-b="" transform="">${cuerpo}${panuelo}${campana}${cabeza}</g>${pI}</g>`;
 }
 
+// ───────────── oso (cuatro patas como la oveja; «erguido» = de pie sobre las patas traseras, al ataque) ─────────────
+function oso(o, P) {
+  const pel = o.pelaje || "#6b4a2e", hoc = o.hocico || cla(pel, 0.32), emo = o.emocion || "neutral", fiero = ["enojo", "grito", "decidido"].includes(emo);
+  const garras = (x) => [-12, 0, 12].map((d) => Pa(`M${x + d - 4},172 L${x + d},188 L${x + d + 4},172Z`, "#f2ead8", ol(2))).join("");
+  const leg = (x, c) => G(`translate(${x},0)`, limb(160, 46, c) + El(0, 166, 30, 14, osc(c, 0.2), ol(4))) + garras(x);
+  const pI = `<g class="pI" data-b="translate(0,-170)" transform="translate(0,-170)">${leg(-130, pel)}${leg(70, pel)}</g>`;
+  const pD = `<g class="pD" data-b="translate(0,-170)" transform="translate(0,-170)">${leg(-80, osc(pel, 0.25))}${leg(120, osc(pel, 0.25))}</g>`;
+  let mechones = ""; for (let i = 0; i < 9; i++) mechones += Pa(`M${-170 + i * 40},-330 l12,-22 l10,20`, "none", `stroke="${osc(pel, 0.3)}" stroke-width="5" stroke-linecap="round"`);
+  const cuerpo = El(0, -260, 210, 120, pel, ol(7)) + El(-40, -345, 110, 60, pel, ol(6)) + El(-40, -300, 190, 90, pel) + mechones + El(-60, -320, 80, 22, cla(pel, 0.2), 'opacity=".4"');
+  const ojo = (k, x) => `<g class="o${k}" data-b="translate(${x},-20)" transform="translate(${x},-20)">${El(0, 0, 11, 12, fiero ? "#ffcf40" : "#fff", ol(3))}<g class="pu">${Ci(1, 2, 6, "#120c08")}</g>${fiero ? Pa(`M-14,-16 L14,${x < 0 ? -4 : -4} L14,-16Z`, pel) : ""}</g>`;
+  const oreja = (k) => Ci(k * 58, -78, 26, pel, ol(5)) + Ci(k * 58, -78, 13, osc(pel, 0.35));
+  const dientes = [-18, -6, 6, 18].map((x) => Pa(`M${x - 5},52 L${x},66 L${x + 5},52Z`, "#fff", ol(2))).join("");
+  const cabeza = `<g class="cab" data-b="translate(190,-300)" transform="translate(190,-300)">
+    ${oreja(-1)}${oreja(1)}${El(0, -10, 86, 80, pel, ol(6))}${El(18, 34, 56, 40, hoc, ol(5))}${El(30, 14, 22, 15, "#1a1210", ol(3))}${El(24, 10, 7, 4, "#fff", 'opacity=".5"')}
+    ${ojo("I", -30)}${ojo("D", 22)}
+    <g class="boca">${fiero ? `${El(18, 58, 34, 18, "#4a1418", ol(4))}${dientes}` : Pa("M0,56 Q18,66 36,56", "none", `stroke="${OL}" stroke-width="5" stroke-linecap="round"`)}</g>
+    <g class="bocaA" style="display:none">${El(18, 62, 36, 26, "#4a1418", ol(4))}${dientes}</g>
+  </g>`;
+  const base = o.erguido ? "rotate(-48 -150 -60)" : "";
+  return `${El(0, 0, 230, 28, "#000", 'opacity=".3"')}<g class="cad" data-b="${base}" transform="${base}">${pD}<g class="tor" data-b="" transform="">${cuerpo}${cabeza}</g>${pI}</g>`;
+}
+
 export function personaje(o, P, sem) {
   if (o.tipo === "oveja") return oveja(o, P);
+  if (o.tipo === "oso") return oso(o, P);
   const tipo = o.tipo || "hombre", nino = /^nin/.test(tipo), mujer = /mujer|nina|anciana/.test(tipo), viejo = /ancian/.test(tipo);
   const robot = !!o.robot, juguete = !!o.juguete;
   const piel = o.piel || o.pelaje || (robot ? "#b9c2cc" : PIELES[sem % PIELES.length]), ropa = o.ropa || "#3b5a7a", pant = o.pantalon || "#2b2b36";
@@ -383,11 +406,11 @@ const LUG = {
   },
   bosque(op, P, r) {
     const n = op.noche;
-    let far = cielo(n, P) + (n ? estrellas(r, 80, 600) + luna(780, 320) : sol(780, 300));
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 80, 600) + luna(780, 320) : op.tarde ? sol(780, 420, "#ffb070") : sol(780, 300));
     const capas = [[1100, 0.85, "#0e1a22"], [1250, 0.65, "#112018"], [1380, 0.45, "#14281c"]];
     let mid = "";
-    capas.forEach(([y, k, c], j) => { let s = ""; for (let i = 0; i < 16; i++) s += pino(-760 + i * 175 + r() * 80, y + 60, 420 + r() * 300 + j * 60, n ? mix(c, P.a, 0.3) : mix(c, "#2f6a3a", 0.6)); (j === 0 ? (far += s) : (mid += s)); mid += R(-800, y - 120, 2700, 160, grad([[0, "#c8d8e8", 0], [0.5, "#c8d8e8", 0.12 * k], [1, "#c8d8e8", 0]]), `data-a="niebla" data-b="" data-v="${12 + j * 10}"`); });
-    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#16221a" : "#3a5a30"], [1, "#0a100c"]])) + Pa("M300,-200 L100,1500 L520,1500 L460,-200Z", grad([[0, "#dfe8ff", 0.12], [1, "#dfe8ff", 0]]));
+    capas.forEach(([y, k, c], j) => { let s = ""; for (let i = 0; i < 16; i++) s += pino(-760 + i * 175 + r() * 80, y + 60, 420 + r() * 300 + j * 60, mix(n ? mix(c, P.a, 0.3) : mix(c, "#2f6a3a", 0.6), "#e4ecf4", op.nieve ? 0.38 : 0)); (j === 0 ? (far += s) : (mid += s)); mid += R(-800, y - 120, 2700, 160, grad([[0, "#c8d8e8", 0], [0.5, "#c8d8e8", 0.12 * k], [1, "#c8d8e8", 0]]), `data-a="niebla" data-b="" data-v="${12 + j * 10}"`); });
+    const main = R(-800, PISO - 140, 2700, 1400, grad(op.nieve ? [[0, n ? "#9aa8bc" : "#eef3fa"], [1, n ? "#4a5668" : "#a8b8cc"]] : [[0, n ? "#16221a" : "#3a5a30"], [1, "#0a100c"]])) + Pa("M300,-200 L100,1500 L520,1500 L460,-200Z", grad([[0, "#dfe8ff", 0.12], [1, "#dfe8ff", 0]]));
     const fore = R(-620, -500, 150, 2400, "#0a0f0b", ol(6)) + R(1560, -500, 170, 2400, "#0a0f0b", ol(6)) + El(-200, PISO + 220, 300, 120, "#0d1a10") + El(1300, PISO + 230, 320, 130, "#0d1a10");
     return { far, mid, main, fore };
   },
@@ -844,9 +867,10 @@ export function crearToon(svg, spec) {
     });
     extra.mid += ext.map((q) => `<g id="${q.id}">${q.svg}</g>`).join("");
     const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? [...pjs.slice(1), ...pjs.slice(0, 1)].map((p) => `<g id="${p.id}">${p.svg}</g>`).join("")  /* el protagonista (el primero de la lista) se dibuja al final: queda al frente */ + extra.sobre : ""}</g>`;
+    const nevada = e.nieve ? `<g data-a="nevada" data-b="">${(() => { let s = ""; const rr = rng(91 + i); for (let k = 0; k < 140; k++) { const x = rr() * 1300 - 100, y = rr() * 1920, rad = 4 + rr() * 7; s += Ci(x, y, rad, "#ffffff", `opacity="${(0.55 + rr() * 0.45).toFixed(2)}"`) + Ci(x, y - 1920, rad, "#ffffff", `opacity="${(0.55 + rr() * 0.45).toFixed(2)}"`); } return s; })()}</g>` : "";
     const lluvia = e.lluvia ? `<g class="lluvia" data-a="lluvia" data-b="">${(() => { let s = ""; const rr = rng(77 + i); for (let k = 0; k < 170; k++) { const x = rr() * 1300 - 100, y = rr() * 1920; s += Li(x, y, x - 14, y + 60, "#b8c8e8", 3, 'opacity=".5"') + Li(x, y - 1920, x - 14, y - 1860, "#b8c8e8", 3, 'opacity=".5"'); } return s; })()}</g>` : "";
     const tinte = e.noche && !["sotano", "interrogatorio", "nave", "espacio"].includes(e.lugar) ? R(0, 0, W, H, P.a, 'opacity=".06"') : "";
-    return { pl, e, pjs, ext, html: `<g class="plano" id="pl${i}" style="display:none">${CAPAS.map(([c]) => capa(c)).join("")}<g class="pant">${lluvia}${tinte}${[e.camara, e.camara2].includes("detalle") ? `<g class="foco" style="display:none">${R(0, 0, W, H, "#000", 'mask="url(#focoM)" opacity=".78"')}${Ci(540, 960, 380, "none", 'stroke="#fff6d0" stroke-width="10" opacity=".5"')}</g>` : ""}</g></g>` };
+    return { pl, e, pjs, ext, html: `<g class="plano" id="pl${i}" style="display:none">${CAPAS.map(([c]) => capa(c)).join("")}<g class="pant">${nevada}${lluvia}${tinte}${[e.camara, e.camara2].includes("detalle") ? `<g class="foco" style="display:none">${R(0, 0, W, H, "#000", 'mask="url(#focoM)" opacity=".78"')}${Ci(540, 960, 380, "none", 'stroke="#fff6d0" stroke-width="10" opacity=".5"')}</g>` : ""}</g></g>` };
   });
   svg.innerHTML = `<defs>${DEF.join("")}<mask id="focoM"><rect width="${W}" height="${H}" fill="#fff"/><circle cx="540" cy="960" r="380" fill="#000"/></mask></defs>${planos.map((p) => p.html).join("")}`;
   for (const [i, p] of planos.entries()) {
@@ -894,7 +918,7 @@ export function crearToon(svg, spec) {
       const { o, ps, x, dir } = mover(q, n);
       postura(q, o, ps, dir, x, n);
       q.xa = x;
-      const ov = o.tipo === "oveja", suelo = q.suelo;
+      const ov = o.tipo === "oveja" || (o.tipo === "oso" && !o.erguido), suelo = q.suelo;
       const cara = o.pose === "acostado" ? (suelo ? PISO - 90 : PISO - 385) : PISO + ps.bob * q.sc - (ov ? 300 : 590) * q.sc;
       if (n === 0) F = { x: o.pose === "acostado" ? (suelo ? x + 290 * q.sc : x - 290) : x + (ov ? 150 * dir * q.sc : 0), y: cara, gx: x, oy: ov ? 200 : 0 };  // oveja: la cara va más abajo, el plano general baja con ella
     });
@@ -909,7 +933,8 @@ export function crearToon(svg, spec) {
     p.capas.forEach((g, j) => { const f = CAPAS[j][1], z = 1 + (c.z - 1) * f, cx = 540 + (c.x - 540) * f, cy = 960 + (c.y - 960) * f; g.setAttribute("transform", `translate(540,960) scale(${z}) translate(${-cx},${-cy})`); });
     for (const el of p.anims) {
       const a = el.dataset.a, v = +(el.dataset.v || 0);
-      if (a === "lluvia") el.setAttribute("transform", `translate(${(lt * 220) % 14},${(lt * 1700) % 1920})`);
+      if (a === "nevada") el.setAttribute("transform", `translate(${Math.sin(lt * 0.9) * 40},${(lt * 210) % 1920})`);
+      else if (a === "lluvia") el.setAttribute("transform", `translate(${(lt * 220) % 14},${(lt * 1700) % 1920})`);
       else if (a === "parp") el.setAttribute("opacity", (0.72 + 0.2 * Math.sin(lt * 23) * Math.sin(lt * 7.3)).toFixed(3));
       else if (a === "sirena") el.setAttribute("opacity", Math.sin(lt * 9 + v * Math.PI) > 0 ? 0.95 : 0.1);
       else if (a === "blink") el.setAttribute("opacity", Math.sin(lt * 3 + v) > -0.3 ? 1 : 0.2);
