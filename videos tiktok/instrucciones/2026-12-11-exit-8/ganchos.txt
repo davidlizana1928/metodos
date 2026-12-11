@@ -1,0 +1,10 @@
+Imagina que para salir del metro debes acertar ocho veces seguidas. | Imagine that to leave the subway you must be right eight times in a row.
+Imagina que un error en un pasillo te devuelve a cero, siempre. | Imagine that one mistake in a hallway sends you back to zero, every time.
+Imagina que quedas atrapado en el mismo pasillo del metro para siempre. | Imagine you get trapped in the same subway hallway forever.
+Imagina que la única regla para escapar es notar lo que cambió. | Imagine the only rule to escape is noticing what changed.
+Imagina que cada salida que cruzas es exactamente la misma que la anterior. | Imagine every exit you cross is exactly the same as the last one.
+Imagina que quedas atrapado en el metro y necesitas 8 aciertos seguidos para salir. | Imagine you get trapped in the subway and you need 8 correct calls in a row to escape.
+Imagina que quedas atrapado en un pasillo y un solo error te devuelve a cero. | Imagine you get trapped in a hallway and a single mistake sends you back to zero.
+Imagina que quedas atrapado en el mismo pasillo y solo escapas tras 8 aciertos. | Imagine you get trapped in the same hallway and you only escape after 8 correct calls.
+Imagina que te pierdes en el metro y la salida 8 nunca llega. | Imagine you get lost in the subway and exit 8 never comes.
+Imagina que caminas el mismo pasillo cien veces y un error te borra todo. | Imagine you walk the same hallway a hundred times and one mistake erases everything.

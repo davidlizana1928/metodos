@@ -639,6 +639,38 @@ const LUG = {
     const fore = R(-800, PISO + 260, 2700, 30, n ? "#3a5a3a" : "#5a9a4a") + Array.from({ length: 10 }, (_, i) => El(-700 + i * 280, PISO + 270, 70, 34, n ? "#2a4a2a" : "#4a8a3a", ol(4)) + Ci(-700 + i * 280 + 20, PISO + 250, 9, ["#ff5a8a", "#ffd84a", "#ffffff"][i % 3])).join("");
     return { far, mid, main, fore };
   },
+  // pasillo de metro subterráneo: azulejos blancos, tubos fluorescentes, carteles en la pared, puerta de servicio y franja amarilla
+  metro(op, P, r) {
+    const az = "#d2f0e0";
+    let mid = R(-800, -500, 2700, PISO + 400, grad([[0, "#b4e2cc"], [1, az]]));
+    for (let j = 0; j < 22; j++) mid += Li(-800, -480 + j * 90, 1900, -480 + j * 90, "#86bfa6", 3);
+    for (let i = 0; i < 31; i++) mid += Li(-800 + i * 90, -500, -800 + i * 90, PISO - 140, "#86bfa6", 3);
+    mid += R(-800, PISO - 440, 2700, 70, "#14a05a", ol(4));  // cenefa verde
+    for (let i = 0; i < 6; i++) { const x = -700 + i * 480; mid += R(x, 230, 360, 34, "#ffffff", ol(4) + " " + anim("titila", "", `data-v="${i === 3 ? 7 : 0.4}"`)) + luz(x + 180, 250, 380, "#f4fff4", 0.45); }  // tubos fluorescentes
+    const cartel = (x, c1, c2) => R(x, 640, 300, 420, "#f8f6ee", ol(6)) + R(x + 20, 660, 260, 250, c1) + Ci(x + 150, 785, 80, c2, ol(4)) + R(x + 40, 930, 220, 22, "#5a5a5a") + R(x + 40, 970, 160, 18, "#9a9a9a") + R(x + 40, 1004, 190, 18, "#9a9a9a");
+    mid += cartel(-640, "#3a9ae8", "#ffd84a") + cartel(-140, "#f05a7a", "#ffffff") + cartel(1320, "#5ac05a", "#ff7a2a");
+    mid += R(560, 560, 300, PISO - 700, "#8a9098", ol(6)) + R(580, 580, 260, 140, "#a0a6ae", ol(4)) + Ci(800, 1060, 14, "#e8c84a", ol(3)) + R(620, 600, 180, 40, "#e8e4dc", ol(3));  // puerta de servicio
+    let fore = "";
+    let main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#c8bca2"], [1, "#a89a7e"]]));
+    for (let f = 0; f < 10; f++) main += Li(-800, PISO - 140 + f * 120, 1900, PISO - 140 + f * 120, "#b2a68c", 3);
+    for (let c = 0; c < 22; c++) main += Li(-800 + c * 130, PISO - 140, -800 + c * 130, PISO + 1300, "#b2a68c", 3);
+    main += R(-800, PISO + 120, 2700, 90, "#ffcc00", ol(3));
+    for (let c = 0; c < 60; c++) main += Ci(-780 + c * 46, PISO + 155, 7, "#d8a810");
+    return { far: "", mid, main, fore };
+  },
+  // andén del metro: misma pared de azulejos con letrero de estación, bancas, línea amarilla y la fosa de las vías al frente
+  anden(op, P, r) {
+    const m = LUG.metro(op, P, r);
+    let mid = m.mid + R(-300, 420, 900, 150, "#2a5a8a", `rx="12" ${ol(6)}`) + R(-260, 455, 520, 30, "#ffffff") + R(-260, 505, 360, 22, "#cfe0f0") + R(340, 450, 200, 90, "#3a8a5a", 'rx="8"');
+    for (const x of [-560, 1140]) mid += R(x, PISO - 300, 360, 30, "#8a6a4a", ol(5)) + R(x + 20, PISO - 270, 20, 130, "#5a5a5a") + R(x + 320, PISO - 270, 20, 130, "#5a5a5a");
+    let main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#d0c4a8"], [1, "#b0a286"]]));
+    for (let c = 0; c < 22; c++) main += Li(-800 + c * 130, PISO - 140, -800 + c * 130, PISO + 260, "#b0b4ae", 3);
+    main += R(-800, PISO + 180, 2700, 80, "#ffcc00", ol(3));
+    for (let c = 0; c < 60; c++) main += Ci(-780 + c * 46, PISO + 210, 7, "#d8a810");
+    main += R(-800, PISO + 260, 2700, 1100, "#2a2a30") + Li(-800, PISO + 420, 1900, PISO + 420, "#8a8a92", 16) + Li(-800, PISO + 560, 1900, PISO + 560, "#8a8a92", 16);
+    for (let c = 0; c < 16; c++) main += R(-780 + c * 180, PISO + 400, 70, 190, "#4a3a2e");
+    return { far: "", mid, main, fore: m.fore };
+  },
   prado(op, P, r) {
     const n = op.noche, v1 = n ? "#2e6a4a" : "#7acc5a", v2 = n ? "#235a3c" : "#5ab048", v3 = n ? "#1c4a32" : "#48a03c";
     const far = cielo(n, P, op.tarde) + (n ? estrellas(r, 70, 600) + luna(860, 300) : sol(860, 330, op.tarde ? "#ffd08a" : "#fff2b0"))
@@ -815,6 +847,9 @@ const PROPS = {
   luces: { capa: "mid", f: (x) => { let s = Pa(`M${x - 900},420 Q${x},520 ${x + 900},420`, "none", `stroke="${OL}" stroke-width="5"`); for (let i = 0; i < 18; i++) { const k = i / 17, lx = x - 900 + 1800 * k, ly = 420 + Math.sin(k * Math.PI) * 74, c = ["#ff4a4a", "#ffd84a", "#4affa0", "#4ab0ff", "#ff7ae0"][i % 5]; s += Ci(lx, ly + 18, 16, c, `${ol(3)} data-a="titila" data-v="${3 + (i % 4)}"`) + luz(lx, ly + 18, 60, c, 0.7, `data-a="titila" data-v="${3 + (i % 4)}"`); } return s; } },
   // mancha verde brillante en el pasto (la pista extraña): charco con salpicaduras que late
   mancha: { capa: "main", f: (x) => G(`translate(${x},${PISO + 120})`, `<g data-a="titila" data-b="" data-v="2.5">${El(0, 0, 130, 46, "#4ae04a", ol(5))}${El(-30, -8, 70, 20, "#9aff6a", 'opacity=".8"')}${[[-170, 10, 22], [160, -6, 18], [120, 40, 12], [-110, 44, 14], [200, 30, 10]].map(([a, b, c]) => Ci(a, b, c, "#4ae04a", ol(3))).join("")}${luz(0, 0, 220, "#7aff5a", 0.6)}</g>`) },
+  // cartel de la pared cuyos ojos siguen al que pasa (una anomalía)
+  cartel_ojos: { capa: "mid", f: (x) => G(`translate(${x},${PISO - 760})`, R(-160, -200, 320, 420, "#f8f6ee", ol(6)) + El(0, -40, 120, 140, "#f0c8a0", ol(5)) + Pa("M-120,-80 Q0,-230 120,-80", "#3a2a22", ol(4))
+      + [-44, 44].map((k) => El(k, -40, 30, 22, "#fff", ol(4)) + `<g data-a="mira" data-b="" data-v="${k}">${Ci(k, -40, 13, "#1a1010")}${Ci(k + 4, -44, 4, "#fff")}</g>`).join("") + Pa("M-30,40 Q0,56 30,40", "none", `stroke="${OL}" stroke-width="5"`) + R(-130, 140, 260, 22, "#5a5a5a")) },
   // libro abierto (la novela que se lee en voz alta)
   libro: { capa: "main", f: (x) => G(`translate(${x},${PISO - 330}) rotate(-8)`, Pa("M0,0 Q-70,-24 -130,-6 L-130,90 Q-70,72 0,96Z", "#fbf6ea", ol(5)) + Pa("M0,0 Q70,-24 130,-6 L130,90 Q70,72 0,96Z", "#f4eedc", ol(5)) + R(-6, -2, 12, 100, "#8a2a2a") + Array.from({ length: 5 }, (_, i) => Li(-110, 14 + i * 14, -20, 18 + i * 14, "#9a9080", 4) + Li(20, 18 + i * 14, 110, 14 + i * 14, "#9a9080", 4)).join("") + Pa("M-140,94 Q-70,80 0,104 Q70,80 140,94", "none", `stroke="#8a2a2a" stroke-width="10"`)) },
   // huellas que aparecen una tras otra en el suelo (un rastro que se sigue)
@@ -824,6 +859,9 @@ const PROPS = {
   arbol: { capa: "fore", f: (x) => pino(x, PISO + 200, 1300, "#0e1a12") },
   fogata: { capa: "main", f: (x) => luz(x, PISO - 80, 500, "#ff9a3a", 0.8, 'data-a="parp" data-b=""') + Pa(`M${x - 60},${PISO} Q${x},${PISO - 220} ${x + 60},${PISO}Z`, "#ffb03a", anim("llama", "")) + Li(x - 80, PISO, x + 80, PISO - 20, "#5a3a20", 22) },
 };
+for (let n = 0; n <= 8; n++) PROPS["salida" + n] = { capa: "main", f: (x) => G(`translate(${x},${PISO - 830})`, Li(-120, -260, -120, -60, "#5a5a5a", 10) + Li(120, -260, 120, -60, "#5a5a5a", 10) + R(-260, -70, 520, 190, "#ffd21a", `rx="14" ${ol(7)}`)
+  + R(-240, -50, 150, 150, "#1a1a1a", 'rx="10"') + `<text x="-165" y="72" font-size="130" font-weight="900" text-anchor="middle" fill="#ffd21a" font-family="Arial Black, Arial, sans-serif">${n}</text>`
+  + Pa("M-40,25 L150,25 L150,-10 L230,45 L150,100 L150,65 L-40,65Z", "#1a1a1a") + luz(0, 20, 420, "#fff2a0", 0.45)) };
 
 const nube = (x, y, s, c = "#ffffff") => G(`translate(${x},${y}) scale(${s})`, El(0, 0, 120, 60, c, ol(5)) + El(-90, 20, 80, 46, c, ol(5)) + El(90, 18, 90, 50, c, ol(5)) + R(-150, 20, 300, 50, c));
 const pajaro = (x, y) => Pa(`M${x - 26},${y} q13,-16 26,0 q13,-16 26,0`, "none", `stroke="${OL}" stroke-width="5" stroke-linecap="round"`);
@@ -952,6 +990,7 @@ export function crearToon(svg, spec) {
       else if (a === "aleja") el.setAttribute("transform", `${el.dataset.b} scale(${lerp(1, 0.32, ease(Math.min(1, lt / p.pl.d)))})`);
       else if (a === "flujo") el.setAttribute("stroke-dashoffset", (-lt * v).toFixed(1));
       else if (a === "sube") el.setAttribute("transform", `translate(0,${lerp(1100, 0, ease(Math.min(1, lt / Math.max(0.8, p.pl.d * 0.5))))})`);
+      else if (a === "mira") { const k = +v, dx = Math.sin(lt * 1.3) * 9; el.setAttribute("transform", `translate(${dx},${Math.cos(lt * 0.9) * 4})`); }
       else if (a === "huella") el.setAttribute("opacity", lt > 0.2 + v * 0.28 ? 1 : 0);
       else if (a === "barre") el.setAttribute("transform", `${el.dataset.b} translate(${Math.sin(lt * 1.6) * 180},${Math.cos(lt * 3.2) * 20})`);
       else if (a === "pop") { const kp = Math.min(1, Math.max(0, (lt - p.pl.d * 0.35) / 0.3)), sc = kp < 1 ? 0.2 + ease(kp) * 0.92 : 1; el.setAttribute("transform", `translate(${v},${PISO}) scale(${sc}) translate(${-v},${-PISO})`); el.setAttribute("opacity", kp > 0 ? 1 : 0); }

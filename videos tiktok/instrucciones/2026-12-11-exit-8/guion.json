@@ -1,0 +1,420 @@
+{
+ "titulo": "Exit 8",
+ "anio": 2025,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#e8ece6",
+  "b": "#3a8a5a",
+  "acento": "#ffd21a"
+ },
+ "reparto": {
+  "tu": "hombre colorPelo=#1a1414 ropa=#f2f2ee saco=#56627a pantalon=#2e323a zapatos=#2a2420",
+  "caminante": "hombre saco=#3a3c44 corbata=#5a2a2a ropa=#eeeeea pantalon=#30323a colorPelo=negro lentes",
+  "nino": "nino colorPelo=#1a1414 capucha=#e89a3a ropa=#e89a3a pantalon=#3a4a6a"
+ },
+ "firma": {
+  "paleta": "blanco de azulejos bajo tubos fluorescentes, verde de la cenefa, amarillo intenso de los letreros de salida y gris del piso",
+  "lugares": [
+   "metro",
+   "anden"
+  ],
+  "personajes": [
+   "tu",
+   "caminante",
+   "nino"
+  ],
+  "objetos": [
+   "salida8",
+   "salida0",
+   "cartel_ojos"
+  ],
+  "escenas": [
+   {
+    "frase": 3,
+    "momento": "doblar la esquina y encontrar el mismo pasillo"
+   },
+   {
+    "frase": 5,
+    "momento": "el cartel con las reglas para escapar"
+   },
+   {
+    "frase": 10,
+    "momento": "el hombre de traje que cruza una y otra vez"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "momento": "el pasillo se repite y el cartel explica las reglas: volver ante una anomalía, seguir si no hay, un error devuelve a cero"
+   },
+   {
+    "frases": [
+     11,
+     12
+    ],
+    "momento": "en la salida cinco lo llama su ex para pedirle ayuda con una decisión"
+   },
+   {
+    "frases": [
+     13,
+     14,
+     15
+    ],
+    "momento": "aparece un niño solo y ahora cuida dos salidas"
+   }
+  ],
+  "tema": "dejar de mirar para otro lado y hacerse cargo de los demás",
+  "spoilers": [
+   "qué es lo que llega por el pasillo en la salida seis",
+   "el pasado del hombre de traje",
+   "qué pasa con el niño",
+   "si encuentra la salida 8 y lo que hace al salir"
+  ],
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "terror"
+   ],
+   "tono": "frío, claustrofóbico e inquietante, con calma tensa que se rompe en cada anomalía",
+   "gancho": "yt-script",
+   "por_que": "es un suspenso psicológico de un solo pasillo: la cámara busca detalles, se acerca y tiembla en cada anomalía, con luz blanca y fría de tubos fluorescentes"
+  },
+  "ambiente": {
+   "anden": {
+    "luz": "blanca fluorescente sobre el andén",
+    "clima": "interior subterráneo con gente que pasa apurada",
+    "color": "azulejos blancos, letrero azul de estación, línea amarilla y fosa oscura de las vías",
+    "textura": "bancas de madera, rieles y durmientes"
+   },
+   "metro": {
+    "luz": "blanca y fría de tubos fluorescentes, con uno que parpadea",
+    "clima": "interior subterráneo, aire quieto y sin ventanas",
+    "color": "azulejos blancos, cenefa verde, letreros amarillos y piso gris",
+    "textura": "azulejos con juntas, carteles en la pared, puerta de servicio y franja amarilla táctil"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "metro",
+    "rasgos_en_escena": "hombre joven de pelo negro, camisa blanca y chaqueta gris, cada vez más tenso y atento a cada detalle del pasillo"
+   },
+   "caminante": {
+    "ambiente": "metro",
+    "rasgos_en_escena": "oficinista de traje oscuro, corbata y lentes, que camina siempre igual sin mirar a nadie"
+   },
+   "nino": {
+    "ambiente": "metro",
+    "rasgos_en_escena": "niño pequeño de polera naranja, perdido y asustado, que camina junto al protagonista"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: un hombre camino a su trabajo en el metro de Tokio queda atrapado en un pasillo blanco que se repite; un cartel explica las reglas: si ve una anomalía, vuelve atrás; si no, sigue; necesita ocho aciertos seguidos para llegar a la salida 8 y cualquier error lo devuelve a la salida 0. Un hombre de traje cruza el pasillo una y otra vez.",
+    "Acto 2: avanza salida por salida entre anomalías cada vez más extrañas; en la salida cinco recibe una llamada de su ex, que le pide ayuda con una decisión; aparece un niño que huyó de su madre y empiezan a recorrer el pasillo juntos.",
+    "Acto 3 y final (uso interno, nunca en la voz): en la salida seis el pasillo se inunda y él sostiene al niño sobre el agua; la película muestra el punto de vista del hombre de traje, que alguna vez estuvo atrapado y abandonó al niño por una salida falsa, quedando dentro del bucle; al final el protagonista enfrenta a un hombre que maltrata a una mujer en el vagón, y la escalera final podría ser otra anomalía."
+   ],
+   "hitos": [
+    {
+     "hito": "el pasillo del metro se repite idéntico",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "el cartel explica las reglas y un error devuelve a la salida cero",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "el hombre de traje cruza una y otra vez",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      10
+     ]
+    },
+    {
+     "hito": "las anomalías obligan a revisar cada detalle",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "en la salida cinco lo llama su ex por una decisión",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "aparece un niño que huyó de su madre y lo acompaña",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "hito": "algo enorme llega por el pasillo en la salida seis",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "la inundación del pasillo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el pasado del hombre de traje y el niño abandonado",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el enfrentamiento final en el vagón",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la escalera final que podría ser otra anomalía",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "el hombre perdido, sin nombre en la película; quiere salir del pasillo y escapa de sus propias decisiones; camisa blanca, chaqueta gris, pelo negro",
+    "caminante": "el hombre que camina, oficinista de traje que cruza el pasillo sin parar y sin mirar; traje oscuro, corbata, lentes y paso idéntico cada vez",
+    "nino": "el niño, personaje creado para la película, que huyó de su madre y queda perdido en el mismo pasillo; pequeño, asustado, ropa de colores"
+   },
+   "fuentes": [
+    "Cannes 2025 (sección Midnight), Toho y SCMP: ficha, director, duración de 95 minutos y estreno",
+    "RogerEbert.com, BFI Sight and Sound, TheWrap y Bloody Disgusting: reglas del pasillo, cartel, anomalías y hombre de traje",
+    "Reseñas y finales explicados (Screen Anarchy, JoBlo, Inverse): llamada en la salida cinco, el niño, tercer acto y final, solo para uso interno"
+   ],
+   "palabras_spoiler": [
+    "inunda",
+    "agua",
+    "abandonó",
+    "escalera",
+    "vagón",
+    "embarazo"
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que te pierdes en el metro y la salida 8 nunca llega.",
+   "escena": "anden dia extras3 | tu:caminar:sorpresa@-1.4~-0.3 | salida8@-1.0+ | general>acercar",
+   "clave": "SALIDA 8",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "dato 8 salida",
+   "ve": {
+    "metro": "anden",
+    "salida": "salida8",
+    "pierdes": "recorrido"
+   }
+  },
+  {
+   "texto": "Bajas al andén y caminas al trabajo entre azulejos blancos.",
+   "escena": "anden dia extras2 | tu:caminar:neutral@-1.5~-0.3 | salida0@0.6 | lateral",
+   "clave": "AZULEJOS BLANCOS",
+   "ve": {
+    "caminas": "recorrido",
+    "trabajo": "extras",
+    "azulejos": "anden"
+   }
+  },
+  {
+   "texto": "Pero doblas la esquina y el pasillo se repite, idéntico.",
+   "escena": "metro dia | tu:sorpresa:sorpresa@0.9~-0.1 | salida0@0.6 | general>primer_plano temblor",
+   "clave": "SE REPITE",
+   "kicker": "EL DETONANTE",
+   "ve": {
+    "doblas": "recorrido",
+    "pasillo": "metro",
+    "idéntico": "salida0"
+   }
+  },
+  {
+   "texto": "El mismo cartel, la misma puerta, el mismo hombre de traje.",
+   "escena": "metro dia | tu:parado:miedo@-0.5, caminante:caminar:neutral@1.6~-1.6 | | general",
+   "clave": "EL HOMBRE DE TRAJE",
+   "ve": {
+    "cartel": "metro",
+    "puerta": "metro",
+    "hombre": "caminante"
+   }
+  },
+  {
+   "texto": "Un letrero en la pared dice: si ves algo raro, vuelves.",
+   "escena": "metro dia | tu:buscar:decidido@-1.2~0.1< | | medio>acercar",
+   "clave": "LAS REGLAS",
+   "inserto": "lista Algo raro: vuelves;Todo igual: sigues",
+   "ve": {
+    "letrero": "lista",
+    "raro": "lista",
+    "pared": "metro"
+   }
+  },
+  {
+   "texto": "Y si todo está igual, sigues adelante sin mirar atrás.",
+   "escena": "metro dia | tu:caminar:decidido@0.6~-1.3< | | lateral",
+   "clave": "SIGUES ADELANTE",
+   "ve": {
+    "igual": "metro",
+    "sigues": "recorrido",
+    "adelante": "lateral"
+   }
+  },
+  {
+   "texto": "Cada acierto suma una salida, pero un error te devuelve a cero.",
+   "escena": "metro dia | tu:sorpresa:miedo@-1.0~0.1< | salida0@-0.6 | general>primer_plano temblor",
+   "clave": "VUELVES A CERO",
+   "kicker": "EL PROBLEMA",
+   "inserto": "dato 0 aciertos",
+   "ve": {
+    "salida": "salida0",
+    "cero": "dato",
+    "error": "miedo"
+   }
+  },
+  {
+   "texto": "Por eso revisas cada detalle: carteles, puertas y luces del techo.",
+   "escena": "metro dia extras1 | tu:buscar:decidido@-1.3~-0.2 | | picado",
+   "clave": "CADA DETALLE",
+   "ve": {
+    "revisas": "buscar",
+    "carteles": "metro",
+    "luces": "metro"
+   }
+  },
+  {
+   "texto": "Un cartel que antes era normal ahora te mira, y retrocedes.",
+   "escena": "metro dia | tu:miedo:miedo@1.0~0.45 | cartel_ojos@-0.3 | acercar temblor",
+   "clave": "TE MIRA",
+   "ve": {
+    "cartel": "cartel_ojos",
+    "mira": "cartel_ojos",
+    "retrocedes": "recorrido"
+   }
+  },
+  {
+   "texto": "Mientras, el hombre de traje cruza otra vez, sin mirarte nunca.",
+   "escena": "metro dia | tu:parado:miedo@-0.8, caminante:caminar:neutral@1.7~-0.3 | salida3@0.7 | lateral>medio",
+   "clave": "OTRA VEZ",
+   "ve": {
+    "hombre": "caminante",
+    "cruza": "recorrido",
+    "mirarte": "parado"
+   }
+  },
+  {
+   "texto": "Llevas cinco aciertos cuando suena tu teléfono.",
+   "escena": "metro dia | tu:telefono:sorpresa@-0.1< | salida5@-0.7 | medio>primer_plano",
+   "clave": "SALIDA 5",
+   "inserto": "telefono Tu ex",
+   "ve": {
+    "aciertos": "salida5",
+    "teléfono": "telefono"
+   }
+  },
+  {
+   "texto": "Es tu ex: necesita que la ayudes a tomar una decisión.",
+   "escena": "metro dia | tu:telefono:triste@-0.3 | salida5@0.6 | primer_plano",
+   "clave": "UNA DECISIÓN",
+   "ve": {
+    "ex": "telefono",
+    "decisión": "primer_plano"
+   }
+  },
+  {
+   "texto": "Entonces aparece un niño solo, que huyó de su mamá.",
+   "escena": "metro dia | nino:caminar:triste@1.6~0.5, tu:sorpresa:sorpresa@-0.6 | salida5@0.55 | general>acercar",
+   "clave": "UN NIÑO SOLO",
+   "ve": {
+    "niño": "nino",
+    "aparece": "recorrido",
+    "solo": "general"
+   }
+  },
+  {
+   "texto": "Ahora ya no cuidas solo tu camino: también cuidas el suyo.",
+   "escena": "metro dia | tu:caminar:decidido@-1.4~-0.3, nino:caminar:neutral@-1.9~-0.95 | salida5@0.6 | lateral",
+   "clave": "CUIDAS AL NIÑO",
+   "ve": {
+    "cuidas": "nino",
+    "camino": "recorrido",
+    "suyo": "nino"
+   }
+  },
+  {
+   "texto": "Lo peor es que cada error los devuelve a los dos a cero.",
+   "escena": "metro dia | tu:miedo:miedo@-0.05<, nino:miedo:miedo@-0.55 | salida0@-0.9 | general temblor",
+   "clave": "LOS DOS A CERO",
+   "kicker": "LO PEOR",
+   "inserto": "dato 2 a cero",
+   "ve": {
+    "error": "miedo",
+    "dos": "nino",
+    "cero": "dato"
+   }
+  },
+  {
+   "texto": "Y justo cuando el letrero marca seis, algo enorme llega por el pasillo…",
+   "escena": "metro dia | tu:sorpresa:grito@-0.2, nino:miedo:miedo@-1.0 | salida6@0.6+ | general>primer_plano temblor",
+   "clave": "SALIDA 6",
+   "kicker": "Y JUSTO CUANDO",
+   "ve": {
+    "letrero": "salida6",
+    "seis": "salida6",
+    "pasillo": "metro"
+   }
+  },
+  {
+   "texto": "Se trata de Exit 8, un thriller japonés que te hará dudar de cada pasillo.",
+   "escena": "metro dia | tu:parado:decidido@-0.3 | salida8@0.6 | general",
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿darías la vuelta o seguirías adelante?",
+   "escena": "metro dia | tu:pensar:decidido@-0.2 | salida8@0.6 | medio",
+   "clave": "¿VOLVERÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "ve": {
+    "tú": "tu",
+    "vuelta": "salida8"
+   }
+  }
+ ]
+}
