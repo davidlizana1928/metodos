@@ -190,7 +190,7 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 5. **Ritmo según el género:** frases más cortas en acción y suspenso, más respiradas en drama, lentas hasta el susto en terror.
 6. **Personaje icónico:** nunca «Imagina que eres [nombre]»; se describe quién es y qué lo hace único en 10 palabras o menos.
 7. **Contenido:**
-   - nadie menor de 18 años ligado a muerte o violencia;
+   - menores de 18 años como personajes solo si la violencia no se ve en cuadro (decisión del usuario, 11-12-2026); nunca en muerte, abuso o violencia sexual;
    - nunca pedir interacción a cambio de algo;
    - español latinoamericano neutro;
    - temas sensibles (suicidio, abuso, violencia sexual, TCA) como tragedia, sin métodos, y en la descripción: «Si estás pasando por un momento difícil, en Chile puedes llamar gratis al *4141, las 24 horas.»
