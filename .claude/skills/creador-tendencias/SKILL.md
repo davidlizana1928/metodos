@@ -24,6 +24,7 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
 - 🚫 **No repetir.** Ninguna película ni serie ya hecha, ni otra entrega de la misma saga, ni el mismo ángulo de `historial.md` en los últimos 30 días. Las ya hechas están en `videos tiktok/peliculas-usadas.txt` (registro común: lista del usuario, publicadas en el canal y reservas de las tareas) y en las carpetas de `videos tiktok/instrucciones/` y `exportables/`; `registro.py` revisa las tres fuentes.
   - Antes de puntuar, descarta las usadas: `python3 -I "videos tiktok/registro.py" libre "<Título en Chile>" "<Título original>"`.
   - Al elegir, reserva de inmediato: `python3 -I "videos tiktok/registro.py" reservar "<Título en Chile> | <Título original> | <Año>" "<AAAA-MM-DD HH:MM>"`, y haz commit y push solo de ese archivo antes del guion.
+  - **Excepción: volver a hacer una película ya hecha** (por ejemplo, una versión remasterizada). Solo si el usuario lo pide de forma explícita; la skill nunca la elige sola. Se reserva con `reservar "<Título en Chile> | <Título original> | <Año>" "<AAAA-MM-DD HH:MM>" --rehacer`. El resto de la regla sigue igual (no repetir otra entrega de la misma saga sin pedido, ni el mismo ángulo de `historial.md` en los últimos 30 días).
   - Al terminar: `python3 -I "videos tiktok/registro.py" estado "<Título en Chile>" "video ok <AAAA-MM-DD HH:MM>"` (o «sin video: <motivo>»).
 - 🦸 **Todo tipo de personaje** (humanos, juguetes, superhéroes, mutantes, robots, criaturas, animales). Los ficticios van con **arquetipo detallado**: al menos 4 rasgos entre silueta, colores, accesorio y rostro, para que no parezcan una persona común. **Aluden sin copiar:** nunca logos, nombres ni diseños exactos del original.
 - 🎞️ **Nada literal de la obra; alusión al máximo detalle.** Cambio del usuario, 09-12-2026.
@@ -189,7 +190,7 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 5. **Ritmo según el género:** frases más cortas en acción y suspenso, más respiradas en drama, lentas hasta el susto en terror.
 6. **Personaje icónico:** nunca «Imagina que eres [nombre]»; se describe quién es y qué lo hace único en 10 palabras o menos.
 7. **Contenido:**
-   - nadie menor de 18 años ligado a muerte o violencia;
+   - menores de 18 años como personajes solo si la violencia no se ve en cuadro (decisión del usuario, 11-12-2026); nunca en muerte, abuso o violencia sexual;
    - nunca pedir interacción a cambio de algo;
    - español latinoamericano neutro;
    - temas sensibles (suicidio, abuso, violencia sexual, TCA) como tragedia, sin métodos, y en la descripción: «Si estás pasando por un momento difícil, en Chile puedes llamar gratis al *4141, las 24 horas.»

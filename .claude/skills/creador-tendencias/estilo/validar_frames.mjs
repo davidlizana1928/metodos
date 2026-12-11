@@ -44,7 +44,10 @@ const css = FUENTES.flatMap(([fam, dir, pesos]) => pesos.flatMap((w) => ["latin"
 // ── GSAP local (el mismo que trae hyperframes) ──
 let gsapLocal = null;
 try {
-  gsapLocal = execSync(`ls -1 ${os.homedir()}/.npm/_npx/*/node_modules/hyperframes/dist/vendor/npm/gsap@3.15.0/dist/gsap.min.js 2>/dev/null | head -1`).toString().trim() || null;
+  // la caché de npx puede estar fuera del home (npm config get cache), por eso se buscan las dos
+  let cache = "";
+  try { cache = execSync("npm config get cache 2>/dev/null").toString().trim(); } catch { /* sin npm */ }
+  gsapLocal = execSync(`ls -1 ${os.homedir()}/.npm/_npx/*/node_modules/hyperframes/dist/vendor/npm/gsap@3.15.0/dist/gsap.min.js ${cache ? cache + "/_npx/*/node_modules/hyperframes/dist/vendor/npm/gsap@3.15.0/dist/gsap.min.js" : ""} 2>/dev/null | head -1`).toString().trim() || null;
 } catch { /* sin copia local: se usa la red */ }
 
 const TIPOS = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css", ".woff2": "font/woff2", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png" };

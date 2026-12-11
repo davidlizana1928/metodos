@@ -131,8 +131,31 @@ function oveja(o, P) {
   return `${El(0, 0, 175, 24, "#000", 'opacity=".3"')}<g class="cad" data-b="" transform="">${pD}<g class="tor" data-b="" transform="">${cuerpo}${panuelo}${campana}${cabeza}</g>${pI}</g>`;
 }
 
+// ───────────── oso (cuatro patas como la oveja; «erguido» = de pie sobre las patas traseras, al ataque) ─────────────
+function oso(o, P) {
+  const pel = o.pelaje || "#6b4a2e", hoc = o.hocico || cla(pel, 0.32), emo = o.emocion || "neutral", fiero = ["enojo", "grito", "decidido"].includes(emo);
+  const garras = (x) => [-12, 0, 12].map((d) => Pa(`M${x + d - 4},172 L${x + d},188 L${x + d + 4},172Z`, "#f2ead8", ol(2))).join("");
+  const leg = (x, c) => G(`translate(${x},0)`, limb(160, 46, c) + El(0, 166, 30, 14, osc(c, 0.2), ol(4))) + garras(x);
+  const pI = `<g class="pI" data-b="translate(0,-170)" transform="translate(0,-170)">${leg(-130, pel)}${leg(70, pel)}</g>`;
+  const pD = `<g class="pD" data-b="translate(0,-170)" transform="translate(0,-170)">${leg(-80, osc(pel, 0.25))}${leg(120, osc(pel, 0.25))}</g>`;
+  let mechones = ""; for (let i = 0; i < 9; i++) mechones += Pa(`M${-170 + i * 40},-330 l12,-22 l10,20`, "none", `stroke="${osc(pel, 0.3)}" stroke-width="5" stroke-linecap="round"`);
+  const cuerpo = El(0, -260, 210, 120, pel, ol(7)) + El(-40, -345, 110, 60, pel, ol(6)) + El(-40, -300, 190, 90, pel) + mechones + El(-60, -320, 80, 22, cla(pel, 0.2), 'opacity=".4"');
+  const ojo = (k, x) => `<g class="o${k}" data-b="translate(${x},-20)" transform="translate(${x},-20)">${El(0, 0, 11, 12, fiero ? "#ffcf40" : "#fff", ol(3))}<g class="pu">${Ci(1, 2, 6, "#120c08")}</g>${fiero ? Pa(`M-14,-16 L14,${x < 0 ? -4 : -4} L14,-16Z`, pel) : ""}</g>`;
+  const oreja = (k) => Ci(k * 58, -78, 26, pel, ol(5)) + Ci(k * 58, -78, 13, osc(pel, 0.35));
+  const dientes = [-18, -6, 6, 18].map((x) => Pa(`M${x - 5},52 L${x},66 L${x + 5},52Z`, "#fff", ol(2))).join("");
+  const cabeza = `<g class="cab" data-b="translate(190,-300)" transform="translate(190,-300)">
+    ${oreja(-1)}${oreja(1)}${El(0, -10, 86, 80, pel, ol(6))}${El(18, 34, 56, 40, hoc, ol(5))}${El(30, 14, 22, 15, "#1a1210", ol(3))}${El(24, 10, 7, 4, "#fff", 'opacity=".5"')}
+    ${ojo("I", -30)}${ojo("D", 22)}
+    <g class="boca">${fiero ? `${El(18, 58, 34, 18, "#4a1418", ol(4))}${dientes}` : Pa("M0,56 Q18,66 36,56", "none", `stroke="${OL}" stroke-width="5" stroke-linecap="round"`)}</g>
+    <g class="bocaA" style="display:none">${El(18, 62, 36, 26, "#4a1418", ol(4))}${dientes}</g>
+  </g>`;
+  const base = o.erguido ? "rotate(-48 -150 -60)" : "";
+  return `${El(0, 0, 230, 28, "#000", 'opacity=".3"')}<g class="cad" data-b="${base}" transform="${base}">${pD}<g class="tor" data-b="" transform="">${cuerpo}${cabeza}</g>${pI}</g>`;
+}
+
 export function personaje(o, P, sem) {
   if (o.tipo === "oveja") return oveja(o, P);
+  if (o.tipo === "oso") return oso(o, P);
   const tipo = o.tipo || "hombre", nino = /^nin/.test(tipo), mujer = /mujer|nina|anciana/.test(tipo), viejo = /ancian/.test(tipo);
   const robot = !!o.robot, juguete = !!o.juguete;
   const piel = o.piel || o.pelaje || (robot ? "#b9c2cc" : PIELES[sem % PIELES.length]), ropa = o.ropa || "#3b5a7a", pant = o.pantalon || "#2b2b36";
@@ -383,11 +406,11 @@ const LUG = {
   },
   bosque(op, P, r) {
     const n = op.noche;
-    let far = cielo(n, P) + (n ? estrellas(r, 80, 600) + luna(780, 320) : sol(780, 300));
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 80, 600) + luna(780, 320) : op.tarde ? sol(780, 420, "#ffb070") : sol(780, 300));
     const capas = [[1100, 0.85, "#0e1a22"], [1250, 0.65, "#112018"], [1380, 0.45, "#14281c"]];
     let mid = "";
-    capas.forEach(([y, k, c], j) => { let s = ""; for (let i = 0; i < 16; i++) s += pino(-760 + i * 175 + r() * 80, y + 60, 420 + r() * 300 + j * 60, n ? mix(c, P.a, 0.3) : mix(c, "#2f6a3a", 0.6)); (j === 0 ? (far += s) : (mid += s)); mid += R(-800, y - 120, 2700, 160, grad([[0, "#c8d8e8", 0], [0.5, "#c8d8e8", 0.12 * k], [1, "#c8d8e8", 0]]), `data-a="niebla" data-b="" data-v="${12 + j * 10}"`); });
-    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#16221a" : "#3a5a30"], [1, "#0a100c"]])) + Pa("M300,-200 L100,1500 L520,1500 L460,-200Z", grad([[0, "#dfe8ff", 0.12], [1, "#dfe8ff", 0]]));
+    capas.forEach(([y, k, c], j) => { let s = ""; for (let i = 0; i < 16; i++) s += pino(-760 + i * 175 + r() * 80, y + 60, 420 + r() * 300 + j * 60, mix(n ? mix(c, P.a, 0.3) : mix(c, "#2f6a3a", 0.6), "#e4ecf4", op.nieve ? 0.38 : 0)); (j === 0 ? (far += s) : (mid += s)); mid += R(-800, y - 120, 2700, 160, grad([[0, "#c8d8e8", 0], [0.5, "#c8d8e8", 0.12 * k], [1, "#c8d8e8", 0]]), `data-a="niebla" data-b="" data-v="${12 + j * 10}"`); });
+    const main = R(-800, PISO - 140, 2700, 1400, grad(op.nieve ? [[0, n ? "#9aa8bc" : "#eef3fa"], [1, n ? "#4a5668" : "#a8b8cc"]] : [[0, n ? "#16221a" : "#3a5a30"], [1, "#0a100c"]])) + Pa("M300,-200 L100,1500 L520,1500 L460,-200Z", grad([[0, "#dfe8ff", 0.12], [1, "#dfe8ff", 0]]));
     const fore = R(-620, -500, 150, 2400, "#0a0f0b", ol(6)) + R(1560, -500, 170, 2400, "#0a0f0b", ol(6)) + El(-200, PISO + 220, 300, 120, "#0d1a10") + El(1300, PISO + 230, 320, 130, "#0d1a10");
     return { far, mid, main, fore };
   },
@@ -722,6 +745,30 @@ const PROPS = {
   // nubes que cruzan el cielo (exteriores de día o tarde, ferry, playa)
   nubes: { capa: "far", f: (x) => `<g data-a="deriva" data-b="" data-v="60">${nube(x - 300, 180, 1.0) + nube(x + 380, 330, 0.75) + nube(x - 900, 260, 0.85)}</g>` },
   // bandada que cruza el cielo
+  // bicicleta con el carrito rojo enganchado atrás y el bebé envuelto en su manta (la salida prohibida al parque)
+  bicicleta: { capa: "main", f: (x) => El(x, PISO + 10, 460, 34, "#000", 'opacity=".3"') + G(`translate(${x},${PISO})`,
+    [-330, -70].map((cx) => Ci(cx, -100, 96, "none", `stroke="${OL}" stroke-width="16"`) + Ci(cx, -100, 96, "none", `stroke="#3a3e46" stroke-width="8"`) + Ci(cx, -100, 14, "#c8ccd2", ol(3)) + [0, 45, 90, 135].map((a) => Li(cx + 90 * Math.cos(a * Math.PI / 180), -100 + 90 * Math.sin(a * Math.PI / 180), cx - 90 * Math.cos(a * Math.PI / 180), -100 - 90 * Math.sin(a * Math.PI / 180), "#8a8e96", 3)).join("")).join("")
+    + Pa("M-330,-100 L-250,-250 L-110,-250 L-70,-100 L-200,-100 L-250,-250 M-200,-100 L-110,-250", "none", `stroke="${OL}" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"`)
+    + Pa("M-330,-100 L-250,-250 L-110,-250 L-70,-100 L-200,-100 L-250,-250 M-200,-100 L-110,-250", "none", `stroke="#2a8a8a" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"`)
+    + Li(-250, -250, -270, -310, OL, 12) + Pa("M-300,-318 L-236,-306", "none", `stroke="${OL}" stroke-width="12" stroke-linecap="round"`) + El(-110, -268, 46, 14, "#5a3a22", ol(4)) + Li(-110, -250, -110, -262, OL, 8)
+    + Li(-70, -110, 30, -130, OL, 7)
+    + R(20, -230, 330, 120, "#d23a2a", `rx="12" ${ol(7)}`) + R(36, -214, 298, 18, "#ff6a52", 'opacity=".6"') + Ci(90, -86, 34, "#2a2a30", ol(5)) + Ci(290, -86, 34, "#2a2a30", ol(5)) + Ci(90, -86, 10, "#c8ccd2") + Ci(290, -86, 10, "#c8ccd2")
+    + El(185, -240, 92, 48, "#7ab8e8", ol(5)) + Ci(185, -286, 40, "#f2c8a4", ol(5)) + Pa("M172,-322 q10,-18 22,0", "none", `stroke="${OL}" stroke-width="5" stroke-linecap="round"`) + Ci(172, -290, 5, OL) + Ci(198, -290, 5, OL) + Pa("M176,-272 q9,7 18,0", "none", `stroke="${OL}" stroke-width="4" stroke-linecap="round"`) + El(160, -278, 8, 5, "#f08a8a", 'opacity=".7"') + El(210, -278, 8, 5, "#f08a8a", 'opacity=".7"')) },
+  // águila gigante y dorada con las alas abiertas: planea bajo el protagonista (que va encima, pose flotar)
+  aguila: { capa: "main", f: (x) => `<g data-a="planea" data-b="translate(${x},${PISO - 170})" transform="translate(${x},${PISO - 170})">`
+    + [-1, 1].map((k) => `<g data-a="batir" data-b="" data-v="${k > 0 ? 1 : 0}"><g transform="scale(${k},1)">${Pa("M60,-20 Q260,-190 520,-150 L470,-110 L540,-90 L480,-60 L540,-30 L460,-10 Q300,10 60,30Z", "#6a4422", ol(7))}${Pa("M90,-10 Q260,-130 440,-110 Q300,-40 90,20Z", "#8a5a2a")}${[0, 1, 2, 3].map((i) => Li(200 + i * 70, -110 + i * 8, 260 + i * 70, -40 + i * 6, "#4a2e16", 5)).join("")}</g></g>`).join("")
+    + El(0, 0, 150, 80, "#6a4422", ol(7)) + El(-20, -20, 110, 40, "#8a5a2a", 'opacity=".8"') + Pa("M150,10 L260,-20 L260,60Z", "#5a3a1c", ol(6))
+    + Ci(-150, -60, 66, "#c8923a", ol(7)) + Pa("M-176,-104 Q-150,-130 -112,-110 Q-140,-90 -176,-104Z", "#e8b85a") + Ci(-172, -72, 12, "#ffd84a", ol(4)) + Ci(-174, -72, 5, OL)
+    + Pa("M-206,-66 Q-262,-60 -250,-20 Q-236,-38 -212,-38Z", "#f2c23a", ol(5)) + Pa("M-60,70 l-14,50 m30,-50 l-10,52", "none", `stroke="#f2c23a" stroke-width="10" stroke-linecap="round"`)
+    + luz(0, 0, 320, "#ffd84a", 0.35) + `</g>` },
+  // bandada enorme de cuervos negros que baja del cielo y se lleva al bebé envuelto en su manta azul
+  cuervos: { capa: "mid", f: (x) => { const rr = rng(Math.round(x) + 7); let s = "";
+    for (let i = 0; i < 26; i++) { const cx = x - 520 + rr() * 1040, cy = 260 + rr() * 640, sc = 0.7 + rr() * 0.8, k = rr() > 0.5 ? 1 : -1;
+      s += `<g transform="translate(${cx.toFixed(0)},${cy.toFixed(0)}) scale(${(sc * k).toFixed(2)},${sc.toFixed(2)})">${Pa("M-40,4 L-70,-8 L-66,14Z", "#14121a", ol(3))}${El(0, 0, 40, 20, "#1c1a24", ol(4))}${Ci(34, -12, 16, "#1c1a24", ol(4))}${Pa("M46,-16 L70,-8 L46,-4Z", "#4a4650", ol(3))}${Ci(38, -16, 3.5, "#ffd84a")}<g data-a="batir" data-b="" data-v="${i}">${Pa("M-14,-6 Q-30,-70 -80,-64 Q-44,-30 -6,6Z", "#26232e", ol(4))}${Pa("M8,-6 Q20,-66 64,-74 Q36,-30 14,6Z", "#2e2a38", ol(4))}</g></g>`; }
+    const bx = x, by = 640;
+    s += [-60, 0, 60].map((d) => Li(bx + d, by - 120, bx + d * 0.5, by - 30, OL, 5)).join("") + El(bx, by, 74, 56, "#7ab8e8", ol(6)) + Pa(`M${bx - 74},${by} Q${bx},${by + 40} ${bx + 74},${by}`, "none", `stroke="#5a9ad0" stroke-width="8"`) + Ci(bx, by - 34, 34, "#f2c8a4", ol(5)) + Ci(bx - 11, by - 38, 4, OL) + Ci(bx + 11, by - 38, 4, OL) + El(bx, by - 22, 9, 7, OL)
+      + [[-90, -150], [0, -170], [90, -150]].map(([dx, dy], i) => `<g transform="translate(${bx + dx},${by + dy}) scale(1.25)">${El(0, 0, 40, 20, "#1c1a24", ol(4))}${Ci(30, -10, 16, "#1c1a24", ol(4))}${Pa("M42,-14 L66,-6 L42,-2Z", "#4a4650", ol(3))}${Ci(34, -14, 3.5, "#ffd84a")}<g data-a="batir" data-b="" data-v="${i + 3}">${Pa("M-14,-6 Q-30,-70 -80,-64 Q-44,-30 -6,6Z", "#26232e", ol(4))}${Pa("M8,-6 Q20,-66 64,-74 Q36,-30 14,6Z", "#2e2a38", ol(4))}</g></g>`).join("");
+    return `<g data-a="remolino" data-b="" data-v="0">${s}</g>`; } },
   pajaros: { capa: "mid", f: (x) => `<g data-a="aleteo" data-b="" data-v="1">${[[0, 0], [70, -30], [140, 10], [-60, 40], [210, -10]].map(([dx, dy]) => pajaro(x - 700 + dx, 520 + dy)).join("")}</g>` },
   // estantería llena de libros de colores (cuarto, biblioteca, librería)
   estante: { capa: "mid", f: (x) => { const y0 = PISO - 960, w = 460, rr = rng(Math.round(x)); let s = R(x - w / 2 - 22, y0 - 24, w + 44, 870, "#7a4e2c", ol(7));
@@ -820,9 +867,10 @@ export function crearToon(svg, spec) {
     });
     extra.mid += ext.map((q) => `<g id="${q.id}">${q.svg}</g>`).join("");
     const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? [...pjs.slice(1), ...pjs.slice(0, 1)].map((p) => `<g id="${p.id}">${p.svg}</g>`).join("")  /* el protagonista (el primero de la lista) se dibuja al final: queda al frente */ + extra.sobre : ""}</g>`;
+    const nevada = e.nieve ? `<g data-a="nevada" data-b="">${(() => { let s = ""; const rr = rng(91 + i); for (let k = 0; k < 140; k++) { const x = rr() * 1300 - 100, y = rr() * 1920, rad = 4 + rr() * 7; s += Ci(x, y, rad, "#ffffff", `opacity="${(0.55 + rr() * 0.45).toFixed(2)}"`) + Ci(x, y - 1920, rad, "#ffffff", `opacity="${(0.55 + rr() * 0.45).toFixed(2)}"`); } return s; })()}</g>` : "";
     const lluvia = e.lluvia ? `<g class="lluvia" data-a="lluvia" data-b="">${(() => { let s = ""; const rr = rng(77 + i); for (let k = 0; k < 170; k++) { const x = rr() * 1300 - 100, y = rr() * 1920; s += Li(x, y, x - 14, y + 60, "#b8c8e8", 3, 'opacity=".5"') + Li(x, y - 1920, x - 14, y - 1860, "#b8c8e8", 3, 'opacity=".5"'); } return s; })()}</g>` : "";
     const tinte = e.noche && !["sotano", "interrogatorio", "nave", "espacio"].includes(e.lugar) ? R(0, 0, W, H, P.a, 'opacity=".06"') : "";
-    return { pl, e, pjs, ext, html: `<g class="plano" id="pl${i}" style="display:none">${CAPAS.map(([c]) => capa(c)).join("")}<g class="pant">${lluvia}${tinte}${[e.camara, e.camara2].includes("detalle") ? `<g class="foco" style="display:none">${R(0, 0, W, H, "#000", 'mask="url(#focoM)" opacity=".78"')}${Ci(540, 960, 380, "none", 'stroke="#fff6d0" stroke-width="10" opacity=".5"')}</g>` : ""}</g></g>` };
+    return { pl, e, pjs, ext, html: `<g class="plano" id="pl${i}" style="display:none">${CAPAS.map(([c]) => capa(c)).join("")}<g class="pant">${nevada}${lluvia}${tinte}${[e.camara, e.camara2].includes("detalle") ? `<g class="foco" style="display:none">${R(0, 0, W, H, "#000", 'mask="url(#focoM)" opacity=".78"')}${Ci(540, 960, 380, "none", 'stroke="#fff6d0" stroke-width="10" opacity=".5"')}</g>` : ""}</g></g>` };
   });
   svg.innerHTML = `<defs>${DEF.join("")}<mask id="focoM"><rect width="${W}" height="${H}" fill="#fff"/><circle cx="540" cy="960" r="380" fill="#000"/></mask></defs>${planos.map((p) => p.html).join("")}`;
   for (const [i, p] of planos.entries()) {
@@ -870,7 +918,7 @@ export function crearToon(svg, spec) {
       const { o, ps, x, dir } = mover(q, n);
       postura(q, o, ps, dir, x, n);
       q.xa = x;
-      const ov = o.tipo === "oveja", suelo = q.suelo;
+      const ov = o.tipo === "oveja" || (o.tipo === "oso" && !o.erguido), suelo = q.suelo;
       const cara = o.pose === "acostado" ? (suelo ? PISO - 90 : PISO - 385) : PISO + ps.bob * q.sc - (ov ? 300 : 590) * q.sc;
       if (n === 0) F = { x: o.pose === "acostado" ? (suelo ? x + 290 * q.sc : x - 290) : x + (ov ? 150 * dir * q.sc : 0), y: cara, gx: x, oy: ov ? 200 : 0 };  // oveja: la cara va más abajo, el plano general baja con ella
     });
@@ -885,7 +933,8 @@ export function crearToon(svg, spec) {
     p.capas.forEach((g, j) => { const f = CAPAS[j][1], z = 1 + (c.z - 1) * f, cx = 540 + (c.x - 540) * f, cy = 960 + (c.y - 960) * f; g.setAttribute("transform", `translate(540,960) scale(${z}) translate(${-cx},${-cy})`); });
     for (const el of p.anims) {
       const a = el.dataset.a, v = +(el.dataset.v || 0);
-      if (a === "lluvia") el.setAttribute("transform", `translate(${(lt * 220) % 14},${(lt * 1700) % 1920})`);
+      if (a === "nevada") el.setAttribute("transform", `translate(${Math.sin(lt * 0.9) * 40},${(lt * 210) % 1920})`);
+      else if (a === "lluvia") el.setAttribute("transform", `translate(${(lt * 220) % 14},${(lt * 1700) % 1920})`);
       else if (a === "parp") el.setAttribute("opacity", (0.72 + 0.2 * Math.sin(lt * 23) * Math.sin(lt * 7.3)).toFixed(3));
       else if (a === "sirena") el.setAttribute("opacity", Math.sin(lt * 9 + v * Math.PI) > 0 ? 0.95 : 0.1);
       else if (a === "blink") el.setAttribute("opacity", Math.sin(lt * 3 + v) > -0.3 ? 1 : 0.2);
@@ -907,6 +956,9 @@ export function crearToon(svg, spec) {
       else if (a === "barre") el.setAttribute("transform", `${el.dataset.b} translate(${Math.sin(lt * 1.6) * 180},${Math.cos(lt * 3.2) * 20})`);
       else if (a === "pop") { const kp = Math.min(1, Math.max(0, (lt - p.pl.d * 0.35) / 0.3)), sc = kp < 1 ? 0.2 + ease(kp) * 0.92 : 1; el.setAttribute("transform", `translate(${v},${PISO}) scale(${sc}) translate(${-v},${-PISO})`); el.setAttribute("opacity", kp > 0 ? 1 : 0); }
       else if (a === "deriva") el.setAttribute("transform", `translate(${((lt * v + 1200) % 2600) - 1300},0)`);
+      else if (a === "batir") el.setAttribute("transform", `scale(1,${(0.35 + 0.65 * Math.abs(Math.sin(lt * 9 + v))).toFixed(3)})`);
+      else if (a === "planea") el.setAttribute("transform", `${el.dataset.b} translate(${(Math.sin(lt * 0.9) * 30).toFixed(1)},${(Math.sin(lt * 1.7) * 22).toFixed(1)}) rotate(${(Math.sin(lt * 1.1) * 3).toFixed(2)})`);
+      else if (a === "remolino") el.setAttribute("transform", `translate(${(lt * 70 + Math.sin(lt * 1.3) * 40).toFixed(1)},${(-lt * 45 + Math.sin(lt * 2.1) * 26).toFixed(1)})`);
       else if (a === "aleteo") el.setAttribute("transform", `translate(${lt * 80},${Math.sin(lt * 2 + v) * 14})`);
       else if (a === "monitor") el.setAttribute("transform", `translate(${(lt * 120) % 60 - 30},0)`);
     }
