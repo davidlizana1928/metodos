@@ -166,14 +166,14 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden"}
+           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
-         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos"} | {f"salida{n}" for n in range(9)}
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
@@ -644,6 +644,7 @@ LUGAR_REGLAS = [
     (r"b[oó]veda|b[uú]nker|instalaci[oó]n secreta", ("boveda",), (), "la bóveda (lugar boveda)"),
     (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle", "aldea"), (), "el pueblo (aldea, villa o calle)"),
     (r"\bmetro\b|subterr[aá]ne|\band[eé]n|pasillo del metro", ("metro", "anden"), (), "el pasillo del metro (lugar metro)"),
+    (r"\blagos?\b|lagunas?\b|campamento", ("lago",), (), "el lago o el campamento (lugar lago)"),
     (r"\bgranja\b|\bprado\b|pradera|pastizal|\bpasto\b|colinas?\b|campiña", ("prado",), ("maizal",), "el prado (lugar prado) o el cultivo (maizal)"),
     (r"\bparques?\b|\bplaza de juegos", ("prado", "calle"), (), "el parque (prado con pasto y árboles, o calle)"),
     (r"\bcueva\b|monta[ñn]a|\bcima\b", ("cueva",), (), "la cueva de la montaña (lugar cueva)"),

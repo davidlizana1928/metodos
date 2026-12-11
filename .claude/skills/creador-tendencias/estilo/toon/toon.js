@@ -83,6 +83,7 @@ function arma(tipo, c) {
     baston: Li(0, -60, 0, 270, "#6a4a32", 12) + Ci(0, -64, 16, m, ol(4)),
     varita: Li(0, 90, 0, 190, "#3a2418", 8) + Ci(0, 196, 22, glow(m)) + Ci(0, 194, 7, "#fff"),
     garras: [-14, 0, 14].map((x) => Pa(`M${x - 4},112 L${x + 4},112 L${x * 1.3 + 1},220 Z`, m, ol(3))).join(""),
+    lanza: Li(0, -40, 0, 300, "#4a3a2e", 12) + Pa("M-14,-40 L0,-110 L14,-40Z", m, ol(4)) + Pa("M-14,300 L0,370 L14,300Z", m, ol(4)),
     pistola: R(-12, 96, 24, 50, "#2a2a30", ol(4)) + R(-12, 130, 24, 90, "#3a3a42", ol(4)),
   }[tipo] || "";
 }
@@ -671,6 +672,22 @@ const LUG = {
     for (let c = 0; c < 16; c++) main += R(-780 + c * 180, PISO + 400, 70, 190, "#4a3a2e");
     return { far: "", mid, main, fore: m.fore };
   },
+  // campamento de verano junto al lago: pinos al otro lado, agua oscura, muelle de madera, cabaña con letrero y canoa
+  lago(op, P, r) {
+    const n = op.noche, hz = 1080;
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 70, 700) + luna(760, 300) : op.tarde ? sol(760, 520, "#ffb070") : sol(760, 320));
+    for (let i = 0; i < 22; i++) far += pino(-780 + i * 125 + r() * 40, hz + 30, 300 + r() * 220, n ? "#0e1c18" : "#1f4a30");
+    let mid = R(-800, hz, 2700, 520, grad([[0, n ? "#1a2a3a" : "#2a6a8a"], [1, n ? "#0c141e" : "#1a4a66"]]));
+    for (let i = 0; i < 9; i++) mid += Li(-700 + i * 300 + r() * 60, hz + 60 + (i % 4) * 90, -560 + i * 300, hz + 60 + (i % 4) * 90, n ? "#3a5a7a" : "#8ac8e8", 4, anim("titila", "", `data-v="${0.6 + i * 0.15}"`));
+    mid += R(820, hz + 180, 520, 34, "#8a6a4a", ol(5)) + [880, 1000, 1120, 1240].map((x) => R(x, hz + 214, 18, 90, "#5a4030")).join("");  // muelle
+    mid += Pa(`M-40,${hz + 300} Q140,${hz + 360} 320,${hz + 300} Q140,${hz + 330} -40,${hz + 300}Z`, "#c8582a", ol(5));  // canoa
+    const cab = -700;
+    mid += R(cab, hz - 260, 440, 330, "#7a4a2e", ol(6)) + Pa(`M${cab - 40},${hz - 250} L${cab + 220},${hz - 430} L${cab + 480},${hz - 250}Z`, "#4a2e1e", ol(6))
+      + R(cab + 170, hz - 130, 100, 200, "#3a2418", ol(5)) + R(cab + 40, hz - 200, 90, 70, n ? "#ffd27a" : "#9ac8e8", ol(4)) + R(cab + 310, hz - 200, 90, 70, n ? "#ffd27a" : "#9ac8e8", ol(4))
+      + R(cab + 60, hz - 330, 320, 60, "#e8d8b0", `rx="6" ${ol(4)}`) + R(cab + 90, hz - 312, 260, 22, "#7a2a1e");  // letrero del campamento
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#1e2a1c" : "#6a8a3e"], [1, n ? "#0e140c" : "#4a6a2a"]])) + R(-800, PISO - 160, 2700, 40, n ? "#2a3a2a" : "#c8b88a");
+    return { far, mid, main, fore: "" };
+  },
   prado(op, P, r) {
     const n = op.noche, v1 = n ? "#2e6a4a" : "#7acc5a", v2 = n ? "#235a3c" : "#5ab048", v3 = n ? "#1c4a32" : "#48a03c";
     const far = cielo(n, P, op.tarde) + (n ? estrellas(r, 70, 600) + luna(860, 300) : sol(860, 330, op.tarde ? "#ffd08a" : "#fff2b0"))
@@ -850,6 +867,10 @@ const PROPS = {
   // cartel de la pared cuyos ojos siguen al que pasa (una anomalía)
   cartel_ojos: { capa: "mid", f: (x) => G(`translate(${x},${PISO - 760})`, R(-160, -200, 320, 420, "#f8f6ee", ol(6)) + El(0, -40, 120, 140, "#f0c8a0", ol(5)) + Pa("M-120,-80 Q0,-230 120,-80", "#3a2a22", ol(4))
       + [-44, 44].map((k) => El(k, -40, 30, 22, "#fff", ol(4)) + `<g data-a="mira" data-b="" data-v="${k}">${Ci(k, -40, 13, "#1a1010")}${Ci(k + 4, -44, 4, "#fff")}</g>`).join("") + Pa("M-30,40 Q0,56 30,40", "none", `stroke="${OL}" stroke-width="5"`) + R(-130, 140, 260, 22, "#5a5a5a")) },
+  // agujero en el fondo del lago: remolino oscuro que gira
+  agujero_lago: { capa: "mid", f: (x) => G(`translate(${x},${1340})`, El(0, 0, 300, 70, "#05080c", ol(5)) + `<g data-a="gira" data-b="" data-v="0.6">${[0, 1, 2].map((k) => El(0, 0, 240 - k * 70, 52 - k * 14, "none", `stroke="#4a7a9a" stroke-width="6" stroke-dasharray="40 30"`)).join("")}</g>`) },
+  // cinta de video antigua con etiqueta en blanco
+  vhs: { capa: "main", f: (x) => G(`translate(${x},${PISO - 360}) rotate(-8)`, R(-170, -100, 340, 200, "#1a1a1e", `rx="10" ${ol(6)}`) + R(-140, -80, 280, 70, "#f2ead8", ol(3)) + R(-120, -66, 200, 14, "#c83a2a") + Ci(-70, 50, 34, "#2a2a30", ol(4)) + Ci(70, 50, 34, "#2a2a30", ol(4)) + Ci(-70, 50, 12, "#8a8a92") + Ci(70, 50, 12, "#8a8a92") + R(-40, 30, 80, 40, "#3a3a42")) },
   // libro abierto (la novela que se lee en voz alta)
   libro: { capa: "main", f: (x) => G(`translate(${x},${PISO - 330}) rotate(-8)`, Pa("M0,0 Q-70,-24 -130,-6 L-130,90 Q-70,72 0,96Z", "#fbf6ea", ol(5)) + Pa("M0,0 Q70,-24 130,-6 L130,90 Q70,72 0,96Z", "#f4eedc", ol(5)) + R(-6, -2, 12, 100, "#8a2a2a") + Array.from({ length: 5 }, (_, i) => Li(-110, 14 + i * 14, -20, 18 + i * 14, "#9a9080", 4) + Li(20, 18 + i * 14, 110, 14 + i * 14, "#9a9080", 4)).join("") + Pa("M-140,94 Q-70,80 0,104 Q70,80 140,94", "none", `stroke="#8a2a2a" stroke-width="10"`)) },
   // huellas que aparecen una tras otra en el suelo (un rastro que se sigue)
@@ -990,6 +1011,7 @@ export function crearToon(svg, spec) {
       else if (a === "aleja") el.setAttribute("transform", `${el.dataset.b} scale(${lerp(1, 0.32, ease(Math.min(1, lt / p.pl.d)))})`);
       else if (a === "flujo") el.setAttribute("stroke-dashoffset", (-lt * v).toFixed(1));
       else if (a === "sube") el.setAttribute("transform", `translate(0,${lerp(1100, 0, ease(Math.min(1, lt / Math.max(0.8, p.pl.d * 0.5))))})`);
+      else if (a === "gira") el.setAttribute("stroke-dashoffset", (-lt * 120 * v).toFixed(1));
       else if (a === "mira") { const k = +v, dx = Math.sin(lt * 1.3) * 9; el.setAttribute("transform", `translate(${dx},${Math.cos(lt * 0.9) * 4})`); }
       else if (a === "huella") el.setAttribute("opacity", lt > 0.2 + v * 0.28 ? 1 : 0);
       else if (a === "barre") el.setAttribute("transform", `${el.dataset.b} translate(${Math.sin(lt * 1.6) * 180},${Math.cos(lt * 3.2) * 20})`);
