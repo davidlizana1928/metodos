@@ -19,7 +19,7 @@ Produce el guion de un video para una cuenta personal de TikTok dedicada al cine
 2. Los nombres de personajes de ficción solo van en la descripción, nunca en la voz ni en pantalla. **Incluye a los personajes icónicos** (superhéroes, sagas, personajes que dan nombre a la película): ni su nombre ni su alias en voz o pantalla; se describen (§3).
 3. Ningún material de la película: escenas, fotogramas, tráileres, pósters, música ni logos, aunque los entregue el usuario (derechos de autor; decisión del usuario, 04-12-2026). Todo se dibuja.
 4. Imágenes: solo personas adultas, sin caras reales ni parecidos con actores, sin armas apuntando a personas. **Personaje icónico:** figura original de su arquetipo (justiciero nocturno, héroe enmascarado), con vestuario propio y los colores de la paleta; sin emblema, logotipo, diseño o patrón del traje, forma de máscara ni combinación de colores del personaje. **Prueba:** sin voz ni texto, el dibujo no se reconoce como ese personaje.
-5. Sin edades menores de 18 años ni menores ligados a muerte o violencia. Si la historia no se entiende sin decirlo, avisar.
+5. Menores de 18 años como personajes: permitidos solo si la violencia no se ve en cuadro (decisión del usuario, 11-12-2026). Si la historia tiene violencia en pantalla, ningún menor aparece en esa escena. Nunca se muestran menores en muerte, abuso o violencia sexual. Si la historia no se entiende sin decirlo, avisar.
 6. Sin spoilers: nada posterior a la mitad de la historia, ni el final, ni el giro principal.
 7. Nunca pedir interacción a cambio de algo («like si…», «comenta y te mando…»). Solo preguntas abiertas y reales.
 8. Español latinoamericano neutro, sin modismos.
