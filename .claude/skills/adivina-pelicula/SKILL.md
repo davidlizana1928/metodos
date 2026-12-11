@@ -7,7 +7,7 @@ description: "Formato «Adivina la película» para la cuenta de cine en TikTok:
 
 Dos videos cortos que mandan tráfico nuevo a una **reseña que ya existe** en el canal.
 
-- 🧩 **Video 1 · Acertijo (16–30 s):** 5 pistas dibujadas, de la más difícil a la más fácil, con un **cronómetro** que baja hasta 0 y suena (tictac, más rápido en los últimos 3 s, alarma al final). Cierra con «¿La adivinaste? Te leo en comentarios». **Nunca dice el título.**
+- 🧩 **Video 1 · Acertijo (16–30 s):** 5 detalles clave dibujados, del más difícil al más fácil, **sin numerarlos** (ni «Pista uno:» en la voz ni «PISTA 1 DE 5» en pantalla), con un **cronómetro** que baja hasta 0 y suena (tictac, más rápido en los últimos 3 s, alarma al final). Cierra con «¿La adivinaste? Te leo en comentarios». **Nunca dice el título.**
 - ✅ **Video 2 · Respuesta (9–20 s):** asume que el espectador acertó: «¡Sííí! Se trata de…», un recuerdo de la premisa y «La reseña completa ya está en mi perfil, en el video anclado», con la tarjeta 📌 ANCLADO y una flecha hacia el perfil.
 
 Comando: `python3 -I .claude/skills/adivina-pelicula/construir_acertijo.py <carpeta>` lee `<carpeta>/acertijo.json` y deja `<carpeta>/acertijo.mp4` y `<carpeta>/respuesta.mp4`.
@@ -24,10 +24,10 @@ Comando: `python3 -I .claude/skills/adivina-pelicula/construir_acertijo.py <carp
 ## 1. Ficha y pistas
 
 1. Lee la reseña de la obra (`ficha.txt`, `guion-voz.txt` o `guion.json`) y elige **5 pistas** visuales, cada una dibujable en una escena:
-   - Pistas 1–2, **difíciles:** época, lugar, oficio, una cifra («1823», «cazadores de pieles»).
-   - Pistas 3–4, **medias:** el conflicto o la regla del mundo («enterrado vivo», «se arrastra por la nieve»).
-   - Pista 5, **la que la delata:** la escena icónica («una osa gigante sale del bosque»).
-2. Cada pista es una frase corta (5–10 palabras) que empieza con «Pista uno: …». Las 5 juntas suman 12–16 s de voz.
+   - Detalles 1–2, **difíciles:** época, lugar, oficio, una cifra («1823», «cazadores de pieles»).
+   - Detalles 3–4, **medios:** el conflicto o la regla del mundo («enterrado vivo», «se arrastra por la nieve»).
+   - Detalle 5, **el que la delata:** la escena icónica («una osa gigante sale del bosque»).
+2. Cada pista es solo el detalle, en una frase corta (4–9 palabras): «El invierno de mil ochocientos veintitrés.», «Una osa gigante sale del bosque.». **Sin numerar:** ni «Pista uno:» en la voz ni `kicker` «PISTA 1 DE 5»; el constructor se detiene si los encuentra. Las 5 juntas suman 10–14 s de voz.
 3. Escribe `acertijo.json` en una carpeta de trabajo (`videos tiktok/acertijos/AAAA-MM-DD-obra/`, que no se sube a git salvo `acertijo.json`). Ejemplo completo: `ejemplos/el-renacido.json`.
 
 ## 2. acertijo.json
@@ -39,7 +39,7 @@ Comando: `python3 -I .claude/skills/adivina-pelicula/construir_acertijo.py <carp
   "reparto": {"guia": "hombre barba pelo=largo ...", "osa": "oso pelaje=#5A3A22 erguido"},
   "acertijo": [
     {"texto": "Adivina la película antes de que se acabe el tiempo.", "kicker": "ADIVINA LA PELÍCULA", "clave": "¿CUÁL ES?", "escena": "..."},
-    {"texto": "Pista uno: ...", "kicker": "PISTA 1 DE 5", "clave": "1823", "escena": "..."},
+    {"texto": "El invierno de mil ochocientos veintitrés.", "clave": "1823", "escena": "..."},
     "... pistas 2 a 5 ...",
     {"texto": "¿La adivinaste? Te leo en comentarios.", "kicker": "TE LEO EN COMENTARIOS", "clave": "¿LA ADIVINASTE?", "escena": "..."}
   ],
@@ -67,9 +67,17 @@ Comando: `python3 -I .claude/skills/adivina-pelicula/construir_acertijo.py <carp
 4. Revisa cada MP4 con una hoja de cuadros: `ffmpeg -i acertijo.mp4 -vf "fps=1,scale=180:-1,tile=8x3" -frames:v 1 hoja.jpg`.
 5. Entrega los dos MP4 en el chat (SendUserFile) y copia ambos a `videos tiktok/exportables/AAAA-MM-DD-obra-acertijo.mp4` y `-respuesta.mp4`.
 
-## 4. Publicación (en el chat, listo para copiar)
+## 4. Publicación: descripción y hashtags de cada video (en el chat, listos para copiar)
 
-1. **Video 1 primero.** Primera línea: «Adivina la película en 15 segundos ⏱️ ¿Cuál es?». Comentario fijado: «Escribe tu respuesta 👇 mañana subo la solución». Hashtags: `#adivinalapelicula #reto #peliculas #cine #<género>` (sin el título: delataría la respuesta).
-2. **Video 2 al día siguiente** (o cuando el Video 1 tenga comentarios). Primera línea: «Respuesta: <obra> 🎬 La reseña completa está anclada en mi perfil». Hashtags: `#<obra sin espacios> #adivinalapelicula #reseñadepeliculas #peliculasrecomendadas #<género>`.
+Entrega en el chat, para **cada** video, en bloques de código separados: la **descripción** (primera línea + 1 o 2 líneas), los **5 hashtags** y el **comentario fijado**. No se crea `.txt`.
+
+1. **Video 1 · Acertijo** (se publica primero).
+   - Descripción: reto + cronómetro + llamado a comentar, sin el título ni nada que lo delate (ni actores, ni personajes, ni año exacto si es pista). Ej.: «¿Adivinas la película antes de que llegue a cero? ⏱️🎬 Escribe tu respuesta en los comentarios 👇 Mañana subo la solución.»
+   - Hashtags (5): `#adivinalapelicula #retodecine #peliculas #cine #<género>`. **Nunca** el título: delataría la respuesta.
+   - Comentario fijado: «¿Cuál es? Respuesta mañana 👀».
+2. **Video 2 · Respuesta** (al día siguiente, o cuando el Video 1 tenga comentarios).
+   - Descripción: «¡Respuesta: <Título> (<año>)! 🎬 ¿La adivinaste? La reseña completa está anclada en mi perfil 📌» + una línea con la premisa sin spoilers.
+   - Hashtags (5): `#<titulosinespacios> #adivinalapelicula #reseñadepeliculas #peliculasrecomendadas #<género>`.
+   - Comentario fijado: «¿Qué película quieres adivinar ahora?».
 3. **Ancla la reseña** de esa obra en el perfil mientras dure el reto.
 4. Registra: `python3 -I .claude/skills/adivina-pelicula/registro_acertijos.py crear "<obra>" "<URL del video 1>"`.
