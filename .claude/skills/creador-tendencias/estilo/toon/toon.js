@@ -688,6 +688,69 @@ const LUG = {
     const main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#1e2a1c" : "#6a8a3e"], [1, n ? "#0e140c" : "#4a6a2a"]])) + R(-800, PISO - 160, 2700, 40, n ? "#2a3a2a" : "#c8b88a");
     return { far, mid, main, fore: "" };
   },
+  // distrito minero pobre: casuchas grises, polvo de carbón, torre de la mina y cerca alta con alambre
+  distrito(op, P, r) {
+    const n = op.noche;
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 50, 500) + luna(840, 320) : sol(860, 360, "#f4e2b0"))
+      + Pa("M-800,1040 Q-300,900 200,1000 Q700,880 1200,980 Q1600,900 1900,1000 L1900,1400 L-800,1400Z", n ? "#1e2a22" : "#4a6a3a", ol(5));
+    for (let i = 0; i < 14; i++) far += pino(-760 + i * 190 + r() * 40, 1060, 220 + r() * 120, n ? "#14201a" : "#2e4a2a");
+    far += G("translate(1180,1080)", Li(-90, 0, 0, -380, "#3a3430", 16) + Li(90, 0, 0, -380, "#3a3430", 16) + Li(-60, -120, 60, -120, "#3a3430", 10) + Li(-40, -240, 40, -240, "#3a3430", 10) + Ci(0, -390, 44, "#4a4440", ol(5)) + Ci(0, -390, 18, "#2a2420"));  // torre de la mina
+    far += R(-800, 1080, 2700, 24, "#5a5a5a") + Array.from({ length: 28 }, (_, i) => Li(-780 + i * 100, 860, -780 + i * 100, 1090, "#4a4a4a", 8)).join("") + [880, 940, 1000].map((y) => Li(-800, y, 1900, y, "#6a6a6a", 3)).join("");  // cerca con alambre
+    let mid = "";
+    const gris = ["#7a746c", "#6a645c", "#8a8278", "#726a62"];
+    for (let i = 0; i < 6; i++) {
+      const x = -780 + i * 440, base = PISO - 140, w = 340, h = 240, c = gris[i % 4];
+      mid += R(x, base - h, w, h, c, ol(6)) + Pa(`M${x - 30},${base - h + 6} L${x + w / 2},${base - h - 110} L${x + w + 30},${base - h + 6}Z`, "#4a4440", ol(6))
+        + R(x + 40, base - h + 60, 80, 70, n ? "#ffc86a" : "#a8b8c0", ol(4)) + R(x + w - 130, base - 150, 90, 150, "#4a3a2e", ol(5))
+        + Array.from({ length: 5 }, (_, j) => Li(x + 10, base - h + 40 + j * 40, x + w - 10, base - h + 40 + j * 40, osc(c, 0.15), 3)).join("");
+    }
+    mid += R(-800, 520, 2700, 600, grad([[0, "#3a3430", 0], [1, "#3a3430", 0.25]]), anim("titila", "", 'data-v="0.3"'));  // polvo de carbón
+    let main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#2a2622" : "#5a524a"], [1, "#2a2622"]]));
+    for (let i = 0; i < 40; i++) main += Ci(-780 + r() * 2660, PISO - 100 + r() * 300, 6 + r() * 10, "#1e1a18");
+    return { far, mid, main, fore: "" };
+  },
+  // plaza de la cosecha: edificio de justicia, escenario con micrófono, dos urnas de cristal y estandartes rojos lisos
+  cosecha(op, P, r) {
+    const n = op.noche;
+    let far = cielo(n, P, op.tarde) + sol(900, 300, "#f4e8c0");
+    far += R(-500, 420, 1900, 700, "#b8aca0", ol(6)) + Pa("M-560,430 L450,260 L1460,430Z", "#8a7e72", ol(6));
+    for (let i = 0; i < 6; i++) far += R(-420 + i * 320, 560, 90, 560, "#d0c6ba", ol(5));
+    for (const x of [-300, 1080]) far += R(x, 460, 160, 520, "#b02a2a", ol(5)) + Ci(x + 80, 620, 46, "#e8c84a", ol(4));  // estandartes
+    let mid = R(-260, PISO - 520, 1320, 380, "#8a6a4a", ol(6)) + R(-280, PISO - 540, 1360, 40, "#6a4a32", ol(5));
+    for (let i = 0; i < 8; i++) mid += Li(-240 + i * 180, PISO - 500, -240 + i * 180, PISO - 140, "#6a4a32", 6);
+    mid += Li(400, PISO - 540, 400, PISO - 800, "#3a3a3a", 8) + El(400, PISO - 820, 22, 30, "#2a2a2a", ol(4));  // micrófono
+    for (const x of [100, 700]) mid += El(x, PISO - 640, 120, 110, "#e8f4ff", `opacity=".75" ${ol(6)}`) + Array.from({ length: 12 }, (_, j) => R(x - 80 + (j % 6) * 28, PISO - 650 + Math.floor(j / 6) * 30, 22, 14, "#fffaf0", ol(2))).join("");
+    let main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#9a948a"], [1, "#6a645c"]]));
+    for (let c = 0; c < 28; c++) main += Li(-800 + c * 100, PISO - 140, -800 + c * 100, PISO + 1300, "#847e74", 3);
+    for (let f = 0; f < 4; f++) main += Li(-800, PISO - 30 + f * 140, 1900, PISO - 30 + f * 140, "#d8d0c0", 5);  // filas marcadas por edad
+    return { far, mid, main, fore: "" };
+  },
+  // la gran ciudad del poder: torres en tonos pastel, balcones con flores, pantallas gigantes y luces de fiesta
+  capitolio(op, P, r) {
+    const n = op.noche;
+    let far = R(-800, -500, 2700, 2200, grad(n ? [[0, "#2a1a5a"], [1, "#c85aa8"]] : [[0, "#7ac8f0"], [1, "#f8d8f0"]]));
+    const pas = ["#f4a8c8", "#a8d8f4", "#f4e08a", "#b8f0c8", "#d8b8f4", "#f8c8a0"];
+    for (let i = 0; i < 12; i++) { const w = 150 + r() * 90, h = 500 + r() * 600, x = -800 + i * 230; far += R(x, 1250 - h, w, h + 200, pas[i % 6], ol(5)) + Pa(`M${x},${1250 - h} L${x + w / 2},${1130 - h} L${x + w},${1250 - h}Z`, "#e8c84a", ol(4)) + ventanas(x + 18, 1290 - h, Math.floor(w / 46), Math.floor(h / 80), 24, 36, 46, 80, r, 0.6, n ? "#fff2a0" : "#ffffff"); }
+    let mid = R(-300, 620, 1400, 380, "#1a1a2a", `rx="18" ${ol(6)}`) + R(-270, 650, 1340, 320, grad([[0, "#ff5ab8"], [1, "#5ac8ff"]]), anim("titila", "", 'data-v="0.8"'));  // pantalla gigante
+    for (let i = 0; i < 26; i++) mid += Ci(-760 + i * 105, 560 + Math.sin(i) * 30, 14, pas[i % 6], anim("titila", "", `data-v="${1 + (i % 4)}"`) + ` ${ol(2)}`);
+    let main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#f2ece4"], [1, "#c8bcae"]]));
+    for (let c = 0; c < 14; c++) main += R(-800 + c * 200, PISO - 140, 100, 1400, "#e4dacc");
+    main += R(-800, PISO - 170, 2700, 40, "#e8c84a", ol(3));
+    return { far, mid, main, fore: "" };
+  },
+  // la arena del Vasallaje: un paraíso de flores de colores, montaña nevada, bosque y el cuerno dorado al centro
+  arena(op, P, r) {
+    const n = op.noche;
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 70, 600) + luna(820, 300) : sol(820, 320, "#fff4c0"))
+      + Pa("M100,1080 L520,520 L620,600 L940,1080Z", n ? "#3a4a6a" : "#8a9ab8", ol(6)) + Pa("M420,650 L520,520 L600,590 L560,640 L500,610Z", "#ffffff", ol(4));
+    for (let i = 0; i < 18; i++) far += pino(-780 + i * 150 + r() * 30, 1100, 260 + r() * 160, n ? "#1a3a2a" : "#2e7a4a");
+    let mid = R(-800, 1090, 2700, 600, grad([[0, n ? "#2a4a3a" : "#8ad86a"], [1, n ? "#1e3a2a" : "#5ab84a"]]));
+    const fl = ["#ff5a8a", "#ffd84a", "#c85aff", "#ff8a3a", "#5ad8ff", "#ffffff"];
+    for (let i = 0; i < 70; i++) { const x = -780 + r() * 2660, y = 1110 + r() * 360; mid += Li(x, y, x, y + 26, "#2e7a3a", 4) + Ci(x, y, 10 + r() * 8, fl[i % 6], ol(2) + " " + anim("titila", "", `data-v="${0.3 + (i % 5) * 0.2}"`)); }
+    let main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#2a4a2a" : "#6ac04a"], [1, n ? "#14281a" : "#3a8a3a"]]));
+    for (let i = 0; i < 40; i++) { const x = -780 + r() * 2660, y = PISO - 120 + r() * 360; main += Ci(x, y, 16, fl[i % 6], ol(3)) + Ci(x, y, 6, "#ffe84a"); }
+    return { far, mid, main, fore: "" };
+  },
   prado(op, P, r) {
     const n = op.noche, v1 = n ? "#2e6a4a" : "#7acc5a", v2 = n ? "#235a3c" : "#5ab048", v3 = n ? "#1c4a32" : "#48a03c";
     const far = cielo(n, P, op.tarde) + (n ? estrellas(r, 70, 600) + luna(860, 300) : sol(860, 330, op.tarde ? "#ffd08a" : "#fff2b0"))
@@ -871,6 +934,10 @@ const PROPS = {
   agujero_lago: { capa: "mid", f: (x) => G(`translate(${x},${1340})`, El(0, 0, 300, 70, "#05080c", ol(5)) + `<g data-a="gira" data-b="" data-v="0.6">${[0, 1, 2].map((k) => El(0, 0, 240 - k * 70, 52 - k * 14, "none", `stroke="#4a7a9a" stroke-width="6" stroke-dasharray="40 30"`)).join("")}</g>`) },
   // cinta de video antigua con etiqueta en blanco
   vhs: { capa: "main", f: (x) => G(`translate(${x},${PISO - 360}) rotate(-8)`, R(-170, -100, 340, 200, "#1a1a1e", `rx="10" ${ol(6)}`) + R(-140, -80, 280, 70, "#f2ead8", ol(3)) + R(-120, -66, 200, 14, "#c83a2a") + Ci(-70, 50, 34, "#2a2a30", ol(4)) + Ci(70, 50, 34, "#2a2a30", ol(4)) + Ci(-70, 50, 12, "#8a8a92") + Ci(70, 50, 12, "#8a8a92") + R(-40, 30, 80, 40, "#3a3a42")) },
+  // cuerno dorado gigante con provisiones derramadas (centro de la arena)
+  cornucopia: { capa: "mid", f: (x) => G(`translate(${x},${PISO - 300})`, Pa("M-420,120 Q-380,-200 40,-230 Q300,-240 420,-120 Q300,-80 160,-60 Q-120,-40 -220,140Z", grad([[0, "#ffe07a"], [1, "#c8901a"]]), ol(7)) + El(330, -150, 90, 80, "#3a2a10", ol(5)) + Array.from({ length: 6 }, (_, i) => Pa(`M${-380 + i * 70},${130 - i * 30} Q${-340 + i * 70},${60 - i * 30} ${-300 + i * 70},${130 - i * 30}`, "none", `stroke="#a87010" stroke-width="5"`)).join("") + R(380, -40, 90, 70, "#8a6a4a", ol(4)) + R(470, 0, 70, 60, "#6a8a4a", ol(4)) + Ci(560, 30, 30, "#c83a2a", ol(4))) },
+  // pájaros de colores mutados que vuelan en bandada sobre la arena
+  mutos: { capa: "mid", f: (x) => G(`translate(${x},620)`, `<g data-a="barre" data-b="">${Array.from({ length: 7 }, (_, i) => { const px = (i % 4) * 110 - 160, py = Math.floor(i / 4) * 90 + (i % 2) * 30, c = ["#ff5ab8", "#ffd84a", "#5ad8ff"][i % 3]; return Pa(`M${px - 40},${py} Q${px - 20},${py - 30} ${px},${py} Q${px + 20},${py - 30} ${px + 40},${py}`, c, ol(4)) + Ci(px, py + 4, 10, c, ol(3)); }).join("")}</g>`) },
   // libro abierto (la novela que se lee en voz alta)
   libro: { capa: "main", f: (x) => G(`translate(${x},${PISO - 330}) rotate(-8)`, Pa("M0,0 Q-70,-24 -130,-6 L-130,90 Q-70,72 0,96Z", "#fbf6ea", ol(5)) + Pa("M0,0 Q70,-24 130,-6 L130,90 Q70,72 0,96Z", "#f4eedc", ol(5)) + R(-6, -2, 12, 100, "#8a2a2a") + Array.from({ length: 5 }, (_, i) => Li(-110, 14 + i * 14, -20, 18 + i * 14, "#9a9080", 4) + Li(20, 18 + i * 14, 110, 14 + i * 14, "#9a9080", 4)).join("") + Pa("M-140,94 Q-70,80 0,104 Q70,80 140,94", "none", `stroke="#8a2a2a" stroke-width="10"`)) },
   // huellas que aparecen una tras otra en el suelo (un rastro que se sigue)

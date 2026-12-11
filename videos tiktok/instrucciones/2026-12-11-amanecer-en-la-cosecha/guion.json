@@ -1,0 +1,466 @@
+{
+ "titulo": "Los juegos del hambre: Amanecer en la cosecha",
+ "anio": 2026,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#5a524a",
+  "b": "#f4a8c8",
+  "acento": "#e8c84a"
+ },
+ "reparto": {
+  "tu": "hombre colorPelo=#2a1a12 pelo=rizado chaleco=#5a4a3a ropa=#d8d0c0 pantalon=#3a3a3a piel=#e8c4a0",
+  "novia": "mujer colorPelo=#1a1010 pelo=rizado panuelo=#c83a5a ropa=#e8b020 pantalon=#5a4a8a piel=#9a6a48",
+  "agente": "hombre casco guantes=#f4f4f4 ropa=#f4f4f4 pantalon=#f4f4f4 zapatos=#1a1a1a",
+  "capitolino": "hombre colorPelo=#ff5ab8 pelo=rizado saco=#5ad8ff ropa=#c85aff pantalon=#f4e08a corbata=#ffd84a",
+  "vencedor": "hombre lentes saco=#3a4a5a ropa=#a8b8c8 pantalon=#2a3a4a colorPelo=#1a1a1a piel=#7a5038",
+  "aliada": "mujer colorPelo=rubio pelo=largo ropa=#f0c8d8 pantalon=#5a4a6a cinturon=#8a6a4a"
+ },
+ "firma": {
+  "paleta": "gris carbón del distrito, blanco de los agentes, pastel chillón del Capitolio, dorado del cuerno y el verde con flores de colores de la arena",
+  "lugares": [
+   "distrito",
+   "cosecha",
+   "capitolio",
+   "arena"
+  ],
+  "personajes": [
+   "tu",
+   "novia",
+   "agente",
+   "vencedor",
+   "aliada",
+   "capitolino"
+  ],
+  "objetos": [
+   "cornucopia",
+   "mutos"
+  ],
+  "escenas": [
+   {
+    "frase": 6,
+    "momento": "las urnas de cristal en el escenario de la cosecha"
+   },
+   {
+    "frase": 10,
+    "momento": "la llegada al Capitolio de torres de colores y pelucas"
+   },
+   {
+    "frase": 14,
+    "momento": "la arena hermosa con flores, el cuerno dorado y los mutos"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "momento": "la cosecha del Vasallaje: el doble de tributos, las urnas, su nombre y el escenario"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12,
+     13
+    ],
+    "momento": "el Capitolio lo exhibe y un vencedor de lentes le propone destruir la arena"
+   },
+   {
+    "frases": [
+     14,
+     15
+    ],
+    "momento": "la arena es un paraíso lleno de mutos y hace equipo con una chica de su distrito"
+   }
+  ],
+  "tema": "desafiar a un poder que convierte a los jóvenes en espectáculo, aunque cueste todo",
+  "spoilers": [
+   "cómo gana los juegos",
+   "qué pasa con su aliada",
+   "cómo castiga el Capitolio a su familia y a su novia",
+   "el epílogo con los personajes de la saga original"
+  ],
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "accion"
+   ],
+   "tono": "solemne, tenso y trágico, con el contraste entre el gris del distrito y el color falso del Capitolio",
+   "gancho": "yt-script",
+   "por_que": "es la precuela más sobria de la saga: suspenso de cosecha con acercamientos y temblor, color chillón en el Capitolio y una arena hermosa que engaña; nunca se muestra violencia porque los tributos son menores"
+  },
+  "ambiente": {
+   "distrito": {
+    "luz": "sol pálido de mañana y polvo en el aire",
+    "clima": "frío seco, polvo de carbón",
+    "color": "gris carbón, madera vieja y verde apagado",
+    "textura": "casuchas de tablas, torre de la mina y cerca alta con alambre"
+   },
+   "cosecha": {
+    "luz": "sol duro de mediodía",
+    "clima": "despejado y tenso",
+    "color": "piedra gris, estandartes rojos y blanco de los agentes",
+    "textura": "edificio de justicia con columnas, escenario de madera, micrófono y dos urnas de cristal"
+   },
+   "capitolio": {
+    "luz": "luces de fiesta y pantallas gigantes",
+    "clima": "noche de gala",
+    "color": "rosa, celeste, amarillo y lila pastel con dorado",
+    "textura": "torres altas con techos dorados, balcones y pantalla gigante"
+   },
+   "arena": {
+    "luz": "sol brillante y tarde dorada",
+    "clima": "primavera engañosa",
+    "color": "verde intenso con flores rosa, amarillo, lila y celeste, montaña nevada",
+    "textura": "pradera de flores, bosque de pinos y el cuerno dorado con provisiones"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "distrito",
+    "rasgos_en_escena": "chico de dieciséis años del distrito minero, pelo oscuro rizado, chaleco café gastado; serio en la cosecha y deslumbrado en el Capitolio"
+   },
+   "novia": {
+    "ambiente": "distrito",
+    "rasgos_en_escena": "chica de pelo negro rizado, ropa amarilla y pañuelo rojo, la nota de color en el gris del distrito"
+   },
+   "agente": {
+    "ambiente": "cosecha",
+    "rasgos_en_escena": "agente de paz con uniforme, casco y guantes blancos, siempre en fila"
+   },
+   "vencedor": {
+    "ambiente": "capitolio",
+    "rasgos_en_escena": "vencedor del distrito de la tecnología, lentes y chaqueta gris azulada, habla en voz baja"
+   },
+   "aliada": {
+    "ambiente": "arena",
+    "rasgos_en_escena": "chica rubia de pelo largo y blusa rosa pálido, orgullosa y filosa"
+   },
+   "capitolino": {
+    "ambiente": "capitolio",
+    "rasgos_en_escena": "ciudadano del Capitolio con peluca rosa, traje celeste y corbata dorada"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: en la mañana de su cumpleaños número 16, Haymitch Abernathy vive en el Distrito 12 con su madre, su hermano y su novia Lenore Dove; es el día de la cosecha del 50.º aniversario, el segundo Vasallaje de los Veinticinco, en que cada distrito entrega el doble de tributos; su cosecha está amañada y sale elegido.",
+    "Acto 2: viaja al Capitolio, donde lo exhiben como espectáculo; Beetee, vencedor del Distrito 3, lo suma a un plan para destruir la arena; en la arena, seductora y llena de mutos, se alía con Maysilee Donner, de su distrito.",
+    "Acto 3 y final (uso interno, nunca en la voz): Haymitch y Maysilee encuentran el generador del campo de fuerza; Maysilee muere por los pájaros mutos; el intento de volar la arena falla; Haymitch gana cuando el hacha de la tributo del Distrito 1 rebota en el campo de fuerza; como castigo, el Capitolio mata a su madre, su hermano y su novia (gomitas envenenadas); epílogo años después con los protagonistas de la saga original."
+   ],
+   "hitos": [
+    {
+     "hito": "su cumpleaños 16 es el día de la cosecha en el distrito más pobre",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "el Vasallaje exige el doble de tributos, 48 en total",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "sale su nombre y los agentes lo llevan al escenario",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "el Capitolio lo exhibe como espectáculo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11,
+      16
+     ]
+    },
+    {
+     "hito": "un vencedor de lentes le propone destruir la arena",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "la arena hermosa llena de mutos y la alianza con una chica de su distrito",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14,
+      15
+     ]
+    },
+    {
+     "hito": "descubre el límite de la arena",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      17
+     ]
+    },
+    {
+     "hito": "la muerte de su aliada",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "cómo gana con el campo de fuerza",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el castigo del Capitolio a su familia y su novia",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el epílogo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Haymitch Abernathy a los 16 años, del Distrito 12, futuro mentor de la saga; quiere volver con los suyos y desafiar al Capitolio; pelo oscuro rizado y ropa gastada del distrito minero",
+    "novia": "Lenore Dove, su novia del Distrito 12, de espíritu libre; quiere que él vuelva; pelo negro rizado y ropa de colores vivos",
+    "agente": "los agentes de paz, la fuerza del Capitolio en los distritos; mantienen el orden de la cosecha; uniforme, casco y guantes blancos",
+    "vencedor": "Beetee, vencedor del Distrito 3, genio de la electrónica que planea destruir la arena; lentes y ropa sobria gris azulada",
+    "aliada": "Maysilee Donner, tributo del Distrito 12 e hija de comerciantes; orgullosa y astuta, su aliada en la arena; rubia de pelo largo",
+    "capitolino": "el público del Capitolio, que vive los juegos como fiesta; pelucas de colores, trajes chillones y accesorios dorados"
+   },
+   "fuentes": [
+    "Rotten Tomatoes, Tom's Guide, Inverse y Slashfilm: ficha, director, guionista, reparto y premisa (mañana del cumpleaños 16, 50.º juegos, segundo Vasallaje)",
+    "Capital FM, Stanford Daily y reseñas del libro (Cornell Sun, Her Campus): el doble de tributos, cosecha amañada, plan para destruir la arena, arena seductora y llena de mutos",
+    "Paloma y Nacho: estreno en Chile el 19 de noviembre de 2026 y primeras reacciones",
+    "Slashfilm, Looper y Wikipedia (finales explicados): tercer acto, campo de fuerza, castigo y epílogo, solo para uso interno"
+   ],
+   "palabras_spoiler": [
+    "campo de fuerza",
+    "hacha",
+    "gomitas",
+    "generador",
+    "explosivos",
+    "epílogo",
+    "su madre"
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que cumples 16 años y tu regalo es entrar a una arena con 47 rivales.",
+   "escena": "arena dia | tu:caminar:sorpresa@-1.4~-0.3 | cornucopia@0.9 | general>acercar",
+   "clave": "47 RIVALES",
+   "kicker": "IMAGINA QUE…",
+   "inserto": "dato 47 rivales",
+   "ve": {
+    "arena": "arena",
+    "rivales": "dato",
+    "cumples": "tu"
+   }
+  },
+  {
+   "texto": "Vives en el distrito más pobre, entre minas de carbón y una cerca alta.",
+   "escena": "distrito dia extras2 | tu:caminar:neutral@-1.5~-0.3 | | lateral",
+   "clave": "MINAS DE CARBÓN",
+   "ve": {
+    "distrito": "distrito",
+    "minas": "distrito",
+    "cerca": "distrito"
+   }
+  },
+  {
+   "texto": "Es la mañana de tu cumpleaños, y la pasas con tu novia.",
+   "escena": "distrito dia | tu:parado:feliz@-0.3, novia:caminar:feliz@1.4~0.3 | pajaros | medio",
+   "clave": "TU CUMPLEAÑOS",
+   "ve": {
+    "mañana": "dia",
+    "novia": "novia"
+   }
+  },
+  {
+   "texto": "Pero también es día de cosecha, y este año hay un Vasallaje especial.",
+   "escena": "cosecha dia extras4 | tu:caminar:miedo@-1.5~-0.4 | | general>primer_plano",
+   "clave": "EL VASALLAJE",
+   "kicker": "EL DETONANTE",
+   "ve": {
+    "cosecha": "cosecha",
+    "día": "dia",
+    "especial": "extras"
+   }
+  },
+  {
+   "texto": "Este año te exigen el doble de tributos: cuarenta y ocho en total.",
+   "escena": "cosecha dia extras3 | tu:sorpresa:miedo@-0.05< | | picado temblor",
+   "clave": "EL DOBLE",
+   "inserto": "dato 48 tributos",
+   "ve": {
+    "tributos": "dato",
+    "doble": "extras",
+    "exige": "picado"
+   }
+  },
+  {
+   "texto": "Dos chicas y dos chicos de cada lugar, sacados de urnas de cristal.",
+   "escena": "cosecha dia extras2 | tu:miedo:miedo@-0.05< | | medio>acercar",
+   "clave": "URNAS DE CRISTAL",
+   "inserto": "lista 2 chicas;2 chicos;urnas de cristal",
+   "ve": {
+    "chicas": "lista",
+    "urnas": "cosecha",
+    "cristal": "cosecha"
+   }
+  },
+  {
+   "texto": "Entonces, frente a todo tu distrito, se escucha tu nombre.",
+   "escena": "cosecha dia extras4 | tu:miedo:sorpresa@-0.2 | | general>primer_plano temblor",
+   "clave": "TU NOMBRE",
+   "ve": {
+    "distrito": "extras",
+    "nombre": "sorpresa",
+    "escucha": "primer_plano"
+   }
+  },
+  {
+   "texto": "Agentes vestidos de blanco te llevan hasta el escenario.",
+   "escena": "cosecha dia | tu:caminar:triste@-1.4~-0.2, agente:caminar:neutral@-1.9~-0.85 | | lateral",
+   "clave": "AL ESCENARIO",
+   "ve": {
+    "agentes": "agente",
+    "blanco": "agente",
+    "escenario": "cosecha"
+   }
+  },
+  {
+   "texto": "Te despides de tu novia sin saber si volverás.",
+   "escena": "cosecha tarde | tu:abrazar:triste@-0.2, novia:abrazar:triste@0.45 | | medio>primer_plano",
+   "clave": "LA DESPEDIDA",
+   "ve": {
+    "despides": "abrazar",
+    "novia": "novia"
+   }
+  },
+  {
+   "texto": "Luego llegas al Capitolio: torres de colores, pelucas y banquetes.",
+   "escena": "capitolio dia extras3 | tu:caminar:sorpresa@-1.5~-0.1<, capitolino:parado:feliz@-0.9 | | general",
+   "clave": "EL CAPITOLIO",
+   "inserto": "mapa Distrito>Capitolio",
+   "ve": {
+    "capitolio": "capitolio",
+    "pelucas": "capitolino",
+    "torres": "mapa"
+   }
+  },
+  {
+   "texto": "Te visten, te exhiben ante el público y te vuelves espectáculo.",
+   "escena": "capitolio noche extras4 | tu:parado:neutral@-0.2, capitolino:hablar:feliz@0.6 | | picado",
+   "clave": "ESPECTÁCULO",
+   "ve": {
+    "público": "extras",
+    "espectáculo": "capitolio",
+    "exhiben": "picado"
+   }
+  },
+  {
+   "texto": "Ahí, un vencedor de lentes, genio de la electrónica, te susurra un plan.",
+   "escena": "capitolio noche | tu:sorpresa:sorpresa@-0.4, vencedor:hablar:decidido@1.3~0.45 | | lateral>medio",
+   "clave": "UN PLAN SECRETO",
+   "ve": {
+    "vencedor": "vencedor",
+    "lentes": "vencedor",
+    "susurra": "hablar"
+   }
+  },
+  {
+   "texto": "Su idea es prohibida: no ganar los juegos, sino destruir la arena.",
+   "escena": "arena noche | tu:pensar:decidido@-0.05< | cornucopia@-0.9 | acercar",
+   "clave": "DESTRUIR LA ARENA",
+   "inserto": "documento PROHIBIDO",
+   "ve": {
+    "prohibida": "documento",
+    "arena": "arena",
+    "juegos": "cornucopia"
+   }
+  },
+  {
+   "texto": "Lo peor: la arena es un paraíso de flores, pero está llena de mutos.",
+   "escena": "arena dia | tu:miedo:miedo@-0.4 | mutos@0.4+, cornucopia@1.1 | general>acercar temblor",
+   "clave": "PARAÍSO DE MUTOS",
+   "kicker": "LO PEOR",
+   "ve": {
+    "flores": "arena",
+    "mutos": "mutos",
+    "paraíso": "general"
+   }
+  },
+  {
+   "texto": "Ahí haces equipo con una chica de tu tierra, rubia y orgullosa.",
+   "escena": "arena tarde | tu:caminar:decidido@-1.4~-0.45, aliada:caminar:decidido@1.4~0.45 | | lateral",
+   "clave": "UNA ALIADA",
+   "ve": {
+    "chica": "aliada",
+    "rubia": "aliada",
+    "equipo": "recorrido"
+   }
+  },
+  {
+   "texto": "Mientras, todo el país te mira en pantallas gigantes.",
+   "escena": "capitolio noche extras4 | capitolino:sorpresa:feliz@-0.4 | pantalla@0.5 | picado",
+   "clave": "TE MIRAN",
+   "ve": {
+    "país": "extras",
+    "pantallas": "pantalla"
+   }
+  },
+  {
+   "texto": "Y justo cuando descubres dónde termina la arena, entiendes cómo romperla…",
+   "escena": "arena tarde | tu:sorpresa:decidido@-0.3, aliada:parado:miedo@-1.1 | mutos@0.6 | acercar temblor",
+   "clave": "DONDE TERMINA",
+   "kicker": "Y JUSTO CUANDO",
+   "ve": {
+    "arena": "arena",
+    "descubres": "sorpresa",
+    "romperla": "acercar"
+   }
+  },
+  {
+   "texto": "Se trata de Los juegos del hambre: Amanecer en la cosecha, el origen del mentor.",
+   "escena": "cosecha noche | tu:parado:triste@-0.3 | | general",
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿desafiarías al Capitolio aunque te costara todo?",
+   "escena": "capitolio noche | tu:pensar:decidido@-0.2 | | medio",
+   "clave": "¿DESAFIARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "ve": {
+    "tú": "tu",
+    "capitolio": "capitolio",
+    "desafiarías": "decidido"
+   }
+  }
+ ]
+}
