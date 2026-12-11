@@ -166,14 +166,14 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago"}
+           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
-         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs"} | {f"salida{n}" for n in range(9)}
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
@@ -642,8 +642,12 @@ LUGAR_REGLAS = [
     (r"carretera|autopista", ("carretera",), (), "carretera"),
     (r"\bautos?\b|al volante|conduc[eií]|manej|barranco|choque", ("carretera", "calle", "ciudad"), ("auto", "patrulla", "casa_rodante"), "el auto en la calle o la carretera"),
     (r"b[oó]veda|b[uú]nker|instalaci[oó]n secreta", ("boveda",), (), "la bóveda (lugar boveda)"),
-    (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle", "aldea"), (), "el pueblo (aldea, villa o calle)"),
+    (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle", "aldea", "cosecha"), (), "el pueblo (aldea, villa o calle)"),
     (r"\bmetro\b|subterr[aá]ne|\band[eé]n|pasillo del metro", ("metro", "anden"), (), "el pasillo del metro (lugar metro)"),
+    (r"\bdistritos?\b|\bminas?\b|carb[oó]n", ("distrito", "cosecha"), (), "el distrito minero (lugar distrito) o su plaza (cosecha)"),
+    (r"cosecha|\bescenario\b|\burnas?\b", ("cosecha",), (), "la plaza de la cosecha (lugar cosecha)"),
+    (r"capitolio", ("capitolio",), (), "el Capitolio (lugar capitolio)"),
+    (r"\barena\b", ("arena",), (), "la arena (lugar arena)"),
     (r"\blagos?\b|lagunas?\b|campamento", ("lago",), (), "el lago o el campamento (lugar lago)"),
     (r"\bgranja\b|\bprado\b|pradera|pastizal|\bpasto\b|colinas?\b|campiña", ("prado",), ("maizal",), "el prado (lugar prado) o el cultivo (maizal)"),
     (r"\bparques?\b|\bplaza de juegos", ("prado", "calle"), (), "el parque (prado con pasto y árboles, o calle)"),
@@ -716,7 +720,7 @@ REGLAS = [
     (r"(caen?|tira[ns]?|bota[ns]?|derrumba[ns]?)\b[^.,;]{0,25}\blibros?|\blibros?\b[^.,;]{0,15}\b(caen?|vuelan)", lambda e: _tiene(e, props=("libros_caen",)), "los libros cayendo (objeto libros_caen)"),
     (r"fantasma|esp[ií]ritu|presencia invisible", lambda e: _tiene(e, props=("sombra", "libros_caen"), attr="aura"), "el fantasma (objeto sombra, un personaje con aura o lo que provoca: libros_caen)"),
     (r"\bpolvo\b|tormentas? de (polvo|arena)", lambda e: _tiene(e, props=("polvo",)), "el polvo (objeto polvo)"),
-    (r"ma[ií]z|cosechas?|cultiv|plantaci[oó]n|siembra", lambda e: _tiene(e, props=("maizal",)), "el cultivo (objeto maizal)"),
+    (r"ma[ií]z|cosechas?|cultiv|plantaci[oó]n|siembra", lambda e: _tiene(e, props=("maizal",)) or e["lugar"] == "cosecha", "el cultivo (objeto maizal) o la plaza de la cosecha"),
     (r"despeg|cohete|lanzamiento", lambda e: _tiene(e, props=("cohete",)), "el despegue (objeto cohete)"),
     (r"\bplanetas?\b", lambda e: _tiene(e, props=("planeta", "tierra", "agujero_negro")) or e["lugar"] in ("desierto", "playa"), "el planeta (objeto planeta o tierra; en su superficie, desierto o playa)"),
     (r"\bla tierra\b|nuestro planeta", lambda e: _tiene(e, props=("tierra", "maizal")) or e["lugar"] in ("desierto", "calle", "villa"), "la Tierra (objeto tierra desde el espacio)"),
