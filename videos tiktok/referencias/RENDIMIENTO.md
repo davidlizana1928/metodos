@@ -2,6 +2,23 @@
 
 Datos que el usuario comparte de TikTok Studio. Se leen antes de las ideas (§3 de la skill) y del empaque (§4 c). Lo más reciente manda.
 
+## 11-12-2026 · Métricas clave (13 nov – 10 dic, 28 días)
+
+- **21,4 mil vistas de video**, 799 me gusta (3,7 %), **10 comentarios** (0,05 %), 7 compartidos, **68 visitas al perfil (0,3 %)**. Recompensas estimadas: $0.
+- Vistas por día: pico de **5,8 mil el 7 dic**; 4,2 mil el 4 dic, 3,1 mil el 9 dic y 2,1 mil el 10 dic (bajando tras el pico).
+- **Top por vistas:** *The Discovery* 675, *Beetlejuice* 483, *Ex Machina* 479, *Intocable* 436, *Misión Imposible: Nación secreta* 435.
+- **Top por me gusta:** *The Discovery* 24, *Beetlejuice* 21, *El juego del calamar* 20, *El renacido* 20, *Bohemian Rhapsody* 20.
+
+### Qué se lee
+- **Los videos se ven, pero casi nadie pasa al perfil (0,3 %)** ni comenta: el «Para ti» trae vistas en frío y no convierte en seguidores.
+- **Ciencia ficción con regla imposible** (*The Discovery*, *Ex Machina*) y **sobrenatural** (*Beetlejuice*) encabezan vistas; *Intocable* y *Misión Imposible* muestran que drama y acción conocidos también rinden.
+- **«Título (año) | premisa con cifra»** sigue siendo la primera línea de la mayoría del top.
+
+### Cómo se usa
+- **Pregunta final y comentario fijado:** respuesta de una palabra o sí/no, y responder cada comentario con otra pregunta (§5, «Comentarios y respuestas posibles»).
+- **Llevar al perfil:** en la descripción o el comentario fijado, invitar a ver otra reseña del mismo género en el perfil (sin pedir nada a cambio).
+- **Ideas:** priorizar ciencia ficción, sobrenatural y acción conocida, con una cifra o regla en los primeros 2 s.
+
 ## 10-12-2026 · Publicaciones ordenadas por «Me gusta»
 
 1. *Interestelar* (2014): 433 vistas, 25 me gusta (5,8 %). «Una hora en otro planeta equivale a siete años para tus hijos. Reseña sin spoilers…»
