@@ -81,3 +81,7 @@ Entrega en el chat, para **cada** video, en bloques de código separados: la **d
    - Comentario fijado: «¿Qué película quieres adivinar ahora?».
 3. **Ancla la reseña** de esa obra en el perfil mientras dure el reto.
 4. Registra: `python3 -I .claude/skills/adivina-pelicula/registro_acertijos.py crear "<obra>" "<URL del video 1>"`.
+
+## 5. Respuestas a comentarios
+
+Cuando el usuario pida responder comentarios de un acertijo, usa `respuestas-comentarios.md`: respuestas por caso («primero», acierta, se equivoca, pide pista, después de la respuesta, críticas). Regla clave: **mientras no salga el Video 2, no se confirma ni se niega la película** en público. Entrega 2 o 3 opciones por comentario, variando las palabras, listas para copiar.
