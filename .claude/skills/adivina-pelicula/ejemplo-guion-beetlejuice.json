@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "titulo": "Beetlejuice",
+    "fecha_creacion": "2026-12-11T06:30:00",
+    "escena_acertijo": "Espejo con cara verde y rayas negras",
+    "detalles_unicos": [
+      "Personaje con cara verde + rayas negras",
+      "Espejo misterioso donde aparece",
+      "Entrada icónica del personaje"
+    ],
+    "dato_interesante": "125 años entre mundos de vivos y muertos"
+  },
+  "video_1_acertijo": {
+    "duracion": "3s exactos",
+    "seccion_visual": {
+      "timecode": "0:00-0:03",
+      "contenido": "Espejo con cara verde y rayas negras",
+      "efecto": "fade in oscuro → escena brilla"
+    },
+    "seccion_voz": {
+      "timecode": "0:00-0:01.5",
+      "locutora": "voz misterio (tono retador)",
+      "texto": "Personaje con cara verde. Misterio en el espejo. ¿Qué película es?"
+    },
+    "seccion_texto_pantalla": {
+      "timecode": "0:02.5-0:03",
+      "contenido": "¿Qué película es?",
+      "estilo": "blanco | fondo oscuro | bold | legible"
+    },
+    "musica": {
+      "duracion": "1-2s",
+      "tipo": "gancho viral corto",
+      "notas": "2-3 notas percusivas, impacto fuerte"
+    },
+    "caption_tiktok": "La respuesta está en mi perfil 👇🎬 ¿Qué película es?",
+    "hashtags": [
+      "#AdivinaLaPelicula",
+      "#Cine",
+      "#Beetlejuice"
+    ]
+  },
+  "video_2_respuesta": {
+    "duracion": "10-15s total",
+    "seccion_1_titulo": {
+      "timecode": "0:00-0:01.5",
+      "contenido": "RESPUESTA: BEETLEJUICE",
+      "fondo": "verde + negro | luz oscura con destellos",
+      "estilo": "letra grande | letras de horror-comedia"
+    },
+    "seccion_2_explicacion": {
+      "timecode": "0:01.5-0:09.5",
+      "duracion": "8s",
+      "voz": "Alex (tono seguro y misterioso)",
+      "script": "Personaje con cara verde y rayas negras. Lugar: el mundo de los muertos. Efecto: apariciones en el espejo. Su firma es estar 125 años entre mundos.",
+      "frames_visuales": [
+        "Frame 1 (2s): Personaje Beetlejuice con vestuario + maquillaje verde",
+        "Frame 2 (2s): Espejo icónico donde aparece",
+        "Frame 3 (2s): Escena de los mundos de vivos y muertos",
+        "Frame 4 (2s): Inserto gráfico '125 AÑOS'"
+      ],
+      "cambio_escena": "cada 2s con transición suave"
+    },
+    "seccion_3_cierre": {
+      "timecode": "0:09.5-0:11.5",
+      "duracion": "2s",
+      "contenido": "¿La adivinaste? 🎞️ Mira mi perfil para más acertijos.",
+      "estilo": "fade out + sonido final corto"
+    },
+    "caption_tiktok": "Respuesta: Beetlejuice. ¿La adivinaste? El acertijo está 👆 (video anterior).",
+    "hashtags": [
+      "#AdivinaLaPelicula",
+      "#Cine",
+      "#Beetlejuice",
+      "#ReseñaPelícula"
+    ],
+    "estilo": "Toon de cine (creador-tendencias) | colores verde-negro vibrantes | insertos de rayas + cifra"
+  },
+  "validacion": {
+    "checkpoints": [
+      "✓ Video 1: 3 segundos exactos",
+      "✓ Video 1: Se reconoce sin audio (cara verde + espejo)",
+      "✓ Video 2: 11 segundos (dentro de rango)",
+      "✓ Video 2: Estilo Toon de cine",
+      "✓ Ambos: Formato 9:16 vertical",
+      "✓ Ambos: 1080p mínimo",
+      "✓ Película sin duplicados (revisar registro)"
+    ]
+  },
+  "notas_produccion": {
+    "video_1": "Usar HyperFrames para extraer clip del MP4 existente + agregar voz + música.",
+    "video_2": "Usar creador-tendencias con estilo aprobado: color verde vivo + rayas negras + cifra 125.",
+    "tiempo_total": "~1 hora (extracción + generación + validación)"
+  }
+}
