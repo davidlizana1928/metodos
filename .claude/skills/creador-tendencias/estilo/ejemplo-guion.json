@@ -10,39 +10,42 @@
  },
  "frases": [
   {
-   "texto": "Imagina que tu hija sale a jugar un día de lluvia… y nunca vuelve.",
-   "clave": "NUNCA VUELVE",
-   "kicker": "IMAGINA QUE…",
+   "texto": "Dos niñas salen a jugar bajo la lluvia… y nunca vuelven.",
+   "clave": "NUNCA VUELVEN",
+   "kicker": "DOS NIÑAS",
    "escena": "calle tarde lluvia extras2 | hija:caminar:feliz@-1.3~-0.3 | cartel@-0.75 | general>acercar",
-   "inserto": "foto Nunca vuelve",
+   "inserto": "foto Nunca vuelven",
    "ve": {
-    "hija": "hija",
+    "niñas": "hija",
     "lluvia": "lluvia",
-    "vuelve": "cartel"
+    "vuelven": "cartel"
    }
   },
   {
-   "texto": "Es Acción de Gracias y cenas con tu familia en casa de tus vecinos.",
+   "texto": "Imagina que una es tu hija, y tú cenas con tus vecinos.",
    "clave": "DÍA DE FIESTA",
-   "escena": "comedor tarde | padre:hablar:feliz@-0.55, madre:parado:feliz@0.05, vecino:caminar:feliz@1.4~0.6 | | general",
+   "escena": "comedor tarde | padre:hablar:feliz@-0.55, madre:parado:feliz@0.05, vecino:caminar:feliz@1.4~0.6, hija:sentado:feliz@0.6 | | general",
    "ve": {
     "cenas": "comedor",
-    "familia": "madre",
+    "hija": "padre",
     "vecinos": "vecino"
-   }
+   },
+   "kicker": "IMAGINA QUE…"
   },
   {
-   "texto": "Ríen, comen y brindan juntos, como cada año.",
+   "texto": "Ríen y brindan, sin saber que una sola pista lo cambiará todo.",
    "clave": "BRINDIS",
    "escena": "comedor tarde | vecino:hablar:feliz@-0.5, vecina:parado:feliz@0.1, padre:parado:feliz@0.65 | | orbitar",
    "ve": {
     "brindan": "comedor",
-    "juntos": "comedor"
-   }
+    "ríen": "vecino",
+    "pista": "padre"
+   },
+   "promesa": true
   },
   {
    "texto": "Mientras tanto, tu hija y la niña de al lado salen a la calle.",
-   "clave": "DOS NIÑAS",
+   "clave": "AFUERA",
    "escena": "calle tarde lluvia extras3 | hija:caminar:feliz@-0.35>, amiga:caminar:feliz@0.05> | casa_rodante@0.8 | lateral",
    "ve": {
     "hija": "hija",
@@ -121,27 +124,28 @@
    }
   },
   {
-   "texto": "Tu vecino descubre lo que haces y empieza a dudar de ti.",
+   "texto": "Pero tu vecino descubre lo que haces y empieza a dudar de ti.",
    "clave": "DUDAS",
    "escena": "sotano | vecino:caminar:miedo@-1.3~-0.4, padre:parado:enojo@0.4 | | general",
    "inserto": "mensaje Vecino: ¿qué haces?",
    "ve": {
     "vecino": "vecino",
-    "dudar": "inserto"
+    "dudar": "vecino",
+    "descubre": "vecino"
    }
   },
   {
-   "texto": "En casa, tu esposa, rota por el miedo, ya no sale de la cama.",
+   "texto": "En casa, tu esposa ya no sale de la cama, pero nadie se rinde.",
    "clave": "SIN FUERZAS",
    "escena": "dormitorio noche | madre:acostado:triste@0.05 | cama@0.05 | general>medio",
    "ve": {
     "esposa": "madre",
     "cama": "cama",
-    "miedo": "madre"
+    "casa": "cama"
    }
   },
   {
-   "texto": "Afuera, todo el pueblo te ayuda a buscar en bosques y ríos.",
+   "texto": "Afuera, el pueblo entero busca en bosques y ríos, pero nada aparece.",
    "clave": "TODO EL PUEBLO",
    "escena": "bosque noche | vecino:linterna:miedo@-0.65, padre:linterna:decidido@0.05, vecina:buscar:miedo@0.65 | | general",
    "inserto": "lista bosques;ríos;calles",
@@ -161,13 +165,14 @@
    }
   },
   {
-   "texto": "Al mismo tiempo, un detective que nunca falla sigue su propio camino.",
+   "texto": "Al mismo tiempo, un detective que nunca falla sigue un camino que nadie ve.",
    "clave": "EL DETECTIVE",
    "escena": "carretera noche | detective:caminar:decidido@-1.3~0 | patrulla@0.75 | general",
    "inserto": "documento DETECTIVE",
    "ve": {
     "detective": "detective",
-    "camino": "patrulla"
+    "camino": "carretera",
+    "falla": "detective"
    }
   },
   {
@@ -180,7 +185,8 @@
     "laberintos": "laberinto",
     "serpientes": "serpientes",
     "sótano": "sotano"
-   }
+   },
+   "estribillo": true
   },
   {
    "texto": "Cada respuesta que encuentra lo aleja de lo que tú crees.",
@@ -211,17 +217,28 @@
    }
   },
   {
-   "texto": "Se trata de Prisioneros, un thriller que no te suelta hasta el último segundo.",
+   "texto": "Prisioneros: un thriller que no te suelta hasta el último segundo.",
    "titulo": true,
    "escena": "calle noche lluvia | padre:parado:decidido | casa_rodante@0.8 | general"
   },
   {
-   "texto": "Si fueras tú, ¿hasta dónde llegarías por tu hija?",
+   "texto": "Envíasela a ese amigo que siempre adivina al culpable.",
+   "compartir": true,
+   "clave": "ENVÍASELA",
+   "escena": "calle tarde | padre:telefono:decidido@-0.4 | | medio",
+   "ve": {
+    "envíasela": "padre",
+    "amigo": "padre"
+   }
+  },
+  {
+   "texto": "Si fueran tus hijas las que nunca vuelven, ¿hasta dónde llegarías?",
    "clave": "¿HASTA DÓNDE?",
    "kicker": "SI FUERAS TÚ",
    "escena": "calle tarde | padre:caminar:decidido@-1.3~-0.3, hija:parado:triste@0.35 | | general>acercar",
    "ve": {
-    "hija": "hija",
+    "hijas": "hija",
+    "vuelven": "hija",
     "llegarías": "padre"
    }
   }
