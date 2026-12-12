@@ -1,0 +1,386 @@
+{
+ "titulo": "Nada es lo que parece",
+ "anio": 2013,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1b1f3b",
+  "b": "#d94f8a",
+  "acento": "#ffd23f"
+ },
+ "reparto": {
+  "mago1": "hombre barba pelo=corto colorPelo=castano ropa=#2b2b33 gorra=#c43b3b",
+  "mago2": "mujer colorPelo=rubio chaleco=#3a3e46 ropa=#e3c04a",
+  "agente": "hombre colorPelo=negro saco=#2b2b33 placa ropa=#e9e4d5",
+  "inspectora": "mujer pelo=largo colorPelo=negro saco=#5a1a1a lentes ropa=#e6e0d0",
+  "desenmascarador": "anciano barba pelo=calvo ropa=#6b432e lentes"
+ },
+ "firma": {
+  "paleta": "azul noche, magenta y dorado de escenario",
+  "lugares": [
+   "calle",
+   "ciudad",
+   "boveda",
+   "sala"
+  ],
+  "personajes": [
+   "mago1",
+   "mago2",
+   "agente",
+   "desenmascarador"
+  ],
+  "objetos": [
+   "dinero",
+   "luces",
+   "cartel"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "los cuatro magos reciben la carta de tarot"
+   },
+   {
+    "frase": 5,
+    "momento": "el dinero del banco de París llega a Las Vegas"
+   },
+   {
+    "frase": 6,
+    "momento": "los billetes caen sobre el público"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     5,
+     6,
+     7
+    ],
+    "momento": "el truco final: el dinero cae sobre el público"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10
+    ],
+    "momento": "el agente y la inspectora siguen las pistas"
+   }
+  ],
+  "tema": "cuánto cuesta creer en lo que se ve",
+  "spoilers": [
+   "quién mueve los hilos",
+   "cómo se hizo el robo",
+   "el final y la sociedad secreta"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: cuatro magos callejeros reciben una carta de tarot y se unen en Las Vegas con un espectáculo de robos imposibles, patrocinado por un magnate de seguros.",
+    "Acto 2: el truco final saca dinero de un banco de París y lo reparte sobre el público; un agente federal y una inspectora internacional los persiguen, y un desenmascarador es contratado para exponerlos.",
+    "Acto 3 y final (uso interno, nunca en la voz): el agente queda ligado a una sociedad secreta y los magos siguen actuando; el final no se cuenta."
+   ],
+   "hitos": [
+    {
+     "hito": "cuatro magos reciben una carta de tarot",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2
+     ]
+    },
+    {
+     "hito": "actúan en Las Vegas con un espectáculo de robos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "el dinero de un banco de París llega a Las Vegas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "los billetes caen sobre el público",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "un agente federal y una inspectora internacional los siguen",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "contratan a un desenmascarador para exponerlos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "la verdad detrás del truco",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "quién mueve los hilos",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final y la sociedad secreta",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "mago1": "Mago callejero que recibe la carta de tarot; gorra roja, barba corta y mirada de líder. Quiere probar que el truco es real.",
+    "mago2": "Maga callejera con chaleco gris y pelo rubio; la más rápida con las manos. Quiere que el público confíe en ella.",
+    "agente": "Agente federal con placa, saco oscuro y pelo corto; no cree en magia y quiere atrapar a los magos.",
+    "desenmascarador": "Desenmascarador de trucos, anciano con barba, lentes y saco de tela; contratado para humillar a los magos."
+   },
+   "palabras_spoiler": [
+    "sociedad secreta",
+    "el ojo",
+    "el truco del banco"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Now_You_See_Me_(film)",
+    "https://www.wikiwand.com/en/articles/Now_You_See_Me_(film)"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "acción"
+   ],
+   "tono": "rápido, de ilusionismo y robo, con giros de cámara",
+   "gancho": "yt-script",
+   "por_que": "es un thriller de trucos: el espectador se engaña igual que el público del escenario, por eso manda el acercamiento y el cambio de plano"
+  },
+  "ambiente": {
+   "calle": {
+    "luz": "noche de farolas y luz de cartel",
+    "clima": "fresco",
+    "color": "azul noche con magenta"
+   },
+   "ciudad": {
+    "luz": "noche de luces de escenario y carteles",
+    "clima": "seco y cálido",
+    "color": "dorado, magenta y negro"
+   },
+   "boveda": {
+    "luz": "luz blanca de búnker",
+    "clima": "cerrado y frío",
+    "color": "gris de hormigón y verde"
+   },
+   "sala": {
+    "luz": "tubos fluorescentes y pantalla encendida",
+    "clima": "seco de oficina",
+    "color": "beige y azul"
+   }
+  },
+  "caracterizacion": {
+   "mago1": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "gorra roja, saco oscuro y barba corta, de pie en la calle de noche"
+   },
+   "mago2": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "chaleco gris y pelo rubio brillante bajo las luces del escenario"
+   },
+   "agente": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "saco oscuro y placa, de pie bajo la luz fría de la oficina"
+   },
+   "desenmascarador": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "lentes y saco de tela, sentado junto a la pantalla encendida"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Cuatro magos callejeros reciben una carta de tarot que cambia sus vidas.",
+   "clave": "CUATRO MAGOS",
+   "promesa": true,
+   "inserto": "titular Carta de tarot",
+   "escena": "calle noche extras2 | mago1:parado:decidido@-0.3, mago2:caminar:feliz@1.3~0.5 | luces@0.8 | general>acercar",
+   "ve": {
+    "cuatro": "mago1",
+    "carta": "mago2",
+    "tarot": "luces"
+   }
+  },
+  {
+   "texto": "Imagina que tu número de magia termina en un robo que nadie puede explicar.",
+   "clave": "ROBO",
+   "kicker": "IMAGINA QUE…",
+   "escena": "calle tarde | mago1:hablar:feliz@-0.4, mago2:caminar:sorpresa@0.7~1.3 | | contrapicado",
+   "ve": {
+    "número": "mago1",
+    "robo": "mago2",
+    "explicar": "mago1"
+   }
+  },
+  {
+   "texto": "Un año después, actúan en Las Vegas con robos que nadie olvida, y eso asusta.",
+   "clave": "LAS VEGAS",
+   "inserto": "dato 1 año",
+   "escena": "ciudad tarde extras3 | mago1:caminar:feliz@-1.3~-0.2, mago2:parado:feliz@0.6 | luces@0.8+ | general>primer_plano",
+   "ve": {
+    "vegas": "ciudad",
+    "robos": "mago2",
+    "olvida": "luces"
+   }
+  },
+  {
+   "texto": "Su patrocinador es un magnate de seguros, y tú lo ves sin saber quién paga.",
+   "clave": "SEGUROS",
+   "escena": "ciudad tarde | mago2:hablar:neutral@0.4 | | orbitar",
+   "ve": {
+    "patrocinador": "mago2",
+    "magnate": "mago2",
+    "seguros": "mago2"
+   }
+  },
+  {
+   "texto": "Pero el golpe final trae el dinero de una bóveda de París a Las Vegas.",
+   "clave": "PARÍS",
+   "kicker": "EL DETONANTE",
+   "inserto": "mapa París>Las Vegas",
+   "escena": "boveda dia | mago1:parado:sorpresa@-0.3, mago2:parado:sorpresa@0.5 | dinero@0.7+ | acercar",
+   "ve": {
+    "bóveda": "boveda",
+    "dinero": "dinero",
+    "golpe": "mago2"
+   }
+  },
+  {
+   "texto": "Tú contienes la respiración cuando los billetes se esparcen sobre la gente y nadie se mueve.",
+   "clave": "BILLETES",
+   "escena": "ciudad noche extras3 | mago2:caminar:feliz@0.5~1.3, agente:parado:sorpresa@-1.3~-0.5 | dinero@0.6+ | general>acercar",
+   "ve": {
+    "billetes": "dinero",
+    "gente": "mago2",
+    "respiración": "agente"
+   }
+  },
+  {
+   "texto": "Lo peor es que tú tampoco entiendes cómo lo hicieron.",
+   "clave": "CÓMO",
+   "kicker": "LO PEOR",
+   "escena": "ciudad tarde | agente:parado:sorpresa@-0.4 | | primer_plano",
+   "ve": {
+    "entiende": "agente",
+    "hicieron": "agente"
+   }
+  },
+  {
+   "texto": "Pero un agente federal y una inspectora internacional empiezan a seguirlos por toda la ciudad.",
+   "clave": "PERSECUCIÓN",
+   "inserto": "documento agente federal",
+   "escena": "ciudad dia | agente:caminar:decidido@-0.6~-0.2, inspectora:caminar:decidido@1.3~0.3 | | lateral",
+   "ve": {
+    "agente": "agente",
+    "inspectora": "inspectora",
+    "seguirlos": "inspectora"
+   }
+  },
+  {
+   "texto": "Cada pista lleva a otro engaño, y tú ya no sabes qué es real.",
+   "clave": "QUÉ ES REAL",
+   "kicker": "LAS PISTAS",
+   "escena": "ciudad dia | agente:pensar:neutral@-0.4, inspectora:pensar:decidido@0.4 | pantalla@0.7+ | medio",
+   "ve": {
+    "pista": "pantalla",
+    "engaño": "pantalla",
+    "real": "inspectora"
+   }
+  },
+  {
+   "texto": "Llega un desenmascarador de magia, contratado para humillarlos frente al público.",
+   "clave": "DESENMASCARAR",
+   "escena": "ciudad dia extras2 | desenmascarador:hablar:enojo@0.3, agente:parado:neutral@-0.6 | | medio",
+   "ve": {
+    "desenmascarador": "desenmascarador",
+    "humillarlos": "agente",
+    "público": "desenmascarador"
+   }
+  },
+  {
+   "texto": "Pero nadie puede probar cómo se hicieron los números ni quién mueve los hilos.",
+   "clave": "HILOS",
+   "escena": "ciudad noche | inspectora:parado:neutral@0.4, agente:pensar:neutral@-0.5 | luces@0.8 | general",
+   "ve": {
+    "nadie": "inspectora",
+    "hilos": "luces",
+    "números": "agente"
+   }
+  },
+  {
+   "texto": "Esa carta de tarot vuelve, y todos quieren saber quién la envió y por qué.",
+   "clave": "LA CARTA",
+   "estribillo": true,
+   "inserto": "titular Esa carta vuelve",
+   "escena": "ciudad noche extras2 | mago1:correr:miedo@-1.3~0.2, mago2:parado:decidido@0.5 | cartel@0.8 | general temblor",
+   "ve": {
+    "carta": "cartel",
+    "vuelve": "mago1",
+    "envió": "mago2"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees que tienes la respuesta…",
+   "clave": "LA RESPUESTA",
+   "ve": {
+    "crees": "mago1",
+    "respuesta": "mago1"
+   },
+   "escena": "ciudad noche | mago1:parado:sorpresa@-0.4 | | acercar"
+  },
+  {
+   "texto": "Nada es lo que parece: un thriller de magia que te engaña hasta el final.",
+   "titulo": true,
+   "escena": "sala noche | agente:parado:neutral | | general"
+  },
+  {
+   "texto": "Envíasela a quien nunca cree en la magia.",
+   "compartir": true,
+   "escena": "calle dia | mago2:telefono:feliz@-0.4~-1.3 | | medio",
+   "ve": {
+    "envíasela": "mago2",
+    "magia": "mago2"
+   }
+  },
+  {
+   "texto": "¿Tú creerías a estos cuatro magos, o buscarías la trampa?",
+   "clave": "¿CONFIARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "calle noche | mago1:parado:decidido@-0.3 | | general temblor",
+   "ve": {
+    "magos": "mago1",
+    "trampa": "mago1",
+    "cuatro": "mago1"
+   }
+  }
+ ]
+}
