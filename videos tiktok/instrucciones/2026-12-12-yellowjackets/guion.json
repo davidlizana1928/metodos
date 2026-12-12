@@ -1,0 +1,425 @@
+{
+ "titulo": "Yellowjackets",
+ "anio": 2021,
+ "tipo": "serie",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1e2a1a",
+  "b": "#c8783c",
+  "acento": "#ffb347"
+ },
+ "reparto": {
+  "jugadora": "nina pelo=mono colorPelo=negro ropa=#e3c04a gorra=#3a3e46",
+  "capitana": "nina pelo=coletas colorPelo=castano ropa=#c43b3b botas=#222",
+  "shauna_adulta": "mujer colorPelo=castano saco=#3a3e46 lentes ropa=#2b2b33",
+  "periodista": "mujer colorPelo=rubio saco=#8a2a2a lentes ropa=#e6e0d0"
+ },
+ "firma": {
+  "paleta": "verde oscuro, rojo y amarillo de camiseta",
+  "lugares": [
+   "avion",
+   "bosque",
+   "sala",
+   "ciudad"
+  ],
+  "personajes": [
+   "jugadora",
+   "capitana",
+   "shauna_adulta",
+   "periodista"
+  ],
+  "objetos": [
+   "restos",
+   "incendio",
+   "fogata"
+  ],
+  "escenas": [
+   {
+    "frase": 2,
+    "momento": "el equipo de fútbol en el avión"
+   },
+   {
+    "frase": 4,
+    "momento": "el avión cae en el bosque"
+   },
+   {
+    "frase": 8,
+    "momento": "el avión que arde entre los árboles"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5,
+     6
+    ],
+    "momento": "el avión cae en el bosque y empieza la supervivencia"
+   },
+   {
+    "frases": [
+     11,
+     12,
+     13
+    ],
+    "momento": "la periodista ofrece dinero y una de ellas se niega"
+   }
+  ],
+  "tema": "el precio de guardar un secreto para sobrevivir",
+  "spoilers": [
+   "quién muere en el bosque y cómo",
+   "qué hace el equipo con el secreto",
+   "el final de la temporada 1"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en 1996 un equipo de fútbol femenino de colegio vuela a un torneo nacional y el avión cae en el bosque del norte de Ontario; varias sobreviven.",
+    "Acto 2: en el bosque la supervivencia las separa; en el presente, 25 años después, las sobrevivientes llevan vidas aparentemente normales.",
+    "Acto 3 y final (uso interno, nunca en la voz): la periodista presiona y el pasado sale a la superficie; el final de la temporada no se cuenta."
+   ],
+   "hitos": [
+    {
+     "hito": "el equipo vuela rumbo a un torneo nacional",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "el avión cae en el bosque del norte de Ontario",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "frío, hambre y miedo en el bosque",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "el avión abandonado arde",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "25 años después, las sobrevivientes llevan vidas aparentemente normales",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      9,
+      10
+     ]
+    },
+    {
+     "hito": "la periodista ofrece siete cifras por la historia y una de ellas se niega",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "alguien sabe demasiado y el pasado sale a la superficie",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14
+     ]
+    },
+    {
+     "hito": "quién muere y cómo",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "qué secreto esconde el equipo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final de la temporada 1",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "palabras_spoiler": [
+    "elección al Senado",
+    "sonrisa final",
+    "muerte en el bosque"
+   ],
+   "personajes": {
+    "jugadora": "Integrante del equipo de 1996, con uniforme de fútbol y miedo en el bosque; quiere sobrevivir y no pierde su gorra de equipo.",
+    "capitana": "Líder del equipo de 1996, con coletas y chaqueta roja gastada; quiere decidir por todas, es la de mirada firme.",
+    "shauna_adulta": "Sobreviviente adulta que finge normalidad; saco gris y lentes; quiere que el pasado quede enterrado.",
+    "periodista": "Periodista que ofrece siete cifras por la historia; saco rojo y lentes; quiere la exclusiva a cualquier precio."
+   },
+   "fuentes": [
+    "https://www.wikiwand.com/en/articles/Pilot_(Yellowjackets)",
+    "https://www.thewrap.com/yellowjackets-season-1-recap-what-happened-before-season-2/",
+    "https://wikipedia.com/wiki/Ashley_Lyle"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "drama"
+   ],
+   "tono": "frío, tenso, de supervivencia y secretos",
+   "gancho": "yt-script",
+   "por_que": "es un thriller de supervivencia con dos líneas de tiempo: la tensión sale del bosque y del secreto del presente, por eso manda el acercamiento lento"
+  },
+  "ambiente": {
+   "avion": {
+    "luz": "cálida de cabina por las ventanillas",
+    "clima": "despejado en el aire",
+    "color": "azul grisáceo con asientos rojos"
+   },
+   "bosque": {
+    "luz": "noche azul, con la fogata como única luz",
+    "clima": "frío y niebla",
+    "color": "verde oscuro y gris de nieve"
+   },
+   "sala": {
+    "luz": "tarde de ventana grande, luz suave",
+    "clima": "seco y con calefacción",
+    "color": "beige y madera"
+   },
+   "ciudad": {
+    "luz": "día gris de invierno",
+    "clima": "nublado",
+    "color": "gris urbano con vidrio"
+   }
+  },
+  "caracterizacion": {
+   "jugadora": {
+    "ambiente": "bosque",
+    "rasgos_en_escena": "chaqueta de equipo rota, manos heladas, pelo mono sucio y cara de cansancio"
+   },
+   "capitana": {
+    "ambiente": "bosque",
+    "rasgos_en_escena": "coletas despeinadas, chaqueta roja gastada y mirada decidida en la noche"
+   },
+   "shauna_adulta": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "saco gris y lentes puestos en la sala con luz de tarde, postura cansada"
+   },
+   "periodista": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "saco rojo y lentes, sonrisa de negocio en la sala de tarde"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "25 años después, un grupo de mujeres sigue guardando el mismo secreto.",
+   "clave": "25 AÑOS",
+   "promesa": true,
+   "inserto": "dato 25 años",
+   "escena": "sala tarde extras2 | shauna_adulta:caminar:neutral@-0.6~-0.1 | | general>acercar",
+   "ve": {
+    "años": "shauna_adulta",
+    "secreto": "shauna_adulta",
+    "grupo": "shauna_adulta"
+   }
+  },
+  {
+   "texto": "Imagina que tu equipo de fútbol sobrevive a un accidente aéreo.",
+   "clave": "ACCIDENTE",
+   "kicker": "IMAGINA QUE…",
+   "escena": "avion dia | jugadora:caminar:feliz@-1.3~-0.3, capitana:hablar:feliz@0.5 | | general>acercar",
+   "ve": {
+    "equipo": "capitana",
+    "fútbol": "jugadora",
+    "accidente": "avion"
+   }
+  },
+  {
+   "texto": "Es 1996, el avión vuela rumbo a un torneo nacional, y todas celebran.",
+   "clave": "1996",
+   "inserto": "dato 1996 torneo",
+   "escena": "avion dia | jugadora:sentado:feliz@-0.9, capitana:sentado:feliz@0.9 | maleta@0.2+ | medio",
+   "ve": {
+    "avión": "avion",
+    "torneo": "capitana",
+    "celebran": "jugadora"
+   }
+  },
+  {
+   "texto": "Pero la aeronave cae en el bosque salvaje del norte de Ontario.",
+   "clave": "BOSQUE",
+   "kicker": "EL DETONANTE",
+   "escena": "bosque noche | jugadora:miedo:miedo@-1.3~-0.3, capitana:miedo:sorpresa@0.5 | incendio@1.0 | general>acercar",
+   "ve": {
+    "cae": "incendio",
+    "bosque": "jugadora",
+    "Ontario": "capitana"
+   }
+  },
+  {
+   "texto": "Las que sobreviven tiritan de frío, con hambre y con miedo.",
+   "clave": "FRÍO",
+   "inserto": "lista bosque;frío;hambre",
+   "escena": "bosque noche extras3 | jugadora:agachado:miedo@-0.3, capitana:abrazar:miedo@0.9 | fogata@0.9+ | medio",
+   "ve": {
+    "frío": "fogata",
+    "hambre": "jugadora",
+    "miedo": "capitana"
+   }
+  },
+  {
+   "texto": "Cada decisión te deja sin salida, y el bosque no perdona.",
+   "clave": "NO PERDONA",
+   "kicker": "EL PROBLEMA",
+   "escena": "bosque noche extras2 | capitana:pensar:decidido@0.2, jugadora:caminar:triste@-1.3~-0.3 | fogata@0.9 | general",
+   "ve": {
+    "decisión": "capitana",
+    "bosque": "jugadora",
+    "perdona": "fogata"
+   }
+  },
+  {
+   "texto": "Lo peor es que tú no sabes dónde están.",
+   "clave": "SIN RUMBO",
+   "kicker": "LO PEOR",
+   "escena": "bosque dia | capitana:parado:triste@0, jugadora:caminar:miedo@1.3~0.3 | | general>acercar",
+   "ve": {
+    "peor": "capitana",
+    "sabes": "jugadora"
+   }
+  },
+  {
+   "texto": "Los restos arden entre los árboles.",
+   "clave": "EL AVIÓN ARDE",
+   "inserto": "foto restos incendio",
+   "escena": "bosque noche extras1 | | restos@0.2+, incendio@0.6 | general",
+   "ve": {
+    "restos": "restos",
+    "arden": "incendio",
+    "árboles": "bosque"
+   }
+  },
+  {
+   "texto": "En la ciudad, pasa un cuarto de siglo, y tú creerías que nadie sabe nada.",
+   "clave": "VIDA NORMAL",
+   "escena": "ciudad dia | shauna_adulta:caminar:neutral@-1.3~-0.3, periodista:parado:feliz@0.9 | | general",
+   "ve": {
+    "ciudad": "ciudad",
+    "cuarto": "shauna_adulta",
+    "nadie": "periodista"
+   }
+  },
+  {
+   "texto": "Dentro de la casa, una de ellas finge que todo quedó atrás, aunque no lo está.",
+   "clave": "FINGE",
+   "escena": "sala dia | shauna_adulta:parado:triste@-0.4 | | medio",
+   "ve": {
+    "casa": "sala",
+    "finge": "shauna_adulta",
+    "atrás": "shauna_adulta"
+   }
+  },
+  {
+   "texto": "Pero una periodista le ofrece siete cifras por contar lo que pasó.",
+   "clave": "SIETE CIFRAS",
+   "escena": "sala dia extras1 | periodista:hablar:feliz@0.95, shauna_adulta:parado:neutral@-1.3~-0.7 | | general>acercar",
+   "ve": {
+    "periodista": "periodista",
+    "cifras": "periodista",
+    "pasó": "shauna_adulta"
+   }
+  },
+  {
+   "texto": "Ella se niega, porque cada detalle de esa noche sigue vivo.",
+   "clave": "SE NIEGA",
+   "escena": "sala noche | shauna_adulta:parado:decidido@-0.4 | | primer_plano",
+   "ve": {
+    "niega": "shauna_adulta",
+    "detalle": "shauna_adulta",
+    "vivo": "shauna_adulta"
+   }
+  },
+  {
+   "texto": "Pero alguien ya sabe demasiado, y tú lo sabes también.",
+   "clave": "DEMASIADO",
+   "kicker": "EL SECRETO",
+   "escena": "sala noche | shauna_adulta:miedo:miedo@-0.4, periodista:sentado:feliz@0.6 | pantalla@0.6+ | acercar",
+   "ve": {
+    "sabe": "pantalla",
+    "demasiado": "periodista",
+    "sabes": "shauna_adulta"
+   }
+  },
+  {
+   "texto": "Y el pasado sale a la superficie, pieza por pieza.",
+   "clave": "PIEZA POR PIEZA",
+   "escena": "sala noche | shauna_adulta:pensar:miedo@0, periodista:parado:neutral@0.6 | pantalla@0.6+ | general",
+   "ve": {
+    "pasado": "shauna_adulta",
+    "superficie": "pantalla",
+    "pieza": "pantalla"
+   }
+  },
+  {
+   "texto": "Ese secreto vuelve desde el bosque, y esta vez nadie puede callarlo.",
+   "clave": "ESE SECRETO",
+   "estribillo": true,
+   "inserto": "titular Ese secreto vuelve",
+   "escena": "bosque noche | jugadora:correr:miedo@-1.3~0.2, capitana:parado:decidido@0.5 | fogata@0.9 | general",
+   "ve": {
+    "secreto": "capitana",
+    "bosque": "fogata",
+    "callarlo": "jugadora"
+   }
+  },
+  {
+   "texto": "Y justo cuando creen que nadie va a descubrirlas…",
+   "clave": "DESCUBRIRLAS",
+   "escena": "bosque noche | capitana:correr:miedo@-1.3~-0.5, jugadora:parado:sorpresa@0.4 | | general",
+   "ve": {
+    "descubrirlas": "capitana",
+    "nadie": "jugadora"
+   }
+  },
+  {
+   "texto": "Yellowjackets: un thriller que te obliga a elegir de qué lado estás.",
+   "titulo": true,
+   "escena": "sala noche | shauna_adulta:parado:neutral | | general"
+  },
+  {
+   "texto": "Envíasela a quien calla algo que nunca contó.",
+   "compartir": true,
+   "escena": "sala dia | shauna_adulta:telefono:neutral@-1.3~-0.4 | | medio",
+   "ve": {
+    "envíasela": "shauna_adulta",
+    "contó": "shauna_adulta"
+   }
+  },
+  {
+   "texto": "¿Tú también guardarías un secreto así durante 25 años?",
+   "clave": "¿GUARDARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sala noche | shauna_adulta:parado:decidido@-0.4 | | general",
+   "ve": {
+    "guardarías": "shauna_adulta",
+    "años": "shauna_adulta"
+   }
+  }
+ ]
+}

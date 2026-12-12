@@ -26,3 +26,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 - 2026-12-11 · Exit 8 (2025) · suspenso/terror · regla extrema «8 aciertos, un error vuelve a cero» · 63,8 s · tarea 5:46 (pedido del usuario)
 - 2026-12-11 · Adolescencia, sexo y muerte en Campamento Miasma (2026) · terror/suspenso · «la chica final y el asesino del lago» · 67,9 s · tarea 6:46 (pedido del usuario)
 - 2026-12-11 · Los juegos del hambre: Amanecer en la cosecha (2026) · suspenso/acción · rehecha a pedido del usuario, máximo detalle: distrito, cosecha, Capitolio y arena dibujados · 72,8 s · tarea 7:46
+- 2026-12-12 · Yellowjackets (2021) · suspenso/drama de supervivencia · cifra primero (25 años), bucle en la pregunta final · 68,0 s · tarea 5:46 · promedio de cuadros 9,2
