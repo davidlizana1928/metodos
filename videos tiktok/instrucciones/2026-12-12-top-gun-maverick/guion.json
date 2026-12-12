@@ -1,0 +1,361 @@
+{
+ "titulo": "Top Gun: Maverick",
+ "anio": 2022,
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#0f2a44",
+  "b": "#e05a2b",
+  "acento": "#ffd23f"
+ },
+ "reparto": {
+  "piloto": "hombre pelo=corto colorPelo=castano lentes casco=#3a3e46 ropa=#2b2b33",
+  "joven": "hombre pelo=corto colorPelo=rubio casco=#c43b3b ropa=#e3c04a",
+  "comandante": "mujer pelo=largo colorPelo=gris saco=#2b2b33 ropa=#e9e4d5"
+ },
+ "firma": {
+  "paleta": "azul marino, naranja y dorado de cabina",
+  "lugares": [
+   "base",
+   "avion",
+   "aula"
+  ],
+  "personajes": [
+   "piloto",
+   "joven",
+   "comandante"
+  ],
+  "objetos": [
+   "avion",
+   "pantalla",
+   "pizarra"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el piloto vuelve a la escuela de vuelo"
+   },
+   {
+    "frase": 5,
+    "momento": "el avión que vuela bajo, sin radar"
+   },
+   {
+    "frase": 10,
+    "momento": "el piloto vuelve a la escuela, sin poder fallar"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5,
+     6
+    ],
+    "momento": "la orden de atacar y el vuelo bajo"
+   },
+   {
+    "frases": [
+     7,
+     8,
+     9
+    ],
+    "momento": "los pilotos compiten por un lugar en la misión"
+   }
+  ],
+  "tema": "cómo se paga el precio de volar sin miedo",
+  "spoilers": [
+   "cómo termina la misión",
+   "qué pasa con el joven",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un piloto de prueba que se negó a ascender vuelve a la escuela de vuelo para entrenar a graduados para una misión de ataque contra una planta de uranio enemiga.",
+    "Acto 2: el entrenamiento en vuelo bajo y sin radar; el hijo de su amigo caído lo culpa por lo que pasó con su padre; los pilotos compiten por un lugar en la misión.",
+    "Acto 3 y final (uso interno, nunca en la voz): la misión y la reconciliación; no se cuentan."
+   ],
+   "hitos": [
+    {
+     "hito": "36 años después, el piloto vuelve a la escuela",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "el hijo de su amigo caído es su alumno más difícil",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "la misión: atacar una planta de uranio enemiga",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "el vuelo bajo sin radar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el joven lo culpa por la muerte de su padre",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "los pilotos compiten por un lugar en la misión",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "la reconciliación entre los dos",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "cómo termina la misión",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "piloto": "Piloto de prueba de la Marina, sin ascenso, con lentes de aviador y casco gris; quiere salvar a los pilotos aunque sea a su costa.",
+    "joven": "Joven piloto, hijo del amigo caído, con casco rojo y pelo rubio; quiere demostrar que vale y no perdonar.",
+    "comandante": "Comandante con pelo gris largo y saco oscuro; decide quién vuela la misión y exige resultados."
+   },
+   "palabras_spoiler": [
+    "reconciliación",
+    "cómo termina",
+    "hangar final"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Top_Gun:_Maverick",
+    "https://wikipedia.com/wiki/Top_Gun_2"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "acción",
+    "drama"
+   ],
+   "tono": "vertiginoso, de vuelo y vértigo, con dolor de familia",
+   "gancho": "yt-script",
+   "por_que": "es un drama de acción en el aire: la tensión está en los vuelos y en la culpa del protagonista, por eso manda el movimiento y la cámara de cabina"
+  },
+  "ambiente": {
+   "base": {
+    "luz": "día de sol fuerte sobre pista",
+    "clima": "seco y caluroso",
+    "color": "blanco de pista y azul marino"
+   },
+   "avion": {
+    "luz": "cálida de cabina y pantalla encendida",
+    "clima": "despejado en el aire",
+    "color": "naranja y gris de cabina"
+   },
+   "aula": {
+    "luz": "luz de tubos blancos y pizarra",
+    "clima": "seco y con aire",
+    "color": "gris y azul de sala"
+   }
+  },
+  "caracterizacion": {
+   "piloto": {
+    "ambiente": "base",
+    "rasgos_en_escena": "lentes de aviador y casco gris, chaqueta de vuelo abierta en la pista"
+   },
+   "joven": {
+    "ambiente": "base",
+    "rasgos_en_escena": "casco rojo y pelo rubio, mirada tensa en la pista de sol"
+   },
+   "comandante": {
+    "ambiente": "aula",
+    "rasgos_en_escena": "saco oscuro y pelo gris largo, de pie frente a la pizarra"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "36 años después, un piloto de prueba vuelve a la escuela que lo hizo leyenda.",
+   "clave": "36 AÑOS",
+   "promesa": true,
+   "escena": "aula dia extras2 | piloto:parado:decidido@-0.4, joven:caminar:feliz@1.3~0.5 | | general>primer_plano",
+   "ve": {
+    "años": "piloto",
+    "escuela": "aula",
+    "leyenda": "piloto"
+   }
+  },
+  {
+   "texto": "Imagina que tu alumno más difícil te culpa por una tragedia del pasado.",
+   "clave": "ALUMNO",
+   "kicker": "IMAGINA QUE…",
+   "promesa": true,
+   "escena": "aula dia | piloto:hablar:neutral@-0.4, joven:parado:enojo@0.6 | | medio",
+   "ve": {
+    "alumno": "joven",
+    "culpa": "joven",
+    "tragedia": "piloto"
+   }
+  },
+  {
+   "texto": "Tu misión: enseñar a jóvenes pilotos a volar tan bajo que ningún radar los detecte.",
+   "clave": "VUELO BAJO",
+   "promesa": true,
+   "escena": "aula dia | piloto:senalar:decidido@-0.3, joven:sentado:neutral@0.6 | pizarra@0.7 | general",
+   "ve": {
+    "enseñar": "pizarra",
+    "volar": "piloto",
+    "jóvenes": "joven"
+   }
+  },
+  {
+   "texto": "Pero la orden es atacar una planta de uranio enemiga, sin ningún margen de error.",
+   "clave": "URANIO",
+   "kicker": "EL DETONANTE",
+   "inserto": "titular Planta de uranio",
+   "escena": "aula dia | comandante:hablar:enojo@0.4, piloto:parado:decidido@-0.4 | pizarra@0.7+ | general>primer_plano",
+   "ve": {
+    "orden": "comandante",
+    "atacar": "piloto",
+    "uranio": "pizarra"
+   }
+  },
+  {
+   "texto": "Lo peor es que el ataque exige volar muy bajo, sin radar que te detecte.",
+   "clave": "RADAR",
+   "kicker": "LO PEOR",
+   "escena": "avion dia | piloto:sentado:miedo@-0.3, joven:sentado:enojo@0.6 | pantalla@0.5+ | acercar",
+   "ve": {
+    "volar": "piloto",
+    "radar": "pantalla",
+    "detecte": "pantalla"
+   }
+  },
+  {
+   "texto": "Tú sabes que el joven te culpa por algo que pasó hace muchos años.",
+   "clave": "CULPA",
+   "inserto": "lista Culpa",
+   "escena": "base dia | joven:hablar:enojo@0.5, piloto:sentado:triste@-0.4 | | medio",
+   "ve": {
+    "culpa": "joven",
+    "pasó": "piloto",
+    "años": "piloto"
+   }
+  },
+  {
+   "texto": "Cada vuelo de prueba es una discusión, y cada error puede costar una vida.",
+   "clave": "UNA VIDA",
+   "kicker": "EL PROBLEMA",
+   "escena": "avion noche | piloto:caminar:triste@-1.3~-0.2, comandante:parado:neutral@0.6 | | medio",
+   "ve": {
+    "vuelo": "piloto",
+    "error": "comandante",
+    "vida": "comandante"
+   }
+  },
+  {
+   "texto": "Los pilotos compiten por un lugar en la misión, y tú decides quién sube al avión.",
+   "clave": "MISIÓN",
+   "escena": "avion dia extras3 | joven:correr:decidido@-1.3~0.2, piloto:parado:neutral@0.5 | | general",
+   "ve": {
+    "pilotos": "joven",
+    "misión": "piloto",
+    "decides": "piloto"
+   }
+  },
+  {
+   "texto": "En el aire, el miedo se vuelve confianza o tragedia, en solo segundos, y tú lo sientes.",
+   "clave": "EN EL AIRE",
+   "inserto": "lista Miedo",
+   "escena": "avion noche | piloto:miedo:miedo@-0.3, joven:miedo:sorpresa@0.6 | pantalla@0.7+ | primer_plano",
+   "ve": {
+    "aire": "avion",
+    "miedo": "piloto",
+    "confianza": "joven"
+   }
+  },
+  {
+   "texto": "Nadie quiere quedarse en tierra, ni tú, ni el joven, ni el veterano.",
+   "escena": "base dia | piloto:parado:neutral@-0.4, joven:parado:enojo@0.6 | | medio",
+   "ve": {
+    "tierra": "base",
+    "joven": "joven",
+    "veterano": "piloto"
+   }
+  },
+  {
+   "texto": "El piloto vuelve a la escuela, y esta vez no puede fallarle a nadie más.",
+   "clave": "NO PUEDE FALLAR",
+   "estribillo": true,
+   "escena": "aula dia extras2 | piloto:caminar:decidido@-1.3~-0.2, joven:parado:decidido@0.5 | | general temblor",
+   "ve": {
+    "piloto": "piloto",
+    "escuela": "aula",
+    "fallar": "joven"
+   }
+  },
+  {
+   "texto": "Y justo cuando el avión despega rumbo al objetivo enemigo…",
+   "clave": "DESPEGA",
+   "inserto": "titular Despegue",
+   "escena": "avion dia | piloto:sentado:sorpresa@-0.3 | cohete@0.6+, avion@0.2 | general>primer_plano",
+   "ve": {
+    "avión": "avion",
+    "despega": "cohete"
+   }
+  },
+  {
+   "texto": "Top Gun: Maverick, una película de acción que te hace sentir el vértigo de cada vuelo.",
+   "titulo": true,
+   "escena": "base noche | piloto:parado:neutral | | general"
+  },
+  {
+   "texto": "Envíasela a esa persona que siempre quiso volar sin ningún miedo alguno.",
+   "compartir": true,
+   "escena": "base dia | joven:telefono:feliz@-0.4~-1.3 | | medio",
+   "ve": {
+    "envíasela": "joven",
+    "volar": "joven"
+   }
+  },
+  {
+   "texto": "¿Tú volverías a la escuela que te formó, aunque tengas 36 años?",
+   "clave": "¿VOLVERÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "aula noche | piloto:parado:decidido@-0.3 | | general",
+   "ve": {
+    "escuela": "aula",
+    "años": "piloto",
+    "volverías": "piloto"
+   }
+  }
+ ]
+}
