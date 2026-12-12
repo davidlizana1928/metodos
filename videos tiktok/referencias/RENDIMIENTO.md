@@ -2,9 +2,11 @@
 
 Datos que el usuario comparte de TikTok Studio. Se leen antes de las ideas (§3 de la skill) y del empaque (§4 c). Lo más reciente manda.
 
-## 11-12-2026 · Métricas clave (13 nov – 10 dic, 28 días)
+## 11-12-2026 · Métricas clave (cuenta creada el 26 nov: 14 días reales, 26 nov – 10 dic)
 
-- **21,4 mil vistas de video**, 799 me gusta (3,7 %), **10 comentarios** (0,05 %), 7 compartidos, **68 visitas al perfil (0,3 %)**. Recompensas estimadas: $0.
+TikTok Studio muestra «últimos 28 días», pero la cuenta solo tiene 14: los promedios se calculan sobre 14.
+
+- **21,4 mil vistas de video (≈ 1.530 al día)**, 799 me gusta (3,7 %; ≈ 57 al día), **10 comentarios** (0,05 %; < 1 al día), 7 compartidos (0,03 %; 1 cada 2 días), **68 visitas al perfil (0,3 %; ≈ 5 al día)**. Recompensas estimadas: $0.
 - Vistas por día: pico de **5,8 mil el 7 dic**; 4,2 mil el 4 dic, 3,1 mil el 9 dic y 2,1 mil el 10 dic (bajando tras el pico).
 - **Top por vistas:** *The Discovery* 675, *Beetlejuice* 483, *Ex Machina* 479, *Intocable* 436, *Misión Imposible: Nación secreta* 435.
 - **Top por me gusta:** *The Discovery* 24, *Beetlejuice* 21, *El juego del calamar* 20, *El renacido* 20, *Bohemian Rhapsody* 20.
