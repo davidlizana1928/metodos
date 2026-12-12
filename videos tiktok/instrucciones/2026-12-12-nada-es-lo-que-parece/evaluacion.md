@@ -6,9 +6,10 @@
 - Sin tendencias verificadas en esta ejecución. No se corrió `yt-viral` ni se hicieron búsquedas de tendencias nuevas.
 - Criterio propio: el canal rinde con premisas de regla imposible y suspenso (ver `referencias/RENDIMIENTO.md`).
 
-## Ganchos (`ganchos.py`, 5 ganchos de esta obra)
-- Ranking mecánico: 1.º «Un año después…», 2.º «Imagina que…», 3.º «Cuatro magos…» (usado), 4.º «¿Y si…?», 5.º «¿Tú creerías…?».
-- **Decisión a revisar:** el puntaje ganó una frase de la línea 2 («Un año después…», sin cifra). Se usó la cifra «cuatro magos» porque el usuario pidió abrir con cifra primero. Mismo criterio que Yellowjackets.
+## Ganchos
+- `ganchos.py` **no corrió**: exige al menos 3 ganchos de apertura con cifra y la lista tenía 2. No hay ranking mecánico para esta obra.
+- Gancho usado: «Cuatro magos callejeros reciben una carta de tarot que cambia sus vidas.» (apertura con cifra, primera frase), elegido por criterio propio.
+- **Pendiente:** correr `ganchos.py` con 3 ganchos de cifra para dejar el ranking real.
 
 ## Ficha y rigurosidad
 - Película de 2013, suspenso y acción de ilusionismo. Cuatro magos callejeros reciben una carta de tarot y se unen en Las Vegas, patrocinados por un magnate de seguros ([Wikipedia](https://en.wikipedia.org/wiki/Now_You_See_Me_(film))).
