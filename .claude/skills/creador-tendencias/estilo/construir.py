@@ -21,12 +21,16 @@ guion.json (el reparto se define una vez; cada escena es una línea):
  "reparto": {"marido": "hombre pelo=corto colorPelo=castano ropa=#3b5a7a",
              "esposa": "mujer colorPelo=rubio ropa=#c8c0b0"},
  "frases": [
-   {"texto": "Imagina que tu esposa desaparece el día de tu aniversario.", "clave": "DESAPARECE",
-    "kicker": "IMAGINA QUE…", "escena": "sala noche | marido:buscar:miedo | cartel@0.7 | acercar",
+   {"texto": "Cinco años de casados, y tu esposa desaparece en el aniversario.", "clave": "DESAPARECE",
+    "escena": "sala noche | marido:buscar:miedo | cartel@0.7 | acercar",
     "inserto": "titular Desaparece en su aniversario"},
+   {"texto": "Imagina que la policía te mira a ti…", "kicker": "IMAGINA QUE…", "promesa": true, "escena": "..."},
    ...,
-   {"texto": "Se trata de Perdida.", "titulo": true, "escena": "sala noche | esposa:parado:neutral | | general"},
-   {"texto": "Si fueras tú, ¿le creerías?", "clave": "¿LE CREERÍAS?", "escena": "..."}
+   {"texto": "...", "estribillo": true, "escena": "..."},          # clímax que paga la promesa, último tercio
+   {"texto": "Y justo cuando…", "escena": "..."},
+   {"texto": "Perdida: un thriller que te hace dudar de todos.", "titulo": true, "escena": "sala noche | esposa:parado:neutral | | general"},
+   {"texto": "Envíasela a quien confía ciegamente en su pareja.", "compartir": true, "escena": "..."},
+   {"texto": "Después de cinco años, ¿le creerías?", "clave": "¿LE CREERÍAS?", "escena": "..."}   # bucle con la frase 1
  ]
 }
 Escena: "lugar [noche|dia|tarde] [lluvia|nieve] [extrasN] | rol:pose:emoción[@x[~x2]][<|>], ... | objeto[@x][+], ... | cámara[>cámara2] [temblor]"
