@@ -269,6 +269,11 @@ En TikTok, el «título» es la **primera línea de la descripción** y la «min
    - **Palabra fija:** «películas recomendadas» va siempre en las dos primeras líneas de la descripción. Es la búsqueda que más trae visitas al perfil.
    - **Temporada:** la fecha de publicación manda una palabra de temporada, sin forzarla. Septiembre: «fiestas patrias» (Chile). Diciembre: «Navidad» o «Papá Noel», solo si la película calza con ese tema. Si no calza, no se usa.
    - **Búsquedas variables:** los títulos o nombres que traen visitas en una semana (Papá Noel, Beetlejuice, Dunkerque) no se fijan en la skill. Se revisan en `referencias/RENDIMIENTO.md` y solo entran si el video los justifica.
+3 a. **Tema por mes (pedido del usuario):** el mes de publicación manda el tipo de obra, además de las tendencias y del registro (§0). La obra sigue siendo la que el registro deja libre.
+   - **Octubre:** terror, Halloween y suspenso sobrenatural (casas embrujadas, infecciones, rituales, criaturas de noche).
+   - **Julio:** vacaciones de invierno y frío en Chile. Aventura, escape y supervivencia (nieve, montaña, mar), aventura familiar sin violencia en pantalla, y deporte de superación.
+   - **Otros meses:** se elige por tendencia y criterio propio, sin forzar un tema.
+   - **Regla:** el tema del mes orienta la búsqueda, pero la obra debe tener una cifra o un dilema fuerte para el gancho. Si no lo tiene, se descarta aunque encaje con el mes.
 3. **Hashtags:** 5 exactos, en este orden (el 96 % del contenido llega por «Para ti», por eso #fyp va primero):
    1. **#fyp** (fijo).
    2. **El nombre de la película**, corto y reconocible, sin espacios ni signos (#beetlejuice, #dunkerque). Si el título largo no se reconoce en una palabra, se usa la palabra más conocida de la obra.
