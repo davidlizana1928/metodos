@@ -1,0 +1,418 @@
+{
+ "titulo": "Interestelar",
+ "anio": 2014,
+ "tipo": "película",
+ "animo": "drama",
+ "paleta": {
+  "a": "#2a4a7a",
+  "b": "#c89a5a",
+  "acento": "#ffd27a"
+ },
+ "reparto": {
+  "padre": "hombre pelo=corto colorPelo=#6a4a30 cuello=#8a7050 botas=#4a3a2a piel=#e3b48e ropa=#6f9db5 pantalon=#6a5a44",
+  "hija": "nina pelo=largo colorPelo=#7a5234 piel=#e3b48e ropa=#8a5e3c pantalon=#4a5a6a",
+  "astronauta": "hombre pelo=corto colorPelo=#6a4a30 piel=#e3b48e ropa=#ecebe4 pantalon=#ecebe4 zapatos=#9a9a96 casco cuello=#c9c5b8"
+ },
+ "firma": {
+  "paleta": "amarillo polvoriento de granja, azul noche y blanco de traje espacial",
+  "lugares": [
+   "prado",
+   "dormitorio",
+   "base"
+  ],
+  "personajes": [
+   "padre",
+   "hija"
+  ],
+  "objetos": [
+   "estante",
+   "libros_caen",
+   "polvo",
+   "reloj"
+  ],
+  "escenas": [
+   {
+    "frase": 5,
+    "momento": "los libros que caen solos del estante de la hija"
+   },
+   {
+    "frase": 8,
+    "momento": "la tormenta que deja líneas de polvo en el suelo del cuarto"
+   },
+   {
+    "frase": 10,
+    "momento": "padre e hija siguen las coordenadas hasta la base secreta"
+   },
+   {
+    "frase": 15,
+    "momento": "el padre le deja su reloj y se va en la camioneta"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     5,
+     6,
+     7
+    ],
+    "momento": "el fantasma de la biblioteca y la hija que anota cada libro caído"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10
+    ],
+    "momento": "las líneas de polvo, el código binario y la base secreta"
+   },
+   {
+    "frases": [
+     13,
+     14,
+     15
+    ],
+    "momento": "la palabra en Morse, «quédate», y el reloj de despedida"
+   }
+  ],
+  "tema": "el amor entre un padre y su hija frente a la decisión de irse para salvar a todos",
+  "spoilers": [
+   "quién es el fantasma",
+   "qué mensaje lleva el reloj",
+   "el agujero negro y el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en una Tierra con tormentas de polvo y plagas, un expiloto viudo cultiva maíz con sus hijos. Su hija de diez años cree que un fantasma tira libros de su estante. Una tormenta deja líneas de polvo que el padre descifra como coordenadas en binario; los llevan a una base secreta de la NASA, que le pide pilotar una misión por un agujero de gusano. Acepta; la hija le muestra que los libros dicen «quédate» en Morse; él le deja su reloj y se va.",
+    "Acto 2 (uso interno): el viaje por el agujero de gusano, los planetas, el tiempo que pasa más rápido en la Tierra y la hija adulta como científica.",
+    "Acto 3 y final (uso interno, nunca en la voz): el padre cae en el agujero negro, entra en un teseracto con copias del cuarto de su hija y descubre que él siempre fue el fantasma; envía datos en Morse con la aguja del reloj y ella resuelve la ecuación que salva a la humanidad."
+   ],
+   "hitos": [
+    {
+     "hito": "la granja y las tormentas de polvo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "los libros que caen y el fantasma",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "las líneas de polvo en binario",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "la base secreta y la misión",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "«quédate» en Morse y el reloj",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "hito": "la aguja del reloj que se mueve",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "quién es el fantasma",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el agujero negro y el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "padre": "Expiloto viudo convertido en granjero, de pelo castaño corto, camisa celeste y chaqueta con cuello de piel; acepta irse para salvar a todos.",
+    "hija": "Niña de diez años de pelo castaño largo, camisa café y espíritu de científica; anota cada libro que cae de su estante.",
+    "astronauta": "El padre con el traje espacial blanco y casco."
+   },
+   "palabras_spoiler": [
+    "teseracto",
+    "agujero negro",
+    "él siempre fue",
+    "ecuación",
+    "quinta dimensión"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Interstellar_(film)",
+    "https://www.sparknotes.com/film/interstellar/plot-summary/",
+    "https://www.gradesaver.com/interstellar/study-guide/summary"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia ficción",
+    "drama"
+   ],
+   "tono": "misterio familiar íntimo en una granja polvorienta, antes del viaje",
+   "gancho": "yt-script",
+   "por_que": "es ciencia ficción con drama familiar: el ángulo nuevo se queda en el cuarto de la hija y la granja amarilla, con planos cercanos y lentos; el espacio solo se ve en la tarjeta del título"
+  },
+  "ambiente": {
+   "prado": {
+    "luz": "amarilla y polvorienta",
+    "clima": "tormentas de polvo sobre el maizal",
+    "color": "amarillo, ocre y verde seco"
+   },
+   "dormitorio": {
+    "luz": "tarde cálida que entra por la ventana con polvo en el aire",
+    "clima": "interior con libros y polvo",
+    "color": "madera, café y dorado"
+   },
+   "base": {
+    "luz": "fría de hangar",
+    "clima": "secreto, metálico",
+    "color": "gris, azul y blanco"
+   }
+  },
+  "caracterizacion": {
+   "padre": {
+    "ambiente": "prado",
+    "rasgos_en_escena": "camisa celeste con polvo y chaqueta con cuello de piel en la granja"
+   },
+   "hija": {
+    "ambiente": "dormitorio",
+    "rasgos_en_escena": "pelo castaño largo y camisa café, rodeada de libros caídos y su cuaderno"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Una sola palabra en código Morse: eso te deja el fantasma de tu biblioteca.",
+   "clave": "1 PALABRA",
+   "promesa": true,
+   "inserto": "dato 1 palabra",
+   "escena": "dormitorio dia | hija:caminar:sorpresa@-1.2~-0.35>, | estante@0.1, libros_caen@0.1+, sombra@-0.9 | general>primer_plano",
+   "ve": {
+    "biblioteca": "estante",
+    "fantasma": "sombra",
+    "palabra": "inserto"
+   }
+  },
+  {
+   "texto": "Imagina que tienes diez años y vives en una granja que se ahoga en polvo.",
+   "clave": "POLVO",
+   "kicker": "IMAGINA QUE…",
+   "promesa": true,
+   "escena": "prado dia | hija:caminar:neutral@-1.2~0.1> | maizal@0.6, polvo+ | lateral>medio",
+   "ve": {
+    "granja": "prado",
+    "polvo": "polvo",
+    "diez": "hija"
+   }
+  },
+  {
+   "texto": "Las tormentas arrasan el maíz, pero nadie sabe cómo detenerlas.",
+   "clave": "TORMENTAS",
+   "promesa": true,
+   "escena": "prado tarde | padre:caminar:triste@-1.2~-0.2>, hija:parado:miedo@0.45 | maizal@0.2, polvo | lateral>primer_plano",
+   "ve": {
+    "tormentas": "polvo",
+    "maíz": "maizal",
+    "nadie": "padre"
+   }
+  },
+  {
+   "texto": "Pero en tu cuarto pasa algo que nadie en tu casa quiere creer.",
+   "clave": "TU CUARTO",
+   "promesa": true,
+   "escena": "dormitorio tarde | hija:caminar:neutral@-1.2~-0.3> | estante@0.5 | general>primer_plano",
+   "ve": {
+    "cuarto": "dormitorio",
+    "algo": "estante",
+    "nadie": "hija"
+   }
+  },
+  {
+   "texto": "Los libros caen solos de tu estante, siempre dejando los mismos huecos.",
+   "clave": "LIBROS",
+   "escena": "dormitorio tarde | hija:sorpresa:sorpresa@-0.4 | estante@0.4, libros_caen@0.4+ | contrapicado",
+   "ve": {
+    "libros": "libros_caen",
+    "estante": "estante",
+    "huecos": "estante"
+   }
+  },
+  {
+   "texto": "Tu papá, un antiguo piloto de la NASA, dice que nada de eso es real.",
+   "clave": "EXPILOTO",
+   "escena": "dormitorio tarde | padre:caminar:neutral@-1.2~-0.3>, hija:parado:enojo@0.4 | sombra@0.9 | general>primer_plano",
+   "ve": {
+    "papá": "padre",
+    "piloto": "padre",
+    "real": "sombra"
+   }
+  },
+  {
+   "texto": "Por eso anotas cada libro caído en un cuaderno, como una científica.",
+   "clave": "CIENTÍFICA",
+   "inserto": "lista Cada libro caído;Un cuaderno",
+   "escena": "dormitorio tarde | hija:sentado:decidido@-0.3 | mesa@-0.3, libro@-0.3 | medio>primer_plano",
+   "ve": {
+    "anotas": "hija",
+    "libro": "libro",
+    "científica": "hija"
+   }
+  },
+  {
+   "texto": "Hasta que una tormenta entra por la ventana y deja líneas de polvo en el suelo.",
+   "clave": "LÍNEAS",
+   "kicker": "EL DETONANTE",
+   "inserto": "foto Líneas de polvo",
+   "escena": "dormitorio dia | hija:miedo:sorpresa@-0.35, padre:sorpresa:sorpresa@-0.95 | polvo+ | general temblor",
+   "ve": {
+    "tormenta": "polvo",
+    "polvo": "polvo",
+    "suelo": "dormitorio"
+   }
+  },
+  {
+   "texto": "Entonces tu papá lee el polvo como código binario: marca un lugar.",
+   "clave": "CÓDIGO",
+   "inserto": "documento BINARIO",
+   "escena": "dormitorio dia | padre:agachado:sorpresa@-0.35, hija:parado:sorpresa@-0.95 | polvo | primer_plano>medio",
+   "ve": {
+    "papá": "padre",
+    "lugar": "inserto",
+    "binario": "inserto",
+    "polvo": "polvo"
+   }
+  },
+  {
+   "texto": "Ustedes las siguen de noche hasta una base secreta escondida tras una reja.",
+   "clave": "BASE SECRETA",
+   "escena": "base noche | padre:caminar:decidido@-1.3~-0.1>, hija:caminar:miedo@-1.3~-0.6> | luces | general>primer_plano",
+   "ve": {
+    "base": "base",
+    "siguen": "recorrido",
+    "noche": "base"
+   }
+  },
+  {
+   "texto": "Lo peor: ahí le piden a tu papá pilotar un cohete hacia otra galaxia.",
+   "clave": "EL COHETE",
+   "kicker": "LO PEOR",
+   "inserto": "mapa Granja>Otra galaxia",
+   "escena": "base dia | padre:parado:sorpresa@-0.35, hija:parado:miedo@-0.95 | cohete@0.1 | contrapicado",
+   "ve": {
+    "cohete": "cohete",
+    "papá": "padre",
+    "galaxia": "inserto"
+   }
+  },
+  {
+   "texto": "Él acepta para salvar a todos, aunque no sabe cuándo podrá volver.",
+   "clave": "VOLVER",
+   "escena": "base dia | padre:caminar:decidido@-1.2~-0.3>, hija:llorar:triste@0.4 | cohete@0.8 | general>primer_plano",
+   "ve": {
+    "acepta": "padre",
+    "volver": "hija",
+    "todos": "cohete"
+   }
+  },
+  {
+   "texto": "Mientras tanto, tú descifras el mensaje del fantasma: una sola palabra en Morse.",
+   "clave": "EL MENSAJE",
+   "estribillo": true,
+   "inserto": "mensaje Una sola palabra",
+   "escena": "dormitorio noche | hija:sentado:decidido@-0.35 | estante@0.1, libro@-0.35, sombra@-0.95+ | lateral>primer_plano",
+   "ve": {
+    "descifras": "hija",
+    "fantasma": "sombra",
+    "mensaje": "inserto"
+   }
+  },
+  {
+   "texto": "El mensaje dice «quédate», y se lo muestras antes de que se vaya.",
+   "clave": "QUÉDATE",
+   "escena": "prado dia | hija:correr:decidido@-1.3~-0.3>, padre:parado:triste@0.4 | auto@0.85 | general>primer_plano",
+   "ve": {
+    "muestras": "hija",
+    "vaya": "auto",
+    "mensaje": "hija"
+   }
+  },
+  {
+   "texto": "Pero él te deja su reloj, te promete volver y se aleja en su camioneta.",
+   "clave": "SU RELOJ",
+   "kicker": "EL PROBLEMA",
+   "inserto": "foto Su reloj",
+   "escena": "prado tarde | hija:llorar:triste@-0.35, padre:caminar:triste@-0.95~-1.4< | reloj@0.1+, auto@-1.0 | general",
+   "ve": {
+    "reloj": "reloj",
+    "camioneta": "auto",
+    "aleja": "recorrido"
+   }
+  },
+  {
+   "texto": "Y justo cuando una aguja de su reloj empieza a moverse sin que nadie la toque…",
+   "clave": "LA AGUJA",
+   "escena": "dormitorio noche | hija:sorpresa:sorpresa@-0.3 | reloj@0.4+, sombra@0.9 | primer_plano temblor",
+   "ve": {
+    "aguja": "reloj",
+    "nadie": "sombra",
+    "reloj": "reloj"
+   }
+  },
+  {
+   "texto": "Interestelar: el mensaje de una biblioteca puede salvar a la humanidad.",
+   "titulo": true,
+   "escena": "espacio noche | astronauta:flotar:neutral@0 | planeta@0.6 | general"
+  },
+  {
+   "texto": "Envíasela a ese amigo que todavía cree en lo sobrenatural.",
+   "compartir": true,
+   "escena": "calle dia extras2 | padre:telefono:feliz@-1.2~-0.3> | | medio",
+   "ve": {
+    "envíasela": "padre",
+    "amigo": "padre"
+   }
+  },
+  {
+   "texto": "¿Dejarías ir a tu papá si tu fantasma te dijera una sola palabra: quédate?",
+   "clave": "¿DEJARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "dormitorio noche | hija:caminar:decidido@-1.2~-0.3> | estante@0.6, sombra@0.95 | general>primer_plano",
+   "ve": {
+    "papá": "hija",
+    "fantasma": "sombra",
+    "palabra": "estante"
+   }
+  }
+ ]
+}
