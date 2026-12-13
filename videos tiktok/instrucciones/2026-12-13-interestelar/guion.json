@@ -1,0 +1,495 @@
+{
+ "titulo": "Interestelar",
+ "anio": 2014,
+ "tipo": "película",
+ "animo": "emocion",
+ "paleta": {
+  "a": "#2a4a7a",
+  "b": "#c89a5a",
+  "acento": "#ffd27a"
+ },
+ "frases": [
+  {
+   "texto": "Una hora aquí son siete años para tus hijos.",
+   "escena": "playa dia | astronauta:correr:miedo@-1.3~-0.4 | ola@0.5+, reloj@-0.9 | general>acercar temblor",
+   "ve": {
+    "hora": "reloj",
+    "aquí": "playa"
+   },
+   "clave": "SIETE AÑOS",
+   "kicker": "UNA HORA",
+   "inserto": "dato 7 años"
+  },
+  {
+   "texto": "Imagina que eres un expiloto que ahora cultiva maíz.",
+   "escena": "prado dia | padre:caminar:neutral@-1.3~-0.2> | maizal@0.45, nubes | general",
+   "ve": {
+    "maíz": "maizal",
+    "expiloto": "padre"
+   },
+   "clave": "GRANJERO",
+   "kicker": "IMAGINA QUE…"
+  },
+  {
+   "texto": "Tormentas de polvo arrasan los cultivos y el aire se acaba.",
+   "escena": "prado tarde | padre:miedo:miedo@-0.3, hija:correr:miedo@1.3~0.45 | polvo@0+, maizal@0.65 | aerea>medio temblor",
+   "ve": {
+    "polvo": "polvo",
+    "cultivos": "maizal"
+   },
+   "clave": "TORMENTAS"
+  },
+  {
+   "texto": "Pero el tiempo te robará a tus hijos.",
+   "escena": "prado tarde | padre:pensar:triste@-0.2 | reloj@0.55+, polvo@0 | primer_plano",
+   "ve": {
+    "tiempo": "reloj",
+    "hijos": "padre"
+   },
+   "clave": "EL TIEMPO",
+   "promesa": true
+  },
+  {
+   "texto": "Todo empieza cuando tu hija jura que un fantasma vive en su cuarto.",
+   "escena": "dormitorio dia | hija:senalar:miedo@0.15, padre:caminar:neutral@-1.3~-0.45> | estante@0.75, sombra@0.9+ | general",
+   "ve": {
+    "hija": "hija",
+    "fantasma": "sombra",
+    "cuarto": "dormitorio"
+   },
+   "clave": "UN FANTASMA"
+  },
+  {
+   "texto": "Los libros caen solos de su estante, uno tras otro.",
+   "escena": "dormitorio dia | hija:sorpresa:sorpresa@-0.3 | estante@0.55, libros_caen@0.55+ | detalle>medio",
+   "ve": {
+    "libros": "libros_caen",
+    "estante": "estante"
+   },
+   "clave": "LIBROS QUE CAEN"
+  },
+  {
+   "texto": "Pero un día, la tormenta deja líneas de polvo en el suelo.",
+   "escena": "dormitorio tarde | padre:agachado:sorpresa@-0.3, hija:parado:sorpresa@0.4 | polvo@0.1+ | general>primer_plano",
+   "ve": {
+    "polvo": "polvo",
+    "suelo": "agachado"
+   },
+   "clave": "LÍNEAS DE POLVO",
+   "kicker": "EL DETONANTE"
+  },
+  {
+   "texto": "Entonces descubres que son coordenadas, escritas en código binario.",
+   "escena": "dormitorio tarde | padre:pensar:decidido@-0.5 | | detalle>medio",
+   "ve": {
+    "coordenadas": "detalle",
+    "binario": "pensar"
+   },
+   "clave": "CÓDIGO BINARIO"
+  },
+  {
+   "texto": "Las sigues de noche con tu hija hasta una base secreta.",
+   "escena": "base noche extras2 | padre:caminar:decidido@-1.3~-0.5>, hija:caminar:decidido@-1.0~0.1> | | general",
+   "ve": {
+    "noche": "noche",
+    "base": "base",
+    "hija": "hija"
+   },
+   "clave": "BASE SECRETA",
+   "inserto": "mapa Cuarto>Base"
+  },
+  {
+   "texto": "Ahí, la NASA te muestra un agujero de gusano junto a Saturno.",
+   "escena": "base dia extras3 | padre:sorpresa:sorpresa@-0.45, cientifico:hablar:decidido@0.3 | pantalla@0.85, agujero_gusano@0.85+, planeta@0.6 | general>contrapicado",
+   "ve": {
+    "agujero": "agujero_gusano",
+    "Saturno": "planeta",
+    "NASA": "base"
+   },
+   "clave": "AGUJERO DE GUSANO"
+  },
+  {
+   "texto": "Del otro lado hay tres planetas, pero nadie sabe si son habitables.",
+   "escena": "espacio | astronauta:flotar:sorpresa@-0.55 | planeta@0.4, agujero_gusano@-0.1 | general",
+   "ve": {
+    "planetas": "planeta+inserto",
+    "nadie": "astronauta"
+   },
+   "clave": "TRES PLANETAS",
+   "inserto": "dato 3 planetas"
+  },
+  {
+   "texto": "Por eso aceptas la misión, aunque tu hija te ruega quedarte.",
+   "escena": "dormitorio tarde | hija:llorar:triste@0.3, padre:caminar:triste@-1.3~-0.35 | | primer_plano>medio",
+   "ve": {
+    "hija": "hija",
+    "ruega": "llorar"
+   },
+   "clave": "NO TE VAYAS",
+   "kicker": "LA MISIÓN"
+  },
+  {
+   "texto": "Le regalas tu reloj y le prometes que vas a volver.",
+   "escena": "dormitorio tarde | padre:parado:triste@-0.35, hija:parado:triste@0.35 | reloj@0.05+ | detalle>primer_plano",
+   "ve": {
+    "reloj": "reloj",
+    "volver": "padre"
+   },
+   "clave": "TU RELOJ"
+  },
+  {
+   "texto": "El cohete despega y cruzas el agujero rumbo a otra galaxia.",
+   "escena": "espacio | astronauta:flotar:decidido@-1.3~-0.4 | cohete@-0.6+, agujero_gusano@0.1 | contrapicado>general temblor",
+   "ve": {
+    "cohete": "cohete",
+    "despega": "cohete",
+    "agujero": "agujero_gusano"
+   },
+   "clave": "DESPEGUE",
+   "inserto": "mapa Saturno>Galaxia"
+  },
+  {
+   "texto": "Tu primer destino es puro océano, pero gira junto a un agujero negro.",
+   "escena": "playa dia | astronauta:caminar:sorpresa@-1.3~-0.4>, cientifica:caminar:sorpresa@-1.0~0.2> | planeta@0.8, agujero_negro@0.55 | general",
+   "ve": {
+    "océano": "playa",
+    "agujero": "agujero_negro",
+    "destino": "planeta"
+   },
+   "clave": "PURO OCÉANO"
+  },
+  {
+   "texto": "Su gravedad es tan brutal que cada hora tuya cuesta siete años.",
+   "escena": "playa dia | astronauta:parado:miedo@-0.25, cientifica:miedo:miedo@-0.85 | reloj@-0.95+, ola@0.9 | general",
+   "ve": {
+    "hora": "reloj",
+    "gravedad": "inserto"
+   },
+   "clave": "1 HORA = 7 AÑOS",
+   "inserto": "contador 07:00:00"
+  },
+  {
+   "texto": "Lo peor es que una ola alta como un rascacielos te alcanza.",
+   "escena": "playa dia | astronauta:correr:miedo@0.3~-0.55<, cientifica:correr:miedo@0.95~0.3< | ola@0.7+ | contrapicado temblor",
+   "ve": {
+    "ola": "ola",
+    "rascacielos": "ola"
+   },
+   "clave": "LA OLA",
+   "kicker": "LO PEOR"
+  },
+  {
+   "texto": "De vuelta en la nave, el tiempo te robó 23 años.",
+   "escena": "nave | astronauta:sorpresa:triste@-0.4 | reloj@-0.85+, pantalla@0.7 | general>primer_plano",
+   "ve": {
+    "nave": "nave",
+    "tiempo": "reloj"
+   },
+   "clave": "23 AÑOS",
+   "inserto": "dato 23 años",
+   "estribillo": true
+  },
+  {
+   "texto": "Lloras viendo a tus hijos ya adultos en sus mensajes.",
+   "escena": "nave | astronauta:llorar:triste@-0.25, hija_adulta:hablar:enojo@-0.85 | pantalla@-0.85 | general",
+   "ve": {
+    "lloras": "llorar",
+    "hijos": "hija_adulta",
+    "mensajes": "pantalla+inserto"
+   },
+   "clave": "MENSAJES",
+   "inserto": "mensaje Ya somos adultos, papá"
+  },
+  {
+   "texto": "Y justo cuando debes elegir entre volver con tu hija o salvarlos a todos…",
+   "escena": "nave | astronauta:pensar:decidido@-0.3, hija_adulta:parado:triste@0.45 | pantalla@0.45 | general>orbitar",
+   "ve": {
+    "hija": "hija_adulta",
+    "elegir": "pensar",
+    "volver": "astronauta"
+   },
+   "clave": "VOLVER O SALVAR"
+  },
+  {
+   "texto": "Interestelar: un viaje donde cada minuto lejos cuesta una vida.",
+   "escena": "espacio | astronauta:flotar:decidido | agujero_negro@0.5 | general",
+   "titulo": true
+  },
+  {
+   "texto": "Envíasela a ese amigo que siempre mira las estrellas.",
+   "escena": "prado noche | padre:caminar:feliz@-1.3~-0.3> | maizal@0.6 | general>medio",
+   "ve": {
+    "envíasela": "padre",
+    "estrellas": "noche"
+   },
+   "clave": "ENVÍASELA",
+   "compartir": true
+  },
+  {
+   "texto": "¿Te irías aunque cada hora lejos le cueste una vida a tu hija?",
+   "escena": "prado tarde | padre:caminar:triste@-1.3~-0.35, hija:parado:triste@0.45 | reloj@0.1+, maizal@0.8 | general>acercar",
+   "ve": {
+    "hora": "reloj",
+    "hija": "hija",
+    "irías": "padre"
+   },
+   "clave": "¿TE IRÍAS?",
+   "kicker": "SI FUERAS TÚ"
+  }
+ ],
+ "reparto": {
+  "padre": "hombre pelo=corto colorPelo=#6a4a30 cuello=#8a7050 botas=#4a3a2a piel=#e3b48e ropa=#6f9db5 pantalon=#6a5a44",
+  "astronauta": "hombre pelo=corto colorPelo=#6a4a30 piel=#e3b48e ropa=#ecebe4 pantalon=#ecebe4 zapatos=#9a9a96 casco cuello=#c9c5b8",
+  "hija": "nina pelo=largo colorPelo=#7a5234 piel=#e3b48e ropa=#8a5e3c pantalon=#4a5a6a",
+  "hija_adulta": "mujer pelo=largo colorPelo=rojo piel=#e3b48e ropa=#6a4a3a",
+  "cientifica": "mujer pelo=mono colorPelo=castano piel=#f0c8a8 ropa=#ecebe4 pantalon=#ecebe4 casco",
+  "cientifico": "anciano colorPelo=blanco lentes piel=#f0c8a8 ropa=#e9e4d5 saco=#3a3a42 corbata=#6a2a2a"
+ },
+ "firma": {
+  "paleta": "ocre polvoriento de la granja, azul profundo del espacio y dorado del anillo de luz",
+  "lugares": [
+   "prado",
+   "dormitorio",
+   "playa",
+   "espacio"
+  ],
+  "personajes": [
+   "padre",
+   "hija",
+   "cientifica"
+  ],
+  "objetos": [
+   "reloj",
+   "estante",
+   "agujero_negro"
+  ],
+  "escenas": [
+   {
+    "frase": 6,
+    "momento": "los libros que caen solos del estante del cuarto de la hija"
+   },
+   {
+    "frase": 13,
+    "momento": "el reloj de pulsera que el padre le regala a su hija antes de partir"
+   },
+   {
+    "frase": 17,
+    "momento": "la ola gigante en el planeta cubierto de agua"
+   },
+   {
+    "frase": 19,
+    "momento": "el padre llorando frente a los mensajes de sus hijos ya adultos"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "momento": "el fantasma del cuarto, los libros que caen y las coordenadas en el polvo"
+   },
+   {
+    "frases": [
+     15,
+     16,
+     17
+    ],
+    "momento": "el planeta océano donde una hora son siete años y la ola gigante"
+   },
+   {
+    "frases": [
+     18,
+     19
+    ],
+    "momento": "los 23 años perdidos y los mensajes de los hijos ya adultos"
+   }
+  ],
+  "tema": "el amor de un padre contra el tiempo que lo separa de sus hijos",
+  "spoilers": [
+   "quién es realmente el fantasma del cuarto",
+   "la traición en el planeta helado",
+   "la confesión sobre el plan para salvar a la Tierra",
+   "lo que hay dentro del agujero negro",
+   "el final"
+  ],
+  "ambiente": {
+   "prado": {
+    "luz": "luz amarillenta y sucia de tormenta de polvo",
+    "clima": "polvo que flota en el aire y viento seco",
+    "color": "ocre, marrón y verde apagado del maíz",
+    "textura": "tierra seca y hojas de maíz"
+   },
+   "dormitorio": {
+    "luz": "luz cálida de ventana atravesada por polvo",
+    "clima": "polvo fino que se cuela y silencio",
+    "color": "madera, ocre y lomos de libros de colores",
+    "textura": "madera, papel y estantes llenos"
+   },
+   "playa": {
+    "luz": "luz blanca y fría reflejada en el agua",
+    "clima": "agua hasta los tobillos y olas gigantes en el horizonte",
+    "color": "gris azulado y celeste",
+    "textura": "agua y espuma"
+   },
+   "espacio": {
+    "luz": "oscuridad azul profunda con el anillo dorado del agujero negro",
+    "clima": "silencio absoluto y estrellas que titilan",
+    "color": "azul marino, negro azulado y dorado",
+    "textura": "metal de la nave y luz del disco"
+   }
+  },
+  "caracterizacion": {
+   "padre": {
+    "ambiente": "prado",
+    "rasgos_en_escena": "camisa celeste arremangada manchada de polvo, botas de trabajo y pelo revuelto por el viento; en el espacio cambia a traje blanco con casco (rol astronauta)"
+   },
+   "hija": {
+    "ambiente": "dormitorio",
+    "rasgos_en_escena": "niña de pelo largo castaño con chaqueta café, rodeada de sus libros y con polvo en las mangas; de adulta, pelo rojizo en los mensajes de video"
+   },
+   "cientifica": {
+    "ambiente": "playa",
+    "rasgos_en_escena": "traje espacial blanco con casco y pelo recogido, mojada hasta las rodillas por el agua del planeta océano"
+   }
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia_ficcion",
+    "drama"
+   ],
+   "tono": "épico, polvoriento y emotivo, con nudo en la garganta",
+   "gancho": "yt-script",
+   "por_que": "es ciencia ficción de escala enorme contada desde un padre: planos generales y aéreos para el espacio y el planeta océano, primeros planos en la despedida y en los mensajes, temblor solo en la ola y el despegue"
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: en una Tierra arrasada por el tizón y las tormentas de polvo, el expiloto Cooper cultiva maíz con sus hijos; su hija Murph cree que un fantasma tira los libros de su estante; una tormenta deja polvo en el suelo que forma coordenadas binarias; padre e hija llegan a una base secreta de la NASA donde el profesor Brand le revela el agujero de gusano junto a Saturno y la misión Lázaro; Cooper acepta pilotar la Endurance, Murph le ruega quedarse y él le deja su reloj prometiendo volver.",
+    "Acto 2: tras dos años de viaje cruzan el agujero de gusano; en el planeta océano de Miller, cerca de Gargantúa, una hora equivale a siete años; una ola gigante mata a Doyle y los retrasa, y al volver a la nave pasaron 23 años; Cooper llora viendo los mensajes de sus hijos adultos; en la Tierra, Brand muere confesando a Murph que el Plan A era imposible; en el planeta helado, Mann revela que falsificó sus datos, intenta matar a Cooper y muere al acoplarse mal.",
+    "Acto 3 y final (uso interno, nunca en la voz): casi sin combustible, Cooper se suelta hacia Gargantúa para impulsar a Amelia hacia el planeta de Edmunds; dentro del agujero negro llega a un teseracto construido por humanos del futuro, descubre que él era el fantasma del cuarto y transmite con TARS los datos cuánticos en Morse por el reloj de Murph; Murph resuelve la ecuación y la humanidad se salva en estaciones espaciales; Cooper despierta con 124 años, se despide de su hija anciana y parte a buscar a Amelia."
+   ],
+   "hitos": [
+    {
+     "hito": "tormentas de polvo y cultivos perdidos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "el fantasma y los libros que caen",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "coordenadas binarias en el polvo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "la base secreta y el agujero de gusano junto a Saturno",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "la despedida y el reloj",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "planeta océano: una hora son siete años y la ola gigante",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "hito": "23 años perdidos y los mensajes de los hijos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      18,
+      19
+     ]
+    },
+    {
+     "hito": "elegir entre volver o salvar a todos",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      20
+     ]
+    },
+    {
+     "hito": "la confesión del profesor sobre el Plan A",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la traición del científico del planeta helado",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el teseracto y quién era el fantasma",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el reencuentro final con la hija anciana",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "padre": "expiloto de la NASA convertido en granjero viudo; quiere salvar a sus hijos; pelo castaño corto, camisa celeste, botas de trabajo y, en el espacio, traje blanco con casco",
+    "hija": "niña brillante y terca que cree en un fantasma en su cuarto; quiere que su padre no se vaya; pelo largo castaño, chaqueta café y libros; de adulta, científica de pelo rojizo",
+    "cientifica": "bióloga de la misión e hija del profesor; quiere encontrar un mundo habitable; pelo recogido castaño, traje espacial blanco y casco"
+   },
+   "fuentes": [
+    "Wikipedia: Interstellar (film), trama",
+    "Empire: Interstellar explained (una hora = siete años; 23 años)",
+    "SensaCine: tres horas y 17 minutos equivalen a 23 años",
+    "Kiddle/Wikipedia ES: dos años de viaje hasta Saturno",
+    "JustWatch Chile: disponible en Max y Prime Video"
+   ],
+   "palabras_spoiler": [
+    "teseracto",
+    "morse",
+    "traición",
+    "falsificó",
+    "helado",
+    "124",
+    "estaciones espaciales"
+   ]
+  }
+ }
+}
