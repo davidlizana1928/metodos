@@ -392,7 +392,7 @@
   {
    "texto": "Interestelar: el mensaje de una biblioteca puede salvar a la humanidad.",
    "titulo": true,
-   "escena": "espacio noche | astronauta:flotar:neutral@-0.75 | planeta@0.7 | general"
+   "escena": "espacio noche | | planeta@0.3 | general"
   },
   {
    "texto": "Envíasela a ese amigo que todavía cree en lo sobrenatural.",
