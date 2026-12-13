@@ -11,4 +11,4 @@ Formato de cada línea:
 
 ## Vigentes
 
-(ninguna todavía)
+- [prueba hasta 2026-12-14] Día temático: todos los videos del lunes 14-12 son de ciencia ficción o sobrenatural con una regla imposible sobre la muerte o el tiempo (fórmula del video más visto). Al día siguiente vuelve la variedad de géneros, foco del canal · eje: tema · desde 2026-12-14 · origen: The Discovery (2017), blow-up 2026-12-13
