@@ -266,6 +266,9 @@ En TikTok, el «título» es la **primera línea de la descripción** y la «min
    - Ni nombres de personajes ni de personas reales en la primera línea; solo el título de la obra.
    - Las 10 incluyen las formas que más rinden en el canal (`RENDIMIENTO.md`): premisa directa con la cifra («Una hora en otro planeta equivale a siete años para tus hijos.»), «Título (año) | premisa con cifra» y premisa + «¿Qué harías?».
 2. **yt-seo:** escribe las 3 búsquedas que este video debería ganar (ej. «película de suspenso en Netflix», «serie parecida a…»). Las dos primeras líneas de la descripción deben contener sus palabras.
+   - **Palabra fija:** «películas recomendadas» va siempre en las dos primeras líneas de la descripción. Es la búsqueda que más trae visitas al perfil.
+   - **Temporada:** la fecha de publicación manda una palabra de temporada, sin forzarla. Septiembre: «fiestas patrias» (Chile). Diciembre: «Navidad» o «Papá Noel», solo si la película calza con ese tema. Si no calza, no se usa.
+   - **Búsquedas variables:** los títulos o nombres que traen visitas en una semana (Papá Noel, Beetlejuice, Dunkerque) no se fijan en la skill. Se revisan en `referencias/RENDIMIENTO.md` y solo entran si el video los justifica.
 3. **Hashtags:** 5 exactos, en este orden (el 96 % del contenido llega por «Para ti», por eso #fyp va primero):
    1. **#fyp** (fijo).
    2. **El nombre de la película**, corto y reconocible, sin espacios ni signos (#beetlejuice, #dunkerque). Si el título largo no se reconoce en una palabra, se usa la palabra más conocida de la obra.
