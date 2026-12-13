@@ -1,0 +1,430 @@
+{
+ "titulo": "Krampus",
+ "anio": 2015,
+ "tipo": "película",
+ "animo": "terror",
+ "paleta": {
+  "a": "#1a2a3a",
+  "b": "#a8281e",
+  "acento": "#f2c14e"
+ },
+ "reparto": {
+  "nino": "nino pelo=rizado colorPelo=castano piel=#e8c4a0 chaleco=#2e6a3a ropa=#c8282a pantalon=#3a3a48 gorro=#c8282a",
+  "abuela": "anciana colorPelo=blanco piel=#e6c8a8 lentes saco=#5a3a4a ropa=#e8dcc8 panuelo=#2e6a3a",
+  "papa": "hombre pelo=corto colorPelo=castano piel=#e8c4a0 barba saco=#3a4a5a ropa=#d8d0c0",
+  "mama": "mujer pelo=largo colorPelo=rubio piel=#ecc8a8 ropa=#8a2a3a",
+  "tio": "hombre pelo=corto colorPelo=castano piel=#e0b890 gorra=#4a6a3a chaleco=#7a5a3a ropa=#c8a46a",
+  "krampus": "hombre ficticio escala=1.25 piel=#3a2a22 pelo=largo colorPelo=#4a3a30 barba cuernos=#cbb89a colmillos capa=#2a1612 ropa=#3a2418 pantalon=#2a1a12 cola=#3a2418 brillo=#ff5a2a",
+  "galleta": "nino ficticio juguete escala=0.45 piel=#b0702e ropa=#b0702e pantalon=#b0702e colmillos brillo=#ffffff cicatriz"
+ },
+ "firma": {
+  "paleta": "azul noche de tormenta, rojo navideño y dorado de luces cálidas",
+  "lugares": [
+   "sala",
+   "calle",
+   "villa"
+  ],
+  "personajes": [
+   "nino",
+   "abuela",
+   "krampus"
+  ],
+  "objetos": [
+   "chimenea",
+   "arbol_navidad",
+   "restos"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el niño rompe su carta a Santa y la tira por la ventana"
+   },
+   {
+    "frase": 4,
+    "momento": "la tormenta de nieve que entierra el barrio y corta la luz"
+   },
+   {
+    "frase": 10,
+    "momento": "las galletas de jengibre que se mueven solas"
+   },
+   {
+    "frase": 11,
+    "momento": "la abuela cuenta que de niña vio a la criatura llevarse a su pueblo"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5,
+     6
+    ],
+    "momento": "la tormenta, el apagón y la casa vecina en ruinas"
+   },
+   {
+    "frases": [
+     9,
+     10
+    ],
+    "momento": "los regalos que nadie compró y las galletas que se mueven"
+   },
+   {
+    "frases": [
+     11,
+     12,
+     13
+    ],
+    "momento": "la abuela describe a la criatura y por qué castiga"
+   }
+  ],
+  "tema": "perder el espíritu de la Navidad y el castigo que eso trae",
+  "spoilers": [
+   "quién de la familia desaparece",
+   "qué sale de la chimenea",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: tres días antes de Navidad, un niño que todavía cree en Santa ve cómo sus primos se burlan de su carta; furioso, la rompe y la tira por la ventana. Esa noche una tormenta de nieve deja el barrio sin luz.",
+    "Acto 2: el padre sale a buscar ayuda y encuentra casas en ruinas; algo invisible bajo la nieve casi arrastra al tío; tapan las ventanas, aparecen regalos que nadie compró, juguetes y galletas de jengibre cobran vida y la abuela cuenta que de niña invocó a la criatura, que se llevó a su pueblo.",
+    "Acto 3 y final (uso interno, nunca en la voz): la criatura y sus ayudantes se llevan a la familia; el niño se ofrece a cambio; despierta en Navidad como si fuera un sueño, pero un adorno de la criatura revela que siguen vigilados."
+   ],
+   "hitos": [
+    {
+     "hito": "el niño rompe su carta a Santa y la tira por la ventana",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "la tormenta de nieve y el apagón",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "la casa vecina en ruinas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "algo bajo la nieve casi arrastra al tío",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "tapan las ventanas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "regalos que nadie compró y galletas que se mueven",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10
+     ]
+    },
+    {
+     "hito": "la historia de la abuela y su pueblo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "la criatura sale de la chimenea",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "quién desaparece de la familia",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final en Navidad y lo que revela el adorno",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "nino": "Niño de unos doce años, de pelo rizado castaño, chaleco verde y gorro rojo; todavía cree en Santa hasta que su familia se burla de su carta.",
+    "abuela": "Abuela de pelo blanco, lentes, saco morado y pañuelo verde; vivió de niña la llegada de la criatura a su pueblo y es la única que sabe qué es.",
+    "krampus": "Criatura enorme y encorvada con cuernos de cabra, pezuñas, garras, cola y una máscara con barba; castiga a quien pierde el espíritu navideño.",
+    "papa": "Padre de familia con barba y saco gris, que intenta calmar al niño y sale en la tormenta a buscar ayuda.",
+    "tio": "Tío corpulento de gorra verde y chaleco de caza, que se burla de la familia y casi es arrastrado bajo la nieve."
+   },
+   "palabras_spoiler": [
+    "abismo",
+    "pesadilla",
+    "bola de nieve",
+    "adorno"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Krampus_(film)",
+    "https://decine21.com/peliculas/krampus-32151",
+    "https://www.imdb.com/title/tt3850590/"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "terror",
+    "comedia"
+   ],
+   "tono": "terror navideño con humor negro de familia en caos",
+   "gancho": "yt-script",
+   "por_que": "es una comedia de terror navideña: la casa sitiada en la tormenta pide noche, temblor en los sustos y planos cerrados, pero la familia en caos deja un toque de humor"
+  },
+  "ambiente": {
+   "sala": {
+    "luz": "cálida de chimenea y velas tras el apagón",
+    "clima": "encierro con tormenta afuera",
+    "color": "rojo, dorado y sombras azules"
+   },
+   "calle": {
+    "luz": "blanca de nieve, sin luces en las casas",
+    "clima": "tormenta de nieve y silencio",
+    "color": "blanco, gris y azul frío"
+   },
+   "villa": {
+    "luz": "luna fría sobre un pueblo de cuento nevado",
+    "clima": "nieve que cae",
+    "color": "azul noche y ventanas amarillas"
+   }
+  },
+  "caracterizacion": {
+   "nino": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "chaleco verde y gorro rojo, abrigado junto a la chimenea en pleno apagón"
+   },
+   "abuela": {
+    "ambiente": "villa",
+    "rasgos_en_escena": "pelo blanco y pañuelo verde, recordando su pueblo nevado de niña"
+   },
+   "krampus": {
+    "ambiente": "villa",
+    "rasgos_en_escena": "cuernos de cabra y capa oscura cubierta de nieve en el pueblo de cuento"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Tres días antes de Navidad, rompes tu carta a Santa y la tiras por la ventana.",
+   "clave": "3 DÍAS",
+   "promesa": true,
+   "inserto": "documento Carta a Santa",
+   "escena": "dormitorio noche | nino:parado:enojo@-0.3 | arbol_navidad@0.7 | general>primer_plano",
+   "ve": {
+    "carta": "nino",
+    "ventana": "dormitorio",
+    "Navidad": "arbol_navidad"
+   }
+  },
+  {
+   "texto": "Imagina que tu familia se burló de esa carta en plena cena.",
+   "clave": "BURLA",
+   "kicker": "IMAGINA QUE…",
+   "promesa": true,
+   "inserto": "mensaje Esa carta",
+   "escena": "comedor noche extras2 | nino:parado:enojo@-0.4, tio:hablar:feliz@0.5 | mesa@0.1 | medio",
+   "ve": {
+    "familia": "tio",
+    "carta": "nino",
+    "cena": "mesa"
+   }
+  },
+  {
+   "texto": "Gritas que odias la Navidad, sin saber que alguien escucha ese deseo.",
+   "clave": "ESE DESEO",
+   "promesa": true,
+   "escena": "comedor noche | nino:hablar:enojo@-0.3, papa:parado:sorpresa@0.5 | mesa@0.1, sombra@0.9+ | primer_plano",
+   "ve": {
+    "gritas": "nino",
+    "alguien": "sombra",
+    "deseo": "nino"
+   }
+  },
+  {
+   "texto": "Esa misma noche, una tormenta de nieve entierra el barrio y corta la luz.",
+   "clave": "TORMENTA",
+   "kicker": "EL DETONANTE",
+   "promesa": true,
+   "inserto": "titular Tormenta corta la luz",
+   "escena": "calle noche nieve | papa:caminar:miedo@-1.3~-0.2 | | general temblor",
+   "ve": {
+    "tormenta": "calle",
+    "nieve": "calle",
+    "barrio": "papa"
+   }
+  },
+  {
+   "texto": "Por la mañana, el barrio está en silencio y no hay luz en ninguna casa.",
+   "clave": "SILENCIO",
+   "escena": "calle dia nieve | nino:caminar:miedo@-1.2~-0.2 | | general",
+   "ve": {
+    "mañana": "calle",
+    "barrio": "calle",
+    "silencio": "nino"
+   }
+  },
+  {
+   "texto": "Pero tu papá sale a buscar ayuda y encuentra la casa de al lado en ruinas.",
+   "clave": "EN RUINAS",
+   "inserto": "foto Casa en ruinas",
+   "escena": "calle dia nieve | papa:buscar:sorpresa@-0.3 | restos@0.6+ | general>primer_plano",
+   "ve": {
+    "papá": "papa",
+    "ruinas": "restos",
+    "casa": "calle"
+   }
+  },
+  {
+   "texto": "Lo peor: algo invisible se mueve bajo la nieve y casi arrastra a tu tío.",
+   "clave": "BAJO LA NIEVE",
+   "kicker": "LO PEOR",
+   "escena": "calle dia nieve | tio:correr:miedo@1.3~0.3, papa:parado:miedo@-0.4 | grieta@0.2+ | lateral",
+   "ve": {
+    "nieve": "grieta",
+    "tío": "tio",
+    "arrastra": "grieta"
+   }
+  },
+  {
+   "texto": "Por eso tapan las ventanas con tablas y esperan junto a la chimenea.",
+   "clave": "TABLAS",
+   "escena": "sala noche | papa:caminar:decidido@1.2~0.4, nino:parado:miedo@-0.4 | chimenea@0.8 | medio",
+   "ve": {
+    "ventanas": "sala",
+    "chimenea": "chimenea",
+    "esperan": "nino"
+   }
+  },
+  {
+   "texto": "Pero bajo el árbol aparecen regalos que nadie de tu familia compró.",
+   "clave": "REGALOS",
+   "kicker": "EL PROBLEMA",
+   "inserto": "lista Regalos que nadie compró",
+   "escena": "sala noche | nino:buscar:sorpresa@-0.3 | arbol_navidad@0.6+ | general>primer_plano",
+   "ve": {
+    "árbol": "arbol_navidad",
+    "regalos": "arbol_navidad",
+    "aparecen": "arbol_navidad"
+   }
+  },
+  {
+   "texto": "Mientras tanto, en la mesa, unas galletas de jengibre se mueven solas.",
+   "clave": "GALLETAS",
+   "escena": "comedor noche | mama:parado:miedo@0.5, nino:parado:sorpresa@-0.5, galleta:caminar:feliz@-0.1~0.2 | mesa@0 | medio",
+   "ve": {
+    "mesa": "mesa",
+    "galletas": "galleta",
+    "mueven": "galleta"
+   }
+  },
+  {
+   "texto": "Entonces tu abuela rompe su silencio: de pequeña, vio a esa criatura llevarse a su pueblo.",
+   "clave": "SU PUEBLO",
+   "inserto": "documento Su pueblo",
+   "escena": "villa noche nieve | abuela:hablar:triste@-0.4, krampus:caminar:enojo@1.3~0.7 | | general",
+   "ve": {
+    "abuela": "abuela",
+    "pueblo": "villa",
+    "criatura": "krampus"
+   }
+  },
+  {
+   "texto": "Tiene cuernos de cabra, pezuñas, garras y una máscara con barba.",
+   "clave": "CUERNOS",
+   "inserto": "mensaje Cuernos, pezuñas, garras",
+   "escena": "villa noche nieve | krampus:caminar:enojo@1.3~0.3 | | contrapicado temblor",
+   "ve": {
+    "cuernos": "krampus",
+    "pezuñas": "krampus",
+    "barba": "krampus"
+   }
+  },
+  {
+   "texto": "Porque castiga a quien pierde el espíritu de la Navidad, como tú.",
+   "clave": "CASTIGO",
+   "escena": "sala noche | nino:caminar:miedo@-1.2~-0.3 | arbol_navidad@0.6, sombra@0.8+ | primer_plano",
+   "ve": {
+    "castiga": "nino",
+    "Navidad": "arbol_navidad",
+    "espíritu": "arbol_navidad"
+   }
+  },
+  {
+   "texto": "Todo empezó con ese papel roto que tiraste por la ventana.",
+   "clave": "LA CARTA",
+   "estribillo": true,
+   "escena": "dormitorio noche nieve | nino:caminar:miedo@-1.2~-0.3 | | general temblor",
+   "ve": {
+    "papel": "nino",
+    "ventana": "dormitorio",
+    "roto": "nino"
+   }
+  },
+  {
+   "texto": "Y justo cuando algo se mueve dentro de la chimenea…",
+   "clave": "LA CHIMENEA",
+   "escena": "sala noche | nino:miedo:sorpresa@-0.4, abuela:parado:miedo@0.5 | chimenea@0.6, sombra@0.6+ | acercar",
+   "ve": {
+    "chimenea": "chimenea",
+    "mueve": "chimenea",
+    "algo": "chimenea"
+   }
+  },
+  {
+   "texto": "Krampus: terror navideño donde los regalos son la trampa.",
+   "titulo": true,
+   "escena": "villa noche nieve | krampus:caminar:neutral@1.2~0.2 | | general"
+  },
+  {
+   "texto": "Envíasela a ese amigo que odia las fiestas en familia.",
+   "compartir": true,
+   "escena": "comedor dia extras2 | tio:telefono:feliz@-0.4 | mesa@0.4 | medio",
+   "ve": {
+    "envíasela": "tio",
+    "amigo": "tio",
+    "familia": "mesa"
+   }
+  },
+  {
+   "texto": "¿Seguirías creyendo en Santa si supieras quién escucha tus deseos?",
+   "clave": "¿SEGUIRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "dormitorio noche | nino:caminar:decidido@-1.2~-0.3 | | general",
+   "ve": {
+    "creyendo": "nino",
+    "Santa": "nino",
+    "deseos": "nino"
+   }
+  }
+ ]
+}
