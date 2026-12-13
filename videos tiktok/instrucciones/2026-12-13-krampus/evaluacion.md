@@ -51,3 +51,48 @@
 
 ## Validación
 - `validar_guion.py`: guion ok (226 palabras, 18 frases, 6 insertos).
+- `construir.py --sin-render`: cuadros ok (18 frases, 0 avisos). Voz 69,3 s · video 71,3 s · luz media 104 · saturación 25.
+- `check.json`: 10 «text_occluded» en t = 59,445 s, en la entrada con fundido de la tarjeta del título (una sola muestra, heldMs 0). Es un efecto del muestreo: en el cuadro f16 el título se lee completo.
+
+## Validación de ambiente
+1. Escenarios ✅: sala con chimenea, calle nevada sin luz y pueblo de la abuela nevado de noche.
+2. Lo característico se ve ✅: nieve, tablas en las ventanas, árbol con regalos y chimenea encendida.
+3. Personajes por ambiente ✅: el niño (pelo rizado, chaleco verde) es igual en todo el video y la abuela lleva su saco morado y su pañuelo verde.
+4. Tiempo y clima ✅: la tormenta y la noche siguen a la voz; la cena y el cierre van de día.
+5. Paleta ✅: rojos y verdes navideños, naranja de chimenea y azul de noche.
+
+ambiente y personajes: ok
+
+## Revisión visual (contactos.jpg)
+- Cena (f02): el tío con gorra verde y el niño se ven completos; el inserto «Esa carta» no tapa ninguna cara.
+- Galletas (f10): la galleta con colmillos está a la vista sobre la mesa, junto al niño y la mamá.
+- Criatura (f11 y f12): cuernos, pezuñas, garras, máscara con barba y ojos naranjas; se distingue de un humano.
+- Título (f16): KRAMPUS se lee sobre la noche del pueblo, con «2015 · película · terror».
+- Prueba de reconocimiento: la criatura con cuernos, las galletas de jengibre que se mueven y la familia encerrada junto a la chimenea con nieve.
+- Sin spoilers: nada del abismo ni del final.
+
+revisión visual: ok
+
+## Autoevaluación de cuadros
+- f01 gancho (carta rota en la ventana): 9
+- f02 cena y burla: 9
+- f04 tormenta y apagón: 9
+- f06 casa en ruinas: 9
+- f09 regalos bajo el árbol: 9
+- f10 galletas que se mueven: 8
+- f12 la criatura: 10
+- f15 «Y justo cuando…» (la chimenea): 9
+- f16 título: 9
+- f18 pregunta final: 9
+- Promedio: 9,0
+
+## Revisión del MP4
+- Hoja cada 2 s: sin caras tapadas ni textos que se pisen; la tarjeta del título se lee. Duración 71,4 s.
+
+## Publicación
+- Ranking (title.py): «Tres días antes de Navidad, dejas de creer en Santa. ¿Qué harías?» 66 · «Regalos que nadie compró aparecen bajo tu árbol. ¿Los abrirías?» 66 · el resto, 62.
+- Primera línea: Tres días antes de Navidad, dejas de creer en Santa. ¿Qué harías?
+- Portada: KRAMPUS · 2015
+- Descripción: Tres días antes de Navidad, dejas de creer en Santa. ¿Qué harías? 🎄 Una de las películas recomendadas de terror para esta Navidad: una tormenta entierra el barrio, aparecen regalos que nadie compró y una criatura castiga a quien pierde el espíritu de las fiestas. Krampus (2015), con la familia Engel y la abuela Omi.
+- Hashtags: #fyp #krampus #movies #recommendations #terror
+- Comentario fijado: ¿Seguirías creyendo en Santa después de esto? ¿Sí o no? 🎅 En mi perfil hay más películas recomendadas.
