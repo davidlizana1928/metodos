@@ -1,0 +1,423 @@
+{
+ "titulo": "Heat",
+ "anio": 1995,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#14243a",
+  "b": "#2a6a8a",
+  "acento": "#f2b84a"
+ },
+ "reparto": {
+  "ladron": "hombre pelo=corto colorPelo=gris piel=#e8c4a0 saco=#5a5e66 ropa=#e8e4dc pantalon=#4a4e56",
+  "policia": "hombre pelo=corto colorPelo=negro piel=#d8b090 saco=#1a1c22 corbata=#7a1a1a ropa=#d8d8e0 placa pantalon=#1a1c22",
+  "socio": "hombre pelo=largo colorPelo=rubio piel=#ecc8a8 saco=#2a2a2e ropa=#3a3a40 pantalon=#2a2a2e",
+  "novato": "hombre pelo=largo colorPelo=castano piel=#e0b890 chaleco=#4a4a3a ropa=#7a6a5a",
+  "eady": "mujer pelo=largo colorPelo=castano piel=#f0cfb0 ropa=#c89a6a"
+ },
+ "firma": {
+  "paleta": "azul acero de Los Ángeles de noche, gris de traje y luces ámbar",
+  "lugares": [
+   "ciudad",
+   "carretera",
+   "comisaria"
+  ],
+  "personajes": [
+   "ladron",
+   "policia",
+   "socio"
+  ],
+  "objetos": [
+   "dinero",
+   "patrulla"
+  ],
+  "escenas": [
+   {
+    "frase": 4,
+    "momento": "el asalto al camión blindado en la carretera"
+   },
+   {
+    "frase": 10,
+    "momento": "el golpe abortado en el depósito de metales por un ruido"
+   },
+   {
+    "frase": 12,
+    "momento": "el café frente a frente entre el ladrón y el detective"
+   },
+   {
+    "frase": 14,
+    "momento": "el último golpe al banco del centro"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "el asalto al camión blindado y el recién llegado que deja pistas"
+   },
+   {
+    "frases": [
+     11,
+     12
+    ],
+    "momento": "el detective lo detiene en la autopista y toman café frente a frente"
+   },
+   {
+    "frases": [
+     6,
+     7
+    ],
+    "momento": "el detective obsesionado y su matrimonio roto"
+   }
+  ],
+  "tema": "la soledad de dos hombres que viven solo para su trabajo",
+  "spoilers": [
+   "quién muere en el tiroteo",
+   "la venganza contra el traidor",
+   "el final en el aeropuerto"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un ladrón profesional de Los Ángeles y su equipo asaltan un camión blindado y se llevan 1,6 millones en bonos; un recién llegado mata a un guardia y escapa. Un detective obsesionado, en su tercer matrimonio, toma el caso.",
+    "Acto 2: el ladrón conoce a una diseñadora y piensa en irse con ella; la policía vigila al equipo; en un depósito de metales un policía hace ruido y el ladrón aborta. El detective lo detiene en la autopista y toman café: ambos están solos y se dispararán si hace falta. Preparan un golpe de 12,2 millones a un banco.",
+    "Acto 3 y final (uso interno, nunca en la voz): un soplo lleva a la policía al banco y estalla un tiroteo en la calle; el ladrón se venga del traidor y del recién llegado en un hotel, abandona a la diseñadora y muere a manos del detective en la pista del aeropuerto."
+   ],
+   "hitos": [
+    {
+     "hito": "el asalto al camión blindado",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "el detective y su matrimonio roto",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "conoce a la diseñadora",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "el golpe abortado en el depósito",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "el café en la autopista",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "el plan del banco",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "la salida del banco",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "el tiroteo en la calle",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final en el aeropuerto",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "ladron": "Ladrón profesional de pelo gris corto y traje gris con camisa blanca, frío y metódico, que vive con la regla de los treinta segundos.",
+    "policia": "Detective de pelo negro peinado hacia atrás, traje negro, corbata roja y placa, obsesionado con el caso.",
+    "socio": "Mano derecha del ladrón, de pelo rubio largo y saco oscuro.",
+    "novato": "Recién llegado de pelo largo y chaleco que pierde el control en el asalto.",
+    "eady": "Diseñadora gráfica recién llegada a la ciudad, de pelo castaño largo."
+   },
+   "palabras_spoiler": [
+    "aeropuerto",
+    "hotel",
+    "tiroteo",
+    "pista",
+    "Nueva Zelanda"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Heat_(1995_film)",
+    "https://en.wikiquote.org/wiki/Heat_(1995_film)",
+    "https://www.gamespot.com/articles/taking-scores-heat-and-grand-theft-auto-v/1100-6414987/"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "accion"
+   ],
+   "tono": "crimen frío y elegante, de noche azul acero",
+   "gancho": "yt-script",
+   "por_que": "es un duelo de crimen: ciudad azul de noche, cortes secos, laterales y contrapicados, temblor solo en el golpe y el banco"
+  },
+  "ambiente": {
+   "ciudad": {
+    "luz": "azul acero con luces ámbar de la autopista",
+    "clima": "noche clara y fría",
+    "color": "azul, gris y ámbar"
+   },
+   "carretera": {
+    "luz": "sol blanco de mañana",
+    "clima": "seco",
+    "color": "gris asfalto y cielo celeste"
+   },
+   "comisaria": {
+    "luz": "fluorescente de oficina",
+    "clima": "interior con persianas",
+    "color": "gris, azul y papeles"
+   }
+  },
+  "caracterizacion": {
+   "ladron": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "traje gris y camisa blanca, caminando solo por la ciudad de noche"
+   },
+   "policia": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "traje negro, corbata roja y placa, frente a la pizarra del caso"
+   },
+   "socio": {
+    "ambiente": "carretera",
+    "rasgos_en_escena": "pelo rubio largo y saco oscuro, corriendo en el asalto"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "12 millones, un banco y un detective que no te suelta.",
+   "clave": "12 MILLONES",
+   "promesa": true,
+   "inserto": "dato 12 millones",
+   "escena": "ciudad noche extras2 | ladron:caminar:decidido@-1.3~-0.35>, policia:parado:decidido@-0.95 | dinero@-0.1+ | general>primer_plano",
+   "ve": {
+    "millones": "dinero",
+    "detective": "policia",
+    "banco": "ciudad"
+   }
+  },
+  {
+   "texto": "Imagina que eres el ladrón más profesional de Los Ángeles y nadie te ha atrapado.",
+   "clave": "PROFESIONAL",
+   "kicker": "IMAGINA QUE…",
+   "promesa": true,
+   "escena": "ciudad noche extras3 | ladron:caminar:neutral@-1.2~0.1> | luces | lateral",
+   "ve": {
+    "ladrón": "ladron",
+    "Ángeles": "ciudad",
+    "nadie": "ladron"
+   }
+  },
+  {
+   "texto": "Tu regla: nada que no puedas abandonar en treinta segundos si la policía se acerca.",
+   "clave": "30 SEGUNDOS",
+   "promesa": true,
+   "inserto": "dato 30 segundos",
+   "escena": "ciudad noche | ladron:caminar:decidido@-1.2~-0.35>, | patrulla@0.1+ | general>primer_plano",
+   "ve": {
+    "policía": "patrulla",
+    "abandonar": "recorrido",
+    "segundos": "inserto"
+   }
+  },
+  {
+   "texto": "Pero tu equipo asalta un camión blindado y se lleva 1,6 millones en bonos.",
+   "clave": "BLINDADO",
+   "kicker": "EL DETONANTE",
+   "promesa": true,
+   "inserto": "titular Asalto a camión blindado",
+   "escena": "carretera dia | ladron:correr:decidido@-1.2~-0.35>, socio:correr:decidido@-1.3~-0.9 | auto@0.1, dinero+ | general>primer_plano",
+   "ve": {
+    "asalta": "recorrido",
+    "camión": "auto",
+    "millones": "dinero"
+   }
+  },
+  {
+   "texto": "El problema: un recién llegado pierde el control y deja pistas por todas partes.",
+   "clave": "PISTAS",
+   "escena": "carretera dia | novato:gritar:enojo@0.2, ladron:sorpresa:enojo@-0.6 | huellas@0.5+ | medio",
+   "ve": {
+    "pistas": "huellas",
+    "control": "novato",
+    "llegado": "novato"
+   }
+  },
+  {
+   "texto": "Entonces, en la comisaría, un detective obsesionado toma el caso.",
+   "clave": "EL DETECTIVE",
+   "escena": "comisaria dia extras2 | policia:caminar:decidido@-1.2~-0.2> | pizarra@0.5 | general>primer_plano",
+   "ve": {
+    "detective": "policia",
+    "comisaría": "comisaria",
+    "caso": "pizarra"
+   }
+  },
+  {
+   "texto": "Su tercer matrimonio se rompe, pero él no deja de seguir tu rastro.",
+   "clave": "TU RASTRO",
+   "inserto": "lista Matrimonio roto;Tu rastro",
+   "escena": "comisaria dia | policia:buscar:enojo@-0.3 | lupa@-0.1+ | lateral",
+   "ve": {
+    "rastro": "lupa",
+    "matrimonio": "inserto",
+    "rompe": "policia"
+   }
+  },
+  {
+   "texto": "Mientras tanto, en la ciudad, conoces a una diseñadora y piensas en quedarte.",
+   "clave": "QUEDARTE",
+   "escena": "ciudad tarde extras2 | ladron:caminar:feliz@-1.2~-0.3>, eady:parado:feliz@0.35 | luces | general>primer_plano",
+   "ve": {
+    "ciudad": "ciudad",
+    "diseñadora": "eady",
+    "conoces": "recorrido"
+   }
+  },
+  {
+   "texto": "Lo peor: el detective vigila a tu equipo y conoce cada plan.",
+   "clave": "CADA PLAN",
+   "kicker": "LO PEOR",
+   "inserto": "foto Tu equipo",
+   "escena": "ciudad noche | policia:linterna:decidido@-1.2~-0.35>, | sombra@0.1 | general",
+   "ve": {
+    "detective": "policia",
+    "vigila": "linterna"
+   }
+  },
+  {
+   "texto": "En un depósito de metales, un policía hace ruido y abortas el golpe.",
+   "clave": "ABORTAS",
+   "inserto": "titular Golpe abortado",
+   "escena": "boveda noche | ladron:parado:sorpresa@-0.2, policia:parado:sorpresa@-1.0 | luces+ | general temblor",
+   "ve": {
+    "depósito": "boveda",
+    "ruido": "policia",
+    "abortas": "ladron"
+   }
+  },
+  {
+   "texto": "Pero al día siguiente, el detective te detiene en la autopista para invitarte un café.",
+   "clave": "UN CAFÉ",
+   "escena": "carretera dia | policia:caminar:neutral@-1.2~-0.3>, ladron:parado:sorpresa@0.35 | patrulla@-0.8 | general>primer_plano",
+   "ve": {
+    "autopista": "carretera",
+    "detective": "policia",
+    "detiene": "patrulla"
+   }
+  },
+  {
+   "texto": "En un café de la ciudad, admiten que están solos y que dispararán si hace falta.",
+   "clave": "FRENTE A FRENTE",
+   "escena": "ciudad tarde | ladron:hablar:neutral@-0.4, policia:hablar:decidido@0.4 | mesa@0 | lateral>primer_plano",
+   "ve": {
+    "ciudad": "ciudad",
+    "solos": "ladron",
+    "dispararán": "policia"
+   }
+  },
+  {
+   "texto": "Pero el detective no te suelta, y tú recuerdas tu regla de los treinta segundos.",
+   "clave": "TU REGLA",
+   "estribillo": true,
+   "escena": "ciudad tarde | ladron:caminar:neutral@-0.2~1.4>, policia:sentado:decidido@-0.8 | mesa@-0.4 | medio",
+   "ve": {
+    "regla": "ladron",
+    "detective": "policia",
+    "suelta": "recorrido"
+   }
+  },
+  {
+   "texto": "Por eso preparas un último golpe en un banco del centro.",
+   "clave": "EL GOLPE",
+   "inserto": "mapa Autopista>Banco",
+   "escena": "ciudad dia extras3 | ladron:caminar:decidido@-1.2~-0.35>, socio:caminar:decidido@-1.3~-0.9 | nubes | general>primer_plano",
+   "ve": {
+    "banco": "ciudad",
+    "preparas": "ladron"
+   }
+  },
+  {
+   "texto": "Pero alguien de tu pasado avisa a la policía de dónde y cuándo vas a entrar.",
+   "clave": "EL SOPLO",
+   "kicker": "EL PROBLEMA",
+   "inserto": "telefono Tu pasado",
+   "escena": "ciudad noche | novato:telefono:feliz@-0.3 | patrulla@0.1+ | primer_plano",
+   "ve": {
+    "avisa": "novato",
+    "policía": "patrulla",
+    "pasado": "inserto"
+   }
+  },
+  {
+   "texto": "Y justo cuando sales del banco con las bolsas llenas…",
+   "clave": "BOLSAS LLENAS",
+   "escena": "ciudad dia extras2 | ladron:correr:decidido@-0.8~0.2>, socio:correr:decidido@-1.3~-0.4> | dinero, patrulla@0.9+ | general temblor",
+   "ve": {
+    "bolsas": "dinero",
+    "sales": "recorrido",
+    "banco": "ciudad"
+   }
+  },
+  {
+   "texto": "Heat: el duelo entre un ladrón y un policía que Los Ángeles nunca olvidó.",
+   "titulo": true,
+   "escena": "ciudad noche | ladron:parado:decidido@-0.75, policia:parado:decidido@0.75 | | general"
+  },
+  {
+   "texto": "Envíasela a ese amigo que está esperando el próximo juego de robos.",
+   "compartir": true,
+   "escena": "calle dia extras2 | socio:telefono:feliz@-1.2~-0.3> | | medio",
+   "ve": {
+    "envíasela": "socio",
+    "amigo": "socio"
+   }
+  },
+  {
+   "texto": "¿Dejarías a quien amas en treinta segundos para escapar con 12 millones?",
+   "clave": "¿DEJARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sala noche | ladron:caminar:decidido@-1.2~-0.3>, eady:parado:triste@0.4 | maleta@0.1+ | general>primer_plano",
+   "ve": {
+    "amas": "eady",
+    "escapar": "maleta",
+    "millones": "ladron"
+   }
+  }
+ ]
+}
