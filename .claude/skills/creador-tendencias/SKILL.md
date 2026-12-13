@@ -266,7 +266,12 @@ En TikTok, el «título» es la **primera línea de la descripción** y la «min
    - Ni nombres de personajes ni de personas reales en la primera línea; solo el título de la obra.
    - Las 10 incluyen las formas que más rinden en el canal (`RENDIMIENTO.md`): premisa directa con la cifra («Una hora en otro planeta equivale a siete años para tus hijos.»), «Título (año) | premisa con cifra» y premisa + «¿Qué harías?».
 2. **yt-seo:** escribe las 3 búsquedas que este video debería ganar (ej. «película de suspenso en Netflix», «serie parecida a…»). Las dos primeras líneas de la descripción deben contener sus palabras.
-3. **Hashtags:** 5 exactos: el título sin espacios, 2 de nicho (#reseñadepeliculas, #peliculasrecomendadas o #seriesrecomendadas), el género y la plataforma en Chile si está confirmada (si no, otro de género).
+3. **Hashtags:** 5 exactos, en este orden (el 96 % del contenido llega por «Para ti», por eso #fyp va primero):
+   1. **#fyp** (fijo).
+   2. **El nombre de la película**, corto y reconocible, sin espacios ni signos (#beetlejuice, #dunkerque). Si el título largo no se reconoce en una palabra, se usa la palabra más conocida de la obra.
+   3. **#movies** (fijo).
+   4. **#recommendations** (fijo).
+   5. **El tipo de película que se reseña**, en una palabra sin tildes (#terror, #accion, #suspenso, #comedia, #drama, #ciencia-ficcion → #cienciaficcion).
 4. **Comentario fijado (prioridad del usuario, 12-12-2026):** es la herramienta principal para sumar comentarios y visitas al perfil (hoy 0,05 % y 0,3 % de las vistas). Lleva dos partes, en 25 palabras o menos:
    - **Pregunta de respuesta corta:** sí o no, una cifra o una palabra, ligada al dilema del video. Ej.: «¿Aguantarías 125 años encerrado? ¿Sí o no?».
    - **Invitación al perfil:** otra reseña del canal del mismo género, sin pedir nada a cambio. Ej.: «En mi perfil hay otra de fantasmas con una regla todavía peor.». Solo se nombra un género o una regla que ya esté en el canal (revisa `peliculas-usadas.txt`).
