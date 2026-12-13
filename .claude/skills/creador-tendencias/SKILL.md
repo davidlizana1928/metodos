@@ -64,6 +64,7 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
 
 ## 0 b. Estilo aprobado y gustos del usuario
 
+- 💥 **Aprendizajes de blow-up (pedido del usuario, 13-12-2026).** Antes de las ideas (§3) y del guion (§4), lee `.claude/skills/creador-tendencias/aprendizajes-blowup.md` y aplica cada mejora aprobada que siga vigente: las **reglas** siempre; las **pruebas**, solo hasta su fecha de término. En `evaluacion.md` anota cuáles aplicaste. Ese archivo solo cambia con la aprobación del usuario, desde la skill `blow-up`.
 - 🎚️ **Estándar de detalle para toda obra (pedido del usuario, 09-12-2026).** El nivel del video de *Spider-Man: De regreso a casa* es el mínimo de cualquier película o serie, sea del género que sea. Siempre se mantiene:
   - una escena por frase, en el lugar que narra la voz, con su acción y su objeto;
   - cambio de cámara en cada frase (general, medio, primer plano, picado, contrapicado, lateral) y acercamientos o temblor en los picos de tensión;

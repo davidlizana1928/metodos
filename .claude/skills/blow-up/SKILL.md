@@ -1,98 +1,124 @@
 ---
 name: blow-up
 description: >-
-  Analiza UNA publicación concreta (TikTok, Reels o Shorts; link, MP4 o capturas
-  de estadísticas) y dice qué está fallando y qué mejorar: hashtags listos para
-  copiar, 3 fortalezas, 3 debilidades comparadas con lo que hacen los videos que
-  explotan, y las 3 acciones para el próximo video. Usar al pedir «blow up»,
-  «/blow-up <link>», «analiza esta publicación», «por qué no funcionó este video»,
-  «qué falla en este TikTok» o al pegar un link de un video propio pidiendo opinión.
+  Analiza UNA publicación de TikTok (propia de @resenascine o de otro creador) para
+  decir qué falla y qué mejorar: la compara con la mediana de los últimos 30 videos del
+  perfil, puntúa 8 ejes (nota 0-100) y entrega un .txt para copiar (mejoras, debilidades,
+  fortalezas, métricas, gancho reescrito, descripción y hashtags) y una ficha vertical
+  1080 x 1920. Después pregunta qué mejoras adoptar y las pasa a creador-tendencias.
+  Usar al pedir «blow up», «/blow-up», «analiza esta publicación», «por qué no funcionó
+  este video» o al adjuntar un video de TikTok pidiendo opinión.
 ---
 
 # Blow Up
 
-Diagnóstico de **una** publicación. No audita el canal entero (eso es `yt-audit`): mira un video, lo compara con lo que explota en su nicho y entrega un veredicto corto, como una tarjeta de app.
+Diagnóstico de **una** publicación a la vez. Los patrones del canal salen de juntar varios análisis, no de uno solo. Especificación acordada con el usuario el 13-12-2026.
 
 ## 0. Reglas
 
-- 🎯 **Una publicación por análisis.** Si llegan varias, analiza cada una por separado y al final di qué se repite.
-- 🔢 **Ningún número inventado.** Un porcentaje de retención, un segundo exacto o una tasa solo se dice si sale de `ficha.json`, de `canal.json` o de una captura del usuario. Sin dato: se describe el problema sin cifra («se cae a mitad del video»), nunca «pierdes 60 %».
-- 🆚 **Cada debilidad se compara.** Formato fijo: **lo que hace este video** → **lo que hacen los que explotan**. Las referencias salen de la §2, no de memoria.
-- 🧩 **Específico o nada.** «Buen ritmo» no es una fortaleza. «El corte cada 1,5 s en el primer acto mantiene la vista» sí.
-- ✂️ **Formato del usuario:** micro-párrafos, negritas, viñetas y emojis de anclaje. Sin tablas.
+- 🎯 **Un video por análisis.** Si llegan varios, uno tras otro, cada uno con su entrega.
+- ▶️ **Si el usuario lo pidió, se analiza.** Aunque el video haya rendido bien: lo que funcionó también se aprende. El veredicto dice si fue de baja tendencia o no.
+- 🔢 **Todo dato sale de las estadísticas:** las métricas públicas (`ficha.json`) o las capturas de TikTok Studio.
+  - Una cifra leída a ojo de una captura (por ejemplo, de la curva de retención) se permite, marcada **aprox.**
+  - Lo que no aparece en ninguna captura no se menciona. Nunca «pierdes 60 %» sin la captura que lo muestre.
+- 🆚 **Cada debilidad se compara:** «<lo que hace este video>; los que explotan <lo que hacen>». Las referencias salen de la §2, no de memoria.
+- 🧩 **Específico o nada.** «Buen ritmo» no sirve; «cambio de plano cada 1,5 s en el primer acto» sí.
+- 🧑‍🏫 **El usuario estudia el análisis antes de que pase a `creador-tendencias`.** Nada se adopta sin su respuesta (§6).
 
-## 1. Recoger la evidencia
+## 1. Qué pide la skill
 
-1. Pide lo que falte, en **una sola pregunta**: link o MP4, y si las tiene, capturas de las estadísticas (retención, tiempo medio de reproducción, % que vio completo, fuentes de tráfico). Si ya hay link, no preguntes: empieza.
-2. Corre el recolector:
+- ✅ **Obligatorio:** el MP4 del video, descargado de TikTok.
+- ✅ **Link del video:** da vistas, likes, comentarios, compartidos y guardados, y el perfil con que se compara.
+- ➕ **Capturas de TikTok Studio**, si es video propio: retención, tiempo medio, % que vio completo, fuentes de tráfico.
+- 🌐 **Videos de otros creadores:** MP4 y link; sin Studio. La ficha dice «sin datos de retención».
+
+Si falta el MP4 o el link, pídelos en **una sola pregunta**. Si ya están, no preguntes: empieza.
+
+## 2. Recoger la evidencia y las referencias
+
+1. Carpeta: `videos tiktok/blow-up/<AAAA-MM-DD>-<slug-del-video>/` (es `<carpeta>`).
+2. Corre:
    ```
-   python3 -I .claude/skills/blow-up/recoger.py "<link o ruta.mp4>" "videos tiktok/blow-up/<AAAA-MM-DD>-<slug>" --canal 30
+   python3 -I .claude/skills/blow-up/recoger.py "<video.mp4>" "<carpeta>" --link "<url>"
    ```
-   Deja `ficha.json`, `gancho.jpg`, `hoja.jpg`, `mitad.jpg`, `audio.wav` y, si pudo leer el perfil, `canal.json`.
-3. Transcribe: `npx hyperframes transcribe <carpeta>/audio.wav` (ver `media-use`). Si falla, trabaja con lo que se lee en pantalla y dilo.
-4. **Mira** las tres hojas de cuadros (Read sobre cada `.jpg`). Son tu única vista del video.
-5. Si TikTok bloquea la descarga, sigue con lo que entregue el usuario (MP4, capturas, guion). Si no hay video ni capturas, no hay análisis: pídelos.
+   - Compara contra la **mediana** de los últimos 30 videos del autor del link (sin link: @resenascine). El promedio queda solo como referencia, porque un viral lo infla.
+   - **Baja tendencia:** vistas bajo el **70 % de la mediana**. El corte se mueve solo a medida que el canal crece.
+   - Normaliza cada métrica como **«veces la mediana»**: vistas, y likes, comentarios, compartidos y guardados por vista.
+   - Deja `ficha.json`, `gancho.jpg` (0-3 s), `hoja.jpg` (un cuadro cada 2 s), `mitad.jpg` y `audio.wav`.
+3. Transcribe: `npx hyperframes transcribe "<carpeta>/audio.wav"` (ver `media-use`). Si falla, trabaja con el texto en pantalla y dilo en la evidencia.
+4. **Mira** las tres hojas de cuadros y cada captura de Studio (Read). De cada captura anota los datos con su fuente.
+5. **Referencias:** junta 3 a 5 videos del mismo tema o formato que explotaron (≥ 3 veces la mediana de su perfil): `videos tiktok/tendencias/`, `yt-viral` o búsqueda web (máx. 4). De cada uno, una línea: gancho, estructura, duración y cierre.
 
-## 2. Referencias: qué explota en el nicho
+## 3. Evaluar los 8 ejes (1 a 5, con evidencia)
 
-Antes de juzgar, junta **3 a 5 videos que explotaron** con el mismo tema o formato (misma película, mismo género, mismo tipo de reseña):
+Claves fijas, en este orden:
 
-- Los de `videos tiktok/tendencias/` y `yt-viral` (y `creador-tendencias/viral.py`) si hay datos recientes.
-- Si no, búsqueda web (máx. 4): «<tema> tiktok viral», «<película> reseña tiktok».
-- De cada uno anota en una línea: gancho de los 3 primeros segundos, estructura, duración y cierre.
+1. `tema` 🎬 **Selección del tema.** ¿La obra o el ángulo tiene demanda hoy (estreno, plataforma, fecha, tendencia)?
+2. `gancho` ⚡ **Gancho 0-3 s.** ¿Hay un detonante en el primer segundo? `gancho.jpg` y la primera frase; `yt-script/hookscore.py` si sirve.
+3. `estructura` 🧱 **Estructura y retención.** Bucle abierto que se cierra; qué pasa en `mitad.jpg`; dónde cae la curva de Studio.
+4. `ritmo` ✂️ **Ritmo de edición.** Cada cuántos segundos cambia el plano (`hoja.jpg`); tramos quietos.
+5. `voz` 🎙️ **Voz y narración.** Claridad, energía, si cada frase avanza.
+6. `visual` 🖼️ **Visual y texto en pantalla.** Legible al tamaño del feed, nada tapado por la interfaz.
+7. `cierre` 🔚 **Cierre y llamado.** Pide algo concreto y da una razón.
+8. `empaque` 📦 **Empaque.** Descripción, hashtags, portada y audio.
 
-Un video «explotó» si supera 3 veces o más la mediana de su propio perfil (criterio de `yt-viral`). Si no hay forma de medirlo, dilo.
+Cruza con las métricas normalizadas: muchas vistas y pocos guardados apunta al contenido; pocas vistas con buenas tasas apunta al gancho o al tema.
 
-## 3. Evaluar en 8 ejes
+**Nota 0-100:** la calcula `entregar.mjs` con el promedio de los 8 ejes (1 = 0, 5 = 100).
 
-Puntúa cada eje de 1 a 5 con **una evidencia** (un cuadro, una frase de la transcripción o un número de la ficha):
+## 4. Escribir `analisis.json`
 
-1. 🎬 **Selección del tema.** ¿La obra o el ángulo tiene demanda ahora (estreno, plataforma, aniversario, tendencia)? ¿O es random?
-2. ⚡ **Gancho 0-3 s.** ¿Hay **detonante**: algo que pasa, una promesa o una tensión en el primer segundo? Mira `gancho.jpg` y la primera frase. Puntúa con `yt-script/hookscore.py` si sirve.
-3. 🧱 **Estructura y retención.** ¿Hay un **bucle abierto** que se cierra al final? ¿Qué pasa en `mitad.jpg`: hay giro, dato nuevo o pregunta, o se repite?
-4. ✂️ **Ritmo de edición.** Cada cuántos segundos cambia el plano (cuenta en `hoja.jpg`). ¿Hay tramos quietos?
-5. 🎙️ **Voz y narración.** Claridad, energía, si suena humana o plana, si cada frase avanza.
-6. 🖼️ **Visual y texto en pantalla.** Legible al tamaño del feed, contraste, subtítulos, nada tapado por la interfaz de TikTok.
-7. 🔚 **Cierre y llamado.** ¿Pide algo concreto (comentar, guardar, seguir) y da una razón?
-8. 📦 **Empaque.** Descripción, hashtags, portada y audio. ¿Se encuentra por búsqueda?
+- **Debilidades:** los 3 ejes más bajos que más pesan (tema > gancho > estructura > el resto).
+- **Fortalezas:** los 3 ejes más altos, cada una con **por qué funciona**.
+- **Mejoras:** una por debilidad, aplicable en el próximo video. Si falla el gancho, reescríbelo; si falla la estructura, da el esqueleto con segundos.
 
-Si hay `canal.json` o tasas en `ficha.json`, úsalas para ordenar: muchas vistas y pocos guardados apunta al contenido; pocas vistas con buena tasa apunta al gancho o al tema.
+```json
+{
+  "video": "Reseña de Interestelar",
+  "fecha": "AAAA-MM-DD",
+  "propio": true,
+  "veredicto": "La causa principal, en una frase",
+  "mejoras": ["…", "…", "…"],
+  "debilidades": [{"eje": "gancho", "texto": "Tu primer segundo …; los que explotan …"}],
+  "fortalezas": [{"eje": "voz", "texto": "… : genera proximidad"}],
+  "ejes": {"tema": {"nota": 2, "evidencia": "…"}, "gancho": {"nota": 2, "evidencia": "gancho.jpg: …"}},
+  "estudio": [{"dato": "≈ 38 % sigue viendo en el segundo 30", "aprox": true, "fuente": "captura retención"}],
+  "pegar": {"gancho": "…", "descripcion": "…", "hashtags": ["#fyp", "…"]}
+}
+```
 
-## 4. Elegir qué decir
-
-- **Fortalezas:** los 3 ejes con mejor puntaje. Cada una dice qué hace bien y **por qué funciona** («genera proximidad», «baja la barrera de entrada»).
-- **Debilidades:** los 3 ejes con peor puntaje que más pesan. Orden de peso: tema > gancho > estructura > el resto.
-- **Mejoras:** una acción por debilidad, aplicable en el próximo video. Si la debilidad es el gancho, **reescribe el gancho** de este video. Si es la estructura, da el esqueleto con segundos.
+- Exactamente 3 mejoras, 3 debilidades y 3 fortalezas; los 8 ejes completos.
+- `estudio` va vacío si no hay capturas. Cada dato lleva su `fuente`.
+- Hashtags: 5, respetando los fijos del canal (`creador-tendencias` §4 c) en videos propios.
 
 ## 5. Entregar
 
-En el chat, en este orden y con este formato:
-
 ```
-💥 **Veredicto:** <una frase: la causa principal de por qué no explotó (o por qué sí)>
-
-#️⃣ **Hashtags**
-#tag1 #tag2 #tag3 #tag4 #tag5
-
-✅ **Fortalezas**
-- **<qué>**: <por qué funciona>
-- ...
-- ...
-
-❗ **Debilidades**
-- **<lo que hace este video>**, los que explotan <lo que hacen y este no>
-- ...
-- ...
-
-🚀 **Qué mejorar en el próximo**
-1. <acción concreta>
-2. <acción concreta>
-3. <acción concreta>
-
-📊 **Datos usados:** <vistas, tasas, veces la mediana, retención; o «sin estadísticas, análisis visual»>
+node .claude/skills/blow-up/entregar.mjs "<carpeta>"
 ```
 
-- **Hashtags:** 5, mezclando nicho, tema concreto y uno amplio. Respeta los fijos del canal si existen (ver `creador-tendencias` §4 c).
-- Guarda el mismo texto en `<carpeta>/analisis.md`, con los 8 puntajes y las referencias de la §2 debajo.
-- Agrega las 3 mejoras, con fecha y video, a `videos tiktok/blow-up/aprendizajes.md`: así `creador-tendencias` y `guion-pelicula` pueden leerlas antes del próximo guion.
-- No subas a git las carpetas de análisis ni los videos: son registros, no parte de la skill.
+- Valida el análisis (se detiene si falta algo o si hay un porcentaje sin estadísticas).
+- Calcula la nota y registra el análisis en `videos tiktok/blow-up/historial.json`.
+- 🔁 **Patrón:** si una debilidad de este video ya apareció en **3 o más** análisis de videos propios, la ficha y el `.txt` lo marcan. Los videos de otros creadores no cuentan.
+- Escribe `analisis.txt` en este orden: veredicto y nota, patrón, 🚀 mejoras, ❗ debilidades, ✅ fortalezas, 📊 los 8 ejes, 📈 métricas y 📋 textos para pegar.
+- Escribe `ficha.png` (1080 x 1920) con el mismo orden, los ejes en barras y sin los textos para pegar.
+
+Mira `ficha.png` (Read) antes de enviarla: si algo se corta o se pisa, acorta las frases y vuelve a correr.
+
+Envía al usuario **los dos archivos** (SendUserFile, o la ruta si no hay) y, en el chat, solo el veredicto, la nota y las 3 mejoras.
+
+No subas a git la carpeta del análisis, el historial ni los videos: son registros, no parte de la skill.
+
+## 6. Después de la entrega: qué mejoras adoptar
+
+Justo después de entregar, pregunta con el formato de `grilling` (una pregunta por mejora, con tu recomendación):
+
+1. ¿Se adopta esta mejora? (sí / no / cambiarla)
+2. ¿Es **regla** fija o **prueba**? Si es prueba, ¿hasta qué fecha?
+3. ¿Desde cuándo rige?
+
+Con las respuestas:
+
+- Escribe las aprobadas en `.claude/skills/creador-tendencias/aprendizajes-blowup.md`, con el formato de ese archivo. `creador-tendencias` lo lee antes de cada idea y guion (§0 b).
+- Súbelo a `main` por pull request (regla del repositorio), solo con ese archivo.
+- Si el usuario dice «después» o no responde, no se escribe nada.
