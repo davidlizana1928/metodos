@@ -65,3 +65,6 @@ revisión visual: ok
 - Descripción: ¿Dejarías a quien amas en 30 segundos por 12 millones? 💰 Una de las películas recomendadas de robos, la que inspiró a los juegos de golpes: un ladrón con una regla, un detective obsesionado y un café que nadie olvida. Heat (1995), conocida en Chile como Fuego contra fuego, con Neil McCauley y Vincent Hanna.
 - Hashtags: #fyp #heat #movies #recommendations #crimen
 - Comentario fijado: ¿Tú lo dejarías todo en 30 segundos? ¿Sí o no? 🚨 En mi perfil hay más películas recomendadas.
+
+## Revisión del MP4
+- Hoja cada 2 s: sin caras tapadas; la tarjeta del título HEAT se lee con los personajes a los costados. Duración 79,6 s.
