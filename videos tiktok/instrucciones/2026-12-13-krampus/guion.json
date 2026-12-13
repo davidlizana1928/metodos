@@ -9,7 +9,7 @@
   "acento": "#f2c14e"
  },
  "reparto": {
-  "nino": "nino pelo=rizado colorPelo=castano piel=#e8c4a0 chaleco=#2e6a3a ropa=#c8282a pantalon=#3a3a48 gorro=#c8282a",
+  "nino": "nino pelo=rizado colorPelo=castano piel=#e8c4a0 chaleco=#2e6a3a ropa=#c8282a pantalon=#3a3a48",
   "abuela": "anciana colorPelo=blanco piel=#e6c8a8 lentes saco=#5a3a4a ropa=#e8dcc8 panuelo=#2e6a3a",
   "papa": "hombre pelo=corto colorPelo=castano piel=#e8c4a0 barba saco=#3a4a5a ropa=#d8d0c0",
   "mama": "mujer pelo=largo colorPelo=rubio piel=#ecc8a8 ropa=#8a2a3a",
@@ -252,7 +252,7 @@
    "kicker": "IMAGINA QUE…",
    "promesa": true,
    "inserto": "mensaje Esa carta",
-   "escena": "comedor noche extras2 | nino:parado:enojo@-0.4, tio:hablar:feliz@0.5 | mesa@0.1 | medio",
+   "escena": "comedor noche extras2 | nino:parado:enojo@0.1, tio:hablar:feliz@-0.55 | mesa@0.1 | medio",
    "ve": {
     "familia": "tio",
     "carta": "nino",
@@ -351,7 +351,7 @@
    "texto": "Entonces tu abuela rompe su silencio: de pequeña, vio a esa criatura llevarse a su pueblo.",
    "clave": "SU PUEBLO",
    "inserto": "documento Su pueblo",
-   "escena": "villa noche nieve | abuela:hablar:triste@-0.4, krampus:caminar:enojo@1.3~0.7 | | general",
+   "escena": "villa noche nieve | abuela:hablar:triste@0.05, krampus:caminar:enojo@-1.3~-0.6 | | general",
    "ve": {
     "abuela": "abuela",
     "pueblo": "villa",
@@ -362,7 +362,7 @@
    "texto": "Tiene cuernos de cabra, pezuñas, garras y una máscara con barba.",
    "clave": "CUERNOS",
    "inserto": "mensaje Cuernos, pezuñas, garras",
-   "escena": "villa noche nieve | krampus:caminar:enojo@1.3~0.3 | | contrapicado temblor",
+   "escena": "villa noche nieve | krampus:caminar:enojo@1.3~0.1 | | general temblor",
    "ve": {
     "cuernos": "krampus",
     "pezuñas": "krampus",
@@ -393,7 +393,7 @@
   {
    "texto": "Y justo cuando algo se mueve dentro de la chimenea…",
    "clave": "LA CHIMENEA",
-   "escena": "sala noche | nino:miedo:sorpresa@-0.4, abuela:parado:miedo@0.5 | chimenea@0.6, sombra@0.6+ | acercar",
+   "escena": "sala noche | nino:miedo:sorpresa@-0.35, abuela:parado:miedo@0.3 | chimenea@0.6, sombra@0.6+ | acercar",
    "ve": {
     "chimenea": "chimenea",
     "mueve": "chimenea",
@@ -403,7 +403,7 @@
   {
    "texto": "Krampus: terror navideño donde los regalos son la trampa.",
    "titulo": true,
-   "escena": "villa noche nieve | krampus:caminar:neutral@1.2~0.2 | | general"
+   "escena": "villa noche nieve | krampus:parado:neutral@0 | | general"
   },
   {
    "texto": "Envíasela a ese amigo que odia las fiestas en familia.",
