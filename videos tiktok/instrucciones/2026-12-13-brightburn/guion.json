@@ -1,0 +1,429 @@
+{
+ "titulo": "Brightburn",
+ "anio": 2019,
+ "tipo": "película",
+ "animo": "terror",
+ "paleta": {
+  "a": "#1c2236",
+  "b": "#9a1e1e",
+  "acento": "#f2b84a"
+ },
+ "reparto": {
+  "mama": "mujer pelo=largo colorPelo=rubio piel=#f0cfb0 ropa=#6a8ab0 pantalon=#3a4a6a",
+  "papa": "hombre pelo=corto colorPelo=castano piel=#e8c4a0 barba gorra=#3a4a3a ropa=#9a3a2a pantalon=#4a4030",
+  "hijo": "nino pelo=corto colorPelo=#6a4a2e piel=#ecd0b4 saco=#3a5a8a ropa=#d8d4c8 pantalon=#2e3440",
+  "policia": "hombre pelo=corto colorPelo=gris piel=#8a5a3a placa ropa=#b89a6a pantalon=#4a4030",
+  "enmascarado": "nino ficticio piel=#ecd0b4 mascara=#5a2420 brillo=#ff2a1a capa=#9a1a1a aura=#ff3a1a ropa=#2a2a32 pantalon=#2a2a32"
+ },
+ "firma": {
+  "paleta": "dorado de granja de Kansas, azul de noche y el rojo de la nave",
+  "lugares": [
+   "prado",
+   "bosque",
+   "sala"
+  ],
+  "personajes": [
+   "mama",
+   "hijo",
+   "enmascarado"
+  ],
+  "objetos": [
+   "restos",
+   "maizal"
+  ],
+  "escenas": [
+   {
+    "frase": 3,
+    "momento": "la nave estrellada en el bosque con un bebé dentro"
+   },
+   {
+    "frase": 9,
+    "momento": "la mano en las cuchillas de la cortadora, que se rompen"
+   },
+   {
+    "frase": 10,
+    "momento": "el niño flotando junto a la nave escondida, repitiendo su idioma"
+   },
+   {
+    "frase": 13,
+    "momento": "el símbolo de dos letras en el cuaderno"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     2,
+     3,
+     4
+    ],
+    "momento": "la explosión en el bosque, la nave con el bebé y la adopción en secreto"
+   },
+   {
+    "frases": [
+     8,
+     9
+    ],
+    "momento": "la cortadora lanzada y las cuchillas que se rompen en su mano"
+   },
+   {
+    "frases": [
+     10,
+     11
+    ],
+    "momento": "el niño flota junto a la nave y la madre le cuenta la verdad"
+   }
+  ],
+  "tema": "criar a un hijo con poderes sin saber si es bueno",
+  "spoilers": [
+   "a quién ataca en el pueblo",
+   "qué pasa con el padre en el bosque",
+   "qué hace la madre con el metal de la nave",
+   "el final con el avión"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: una pareja de Kansas que no puede tener hijos ve caer una nave en el bosque, encuentra un bebé y lo adopta; esconde la nave en el granero. Doce años después el niño descubre su fuerza.",
+    "Acto 2: la nave lo llama de noche, la madre lo ve flotando y le cuenta la verdad; él descifra el mensaje (tomar el mundo), dibuja un símbolo y empieza a atacar a quienes lo enojan; la policía encuentra el símbolo.",
+    "Acto 3 y final (uso interno, nunca en la voz): mata al padre y a la policía, la madre intenta herirlo con un trozo de la nave, él la lleva al cielo y la deja caer; un avión se estrella en la granja y él aparece en las noticias de otros desastres."
+   ],
+   "hitos": [
+    {
+     "hito": "la explosión en el bosque y la nave con el bebé",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "la adopción y la nave escondida",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "la nave lo llama de noche",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "la cortadora y las cuchillas rotas",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "flota junto a la nave y la madre le cuenta la verdad",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "el símbolo en el cuaderno y en el restaurante",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14
+     ]
+    },
+    {
+     "hito": "el enmascarado llega volando a la casa",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "a quién ataca en el pueblo",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final en el cielo y el avión",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "mama": "Madre adoptiva de pelo rubio largo y camisa azul; no podía tener hijos y defiende a su hijo hasta el final.",
+    "hijo": "Niño de doce años de pelo castaño corto y sudadera azul, buen alumno y callado, que descubre fuerza, vuelo y que nada lo hiere.",
+    "enmascarado": "El mismo niño con capa roja hecha de una manta, máscara de tela con boca cosida y ojos que brillan rojos.",
+    "papa": "Padre granjero con barba, gorra y camisa roja a cuadros, que empieza a sospechar de su hijo."
+   },
+   "palabras_spoiler": [
+    "avión",
+    "rifle",
+    "cacería",
+    "estratosfera",
+    "toma el mundo"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Brightburn",
+    "https://www.joblo.com/brightburn-clip-puts-its-hand-in-a-lawnmower/",
+    "https://www.theringer.com/movies/2019/5/28/18642448/brightburn-movie-superhero-story-elizabeth-burns-david-yarovesky"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "terror",
+    "superhéroes"
+   ],
+   "tono": "terror de origen de superhéroe al revés, frío y creciente",
+   "gancho": "yt-script",
+   "por_que": "es el origen del héroe venido del cielo contado como terror: granja dorada de día que se vuelve noche azul con brillo rojo, contrapicados y temblor cuando aparece el poder"
+  },
+  "ambiente": {
+   "prado": {
+    "luz": "dorada de tarde en la granja; de noche, azul con el brillo rojo de la nave",
+    "clima": "campo abierto con viento en el maizal",
+    "color": "dorado, verde y rojo"
+   },
+   "bosque": {
+    "luz": "noche con el fuego de la explosión",
+    "clima": "humo entre los árboles",
+    "color": "azul noche y naranja"
+   },
+   "sala": {
+    "luz": "lámparas tenues de casa de campo",
+    "clima": "encierro tenso",
+    "color": "madera, azul y sombras"
+   }
+  },
+  "caracterizacion": {
+   "mama": {
+    "ambiente": "prado",
+    "rasgos_en_escena": "pelo rubio largo y camisa azul de granja, siempre cerca de su hijo"
+   },
+   "hijo": {
+    "ambiente": "prado",
+    "rasgos_en_escena": "sudadera azul y pelo castaño, caminando dormido hacia la nave"
+   },
+   "enmascarado": {
+    "ambiente": "prado",
+    "rasgos_en_escena": "capa roja y máscara de tela con ojos rojos, flotando de noche sobre la granja"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Doce años después de adoptarlo, descubres que tu hijo cayó del cielo.",
+   "clave": "12 AÑOS",
+   "promesa": true,
+   "inserto": "dato 12 años",
+   "escena": "prado tarde | mama:sorpresa:sorpresa@-0.35, hijo:caminar:neutral@-1.3~0.1> | maizal@0.6, nubes | general>primer_plano",
+   "ve": {
+    "hijo": "hijo",
+    "cielo": "nubes",
+    "descubres": "mama"
+   }
+  },
+  {
+   "texto": "Imagina que no podías tener hijos y una noche ves una explosión en el bosque.",
+   "clave": "EXPLOSIÓN",
+   "kicker": "IMAGINA QUE…",
+   "promesa": true,
+   "escena": "bosque noche | mama:caminar:miedo@-1.3~-0.3>, papa:parado:sorpresa@-0.8 | incendio@0.6+ | general",
+   "ve": {
+    "explosión": "incendio",
+    "bosque": "bosque",
+    "ves": "mama"
+   }
+  },
+  {
+   "texto": "Entre los árboles encuentras una cápsula humeante y, dentro, un bebé.",
+   "clave": "UN BEBÉ",
+   "promesa": true,
+   "inserto": "foto Un bebé",
+   "escena": "bosque noche | mama:caminar:sorpresa@-1.2~-0.35>, papa:parado:sorpresa@-1.0 | restos@0.1+ | general>primer_plano",
+   "ve": {
+    "cápsula": "restos",
+    "bebé": "inserto",
+    "árboles": "bosque"
+   }
+  },
+  {
+   "texto": "Lo adoptas sin que nadie sepa y guardas su secreto bajo llave en tu granja.",
+   "clave": "EN SECRETO",
+   "promesa": true,
+   "inserto": "documento NADIE SABE",
+   "escena": "prado dia | mama:caminar:decidido@-1.3~-0.5>, papa:parado:neutral@-1.05 | restos@0.1, nubes | general",
+   "ve": {
+    "secreto": "restos",
+    "granja": "prado",
+    "adoptas": "mama"
+   }
+  },
+  {
+   "texto": "Por eso tu hijo crece feliz, buen alumno en la escuela, sin saber su origen.",
+   "clave": "BUEN ALUMNO",
+   "escena": "aula dia extras3 | hijo:caminar:feliz@-1.2~0> | | general",
+   "ve": {
+    "hijo": "hijo",
+    "alumno": "aula",
+    "feliz": "hijo"
+   }
+  },
+  {
+   "texto": "Pero al cumplir doce años, la cápsula escondida en la granja empieza a llamarlo.",
+   "clave": "LA CÁPSULA",
+   "kicker": "EL DETONANTE",
+   "inserto": "mensaje La cápsula llama",
+   "escena": "prado noche | hijo:caminar:neutral@-1.2~-0.35>, | restos@0.1+, luces | general>primer_plano",
+   "ve": {
+    "doce": "hijo",
+    "cápsula": "restos",
+    "granja": "prado"
+   }
+  },
+  {
+   "texto": "Tú lo ves caminar dormido hacia la granja, como si alguien le hablara.",
+   "clave": "DORMIDO",
+   "escena": "prado noche | hijo:caminar:neutral@-0.5~0.7>, mama:sorpresa:miedo@-0.9 | maizal@0.4 | lateral",
+   "ve": {
+    "caminar": "recorrido",
+    "granja": "prado",
+    "ves": "mama"
+   }
+  },
+  {
+   "texto": "Una tarde, tira de la cortadora de césped y la lanza al otro lado del patio.",
+   "clave": "CORTADORA",
+   "inserto": "foto La cortadora",
+   "escena": "prado tarde | hijo:pelear:decidido@-0.3, | nubes, pajaros+ | general>medio temblor",
+   "ve": {
+    "cortadora": "inserto",
+    "patio": "prado",
+    "lanza": "hijo"
+   }
+  },
+  {
+   "texto": "Frente a ti, mete la mano en las cuchillas y las cuchillas se rompen.",
+   "clave": "CUCHILLAS",
+   "inserto": "lista Mano intacta;Cuchillas rotas",
+   "escena": "prado tarde | hijo:agachado:neutral@-0.3, mama:sorpresa:miedo@-0.9 | nubes | general>primer_plano",
+   "ve": {
+    "mano": "hijo",
+    "cuchillas": "inserto",
+    "rompen": "inserto"
+   }
+  },
+  {
+   "texto": "Lo peor: una noche lo encuentras flotando junto a la cápsula, repitiendo palabras extrañas.",
+   "clave": "FLOTANDO",
+   "kicker": "LO PEOR",
+   "inserto": "mensaje Palabras extrañas",
+   "escena": "prado noche | hijo:flotar:neutral@-0.3, mama:miedo:miedo@-0.9 | restos@0.1, luces+ | general>primer_plano temblor",
+   "ve": {
+    "flotando": "hijo",
+    "cápsula": "restos",
+    "encuentras": "mama"
+   }
+  },
+  {
+   "texto": "Entonces, en casa, le cuentas la verdad, y él grita que te odia.",
+   "clave": "LA VERDAD",
+   "escena": "sala noche | mama:hablar:triste@-0.4, hijo:correr:enojo@0.2~1.4> | | medio>primer_plano",
+   "ve": {
+    "cuentas": "mama",
+    "grita": "hijo",
+    "odia": "hijo"
+   }
+  },
+  {
+   "texto": "Todo vuelve a esa noche en que algo cayó del cielo sobre el bosque.",
+   "estribillo": true,
+   "clave": "DEL CIELO",
+   "escena": "bosque noche | mama:caminar:triste@-1.2~-0.2> | restos@0.4 | general",
+   "ve": {
+    "noche": "bosque",
+    "cielo": "restos",
+    "bosque": "bosque"
+   }
+  },
+  {
+   "texto": "Desde ahí, en su habitación, dibuja en un cuaderno un símbolo de dos letras.",
+   "clave": "SÍMBOLO",
+   "inserto": "documento SÍMBOLO",
+   "escena": "dormitorio noche | hijo:sentado:enojo@-0.3 | mesa@-0.3 | picado",
+   "ve": {
+    "dibuja": "hijo",
+    "cuaderno": "inserto",
+    "habitación": "dormitorio"
+   }
+  },
+  {
+   "texto": "Mientras tanto, la policía encuentra ese símbolo en las ventanas de un restaurante.",
+   "clave": "LA POLICÍA",
+   "inserto": "titular Símbolo en un restaurante",
+   "escena": "bar dia extras2 | policia:caminar:sorpresa@-1.2~-0.3> | | lateral",
+   "ve": {
+    "policía": "policia",
+    "restaurante": "bar",
+    "símbolo": "inserto"
+   }
+  },
+  {
+   "texto": "Además, tu esposo sospecha que nada en este mundo puede herirlo.",
+   "clave": "NADA LO HIERE",
+   "kicker": "EL PROBLEMA",
+   "escena": "sala noche | papa:caminar:enojo@-1.2~-0.2>, mama:parado:miedo@0.5 | | general>primer_plano",
+   "ve": {
+    "esposo": "papa",
+    "sospecha": "papa"
+   }
+  },
+  {
+   "texto": "Y justo cuando oyes que algo baja volando sobre tu casa…",
+   "clave": "ALGO VUELA",
+   "escena": "sala noche | mama:miedo:miedo@-0.3 | sombra@0.6+ | contrapicado temblor",
+   "ve": {
+    "volando": "sombra",
+    "casa": "sala",
+    "oyes": "mama"
+   }
+  },
+  {
+   "texto": "Brightburn: terror de superhéroes donde el niño del cielo no viene a salvarte.",
+   "titulo": true,
+   "escena": "prado noche | enmascarado:flotar:neutral@0 | | general"
+  },
+  {
+   "texto": "Envíasela a ese amigo que siempre quiso tener superpoderes.",
+   "compartir": true,
+   "escena": "calle dia extras2 | papa:telefono:feliz@-1.2~-0.3>, enmascarado:flotar:neutral@0.3 | | medio",
+   "ve": {
+    "envíasela": "papa",
+    "amigo": "papa",
+    "superpoderes": "enmascarado"
+   }
+  },
+  {
+   "texto": "¿Seguirías protegiendo a tu hijo de doce años si nada pudiera herirlo?",
+   "clave": "¿SEGUIRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "prado tarde | mama:caminar:decidido@-1.2~-0.3>, hijo:parado:neutral@0.4 | maizal@0.7 | general>primer_plano",
+   "ve": {
+    "hijo": "hijo",
+    "protegiendo": "mama",
+    "doce": "hijo"
+   }
+  }
+ ]
+}

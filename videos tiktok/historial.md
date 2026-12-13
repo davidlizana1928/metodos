@@ -31,3 +31,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 - 2026-12-12 · Top Gun: Maverick (2022) · acción/drama · rehecha, máximo detalle · cifra primero (36 años), bucle en la pregunta final · 65,6 s · tarea 7:46
 - 2026-12-13 · Krampus (2015) · terror navideño · encargo del usuario · cifra primero (3 días), bucle con «Santa» en la pregunta final · 71,4 s · tarea 5:46 · promedio de cuadros 9,0
 2026-12-13 · 06:20 · fijo · Interestelar (2014) · una hora en el planeta son siete años para tus hijos (historia completa, cierre en bucle) · pedido del usuario + La Odisea del mismo director en Chile
+- 2026-12-13 · Brightburn (2019) · terror de superhéroes · encargo del usuario · cifra primero (12 años), «tú» = la madre, bucle con «doce» en la pregunta final · 78,7 s · tarea 6:46 · promedio de cuadros 8,5
