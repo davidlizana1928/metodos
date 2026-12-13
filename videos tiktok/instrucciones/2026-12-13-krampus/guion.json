@@ -252,7 +252,7 @@
    "kicker": "IMAGINA QUE…",
    "promesa": true,
    "inserto": "mensaje Esa carta",
-   "escena": "comedor noche extras2 | nino:parado:enojo@0.1, tio:hablar:feliz@-0.55 | mesa@0.1 | medio",
+   "escena": "comedor noche extras2 | nino:parado:enojo@0.15, tio:hablar:feliz@-0.45 | mesa@0.1 | general",
    "ve": {
     "familia": "tio",
     "carta": "nino",
@@ -340,7 +340,7 @@
   {
    "texto": "Mientras tanto, en la mesa, unas galletas de jengibre se mueven solas.",
    "clave": "GALLETAS",
-   "escena": "comedor noche | mama:parado:miedo@0.5, nino:parado:sorpresa@-0.5, galleta:caminar:feliz@-0.1~0.2 | mesa@0 | medio",
+   "escena": "comedor noche | nino:parado:sorpresa@-0.45, mama:parado:miedo@0.05, galleta:caminar:feliz@0.95~0.6 | mesa@-0.3 | general",
    "ve": {
     "mesa": "mesa",
     "galletas": "galleta",
@@ -403,7 +403,7 @@
   {
    "texto": "Krampus: terror navideño donde los regalos son la trampa.",
    "titulo": true,
-   "escena": "villa noche nieve | krampus:parado:neutral@0 | | general"
+   "escena": "villa noche | krampus:parado:neutral@0 | | general"
   },
   {
    "texto": "Envíasela a ese amigo que odia las fiestas en familia.",
