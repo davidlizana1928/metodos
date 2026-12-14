@@ -1,0 +1,400 @@
+{
+ "titulo": "El hoyo",
+ "anio": 2019,
+ "tipo": "película",
+ "animo": "terror",
+ "paleta": {
+  "a": "#1c1a26",
+  "b": "#c04a2a",
+  "acento": "#ffb04a"
+ },
+ "reparto": {
+  "hombre": "hombre pelo=rizado colorPelo=#6a4a30 piel=#e8c4a0 ropa=#e0742a pantalon=#e0742a zapatos=#2a2a2e",
+  "compañero": "hombre pelo=corto colorPelo=gris piel=#d8a880 barba ropa=#7a7a82 pantalon=#5a5a60",
+  "mujer": "mujer pelo=largo colorPelo=rubio piel=#e8c4a0 ropa=#6a6a72 pantalon=#4a4a52"
+ },
+ "firma": {
+  "paleta": "gris de hormigón de la torre, naranja de presidio y dorado de banquete",
+  "lugares": [
+   "sotano",
+   "comedor",
+   "boveda"
+  ],
+  "personajes": [
+   "hombre",
+   "compañero",
+   "mujer"
+  ],
+  "objetos": [
+   "reloj",
+   "mesa"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el preso que cambia de nivel cada mes en la celda"
+   },
+   {
+    "frase": 3,
+    "momento": "el reloj que marca los dos minutos para comer"
+   },
+   {
+    "frase": 10,
+    "momento": "la mujer que baja al pozo a buscar a alguien"
+   },
+   {
+    "frase": 14,
+    "momento": "el banquete que se detiene en el nivel del protagonista"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2,
+     3
+    ],
+    "momento": "el cambio mensual de nivel y los dos minutos para comer"
+   },
+   {
+    "frases": [
+     5,
+     6,
+     7
+    ],
+    "momento": "quien come de más arriba deja hambre abajo y el bocado guardado mata"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12
+    ],
+    "momento": "la mujer que busca a su hija y la plataforma que se vacía"
+   }
+  ],
+  "tema": "la desigualdad: quien come de más arriba deja sin nada a quien está abajo",
+  "spoilers": [
+   "el mensaje que lleva la niña del fondo",
+   "el canibalismo del compañero",
+   "el final en el fondo del pozo"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en una torre de celdas, cada mes cambian a los presos de piso; una plataforma baja con comida y se detiene dos minutos en cada nivel. Goreng acepta seis meses a cambio de un diploma y despierta en un sótano.",
+    "Acto 2: quien come de más arriba deja sin nada a los de abajo; los presos se atacan por el alimento; una mujer baja al pozo buscando a alguien; Goreng y su compañero deciden racionar la comida y bajar con la plataforma.",
+    "Acto 3 y final (uso interno, nunca en la voz): el compañero muere, Goreng y una niña llegan al fondo, y él decide no volver a subir porque el mensaje no necesita portador."
+   ],
+   "hitos": [
+    {
+     "hito": "cambio mensual de nivel y dos minutos para comer",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      3
+     ]
+    },
+    {
+     "hito": "seis meses a cambio de un diploma",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "quien come de más arriba deja hambre abajo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el bocado guardado y el calor de la celda",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "la mujer que busca a alguien en el pozo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "racionar la comida y bajar con la plataforma",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "el banquete que se detiene en tu nivel",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el mensaje de la niña",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el canibalismo del compañero",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "hombre": "Preso de pelo castaño corto y mono naranja, que acepta seis meses a cambio de un diploma y sueña con salir.",
+    "compañero": "Compañero de celda de pelo gris y barba, con ropa gris, que come a escondidas y cree que el piso de arriba es el dueño de todo.",
+    "mujer": "Mujer de pelo castaño largo que baja al pozo cada mes buscando a alguien."
+   },
+   "palabras_spoiler": [
+    "canibal",
+    "canibalismo",
+    "portador",
+    "Trimagasi",
+    "Goreng",
+    "Baharat",
+    "Miharu"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/The_Platform_(film)",
+    "https://www.justwatch.com/cl/pelicula/el-hoyo"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "terror",
+    "ciencia ficcion"
+   ],
+   "tono": "distopía vertical de hambre y reglas que matan, con temblor en los picos",
+   "gancho": "yt-script",
+   "por_que": "es una distopía de terror: celdas grises y de noche con luces frías, mesa dorada que contrasta, contrapicado y temblor cuando la comida desaparece"
+  },
+  "ambiente": {
+   "sotano": {
+    "luz": "fría de celda, luces que parpadean",
+    "clima": "encierro de hormigón",
+    "color": "gris, naranja de presidio"
+   },
+   "comedor": {
+    "luz": "dorada de banquete",
+    "clima": "abundancia que se acaba",
+    "color": "dorado y rojo"
+   },
+   "boveda": {
+    "luz": "fría y roja de alarma",
+    "clima": "pozo vertical de hormigón",
+    "color": "gris y rojo"
+   }
+  },
+  "caracterizacion": {
+   "hombre": {
+    "ambiente": "sotano",
+    "rasgos_en_escena": "mono naranja de presidio y pelo castaño corto, sentado en la celda"
+   },
+   "compañero": {
+    "ambiente": "comedor",
+    "rasgos_en_escena": "ropa gris y barba, comiendo del banquete"
+   },
+   "mujer": {
+    "ambiente": "boveda",
+    "rasgos_en_escena": "pelo castaño largo y ropa gris, bajando al pozo"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Dos minutos para comer: esa es la regla de la torre.",
+   "clave": "REGLA",
+   "promesa": true,
+   "inserto": "dato 2 minutos",
+   "escena": "sotano noche | hombre:parado:neutral@-0.3 | reloj@0.7 | general>primer_plano",
+   "ve": {
+    "minutos": "reloj",
+    "torre": "sotano"
+   }
+  },
+  {
+   "texto": "Imagina que despiertas en un sótano, y cada mes te cambian de piso.",
+   "clave": "CADA MES",
+   "kicker": "IMAGINA QUE…",
+   "promesa": true,
+   "escena": "sotano noche | hombre:parado:sorpresa@-0.2, compañero:sentado:neutral@0.7 | luces | general",
+   "ve": {
+    "sótano": "sotano",
+    "despiertas": "hombre",
+    "piso": "sotano"
+   }
+  },
+  {
+   "texto": "Entonces tienes solo dos minutos para comer, porque la plataforma no espera.",
+   "clave": "2 MINUTOS",
+   "promesa": true,
+   "inserto": "dato 2 minutos",
+   "escena": "sotano dia | hombre:caminar:decidido@-1.2~-0.3> | reloj@0.8, luces | general>primer_plano",
+   "ve": {
+    "minutos": "reloj",
+    "plataforma": "luces"
+   }
+  },
+  {
+   "texto": "Pero un día aceptas seis meses por un diploma, sin saber lo que te espera.",
+   "clave": "SEIS MESES",
+   "promesa": true,
+   "inserto": "documento Seis meses",
+   "escena": "comedor dia | hombre:hablar:neutral@-0.25, compañero:parado:feliz@-0.85 | mesa@0.5 | medio",
+   "ve": {
+    "diploma": "inserto",
+    "meses": "inserto",
+    "espera": "hombre"
+   }
+  },
+  {
+   "texto": "Mientras tanto, quien come de más arriba deja sin hambre a los de abajo.",
+   "clave": "HAMBRE",
+   "kicker": "EL PROBLEMA",
+   "inserto": "lista Banquetes;Hambre",
+   "escena": "comedor dia extras3 | hombre:parado:enojo@-0.85, compañero:sentado:feliz@-0.4 | mesa@0.0 | lateral",
+   "ve": {
+    "come": "compañero",
+    "hambre": "inserto",
+    "arriba": "mesa"
+   }
+  },
+  {
+   "texto": "Y si guardas un bocado para mañana, el calor de la celda te mata.",
+   "clave": "GUARDAR",
+   "kicker": "LO PEOR",
+   "inserto": "mensaje Guardas un bocado",
+   "escena": "sotano noche | hombre:miedo:miedo@-0.3 | mesa@0.6, luces+ | general>primer_plano temblor",
+   "ve": {
+    "bocado": "mesa",
+    "calor": "luces",
+    "mata": "hombre"
+   }
+  },
+  {
+   "texto": "Mientras tú duermes, tu compañero come sin preguntar.",
+   "clave": "SIN PREGUNTAR",
+   "escena": "sotano noche | compañero:sentado:enojo@-0.4, hombre:acostado:miedo@0.5 | mesa@0.8 | lateral>primer_plano",
+   "ve": {
+    "compañero": "compañero",
+    "duermes": "hombre"
+   }
+  },
+  {
+   "texto": "Cada noche te preguntas si esa ración llegará hasta el fondo.",
+   "clave": "EL FONDO",
+   "escena": "boveda noche | hombre:parado:neutral@-0.2 | reloj@0.8 | contrapicado",
+   "ve": {
+    "fondo": "boveda",
+    "noche": "boveda",
+    "preguntas": "hombre"
+   }
+  },
+  {
+   "texto": "Por eso, un día ves bajar a una mujer que busca a alguien en el pozo.",
+   "clave": "BUSCA",
+   "inserto": "titular Mujer busca a alguien",
+   "escena": "boveda dia | hombre:parado:sorpresa@-0.25, mujer:caminar:triste@-1.2~-0.7> | | medio",
+   "ve": {
+    "bajar": "mujer",
+    "busca": "mujer",
+    "pozo": "boveda"
+   }
+  },
+  {
+   "texto": "Entonces calculas unos 250 niveles, y la ración nunca llega al fondo.",
+   "clave": "250 NIVELES",
+   "inserto": "dato 250 niveles",
+   "escena": "boveda dia | hombre:pensar:neutral@-0.3 | reloj@0.8, nubes | general",
+   "ve": {
+    "niveles": "boveda",
+    "fondo": "boveda",
+    "calculas": "hombre"
+   }
+  },
+  {
+   "texto": "Por eso decides bajar con la plataforma y defender tus raciones.",
+   "clave": "RACIONES",
+   "escena": "boveda dia | hombre:caminar:decidido@-1.2~-0.25>, compañero:caminar:decidido@-1.3~-0.6> | mesa@0.6 | lateral>primer_plano",
+   "ve": {
+    "bajar": "recorrido",
+    "raciones": "mesa",
+    "defender": "compañero"
+   }
+  },
+  {
+   "texto": "Lo peor: mientras bajas, ves a otros atacar a quien se queda sin comida.",
+   "clave": "ATACAN",
+   "kicker": "EL DETONANTE",
+   "inserto": "foto Sin comida",
+   "escena": "boveda noche extras3 | hombre:miedo:miedo@-0.3, compañero:correr:enojo@-0.85 | mesa@0.7, luces+ | general>primer_plano temblor",
+   "ve": {
+    "atacar": "compañero",
+    "comida": "mesa",
+    "bajas": "hombre"
+   }
+  },
+  {
+   "texto": "Dos minutos para comer, y un solo bocado guardado te mata.",
+   "clave": "DOS MINUTOS",
+   "estribillo": true,
+   "escena": "sotano noche | hombre:sentado:decidido@-0.3 | reloj@0.6, mesa@-0.6 | primer_plano",
+   "ve": {
+    "minutos": "reloj",
+    "bocado": "mesa",
+    "mata": "hombre"
+   }
+  },
+  {
+   "texto": "Y justo cuando la plataforma se detiene en tu nivel…",
+   "clave": "TU NIVEL",
+   "escena": "comedor noche | hombre:parado:sorpresa@0.3 | mesa@-0.3, reloj@0.8+ | general>primer_plano",
+   "ve": {
+    "plataforma": "mesa",
+    "nivel": "comedor"
+   }
+  },
+  {
+   "texto": "El hoyo: cada bocado cuesta minutos de tu vida.",
+   "titulo": true,
+   "escena": "boveda noche | hombre:parado:neutral@-0.75, compañero:parado:neutral@0.75 | | general"
+  },
+  {
+   "texto": "Envíasela a ese amigo que nunca deja nada en el plato.",
+   "compartir": true,
+   "escena": "comedor dia extras2 | compañero:sentado:feliz@-1.2~-0.3> | mesa@0.5 | medio",
+   "ve": {
+    "envíasela": "compañero",
+    "amigo": "compañero",
+    "plato": "mesa"
+   }
+  },
+  {
+   "texto": "¿Comerías en dos minutos si guardar comida te puede matar?",
+   "clave": "¿COMERÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "comedor noche | hombre:caminar:decidido@-1.2~-0.3>, | mesa@0.5, reloj@0.8 | general>primer_plano",
+   "ve": {
+    "comerías": "hombre",
+    "minutos": "reloj",
+    "comida": "mesa"
+   }
+  }
+ ]
+}
