@@ -1,0 +1,431 @@
+{
+ "titulo": "Línea mortal",
+ "anio": 1990,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1d2f5c",
+  "b": "#ff7a3a",
+  "acento": "#ffd060"
+ },
+ "reparto": {
+  "hombre": "hombre pelo=corto colorPelo=#3a2a20 piel=#e8c4a0 lentes ropa=#f2f2f2 pantalon=#2a2a36 zapatos=#1a1a1e",
+  "amigo": "hombre pelo=rizado colorPelo=#6a4a30 piel=#e8c4a0 barba ropa=#2a4a7a pantalon=#2a2a36",
+  "mujer": "mujer pelo=largo colorPelo=#5a3a28 piel=#e8c4a0 ropa=#4a4a52 pantalon=#2a2a36",
+  "chico": "hombre pelo=corto colorPelo=rubio piel=#f0d0b0 gorra=#3a6a9a ropa=#f2c040 pantalon=#3a3a50",
+  "chica": "mujer pelo=corto colorPelo=rubio piel=#f0d0b0 lentes ropa=#8a3a3a pantalon=#3a2a2a"
+ },
+ "firma": {
+  "paleta": "azul de noche de la facultad, naranja de sala y amarillo de luces de sótano",
+  "lugares": [
+   "sotano",
+   "hospital",
+   "dormitorio",
+   "sala"
+  ],
+  "personajes": [
+   "hombre",
+   "amigo",
+   "mujer",
+   "chico"
+  ],
+  "objetos": [
+   "reloj",
+   "luces",
+   "nubes"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la pregunta del minuto muerto en el sótano"
+   },
+   {
+    "frase": 3,
+    "momento": "el reloj que marca el minuto muerto"
+   },
+   {
+    "frase": 7,
+    "momento": "los niños que aparecen en las visiones"
+   },
+   {
+    "frase": 13,
+    "momento": "el corte en suspenso en el sótano"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2,
+     3
+    ],
+    "momento": "cinco estudiantes se detienen el corazón y uno ve a un chico que maltrató"
+   },
+   {
+    "frases": [
+     5,
+     6,
+     7
+    ],
+    "momento": "cada vez se quedan más tiempo y las visiones aparecen"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12
+    ],
+    "momento": "cada minuto muerto cobra una deuda: la culpa del pasado"
+   }
+  ],
+  "tema": "la culpa: el pasado no se borra con la muerte",
+  "spoilers": [
+   "el regreso del protagonista tras varios minutos muerto",
+   "el perdón del chico de las visiones",
+   "quién queda con vida al final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: cinco estudiantes de medicina deciden detenerse el corazón a propósito para ver qué hay después; el primero queda un minuto muerto y ve a un chico que maltrató de niño.",
+    "Acto 2: los demás lo siguen y se quedan más tiempo muertos; cada uno vuelve con visiones de su pasado; la más seria intenta frenar la apuesta sin éxito.",
+    "Acto 3 y final (uso interno, nunca en la voz): el protagonista vuelve a morir y sus amigos casi se rinden; el chico de las visiones lo perdona y él vuelve a la vida."
+   ],
+   "hitos": [
+    {
+     "hito": "cinco estudiantes se detienen el corazón a propósito",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "el primero queda un minuto muerto y ve a un chico que maltrató",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "nadie le cree y no puede describir lo que vio",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "los demás lo siguen y se quedan más tiempo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el segundo vuelve con visiones de su pasado de conquistas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "los niños a los que humillaron aparecen en las visiones",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "el tercero se queda casi cuatro minutos y ve a una chica que humilló",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "la más seria intenta frenar la apuesta",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "sus amigos casi se rinden",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "el perdón del chico de las visiones",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el regreso del protagonista tras varios minutos muerto",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "hombre": "Estudiante de medicina de pelo corto y lentes, que propone el experimento y busca saber qué hay después de la muerte.",
+    "amigo": "Compañero de pelo rizado y barba que acepta el experimento y se queda muerto más tiempo que nadie.",
+    "mujer": "Estudiante seria de pelo largo que intenta frenar la apuesta.",
+    "chico": "Niño de la infancia del protagonista, de pelo rubio, que vuelve en las visiones."
+   },
+   "palabras_spoiler": [
+    "Nelson",
+    "Joe",
+    "David",
+    "Rachel",
+    "Randy",
+    "Billy",
+    "Winnie",
+    "Kiefer",
+    "Julia",
+    "Kevin",
+    "Schumacher",
+    "Filardi",
+    "Flatliners"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Flatliners",
+    "https://catalog.afi.com/Film/58508-FLATLINERS",
+    "https://www.justwatch.com/cl/pelicula/linea-mortal",
+    "https://eiga.com/movie/48834"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia ficcion",
+    "terror"
+   ],
+   "tono": "thriller de experimentos y culpa, con temblor en las visiones y luces frías en el sótano",
+   "gancho": "yt-script",
+   "por_que": "el experimento se ve en un sótano frío con reloj, y las visiones usan luces y contrapicado"
+  },
+  "ambiente": {
+   "sotano": {
+    "luz": "fría de sótano, luces que parpadean",
+    "clima": "encierro, hormigón húmedo",
+    "color": "azul de noche y amarillo de luces"
+   },
+   "hospital": {
+    "luz": "blanca de facultad de medicina",
+    "clima": "pasillos estériles",
+    "color": "blanco y azul"
+   },
+   "dormitorio": {
+    "luz": "tenue de noche y de día",
+    "clima": "cuarto íntimo con culpa",
+    "color": "naranja cálido"
+   },
+   "sala": {
+    "luz": "cálida de día",
+    "clima": "sala con dos personas",
+    "color": "naranja y azul"
+   }
+  },
+  "caracterizacion": {
+   "hombre": {
+    "ambiente": "sotano",
+    "rasgos_en_escena": "bata blanca y lentes; tenso en el sótano"
+   },
+   "amigo": {
+    "ambiente": "hospital",
+    "rasgos_en_escena": "camisa azul y barba; seguro en la facultad"
+   },
+   "mujer": {
+    "ambiente": "hospital",
+    "rasgos_en_escena": "pelo largo castaño y ropa gris; seria"
+   },
+   "chico": {
+    "ambiente": "dormitorio",
+    "rasgos_en_escena": "camisa amarilla y pelo rubio; triste en las visiones"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "¿Morirías un minuto para saber qué hay después de la muerte?",
+   "clave": "UN MINUTO",
+   "promesa": true,
+   "escena": "sotano noche | hombre:parado:decidido@-0.4, amigo:caminar:neutral@0.6~0.3> | luces, reloj@0.8 | general>primer_plano",
+   "ve": {
+    "morirías": "hombre",
+    "minuto": "reloj",
+    "muerte": "luces"
+   }
+  },
+  {
+   "texto": "Imagina que cinco estudiantes de medicina se detienen el corazón a propósito.",
+   "clave": "CINCO",
+   "kicker": "IMAGINA QUE…",
+   "escena": "hospital dia extras2 | hombre:hablar:decidido@-0.5, mujer:parado:neutral@0.5 | luces | medio",
+   "ve": {
+    "imagina": "hombre",
+    "estudiantes": "mujer",
+    "corazón": "luces"
+   }
+  },
+  {
+   "texto": "El primero aguanta sin pulso y ve a un chico al que maltrató de pequeño.",
+   "clave": "MUERTO",
+   "kicker": "EL PROBLEMA",
+   "inserto": "dato sin pulso",
+   "escena": "sotano noche | hombre:miedo@-0.4, chico:parado:triste@0.6 | reloj@0.8 | general>primer_plano temblor",
+   "ve": {
+    "pulso": "reloj",
+    "chico": "chico",
+    "pequeño": "chico"
+   }
+  },
+  {
+   "texto": "Pero nadie te cree: dices que no puedes describir con palabras lo que viste.",
+   "clave": "NADIE",
+   "escena": "sala noche extras2 | hombre:hablar:triste@-0.3, amigo:parado:neutral@0.6 | | medio",
+   "ve": {
+    "nadie": "amigo",
+    "describir": "hombre",
+    "palabras": "amigo"
+   }
+  },
+  {
+   "texto": "Entonces los demás te siguen, uno tras otro, y cada vez se quedan más tiempo muertos.",
+   "clave": "SIGUEN",
+   "kicker": "LO PEOR",
+   "escena": "hospital dia extras3 | hombre:caminar:decidido@-1.2~-0.3>, amigo:caminar:neutral@-1.3~-0.6>, mujer:parado:neutral@0.7 | | lateral>primer_plano",
+   "ve": {
+    "siguen": "amigo",
+    "tiempo": "hombre",
+    "demás": "mujer"
+   }
+  },
+  {
+   "texto": "Pero el segundo vuelve con visiones de sus conquistas de antes.",
+   "clave": "VISIONES",
+   "escena": "dormitorio noche | amigo:pensar:feliz@-0.3, mujer:caminar:neutral@0.6~0.3> | luces | medio",
+   "ve": {
+    "visiones": "luces",
+    "conquistas": "amigo"
+   }
+  },
+  {
+   "texto": "Tú ves a quienes humillaste de pequeño aparecer en las visiones.",
+   "clave": "AL OTRO LADO",
+   "inserto": "mensaje Las visiones",
+   "escena": "dormitorio noche | chico:parado:triste@-1.25, amigo:miedo@-0.95 | luces | medio temblor",
+   "ve": {
+    "visiones": "luces",
+    "aparecer": "chico",
+    "humillaste": "amigo"
+   }
+  },
+  {
+   "texto": "El tercero se queda casi cuatro minutos y ve a una chica que humilló de pequeña.",
+   "clave": "4 MINUTOS",
+   "kicker": "EL DETONANTE",
+   "escena": "sotano noche | amigo:sentado:miedo@-0.5, chica:caminar:triste@0.6~0.9> | reloj@0.8 | general",
+   "ve": {
+    "cuatro": "reloj",
+    "chica": "chica",
+    "tercero": "amigo"
+   }
+  },
+  {
+   "texto": "Lo peor es que la más seria intenta frenar la apuesta, pero tú sigues sin dudar.",
+   "clave": "APUESTA",
+   "inserto": "titular La apuesta",
+   "escena": "hospital dia | hombre:caminar:neutral@-1.2~-0.95>, mujer:hablar:enojo@-0.45 | | medio",
+   "ve": {
+    "seria": "mujer",
+    "apuesta": "mujer",
+    "frenar": "hombre"
+   }
+  },
+  {
+   "texto": "Ahí entiendes la regla, pero ya es tarde: cada minuto muerto cobra una deuda.",
+   "clave": "LA REGLA",
+   "inserto": "mensaje Cada minuto",
+   "estribillo": true,
+   "escena": "sotano noche | hombre:miedo@-0.4, amigo:pensar:triste@0.6 | reloj@0.8 | general>primer_plano",
+   "ve": {
+    "regla": "reloj",
+    "minuto": "reloj",
+    "deuda": "amigo"
+   }
+  },
+  {
+   "texto": "Cada uno enfrenta la culpa de su pasado, y tú también la sientes.",
+   "clave": "CULPA",
+   "escena": "dormitorio dia | hombre:parado:triste@-0.6, amigo:caminar:triste@-1.3~-0.6>, mujer:parado:triste@0.8 | | medio",
+   "ve": {
+    "enfrenta": "hombre",
+    "culpa": "mujer",
+    "pasado": "amigo"
+   }
+  },
+  {
+   "texto": "La culpa no se borra con la muerte, y el pasado siempre vuelve, aunque cambies.",
+   "clave": "VUELVE",
+   "escena": "hospital noche | chico:parado:triste@-0.4, hombre:parado:neutral@0.6 | luces | medio",
+   "ve": {
+    "culpa": "chico",
+    "borra": "luces",
+    "muerte": "hombre"
+   }
+  },
+  {
+   "texto": "Y justo cuando sus amigos creen que no hay salida…",
+   "clave": "SALIDA",
+   "escena": "sotano noche | hombre:parado:miedo@-1.0, amigo:parado:miedo@0.2, mujer:parado:miedo@1.0 | luces+ | general>primer_plano temblor",
+   "ve": {
+    "amigos": "amigo",
+    "salida": "luces",
+    "creen": "hombre"
+   }
+  },
+  {
+   "texto": "Se trata de Línea mortal, una película de ciencia ficción sobre culpa y segundas oportunidades.",
+   "clave": "LÍNEA MORTAL",
+   "titulo": true,
+   "escena": "sala dia | hombre:parado:neutral@-1.1, mujer:parado:triste@1.1 | luces | general",
+   "ve": {
+    "película": "mujer",
+    "culpa": "hombre",
+    "oportunidades": "luces"
+   }
+  },
+  {
+   "texto": "Compártelo con quien aún cree que se puede jugar con la muerte.",
+   "clave": "JUGAR",
+   "compartir": true,
+   "escena": "ciudad dia | hombre:parado:neutral@-0.5, mujer:parado:neutral@0.6 | nubes | general",
+   "ve": {
+    "muerte": "nubes",
+    "quien": "mujer",
+    "cree": "hombre"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿morirías de nuevo para no cargar con tu culpa toda la vida?",
+   "clave": "¿MORIRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sotano noche | hombre:miedo@-0.4, amigo:parado:neutral@0.6 | reloj@0.8 | primer_plano",
+   "ve": {
+    "morirías": "reloj",
+    "culpa": "hombre",
+    "morir": "hombre"
+   }
+  }
+ ]
+}
