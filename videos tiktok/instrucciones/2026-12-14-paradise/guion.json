@@ -1,0 +1,435 @@
+{
+ "titulo": "Paradise",
+ "anio": 2023,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1d2f5c",
+  "b": "#ff7a3a",
+  "acento": "#ffd060"
+ },
+ "reparto": {
+  "hombre": "hombre pelo=corto colorPelo=#3a2a20 piel=#e8c4a0 lentes ropa=#2a4a7a pantalon=#2a2a36 zapatos=#1a1a1e",
+  "mujer": "mujer pelo=largo colorPelo=rubio piel=#f0d0b0 ropa=#8a5a7a pantalon=#4a3a4a",
+  "anciana": "mujer pelo=largo colorPelo=blanco piel=#e0b898 ropa=#6a5a4a",
+  "directora": "mujer pelo=corto colorPelo=rubio piel=#f0d0b0 lentes ropa=#f2f2f2 pantalon=#c8c8d0"
+ },
+ "firma": {
+  "paleta": "azul frío de oficina y clínica, luces doradas del dinero y blanco de la empresa",
+  "lugares": [
+   "sala",
+   "ciudad",
+   "hospital",
+   "dormitorio"
+  ],
+  "personajes": [
+   "hombre",
+   "mujer",
+   "anciana",
+   "directora"
+  ],
+  "objetos": [
+   "reloj",
+   "luces",
+   "nubes"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la deuda con 40 años de vida"
+   },
+   {
+    "frase": 6,
+    "momento": "el préstamo que hipoteca años de vida"
+   },
+   {
+    "frase": 7,
+    "momento": "la clínica donde se quitan 38 años"
+   },
+   {
+    "frase": 3,
+    "momento": "la empresa que convierte décadas en negocio"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2,
+     3
+    ],
+    "momento": "los años de vida se compran y se venden"
+   },
+   {
+    "frases": [
+     4,
+     5,
+     6
+    ],
+    "momento": "la casa que se quema y el préstamo de 40 años"
+   },
+   {
+    "frases": [
+     7,
+     8,
+     9
+    ],
+    "momento": "los 38 años que se quitan y la mujer que envejece en días"
+   }
+  ],
+  "tema": "el precio de la juventud: cuánto vale una vida cuando el dinero compra años",
+  "spoilers": [
+   "la verdad sobre la directora y el incendio",
+   "la hija que aparece en el secuestro",
+   "la muerte de la líder del grupo",
+   "el desenlace de la transferencia"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en un mundo donde los años de vida se compran, la empresa Aeon vende esos años; la pareja tiene un piso lujoso y una deuda al banco.",
+    "Acto 2: un incendio y un seguro que no paga; la pareja firma un préstamo con 40 años de la mujer como garantía; ella pierde 38 años en una clínica y envejece en días; él busca revertirlo y se topa con la directora.",
+    "Acto 3 y final (uso interno, nunca en la voz): la verdad sobre la directora, un secuestro, la muerte de la líder del grupo y la reversión de la transferencia."
+   ],
+   "hitos": [
+    {
+     "hito": "los años de vida se compran y se venden",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "la empresa que convierte los años en negocio",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "la casa que se quema y el seguro que se niega a pagar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "la pareja firma un préstamo y ofrece 40 años de vida",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "la clínica donde se quitan 38 años",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "ella envejece en pocos días",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "la directora promete revisar el caso y el dinero no alcanza",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "el grupo violento ataca a quienes reciben años",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "la directora que decide sobre tu caso",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "la verdad sobre la directora y el incendio",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la hija que aparece en el secuestro",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la muerte de la líder del grupo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "hombre": "Agente de la empresa, de pelo corto y lentes, que vendió la idea de los años y ahora busca revertir la transferencia de su esposa.",
+    "mujer": "Mujer de pelo largo rubio que firma el préstamo con 40 años de su vida como garantía y pierde 38 años.",
+    "anciana": "La misma mujer tras la transferencia: de pelo blanco y cuerpo envejecido en pocos días.",
+    "directora": "Directora de la empresa, de pelo corto rubio y lentes, que promete revisar el caso."
+   },
+   "palabras_spoiler": [
+    "Aeon",
+    "Sophie",
+    "Theissen",
+    "Max",
+    "Elena",
+    "Lilith",
+    "Marie",
+    "Lucy",
+    "Lituania",
+    "Adam",
+    "incendio provocado",
+    "hija"
+   ],
+   "fuentes": [
+    "https://media.netflix.com/en/only-on-netflix/81288179",
+    "https://about.netflix.com/en/news/paradise-netflix-releases-trailer-and-key-art-for-the-near-future-thriller",
+    "https://en.wikipedia.org/wiki/Paradise_(2023_German_film)"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia ficcion",
+    "thriller"
+   ],
+   "tono": "thriller de ciencia ficción cercana: dinero que compra años, con temblor en el incendio y en la persecución",
+   "gancho": "yt-script",
+   "por_que": "la regla del dinero que compra años se ve en oficinas, clínica y calles; cámara en contrapicado y temblor en los picos"
+  },
+  "ambiente": {
+   "sala": {
+    "luz": "fría de noche, luces que cambian",
+    "clima": "apartamento lujoso que pierde el brillo",
+    "color": "azul frío y dorado"
+   },
+   "ciudad": {
+    "luz": "día gris y noche de neón",
+    "clima": "calle urbana con gente",
+    "color": "gris y azul"
+   },
+   "hospital": {
+    "luz": "blanca y fría de clínica",
+    "clima": "quirófano estéril",
+    "color": "blanco y azul"
+   },
+   "dormitorio": {
+    "luz": "tenue de noche",
+    "clima": "cama con preocupación",
+    "color": "azul oscuro"
+   }
+  },
+  "caracterizacion": {
+   "hombre": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "traje azul, lentes y pelo corto; cansado en casa, firme en la calle"
+   },
+   "mujer": {
+    "ambiente": "hospital",
+    "rasgos_en_escena": "pelo largo rubio y bata de paciente; cuerpo cansado en la clínica"
+   },
+   "anciana": {
+    "ambiente": "hospital",
+    "rasgos_en_escena": "pelo blanco y ropa gastada; envejecida por la transferencia"
+   },
+   "directora": {
+    "ambiente": "hospital",
+    "rasgos_en_escena": "traje blanco, lentes y pelo corto rubio; calma y segura"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "40 años de tu vida por una deuda: así empieza Paradise.",
+   "clave": "40 AÑOS",
+   "promesa": true,
+   "inserto": "dato 40 años",
+   "escena": "sala noche | hombre:parado:miedo@-0.6 | luces, reloj@0.8 | general>primer_plano",
+   "ve": {
+    "años": "reloj",
+    "deuda": "luces",
+    "vida": "hombre"
+   }
+  },
+  {
+   "texto": "Imagina que en ese mundo el tiempo se compra y se vende como cualquier producto.",
+   "clave": "SE COMPRA",
+   "escena": "ciudad dia extras3 | hombre:caminar:neutral@-1.2~-0.3>, mujer:parado:neutral@0.6 | nubes | general",
+   "ve": {
+    "compra": "hombre",
+    "vende": "nubes",
+    "producto": "mujer"
+   }
+  },
+  {
+   "texto": "Una empresa convierte esas décadas en negocio, y en pocos meses se vuelve multimillonaria.",
+   "clave": "NEGOCIO",
+   "escena": "hospital dia extras2 | hombre:hablar:decidido@-0.3 | luces, reloj@0.8 | medio>primer_plano",
+   "ve": {
+    "empresa": "luces",
+    "negocio": "hombre",
+    "meses": "reloj"
+   }
+  },
+  {
+   "texto": "Pero un día tu casa se quema, y el seguro se niega a pagar.",
+   "clave": "LA CASA",
+   "kicker": "EL PROBLEMA",
+   "escena": "sala noche | hombre:miedo@-0.3, mujer:miedo@0.6 | luces+ | general>primer_plano temblor",
+   "ve": {
+    "casa": "luces",
+    "seguro": "mujer",
+    "pagar": "hombre"
+   }
+  },
+  {
+   "texto": "Entonces tu pareja firma un préstamo sin decirte nada: garantiza cuatro décadas.",
+   "clave": "PRÉSTAMO",
+   "inserto": "documento Préstamo 40",
+   "escena": "dormitorio noche | mujer:hablar:triste@-0.4, hombre:parado:sorpresa@-0.85 | | medio",
+   "ve": {
+    "préstamo": "mujer",
+    "firma": "mujer",
+    "décadas": "hombre"
+   }
+  },
+  {
+   "texto": "Cuando no puede pagar, la llevan a una clínica y le quitan 38 años.",
+   "clave": "38 AÑOS",
+   "inserto": "dato 38 años",
+   "escena": "hospital dia | mujer:acostado:miedo@-0.8, hombre:parado:triste@-0.3 | luces | general",
+   "ve": {
+    "clínica": "luces",
+    "quitan": "mujer",
+    "años": "hombre"
+   }
+  },
+  {
+   "texto": "En unos pocos días, la mujer que amas parece una anciana.",
+   "clave": "ANCIANA",
+   "escena": "hospital dia | anciana:parado:triste@-0.2, hombre:miedo@0.6 | luces | general>primer_plano",
+   "ve": {
+    "días": "luces",
+    "amas": "hombre",
+    "anciana": "anciana"
+   }
+  },
+  {
+   "texto": "Lo peor aún no llega: quieres devolverle lo robado a como dé lugar.",
+   "clave": "LO PEOR",
+   "kicker": "LO PEOR",
+   "inserto": "mensaje Devolverle",
+   "escena": "sala dia | hombre:correr:decidido@-1.2~-0.3> | reloj@0.8 | lateral>primer_plano",
+   "ve": {
+    "peor": "hombre",
+    "devolverle": "hombre",
+    "robado": "reloj"
+   }
+  },
+  {
+   "texto": "Para eso buscas a la directora de la empresa, la misma que dirige todo.",
+   "clave": "DIRECTORA",
+   "inserto": "titular Directora de la empresa",
+   "escena": "ciudad dia extras3 | hombre:caminar:decidido@-0.4, directora:parado:neutral@0.7 | | medio",
+   "ve": {
+    "directora": "directora",
+    "empresa": "directora",
+    "buscas": "hombre"
+   }
+  },
+  {
+   "texto": "Ella promete revisar tu caso con calma, pero el dinero nunca alcanza.",
+   "clave": "PROMETE",
+   "escena": "hospital dia | directora:caminar:feliz@1.2~0.5>, hombre:parado:miedo@-0.4 | dinero@0.2, luces | medio",
+   "ve": {
+    "promete": "directora",
+    "dinero": "dinero"
+   }
+  },
+  {
+   "texto": "Entonces decides hacer lo imposible: revertir la transferencia de esas décadas.",
+   "clave": "IMPOSIBLE",
+   "kicker": "EL DETONANTE",
+   "escena": "sala noche | hombre:pensar:decidido@-0.3 | luces, reloj@0.8 | general",
+   "ve": {
+    "imposible": "luces",
+    "décadas": "reloj",
+    "revertir": "hombre"
+   }
+  },
+  {
+   "texto": "El camino es peligroso, porque un grupo violento ataca a quien recibe 40 años.",
+   "clave": "PELIGRO",
+   "promesa": false,
+   "estribillo": true,
+   "escena": "ciudad noche extras3 | hombre:correr:miedo@-0.3, mujer:correr:miedo@0.6 | luces+ | general>primer_plano temblor",
+   "ve": {
+    "peligroso": "luces",
+    "ataca": "mujer",
+    "recibe": "hombre"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees tener por fin una salida…",
+   "clave": "SALIDA",
+   "escena": "hospital noche | hombre:parado:sorpresa@-0.85, directora:parado:neutral@-0.2 | luces+ | contrapicado",
+   "ve": {
+    "salida": "luces",
+    "justo": "hombre",
+    "crees": "directora"
+   }
+  },
+  {
+   "texto": "Se trata de Paradise, una película de Netflix donde el dinero compra tiempo.",
+   "clave": "PARADISE",
+   "titulo": true,
+   "escena": "sala dia | hombre:parado:neutral@-1.05, mujer:parado:triste@1.05 | luces | general",
+   "ve": {
+    "dinero": "luces",
+    "tiempo": "hombre",
+    "película": "mujer"
+   }
+  },
+  {
+   "texto": "Compártelo con quien aún cree que el tiempo no tiene precio.",
+   "clave": "PRECIO",
+   "compartir": true,
+   "escena": "ciudad dia | anciana:caminar:triste@-1.2~-0.4>, hombre:parado:neutral@0.6 | luces | general",
+   "ve": {
+    "tiempo": "hombre",
+    "precio": "luces"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿venderías 40 años de tu vida para salvar a quien amas?",
+   "clave": "¿VENDERÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sala noche | hombre:parado:miedo@-0.3, mujer:parado:miedo@0.6 | reloj@0.8 | primer_plano",
+   "ve": {
+    "venderías": "hombre",
+    "años": "reloj",
+    "amas": "mujer"
+   }
+  }
+ ]
+}
