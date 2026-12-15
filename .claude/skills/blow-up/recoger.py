@@ -4,7 +4,8 @@
     python3 -I recoger.py <video.mp4> <carpeta> --link <url-del-video> [--perfil @usuario] [--n 30]
 
 - <video.mp4>: el video descargado de TikTok (obligatorio).
-- --link: la URL de la publicación; da vistas, likes, comentarios, compartidos y guardados.
+- --link: la URL de la publicación (TikTok o YouTube Shorts); da vistas, likes, comentarios,
+  compartidos y guardados. En YouTube la base son los Shorts del mismo canal.
 - --perfil: perfil con el que se compara. Por defecto, el autor del link; sin link, @resenascine.
 - --n: cuántos videos recientes del perfil forman la base (por defecto 30).
 
@@ -19,6 +20,7 @@ Nada se inventa: lo que la plataforma no entrega queda en null.
 import argparse, json, os, re, statistics, subprocess, sys
 
 PERFIL_PROPIO = "@resenascine"
+PROPIOS = {"@resenascine", "@reseñascine"}  # TikTok y YouTube
 CORTE = 0.70  # baja tendencia: vistas bajo el 70 % de la mediana
 METRICAS = {"likes": "like_count", "comentarios": "comment_count",
             "compartidos": "repost_count", "guardados": "save_count"}
@@ -71,7 +73,7 @@ def main():
     ficha = {"video": os.path.abspath(a.video), "link": a.link}
 
     # 1. Métricas públicas del video
-    vid_id, autor = None, None
+    vid_id, autor, base_url = None, None, None
     if a.link:
         r = run(["yt-dlp", "-J", "--no-playlist", a.link], 180)
         if r.returncode:
@@ -80,6 +82,12 @@ def main():
             d = json.loads(r.stdout)
             vid_id = d.get("id")
             autor = d.get("uploader") or d.get("channel")
+            ficha["plataforma"] = d.get("extractor_key")
+            if d.get("extractor_key") == "Youtube":
+                # YouTube: perfil = @handle; base = sus Shorts
+                autor = (d.get("uploader_id") or "").lstrip("@") or autor
+                if d.get("uploader_url") or d.get("channel_url"):
+                    base_url = (d.get("uploader_url") or d.get("channel_url")).rstrip("/") + "/shorts"
             desc = d.get("description") or d.get("title") or ""
             ficha.update({
                 "perfil_autor": autor,
@@ -96,15 +104,23 @@ def main():
     perfil = a.perfil or (f"@{autor}" if autor else PERFIL_PROPIO)
     perfil = perfil if perfil.startswith("@") else f"@{perfil}"
     ficha["perfil"] = perfil
-    ficha["propio"] = perfil.lower() == PERFIL_PROPIO
+    ficha["propio"] = perfil.lower() in PROPIOS
 
     # 2. Base del perfil: últimos N videos, sin el analizado
     r = run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", str(a.n + 1),
-             f"https://www.tiktok.com/{perfil}"], 300)
+             base_url or f"https://www.tiktok.com/{perfil}"], 300)
     base = []
     if r.returncode == 0:
-        base = [e for e in (json.loads(r.stdout).get("entries") or [])
-                if e.get("view_count") and e.get("id") != vid_id][:a.n]
+        ents = [e for e in (json.loads(r.stdout).get("entries") or []) if e.get("id") != vid_id][:a.n]
+        if base_url and not any(e.get("view_count") for e in ents):
+            # El listado de Shorts de YouTube no trae vistas: se pide cada video
+            completos = []
+            for e in ents:
+                rr = run(["yt-dlp", "-J", "--no-playlist", e.get("url") or f"https://www.youtube.com/shorts/{e['id']}"], 120)
+                if rr.returncode == 0:
+                    completos.append(json.loads(rr.stdout))
+            ents = completos
+        base = [e for e in ents if e.get("view_count")]
     if not base:
         aviso(f"no se pudieron leer los videos de {perfil}; sin base de comparación.")
 
