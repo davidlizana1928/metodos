@@ -568,6 +568,34 @@ const LUG = {
     const main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#2a2a2e" : "#7a7462"], [1, "#1a1a1c"]]));
     return { far, mid, main, fore: "" };
   },
+  cafe(op, P, r) {
+    // cafetería de carretera: ventanal grande con la calle de día, bancas rojas, mostrador con taburetes y, al frente, la mesa con dos tazas humeantes
+    const n = op.noche, w = n ? "#5a4038" : "#d8b48a";
+    let mid = R(-800, -500, 2700, PISO + 400, grad([[0, osc(w, 0.25)], [1, w]]));
+    mid += R(-700, 330, 2400, 640, n ? grad([[0, "#0b1530"], [1, P.a]]) : grad([[0, "#8fc4ee"], [1, "#eaf4ff"]]), ol(8));
+    mid += Array.from({ length: 7 }, (_, i) => R(-660 + i * 350, 620 - (i % 3) * 90, 300, 380, n ? "#14182a" : "#a8b4c4", ol(4)) + ventanas(-630 + i * 350, 660 - (i % 3) * 90, 3, 3, 50, 50, 90, 90, r, n ? 0.7 : 0.25, "#ffe6a8")).join("");
+    mid += R(-800, 940, 2700, 40, "#c0302a", ol(5)) + Array.from({ length: 7 }, (_, i) => Li(-700 + i * 400, 330, -700 + i * 400, 970, OL, 10)).join("");
+    for (let i = 0; i < 5; i++) mid += lampara(-500 + i * 520, 230, "#ffe0a0");
+    mid += R(-800, 1120, 2700, 240, "#9a3a2a", `rx="30" ${ol(6)}`) + R(-800, 1120, 2700, 40, cla("#9a3a2a", 0.2));
+    const main = R(-800, PISO - 140, 2700, 1400, "#e8e2d4") + Array.from({ length: 30 }, (_, i) => Array.from({ length: 8 }, (_, j) => (i + j) % 2 ? R(-800 + i * 100, PISO - 140 + j * 100, 100, 100, "#2a2a30") : "").join("")).join("");
+    const taza = (x) => R(x - 40, PISO - 250, 80, 70, "#f4f0e8", `rx="12" ${ol(5)}`) + Pa(`M${x + 40},${PISO - 236} q34,6 0,40`, "none", `stroke="${OL}" stroke-width="7"`) + El(x, PISO - 182, 66, 14, "#f4f0e8", ol(4)) + El(x, PISO - 248, 32, 8, "#4a2a18")
+      + [0, 1].map((k) => Pa(`M${x - 12 + k * 22},${PISO - 270} q-14,-34 0,-60 q14,-26 0,-56`, "none", `stroke="#ffffff" stroke-width="6" opacity=".55" stroke-linecap="round" data-a="mece" data-b="" data-v="${k}"`)).join("");
+    const fore = R(240, PISO - 180, 600, 50, "#7a4a2a", `rx="14" ${ol(7)}`) + R(250, PISO - 180, 580, 14, cla("#7a4a2a", 0.25)) + R(510, PISO - 130, 60, 500, "#3a2a20", ol(5)) + taza(410) + taza(670);
+    return { far: "", mid, main, fore };
+  },
+  banco(op, P, r) {
+    // banco del centro de día: fachada de piedra con columnas, frontón, escalinata y puertas de vidrio; torres de oficinas detrás
+    const n = op.noche, piedra = n ? "#8a8478" : "#e4dccc";
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 40, 400) : sol(900, 280));
+    far += Array.from({ length: 8 }, (_, i) => R(-760 + i * 340, 260 + (i % 3) * 120, 280, 1200, n ? "#141a28" : "#8aa0b8", ol(5)) + ventanas(-730 + i * 340, 300 + (i % 3) * 120, 4, 9, 40, 60, 62, 110, r, n ? 0.6 : 0.15, "#ffe6a8")).join("");
+    let mid = R(-520, 600, 2120, 820, piedra, ol(8)) + Pa("M-580,610 L540,330 L1660,610Z", cla(piedra, 0.1), ol(8)) + Pa("M-360,580 L540,380 L1440,580Z", osc(piedra, 0.08), ol(4));
+    mid += `<text data-layout-ignore x="540" y="572" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="64" letter-spacing="10" fill="${osc(piedra, 0.55)}">BANCO</text>`;
+    for (const x of [-380, -120, 140, 940, 1200, 1460]) mid += R(x - 50, 640, 100, 700, cla(piedra, 0.15), ol(6)) + R(x - 66, 620, 132, 34, osc(piedra, 0.1), ol(5)) + R(x - 66, 1320, 132, 34, osc(piedra, 0.1), ol(5)) + Li(x - 20, 660, x - 20, 1320, osc(piedra, 0.15), 6) + Li(x + 20, 660, x + 20, 1320, osc(piedra, 0.15), 6);
+    mid += R(330, 880, 420, 470, "#24384a", ol(7)) + Li(540, 880, 540, 1350, OL, 7) + R(350, 900, 170, 430, "#6a9ac8", 'opacity=".55"') + R(560, 900, 170, 430, "#6a9ac8", 'opacity=".55"');
+    let main = R(-800, PISO - 160, 2700, 60, osc(piedra, 0.1), ol(4)) + R(-800, PISO - 100, 2700, 50, osc(piedra, 0.2), ol(4)) + R(-800, PISO - 50, 2700, 90, n ? "#4a4c54" : "#a8a8a8", ol(4)) + R(-800, PISO + 40, 2700, 1000, n ? "#1c1e26" : "#4a4a50")
+      + Array.from({ length: 12 }, (_, i) => R(-760 + i * 230, PISO + 240, 120, 14, "#d8cf8a")).join("");
+    return { far, mid, main, fore: farol(-300, PISO + 120, "#ffffff") + farol(1380, PISO + 120, "#ffffff") };
+  },
   canon(op, P, r) {
     // cañón a baja altura: paredes de roca con estratos a los lados, mesetas lejanas, río al fondo y rocas que pasan veloces
     const n = op.noche, roca = n ? "#5a3442" : "#c8683a", roca2 = n ? "#3e2432" : "#a04e2c";
@@ -874,6 +902,15 @@ const PROPS = {
   sombra: { capa: "main", f: (x, P) => G(`translate(${x},${PISO}) scale(1.05)`, El(0, -590, 108, 118, "#050408") + Pa("M-76,-470 C-90,-300 -80,-120 -60,0 L60,0 C80,-120 90,-300 76,-470Z", "#050408") + Ci(-36, -600, 10, P.acento, anim("blink", "", 'data-v="9"')) + Ci(36, -600, 10, P.acento, anim("blink", "", 'data-v="9"')), 'opacity=".95"') },
   // avión por fuera con la puerta abierta y la escalerilla que baja al piso, junto a x (para subir o entrar)
   avion: { capa: "main", f: (x, P) => avionPuerta(x, P) },
+  // camión blindado de costado con la puerta trasera abierta y bolsas de dinero: el asalto
+  blindado: { capa: "main", f: (x) => G(`translate(${x},${PISO + 40})`, El(0, 10, 470, 34, "#000", 'opacity=".3"')
+    + R(-420, -560, 640, 470, "#4e5a50", `rx="22" ${ol(8)}`) + R(-400, -540, 600, 30, cla("#4e5a50", 0.2)) + Array.from({ length: 5 }, (_, i) => Li(-380 + i * 140, -520, -380 + i * 140, -110, osc("#4e5a50", 0.25), 6)).join("")
+    + Array.from({ length: 10 }, (_, i) => Ci(-400 + i * 64, -540, 6, "#8a968c")).join("") + R(-300, -420, 120, 30, "#1a1e24", ol(4)) + R(-120, -420, 120, 30, "#1a1e24", ol(4))
+    + R(220, -430, 220, 340, "#5a665c", `rx="30" ${ol(8)}`) + Pa("M300,-410 L420,-410 L436,-280 L300,-280Z", "#8ab4d8", ol(5)) + R(420, -170, 40, 40, "#ffd84a", ol(4))
+    + Pa("M-420,-540 L-560,-500 L-560,-150 L-420,-110Z", "#3e4a40", ol(6)) + R(-420, -520, 30, 390, "#141618")
+    + El(-470, -150, 54, 40, "#c8a860", ol(5)) + Pa("M-500,-180 L-470,-210 L-440,-180", "none", `stroke="${OL}" stroke-width="5"`) + El(-370, -140, 50, 36, "#c8a860", ol(5))
+    + [-280, 30, 330].map((wx) => Ci(wx, -80, 76, "#1a1a1e", ol(6)) + Ci(wx, -80, 30, "#8a8e94", ol(4))).join("")
+    + Ci(-200, -600, 22, "#ff3a2a", `${ol(4)} data-a="blink" data-b="" data-v="5"`) + luz(-200, -600, 120, "#ff3a2a", 0.7, 'data-a="blink" data-b="" data-v="5"')) },
   // caza en vuelo bajo que cruza el cuadro de izquierda a derecha durante la frase, con postquemador y estelas
   caza: { capa: "main", f: (x, P) => `<g data-a="vuela" data-b="translate(${x},${PISO - 660})" transform="translate(${x},${PISO - 660})">${caza(1.05, "#8a96a4", P)}</g>` },
   // escuadrilla de 3 cazas en formación que cruza el cuadro

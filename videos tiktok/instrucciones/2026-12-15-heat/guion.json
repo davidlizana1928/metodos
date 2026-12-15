@@ -1,0 +1,400 @@
+{
+ "titulo": "Heat",
+ "anio": 1995,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1e3a5a",
+  "b": "#c86a3a",
+  "acento": "#ffcc4a"
+ },
+ "reparto": {
+  "ladron": "hombre pelo=corto colorPelo=gris piel=#e8c4a0 saco=#5a5e66 ropa=#e8e4dc pantalon=#4a4e56",
+  "policia": "hombre pelo=corto colorPelo=negro piel=#d8b090 saco=#1a1c22 corbata=#7a1a1a ropa=#d8d8e0 placa pantalon=#1a1c22",
+  "socio": "hombre pelo=largo colorPelo=rubio piel=#ecc8a8 saco=#2a2a2e ropa=#3a3a40 pantalon=#2a2a2e",
+  "mujer": "mujer pelo=largo colorPelo=castano piel=#f0cfb0 ropa=#c89a6a saco=#8a5a3a"
+ },
+ "firma": {
+  "paleta": "azul de Los Ángeles de día, gris acero del traje y ámbar de la cafetería",
+  "lugares": [
+   "sala",
+   "calle",
+   "cafe",
+   "banco",
+   "comisaria",
+   "carretera"
+  ],
+  "personajes": [
+   "ladron",
+   "policia",
+   "socio",
+   "mujer"
+  ],
+  "objetos": [
+   "blindado",
+   "reloj",
+   "dinero"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la regla de los 30 segundos: sale por la puerta y lo deja todo"
+   },
+   {
+    "frase": 4,
+    "momento": "el asalto al camión blindado en la calle"
+   },
+   {
+    "frase": 9,
+    "momento": "el café frente a frente"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "el asalto al blindado y el detective que toma el caso"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10
+    ],
+    "momento": "el café frente a frente entre el ladrón y el detective"
+   }
+  ],
+  "tema": "lo que cada uno está dispuesto a abandonar por su oficio",
+  "spoilers": [
+   "qué pasa a la salida del banco",
+   "el destino del ladrón",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un ladrón profesional de Los Ángeles, que vive con la regla de abandonarlo todo en 30 segundos, asalta con su equipo un camión blindado y roba 1,6 millones en bonos. Un detective obsesionado, con su matrimonio roto, toma el caso.",
+    "Acto 2: el detective vigila al equipo; lo detiene en la carretera y lo invita a un café, donde ambos admiten que no tienen a nadie y que se dispararán si hace falta. El ladrón prepara un golpe de 12,2 millones a un banco y alguien lo delata.",
+    "Acto 3 y final (uso interno, nunca en la voz): la salida del banco, la persecución y el destino del ladrón; no se cuentan."
+   ],
+   "hitos": [
+    {
+     "hito": "la regla de los 30 segundos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2
+     ]
+    },
+    {
+     "hito": "el asalto al camión blindado",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "el detective toma el caso",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "la vigilancia",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "el café frente a frente",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "hito": "el golpe al banco y el soplo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "la salida del banco",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "lo que pasa en la calle",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "ladron": "Ladrón profesional de pelo gris corto y traje gris con camisa blanca, frío y metódico, que vive con la regla de los 30 segundos.",
+    "policia": "Detective de pelo negro, traje negro, corbata roja y placa, obsesionado con el caso.",
+    "socio": "Mano derecha del ladrón, de pelo rubio largo y saco oscuro.",
+    "mujer": "La mujer de la que se enamora el ladrón, de pelo castaño largo."
+   },
+   "palabras_spoiler": [
+    "aeropuerto",
+    "hotel",
+    "tiroteo",
+    "Nueva Zelanda"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Heat_(1995_film)",
+    "https://en.wikiquote.org/wiki/Heat_(1995_film)",
+    "https://www.filmaffinity.com/es/film267267.html"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "crimen",
+    "accion"
+   ],
+   "tono": "frío, preciso, de duelo entre dos profesionales",
+   "gancho": "yt-script",
+   "por_que": "la película vive del duelo y de la regla del ladrón: la regla en acción abre, el golpe se ve en movimiento y el café frente a frente es el centro"
+  },
+  "ambiente": {
+   "sala": {
+    "luz": "día claro por la ventana",
+    "clima": "interior",
+    "color": "tonos suaves y fríos"
+   },
+   "calle": {
+    "luz": "sol duro de Los Ángeles",
+    "clima": "seco",
+    "color": "asfalto gris y cielo azul"
+   },
+   "cafe": {
+    "luz": "lámparas cálidas y ventanal de día",
+    "clima": "interior",
+    "color": "rojo de las bancas y madera"
+   },
+   "banco": {
+    "luz": "mediodía en el centro",
+    "clima": "despejado",
+    "color": "piedra clara y vidrio azul"
+   },
+   "comisaria": {
+    "luz": "tubos y persianas",
+    "clima": "interior",
+    "color": "gris y madera"
+   },
+   "carretera": {
+    "luz": "sol de tarde",
+    "clima": "seco",
+    "color": "asfalto y colinas"
+   }
+  },
+  "caracterizacion": {
+   "ladron": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "traje gris, camisa blanca y pelo gris corto, siempre impecable"
+   },
+   "policia": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "traje negro, corbata roja y placa"
+   },
+   "socio": {
+    "ambiente": "banco",
+    "rasgos_en_escena": "pelo rubio largo y saco oscuro"
+   },
+   "mujer": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "pelo castaño largo y chaqueta café"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Su regla: no tener nada que no pueda abandonar en 30 segundos.",
+   "clave": "30 SEGUNDOS",
+   "promesa": true,
+   "inserto": "contador 00:30",
+   "escena": "sala dia | ladron:caminar:decidido@0.15~-0.6<, mujer:parado:triste@-0.2 | puerta@-0.85 | general temblor",
+   "ve": {
+    "regla": "inserto",
+    "abandonar": "puerta",
+    "segundos": "inserto"
+   }
+  },
+  {
+   "texto": "Ni siquiera a la mujer que ama.",
+   "clave": "QUIEN AMA",
+   "escena": "sala dia | mujer:llorar:triste@-0.4, ladron:caminar:neutral@-0.9~-1.6< | puerta@-1.1 | orbitar>primer_plano",
+   "ve": {
+    "mujer": "mujer",
+    "ama": "triste"
+   }
+  },
+  {
+   "texto": "Imagina que esa regla es tuya, porque eres el ladrón más preciso de la ciudad.",
+   "clave": "LADRÓN",
+   "kicker": "IMAGINA QUE…",
+   "escena": "calle dia extras3 | ladron:caminar:decidido@-1.3~-0.3>, socio:caminar:neutral@-1.3~-0.85> | nubes | general>medio",
+   "ve": {
+    "ladrón": "ladron",
+    "ciudad": "calle",
+    "regla": "decidido"
+   }
+  },
+  {
+   "texto": "Pero tu equipo embiste un camión blindado en plena calle y roba 1,6 millones en bonos.",
+   "clave": "BLINDADO",
+   "kicker": "EL DETONANTE",
+   "escena": "calle dia | ladron:correr:decidido@-1.3~-0.6>, socio:correr:decidido@-1.3~-1.0> | blindado@0.55, dinero+ | general temblor",
+   "ve": {
+    "blindado": "blindado",
+    "calle": "calle",
+    "millones": "dinero"
+   }
+  },
+  {
+   "texto": "En minutos, un detective obsesionado llega a la calle y toma tu caso.",
+   "clave": "EL DETECTIVE",
+   "escena": "calle dia extras2 | policia:caminar:decidido@1.3~0.35<, ladron:parado:neutral@-1.2 | blindado@-0.55, patrulla@1.0+ | general>primer_plano",
+   "ve": {
+    "detective": "policia",
+    "calle": "calle",
+    "caso": "patrulla"
+   }
+  },
+  {
+   "texto": "Él no duerme ni descansa: vive para atraparte, aunque se le rompa el matrimonio.",
+   "clave": "OBSESIÓN",
+   "kicker": "EL PROBLEMA",
+   "inserto": "documento Matrimonio",
+   "escena": "comisaria dia | policia:buscar:enojo@-0.4 | pizarra@-0.9, lupa@-0.2+ | lateral",
+   "ve": {
+    "atraparte": "pizarra",
+    "duerme": "enojo",
+    "descansa": "lupa"
+   }
+  },
+  {
+   "texto": "Lo peor es que te vigila, y conoce cada paso que das.",
+   "clave": "TE VIGILA",
+   "kicker": "LO PEOR",
+   "inserto": "foto Cada paso",
+   "escena": "calle tarde | ladron:caminar:neutral@-1.3~-0.35>, policia:parado:decidido@-0.95 | huellas@-0.6+ | general>medio",
+   "ve": {
+    "vigila": "policia",
+    "paso": "huellas"
+   }
+  },
+  {
+   "texto": "Entonces te detiene en la carretera, pero no para arrestarte: te invita a un café.",
+   "clave": "UN CAFÉ",
+   "escena": "carretera dia | policia:caminar:neutral@1.3~0.4<, ladron:parado:sorpresa@-0.45 | patrulla@1.0, auto@-1.0 | general>primer_plano",
+   "ve": {
+    "detiene": "patrulla",
+    "carretera": "carretera",
+    "invita": "policia"
+   }
+  },
+  {
+   "texto": "En el café, frente a frente, los dos admiten que no tienen a nadie más.",
+   "clave": "FRENTE A FRENTE",
+   "escena": "cafe dia | ladron:sentado:neutral@-0.55, policia:sentado:decidido@0.55< | | general",
+   "ve": {
+    "café": "cafe",
+    "frente": "policia",
+    "nadie": "neutral"
+   }
+  },
+  {
+   "texto": "Y se advierten que, si hace falta, ninguno dudará en disparar al otro.",
+   "clave": "SIN DUDAR",
+   "escena": "cafe dia | policia:sentado:enojo@0.55<, ladron:sentado:decidido@-0.55 | | contrapicado>primer_plano temblor",
+   "ve": {
+    "advierten": "policia",
+    "ninguno": "decidido",
+    "otro": "ladron"
+   }
+  },
+  {
+   "texto": "Por eso rompes tu regla y preparas un último golpe: un banco con 12 millones.",
+   "clave": "12 MILLONES",
+   "estribillo": true,
+   "inserto": "dato 12 millones",
+   "escena": "banco dia extras3 | ladron:caminar:decidido@-1.3~-0.4>, socio:caminar:decidido@-1.3~-0.9> | | general>medio",
+   "ve": {
+    "banco": "banco",
+    "golpe": "ladron",
+    "millones": "inserto"
+   }
+  },
+  {
+   "texto": "Pero alguien te delata, y en su oficina el detective sabe cuándo vas a entrar.",
+   "clave": "DELATADO",
+   "inserto": "telefono Banco, hoy",
+   "escena": "comisaria dia | policia:telefono:decidido@-0.4 | pizarra@-0.95 | acercar",
+   "ve": {
+    "delata": "telefono",
+    "oficina": "comisaria",
+    "detective": "policia"
+   }
+  },
+  {
+   "texto": "Y justo cuando sales del banco con las bolsas llenas…",
+   "clave": "LA SALIDA",
+   "escena": "banco dia | ladron:correr:decidido@-1.0~0.1>, socio:correr:decidido@-1.3~-0.4> | dinero, patrulla@1.0+ | general temblor",
+   "ve": {
+    "banco": "banco",
+    "bolsas": "dinero",
+    "sales": "ladron"
+   }
+  },
+  {
+   "texto": "Se trata de Heat, conocida en Latinoamérica como Fuego contra fuego: ladrón contra detective.",
+   "titulo": true,
+   "escena": "banco dia | ladron:parado:decidido@-1.1, policia:parado:decidido@1.1< | | general"
+  },
+  {
+   "texto": "Compártelo con quien nunca podría dejar todo atrás en 30 segundos.",
+   "compartir": true,
+   "escena": "calle dia | socio:telefono:feliz@0.6~-0.3< | nubes | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "dejar": "calle"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿dejarías a quien amas en 30 segundos para escapar con 12 millones?",
+   "clave": "¿LA DEJARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sala dia | ladron:caminar:triste@0.1~1.0>, mujer:parado:triste@-0.9 | puerta@1.0, reloj@0.2 | general>primer_plano",
+   "ve": {
+    "dejarías": "puerta",
+    "amas": "mujer",
+    "segundos": "reloj"
+   }
+  }
+ ]
+}
