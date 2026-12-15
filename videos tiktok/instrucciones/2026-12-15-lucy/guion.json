@@ -1,0 +1,426 @@
+{
+ "titulo": "Lucy",
+ "anio": 2014,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#14243c",
+  "b": "#2a8ad8",
+  "acento": "#7ae0ff"
+ },
+ "reparto": {
+  "lucy": "mujer pelo=largo colorPelo=rubio piel=#f2d2b8 ropa=#d9a64a estampado=leopardo saco=#3a2a20 pantalon=#2a3550 aretes",
+  "lucy_p": "mujer pelo=largo colorPelo=rubio piel=#f2d2b8 ropa=#1a1a22 saco=#2a2a34 cinturon pantalon=#2a3550 aretes brillo=#7ae0ff aura=#5ac8ff guantes=#1a1a22 botas=#1a1a22",
+  "novio": "hombre pelo=corto colorPelo=rubio piel=#ecc8a8 barba sombrero=#6a4a2a ropa=#8a6a4a pantalon=#3a3a40",
+  "mafioso": "hombre pelo=corto colorPelo=negro piel=#e0b890 saco=#1a1a1e ropa=#f0f0f0 corbata=#1a1a1e pantalon=#1a1a1e cicatriz",
+  "policia": "hombre pelo=corto colorPelo=negro piel=#c89870 barba placa saco=#3a4a5a ropa=#d8dce4 pantalon=#2a3040",
+  "profesor": "hombre pelo=corto colorPelo=gris piel=#7a5038 barba lentes saco=#6a5a48 corbata=#4a3a2a pantalon=#4a4038"
+ },
+ "firma": {
+  "paleta": "azul eléctrico del poder sobre la noche de neón de la ciudad asiática, y gris claro de París",
+  "lugares": [
+   "ciudad",
+   "dormitorio",
+   "hospital",
+   "aula",
+   "avion",
+   "calle"
+  ],
+  "personajes": [
+   "lucy",
+   "lucy_p",
+   "mafioso",
+   "policia",
+   "profesor"
+  ],
+  "objetos": [
+   "maleta",
+   "reloj",
+   "luces"
+  ],
+  "escenas": [
+   {
+    "frase": 3,
+    "momento": "el novio la obliga a entregar el maletín"
+   },
+   {
+    "frase": 7,
+    "momento": "la patada que rompe la bolsa en el vientre"
+   },
+   {
+    "frase": 8,
+    "momento": "ve las señales de los celulares"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     3,
+     4,
+     5
+    ],
+    "momento": "el maletín, el mafioso y el secuestro"
+   },
+   {
+    "frases": [
+     6,
+     7,
+     8
+    ],
+    "momento": "la bolsa cosida que se rompe y le da poderes"
+   }
+  ],
+  "tema": "qué harías con todo el poder de tu mente si el tiempo se acaba",
+  "spoilers": [
+   "qué pasa al llegar al 100 %",
+   "el viaje en el tiempo",
+   "el destino del mafioso",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: una estudiante estadounidense en Taipéi es obligada por su novio a entregar un maletín con cuatro bolsas de CPH4 a un capo coreano; matan al novio, la secuestran y le cosen una bolsa en el vientre para llevarla a Europa. Un guardia la patea, la bolsa se rompe y la droga entra en su sangre.",
+    "Acto 2: gana poderes (aprende idiomas, ve señales, controla su cuerpo); en el hospital le sacan la bolsa; contacta a un profesor que estudia el cerebro y le dice que morirá en 24 horas; vuela a París, su cuerpo se deshace en el avión y toma más droga; con un capitán de policía recupera las otras tres bolsas mientras la mafia la persigue.",
+    "Acto 3 y final (uso interno, nunca en la voz): en el laboratorio se inyecta todo, viaja en el tiempo hasta el primer homínido y el Big Bang, llega al 100 % y desaparece; el capitán mata al capo; ella deja un pendrive y el mensaje «estoy en todas partes»."
+   ],
+   "hitos": [
+    {
+     "hito": "el maletín y el secuestro",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "la bolsa cosida y la patada",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "los poderes",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "el hospital y las 24 horas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      9
+     ]
+    },
+    {
+     "hito": "el profesor y el vuelo a París",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "las otras tres bolsas con el capitán",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "llegar al 100 %",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el viaje en el tiempo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "lucy": "Estudiante rubia de pelo largo con blusa de leopardo y chaqueta café, asustada y fuera de lugar.",
+    "lucy_p": "La misma estudiante con los poderes: ropa negra, ojos que brillan en azul y un aura eléctrica.",
+    "mafioso": "Capo coreano de traje negro, camisa blanca y mirada fría, con una cicatriz.",
+    "policia": "Capitán de la policía de París, de barba, chaqueta gris azulada y placa.",
+    "profesor": "Profesor mayor que estudia el cerebro, con barba canosa, lentes y saco café."
+   },
+   "palabras_spoiler": [
+    "Big Bang",
+    "dinosaurio",
+    "pendrive",
+    "todas partes",
+    "computadora"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Lucy_(2014_film)",
+    "https://www.xataka.com.mx/cine-y-tv/hoy-netflix-pelicula-ciencia-ficcion-scarlett-johansson-que-desafia-inteligencia-humana-ciencia-desmiente",
+    "https://www.justwatch.com/cl/pelicula/lucy"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia ficcion",
+    "accion"
+   ],
+   "tono": "rápido, eléctrico y con reloj en contra",
+   "gancho": "yt-script",
+   "por_que": "la película vive de una cifra (del 10 al 100 %) y de un plazo (24 horas): la cifra abre en acción, el plazo crea el conflicto antes del segundo 5"
+  },
+  "ambiente": {
+   "ciudad": {
+    "luz": "neón de noche y sol húmedo de día",
+    "clima": "húmedo",
+    "color": "azul y magenta"
+   },
+   "dormitorio": {
+    "luz": "una lámpara fría",
+    "clima": "encierro",
+    "color": "gris verdoso"
+   },
+   "hospital": {
+    "luz": "tubos blancos",
+    "clima": "interior",
+    "color": "blanco y celeste"
+   },
+   "aula": {
+    "luz": "luz de tarde por los ventanales",
+    "clima": "interior",
+    "color": "madera y verde pizarra"
+   },
+   "avion": {
+    "luz": "ventanillas de día",
+    "clima": "cabina presurizada",
+    "color": "gris claro"
+   },
+   "calle": {
+    "luz": "día gris de París",
+    "clima": "fresco",
+    "color": "piedra clara y azul"
+   }
+  },
+  "caracterizacion": {
+   "lucy": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "blusa de leopardo, chaqueta café y pelo rubio largo"
+   },
+   "lucy_p": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "ropa negra, ojos azules brillantes y aura eléctrica"
+   },
+   "mafioso": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "traje negro, camisa blanca, corbata negra y cicatriz en la cara"
+   },
+   "policia": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "barba, placa y chaqueta gris azulada"
+   },
+   "profesor": {
+    "ambiente": "aula",
+    "rasgos_en_escena": "lentes, barba canosa y saco café"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Una droga lleva tu cerebro del 10 al 100 por ciento.",
+   "clave": "100 %",
+   "promesa": true,
+   "inserto": "dato 100% cerebro",
+   "escena": "ciudad noche extras3 | lucy_p:flotar:decidido@-0.65 | luces | general temblor",
+   "ve": {
+    "droga": "aura",
+    "cerebro": "brillo",
+    "100": "inserto"
+   }
+  },
+  {
+   "texto": "Pero ese poder te mata en 24 horas.",
+   "clave": "24 HORAS",
+   "inserto": "contador 24 horas",
+   "escena": "ciudad noche | lucy_p:parado:miedo@-0.3 | reloj@-0.9 | orbitar>primer_plano temblor",
+   "ve": {
+    "poder": "aura",
+    "horas": "inserto",
+    "mata": "miedo"
+   }
+  },
+  {
+   "texto": "Imagina que eres una estudiante en Asia, y tu novio te obliga a entregar un maletín.",
+   "clave": "EL MALETÍN",
+   "kicker": "IMAGINA QUE…",
+   "escena": "ciudad dia extras3 | lucy:hablar:miedo@-0.35, novio:senalar:feliz@0.45< | maleta@0.0+ | general>medio",
+   "ve": {
+    "estudiante": "lucy",
+    "novio": "novio",
+    "maletín": "maleta",
+    "Asia": "ciudad"
+   }
+  },
+  {
+   "texto": "Pero el maletín es para un mafioso, y adentro hay cuatro bolsas de droga.",
+   "clave": "4 BOLSAS",
+   "kicker": "EL DETONANTE",
+   "inserto": "dato 4 bolsas",
+   "escena": "ciudad dia | lucy:parado:miedo@-0.5, mafioso:caminar:enojo@-1.4~-1.05> | maleta@-0.8 | general",
+   "ve": {
+    "mafioso": "mafioso",
+    "maletín": "maleta",
+    "bolsas": "inserto"
+   }
+  },
+  {
+   "texto": "Frente a ti, sus hombres matan a tu novio y te secuestran.",
+   "clave": "SECUESTRADA",
+   "escena": "ciudad noche extras2 | mafioso:senalar:enojo@0.5<, lucy:miedo:miedo@-0.4 | patrulla@-1.1 | acercar temblor",
+   "ve": {
+    "hombres": "extras",
+    "secuestran": "miedo",
+    "ti": "lucy"
+   }
+  },
+  {
+   "texto": "En una habitación te cosen una en el vientre para cruzarla a Europa.",
+   "clave": "EN EL VIENTRE",
+   "inserto": "mapa Asia>Europa",
+   "escena": "dormitorio noche | lucy:sentado:miedo@-0.3 | | general",
+   "ve": {
+    "habitación": "dormitorio",
+    "cosen": "miedo",
+    "Europa": "inserto"
+   }
+  },
+  {
+   "texto": "Lo peor: un guardia te patea, la bolsa se rompe y entra en tu sangre.",
+   "clave": "EN TU SANGRE",
+   "kicker": "LO PEOR",
+   "escena": "dormitorio noche | lucy_p:agachado:grito@-0.35 | | medio temblor",
+   "ve": {
+    "sangre": "aura",
+    "patea": "grito",
+    "bolsa": "agachado"
+   }
+  },
+  {
+   "texto": "De golpe aprendes idiomas en minutos y ves las señales de cada celular.",
+   "clave": "PODERES",
+   "inserto": "lista idiomas;señales;celulares",
+   "escena": "ciudad dia extras4 | lucy_p:caminar:decidido@-1.2~-0.4> | luces | general>medio",
+   "ve": {
+    "señales": "luces",
+    "celular": "extras",
+    "idiomas": "inserto"
+   }
+  },
+  {
+   "texto": "En el hospital te la sacan, pero tu cuerpo no lo resistirá.",
+   "clave": "EL HOSPITAL",
+   "kicker": "EL PROBLEMA",
+   "escena": "hospital dia | lucy_p:sentado:decidido@-0.45 | cama@1.05 | acercar",
+   "ve": {
+    "hospital": "hospital",
+    "sacan": "cama",
+    "cuerpo": "lucy_p"
+   }
+  },
+  {
+   "texto": "Por eso contactas a un profesor que estudia la mente en una universidad.",
+   "clave": "EL PROFESOR",
+   "inserto": "telefono Profesor",
+   "escena": "aula dia | profesor:telefono:sorpresa@-0.3 | pizarra@-0.9 | lateral",
+   "ve": {
+    "profesor": "profesor",
+    "universidad": "aula",
+    "mente": "pizarra"
+   }
+  },
+  {
+   "texto": "En el avión a París, tu cuerpo se deshace y tomas más droga.",
+   "clave": "SE DESHACE",
+   "inserto": "mapa Asia>París",
+   "escena": "avion dia | lucy_p:sentado:miedo@-0.3 | | orbitar>primer_plano temblor",
+   "ve": {
+    "avión": "avion",
+    "deshace": "miedo",
+    "droga": "aura"
+   }
+  },
+  {
+   "texto": "Allí, con un capitán de policía, recuperas las otras tres bolsas antes que la mafia.",
+   "clave": "3 BOLSAS",
+   "escena": "calle dia extras2 | lucy_p:caminar:decidido@-1.2~-0.35>, policia:caminar:decidido@-1.3~-0.85> | patrulla@0.9+ | general>medio",
+   "ve": {
+    "capitán": "policia",
+    "policía": "patrulla",
+    "recuperas": "decidido"
+   }
+  },
+  {
+   "texto": "Cada hora tu cerebro usa más, pero tu cuerpo aguanta menos.",
+   "clave": "CADA HORA",
+   "estribillo": true,
+   "escena": "calle tarde | lucy_p:pensar:decidido@-0.35 | reloj@-0.95 | contrapicado>primer_plano",
+   "ve": {
+    "hora": "reloj",
+    "cerebro": "brillo",
+    "cuerpo": "aura"
+   }
+  },
+  {
+   "texto": "Y justo cuando tu mente está por llegar al 100 por ciento…",
+   "clave": "AL LÍMITE",
+   "escena": "aula tarde | lucy_p:flotar:decidido@0.0, profesor:sorpresa:sorpresa@-0.95 | pizarra@0.9 | general temblor",
+   "ve": {
+    "mente": "brillo",
+    "100": "aura",
+    "llegar": "flotar"
+   }
+  },
+  {
+   "texto": "Se trata de Lucy, una película de acción y ciencia ficción imposible de olvidar.",
+   "titulo": true,
+   "escena": "ciudad noche | lucy_p:parado:decidido@-1.1, policia:parado:decidido@1.1< | luces | general"
+  },
+  {
+   "texto": "Compártelo con quien jura que solo usa una parte de su mente.",
+   "compartir": true,
+   "escena": "ciudad dia extras2 | policia:telefono:feliz@0.6~-0.3< | nubes | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "jura": "policia"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿usarías el 100 por ciento de tu cerebro aunque solo te quedaran 24 horas?",
+   "clave": "¿LO USARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "ciudad tarde | lucy_p:caminar:decidido@-1.0~-0.1> | reloj@0.7 | general>primer_plano",
+   "ve": {
+    "cerebro": "brillo",
+    "horas": "reloj",
+    "usarías": "aura"
+   }
+  }
+ ]
+}
