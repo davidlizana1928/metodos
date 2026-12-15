@@ -197,6 +197,8 @@ export function personaje(o, P, sem) {
   else frente = Pa(capa, pelo, ol(6));
   if (o.gorro) frente += Pa("M-118,-118 C-124,-262 124,-262 118,-118Z", o.gorro, ol(6)) + R(-120, -142, 240, 36, osc(o.gorro, 0.2), `rx="14" ${ol(5)}`);
   if (o.gorra) frente += Pa("M-114,-150 C-112,-262 112,-262 114,-150Z", o.gorra, ol(6)) + Pa("M-10,-160 Q80,-176 150,-150 Q80,-140 -10,-146Z", osc(o.gorra, 0.15), ol(5));
+  // casco de piloto de caza (no de astronauta): casco ajustado, visera polarizada subida, orejeras y franja del color de acento
+  if (o.casco_piloto) { const c = o.casco_piloto; frente += Pa("M-124,-100 C-136,-276 136,-276 124,-100 L104,-100 C102,-158 76,-184 0,-188 C-76,-184 -102,-158 -104,-100Z", c, ol(6)) + El(-118, -110, 28, 42, osc(c, 0.18), ol(5)) + El(118, -110, 28, 42, osc(c, 0.18), ol(5)) + Pa("M-104,-196 Q0,-226 104,-196 L98,-168 Q0,-192 -98,-168Z", "#1c2634", ol(5)) + Pa("M-70,-206 Q-20,-218 30,-214", "none", `stroke="#9fd0ff" stroke-width="6" opacity=".7" stroke-linecap="round"`) + Pa("M-14,-268 Q0,-272 14,-268 L12,-226 L-12,-226Z", acento, ol(3)); }
   if (o.capucha) { atras = Pa("M-140,-90 C-150,-290 150,-290 140,-90 L120,10 L-120,10Z", o.capucha, ol(6)) + atras; frente += Pa("M-128,-110 C-130,-262 130,-262 128,-110 C112,-220 -112,-220 -128,-110Z", o.capucha, ol(5)); }
   if (o.orejas) atras = orejas(o.orejas, o.orejasColor || piel, cla(o.orejasColor || piel, 0.45)) + atras;
   if (o.cuernos) atras += [-1, 1].map((k) => Pa(`M${k * 50},-214 Q${k * 92},-268 ${k * 132},-300 Q${k * 106},-246 ${k * 84},-196Z`, o.cuernos, ol(5))).join("");
@@ -222,6 +224,7 @@ export function personaje(o, P, sem) {
   };
   const cejaC = o.barba || viejo ? pelo : osc(pelo, 0.2);
   const ceja = (x, s) => G(`translate(${x},${-172 + cy}) rotate(${cr * s})`, Li(-24, 0, 24, 0, cejaC, 13));
+  const aviador = o.aviador ? [-40, 40].map((x) => Pa(`M${x - 38},-146 L${x + 38},-146 Q${x + 42},-100 ${x + 8},-90 Q${x - 34},-90 ${x - 38},-146Z`, "#24323f", ol(5)) + Pa(`M${x - 24},-136 L${x - 4},-136`, "none", `stroke="#cfe6ff" stroke-width="5" opacity=".6" stroke-linecap="round"`)).join("") + Li(-4, -144, 4, -144, "#c8a24a", 6) + Li(-78, -142, -104, -132, "#c8a24a", 5) + Li(78, -142, 104, -132, "#c8a24a", 5) : "";
   const lentes = o.lentes ? Ci(-40, -122, 38, "none", ol(6)) + Ci(40, -122, 38, "none", ol(6)) + Li(-4, -124, 4, -124, OL, 6) : "";
   const casco = o.casco ? El(0, -118, 150, 158, cla(acento, 0.6), `opacity=".22" ${ol(5)}`) + Pa("M-90,-220 Q-40,-262 30,-258", "none", `stroke="#fff" stroke-width="10" opacity=".7" stroke-linecap="round"`) : "";
   const lagr = `<g class="lagr" style="display:none">${El(-46, -78, 9, 14, "#8fd0ff", ol(3))}${El(46, -78, 9, 14, "#8fd0ff", ol(3))}</g>`;
@@ -235,7 +238,7 @@ export function personaje(o, P, sem) {
     ${barba}${o.antifaz ? Pa("M-100,-150 Q0,-176 100,-150 L104,-98 Q50,-86 0,-104 Q-50,-86 -104,-98Z", o.antifaz, ol(5)) : ""}${o.mascara ? "" : o.un_ojo ? G("translate(0,0) scale(1.6) translate(0,46)", ojo("I", 0)) + ceja(0, 1) : ojo("I", -40) + ojo("D", 40) + (o.careta2 ? "" : ceja(-40, 1) + ceja(40, -1))}
     ${Pa("M-4,-104 Q12,-90 -2,-80", "none", `stroke="${OL}" stroke-width="5" stroke-linecap="round"`)}
     ${rostro}<g class="boca"${o.mascara || o.careta ? ' style="opacity:0"' : ""}>${robot ? R(-30, -66, 60, 22, "#2a2f38", `rx="6" ${ol(4)}`) + [-15, 0, 15].map((x) => Li(x, -64, x, -46, "#6a7380", 3)).join("") : BOCAS[emo] || BOCAS.neutral}</g><g class="bocaA" style="display:none">${El(0, -54, 18, 22, "#4a1418", ol(5))}</g>
-    ${frente}${lentes}${lagr}
+    ${frente}${lentes}${aviador}${lagr}
     ${o.yelmo ? Pa("M-118,-104 C-128,-250 128,-250 118,-104 L106,-70 L90,-150 Q0,-178 -90,-150 L-106,-70Z", o.yelmo, ol(6)) + Pa("M-16,-182 L16,-182 L10,-120 L0,-102 L-10,-120Z", osc(o.yelmo, 0.35), ol(4)) + Ci(-40, -122, 40, "none", `stroke="${osc(o.yelmo, 0.45)}" stroke-width="12"`) + Ci(40, -122, 40, "none", `stroke="${osc(o.yelmo, 0.45)}" stroke-width="12"`) + Pa("M-90,-200 Q-40,-236 20,-232", "none", `stroke="#fff" stroke-width="7" opacity=".35" stroke-linecap="round"`) : ""}
     ${casco}
   </g>`;
@@ -312,6 +315,22 @@ function ventana(x, y, w, h, n, P) {
 }
 function lampara(x, y, c) { return Li(x, -500, x, y - 40, "#222", 5) + Pa(`M${x - 60},${y} L${x - 30},${y - 50} L${x + 30},${y - 50} L${x + 60},${y}Z`, "#2a2a30", ol(5)) + luz(x, y + 20, 420, c, 0.75, `data-a="parp" data-b=""`); }
 
+function caza(s, col, P) {
+  // avión de combate de costado, morro a la derecha: derivas dobles, ala en flecha, cúpula, toma de aire, postquemador encendido y estelas
+  const c = col || "#8a96a4", d = osc(c, 0.25), cl = cla(c, 0.22), ac = P ? P.acento : "#ffd23f";
+  return G(`scale(${s})`,
+    Li(-330, 130, -1100, 150, "#ffffff", 5, 'opacity=".55"') + Li(-420, -190, -1150, -200, "#ffffff", 4, 'opacity=".45"')
+    + `<g data-a="llama" data-b="">${Pa("M-380,-16 Q-540,-34 -640,0 Q-540,34 -380,16Z", "#ff7a1a")}${Pa("M-380,-8 Q-480,-16 -540,0 Q-480,16 -380,8Z", "#fff0a0")}</g>` + luz(-440, 0, 150, "#ff9a3a", 0.85, 'data-a="parp" data-b=""')
+    + Pa("M-120,-12 L-310,-150 L-226,-150 L20,-16Z", d, ol(5))
+    + Pa("M-380,-36 L170,-42 Q330,-38 410,0 Q330,22 170,26 L-380,28Z", c, ol(7))
+    + Pa("M300,-24 Q372,-14 410,0 Q372,12 300,18Z", d, ol(4))
+    + Pa("M30,-4 L160,-6 L160,28 L50,28Z", osc(c, 0.45), ol(4))
+    + Pa("M80,-42 Q150,-104 262,-44Z", "#22364e", ol(5)) + Pa("M118,-54 Q160,-88 214,-56", "none", `stroke="#cfe6ff" stroke-width="7" opacity=".75" stroke-linecap="round"`)
+    + Pa("M-372,-36 L-440,-200 L-366,-200 L-262,-40Z", c, ol(6)) + Pa("M-300,-38 L-350,-168 L-300,-168 L-226,-40Z", d, ol(4))
+    + Pa("M-170,12 L-340,136 L-236,136 L40,16Z", cl, ol(6))
+    + Pa("M-370,16 L-452,74 L-388,74 L-306,20Z", d, ol(5))
+    + R(-240, -16, 360, 10, ac) + R(-210, 104, 190, 18, "#ececec", `rx="8" ${ol(3)}`) + Pa("M-20,104 L18,113 L-20,122Z", "#d23a2a", ol(3)));
+}
 function avionLado(x, y, s, col, P) {
   // avión de costado: fuselaje, cola, ala, ventanillas y puerta abierta con luz
   const c = col || "#e8ecf0";
@@ -548,6 +567,37 @@ const LUG = {
     for (const x of [-420, 1500]) mid += R(x - 110, 160, 220, 1360, osc(piedra, 0.15), ol(7)) + R(x - 130, 120, 260, 70, osc(piedra, 0.3), ol(6)) + luz(x, 200, 300, "#fff4c0", n ? 0.9 : 0.4) + Pa(`M${x},210 L${x + 420},1400 L${x + 120},1400Z`, grad([[0, "#fff4c0", n ? 0.3 : 0.1], [1, "#fff4c0", 0]]));
     const main = R(-800, PISO - 140, 2700, 1400, grad([[0, n ? "#2a2a2e" : "#7a7462"], [1, "#1a1a1c"]]));
     return { far, mid, main, fore: "" };
+  },
+  canon(op, P, r) {
+    // cañón a baja altura: paredes de roca con estratos a los lados, mesetas lejanas, río al fondo y rocas que pasan veloces
+    const n = op.noche, roca = n ? "#5a3442" : "#c8683a", roca2 = n ? "#3e2432" : "#a04e2c";
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 60, 500) + luna(800, 280) : sol(780, 300, "#fff0c0"));
+    far += Pa("M-800,1000 L-600,820 L-300,820 L-200,900 L200,900 L320,760 L700,760 L820,880 L1300,880 L1400,780 L1900,780 L1900,1400 L-800,1400Z", n ? "#2e2440" : "#e0a27a", ol(5));
+    const muro = (k) => { const X = (x) => (k < 0 ? x : 1080 - x); let d = `M${X(-800)},-500 L${X(40)},-500 L${X(150)},260 L${X(70)},640 L${X(210)},1060 L${X(110)},1520 L${X(-800)},1520Z`, s = Pa(d, roca, ol(8));
+      for (let j = 0; j < 9; j++) { const y = -380 + j * 210; s += Pa(`M${X(-800)},${y} Q${X(-300)},${y + 40} ${X(60 + (j % 3) * 50)},${y + 10}`, "none", `stroke="${roca2}" stroke-width="${10 + (j % 3) * 6}" opacity=".8"`); }
+      return s + Pa(`M${X(150)},260 L${X(70)},640 L${X(210)},1060 L${X(110)},1520 L${X(40)},1520 L${X(-20)},1060 L${X(-60)},640 L${X(20)},260Z`, cla(roca, 0.18), 'opacity=".6"'); };
+    const mid = muro(-1) + muro(1);
+    let main = R(-800, PISO - 120, 2700, 1400, grad([[0, n ? "#3a2a2e" : "#d8a070"], [1, n ? "#1e1418" : "#9a5a34"]])) + Pa(`M-800,${PISO + 120} Q100,${PISO + 20} 540,${PISO + 140} T1900,${PISO + 100} L1900,${PISO + 230} Q1000,${PISO + 270} 540,${PISO + 260} T-800,${PISO + 250}Z`, n ? "#2a3a6a" : "#5ab0e0", ol(5));
+    main += `<g data-a="rafaga" data-b="" data-v="0">${Array.from({ length: 12 }, (_, i) => El(-700 + i * 240, PISO - 40 + (i % 3) * 70, 60 + (i % 4) * 20, 26, osc(roca, 0.25), ol(4))).join("")}</g>`;
+    const fore = Array.from({ length: 8 }, (_, i) => `<g data-a="rafaga" data-b="" data-v="${i}">${Li(-200, 380 + i * 140, 120, 380 + i * 140, "#ffffff", 6, 'opacity=".55"')}</g>`).join("");
+    return { far, mid, main, fore };
+  },
+  cabina(op, P, r) {
+    // cabina de un caza por dentro: el terreno corre inclinado tras la cúpula, marco curvo con espejos, HUD verde, asiento eyectable y panel de pantallas
+    const n = op.noche;
+    let far = cielo(n, P, op.tarde) + (n ? estrellas(r, 80, 600) : sol(880, 300, "#fff4d0"));
+    far += G("rotate(-9 540 1100)", Pa("M-1000,1040 L-700,930 L-460,1000 L-160,890 L160,990 L460,910 L760,1000 L1080,890 L1400,980 L2100,930 L2100,2600 L-1000,2600Z", n ? "#1e1a2a" : "#c0703e", ol(5)) + R(-1000, 1130, 3100, 1500, n ? "#141220" : "#8a4a2a") + `<g data-a="rafaga" data-b="" data-v="1">${Array.from({ length: 14 }, (_, i) => El(-900 + i * 220, 1200 + (i % 3) * 90, 50, 20, n ? "#2a2236" : "#6a3a20")).join("")}</g>`);
+    let mid = Pa("M-800,-500 L-800,1700 L-260,1700 Q-300,330 540,150 Q1380,330 1340,1700 L1900,1700 L1900,-500Z", "#2a2e36", ol(8)) + Pa("M-260,1700 Q-300,330 540,150 Q1380,330 1340,1700", "none", `stroke="#4a505a" stroke-width="22"`);
+    mid += R(330, 150, 160, 54, "#3a4048", `rx="12" ${ol(5)}`) + R(590, 150, 160, 54, "#3a4048", `rx="12" ${ol(5)}`) + R(344, 160, 132, 34, "#9ab8d8", 'opacity=".7"') + R(604, 160, 132, 34, "#9ab8d8", 'opacity=".7"');
+    const hg = "#6aff8a";
+    mid += R(380, 470, 320, 330, hg, `opacity=".07" ${ol(4)}`) + Ci(540, 620, 34, "none", `stroke="${hg}" stroke-width="5"`) + Li(500, 620, 580, 620, hg, 4)
+      + [0, 1, 2].map((j) => Li(430, 540 + j * 80, 500, 540 + j * 80, hg, 4) + Li(580, 540 + j * 80, 650, 540 + j * 80, hg, 4)).join("")
+      + `<text x="410" y="510" font-family="Oswald" font-size="30" fill="${hg}">500</text><text x="610" y="510" font-family="Oswald" font-size="30" fill="${hg}">G 7</text>`;
+    const main = R(430, 820, 220, 700, "#3a3e30", `rx="40" ${ol(7)}`) + R(456, 846, 168, 90, "#4a4e3a", `rx="20" ${ol(4)}`) + Pa("M470,980 L610,980 L600,1010 L480,1010Z", "#e8c040", ol(3));
+    let fore = Pa("M-800,1330 Q540,1230 1900,1330 L1900,2600 L-800,2600Z", "#22262c", ol(8)) + Pa("M-800,1330 Q540,1230 1900,1330", "none", `stroke="#3a4048" stroke-width="18"`);
+    for (const [x, c] of [[140, "#6aff8a"], [540, "#ffb43a"], [940, "#6aff8a"]]) fore += R(x - 130, 1380, 260, 200, "#0c1014", `rx="14" ${ol(6)}`) + Li(x - 100, 1440, x + 100, 1440, c, 4, 'opacity=".8"') + Li(x - 100, 1490, x + 60, 1490, c, 4, 'opacity=".6"') + Ci(x + 70, 1530, 24, "none", `stroke="${c}" stroke-width="4" opacity=".8"`);
+    fore += Ci(1260, 1420, 22, "#ff3a2a", ol(4) + ' data-a="blink" data-b="" data-v="4"') + luz(1260, 1420, 90, "#ff3a2a", 0.7, 'data-a="blink" data-b="" data-v="4"');
+    return { far, mid, main, fore };
   },
   pista(op, P, r) {
     // pista de aterrizaje: terminal al fondo, asfalto con líneas y el avión con la puerta abierta y su escalerilla
@@ -824,6 +874,10 @@ const PROPS = {
   sombra: { capa: "main", f: (x, P) => G(`translate(${x},${PISO}) scale(1.05)`, El(0, -590, 108, 118, "#050408") + Pa("M-76,-470 C-90,-300 -80,-120 -60,0 L60,0 C80,-120 90,-300 76,-470Z", "#050408") + Ci(-36, -600, 10, P.acento, anim("blink", "", 'data-v="9"')) + Ci(36, -600, 10, P.acento, anim("blink", "", 'data-v="9"')), 'opacity=".95"') },
   // avión por fuera con la puerta abierta y la escalerilla que baja al piso, junto a x (para subir o entrar)
   avion: { capa: "main", f: (x, P) => avionPuerta(x, P) },
+  // caza en vuelo bajo que cruza el cuadro de izquierda a derecha durante la frase, con postquemador y estelas
+  caza: { capa: "main", f: (x, P) => `<g data-a="vuela" data-b="translate(${x},${PISO - 660})" transform="translate(${x},${PISO - 660})">${caza(1.05, "#8a96a4", P)}</g>` },
+  // escuadrilla de 3 cazas en formación que cruza el cuadro
+  escuadron: { capa: "main", f: (x, P) => `<g data-a="vuela" data-b="translate(${x},${PISO - 680})" transform="translate(${x},${PISO - 680})">${G("translate(-430,-180)", caza(0.62, "#7a8694", P))}${G("translate(-470,130)", caza(0.7, "#808c9a", P))}${caza(0.95, "#8a96a4", P)}</g>` },
   // muro de llamas a lo ancho del piso, centrado en x (algo arde: incendio, explosión, fuego que avanza)
   incendio: { capa: "fore", f: (x) => luz(x, PISO - 100, 900, "#ff6a1a", 0.75, 'data-a="parp" data-b=""') + Array.from({ length: 9 }, (_, i) => { const fx = x - 640 + i * 160, h = 260 + ((i * 37) % 5) * 60; return Pa(`M${fx - 90},${PISO + 160} Q${fx - 60},${PISO + 160 - h * 0.6} ${fx},${PISO + 160 - h} Q${fx + 60},${PISO + 160 - h * 0.6} ${fx + 90},${PISO + 160}Z`, "#ff7a1a", anim("llama", "", `data-v="${i}"`)) + Pa(`M${fx - 50},${PISO + 160} Q${fx - 30},${PISO + 160 - h * 0.35} ${fx},${PISO + 160 - h * 0.6} Q${fx + 30},${PISO + 160 - h * 0.35} ${fx + 50},${PISO + 160}Z`, "#ffd84a", anim("llama", "", `data-v="${i + 3}"`)); }).join("") + R(x - 800, PISO + 150, 1600, 400, "#2a0e06") },
   // trineo con un saco enorme de regalos robados
@@ -1083,6 +1137,8 @@ export function crearToon(svg, spec) {
       else if (a === "huella") el.setAttribute("opacity", lt > 0.2 + v * 0.28 ? 1 : 0);
       else if (a === "barre") el.setAttribute("transform", `${el.dataset.b} translate(${Math.sin(lt * 1.6) * 180},${Math.cos(lt * 3.2) * 20})`);
       else if (a === "pop") { const kp = Math.min(1, Math.max(0, (lt - p.pl.d * 0.35) / 0.3)), sc = kp < 1 ? 0.2 + ease(kp) * 0.92 : 1; el.setAttribute("transform", `translate(${v},${PISO}) scale(${sc}) translate(${-v},${-PISO})`); el.setAttribute("opacity", kp > 0 ? 1 : 0); }
+      else if (a === "vuela") { const kv = Math.min(1, lt / p.pl.d); el.setAttribute("transform", `${el.dataset.b} translate(${lerp(-180, 620, kv).toFixed(1)},${(Math.sin(lt * 3.1) * 16).toFixed(1)}) rotate(${(Math.sin(lt * 2.3) * 2.5).toFixed(2)})`); }
+      else if (a === "rafaga") el.setAttribute("transform", `translate(${900 - ((lt * 1500 + v * 420) % 2900)},0)`);
       else if (a === "deriva") el.setAttribute("transform", `translate(${((lt * v + 1200) % 2600) - 1300},0)`);
       else if (a === "batir") el.setAttribute("transform", `scale(1,${(0.35 + 0.65 * Math.abs(Math.sin(lt * 9 + v))).toFixed(3)})`);
       else if (a === "planea") el.setAttribute("transform", `${el.dataset.b} translate(${(Math.sin(lt * 0.9) * 30).toFixed(1)},${(Math.sin(lt * 1.7) * 22).toFixed(1)}) rotate(${(Math.sin(lt * 1.1) * 3).toFixed(2)})`);
