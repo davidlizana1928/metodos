@@ -1,0 +1,401 @@
+{
+ "titulo": "Top Gun: Maverick",
+ "anio": 2022,
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#0f2a44",
+  "b": "#e05a2b",
+  "acento": "#ffd23f"
+ },
+ "reparto": {
+  "piloto": "hombre pelo=corto colorPelo=castano piel=#e5b08a aviador saco=#7a4a2a ropa=#4a5a3a pantalon=#4a5a3a",
+  "piloto_c": "hombre pelo=corto colorPelo=castano piel=#e5b08a casco_piloto=#e8e8ea ropa=#4a5a3a pantalon=#4a5a3a",
+  "hijo": "hombre pelo=corto colorPelo=#3a2416 piel=#f3cfb1 ropa=#e0703a estampado=manchas estampadoColor=#2a7a5a pantalon=#c8b48a",
+  "hijo_c": "hombre pelo=corto colorPelo=#3a2416 piel=#f3cfb1 casco_piloto=#c43b3b ropa=#4a5a3a pantalon=#4a5a3a",
+  "rival": "hombre pelo=corto colorPelo=rubio piel=#f3cfb1 ropa=#4a5a3a pantalon=#4a5a3a cinturon=#2a2a2a",
+  "almirante": "hombre pelo=corto colorPelo=gris piel=#c98d63 saco=#1e2a44 ropa=#e9e4d5 corbata=#1e2a44 placa"
+ },
+ "firma": {
+  "paleta": "azul cielo, roca naranja del cañón y gris de los cazas",
+  "lugares": [
+   "canon",
+   "cabina",
+   "base",
+   "desierto",
+   "comisaria"
+  ],
+  "personajes": [
+   "piloto",
+   "hijo",
+   "rival",
+   "almirante"
+  ],
+  "objetos": [
+   "caza",
+   "escuadron",
+   "reloj"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el caza que vuela bajo por el cañón"
+   },
+   {
+    "frase": 3,
+    "momento": "la planta de uranio al final del cañón"
+   },
+   {
+    "frase": 11,
+    "momento": "el piloto vuela solo la ruta, sin permiso"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     3,
+     4,
+     5
+    ],
+    "momento": "la misión imposible y los vuelos de prueba que fracasan"
+   },
+   {
+    "frases": [
+     6,
+     7,
+     8
+    ],
+    "momento": "el hijo del amigo caído que lo culpa"
+   }
+  ],
+  "tema": "el precio de proteger a alguien y la confianza que se gana volando",
+  "spoilers": [
+   "cómo termina la misión",
+   "qué pasa con el hijo del amigo",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un veterano piloto de pruebas que nunca quiso ascender es enviado a la escuela de combate para entrenar a graduados para atacar una planta de uranio enterrada al final de un cañón defendido por misiles.",
+    "Acto 2: los vuelos de prueba fracasan; el hijo de su amigo caído lo culpa porque frenó su carrera; un piloto arrogante lo provoca; el almirante le quita el mando y él vuela la ruta solo, sin permiso.",
+    "Acto 3 y final (uso interno, nunca en la voz): la misión y lo que pasa con el equipo; no se cuentan."
+   ],
+   "hitos": [
+    {
+     "hito": "2 minutos y medio para cumplir la misión",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "entrenar a jóvenes pilotos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "la planta de uranio al final de un cañón con misiles",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "los vuelos de prueba fracasan",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "el hijo del amigo caído lo culpa por frenar su carrera",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "el piloto arrogante",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "el almirante le quita el mando",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "sube solo a su caza, sin permiso, a volar la ruta",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "cómo le va en ese vuelo",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "cómo termina la misión",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "piloto": "Veterano piloto de pruebas de la Marina, lentes de aviador y chaqueta de cuero café sobre traje verde; en la cabina, casco blanco.",
+    "hijo": "Joven piloto, hijo del amigo caído, con camisa estampada; en la cabina, casco rojo. Quiere demostrar que vale y no perdona.",
+    "rival": "Piloto rubio y arrogante, con traje de vuelo verde; se burla en cada entrenamiento.",
+    "almirante": "Almirante de pelo gris, saco azul oscuro, corbata y placa; no cree en la ruta y le quita el mando."
+   },
+   "palabras_spoiler": [
+    "reconciliación",
+    "cómo termina",
+    "eyecta",
+    "derriban"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Top_Gun:_Maverick",
+    "https://tvtropes.org/pmwiki/pmwiki.php/Trivia/TopGunMaverick",
+    "https://sofrep.com/news/top-gun-maverick-review-the-mission-part-3/"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "acción",
+    "drama"
+   ],
+   "tono": "vertiginoso, de vuelo bajo y cuenta regresiva, con culpa de familia",
+   "gancho": "yt-script",
+   "por_que": "la tensión está en el vuelo bajo y en el reloj: manda el caza en movimiento, la cabina y el temblor en los picos"
+  },
+  "ambiente": {
+   "canon": {
+    "luz": "sol fuerte de mediodía",
+    "clima": "seco y despejado",
+    "color": "roca naranja y cielo azul"
+   },
+   "cabina": {
+    "luz": "sol que entra por la cúpula y HUD verde",
+    "clima": "despejado en el aire",
+    "color": "gris oscuro, verde y ámbar"
+   },
+   "base": {
+    "luz": "día de sol sobre la pista",
+    "clima": "seco y caluroso",
+    "color": "verde militar y azul"
+   },
+   "desierto": {
+    "luz": "sol alto",
+    "clima": "seco",
+    "color": "arena dorada"
+   },
+   "comisaria": {
+    "luz": "luz de oficina entre persianas",
+    "clima": "interior",
+    "color": "madera y azul oscuro"
+   }
+  },
+  "caracterizacion": {
+   "piloto": {
+    "ambiente": "base",
+    "rasgos_en_escena": "lentes de aviador y chaqueta de cuero café en la base; casco blanco en la cabina"
+   },
+   "hijo": {
+    "ambiente": "base",
+    "rasgos_en_escena": "camisa estampada en la base; casco rojo en la cabina"
+   },
+   "rival": {
+    "ambiente": "base",
+    "rasgos_en_escena": "traje de vuelo verde y pelo rubio"
+   },
+   "almirante": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "saco azul oscuro, corbata y placa en su oficina"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Tienes 2 minutos y medio para volar bajo el radar, destruir el objetivo y volver vivo.",
+   "clave": "2 MINUTOS",
+   "promesa": true,
+   "escena": "canon dia | | caza@0 | general temblor",
+   "ve": {
+    "volar": "caza",
+    "radar": "caza",
+    "objetivo": "canon"
+   }
+  },
+  {
+   "texto": "Imagina que eres el piloto más veterano, y nadie más puede entrenar a los jóvenes.",
+   "clave": "VETERANO",
+   "kicker": "IMAGINA QUE…",
+   "escena": "base dia extras3 | piloto:caminar:decidido@-1.3~-0.3, hijo:parado:enojo@0.6 | nubes | general>medio",
+   "ve": {
+    "piloto": "piloto",
+    "jóvenes": "hijo",
+    "entrenar": "extras"
+   }
+  },
+  {
+   "texto": "Pero el objetivo es una planta de uranio, al final de un cañón lleno de misiles.",
+   "clave": "URANIO",
+   "inserto": "titular Planta de uranio",
+   "escena": "canon dia | | escuadron@-0.2 | general temblor",
+   "ve": {
+    "planta": "inserto",
+    "cañón": "canon",
+    "misiles": "escuadron"
+   }
+  },
+  {
+   "texto": "Y en la cabina, tus alumnos tiemblan: nunca han volado tan rápido.",
+   "clave": "TIEMBLAN",
+   "kicker": "EL PROBLEMA",
+   "escena": "cabina dia | hijo_c:sentado:miedo | | medio>primer_plano",
+   "ve": {
+    "cabina": "cabina",
+    "alumnos": "hijo_c",
+    "tiemblan": "miedo"
+   }
+  },
+  {
+   "texto": "En cada vuelo de prueba, el radar los encuentra antes del objetivo, y la misión fracasa.",
+   "clave": "RADAR",
+   "inserto": "mensaje Radar: misión fracasa",
+   "escena": "desierto dia | | escuadron@-0.3 | general",
+   "ve": {
+    "vuelo": "escuadron",
+    "radar": "inserto",
+    "misión": "inserto"
+   }
+  },
+  {
+   "texto": "Lo peor: en la base, uno es el hijo de tu amigo que murió contigo.",
+   "clave": "SU HIJO",
+   "kicker": "LO PEOR",
+   "escena": "base dia | piloto:parado:triste@-0.4, hijo:caminar:enojo@1.3~0.5 | | medio",
+   "ve": {
+    "base": "base",
+    "hijo": "hijo",
+    "murió": "triste"
+   }
+  },
+  {
+   "texto": "Y él te culpa, porque un día frenaste su carrera para protegerlo.",
+   "clave": "CULPA",
+   "inserto": "documento Su carrera",
+   "escena": "base tarde | piloto:sentado:triste@-0.35, hijo:hablar:enojo@-0.85 | | general>primer_plano",
+   "ve": {
+    "culpa": "hijo",
+    "carrera": "inserto",
+    "protegerlo": "piloto"
+   }
+  },
+  {
+   "texto": "Otro piloto, rubio y arrogante, se burla de él en cada entrenamiento.",
+   "clave": "ARROGANTE",
+   "escena": "base dia extras2 | rival:caminar:feliz@1.3~0.4, hijo:parado:enojo@-0.5 | | lateral",
+   "ve": {
+    "piloto": "rival",
+    "arrogante": "feliz",
+    "entrenamiento": "extras"
+   }
+  },
+  {
+   "texto": "Tú decides quién vuela la misión, sabiendo que alguno de ellos puede no volver.",
+   "clave": "QUIÉN VUELA",
+   "inserto": "lista Pareja 1;Pareja 2;¿Quién vuelve?",
+   "escena": "base dia | piloto:senalar:decidido@-0.4, hijo:parado:neutral@-0.85 | | general>medio",
+   "ve": {
+    "decides": "senalar",
+    "quién": "hijo",
+    "misión": "inserto"
+   }
+  },
+  {
+   "texto": "Entonces, en su oficina, el almirante te quita el mando: nadie cree en esa ruta.",
+   "clave": "SIN MANDO",
+   "inserto": "titular Fuera del mando",
+   "escena": "comisaria dia | piloto:parado:triste@-0.4, almirante:hablar:enojo@-0.9 | | general>primer_plano temblor",
+   "ve": {
+    "oficina": "comisaria",
+    "almirante": "almirante",
+    "mando": "inserto"
+   }
+  },
+  {
+   "texto": "Así que subes solo a tu caza, sin permiso, a volar bajo el radar.",
+   "clave": "SIN PERMISO",
+   "estribillo": true,
+   "escena": "cabina dia | piloto_c:sentado:decidido | | medio>primer_plano temblor",
+   "ve": {
+    "caza": "cabina",
+    "volar": "cabina",
+    "solo": "piloto_c"
+   }
+  },
+  {
+   "texto": "Y justo cuando el reloj marca 2 minutos y medio, todos miran al cielo…",
+   "clave": "EL RELOJ",
+   "escena": "canon dia | | caza@0, reloj@0.75 | general",
+   "ve": {
+    "reloj": "reloj",
+    "cielo": "caza",
+    "minutos": "reloj"
+   }
+  },
+  {
+   "texto": "Se trata de Top Gun: Maverick, una película de acción que se siente desde la cabina.",
+   "titulo": true,
+   "escena": "base dia | piloto:parado:decidido@-1.1, hijo:parado:neutral@1.1 | nubes | general"
+  },
+  {
+   "texto": "Compártelo con quien sueña con volar sin miedo.",
+   "compartir": true,
+   "escena": "base dia | hijo:telefono:feliz@0.6~-0.3 | nubes | medio",
+   "ve": {
+    "compártelo": "telefono",
+    "volar": "nubes"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿volarías esa ruta en 2 minutos y medio, sabiendo que quizás no vuelves?",
+   "clave": "¿VOLARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "cabina dia | piloto_c:sentado:miedo | | medio>primer_plano",
+   "ve": {
+    "volarías": "cabina",
+    "ruta": "cabina",
+    "tú": "piloto_c"
+   }
+  }
+ ]
+}
