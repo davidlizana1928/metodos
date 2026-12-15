@@ -28,7 +28,7 @@ Diagnóstico de **una** publicación a la vez. Los patrones del canal salen de j
 ## 1. Qué pide la skill
 
 - ✅ **Obligatorio:** el MP4 del video, descargado de TikTok.
-- ✅ **Link del video:** da vistas, likes, comentarios, compartidos y guardados, y el perfil con que se compara.
+- ✅ **Link del video** (TikTok o YouTube Shorts): da vistas, likes, comentarios, compartidos y guardados, y el perfil con que se compara. En YouTube la base son los Shorts del mismo canal (@reseñascine es propio, igual que @resenascine).
 - ➕ **Capturas de TikTok Studio**, si es video propio: retención, tiempo medio, % que vio completo, fuentes de tráfico.
 - 🌐 **Videos de otros creadores:** MP4 y link; sin Studio. La ficha dice «sin datos de retención».
 
