@@ -170,14 +170,14 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina"}
+           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
-         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron"} | {f"salida{n}" for n in range(9)}
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
@@ -640,6 +640,8 @@ LUGAR_REGLAS = [
     (r"avi[oó]n|aviones|cabina del|\bvuelo\b", ("avion", "pista", "aeropuerto", "cabina", "canon"), ("avion", "caza", "escuadron"), "el avión (avion por dentro, pista por fuera, aeropuerto, o el caza: cabina, canon u objeto caza)"),
     (r"\bcazas?\b|\bjets?\b|avi[oó]n de combate|escuadr[oó]n|escuadrilla", ("cabina",), ("caza", "escuadron"), "el caza (objeto caza o escuadron, o lugar cabina)"),
     (r"ca[ñn][oó]n\b|ca[ñn]ones\b|desfiladero|quebrada", ("canon",), ("caza", "escuadron"), "el cañón (lugar canon)"),
+    (r"\ben (un|el) caf[eé]\b|cafeter[ií]a", ("cafe",), (), "la cafetería (lugar cafe: mesa con dos tazas)"),
+    (r"\bbancos?\b", ("banco",), (), "el banco (lugar banco: fachada con columnas)"),
     (r"\bcabina\b|cockpit", ("cabina", "avion"), (), "la cabina (lugar cabina del caza o avion por dentro)"),
     (r"templo|monasterio|santuario", ("templo",), (), "el templo (lugar templo)"),
     (r"base militar|cuartel|campamento militar|\ben la base\b", ("base",), (), "la base (lugar base)"),
@@ -736,6 +738,7 @@ REGLAS = [
     (r"\bolas?\b|tsunami|maremoto", lambda e: _tiene(e, props=("ola",)), "la ola (objeto ola)"),
     (r"maleta|equipaje", lambda e: _tiene(e, props=("maleta",)), "la maleta (objeto maleta)"),
     (r"dinero|billetes|fortuna|millones de (pesos|d[oó]lares)", lambda e: _tiene(e, props=("dinero",)) or "dato" in str(e.get("inserto", "")), "el dinero (objeto dinero o inserto dato)"),
+    (r"blindado", lambda e: _tiene(e, props=("blindado",)), "el camión blindado (objeto blindado)"),
     (r"\bradar", lambda e: _tiene(e, ("cabina", "canon"), ("pantalla", "caza", "escuadron")), "el radar (cabina, pantalla o el caza que lo esquiva)"),
     (r"computador|ordenador|monitor|pantalla|televis", lambda e: _tiene(e, props=("pantalla",)), "la pantalla (objeto pantalla)"),
 ]

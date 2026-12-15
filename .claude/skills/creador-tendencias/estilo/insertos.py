@@ -5,7 +5,7 @@ Cada frase puede llevar "inserto": "<tipo> <dato>". Aparece como una tarjeta a l
 el reloj que corre, la ruta del viaje, el expediente sellado, el titular que te acusa…
 
 Tipos (dato entre <>; [] opcional):
-  contador <HH:MM:SS | N horas>   reloj digital que descuenta
+  contador <HH:MM:SS | MM:SS | N horas | N minutos | N segundos>   reloj digital que descuenta
   mapa <Origen>Destino>           ruta que se dibuja entre dos lugares
   documento <SELLO>               expediente con foto y sello que golpea
   titular <texto>                 portada de diario con el titular
@@ -89,7 +89,14 @@ def _numeros(dato):
     m = re.match(r"(\d+):(\d+):(\d+)", dato)
     if m:
         return int(m[1]) * 3600 + int(m[2]) * 60 + int(m[3])
+    m = re.match(r"(\d+):(\d+)", dato)  # MM:SS («00:30» = 30 segundos)
+    if m:
+        return int(m[1]) * 60 + int(m[2])
     n = int(re.search(r"\d+", dato)[0])
+    if re.search(r"segundo", dato, re.I):
+        return n
+    if re.search(r"minuto", dato, re.I):
+        return n * 60
     return n * 3600 if re.search(r"hora", dato, re.I) or n < 200 else n
 
 
