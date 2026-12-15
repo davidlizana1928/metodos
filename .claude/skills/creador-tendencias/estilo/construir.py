@@ -170,14 +170,14 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena"}
+           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
-         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos"} | {f"salida{n}" for n in range(9)}
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
@@ -238,7 +238,7 @@ def revisar_reparto(g):
 
 
 # Firma visual: lo que hace reconocible la obra sin nombrarla (lugares, personajes, objetos y escenas característicos).
-SELLO_HUMANO = {"barba", "lentes", "placa", "gorra", "gorro", "saco", "corbata", "chaleco", "casco", "sombrero", "panuelo",
+SELLO_HUMANO = {"barba", "lentes", "aviador", "casco_piloto", "estampado", "placa", "gorra", "gorro", "saco", "corbata", "chaleco", "casco", "sombrero", "panuelo",
                 "guantes", "botas", "cinturon", "capucha", "cicatriz", "escala", "careta", "cuello"}
 
 
@@ -581,7 +581,7 @@ def movimientos(e):
         m.append("corte")
     if e.get("extras"):
         m.append("figurantes")
-    if any(p.get("aparece") or p.get("nombre") in ("nubes", "pajaros") for p in e.get("props", [])):
+    if any(p.get("aparece") or p.get("nombre") in ("nubes", "pajaros", "caza", "escuadron") for p in e.get("props", [])):
         m.append("objeto")
     if "detalle" in (e.get("camara"), e.get("camara2")):
         m.append("detalle")
@@ -637,7 +637,10 @@ def _tiene(e, lugares=(), props=(), tipos=(), attr=None, pose=None, roles=()):
 # El lugar sigue en pantalla mientras la voz no nombre otro (continuidad).
 LUGAR_REGLAS = [
     (r"aeropuerto|terminal aérea|\bvuelos?\b|pista de aterrizaje", ("aeropuerto", "pista"), ("avion",), "el aeropuerto (lugar aeropuerto)"),
-    (r"avi[oó]n|aviones|cabina del|\bvuelo\b", ("avion", "pista", "aeropuerto"), ("avion",), "el avión (avion por dentro, pista por fuera con la puerta y la escalerilla, o aeropuerto)"),
+    (r"avi[oó]n|aviones|cabina del|\bvuelo\b", ("avion", "pista", "aeropuerto", "cabina", "canon"), ("avion", "caza", "escuadron"), "el avión (avion por dentro, pista por fuera, aeropuerto, o el caza: cabina, canon u objeto caza)"),
+    (r"\bcazas?\b|\bjets?\b|avi[oó]n de combate|escuadr[oó]n|escuadrilla", ("cabina",), ("caza", "escuadron"), "el caza (objeto caza o escuadron, o lugar cabina)"),
+    (r"ca[ñn][oó]n\b|ca[ñn]ones\b|desfiladero|quebrada", ("canon",), ("caza", "escuadron"), "el cañón (lugar canon)"),
+    (r"\bcabina\b|cockpit", ("cabina", "avion"), (), "la cabina (lugar cabina del caza o avion por dentro)"),
     (r"templo|monasterio|santuario", ("templo",), (), "el templo (lugar templo)"),
     (r"base militar|cuartel|campamento militar|\ben la base\b", ("base",), (), "la base (lugar base)"),
     (r"sótano", ("sotano",), (), "sotano"),
@@ -733,6 +736,7 @@ REGLAS = [
     (r"\bolas?\b|tsunami|maremoto", lambda e: _tiene(e, props=("ola",)), "la ola (objeto ola)"),
     (r"maleta|equipaje", lambda e: _tiene(e, props=("maleta",)), "la maleta (objeto maleta)"),
     (r"dinero|billetes|fortuna|millones de (pesos|d[oó]lares)", lambda e: _tiene(e, props=("dinero",)) or "dato" in str(e.get("inserto", "")), "el dinero (objeto dinero o inserto dato)"),
+    (r"\bradar", lambda e: _tiene(e, ("cabina", "canon"), ("pantalla", "caza", "escuadron")), "el radar (cabina, pantalla o el caza que lo esquiva)"),
     (r"computador|ordenador|monitor|pantalla|televis", lambda e: _tiene(e, props=("pantalla",)), "la pantalla (objeto pantalla)"),
 ]
 # Objetos que el motor todavía no dibuja: si la voz los nombra, se dibujan en toon.js (PROPS) antes de seguir,
