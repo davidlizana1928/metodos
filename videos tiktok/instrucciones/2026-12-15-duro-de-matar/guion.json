@@ -1,0 +1,387 @@
+{
+ "titulo": "Duro de matar",
+ "anio": 1988,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#14203a",
+  "b": "#c8302a",
+  "acento": "#ffd84a"
+ },
+ "reparto": {
+  "policia": "hombre pelo=corto colorPelo=castano piel=#e8c09a ropa=#f2f2ee pantalon=#4a4e58 cinturon cicatriz placa",
+  "jefe": "hombre pelo=corto colorPelo=castano piel=#ecd0b4 barba saco=#5a5a62 corbata=#2a2a30 ropa=#f0f0f0 pantalon=#5a5a62",
+  "ladron": "hombre pelo=largo colorPelo=rubio piel=#f0d0b0 ropa=#1a1a1e pantalon=#1a1a1e guantes=#111 cinturon",
+  "esposa": "mujer pelo=corto colorPelo=castano piel=#f0cfb0 saco=#7a1a2a ropa=#e8e0d8 pantalon=#2a2a30 panuelo=#d8b04a",
+  "sargento": "hombre pelo=corto colorPelo=negro piel=#7a5038 saco=#2a3a5a ropa=#2a3a5a pantalon=#1a2440 placa cinturon"
+ },
+ "firma": {
+  "paleta": "noche azul de Los Ángeles, rojo de la Navidad y llamas amarillas en la torre",
+  "lugares": [
+   "comisaria",
+   "boveda",
+   "calle"
+  ],
+  "personajes": [
+   "policia",
+   "jefe",
+   "ladron",
+   "esposa",
+   "sargento"
+  ],
+  "objetos": [
+   "arbol_navidad",
+   "patrulla",
+   "incendio",
+   "dinero"
+  ],
+  "escenas": [
+   {
+    "frase": 4,
+    "momento": "los ladrones toman la fiesta de Navidad"
+   },
+   {
+    "frase": 7,
+    "momento": "la radio robada para pedir ayuda"
+   },
+   {
+    "frase": 9,
+    "momento": "el ladrón que cae sobre la patrulla"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     3,
+     4,
+     5
+    ],
+    "momento": "la fiesta tomada y el único que queda libre"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10
+    ],
+    "momento": "el sargento que no le cree y el asalto rechazado"
+   }
+  ],
+  "tema": "un hombre solo que se niega a rendirse para salvar a su familia",
+  "spoilers": [
+   "qué pasa con la esposa",
+   "la azotea",
+   "el destino del jefe",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en Nochebuena, un detective de Nueva York viaja a Los Ángeles para reconciliarse con su esposa en la fiesta de su empresa, en un rascacielos. Un grupo armado toma el piso y a todos como rehenes, menos a él, que escapa. El jefe finge ser terrorista para robar 640 millones en bonos de la bóveda.",
+    "Acto 2: el policía mata a un ladrón, toma su radio y pide ayuda; un sargento llega, no ve nada y está por irse, hasta que le cae un cuerpo sobre la patrulla. El asalto policial es rechazado; el policía lanza explosivos por el hueco del ascensor. El FBI corta la luz, lo que abre la última cerradura de la bóveda.",
+    "Acto 3 y final (uso interno, nunca en la voz): el jefe descubre quién es la esposa, lleva a los rehenes a la azotea y la hace estallar; el policía salva a los rehenes y se enfrenta al jefe, que cae desde la torre."
+   ],
+   "hitos": [
+    {
+     "hito": "la fiesta y el asalto",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "el único que escapa",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "los bonos de la bóveda",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      6
+     ]
+    },
+    {
+     "hito": "la radio y el sargento",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "el asalto rechazado y los explosivos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "el jefe descubre a la esposa",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "la azotea",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "policia": "Detective de Nueva York de pelo corto, camiseta blanca sin chaqueta, pistola en el cinturón y un corte en la cara.",
+    "jefe": "Ladrón elegante y frío, de barba corta y traje gris con corbata.",
+    "ladron": "Ladrón de pelo rubio largo, ropa negra, guantes y pistola.",
+    "esposa": "Ejecutiva de pelo castaño corto, chaqueta burdeo y pañuelo dorado.",
+    "sargento": "Sargento de la policía de Los Ángeles, de uniforme azul con placa."
+   },
+   "palabras_spoiler": [
+    "azotea",
+    "helicóptero",
+    "cae",
+    "FBI"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Die_Hard",
+    "https://www.24horas.cl/tendencias/peliculas/donde-ver-mi-pobre-angelito-navidad",
+    "https://www.sensacine.com.mx/peliculas/pelicula-4019/"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "accion",
+    "crimen"
+   ],
+   "tono": "tenso, con humor seco y fuego navideño",
+   "gancho": "yt-script",
+   "por_que": "la película vive de un hombre solo contra todos en un lugar cerrado y en Navidad: la torre tomada abre, el robo de la bóveda es la regla y cada escalada muestra acción en movimiento"
+  },
+  "ambiente": {
+   "boveda": {
+    "luz": "tubos fríos",
+    "clima": "encierro metálico",
+    "color": "acero y verde"
+   },
+   "comisaria": {
+    "luz": "luces de colores de la fiesta y, después, la oficina a oscuras",
+    "clima": "humo",
+    "color": "rojo navideño, gris azulado y llamas"
+   },
+   "calle": {
+    "luz": "noche con balizas",
+    "clima": "seco",
+    "color": "azul y rojo de la patrulla"
+   }
+  },
+  "caracterizacion": {
+   "policia": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "camiseta blanca sucia, pistola en el cinturón y un corte en la cara"
+   },
+   "jefe": {
+    "ambiente": "boveda",
+    "rasgos_en_escena": "traje gris impecable, corbata oscura y barba corta"
+   },
+   "ladron": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "ropa negra, guantes, pelo rubio largo y pistola"
+   },
+   "esposa": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "chaqueta burdeo de fiesta y pañuelo dorado al cuello"
+   },
+   "sargento": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "uniforme azul de policía, placa y cinturón"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Un solo policía contra una torre tomada por ladrones en Nochebuena.",
+   "clave": "UN POLICÍA",
+   "promesa": true,
+   "escena": "comisaria noche extras3 | policia:correr:decidido@-1.3~-0.2>, ladron:senalar:enojo@0.75< | arbol_navidad@0.35, luces | general temblor",
+   "ve": {
+    "policía": "policia",
+    "ladrones": "ladron",
+    "Nochebuena": "arbol_navidad"
+   }
+  },
+  {
+   "texto": "Pero en la bóveda hay 640 millones en bonos que nadie puede rastrear.",
+   "clave": "640 MILLONES",
+   "inserto": "dato 640 millones",
+   "escena": "boveda noche | ladron:buscar:decidido@-0.4 | dinero@-0.9+ | contrapicado>primer_plano",
+   "ve": {
+    "bóveda": "boveda",
+    "bonos": "dinero",
+    "millones": "inserto"
+   }
+  },
+  {
+   "texto": "Imagina que viajas a la fiesta de Navidad de su oficina para reconciliarte con tu esposa.",
+   "clave": "LA FIESTA",
+   "kicker": "IMAGINA QUE…",
+   "escena": "comisaria noche extras4 | policia:caminar:feliz@-1.3~-0.45>, esposa:parado:sorpresa@0.45< | arbol_navidad@1.0, luces | general>medio",
+   "ve": {
+    "fiesta": "luces",
+    "esposa": "esposa",
+    "viajas": "policia"
+   }
+  },
+  {
+   "texto": "Pero apenas llegas, unos ladrones armados toman el piso y atrapan a todos.",
+   "clave": "REHENES",
+   "kicker": "EL DETONANTE",
+   "escena": "comisaria noche extras4 | ladron:senalar:enojo@0.5<, esposa:miedo:miedo@-0.3 | arbol_navidad@-1.0 | orbitar temblor",
+   "ve": {
+    "ladrones": "ladron",
+    "atrapan": "miedo",
+    "piso": "extras"
+   }
+  },
+  {
+   "texto": "Tú escapas a una oficina vacía, y eres el único que queda libre.",
+   "clave": "EL ÚNICO LIBRE",
+   "escena": "comisaria noche | policia:agachado:decidido@-1.2~-0.3> | | lateral",
+   "ve": {
+    "oficina": "comisaria",
+    "escapas": "agachado",
+    "libre": "policia"
+   }
+  },
+  {
+   "texto": "Su jefe, elegante y frío, finge ser terrorista para robar la bóveda.",
+   "clave": "EL JEFE",
+   "kicker": "EL PROBLEMA",
+   "inserto": "documento TERRORISTA",
+   "escena": "boveda noche | jefe:caminar:decidido@-1.2~-0.4> | dinero@-0.95 | acercar",
+   "ve": {
+    "jefe": "jefe",
+    "bóveda": "boveda",
+    "robar": "dinero"
+   }
+  },
+  {
+   "texto": "Entonces, en otra oficina, le quitas una radio a un ladrón y pides ayuda.",
+   "clave": "LA RADIO",
+   "inserto": "telefono Ayuda",
+   "escena": "comisaria noche | policia:telefono:decidido@-0.4 | | primer_plano",
+   "ve": {
+    "radio": "telefono",
+    "pides": "policia",
+    "ayuda": "decidido"
+   }
+  },
+  {
+   "texto": "Abajo, en la ciudad, llega un sargento, pero no ve nada raro y se va.",
+   "clave": "EL SARGENTO",
+   "escena": "calle noche | sargento:caminar:neutral@1.3~0.3< | patrulla@-0.7 | general>medio",
+   "ve": {
+    "ciudad": "calle",
+    "sargento": "sargento",
+    "va": "patrulla"
+   }
+  },
+  {
+   "texto": "Por eso lanzas a un ladrón sobre su patrulla, y por fin te cree.",
+   "clave": "TE CREE",
+   "escena": "calle noche | sargento:sorpresa:sorpresa@0.4< | patrulla@-0.4 | contrapicado>primer_plano temblor",
+   "ve": {
+    "patrulla": "patrulla",
+    "cree": "sorpresa",
+    "fin": "sargento"
+   }
+  },
+  {
+   "texto": "Lo peor: llega el equipo de asalto, y los ladrones lo rechazan a balazos.",
+   "clave": "A BALAZOS",
+   "kicker": "LO PEOR",
+   "inserto": "mira Asalto",
+   "escena": "calle noche extras3 | sargento:miedo:miedo@-0.4 | patrulla@-1.0, luces, patrulla@1.0+ | general temblor",
+   "ve": {
+    "asalto": "extras",
+    "balazos": "inserto",
+    "peor": "miedo"
+   }
+  },
+  {
+   "texto": "De vuelta en la oficina, tiras explosivos por el ascensor y medio piso estalla.",
+   "clave": "ESTALLA",
+   "escena": "comisaria noche | policia:correr:grito@-1.3~-0.2> | incendio@0.6 | general>primer_plano temblor",
+   "ve": {
+    "estalla": "incendio",
+    "tiras": "policia",
+    "piso": "comisaria"
+   }
+  },
+  {
+   "texto": "Un solo policía contra todos, mientras la torre arde en Nochebuena.",
+   "clave": "CONTRA TODOS",
+   "estribillo": true,
+   "inserto": "dato 1 policía",
+   "escena": "comisaria noche | policia:parado:decidido@-0.4 | incendio@-1.0 | aerea",
+   "ve": {
+    "policía": "policia",
+    "arde": "incendio",
+    "solo": "inserto"
+   }
+  },
+  {
+   "texto": "Y justo cuando el jefe descubre quién es tu esposa…",
+   "clave": "TU ESPOSA",
+   "escena": "comisaria noche | jefe:senalar:decidido@0.45<, esposa:miedo:miedo@-0.45 | arbol_navidad@1.05 | acercar",
+   "ve": {
+    "jefe": "jefe",
+    "esposa": "esposa",
+    "descubre": "senalar"
+   }
+  },
+  {
+   "texto": "Se trata de Duro de matar, la película de acción que es un clásico de Navidad.",
+   "titulo": true,
+   "escena": "comisaria noche | policia:parado:decidido@-1.1, jefe:parado:decidido@1.1< | arbol_navidad@0.0, luces | general"
+  },
+  {
+   "texto": "Compártelo con quien dice que esta no es una película navideña.",
+   "compartir": true,
+   "escena": "comisaria dia | esposa:telefono:feliz@0.5~-0.3< | arbol_navidad@-1.0 | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "navideña": "arbol_navidad"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿te enfrentarías solo a toda una torre tomada en Nochebuena?",
+   "clave": "¿TE ENFRENTARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "comisaria noche | policia:caminar:decidido@-1.0~-0.1> | incendio@1.0 | general>primer_plano",
+   "ve": {
+    "enfrentarías": "policia",
+    "torre": "incendio",
+    "solo": "decidido"
+   }
+  }
+ ]
+}
