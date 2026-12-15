@@ -1,0 +1,391 @@
+{
+ "titulo": "Misery",
+ "anio": 1990,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#2a3448",
+  "b": "#8a3a2a",
+  "acento": "#e8d8b0"
+ },
+ "reparto": {
+  "escritor": "hombre pelo=corto colorPelo=castano piel=#e8c4a0 chaleco=#7a5a3a ropa=#d8d0c0 pantalon=#3a3a44 cicatriz",
+  "fan": "mujer pelo=rizado colorPelo=#5a3a24 piel=#f0d0b8 ropa=#b8708a chaleco=#e8dcc8 pantalon=#6a4a5a panuelo=#7a2a3a escala=1.12",
+  "sheriff": "hombre pelo=corto colorPelo=gris piel=#e0b890 barba sombrero=#8a6a3a placa saco=#6a5a40 ropa=#d8c8a8 pantalon=#3a3a30"
+ },
+ "firma": {
+  "paleta": "blanco de la nieve, madera cálida de la casa y rojo del fuego de la chimenea",
+  "lugares": [
+   "carretera",
+   "dormitorio",
+   "sala",
+   "calle"
+  ],
+  "personajes": [
+   "escritor",
+   "fan",
+   "sheriff"
+  ],
+  "objetos": [
+   "auto",
+   "cama",
+   "chimenea",
+   "libro"
+  ],
+  "escenas": [
+   {
+    "frase": 4,
+    "momento": "el auto que cae por el barranco en la tormenta"
+   },
+   {
+    "frase": 8,
+    "momento": "la novela que arde en la chimenea"
+   },
+   {
+    "frase": 10,
+    "momento": "la puerta abierta con una horquilla"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     7,
+     8,
+     9
+    ],
+    "momento": "la heroína muerta, la novela quemada y la orden de revivirla"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12
+    ],
+    "momento": "la escapada del cuarto y la casa sin salida"
+   }
+  ],
+  "tema": "lo que un escritor está dispuesto a escribir para sobrevivir a su fan",
+  "spoilers": [
+   "qué encuentra en el álbum",
+   "qué le hace la enfermera al descubrirlo",
+   "qué pasa con el sheriff",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un escritor famoso, harto de su heroína, termina en una cabaña de Colorado su novela más seria. De regreso, una tormenta de nieve lanza su auto por un barranco. Una enfermera que dice ser su fan número uno lo rescata y lo cuida en su casa, con las piernas rotas.",
+    "Acto 2: ella lee su último libro, descubre que la heroína muere y, furiosa, revela que nadie sabe dónde está. Lo obliga a quemar la única copia de su novela y le compra una máquina de escribir para que la reviva. Él abre la puerta con una horquilla, descubre el teléfono cortado y las puertas con llave, y guarda pastillas para dormirla.",
+    "Acto 3 y final (uso interno, nunca en la voz): ella descubre sus salidas y le rompe los tobillos; el sheriff llega a la casa y muere; él termina el libro, lo quema frente a ella y la mata en la pelea; 18 meses después vive con bastón."
+   ],
+   "hitos": [
+    {
+     "hito": "el accidente y el rescate",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      4
+     ]
+    },
+    {
+     "hito": "las piernas rotas y la enfermera",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "la heroína muerta y nadie sabe",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      7
+     ]
+    },
+    {
+     "hito": "la novela quemada y la máquina de escribir",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "la horquilla y la casa sin salida",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "el sheriff",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "los tobillos",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "escritor": "Escritor famoso de pelo castaño corto, chaleco café, camisa clara y un corte en la frente por el accidente.",
+    "fan": "Enfermera robusta de pelo castaño rizado, blusa rosada, chaleco de lana blanco, pañuelo burdeo y sonrisa amable que cambia de golpe.",
+    "sheriff": "Sheriff mayor del pueblo, de pelo y barba grises, sombrero y placa."
+   },
+   "palabras_spoiler": [
+    "tobillos",
+    "mazo",
+    "álbum",
+    "bebés",
+    "bastón"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Misery_(film)",
+    "https://www.ecartelera.com/peliculas/misery/",
+    "https://www.justwatch.com/cl/pelicula/misery"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "terror"
+   ],
+   "tono": "encierro lento que se vuelve amenaza",
+   "gancho": "yt-script",
+   "por_que": "la película vive de una sola regla (tu fan te salvó y no te deja ir) y de una casa cerrada por la nieve: la regla abre, cada frase cierra una salida"
+  },
+  "ambiente": {
+   "carretera": {
+    "luz": "noche de tormenta",
+    "clima": "nieve que cae fuerte",
+    "color": "blanco y azul oscuro"
+   },
+   "dormitorio": {
+    "luz": "ventana con nieve",
+    "clima": "encierro",
+    "color": "madera y blanco"
+   },
+   "sala": {
+    "luz": "fuego de la chimenea",
+    "clima": "nieve afuera",
+    "color": "madera cálida y rojo"
+   },
+   "calle": {
+    "luz": "día gris de invierno",
+    "clima": "nieve",
+    "color": "blanco y café"
+   }
+  },
+  "caracterizacion": {
+   "escritor": {
+    "ambiente": "dormitorio",
+    "rasgos_en_escena": "chaleco café, camisa clara y corte en la frente, casi siempre en cama o sentado"
+   },
+   "fan": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "pelo castaño rizado, chaleco de lana blanco, blusa rosada y pañuelo burdeo"
+   },
+   "sheriff": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "sombrero, placa y barba gris en la nieve"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Número uno: tu fan te salva de un accidente en la nieve… y no te suelta.",
+   "clave": "FAN N.º 1",
+   "promesa": true,
+   "escena": "carretera noche nieve | fan:caminar:feliz@1.3~0.35<, escritor:miedo:miedo@-0.4 | auto@-1.0 | general temblor",
+   "ve": {
+    "fan": "fan",
+    "accidente": "auto",
+    "nieve": "carretera"
+   }
+  },
+  {
+   "texto": "Y nadie en el mundo sabe que estás en su casa.",
+   "clave": "NADIE SABE",
+   "inserto": "foto Nadie sabe",
+   "escena": "dormitorio noche | escritor:sentado:miedo@-0.35 | cama@0.95 | orbitar",
+   "ve": {
+    "casa": "dormitorio",
+    "estás": "cama",
+    "nadie": "inserto"
+   }
+  },
+  {
+   "texto": "Imagina que eres un escritor famoso, harto de tu heroína, que termina su mejor novela.",
+   "clave": "EL ESCRITOR",
+   "kicker": "IMAGINA QUE…",
+   "escena": "sala dia | escritor:sentado:feliz@-0.3 | libro@0.4+, mesa@0.4 | general>medio",
+   "ve": {
+    "escritor": "escritor",
+    "novela": "libro",
+    "terminar": "feliz"
+   }
+  },
+  {
+   "texto": "Pero de regreso, una tormenta de nieve lanza tu auto por un barranco.",
+   "clave": "EL BARRANCO",
+   "kicker": "EL DETONANTE",
+   "escena": "carretera noche nieve | escritor:miedo:grito@-0.3 | auto@0.5 | contrapicado>primer_plano temblor",
+   "ve": {
+    "auto": "auto",
+    "nieve": "carretera",
+    "barranco": "grito"
+   }
+  },
+  {
+   "texto": "Despiertas en su casa, en una cama ajena, con las dos piernas rotas.",
+   "clave": "PIERNAS ROTAS",
+   "inserto": "documento Piernas rotas",
+   "escena": "dormitorio dia | escritor:sentado:triste@-0.35 | cama@0.95 | general",
+   "ve": {
+    "casa": "dormitorio",
+    "cama": "cama",
+    "despiertas": "escritor",
+    "piernas": "inserto"
+   }
+  },
+  {
+   "texto": "Ella es enfermera, y promete sacarte de ahí cuando abran los caminos.",
+   "clave": "LA ENFERMERA",
+   "escena": "dormitorio dia | fan:caminar:feliz@1.3~0.45<, escritor:sentado:neutral@-0.45 | cama@0.95 | lateral",
+   "ve": {
+    "enfermera": "fan",
+    "promete": "feliz",
+    "sacarte": "escritor"
+   }
+  },
+  {
+   "texto": "Pero entonces lee tu último libro, y descubre que matas a su heroína favorita.",
+   "clave": "LA HEROÍNA",
+   "kicker": "EL PROBLEMA",
+   "escena": "dormitorio dia | fan:pensar:enojo@-0.3 | libro@0.35+ | acercar",
+   "ve": {
+    "libro": "libro",
+    "descubre": "enojo",
+    "lee": "fan"
+   }
+  },
+  {
+   "texto": "Furiosa, te obliga a quemar tu única copia en la chimenea de la sala.",
+   "clave": "QUÉMALA",
+   "escena": "sala noche | fan:senalar:enojo@0.5<, escritor:sentado:triste@-0.5 | chimenea@0.0, libro@-0.1+ | general>primer_plano temblor",
+   "ve": {
+    "chimenea": "chimenea",
+    "copia": "libro",
+    "furiosa": "enojo"
+   }
+  },
+  {
+   "texto": "Lo peor: te da una máquina de escribir y te ordena revivirla en otro libro.",
+   "clave": "REVÍVELA",
+   "kicker": "LO PEOR",
+   "inserto": "lista Máquina;Otro libro",
+   "escena": "sala dia | escritor:sentado:triste@-0.4 | mesa@-0.1, libro@-0.1 | orbitar>medio",
+   "ve": {
+    "máquina": "mesa",
+    "libro": "libro",
+    "ordena": "triste"
+   }
+  },
+  {
+   "texto": "Cuando ella sale, abres la puerta con una horquilla y recorres su casa.",
+   "clave": "LA HORQUILLA",
+   "escena": "sala dia | escritor:sentado:decidido@-1.2~-0.3> | puerta@0.8 | lateral",
+   "ve": {
+    "puerta": "puerta",
+    "casa": "sala",
+    "recorres": "escritor"
+   }
+  },
+  {
+   "texto": "El teléfono está cortado, y las puertas de afuera no abren sin llave.",
+   "clave": "SIN SALIDA",
+   "inserto": "telefono Cortado",
+   "escena": "sala dia | escritor:telefono:miedo@-0.4 | puerta@-1.0 | primer_plano",
+   "ve": {
+    "teléfono": "telefono",
+    "puertas": "puerta",
+    "cortado": "miedo"
+   }
+  },
+  {
+   "texto": "Así que guardas tus pastillas para dormirla, pero ella derrama el vino sin probarlo.",
+   "clave": "EL VINO",
+   "escena": "sala noche | fan:sentado:feliz@0.45<, escritor:sentado:miedo@-0.45 | mesa@0.0 | orbitar>primer_plano",
+   "ve": {
+    "vino": "mesa",
+    "dormirla": "fan",
+    "pastillas": "escritor"
+   }
+  },
+  {
+   "texto": "Tu fan número uno jamás te dejará salir de ahí.",
+   "clave": "JAMÁS",
+   "estribillo": true,
+   "inserto": "dato 1 fan",
+   "escena": "sala noche | fan:parado:enojo@-0.35 | chimenea@-1.0 | contrapicado>primer_plano temblor",
+   "ve": {
+    "fan": "fan",
+    "jamás": "enojo",
+    "número": "inserto"
+   }
+  },
+  {
+   "texto": "Y justo cuando un sheriff empieza a buscarte por el pueblo…",
+   "clave": "EL SHERIFF",
+   "escena": "calle dia nieve extras2 | sheriff:caminar:decidido@1.3~0.3< | patrulla@-0.8 | general>medio",
+   "ve": {
+    "sheriff": "sheriff",
+    "buscarte": "patrulla",
+    "pueblo": "calle"
+   }
+  },
+  {
+   "texto": "Se trata de Misery, uno de los suspensos más perturbadores del cine.",
+   "titulo": true,
+   "escena": "sala noche | escritor:sentado:miedo@-1.1, fan:parado:feliz@1.1< | chimenea@0.0 | general"
+  },
+  {
+   "texto": "Compártelo con tu fan número uno… si te atreves.",
+   "compartir": true,
+   "escena": "sala dia | fan:telefono:feliz@0.5~-0.3< | chimenea@-1.0 | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "fan": "fan"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿escribirías el libro que te exige tu fan para seguir vivo?",
+   "clave": "¿LO ESCRIBIRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sala noche | escritor:sentado:miedo@-0.4 | mesa@0.1, libro@0.1 | general>primer_plano",
+   "ve": {
+    "libro": "libro",
+    "escribirías": "mesa",
+    "vivo": "miedo"
+   }
+  }
+ ]
+}
