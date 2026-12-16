@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""construir_acertijo.py - «Adivina la película»: acertijo.json -> acertijo.mp4 + respuesta.mp4 (9:16, Toon de cine).
+"""construir_acertijo.py - «Adivina la película»: acertijo.json -> acertijo.mp4 + respuesta.mp4, o trivia.mp4 (9:16, Toon de cine).
 
     python3 construir_acertijo.py <carpeta>                  # los dos videos
     python3 construir_acertijo.py <carpeta> --sin-render     # arma los proyectos y valida cuadros, sin render
-    python3 construir_acertijo.py <carpeta> --solo acertijo  # uno solo (acertijo | respuesta)
+    python3 construir_acertijo.py <carpeta> --solo acertijo  # uno solo (acertijo | respuesta | trivia)
     --forzar                                                 # sigue aunque haya errores de escena o la obra no esté reseñada
 
 Usa el motor de creador-tendencias (voz Alex, toon.js, música propia, HyperFrames) con dos formatos cortos:
   acertijo:  pistas con cronómetro y tictac; al llegar a 0 suena la alarma y cierra «¿La adivinaste? Te leo en comentarios».
   respuesta: «¡Sí! Se trata de…» con la tarjeta del título y el llamado al video anclado del perfil.
+  trivia:    «¿Conocías <obra> de verdad?»: 3 a 5 preguntas, cada una con un reloj corto y tictac, la respuesta
+             con sonido de acierto, y el cierre «¿Cuántas acertaste?». Si acertijo.json trae «trivia» y no «acertijo»,
+             se arma solo la trivia.
 """
 import json, pathlib, re, shutil, subprocess, sys
 import unicodedata
@@ -23,8 +26,9 @@ USADAS = REPO / "videos tiktok" / "peliculas-usadas.txt"
 sys.path.insert(0, str(ESTILO))
 import construir as C  # noqa: E402
 
-COLA = {"acertijo": 1.4, "respuesta": 1.6}
-LARGO = {"acertijo": (16, 30), "respuesta": (9, 20)}  # segundos de video aceptados
+COLA = {"acertijo": 1.4, "respuesta": 1.6, "trivia": 1.6}
+LARGO = {"acertijo": (16, 30), "respuesta": (9, 20), "trivia": (25, 50)}  # segundos de video aceptados
+ESPERA = (2.5, 4.0)  # segundos para pensar cada pregunta de la trivia
 
 
 def plano(t):
@@ -48,22 +52,24 @@ def tono(f, d, vol, decae, sr=C.SR):
     return vol * np.exp(-t * decae) * np.sin(2 * np.pi * f * t)
 
 
-def tictac(t0, t1, total, d):
-    """Tic-tac cada medio segundo, más rápido en los últimos 3 s, y alarma al llegar a 0."""
+def tictac(t0, t1, total, d, tramos=None):
+    """Tic-tac cada medio segundo, más rápido en los últimos 3 s, y alarma al llegar a 0.
+    `tramos` = [(t0, t1), ...] para varios relojes (trivia); si falta, un solo tramo t0-t1."""
     sr = C.SR
     y = np.zeros(int((total + 1) * sr))
-    t, k = t0, 0
-    while t < t1 - 0.05:
-        s = tono(1900 if k % 2 == 0 else 1350, 0.05, 0.5, 70)
-        s[:int(0.02 * sr)] += tono(3800, 0.02, 0.15, 160)
-        a = int(t * sr)
-        y[a:a + len(s)] += s[:len(y) - a]
-        t += 0.25 if t1 - t <= 3 else 0.5
-        k += 1
-    a = int(t1 * sr)
-    tt = np.arange(int(0.9 * sr)) / sr
-    alarma = 0.32 * np.sign(np.sin(2 * np.pi * 880 * tt)) * (np.sin(2 * np.pi * 8 * tt) > 0) * np.minimum(1, (0.9 - tt) * 5)
-    y[a:a + len(alarma)] += alarma[:len(y) - a]
+    for t0, t1 in (tramos or [(t0, t1)]):
+        t, k = t0, 0
+        while t < t1 - 0.05:
+            s = tono(1900 if k % 2 == 0 else 1350, 0.05, 0.5, 70)
+            s[:int(0.02 * sr)] += tono(3800, 0.02, 0.15, 160)
+            a = int(t * sr)
+            y[a:a + len(s)] += s[:len(y) - a]
+            t += 0.25 if t1 - t <= 3 else 0.5
+            k += 1
+        a = int(t1 * sr)
+        tt = np.arange(int(0.9 * sr)) / sr
+        alarma = 0.32 * np.sign(np.sin(2 * np.pi * 880 * tt)) * (np.sin(2 * np.pi * 8 * tt) > 0) * np.minimum(1, (0.9 - tt) * 5)
+        y[a:a + len(alarma)] += alarma[:len(y) - a]
     y = y[:int(total * sr)]
     sf.write(d / "assets" / "tictac.wav", np.stack([y, y], 1), sr)
 
@@ -81,29 +87,32 @@ def acierto(d):
 
 
 # ───────────────────────── capas extra ─────────────────────────
-def cronometro(t0, t1, acento):
-    """Reloj redondo arriba al centro: el arco se vacía y el número baja de a 1 segundo hasta 0."""
+def cronometro(t0, t1, acento, n="", ocultar=None):
+    """Reloj redondo arriba al centro: el arco se vacía y el número baja de a 1 segundo hasta 0.
+    `n` distingue varios relojes en un mismo video; `ocultar` = segundo en que se va (trivia)."""
     R, CIR = 76, 2 * np.pi * 76
     n0 = int(np.ceil(t1 - t0))
-    html = (f'<div id="crono"><svg width="180" height="180" viewBox="0 0 180 180">'
+    html = (f'<div id="crono{n}" class="crono"><svg width="180" height="180" viewBox="0 0 180 180">'
             f'<circle cx="90" cy="90" r="{R}" fill="rgba(8,10,16,.72)" stroke="rgba(255,255,255,.22)" stroke-width="14"/>'
-            f'<circle id="crono-arco" cx="90" cy="90" r="{R}" fill="none" stroke="{acento}" stroke-width="14" stroke-linecap="round"'
+            f'<circle id="crono{n}-arco" cx="90" cy="90" r="{R}" fill="none" stroke="{acento}" stroke-width="14" stroke-linecap="round"'
             f' transform="rotate(-90 90 90)" stroke-dasharray="{CIR:.1f}" stroke-dashoffset="0"/></svg>'
-            f'<div id="crono-n">{n0}</div></div>')
-    js = [f'tl.from("#crono", {{scale: 0, opacity: 0, duration: .35, ease: "back.out(2)"}}, {max(0, t0 - .35):.3f});',
-          f'tl.fromTo("#crono-arco", {{attr: {{"stroke-dashoffset": 0}}}}, {{attr: {{"stroke-dashoffset": {CIR:.1f}}}, duration: {t1 - t0:.3f}, ease: "none"}}, {t0:.3f});']
+            f'<div id="crono{n}-n" class="crono-n">{n0}</div></div>')
+    js = [f'tl.from("#crono{n}", {{scale: 0, opacity: 0, duration: .35, ease: "back.out(2)"}}, {max(0, t0 - .35):.3f});',
+          f'tl.fromTo("#crono{n}-arco", {{attr: {{"stroke-dashoffset": 0}}}}, {{attr: {{"stroke-dashoffset": {CIR:.1f}}}, duration: {t1 - t0:.3f}, ease: "none"}}, {t0:.3f});']
     for s in range(n0, -1, -1):
         at = t1 - s
         if at < t0:
             continue
-        js.append(f'tl.set("#crono-n", {{textContent: "{s}"}}, {at:.3f});')
+        js.append(f'tl.set("#crono{n}-n", {{textContent: "{s}"}}, {at:.3f});')
         if s <= 3:
-            js.append(f'tl.fromTo("#crono", {{scale: 1.18}}, {{scale: 1, duration: .3, ease: "power2.out"}}, {at:.3f});')
-    js.append(f'tl.set("#crono-arco", {{attr: {{stroke: "#ff3b3b"}}}}, {max(t0, t1 - 3):.3f});')
-    js.append(f'tl.set("#crono-n", {{color: "#ff3b3b"}}, {max(t0, t1 - 3):.3f});')
-    js.append(f'tl.fromTo("#crono", {{rotation: -8}}, {{rotation: 0, duration: .5, ease: "elastic.out(1.4, .3)"}}, {t1:.3f});')
-    css = ('#crono { position: absolute; left: 450px; top: 118px; width: 180px; height: 180px; }'
-           '#crono-n { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;'
+            js.append(f'tl.fromTo("#crono{n}", {{scale: 1.18}}, {{scale: 1, duration: .3, ease: "power2.out"}}, {at:.3f});')
+    js.append(f'tl.set("#crono{n}-arco", {{attr: {{stroke: "#ff3b3b"}}}}, {max(t0, t1 - 3):.3f});')
+    js.append(f'tl.set("#crono{n}-n", {{color: "#ff3b3b"}}, {max(t0, t1 - 3):.3f});')
+    if ocultar is not None:
+        js.append(f'tl.to("#crono{n}", {{opacity: 0, scale: .6, duration: .3}}, {ocultar:.3f});')
+    js.append(f'tl.fromTo("#crono{n}", {{rotation: -8}}, {{rotation: 0, duration: .5, ease: "elastic.out(1.4, .3)"}}, {t1:.3f});')
+    css = ('.crono { position: absolute; left: 450px; top: 118px; width: 180px; height: 180px; }'
+           '.crono-n { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;'
            ' font-family: "League Gothic"; font-size: 104px; color: #fff; text-shadow: 0 4px 14px rgba(0,0,0,.7); }'
            '.kicker { top: 322px !important; } .clave { top: 392px !important; }')
     return html, js, css
@@ -149,6 +158,31 @@ def inyectar(html, extra_html, js, css, audios, vol_musica):
 
 
 # ───────────────────────── armado ─────────────────────────
+def revisar_trivia(frases, titulo):
+    """«¿Conocías <obra> de verdad?»: gancho con reto, 3-5 preguntas con su respuesta y cierre que pide el puntaje."""
+    err = []
+    if "de verdad" not in plano(frases[0]["texto"]):
+        err.append("frase 1: el gancho es el reto «¿Conocías <obra> de verdad?»")
+    preg = [i for i, f in enumerate(frases) if f.get("pregunta")]
+    if not 3 <= len(preg) <= 5:
+        err.append(f"trivia: lleva entre 3 y 5 preguntas (hay {len(preg)})")
+    for n, i in enumerate(preg, 1):
+        f = frases[i]
+        f.setdefault("espera", 3.0)
+        if not ESPERA[0] <= float(f["espera"]) <= ESPERA[1]:
+            err.append(f"pregunta {n}: «espera» va entre {ESPERA[0]} y {ESPERA[1]} s")
+        if "?" not in f["texto"]:
+            err.append(f"pregunta {n}: la frase debe ser una pregunta («¿…?»)")
+        if i + 1 >= len(frases) or not frases[i + 1].get("respuesta"):
+            err.append(f"pregunta {n}: la frase siguiente es su respuesta, con \"respuesta\": true")
+        if re.search(r"\bpregunta\b", plano(f["texto"])) or re.search(r"pregunta|\d+ de \d+", plano(f.get("kicker", ""))):
+            err.append(f"pregunta {n}: sin numerar en la voz ni en el kicker; el número va solo en «clave» si hace falta")
+    cierre = next((f for f in reversed(frases) if not f.get("perfil")), frases[-1])
+    if "acertaste" not in plano(cierre["texto"]):
+        err.append("cierre: pide el puntaje, p. ej. «¿Cuántas acertaste? Te leo en comentarios.»")
+    return err
+
+
 def armar(d, A, parte, flags):
     g = {k: A[k] for k in ("titulo", "anio", "tipo", "paleta", "reparto") if k in A}
     g["firma"] = {"tratamiento": {"genero": A.get("genero", "")}}
@@ -158,6 +192,8 @@ def armar(d, A, parte, flags):
         for i, f in enumerate(g["frases"][1:-1], 2):
             if re.match(r"\s*pista\b", plano(f["texto"])) or re.search(r"pista|\d+ de \d+", plano(f.get("kicker", ""))):
                 errores.append(f"frase {i}: la pista va sin numerar («Pista uno:», «PISTA 1 DE 5»); solo el detalle")
+    if parte == "trivia":
+        errores += revisar_trivia(g["frases"], A["titulo"])
     for x in errores:
         print(f"ERROR {parte}:", x)
     if errores and "--forzar" not in flags:
@@ -181,6 +217,24 @@ def armar(d, A, parte, flags):
         h, js, css = cronometro(t0, t1, g["paleta"]["acento"])
         audios = [("tictac", "tictac.wav", 0, total, 0.75)]
         vol = 0.28
+    elif parte == "trivia":
+        C.musica(A.get("animo", "suspenso"), total, ini[-1] - 0.06, proy)
+        acierto(proy)
+        tramos, h, js, css, audios = [], "", [], "", []
+        for k, i in enumerate(i for i, f in enumerate(g["frases"]) if f.get("pregunta")):
+            t0, t1 = tiempos[i]["fin"] + 0.05, ini[i + 1] - 0.06   # el reloj corre en el silencio tras la pregunta
+            tramos.append((t0, t1))
+            hh, jj, cc = cronometro(t0, t1, g["paleta"]["acento"], n=f"-{k}", ocultar=ini[i + 1] + 0.5)
+            h, js, css = h + hh, js + jj, cc
+            audios.append((f"acierto{k}", "acierto.wav", ini[i + 1] + 0.02, 1.2, 0.8))
+        tictac(0, 0, total, proy, tramos)
+        audios.insert(0, ("tictac", "tictac.wav", 0, total, 0.75))
+        vol = 0.3
+        k = next((i for i, f in enumerate(g["frases"]) if f.get("perfil")), None)
+        if k is not None:
+            a = ini[k] - 0.06
+            hh, jj, cc = anclado(a, total - a, A["titulo"], g["paleta"]["acento"])
+            h, js, css = h + hh, js + jj, css + cc
     else:
         C.musica(A.get("animo", "suspenso"), total, 0.2, proy)
         acierto(proy)
@@ -210,9 +264,14 @@ def main():
         sys.exit(__doc__)
     d = pathlib.Path(a[0]).resolve()
     A = json.loads((d / "acertijo.json").read_text(encoding="utf-8"))
-    if not reseniada(A["titulo"]) and "--forzar" not in a:
-        sys.exit(f"«{A['titulo']}» no figura reseñada en {USADAS}: la respuesta manda al video anclado y no existiría.")
-    partes = [a[a.index("--solo") + 1]] if "--solo" in a else ["acertijo", "respuesta"]
+    if "--solo" in a:
+        partes = [a[a.index("--solo") + 1]]
+    else:
+        partes = ["trivia"] if "trivia" in A and "acertijo" not in A else ["acertijo", "respuesta"]
+    # El video anclado tiene que existir: lo exigen la respuesta y la trivia que cierra con «perfil».
+    manda_al_perfil = set(partes) & {"acertijo", "respuesta"} or any(f.get("perfil") for f in A.get("trivia", []) if "trivia" in partes)
+    if manda_al_perfil and not reseniada(A["titulo"]) and "--forzar" not in a:
+        sys.exit(f"«{A['titulo']}» no figura reseñada en {USADAS}: el llamado al video anclado no tendría destino.")
     for p in partes:
         armar(d, A, p, a)
 
