@@ -1,0 +1,405 @@
+{
+ "titulo": "Matrix",
+ "anio": 1999,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#0a1a12",
+  "b": "#1a6a3a",
+  "acento": "#5aff8a"
+ },
+ "reparto": {
+  "neo": "hombre pelo=corto colorPelo=negro piel=#ecd0b4 ropa=#f0f0f0 saco=#3a3a42 corbata=#2a2a30 pantalon=#3a3a42",
+  "neo_r": "hombre pelo=corto colorPelo=negro piel=#ecd0b4 ropa=#141414 saco=#0e0e10 pantalon=#111 aviador cinturon",
+  "morfeo": "hombre pelo=calvo piel=#5a3a28 lentes saco=#4a1a2a ropa=#1a1a1a corbata=#2a0a14 pantalon=#1a1a1a",
+  "agente": "hombre pelo=corto colorPelo=castano piel=#e8c4a0 saco=#1a1a1e corbata=#1a1a1e ropa=#f0f0f0 pantalon=#1a1a1e aviador",
+  "vidente": "mujer pelo=corto colorPelo=gris piel=#6a4a34 ropa=#d8b080 chaleco=#8a5a3a panuelo=#c84a3a pantalon=#5a4030",
+  "tripulante": "hombre pelo=calvo piel=#e0b890 barba ropa=#6a6a6a chaleco=#4a4a4a pantalon=#3a3a3a"
+ },
+ "firma": {
+  "paleta": "verde del código sobre negro, gris metálico de la nave y el rojo de la pastilla",
+  "lugares": [
+   "sala",
+   "comisaria",
+   "nave",
+   "comedor",
+   "ciudad"
+  ],
+  "personajes": [
+   "neo",
+   "neo_r",
+   "morfeo",
+   "agente",
+   "vidente",
+   "tripulante"
+  ],
+  "objetos": [
+   "pantalla",
+   "luces",
+   "telefono"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la elección de las dos pastillas"
+   },
+   {
+    "frase": 4,
+    "momento": "la persecución en la oficina guiado por teléfono"
+   },
+   {
+    "frase": 10,
+    "momento": "el kung fu cargado en segundos"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "la oficina, los agentes y el rastreador"
+   },
+   {
+    "frases": [
+     6,
+     7,
+     8
+    ],
+    "momento": "el despertar y la verdad de las máquinas"
+   }
+  ],
+  "tema": "si prefieres una verdad dura o una mentira cómoda",
+  "spoilers": [
+   "la traición",
+   "qué pasa con el capitán",
+   "si es el elegido de verdad",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un programador que de noche es hacker investiga la Matrix. En su oficina lo persiguen agentes mientras alguien lo guía por teléfono; lo atrapan, le sellan la boca y le meten un rastreador. El capitán de los rebeldes le ofrece dos pastillas y él elige la roja.",
+    "Acto 2: despierta en una cápsula llena de cables y una nave lo rescata. Hacia 2199 las máquinas ganaron la guerra y usan a los humanos como energía; la Matrix es la simulación que los mantiene dormidos, y morir dentro es morir afuera. Aprende kung fu en segundos; una vidente le insinúa que no es el elegido. Un tripulante traiciona al grupo.",
+    "Acto 3 y final (uso interno, nunca en la voz): capturan al capitán, el protagonista lo rescata, muere frente al agente y revive viendo el código; vence al agente y termina volando."
+   ],
+   "hitos": [
+    {
+     "hito": "la oficina y los agentes",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "las dos pastillas",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2,
+      6
+     ]
+    },
+    {
+     "hito": "el despertar y la nave",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "morir dentro es morir afuera",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "el kung fu y la vidente",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "la traición",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "el rescate del capitán",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "neo": "Programador de pelo negro corto, camisa blanca, corbata y saco gris en la oficina.",
+    "neo_r": "El mismo, ya rebelde: abrigo largo negro, lentes oscuros pequeños y cinturón.",
+    "morfeo": "Capitán rebelde calvo, de lentes redondos, abrigo largo burdeo y corbata.",
+    "agente": "Agente de traje negro, corbata negra, camisa blanca y lentes oscuros.",
+    "vidente": "Vidente mayor de pelo gris, delantal tibio y pañuelo rojo, en su cocina.",
+    "tripulante": "Tripulante calvo de barba, con ropa gris gastada de la nave."
+   },
+   "palabras_spoiler": [
+    "traiciona",
+    "traidor",
+    "revive",
+    "vuela",
+    "cuchara"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/The_Matrix",
+    "https://www.amchimovie.com/cl/movies/the-matrix",
+    "https://flixpatrol.com/title/the-matrix/streaming/"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia ficcion",
+    "accion"
+   ],
+   "tono": "frío, verde y paranoico, con golpes de acción",
+   "gancho": "yt-script",
+   "por_que": "la película vive de una elección (roja o azul) y de una regla (tu mundo es falso y morir dentro es morir afuera): la elección abre y cada frase revela una capa"
+  },
+  "ambiente": {
+   "sala": {
+    "luz": "penumbra con relámpagos y luz verde",
+    "clima": "lluvia afuera",
+    "color": "verde y negro"
+   },
+   "comisaria": {
+    "luz": "tubos fríos de oficina",
+    "clima": "interior",
+    "color": "gris verdoso"
+   },
+   "nave": {
+    "luz": "pantallas y cables",
+    "clima": "metal frío",
+    "color": "gris, verde y óxido"
+   },
+   "comedor": {
+    "luz": "cocina cálida",
+    "clima": "interior",
+    "color": "amarillo suave"
+   },
+   "ciudad": {
+    "luz": "noche con luz verdosa",
+    "clima": "humedad",
+    "color": "verde y negro"
+   }
+  },
+  "caracterizacion": {
+   "neo": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "camisa blanca, corbata oscura y saco gris de oficinista"
+   },
+   "neo_r": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "abrigo largo negro, lentes oscuros pequeños y cinturón"
+   },
+   "morfeo": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "calvo, lentes redondos y abrigo largo burdeo"
+   },
+   "agente": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "traje negro, corbata negra y lentes oscuros siempre puestos"
+   },
+   "vidente": {
+    "ambiente": "comedor",
+    "rasgos_en_escena": "pelo gris, pañuelo rojo y chaleco tibio de casa"
+   },
+   "tripulante": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "calvo con barba y ropa gris gastada de la nave"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Dos pastillas: con la azul olvidas todo, con la roja descubres que tu mundo es falso.",
+   "clave": "2 PASTILLAS",
+   "promesa": true,
+   "inserto": "lista Azul;Roja",
+   "escena": "sala noche | neo:parado:sorpresa@-0.45, morfeo:senalar:decidido@-1.05> | luces | general temblor",
+   "ve": {
+    "pastillas": "inserto",
+    "roja": "morfeo",
+    "mundo": "luces"
+   }
+  },
+  {
+   "texto": "Pero una vez que eliges, ya no hay vuelta atrás.",
+   "clave": "SIN VUELTA",
+   "escena": "sala noche | neo:pensar:miedo@-0.2 | luces | primer_plano",
+   "ve": {
+    "eliges": "pensar",
+    "atrás": "miedo",
+    "vuelta": "neo"
+   }
+  },
+  {
+   "texto": "Imagina que eres un programador que de noche se convierte en hacker.",
+   "clave": "EL HACKER",
+   "kicker": "IMAGINA QUE…",
+   "escena": "sala noche | neo:sentado:decidido@-0.4 | pantalla@0.3+ | general>medio",
+   "ve": {
+    "programador": "neo",
+    "hacker": "pantalla",
+    "noche": "noche"
+   }
+  },
+  {
+   "texto": "Pero en tu oficina te persiguen agentes de traje negro, y alguien te guía por teléfono.",
+   "clave": "LOS AGENTES",
+   "kicker": "EL DETONANTE",
+   "inserto": "telefono Alguien",
+   "escena": "comisaria dia | neo:telefono:miedo@-0.4, agente:caminar:enojo@-1.4~-1.0> | | lateral temblor",
+   "ve": {
+    "oficina": "comisaria",
+    "agentes": "agente",
+    "teléfono": "telefono"
+   }
+  },
+  {
+   "texto": "Te atrapan, te sellan la boca y te meten un rastreador en el ombligo.",
+   "clave": "EL RASTREADOR",
+   "escena": "comisaria dia | agente:senalar:enojo@0.45<, neo:miedo:miedo@-0.45 | | contrapicado>primer_plano temblor",
+   "ve": {
+    "atrapan": "agente",
+    "boca": "miedo",
+    "rastreador": "senalar"
+   }
+  },
+  {
+   "texto": "Entonces eliges la roja, y despiertas lleno de cables, hasta que una nave te rescata.",
+   "clave": "LA ROJA",
+   "escena": "nave noche | neo_r:agachado:miedo@-1.2~-0.35>, morfeo:parado:decidido@0.5< | luces | general>medio",
+   "ve": {
+    "nave": "nave",
+    "rescata": "morfeo",
+    "cables": "luces"
+   }
+  },
+  {
+   "texto": "Allí entiendes la verdad: es cerca del año 2199, y una inteligencia artificial ganó la guerra.",
+   "clave": "AÑO 2199",
+   "kicker": "EL PROBLEMA",
+   "inserto": "dato 2199 año",
+   "escena": "nave noche | neo_r:sorpresa:sorpresa@-0.4 | pantalla@-1.0 | acercar",
+   "ve": {
+    "verdad": "sorpresa",
+    "artificial": "pantalla",
+    "año": "inserto"
+   }
+  },
+  {
+   "texto": "Usan a los humanos como pilas, y la Matrix es un sueño para tenerlos dormidos.",
+   "clave": "PILAS HUMANAS",
+   "escena": "nave noche | morfeo:hablar:decidido@-0.3 | pantalla@0.5+ | general>primer_plano",
+   "ve": {
+    "humanos": "morfeo",
+    "sueño": "pantalla",
+    "dormidos": "hablar"
+   }
+  },
+  {
+   "texto": "Lo peor: si mueres dentro de la Matrix, también mueres en el mundo real.",
+   "clave": "MUERES DOS VECES",
+   "kicker": "LO PEOR",
+   "inserto": "mira Mundo real",
+   "escena": "nave noche | neo_r:miedo:miedo@-0.4 | luces | aerea temblor",
+   "ve": {
+    "mueres": "miedo",
+    "real": "inserto",
+    "peor": "neo_r"
+   }
+  },
+  {
+   "texto": "En la nave te cargan programas, y aprendes kung fu en segundos.",
+   "clave": "KUNG FU",
+   "escena": "nave dia | neo_r:pelear:decidido@-0.45, morfeo:pelear:decidido@-1.3~-1.05> | | general",
+   "ve": {
+    "kung": "pelear",
+    "nave": "nave",
+    "programas": "morfeo"
+   }
+  },
+  {
+   "texto": "Luego visitas a una vidente en su departamento, y te dice que no eres el elegido.",
+   "clave": "LA VIDENTE",
+   "inserto": "foto Elegido",
+   "escena": "comedor dia | neo_r:parado:triste@-0.55, vidente:hablar:feliz@-1.15> | | general",
+   "ve": {
+    "vidente": "vidente",
+    "departamento": "comedor",
+    "elegido": "triste"
+   }
+  },
+  {
+   "texto": "En la ciudad, ese mundo falso tiene guardianes, y ya saben quién eres.",
+   "clave": "GUARDIANES",
+   "estribillo": true,
+   "escena": "ciudad noche extras3 | agente:caminar:enojo@1.3~0.35<, neo_r:parado:decidido@-0.5 | luces | contrapicado>primer_plano",
+   "ve": {
+    "ciudad": "ciudad",
+    "guardianes": "agente",
+    "falso": "extras"
+   }
+  },
+  {
+   "texto": "Y justo cuando, en la nave, alguien de tu equipo se arrepiente de haber despertado…",
+   "clave": "LA DUDA",
+   "escena": "nave tarde | tripulante:pensar:neutral@-0.35 | pantalla@0.6 | acercar",
+   "ve": {
+    "equipo": "tripulante",
+    "arrepiente": "pensar",
+    "nave": "nave"
+   }
+  },
+  {
+   "texto": "Se trata de Matrix, la película que cambió la ciencia ficción para siempre.",
+   "titulo": true,
+   "escena": "ciudad noche | neo_r:parado:decidido@-1.1, agente:parado:enojo@1.1< | luces | general"
+  },
+  {
+   "texto": "Compártelo con quien siempre elegiría la pastilla azul.",
+   "compartir": true,
+   "escena": "ciudad dia extras2 | morfeo:telefono:feliz@0.5~-0.3< | nubes | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "elegiría": "morfeo"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿tomarías la roja aunque toda tu vida resulte ser falsa?",
+   "clave": "¿LA ROJA?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "ciudad noche | neo_r:caminar:decidido@-1.0~-0.1> | luces | general>primer_plano",
+   "ve": {
+    "roja": "neo_r",
+    "vida": "luces",
+    "tomarías": "decidido"
+   }
+  }
+ ]
+}
