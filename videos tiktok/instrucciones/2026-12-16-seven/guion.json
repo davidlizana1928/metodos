@@ -1,0 +1,386 @@
+{
+ "titulo": "Seven",
+ "anio": 1995,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#16201a",
+  "b": "#2e8a40",
+  "acento": "#ffbf1a"
+ },
+ "reparto": {
+  "detective": "hombre pelo=corto colorPelo=gris piel=#5a3a28 sombrero=#4a4440 saco=#6a6258 corbata=#3a2a24 ropa=#e8e2d2 pantalon=#3a3834 cinturon",
+  "mills": "hombre pelo=corto colorPelo=#b08a50 piel=#ecc8a4 saco=#2a2624 ropa=#d8d4cc corbata=#6a1a1a pantalon=#24242a placa",
+  "doe": "hombre pelo=calvo piel=#e8d0b8 sombrero=#2a2a28 lentes saco=#3a3a36 ropa=#2a2a2a pantalon=#2a2a2a"
+ },
+ "firma": {
+  "paleta": "verde sucio y sepia de la lluvia, negro de la noche y el amarillo de las linternas",
+  "lugares": [
+   "ciudad",
+   "comisaria",
+   "sala"
+  ],
+  "personajes": [
+   "detective",
+   "mills",
+   "doe"
+  ],
+  "objetos": [
+   "sombra",
+   "pizarra",
+   "estante",
+   "libros_caen"
+  ],
+  "escenas": [
+   {
+    "frase": 5,
+    "momento": "la palabra escrita en la pared con linternas"
+   },
+   {
+    "frase": 8,
+    "momento": "la investigación en la biblioteca"
+   },
+   {
+    "frase": 10,
+    "momento": "la persecución bajo la lluvia"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     5,
+     6,
+     7
+    ],
+    "momento": "las primeras víctimas y la regla de los siete pecados"
+   },
+   {
+    "frases": [
+     9,
+     10,
+     11,
+     12
+    ],
+    "momento": "el departamento, la persecución, las fotos y la llamada"
+   }
+  ],
+  "tema": "si vale la pena seguir luchando en un mundo que parece no tener remedio",
+  "spoilers": [
+   "por qué se entrega el asesino",
+   "a dónde los lleva",
+   "qué llega en el paquete",
+   "quién es la envidia y quién la ira",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en una ciudad lluviosa y corrupta, un detective veterano a una semana de jubilarse forma pareja con un joven impulsivo recién llegado con su esposa. El lunes aparece la víctima de la gula; luego la de la avaricia, con la palabra escrita; entienden que el asesino sigue los siete pecados capitales.",
+    "Acto 2: la pereza (un hombre atado un año), la cena con la esposa del joven, la pista de las bibliotecas que lleva al departamento del asesino; huye a balazos, deja vivo al joven tras la persecución; hallan cientos de cuadernos y fotos de los detectives; él llama y dice admirar al joven. Lujuria y orgullo el sábado y domingo.",
+    "Acto 3 y final (uso interno, nunca en la voz): el asesino se entrega cubierto de sangre, los lleva a las afueras; llega un paquete con la cabeza de la esposa; él es la envidia y el joven, al dispararle, se vuelve la ira; el veterano decide quedarse."
+   ],
+   "hitos": [
+    {
+     "hito": "siete días para jubilarse y el compañero nuevo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      4
+     ]
+    },
+    {
+     "hito": "gula, avaricia y la regla de los siete pecados",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "la biblioteca y el departamento",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "la persecución bajo la lluvia",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "los cuadernos, las fotos y la llamada",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "el asesino se entrega",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el paquete",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la envidia y la ira, el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "detective": "Detective veterano de pelo gris corto, sombrero, gabardina gris, corbata y cinturón; tranquilo y culto.",
+    "mills": "Detective joven de pelo rubio oscuro, chaqueta oscura, corbata roja y placa; impulsivo.",
+    "doe": "El asesino: calvo, lentes, sombrero y abrigo oscuro; casi siempre en sombras."
+   },
+   "palabras_spoiler": [
+    "caja",
+    "cabeza",
+    "envidia",
+    "embarazada",
+    "paquete"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Seven_(1995_film)",
+    "https://es.wikipedia.org/wiki/Seven_(pel%C3%ADcula)"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "crimen"
+   ],
+   "tono": "oscuro, húmedo y opresivo: lluvia constante, linternas y paredes sucias",
+   "gancho": "yt-script",
+   "por_que": "la película vive de una regla (siete pecados, siete víctimas) y de una cuenta atrás (siete días para jubilarse): la regla abre y cada frase suma una pista"
+  },
+  "ambiente": {
+   "ciudad": {
+    "luz": "farolas amarillas bajo la lluvia",
+    "clima": "lluvia constante",
+    "color": "verde sucio y negro"
+   },
+   "comisaria": {
+    "luz": "tubos fríos y lámparas de escritorio",
+    "clima": "interior",
+    "color": "sepia y gris"
+   },
+   "sala": {
+    "luz": "linternas en la oscuridad",
+    "clima": "interior húmedo",
+    "color": "marrón y negro"
+   }
+  },
+  "caracterizacion": {
+   "detective": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "sombrero y gabardina gris mojados por la lluvia, corbata"
+   },
+   "mills": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "chaqueta oscura, corbata roja y la placa a la vista"
+   },
+   "doe": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "calvo, lentes, sombrero y abrigo oscuro, entre sombras"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Siete pecados, siete víctimas, y un asesino que ya eligió a cada una.",
+   "clave": "7 PECADOS",
+   "promesa": true,
+   "inserto": "lista Pecados;Víctimas",
+   "escena": "ciudad noche lluvia | detective:linterna:miedo@-0.35, mills:parado:decidido@-0.95> | sombra@0.6 | general temblor",
+   "ve": {
+    "asesino": "sombra",
+    "víctimas": "linterna",
+    "pecados": "lluvia"
+   }
+  },
+  {
+   "texto": "Pero a ti solo te quedan siete días para jubilarte, y no quieres este caso.",
+   "clave": "7 DÍAS",
+   "inserto": "dato 7 días",
+   "escena": "ciudad tarde lluvia | detective:pensar:triste@-0.3 | | primer_plano",
+   "ve": {
+    "jubilarte": "detective",
+    "caso": "pensar",
+    "días": "inserto"
+   }
+  },
+  {
+   "texto": "Imagina que eres un detective veterano en una ciudad donde nunca deja de llover.",
+   "clave": "LA LLUVIA",
+   "kicker": "IMAGINA QUE…",
+   "escena": "ciudad noche lluvia extras3 | detective:caminar:neutral@-1.3~-0.2> | | general>medio",
+   "ve": {
+    "ciudad": "ciudad",
+    "llover": "lluvia",
+    "detective": "detective"
+   }
+  },
+  {
+   "texto": "Pero en tu oficina te asignan un compañero joven e impulsivo, recién llegado.",
+   "clave": "EL NOVATO",
+   "escena": "comisaria dia extras2 | detective:parado:neutral@-0.45, mills:caminar:decidido@1.3~0.45< | pizarra | lateral",
+   "ve": {
+    "oficina": "comisaria",
+    "compañero": "mills",
+    "impulsivo": "decidido"
+   }
+  },
+  {
+   "texto": "El lunes, en una casa, aparece la primera víctima, y en la pared: gula.",
+   "clave": "GULA",
+   "kicker": "EL DETONANTE",
+   "inserto": "documento GULA",
+   "escena": "sala noche | detective:linterna:miedo@-0.35, mills:parado:sorpresa@-0.9> | sombra@-1.5 | contrapicado temblor",
+   "ve": {
+    "víctima": "sombra",
+    "casa": "sala",
+    "gula": "inserto"
+   }
+  },
+  {
+   "texto": "Al día siguiente, en una oficina, otra víctima y otra palabra: avaricia.",
+   "clave": "AVARICIA",
+   "escena": "comisaria dia | detective:buscar:decidido@-0.35, mills:parado:enojo@-1.0> | dinero+ | general>medio",
+   "ve": {
+    "oficina": "comisaria",
+    "avaricia": "dinero",
+    "víctima": "buscar"
+   }
+  },
+  {
+   "texto": "Entonces entiendes la regla: el asesino castiga, uno por uno, los siete pecados capitales.",
+   "clave": "LA REGLA",
+   "kicker": "EL PROBLEMA",
+   "inserto": "dato 7 pecados",
+   "escena": "comisaria tarde | detective:pensar:sorpresa@-0.35 | pizarra | acercar",
+   "ve": {
+    "regla": "pizarra",
+    "entiendes": "sorpresa",
+    "asesino": "pizarra"
+   }
+  },
+  {
+   "texto": "Por eso buscas en la biblioteca quién pide libros sobre el infierno.",
+   "clave": "LOS LIBROS",
+   "escena": "sala noche | detective:buscar:decidido@-0.4 | estante, libros_caen+ | general",
+   "ve": {
+    "biblioteca": "estante",
+    "libros": "libros_caen",
+    "buscas": "buscar"
+   }
+  },
+  {
+   "texto": "La pista te lleva a un departamento, y su dueño, de sombrero, escapa a balazos.",
+   "clave": "EL ESCAPE",
+   "escena": "sala noche | detective:sorpresa:miedo@-0.4, doe:correr:enojo@0.3~1.4> | puerta | general temblor",
+   "ve": {
+    "departamento": "sala",
+    "sombrero": "doe",
+    "escapa": "correr"
+   }
+  },
+  {
+   "texto": "Tu compañero lo persigue bajo la lluvia, pero él lo deja vivo y desaparece.",
+   "clave": "LA PERSECUCIÓN",
+   "escena": "calle noche lluvia | mills:correr:enojo@-1.3~-0.2>, doe:correr:neutral@0.6~1.6> | | general temblor",
+   "ve": {
+    "lluvia": "lluvia",
+    "persigue": "mills",
+    "desaparece": "doe"
+   }
+  },
+  {
+   "texto": "Lo peor: en su departamento hay cientos de cuadernos, y fotos de ustedes dos.",
+   "clave": "LAS FOTOS",
+   "kicker": "LO PEOR",
+   "inserto": "foto Ustedes",
+   "escena": "sala noche | detective:parado:miedo@-0.35, mills:parado:enojo@-0.95> | estante, libros_caen+ | general",
+   "ve": {
+    "cuadernos": "estante",
+    "fotos": "inserto",
+    "peor": "miedo"
+   }
+  },
+  {
+   "texto": "Luego un desconocido te llama, y dice que admira a tu compañero.",
+   "clave": "LA LLAMADA",
+   "inserto": "telefono Desconocido",
+   "escena": "sala noche | detective:telefono:miedo@-0.3, mills:caminar:enojo@-1.5~-0.95> | | medio",
+   "ve": {
+    "llama": "telefono",
+    "compañero": "mills",
+    "admira": "miedo"
+   }
+  },
+  {
+   "texto": "En la ciudad siguen apareciendo pecados, y a su lista todavía le faltan dos.",
+   "clave": "FALTAN DOS",
+   "estribillo": true,
+   "escena": "ciudad noche lluvia extras2 | detective:parado:decidido@-0.4, mills:parado:enojo@0.4< | sombra@1.2+ | contrapicado",
+   "ve": {
+    "ciudad": "ciudad",
+    "pecados": "sombra",
+    "faltan": "decidido"
+   }
+  },
+  {
+   "texto": "Y justo cuando, en tu oficina, el asesino aparece por su propia voluntad…",
+   "clave": "SE ENTREGA",
+   "escena": "comisaria noche | detective:sorpresa:sorpresa@-0.35 | sombra@0.7+ | acercar",
+   "ve": {
+    "oficina": "comisaria",
+    "asesino": "sombra",
+    "aparece": "sorpresa"
+   }
+  },
+  {
+   "texto": "Se trata de Seven, los siete pecados capitales, con un final que nadie olvida.",
+   "titulo": true,
+   "escena": "ciudad noche lluvia | detective:parado:decidido@-1.1, mills:parado:enojo@1.1< | | general"
+  },
+  {
+   "texto": "Compártelo con quien ve thrillers de noche y con las luces apagadas.",
+   "compartir": true,
+   "escena": "sala noche | mills:telefono:miedo@-0.35 | luces | lateral",
+   "ve": {
+    "noche": "noche",
+    "luces": "luces",
+    "compártelo": "telefono"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿te quedarías una semana más, aunque el caso pudiera destruirte?",
+   "clave": "¿TE QUEDAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "ciudad noche lluvia | detective:caminar:decidido@-1.1~-0.2> | | general>primer_plano",
+   "ve": {
+    "semana": "detective",
+    "caso": "lluvia",
+    "quedarías": "decidido"
+   }
+  }
+ ]
+}
