@@ -144,7 +144,7 @@ revisión visual: ok
   - «2 pastillas: con una despiertas en 2199. ¿Cuál tomarías?» (100)
   - «Una pastilla roja te despierta lleno de cables. ¿Qué harías?» (84)
   - «Si toda tu vida fuera falsa, ¿preferirías no saberlo?» (84)
-- **Portada:** la tarjeta del título (MATRIX).
+- **Portada:** la tarjeta del título (MATRIX), segundo 58.
 - **Descripción:** 2 pastillas y tu vida es falsa. ¿Roja o azul? Matrix (1999): un hacker descubre que el mundo es una simulación creada por una inteligencia artificial, y que morir dentro es morir de verdad. Película de ciencia ficción y acción que cambió el cine. Reseña sin spoilers.
 - **Hashtags:** #matrix #reseñadepeliculas #peliculasrecomendadas #cienciaficcion #accion
 - **Comentario fijado:** «¿Roja o azul? Responde con un color.»
