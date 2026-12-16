@@ -147,7 +147,7 @@ revisión visual: ok
   - «4 años solo en el océano. ¿Qué harías para no volverte loco?» (100)
   - «Ni comida, ni agua, ni refugio: 4 años solo. ¿Aguantarías?» (100)
   - «4 años solo en una playa, y tu único amigo es una pelota.» (98)
-- **Portada:** la tarjeta del título (NÁUFRAGO).
+- **Portada:** la tarjeta del título (NÁUFRAGO), segundo 62.
 - **Descripción:** ¿Aguantarías 4 años solo con una pelota como único amigo? Náufrago (2000): un ejecutivo obsesionado con el reloj cae al océano y queda atrapado en una isla desierta, sin comida, sin agua y sin nadie… salvo Wilson. Película de supervivencia y drama, ahora en Paramount+. Reseña sin spoilers.
 - **Hashtags:** #naufrago #reseñadepeliculas #peliculasrecomendadas #supervivencia #paramountplus
 - **Comentario fijado:** «¿Qué nombre le pondrías a tu pelota?»
