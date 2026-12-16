@@ -149,7 +149,7 @@ revisión visual: ok
   - «¿Te jubilarías o atraparías al asesino de los 7 pecados?» (100)
   - «Un asesino castiga los 7 pecados capitales, uno por uno.» (98)
   - «Te quedan 7 días para jubilarte y aparece este caso.» (98)
-- **Portada:** la tarjeta del título (SEVEN).
+- **Portada:** la tarjeta del título (SEVEN), segundo 60,5.
 - **Descripción:** 7 pecados, 7 víctimas y a ti te quedan 7 días. ¿Te quedas? Seven: los siete pecados capitales (1995): un detective a una semana de jubilarse y su compañero impulsivo persiguen a un asesino que castiga los pecados capitales, uno por uno. Thriller de suspenso y crimen con uno de los finales más impactantes del cine. Reseña sin spoilers.
 - **Hashtags:** #seven #reseñadepeliculas #peliculasrecomendadas #suspenso #thriller
 - **Comentario fijado:** «¿Ya la viste? Responde sin spoilers 🤐»
