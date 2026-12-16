@@ -1,0 +1,400 @@
+{
+ "titulo": "Náufrago",
+ "anio": 2000,
+ "tipo": "película",
+ "animo": "drama",
+ "paleta": {
+  "a": "#0e2a3a",
+  "b": "#2a8ab0",
+  "acento": "#ffc24a"
+ },
+ "reparto": {
+  "chuck": "hombre pelo=corto colorPelo=#4a3426 piel=#ecc8a4 ropa=#dfe6ee corbata=#3a4a6a pantalon=#4a4a52 cinturon",
+  "chuck_i": "hombre pelo=largo colorPelo=#6a4a2e piel=#c8925e barba ropa=#e8dcc0 pantalon=#bfa880 cuello=#c8282a",
+  "kelly": "mujer pelo=largo colorPelo=#8a5a32 piel=#f0d0b4 ropa=#b8463a chaleco=#e8e0d0 pantalon=#3a3a4a"
+ },
+ "firma": {
+  "paleta": "azul turquesa del mar, arena dorada, el naranja de la fogata y el rojo de la mano en la pelota",
+  "lugares": [
+   "playa",
+   "comedor",
+   "avion",
+   "comisaria"
+  ],
+  "personajes": [
+   "chuck",
+   "chuck_i",
+   "kelly"
+  ],
+  "objetos": [
+   "pelota",
+   "reloj",
+   "fogata",
+   "ola"
+  ],
+  "escenas": [
+   {
+    "frase": 10,
+    "momento": "la herida al intentar hacer fuego"
+   },
+   {
+    "frase": 11,
+    "momento": "la cara pintada en la pelota"
+   },
+   {
+    "frase": 13,
+    "momento": "el primer fuego en la playa"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     6,
+     7
+    ],
+    "momento": "la tormenta, la caída al mar y la orilla"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12
+    ],
+    "momento": "la herida, la pelota con cara y el nuevo amigo"
+   }
+  ],
+  "tema": "qué te mantiene vivo cuando estás completamente solo",
+  "spoilers": [
+   "qué pasa con la pelota en el mar",
+   "el rescate",
+   "qué encuentra al volver",
+   "el paquete de las alas",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un analista de una empresa de envíos vive de viaje y pegado al reloj. En la cena de Navidad su novia le regala el reloj de bolsillo de su abuelo con su foto; él le promete volver para Año Nuevo. Su avión de carga sale de ruta en una tormenta y cae al océano; es el único sobreviviente y llega a una isla desierta.",
+    "Acto 2: llegan paquetes flotando; intenta salir en la balsa y el arrecife lo hiere. Al intentar hacer fuego se corta la mano, su mano queda marcada en una pelota de vóleibol y le dibuja una cara: es su único compañero. Aprende a pescar, abrir cocos y hacer fuego; se saca una muela con una piedra. Cuatro años después, un panel de plástico le sirve de vela y arma una balsa.",
+    "Acto 3 y final (uso interno, nunca en la voz): escapa con la pelota, una tormenta se la lleva, un barco lo rescata; vuelve y su novia está casada y con una hija; devuelve el paquete de las alas."
+   ],
+   "hitos": [
+    {
+     "hito": "el reloj y la promesa de Navidad",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "la tormenta y la caída al mar",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "sin comida, agua ni refugio; las olas lo devuelven",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "la herida y la pelota con cara",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "aprende a sobrevivir y cuatro años después",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14
+     ]
+    },
+    {
+     "hito": "la vela y la balsa",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "la pelota perdida y el rescate",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el regreso y el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "chuck": "Analista de pelo castaño corto, camisa clara, corbata azul y cinturón, siempre apurado.",
+    "chuck_i": "El mismo cuatro años después: pelo largo, barba, piel quemada por el sol y ropa raída clara.",
+    "kelly": "Su novia: pelo castaño largo, suéter rojo y chaleco claro, cálida y paciente."
+   },
+   "palabras_spoiler": [
+    "rescata",
+    "rescate",
+    "casada",
+    "alas",
+    "barco"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Cast_Away",
+    "https://www.justwatch.com/cl/pelicula/naufrago"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "drama",
+    "aventura"
+   ],
+   "tono": "luminoso y solitario: mar turquesa de día, fogata de noche y silencios",
+   "gancho": "yt-script",
+   "por_que": "la obra vive de una cifra (cuatro años solo) y de un objeto (la pelota con cara): la cifra abre y cada frase suma una forma de sobrevivir"
+  },
+  "ambiente": {
+   "playa": {
+    "luz": "sol fuerte de día y fogata de noche",
+    "clima": "calor, viento y oleaje",
+    "color": "turquesa y arena dorada"
+   },
+   "comedor": {
+    "luz": "velas y luces de Navidad",
+    "clima": "invierno afuera",
+    "color": "rojo y dorado"
+   },
+   "avion": {
+    "luz": "luces de emergencia que parpadean",
+    "clima": "tormenta",
+    "color": "gris y rojo"
+   },
+   "comisaria": {
+    "luz": "tubos de oficina",
+    "clima": "interior",
+    "color": "gris azulado"
+   }
+  },
+  "caracterizacion": {
+   "chuck": {
+    "ambiente": "comedor",
+    "rasgos_en_escena": "camisa clara, corbata azul y pelo corto peinado; en la playa, la misma ropa sucia"
+   },
+   "chuck_i": {
+    "ambiente": "playa",
+    "rasgos_en_escena": "pelo largo, barba, piel tostada y ropa raída"
+   },
+   "kelly": {
+    "ambiente": "comedor",
+    "rasgos_en_escena": "suéter rojo de invierno y pelo largo castaño"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Cuatro años solo en una playa perdida del océano, y tu único amigo es una pelota.",
+   "clave": "4 AÑOS SOLO",
+   "promesa": true,
+   "escena": "playa dia | chuck_i:hablar:triste@-0.35 | pelota@0.4, nubes | general>medio temblor",
+   "ve": {
+    "playa": "playa",
+    "pelota": "pelota",
+    "solo": "chuck_i"
+   }
+  },
+  {
+   "texto": "Pero nadie sabe dónde estás, porque tu avión iba muy lejos de su ruta.",
+   "clave": "FUERA DE RUTA",
+   "inserto": "mapa Ruta>Océano",
+   "escena": "playa tarde | chuck_i:pensar:miedo@-0.3 | avion@-1.2, ola | contrapicado",
+   "ve": {
+    "avión": "avion",
+    "nadie": "pensar",
+    "ruta": "inserto"
+   }
+  },
+  {
+   "texto": "Imagina que eres un ejecutivo en una oficina, pegado al reloj, siempre de viaje por trabajo.",
+   "clave": "EL RELOJ",
+   "kicker": "IMAGINA QUE…",
+   "escena": "comisaria dia extras2 | chuck:telefono:decidido@-0.3~0.2> | reloj@0.8 | general>medio",
+   "ve": {
+    "reloj": "reloj",
+    "oficina": "comisaria",
+    "trabajo": "extras"
+   }
+  },
+  {
+   "texto": "En casa, en la cena de Navidad, tu novia te regala su reloj de bolsillo.",
+   "clave": "EL REGALO",
+   "escena": "comedor noche | chuck:sentado:feliz@0.3<, kelly:sentado:feliz@-0.45> | reloj@0.9, arbol_navidad@-1.0 | general",
+   "ve": {
+    "cena": "comedor",
+    "novia": "kelly",
+    "Navidad": "arbol_navidad"
+   }
+  },
+  {
+   "texto": "Pero te llaman por una urgencia, y le prometes volver para Año Nuevo.",
+   "clave": "LA PROMESA",
+   "inserto": "telefono Urgencia",
+   "escena": "comedor noche | chuck:telefono:miedo@-0.2, kelly:parado:triste@-0.6> | | medio",
+   "ve": {
+    "llaman": "telefono",
+    "prometes": "kelly",
+    "urgencia": "miedo"
+   }
+  },
+  {
+   "texto": "Esa noche, una tormenta sacude tu avión de carga en medio del océano.",
+   "clave": "LA TORMENTA",
+   "kicker": "EL DETONANTE",
+   "escena": "avion noche lluvia | chuck:miedo:miedo@-0.3 | luces | contrapicado>primer_plano temblor",
+   "ve": {
+    "tormenta": "lluvia",
+    "avión": "avion",
+    "sacude": "miedo"
+   }
+  },
+  {
+   "texto": "Caes al mar, y una ola te deja solo en una playa sin nadie.",
+   "clave": "SOBREVIVES",
+   "escena": "playa noche lluvia | chuck:agachado:miedo@-1.3~-0.3> | ola+ | general temblor",
+   "ve": {
+    "ola": "ola",
+    "playa": "playa",
+    "solo": "chuck"
+   }
+  },
+  {
+   "texto": "Allí no tienes comida, ni agua, ni refugio, solo sol y cocos.",
+   "clave": "SIN NADA",
+   "kicker": "EL PROBLEMA",
+   "inserto": "lista Comida;Agua;Refugio",
+   "escena": "playa dia | chuck:buscar:miedo@-0.3 | nubes | aerea",
+   "ve": {
+    "sol": "playa",
+    "cocos": "buscar",
+    "comida": "chuck"
+   }
+  },
+  {
+   "texto": "Intentas salir mar adentro, pero las olas te devuelven herido.",
+   "clave": "LAS OLAS",
+   "escena": "playa dia | chuck:correr:miedo@1.3~-0.2< | ola+ | lateral temblor",
+   "ve": {
+    "olas": "ola",
+    "adentro": "playa",
+    "herido": "miedo"
+   }
+  },
+  {
+   "texto": "Lo peor: tratando de hacer fuego, te cortas la mano y gritas de rabia.",
+   "clave": "LA HERIDA",
+   "kicker": "LO PEOR",
+   "escena": "playa tarde | chuck:gritar:grito@-0.35 | fogata@0.35 | contrapicado temblor",
+   "ve": {
+    "fuego": "fogata",
+    "gritas": "gritar",
+    "rabia": "grito"
+   }
+  },
+  {
+   "texto": "Tu mano manchada queda marcada en una pelota, y le dibujas una cara.",
+   "clave": "LA PELOTA",
+   "inserto": "foto Cara",
+   "escena": "playa tarde | chuck:agachado:sorpresa@-0.35 | pelota@0.35+ | acercar",
+   "ve": {
+    "pelota": "pelota",
+    "cara": "sorpresa",
+    "mano": "agachado"
+   }
+  },
+  {
+   "texto": "Desde entonces es tu amigo: le hablas, le preguntas y hasta discutes con él.",
+   "clave": "TU AMIGO",
+   "estribillo": true,
+   "escena": "playa noche | chuck:hablar:feliz@-0.4 | pelota@0.4, fogata@1.2 | general>medio",
+   "ve": {
+    "amigo": "pelota",
+    "hablas": "hablar",
+    "discutes": "feliz"
+   }
+  },
+  {
+   "texto": "Aprendes a pescar, a abrir cocos y, por fin, a encender fuego.",
+   "clave": "¡FUEGO!",
+   "escena": "playa noche | chuck:pelear:feliz@-0.4 | fogata@0.4 | general",
+   "ve": {
+    "fuego": "fogata",
+    "pescar": "pelear",
+    "cocos": "playa"
+   }
+  },
+  {
+   "texto": "Pasan cuatro años: ahora tienes barba, piel quemada y el reloj de tu novia.",
+   "clave": "4 AÑOS DESPUÉS",
+   "inserto": "dato 4 años",
+   "escena": "playa dia | chuck_i:parado:decidido@-0.3 | pelota@-1.0, reloj@-1.6, nubes | medio",
+   "ve": {
+    "barba": "chuck_i",
+    "quemada": "playa",
+    "reloj": "reloj"
+   }
+  },
+  {
+   "texto": "Y justo cuando el mar te trae un trozo de plástico que podría llevarte lejos…",
+   "clave": "LA SALIDA",
+   "escena": "playa tarde | chuck_i:sorpresa:sorpresa@-0.35 | ola+, pelota@0.9 | acercar",
+   "ve": {
+    "mar": "ola",
+    "trae": "sorpresa",
+    "llevarte": "chuck_i"
+   }
+  },
+  {
+   "texto": "Se trata de Náufrago, la historia de supervivencia más solitaria del cine.",
+   "titulo": true,
+   "escena": "playa noche | chuck_i:parado:triste@-1.1, kelly:parado:triste@1.1< | fogata@0, pelota@0.5 | general"
+  },
+  {
+   "texto": "Compártelo con quien sería tu compañero en una playa perdida.",
+   "compartir": true,
+   "escena": "playa dia | chuck_i:hablar:feliz@-0.35 | pelota@0.45, nubes | lateral",
+   "ve": {
+    "compañero": "pelota",
+    "playa": "playa",
+    "compártelo": "hablar"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿aguantarías cuatro años solo, con una pelota como único amigo?",
+   "clave": "¿AGUANTARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "playa tarde | chuck_i:pensar:decidido@-1.1~-0.2> | pelota@0.6 | general>primer_plano",
+   "ve": {
+    "pelota": "pelota",
+    "solo": "chuck_i",
+    "aguantarías": "pensar"
+   }
+  }
+ ]
+}
