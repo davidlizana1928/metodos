@@ -150,7 +150,7 @@ revisión visual: ok
 - **Primera línea:** «88 millas por hora y tu mamá se enamora de ti. ¿Qué harías?» (title.py 100/100). También se probaron:
   - «A 88 millas por hora viajas 30 años al pasado. ¿Lo harías?» (84)
   - «Si tus papás no se enamoran, desapareces. Tienes una semana.» (80)
-- **Portada:** la tarjeta del título (VOLVER AL FUTURO).
+- **Portada:** la tarjeta del título (VOLVER AL FUTURO), segundo 63,5.
 - **Descripción:** 88 millas por hora y tu mamá se enamora de ti. ¿Qué harías? Volver al futuro (1985): Marty viaja a 1955 en el auto máquina del tiempo de Doc y debe lograr que sus papás se enamoren antes de borrarse de su propia vida. Clásico de ciencia ficción y comedia sobre viajes en el tiempo. Reseña sin spoilers.
 - **Hashtags:** #volveralfuturo #reseñadepeliculas #peliculasrecomendadas #cienciaficcion #viajeseneltiempo
 - **Comentario fijado:** «¿A qué año viajarías tú?»
