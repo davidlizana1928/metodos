@@ -1,0 +1,443 @@
+{
+ "titulo": "¡Huye!",
+ "anio": 2017,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#121a2a",
+  "b": "#3a7a5a",
+  "acento": "#ffc21a"
+ },
+ "reparto": {
+  "chris": "hombre pelo=corto colorPelo=negro piel=#6a4430 barba saco=#6a5a48 ropa=#d8d0c0 pantalon=#2a2a34",
+  "rose": "mujer pelo=largo colorPelo=castano piel=#f6dcc8 ropa=#f4f0ea chaleco=#e8a0a8 cinturon=#6a4a3a pantalon=#3a4a6a",
+  "mama": "mujer pelo=corto colorPelo=castano piel=#f0d4bc lentes panuelo=#e8c84a ropa=#8a6a9a pantalon=#4a3a4a",
+  "papa": "hombre pelo=calvo colorPelo=gris piel=#f0d4bc lentes ropa=#e0d8c0 chaleco=#6a7a5a pantalon=#6a5a4a",
+  "georgina": "mujer pelo=mono colorPelo=negro piel=#6a4430 ropa=#f4f4f4 cuello=#e8e8e8 pantalon=#3a3a44",
+  "walter": "hombre pelo=corto colorPelo=negro piel=#5a3a28 gorra=#3a6a3a guantes=#c8b070 botas=#4a3a2a ropa=#7a9a5a pantalon=#4a4a3a",
+  "logan": "hombre pelo=corto colorPelo=negro piel=#6a4430 sombrero=#e0d090 saco=#c8b890 ropa=#f0e8d8 corbata=#a04a2a pantalon=#c8b890",
+  "esposa": "anciana pelo=corto colorPelo=gris piel=#f4dcc8 ropa=#b03060 pantalon=#b03060",
+  "hudson": "anciano pelo=corto colorPelo=gris piel=#f0d4bc aviador saco=#3a3a44 ropa=#f0f0f0 pantalon=#3a3a44"
+ },
+ "firma": {
+  "paleta": "verdes de campo y sala cálida de madera de día; azul noche y el vacío negro con un rectángulo de luz",
+  "lugares": [
+   "sala",
+   "prado",
+   "dormitorio",
+   "espacio",
+   "carretera"
+  ],
+  "personajes": [
+   "chris",
+   "rose",
+   "mama",
+   "walter",
+   "logan"
+  ],
+  "objetos": [
+   "mesa",
+   "maleta",
+   "auto"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la cuchara en la taza de té"
+   },
+   {
+    "frase": 2,
+    "momento": "la caída al lugar hundido"
+   },
+   {
+    "frase": 6,
+    "momento": "el jardinero que corre de noche"
+   },
+   {
+    "frase": 12,
+    "momento": "el flash y el grito de huir"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     7,
+     8,
+     9
+    ],
+    "momento": "la hipnosis con la taza y el despertar sin ganas de fumar"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12,
+     13
+    ],
+    "momento": "la fiesta, el joven extraño, el flash y el desaparecido"
+   }
+  ],
+  "tema": "si confiarías en una familia que es amable de más",
+  "spoilers": [
+   "qué hace la familia con sus invitados",
+   "quién es en verdad la novia",
+   "qué hay en el sótano",
+   "quiénes son la cocinera y el jardinero",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un fotógrafo negro viaja con su novia blanca a conocer a la familia de ella en una mansión de campo. El padre es neurocirujano y la madre hipnoterapeuta. La cocinera y el jardinero, ambos negros, actúan de forma extraña; de noche el jardinero corre hacia él a toda velocidad. La madre lo hipnotiza con una cuchara en una taza de té, supuestamente para dejar de fumar, y él cae al «lugar hundido», paralizado.",
+    "Acto 2: despierta y ya no quiere fumar. Llegan decenas de invitados blancos y ricos a la reunión anual; un marchante de arte ciego se interesa por sus fotos. Conoce a un hombre negro extraño casado con una mujer 30 años mayor; con el flash, el hombre se lanza gritando que se vaya. Envía la foto a su amigo, agente de aeropuerto, que reconoce a un desaparecido. Los invitados subastan su foto. Al empacar encuentra fotos de su novia con otras parejas negras, entre ellas el jardinero y la cocinera.",
+    "Acto 3 y final (uso interno, nunca en la voz): la novia es cómplice; la familia lo hipnotiza y despierta atado en el sótano: trasplantan cerebros de blancos ricos a cuerpos negros y la conciencia del anfitrión queda en el lugar hundido; el ciego quiere sus ojos. Se tapa los oídos con relleno del sillón, escapa y vence a la familia; el amigo llega en una patrulla y lo rescata."
+   ],
+   "hitos": [
+    {
+     "hito": "el viaje a la mansión",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "los empleados extraños y el jardinero que corre",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "la hipnosis con la taza y el lugar hundido",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2,
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "el despertar sin ganas de fumar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "la fiesta y el joven extraño",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "el flash y el desaparecido",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "las fotos de la novia",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "la novia cómplice y el sótano",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el trasplante de cerebros y el escape",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "chris": "Fotógrafo negro joven, de barba corta, chaqueta café y camisa clara.",
+    "rose": "Su novia, de pelo castaño largo, blusa clara y chaleco rosado; lo lleva a conocer a sus padres.",
+    "mama": "Madre de la novia, hipnoterapeuta: pelo corto, lentes, cárdigan lila; su taza de té y su cuchara.",
+    "papa": "Padre de la novia, neurocirujano: calvo, lentes y chaleco.",
+    "georgina": "Cocinera: uniforme blanco y peinado recogido, sonrisa fija.",
+    "walter": "Cuidador del jardín de la mansión: gorra verde, guantes y botas de trabajo; sonrisa fija y mirada vacía.",
+    "logan": "Joven negro extraño: traje claro, corbata y sombrero de paja, modales de anciano.",
+    "esposa": "Su esposa, treinta años mayor.",
+    "hudson": "Marchante de arte ciego, de lentes oscuros y saco."
+   },
+   "palabras_spoiler": [
+    "cerebro",
+    "trasplante",
+    "sótano",
+    "cómplice",
+    "subasta",
+    "atado"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Get_Out",
+    "https://es.wikipedia.org/wiki/Get_Out"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "terror",
+    "suspenso"
+   ],
+   "tono": "terror psicológico que empieza amable y se vuelve asfixiante: luz cálida falsa de día, noche azul y el vacío negro",
+   "gancho": "yt-script",
+   "por_que": "la regla se entiende sola (un sonido te paraliza) y la escalada nace de la amabilidad excesiva: cada frase suma una señal de alarma"
+  },
+  "ambiente": {
+   "sala": {
+    "luz": "lámparas cálidas de madera, de día y de noche",
+    "clima": "interior",
+    "color": "café cálido y verde"
+   },
+   "prado": {
+    "luz": "sol de campo en la fiesta y luna azul de noche",
+    "clima": "despejado",
+    "color": "verde intenso y azul noche"
+   },
+   "dormitorio": {
+    "luz": "luz de la mañana y lámpara de noche",
+    "clima": "interior",
+    "color": "crema y azul"
+   },
+   "espacio": {
+    "luz": "vacío negro con estrellas lejanas",
+    "clima": "ninguno",
+    "color": "negro y azul"
+   },
+   "carretera": {
+    "luz": "día nublado de camino al campo",
+    "clima": "nubes",
+    "color": "verde y gris"
+   }
+  },
+  "caracterizacion": {
+   "chris": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "barba corta, chaqueta café y camisa clara en toda la visita"
+   },
+   "mama": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "lentes, cárdigan lila y su taza de té"
+   },
+   "walter": {
+    "ambiente": "prado",
+    "rasgos_en_escena": "gorra verde y ropa de trabajo, corriendo de noche"
+   },
+   "logan": {
+    "ambiente": "prado",
+    "rasgos_en_escena": "traje claro y sombrero de paja en la fiesta"
+   },
+   "rose": {
+    "ambiente": "carretera",
+    "rasgos_en_escena": "blusa clara, chaleco rosado y pelo largo suelto en el auto"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Una cuchara golpea una taza de té, y tu cuerpo deja de obedecerte.",
+   "clave": "LA TAZA",
+   "promesa": true,
+   "escena": "sala noche | chris:sentado:miedo@-0.45, mama:sentado:neutral@0.3< | mesa@0.0, luces | general",
+   "ve": {
+    "taza": "mesa",
+    "cuerpo": "miedo",
+    "cuchara": "mama"
+   }
+  },
+  {
+   "texto": "Caes a una dimensión oscura, pero sigues viendo todo desde un pozo.",
+   "clave": "EL VACÍO",
+   "escena": "espacio noche | chris:flotar:miedo@-0.1 | | general>medio",
+   "ve": {
+    "dimensión": "espacio",
+    "caes": "flotar",
+    "oscura": "noche"
+   }
+  },
+  {
+   "texto": "Imagina que eres fotógrafo y viajas por carretera a conocer a la familia de tu novia.",
+   "clave": "LA FAMILIA",
+   "kicker": "IMAGINA QUE…",
+   "escena": "carretera dia | chris:sentado:neutral@-0.35, rose:sentado:feliz@0.35< | auto@0.0, nubes | lateral",
+   "ve": {
+    "viajas": "auto",
+    "novia": "rose",
+    "fotógrafo": "chris"
+   }
+  },
+  {
+   "texto": "Te reciben en su mansión de campo con sonrisas demasiado amables.",
+   "clave": "LA MANSIÓN",
+   "escena": "sala dia | chris:caminar:neutral@-1.3~-0.4>, papa:hablar:feliz@0.35<, mama:parado:feliz@0.75< | luces | general",
+   "ve": {
+    "mansión": "sala",
+    "sonrisas": "papa",
+    "reciben": "caminar"
+   }
+  },
+  {
+   "texto": "Pero la cocinera y el cuidador del jardín sonríen como si alguien los controlara.",
+   "clave": "LOS EMPLEADOS",
+   "escena": "sala dia | georgina:parado:feliz@0.35<, chris:pensar:miedo@-0.4 | luces | primer_plano",
+   "ve": {
+    "cocinera": "georgina",
+    "sonríen": "feliz",
+    "alguien": "pensar"
+   }
+  },
+  {
+   "texto": "De noche, el cuidador del jardín corre hacia ti a toda velocidad por el pasto.",
+   "clave": "EL JARDINERO",
+   "escena": "prado noche | walter:correr:neutral@1.3~0.35<, chris:sorpresa:miedo@-0.45 | arbol@-1.3 | general temblor",
+   "ve": {
+    "cuidador": "walter",
+    "corre": "correr",
+    "pasto": "prado"
+   }
+  },
+  {
+   "texto": "Esa noche, en la sala, la mamá de tu novia te hipnotiza para dejar de fumar.",
+   "clave": "LA HIPNOSIS",
+   "kicker": "EL DETONANTE",
+   "inserto": "lista sala;dejar de fumar",
+   "escena": "sala noche | mama:hablar:feliz@-0.35, chris:sentado:neutral@-0.95> | mesa@0.2 | medio",
+   "ve": {
+    "mamá": "mama",
+    "sala": "sala",
+    "fumar": "inserto"
+   }
+  },
+  {
+   "texto": "Gira la cuchara otra vez, y algo te paraliza en el sillón.",
+   "clave": "PARALIZADO",
+   "escena": "sala noche | chris:sentado:miedo@-0.35, mama:sentado:neutral@0.4< | mesa@0.05, reloj@-1.3 | medio",
+   "ve": {
+    "paraliza": "miedo",
+    "sillón": "sentado",
+    "cuchara": "mama"
+   }
+  },
+  {
+   "texto": "Despiertas en tu pieza creyendo que fue un sueño, pero ya no quieres fumar.",
+   "clave": "¿UN SUEÑO?",
+   "escena": "dormitorio dia | chris:sentado:sorpresa@-0.35 | cama@0.6, nubes | lateral",
+   "ve": {
+    "pieza": "dormitorio",
+    "despiertas": "cama",
+    "sueño": "sorpresa"
+   }
+  },
+  {
+   "texto": "Lo peor: decenas de invitados ricos llegan a una fiesta en el pasto, y te examinan.",
+   "clave": "LA FIESTA",
+   "kicker": "LO PEOR",
+   "escena": "prado dia extras3 | chris:parado:miedo@-0.4, hudson:hablar:feliz@0.4< | pajaros, nubes | general",
+   "ve": {
+    "invitados": "hudson",
+    "pasto": "prado",
+    "examinan": "miedo"
+   }
+  },
+  {
+   "texto": "Entre ellos hay otro joven negro, extraño, casado con una mujer treinta años mayor.",
+   "clave": "EL OTRO",
+   "inserto": "dato 30 años mayor",
+   "escena": "prado dia | logan:parado:neutral@-0.35, esposa:parado:feliz@-1.0> | reloj@-1.4, nubes | medio",
+   "ve": {
+    "joven": "logan",
+    "mujer": "esposa",
+    "casado": "esposa"
+   }
+  },
+  {
+   "texto": "Le sacas una foto con flash, y él se lanza sobre ti gritando: ¡huye!",
+   "clave": "¡HUYE!",
+   "kicker": "EL PROBLEMA",
+   "inserto": "foto Flash",
+   "escena": "prado dia | logan:gritar:grito@-0.35, chris:miedo:miedo@-1.0> | luces | contrapicado temblor",
+   "ve": {
+    "flash": "luces",
+    "gritando": "gritar",
+    "lanza": "logan"
+   }
+  },
+  {
+   "texto": "Por eso le mandas la foto a tu mejor amigo, y él lo reconoce: está desaparecido.",
+   "clave": "DESAPARECIDO",
+   "inserto": "titular DESAPARECIDO",
+   "escena": "prado dia | chris:telefono:miedo@-0.35 | nubes, pajaros | lateral",
+   "ve": {
+    "mandas": "telefono",
+    "reconoce": "inserto",
+    "foto": "chris"
+   }
+  },
+  {
+   "texto": "Entonces vuelves a tu pieza a empacar esa noche, lejos de cualquier taza.",
+   "clave": "ESTA NOCHE",
+   "estribillo": true,
+   "escena": "dormitorio noche | chris:caminar:decidido@-1.2~-0.35> | maleta@0.5+, cama@1.2 | general",
+   "ve": {
+    "pieza": "dormitorio",
+    "empacar": "maleta",
+    "vuelves": "caminar"
+   }
+  },
+  {
+   "texto": "Y justo cuando abres un cajón y ves unas fotos que nadie debía encontrar…",
+   "clave": "LAS FOTOS",
+   "inserto": "foto Fotos",
+   "escena": "dormitorio noche | chris:sorpresa:miedo@-0.35 | maleta@-1.3 | general>primer_plano temblor",
+   "ve": {
+    "fotos": "inserto",
+    "abres": "sorpresa",
+    "cajón": "chris"
+   }
+  },
+  {
+   "texto": "Se trata de ¡Huye!, terror que te hará desconfiar de una familia perfecta.",
+   "titulo": true,
+   "escena": "sala noche | chris:parado:miedo@-1.1, rose:parado:feliz@1.1< | mesa@0 | general"
+  },
+  {
+   "texto": "Compártelo con quien va a conocer a sus suegros.",
+   "compartir": true,
+   "escena": "carretera dia | chris:telefono:feliz@-0.35, rose:sentado:feliz@0.6< | auto@0.5, nubes | lateral",
+   "ve": {
+    "suegros": "rose",
+    "compártelo": "telefono",
+    "conocer": "auto"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿te quedarías un fin de semana con una familia tan amable?",
+   "clave": "¿TE QUEDARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sala noche | chris:caminar:decidido@-1.1~-0.25> | mesa@0.7, luces | general>primer_plano",
+   "ve": {
+    "familia": "mesa",
+    "quedarías": "caminar",
+    "amable": "chris"
+   }
+  }
+ ]
+}
