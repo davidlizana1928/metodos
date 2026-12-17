@@ -1,0 +1,461 @@
+{
+ "titulo": "Elf",
+ "anio": 2003,
+ "tipo": "película",
+ "animo": "comedia",
+ "paleta": {
+  "a": "#14301e",
+  "b": "#2e9a48",
+  "acento": "#ff3a2e"
+ },
+ "reparto": {
+  "buddy": "hombre pelo=rizado colorPelo=#c89a5a piel=#f4d6b8 ropa=#2a9a3a cinturon=#1a1a1a pantalon=#f2d43a gorro=#2a9a3a cuello=#ffffff botas=#3a2a1a escala=1.18",
+  "duende": "hombre ficticio orejas=punta orejasColor=#f4d6b8 escala=0.72 gorro=#c0282a ropa=#2a9a3a pantalon=#c0282a botas=#3a2a1a cinturon=#1a1a1a guantes=#ffffff",
+  "duende_mayor": "anciano ficticio orejas=punta orejasColor=#f0d0b0 escala=0.8 barba colorPelo=blanco lentes gorro=#2a9a3a ropa=#c0282a pantalon=#2a9a3a botas=#3a2a1a cinturon=#e8c84a guantes=#2a9a3a",
+  "santa": "anciano piel=#f4d0b8 barba colorPelo=blanco ropa=#c8202a pantalon=#c8202a gorro=#c8202a cinturon=#1a1a1a botas=#1a1a1a escala=1.1",
+  "santa_falso": "hombre piel=#f0cca8 barba colorPelo=gris ropa=#e05050 pantalon=#e05050 gorro=#e05050 cinturon=#1a1a1a botas=#1a1a1a",
+  "papa": "hombre pelo=corto colorPelo=gris piel=#f0d2b4 saco=#2a2a34 corbata=#8a1a2a ropa=#f0f0f4 pantalon=#2a2a34",
+  "jovie": "mujer pelo=corto colorPelo=rubio piel=#f6dcc4 ropa=#2a9a3a gorro=#c0282a pantalon=#c0282a",
+  "hermano": "nino pelo=corto colorPelo=castano ropa=#3a6ac8 gorro=#e8c84a pantalon=#2a3a5a"
+ },
+ "firma": {
+  "paleta": "verde duende y amarillo de las mallas, rojo de Santa, blanco de nieve y luces de colores",
+  "lugares": [
+   "villa",
+   "ciudad",
+   "comisaria",
+   "calle",
+   "prado"
+  ],
+  "personajes": [
+   "buddy",
+   "duende_mayor",
+   "papa",
+   "jovie",
+   "santa"
+  ],
+  "objetos": [
+   "trineo",
+   "arbol_navidad",
+   "libro",
+   "patrulla"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el bebé que se mete en el saco de Santa"
+   },
+   {
+    "frase": 10,
+    "momento": "el Santa falso de la tienda"
+   },
+   {
+    "frase": 13,
+    "momento": "la guerra de bolas de nieve"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     7,
+     8
+    ],
+    "momento": "el papá editor que lo confunde con un mensajero y lo echa"
+   },
+   {
+    "frases": [
+     9,
+     10,
+     11
+    ],
+    "momento": "la tienda, la vendedora y el Santa falso que termina en detención"
+   },
+   {
+    "frases": [
+     14,
+     15
+    ],
+    "momento": "el libro antes de Navidad y la reunión arruinada"
+   }
+  ],
+  "tema": "si vale la pena dejar el lugar donde te quieren para buscar a quien no te espera",
+  "spoilers": [
+   "cómo arregla el trineo",
+   "cómo vuelve la magia",
+   "si su papá lo busca",
+   "qué pasa con la vendedora",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en Nochebuena un bebé de un orfanato se mete en el saco de Santa y llega al Polo Norte, donde un duende mayor lo adopta. Crece creyendo que es duende, pero es humano y torpe. Descubre que su padre biológico trabaja en una editorial de libros infantiles en el Empire State de Nueva York y no sabe que existe. Viaja a buscarlo.",
+    "Acto 2: su padre lo confunde con un mensajero de Navidad y los guardias lo echan. En una gran tienda conoce a una vendedora apática y se enamora. Acusa al Santa de la tienda de ser falso, se pelean y lo detienen. Su padre paga la fianza; un examen de ADN confirma el parentesco. Se gana a su medio hermano en una guerra de bolas de nieve. Su padre debe presentar un libro infantil antes de Nochebuena; él arruina la reunión con el escritor y su padre lo repudia.",
+    "Acto 3 y final (uso interno, nunca en la voz): el trineo de Santa pierde el motor y cae en Central Park por falta de espíritu navideño; él encuentra el motor y se reconcilia con su padre; la vendedora hace cantar a la multitud y el trineo vuela sin motor; al año siguiente su padre tiene su propia editorial con un libro sobre él, y él se casa con la vendedora y tienen una hija."
+   ],
+   "hitos": [
+    {
+     "hito": "el bebé en el saco y la adopción",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2
+     ]
+    },
+    {
+     "hito": "humano gigante y torpe entre duendes",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "la verdad y el viaje a Nueva York",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "el papá editor que lo echa",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "la vendedora y el Santa falso",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "la fianza, el ADN y el hermano",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "la reunión arruinada",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14,
+      15
+     ]
+    },
+    {
+     "hito": "el trineo que cae en el parque",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "el canto que hace volar el trineo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la reconciliación, la editorial propia y la boda",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "buddy": "Humano altísimo criado por duendes: traje verde con cuello blanco, mallas amarillas, cinturón negro y gorro verde puntiagudo.",
+    "duende_mayor": "Duende anciano que lo adopta: barba blanca, lentes, orejas en punta y traje rojo con verde.",
+    "papa": "Su padre biológico: editor serio de pelo gris, traje oscuro y corbata.",
+    "jovie": "Vendedora apática de la tienda, rubia de pelo corto, con el uniforme de duende de la tienda.",
+    "santa": "Santa verdadero: barba blanca, traje rojo, cinturón y botas negras.",
+    "duende": "Duendes del taller: bajitos, orejas en punta, gorro rojo y traje verde.",
+    "hermano": "Su medio hermano menor, con gorro de lana.",
+    "santa_falso": "El Santa de la tienda, de barba gris."
+   },
+   "palabras_spoiler": [
+    "motor",
+    "cantar",
+    "canción",
+    "se casa",
+    "se reconcilia",
+    "editorial propia"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Elf_(film)",
+    "https://es.wikipedia.org/wiki/Elf_(pel%C3%ADcula)"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "comedia"
+   ],
+   "tono": "comedia navideña luminosa: pueblo de cuento nevado, ciudad gris en invierno y luces de colores",
+   "gancho": "yt-script",
+   "por_que": "la gracia está en el choque: un humano gigante que se cree duende en una ciudad que ya no cree; cada frase es un tropiezo nuevo"
+  },
+  "ambiente": {
+   "villa": {
+    "luz": "sol blanco sobre la nieve del Polo Norte y luces de colores",
+    "clima": "nieve",
+    "color": "verde, rojo y blanco"
+   },
+   "ciudad": {
+    "luz": "día de invierno gris azulado",
+    "clima": "nieve",
+    "color": "gris con taxis y luces"
+   },
+   "comisaria": {
+    "luz": "oficina fría con persianas",
+    "clima": "interior",
+    "color": "gris y café"
+   },
+   "calle": {
+    "luz": "día de invierno",
+    "clima": "nieve",
+    "color": "blanco y azul"
+   },
+   "prado": {
+    "luz": "noche con luna sobre el parque nevado",
+    "clima": "nieve",
+    "color": "azul noche y rojo del trineo"
+   }
+  },
+  "caracterizacion": {
+   "buddy": {
+    "ambiente": "villa",
+    "rasgos_en_escena": "traje verde de duende, mallas amarillas y gorro verde, igual en el Polo y en la ciudad"
+   },
+   "duende_mayor": {
+    "ambiente": "villa",
+    "rasgos_en_escena": "barba blanca, lentes y orejas en punta"
+   },
+   "papa": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "traje oscuro y corbata de oficina"
+   },
+   "jovie": {
+    "ambiente": "villa",
+    "rasgos_en_escena": "uniforme de duende de la tienda"
+   },
+   "santa": {
+    "ambiente": "prado",
+    "rasgos_en_escena": "traje rojo en la noche nevada, junto al trineo"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "En 1973, en Nochebuena, un bebé se cuela en el saco de Santa.",
+   "clave": "1973",
+   "promesa": true,
+   "inserto": "dato 1973 Nochebuena",
+   "escena": "villa noche nieve | santa:caminar:feliz@1.2~0.35< | trineo@-0.4, luces | general>medio",
+   "ve": {
+    "saco": "trineo",
+    "Santa": "santa",
+    "Nochebuena": "luces"
+   }
+  },
+  {
+   "texto": "Así terminas creciendo en el Polo Norte, adoptado por un duende mayor.",
+   "clave": "POLO NORTE",
+   "escena": "villa dia nieve extras2 | buddy:caminar:feliz@-1.2~-0.35>, duende_mayor:hablar:feliz@0.45< | nubes | lateral",
+   "ve": {
+    "duende": "duende_mayor",
+    "Polo": "villa",
+    "creciendo": "buddy"
+   }
+  },
+  {
+   "texto": "Imagina que eres un humano gigante que todavía cree ser un duende.",
+   "clave": "DUENDE GIGANTE",
+   "kicker": "IMAGINA QUE…",
+   "escena": "villa dia nieve | buddy:sorpresa:feliz@-0.35, duende:parado:feliz@0.38< | luces, nubes | contrapicado",
+   "ve": {
+    "gigante": "buddy",
+    "duende": "duende",
+    "humano": "buddy"
+   }
+  },
+  {
+   "texto": "En el taller eres el más torpe, y no cabes en ninguna silla.",
+   "clave": "EL TORPE",
+   "escena": "villa dia | buddy:sentado:triste@-0.35, duende:senalar:sorpresa@0.45< | mesa@-0.2, luces | medio",
+   "ve": {
+    "silla": "buddy",
+    "taller": "mesa",
+    "torpe": "triste"
+   }
+  },
+  {
+   "texto": "Pero un día descubres la verdad: eres humano, y tu papá ni te conoce.",
+   "clave": "ERES HUMANO",
+   "kicker": "EL DETONANTE",
+   "inserto": "documento HUMANO",
+   "escena": "villa dia nieve | buddy:sorpresa:sorpresa@-0.35, duende_mayor:hablar:triste@-1.0> | nubes | medio",
+   "ve": {
+    "verdad": "duende_mayor",
+    "humano": "buddy",
+    "descubres": "sorpresa"
+   }
+  },
+  {
+   "texto": "Entonces cruzas el hielo a pie hasta Nueva York para buscarlo.",
+   "clave": "NUEVA YORK",
+   "inserto": "mapa Polo Norte>Nueva York",
+   "escena": "ciudad dia nieve extras3 | buddy:caminar:feliz@-1.3~-0.35> | nubes | general>medio",
+   "ve": {
+    "York": "ciudad",
+    "cruzas": "caminar",
+    "pie": "buddy"
+   }
+  },
+  {
+   "texto": "Tu papá dirige una editorial de libros infantiles, en una oficina altísima.",
+   "clave": "LA EDITORIAL",
+   "escena": "comisaria dia | buddy:caminar:feliz@-1.3~-0.4>, papa:sentado:enojo@0.45< | libro@0.1 | general",
+   "ve": {
+    "oficina": "comisaria",
+    "libros": "libro",
+    "papá": "papa"
+   }
+  },
+  {
+   "texto": "Pero él te cree un mensajero disfrazado, y terminas echado en la ciudad.",
+   "clave": "TE ECHAN",
+   "escena": "calle dia nieve extras2 | buddy:sentado:triste@-0.35 | nubes, pajaros | lateral",
+   "ve": {
+    "ciudad": "calle",
+    "echado": "triste",
+    "disfrazado": "buddy"
+   }
+  },
+  {
+   "texto": "En la villa navideña de una tienda, te enamoras de una vendedora seria.",
+   "clave": "LA VENDEDORA",
+   "escena": "villa dia | buddy:parado:feliz@-0.4, jovie:parado:neutral@0.3< | arbol_navidad@1.25, luces | general",
+   "ve": {
+    "vendedora": "jovie",
+    "enamoras": "feliz",
+    "tienda": "arbol_navidad"
+   }
+  },
+  {
+   "texto": "Lo peor: anuncian que llega Santa, y tú sabes que ese no es el verdadero.",
+   "clave": "SANTA FALSO",
+   "kicker": "LO PEOR",
+   "escena": "villa dia extras2 | buddy:gritar:enojo@-0.4, santa_falso:parado:sorpresa@0.32< | luces | contrapicado temblor",
+   "ve": {
+    "Santa": "santa_falso",
+    "verdadero": "gritar",
+    "anuncian": "luces"
+   }
+  },
+  {
+   "texto": "Entonces lo acusas frente a todos, y terminas detenido en una patrulla.",
+   "clave": "DETENIDO",
+   "kicker": "EL PROBLEMA",
+   "escena": "calle dia nieve | buddy:caminar:triste@-1.2~-0.4> | patrulla@0.6 | lateral",
+   "ve": {
+    "patrulla": "patrulla",
+    "detenido": "triste",
+    "acusas": "buddy"
+   }
+  },
+  {
+   "texto": "Tu papá paga la fianza, y el examen de ADN dice algo que no esperaba.",
+   "clave": "ADN",
+   "inserto": "documento ADN",
+   "escena": "calle dia nieve | papa:hablar:sorpresa@-0.35 | patrulla@1.3, nubes | medio",
+   "ve": {
+    "papá": "papa",
+    "ADN": "inserto",
+    "esperaba": "patrulla"
+   }
+  },
+  {
+   "texto": "Con tu hermano menor, ganas una guerra de bolas de nieve contra unos abusones.",
+   "clave": "BOLAS DE NIEVE",
+   "escena": "calle dia nieve | buddy:correr:feliz@-0.9~-0.35, hermano:sorpresa:feliz@0.35< | arbol@1.3 | general",
+   "ve": {
+    "hermano": "hermano",
+    "nieve": "calle",
+    "ganas": "correr"
+   }
+  },
+  {
+   "texto": "Pero en la oficina, tu papá debe presentar un libro antes de Nochebuena.",
+   "clave": "ANTES DE NOCHEBUENA",
+   "estribillo": true,
+   "inserto": "lista libro;Nochebuena",
+   "escena": "comisaria noche | buddy:parado:feliz@-0.35, papa:hablar:decidido@-0.8> | libro@0.3, reloj@-1.5 | general",
+   "ve": {
+    "oficina": "comisaria",
+    "libro": "libro",
+    "papá": "papa"
+   }
+  },
+  {
+   "texto": "Tú arruinas su reunión más importante, así que te echa de su vida.",
+   "clave": "TE ECHA",
+   "escena": "comisaria noche | buddy:llorar:triste@-0.35, papa:senalar:enojo@-1.05> | libros_caen@0.5+ | primer_plano>medio temblor",
+   "ve": {
+    "arruinas": "libros_caen",
+    "echa": "papa",
+    "vida": "llorar"
+   }
+  },
+  {
+   "texto": "Y justo cuando te vas, el trineo de Santa cae en el parque sin magia…",
+   "clave": "SIN MAGIA",
+   "escena": "prado noche nieve | buddy:parado:sorpresa@-0.6, santa:miedo:miedo@0.5< | trineo@0.0 | general temblor",
+   "ve": {
+    "trineo": "trineo",
+    "Santa": "santa",
+    "parque": "prado"
+   }
+  },
+  {
+   "texto": "Se trata de Elf, la comedia navideña que se repite cada diciembre.",
+   "titulo": true,
+   "escena": "villa noche nieve | buddy:parado:feliz@-1.1, duende:parado:feliz@1.1< | arbol_navidad@0 | general"
+  },
+  {
+   "texto": "Compártelo con quien todavía cree en Santa.",
+   "compartir": true,
+   "escena": "villa dia nieve | buddy:telefono:feliz@-0.35, santa:caminar:feliz@1.3~0.45< | luces, nubes | lateral",
+   "ve": {
+    "Santa": "santa",
+    "compártelo": "telefono",
+    "cree": "buddy"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿dejarías el Polo Norte para buscar a un papá que no te espera?",
+   "clave": "¿TE IRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "villa noche nieve | buddy:caminar:decidido@-1.1~-0.2> | arbol_navidad@0.8, luces | general>primer_plano",
+   "ve": {
+    "Polo": "villa",
+    "buscar": "caminar",
+    "dejarías": "buddy"
+   }
+  }
+ ]
+}
