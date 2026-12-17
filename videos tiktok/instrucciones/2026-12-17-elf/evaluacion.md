@@ -153,3 +153,15 @@ revisión visual: ok
 - f19 pregunta final (¿TE IRÍAS?): 8
 
 **Promedio: 8,4**
+
+## Publicación
+
+- **Primera línea:** «¿Dejarías el Polo Norte por un papá que no te espera?» (title.py 84/100). También se probaron:
+  - «1973: un bebé se mete en el saco de Santa. Así empieza esta comedia» (80)
+  - «Un bebé se cuela en el saco de Santa y crece creyéndose duende. ¿Qué harías?» (66)
+- **Portada:** la tarjeta del título (ELF), segundo 65.
+- **Descripción:** ¿Dejarías el Polo Norte por un papá que no te espera? Elf (2003): Buddy, un humano criado por los duendes de Santa, viaja a Nueva York para conocer a su papá, un editor que ni sabe que existe. Comedia navideña para ver en familia. Reseña sin spoilers.
+- **Hashtags:** #elf #reseñadepeliculas #peliculasrecomendadas #peliculasnavideñas #netflix
+- **Comentario fijado:** «¿Te irías o te quedarías en el Polo Norte?»
+- **Título de YouTube Shorts:** «¿Te irías? | Elf (2003)»
+- **Búsquedas:** «película de Navidad para ver en familia», «película del duende en Nueva York», «Elf reseña».
