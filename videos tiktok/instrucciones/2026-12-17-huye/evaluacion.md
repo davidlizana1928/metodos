@@ -151,7 +151,7 @@ revisión visual: ok
 - **Primera línea:** «1 sonido de cuchara y caes a un vacío sin poder moverte» (title.py 98/100). También se probaron:
   - «¿Te quedarías con una familia que sonríe demasiado?» (84)
   - «El terror de conocer a tus suegros, contado en un minuto» (80)
-- **Portada:** la tarjeta del título (¡HUYE!).
+- **Portada:** la tarjeta del título (¡HUYE!), segundo 65.
 - **Descripción:** 1 sonido de cuchara y caes a un vacío sin poder moverte. ¡Huye! (2017): Chris visita a la familia de su novia Rose, y la mamá hipnotizadora y los empleados que sonríen demasiado esconden algo. Película de terror psicológico y suspenso. Reseña sin spoilers.
 - **Hashtags:** #huye #reseñadepeliculas #peliculasrecomendadas #terror #peliculasdeterror
 - **Comentario fijado:** «¿Te quedarías o te irías la primera noche?»
