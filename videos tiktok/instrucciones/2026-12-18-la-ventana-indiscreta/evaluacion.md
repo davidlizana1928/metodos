@@ -100,7 +100,7 @@ ambiente y personajes: ok
 
 ## Publicación
 - Primera línea (title.py 84/100, la mejor del lote): «1 ventana, 1 grito y 1 cama vacía. ¿Seguirías mirando?»
-- Portada: «LA VENTANA INDISCRETA»
+- Portada: «LA VENTANA INDISCRETA» (tarjeta del título limpia en el segundo 63,5)
 - Búsquedas: «película de suspenso clásica recomendada», «película de vecino asesino», «mejores películas de suspenso de los 50».
 - Hashtags: #laventanaindiscreta #reseñadepeliculas #peliculasrecomendadas #suspenso #peliculasclasicas
 - Comentario fijado: «¿Tú espías a tus vecinos? ¿Sí o no? 👀»
