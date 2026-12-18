@@ -1,0 +1,424 @@
+{
+ "titulo": "La ventana indiscreta",
+ "anio": 1954,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1a2240",
+  "b": "#3a6ac8",
+  "acento": "#ffb02e"
+ },
+ "reparto": {
+  "jeff": "hombre pelo=corto colorPelo=#6a4a2a piel=#f0d0b0 ropa=#f4f0e4 pantalon=#f6f6f6 cuello=#3a6ac8 cinturon=#5a3a22 escala=1.05",
+  "novia": "mujer pelo=corto colorPelo=rubio piel=#f8e0cc ropa=#f6f2ea pantalon=#1a1a1a guantes=#ffffff cinturon=#1a1a1a",
+  "enfermera": "anciana colorPelo=gris piel=#f0d2b4 ropa=#ffffff pantalon=#ffffff sombrero=#ffffff lentes",
+  "vecino": "hombre pelo=corto colorPelo=blanco piel=#e8c8a8 lentes saco=#6a6a72 ropa=#d8d8dc pantalon=#5a5a62 escala=1.15",
+  "esposa": "mujer pelo=largo colorPelo=#c86a3a piel=#f0d4bc ropa=#e8b0c0 pantalon=#e8b0c0 panuelo=#ffffff cuello=#f4f4f4",
+  "detective": "hombre pelo=corto colorPelo=#2a2a2a piel=#f0d0b0 saco=#4a3a2a sombrero=#3a2a1a corbata=#8a1a1a ropa=#f0f0f0 pantalon=#4a3a2a"
+ },
+ "firma": {
+  "paleta": "patio de edificios de ladrillo con ventanas encendidas, tarde dorada de ola de calor y noche azul, acento ámbar de las lámparas",
+  "lugares": [
+   "ciudad",
+   "sala"
+  ],
+  "personajes": [
+   "jeff",
+   "novia",
+   "vecino",
+   "enfermera",
+   "detective"
+  ],
+  "objetos": [
+   "maleta",
+   "cama",
+   "luces",
+   "mesa"
+  ],
+  "escenas": [
+   {
+    "frase": 6,
+    "momento": "el grito y los vidrios rotos en la noche"
+   },
+   {
+    "frase": 7,
+    "momento": "el vendedor que sale y vuelve con su maleta"
+   },
+   {
+    "frase": 15,
+    "momento": "la novia y la enfermera cavando entre las flores"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     6,
+     7,
+     8
+    ],
+    "momento": "el grito, la maleta en la madrugada y la cama vacía"
+   },
+   {
+    "frases": [
+     9,
+     10,
+     11
+    ],
+    "momento": "la novia que no le cree, la duda y el detective sin pruebas"
+   },
+   {
+    "frases": [
+     12,
+     13,
+     14
+    ],
+    "momento": "las fotos de las flores, la impotencia y la llamada para sacarlo de casa"
+   }
+  ],
+  "tema": "si está bien mirar la vida de los demás, sabiendo que también te pueden mirar a ti",
+  "spoilers": [
+   "qué encuentra la novia en el departamento",
+   "si el vecino la descubre",
+   "que el vecino descubre al fotógrafo y va por él",
+   "los flashes en la oscuridad",
+   "la confesión y el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un fotoperiodista con un yeso de la cadera al pie pasa la convalecencia en su departamento de Greenwich Village, en silla de ruedas. Lo visitan una enfermera y su novia, una modelo elegante. Durante una ola de calor espía a sus vecinos por las ventanas abiertas del patio: una bailarina, un compositor bloqueado, una mujer solitaria y un vendedor de joyas de fantasía con su esposa enferma en cama.",
+    "Acto 2: una noche oye un grito y vidrios rotos; el vendedor sale varias veces con su maletín de muestras. La esposa ya no está en la cama y el colchón aparece enrollado. La enfermera y luego la novia terminan creyéndole; su amigo detective investiga y no halla pruebas. Muere el perro de una vecina que escarbaba el jardín, y las diapositivas de dos semanas antes muestran flores replantadas. Él llama al vendedor para sacarlo de casa; la novia y la enfermera cavan en el jardín sin hallar nada, y la novia trepa por la ventana del vendedor.",
+    "Acto 3 y final (uso interno, nunca en la voz): el vendedor vuelve y la sorprende; ella muestra el anillo de bodas de la esposa y el vendedor descubre que lo vigilan; la policía la detiene por allanamiento. El vendedor entra al departamento del fotógrafo, que se defiende con los flashes de su cámara; lo arroja por la ventana justo cuando llega la policía, y confiesa el crimen. Al final el fotógrafo tiene las dos piernas enyesadas."
+   ],
+   "hitos": [
+    {
+     "hito": "el fotógrafo enyesado que espía por la ventana",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "el vendedor con su esposa enferma",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el grito, la maleta y la cama vacía",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "la novia que duda y el detective sin pruebas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "las fotos de las flores y la llamada",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "hito": "la novia trepa por la ventana del vendedor",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "el anillo y el vendedor que descubre que lo vigilan",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "los flashes, la caída por la ventana y la confesión",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "jeff": "Fotoperiodista inmovilizado con un yeso de la cadera al pie, en silla de ruedas y camisa clara.",
+    "novia": "Su novia, modelo elegante y rubia de pelo corto, con vestido claro, cintura negra y guantes blancos.",
+    "vecino": "Vendedor de joyas canoso y corpulento, con lentes y traje gris, que vive frente a su ventana.",
+    "enfermera": "Enfermera mayor que lo visita a diario, de uniforme blanco, curiosa y de lengua afilada.",
+    "detective": "Su amigo detective, de traje café, sombrero y corbata, escéptico con la historia del crimen.",
+    "esposa": "La esposa enferma del vendedor, siempre en cama, pelirroja y de bata rosada."
+   },
+   "palabras_spoiler": [
+    "anillo",
+    "confiesa",
+    "flash",
+    "flashes",
+    "lo descubre",
+    "arroja"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Rear_Window",
+    "https://es.wikipedia.org/wiki/La_ventana_indiscreta"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso"
+   ],
+   "tono": "suspenso clásico: patio de edificios con ventanas encendidas, tarde de calor que se vuelve noche, cámara que se acerca como un lente",
+   "gancho": "yt-script",
+   "por_que": "todo se cuenta desde una silla: el miedo crece porque el protagonista ve todo y no puede moverse"
+  },
+  "ambiente": {
+   "ciudad": {
+    "luz": "tarde dorada de calor y noche con ventanas encendidas",
+    "clima": "calor",
+    "color": "ladrillo, azul noche y ámbar"
+   },
+   "sala": {
+    "luz": "departamento con lámpara y persianas",
+    "clima": "interior caluroso",
+    "color": "crema, madera y azul"
+   }
+  },
+  "caracterizacion": {
+   "jeff": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "yeso blanco de la cadera al pie, camisa clara y silla junto a la ventana"
+   },
+   "novia": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "vestido claro de modelo, cintura negra, guantes blancos y pelo rubio corto"
+   },
+   "vecino": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "pelo canoso, lentes y traje gris, con la maleta de muestras en la noche"
+   },
+   "enfermera": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "uniforme blanco de enfermera, gorro blanco y lentes de lectura"
+   },
+   "detective": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "traje café, sombrero de ala y corbata roja de detective"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que tu única salida al mundo es una ventana, y desde ahí ves un crimen.",
+   "clave": "UNA VENTANA",
+   "promesa": true,
+   "escena": "ciudad noche | jeff:sentado:miedo@-0.35, vecino:caminar:enojo@1.3~0.45< | maleta@0.6+ | general>primer_plano",
+   "ve": {
+    "ventana": "ciudad",
+    "crimen": "vecino",
+    "ves": "miedo"
+   }
+  },
+  {
+   "texto": "Eres fotógrafo, y un accidente te deja enyesado en tu departamento.",
+   "clave": "ENYESADO",
+   "inserto": "documento ENYESADO",
+   "escena": "sala dia | jeff:sentado:triste@-0.35 | mesa@0.9 | medio",
+   "ve": {
+    "departamento": "sala",
+    "enyesado": "jeff",
+    "accidente": "inserto"
+   }
+  },
+  {
+   "texto": "Con el calor sofocante, nadie cierra sus ventanas en los edificios del patio.",
+   "clave": "CALOR",
+   "escena": "ciudad tarde extras3 | jeff:sentado:neutral@-1.2~-0.35> | luces | general>primer_plano",
+   "ve": {
+    "edificios": "ciudad",
+    "ventanas": "luces",
+    "patio": "extras"
+   }
+  },
+  {
+   "texto": "Así pasas tus días espiando a cada vecino con tu lente gigante.",
+   "clave": "EL ESPÍA",
+   "escena": "ciudad tarde extras2 | jeff:buscar:feliz@-0.35 | luces | lateral",
+   "ve": {
+    "espiando": "buscar",
+    "vecino": "extras",
+    "lente": "jeff"
+   }
+  },
+  {
+   "texto": "Y frente a ti, un vendedor canoso discute con su esposa enferma.",
+   "clave": "EL VENDEDOR",
+   "escena": "ciudad noche | vecino:parado:enojo@-0.55, esposa:parado:enojo@0.45< | cama@1.4 | general",
+   "ve": {
+    "vendedor": "vecino",
+    "esposa": "esposa",
+    "enferma": "cama"
+   }
+  },
+  {
+   "texto": "Pero una noche escuchas un grito, y luego vidrios que se rompen.",
+   "clave": "UN GRITO",
+   "kicker": "EL DETONANTE",
+   "escena": "ciudad noche | jeff:sorpresa:miedo@-0.35 | luces | acercar temblor",
+   "ve": {
+    "grito": "sorpresa",
+    "noche": "noche",
+    "vidrios": "luces"
+   }
+  },
+  {
+   "texto": "Esa madrugada, el vendedor sale y vuelve con su maleta, y tú no duermes.",
+   "clave": "LA MALETA",
+   "inserto": "lista sale;vuelve;maleta",
+   "escena": "ciudad noche | vecino:caminar:neutral@-1.3~-0.35> | maleta@-0.35+ | picado",
+   "ve": {
+    "maleta": "maleta",
+    "vendedor": "vecino",
+    "sale": "caminar"
+   }
+  },
+  {
+   "texto": "Al otro día, esa cama está vacía, y nadie ha vuelto a verla.",
+   "clave": "CAMA VACÍA",
+   "inserto": "documento CAMA VACÍA",
+   "escena": "ciudad tarde | jeff:sorpresa:miedo@-1.2~-0.35> | cama@0.6 | general>primer_plano",
+   "ve": {
+    "cama": "cama",
+    "vacía": "sorpresa",
+    "nadie": "jeff"
+   }
+  },
+  {
+   "texto": "En tu departamento se lo cuentas a tu novia, que no te cree.",
+   "clave": "NO TE CREE",
+   "escena": "sala tarde | jeff:hablar:decidido@-0.35, novia:caminar:neutral@1.3~0.45< | mesa@0.9 | medio",
+   "ve": {
+    "departamento": "sala",
+    "novia": "novia",
+    "cree": "neutral"
+   }
+  },
+  {
+   "texto": "Hasta que ella también mira por la ventana, y algo la hace dudar.",
+   "clave": "ELLA DUDA",
+   "escena": "sala tarde | novia:sorpresa:miedo@-0.35, jeff:sentado:decidido@0.45< | luces | primer_plano",
+   "ve": {
+    "ventana": "luces",
+    "dudar": "novia",
+    "mira": "sorpresa"
+   }
+  },
+  {
+   "texto": "Tu amigo detective investiga al vecino, pero no encuentra ninguna prueba.",
+   "clave": "SIN PRUEBAS",
+   "kicker": "EL PROBLEMA",
+   "escena": "sala noche | jeff:hablar:enojo@-0.35, detective:caminar:neutral@1.3~0.45< | lupa@0.9 | lateral",
+   "ve": {
+    "detective": "detective",
+    "prueba": "lupa",
+    "vecino": "jeff"
+   }
+  },
+  {
+   "texto": "Lo peor: tus fotos de hace dos semanas muestran flores nuevas en su jardín.",
+   "clave": "DOS SEMANAS",
+   "kicker": "LO PEOR",
+   "inserto": "foto dos semanas",
+   "escena": "sala noche | jeff:pensar:miedo@-0.35 | mesa@0.9 | acercar",
+   "ve": {
+    "fotos": "inserto",
+    "semanas": "pensar",
+    "jardín": "jeff"
+   }
+  },
+  {
+   "texto": "Desde tu ventana estás seguro del crimen, pero no puedes caminar hasta allá.",
+   "clave": "NO PUEDES IR",
+   "estribillo": true,
+   "escena": "sala noche | jeff:sentado:enojo@-1.2~-0.35> | luces | primer_plano",
+   "ve": {
+    "ventana": "luces",
+    "caminar": "sentado",
+    "crimen": "jeff"
+   }
+  },
+  {
+   "texto": "Así que telefoneas a tu vecino, para sacarlo de su casa.",
+   "clave": "LA LLAMADA",
+   "inserto": "dato telefoneas",
+   "escena": "sala noche | jeff:telefono:decidido@-0.35 | mesa@0.9 | lateral",
+   "ve": {
+    "telefoneas": "telefono",
+    "casa": "sala",
+    "vecino": "inserto"
+   }
+  },
+  {
+   "texto": "Mientras tanto, tu novia y la enfermera bajan a cavar entre las flores.",
+   "clave": "A CAVAR",
+   "escena": "ciudad noche | novia:agachado:miedo@-0.35, enfermera:buscar:miedo@0.6~0.45< | luces | picado",
+   "ve": {
+    "novia": "novia",
+    "enfermera": "enfermera",
+    "cavar": "agachado"
+   }
+  },
+  {
+   "texto": "Y justo cuando tu novia trepa por la ventana de ese hombre…",
+   "clave": "TREPA",
+   "escena": "ciudad noche | novia:caminar:decidido@-1.3~-0.35>, jeff:sentado:miedo@0.6< | luces | general>primer_plano temblor",
+   "ve": {
+    "trepa": "caminar",
+    "novia": "novia",
+    "ventana": "luces"
+   }
+  },
+  {
+   "texto": "Se trata de La ventana indiscreta, que te hará cerrar las cortinas.",
+   "titulo": true,
+   "escena": "ciudad noche | jeff:sentado:miedo@-1.1, novia:parado:miedo@1.1< | luces | general"
+  },
+  {
+   "texto": "Compártelo con ese vecino que siempre sabe todo.",
+   "compartir": true,
+   "escena": "sala dia | jeff:telefono:feliz@-0.35, enfermera:caminar:feliz@1.3~0.45< | mesa@0.9 | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "vecino": "enfermera",
+    "sabe": "jeff"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿seguirías mirando por la ventana, sabiendo que alguien podría mirarte?",
+   "clave": "¿MIRARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "ciudad noche | jeff:sentado:miedo@-1.2~-0.35>, vecino:parado:enojo@0.6< | luces | general>primer_plano",
+   "ve": {
+    "ventana": "luces",
+    "mirarte": "vecino",
+    "mirando": "jeff"
+   }
+  }
+ ]
+}
