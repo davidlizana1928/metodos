@@ -1,0 +1,446 @@
+{
+ "titulo": "El origen",
+ "anio": 2010,
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#1a2a4e",
+  "b": "#3a8ae0",
+  "acento": "#ffb020"
+ },
+ "reparto": {
+  "cobb": "hombre pelo=corto colorPelo=castano piel=#f0d4bc saco=#3a5078 corbata=#c8902a ropa=#e8e4dc pantalon=#3a5078",
+  "arthur": "hombre pelo=corto colorPelo=negro piel=#f0d8c4 saco=#4a4a52 chaleco=#6a5a4a corbata=#8a2a2a ropa=#f0f0f0 pantalon=#4a4a52",
+  "saito": "hombre pelo=corto colorPelo=negro piel=#e8c8a0 saco=#1a1a22 corbata=#c8a83a ropa=#ffffff pantalon=#1a1a22",
+  "ariadne": "mujer pelo=corto colorPelo=castano piel=#f4dcc8 panuelo=#c84a3a saco=#8a6a4a ropa=#e8d8c0 pantalon=#3a3a4a",
+  "fischer": "hombre pelo=corto colorPelo=negro piel=#f4e0d0 saco=#3a4a6a corbata=#1a1a2a lentes ropa=#f0f0f0 pantalon=#3a4a6a",
+  "esposa": "mujer pelo=largo colorPelo=castano piel=#f4dcc8 ropa=#f0ece4 cinturon=#3a2a2a panuelo=#8a1a1a pantalon=#f0ece4"
+ },
+ "firma": {
+  "paleta": "azul noche de ciudad con luces ámbar, gris de lluvia, blanco de nieve y el vacío del limbo",
+  "lugares": [
+   "ciudad",
+   "avion",
+   "base",
+   "espacio",
+   "carretera"
+  ],
+  "personajes": [
+   "cobb",
+   "arthur",
+   "saito",
+   "ariadne",
+   "fischer",
+   "esposa"
+  ],
+  "objetos": [
+   "reloj",
+   "laberinto",
+   "auto"
+  ],
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "cincuenta años en una noche"
+   },
+   {
+    "frase": 10,
+    "momento": "la ciudad con lluvia y las proyecciones"
+   },
+   {
+    "frase": 13,
+    "momento": "el pasillo sin gravedad"
+   },
+   {
+    "frase": 14,
+    "momento": "la base en la nieve"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     7,
+     8
+    ],
+    "momento": "los tres niveles y el tiempo que corre más lento"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12
+    ],
+    "momento": "la ciudad con lluvia, el limbo y la esposa que sabotea"
+   }
+  ],
+  "tema": "si vale la pena perderte en un sueño por recuperar tu vida",
+  "spoilers": [
+   "si la idea queda plantada",
+   "qué pasó con su esposa",
+   "quién se queda en el limbo",
+   "si vuelve con sus hijos",
+   "si el trompo cae"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un ladrón entra en los sueños de otros para robar ideas. Está prófugo, acusado de la muerte de su esposa, y no puede volver con sus hijos. Un empresario poderoso le ofrece limpiar sus cargos si planta una idea en la mente del heredero de su rival: disolver el imperio de su padre. Recluta a un falsificador, un químico y una joven arquitecta que diseña los sueños como laberintos.",
+    "Acto 2: planean tres niveles de sueño, uno dentro de otro; en cada nivel el tiempo corre más lento. En el vuelo de Sídney a Los Ángeles duermen junto al heredero. En el primer nivel, una ciudad con lluvia, el subconsciente entrenado del heredero los ataca y hiere al empresario. Con el sedante, morir no despierta: lleva al limbo, donde él y su esposa vivieron cincuenta años en una noche. La proyección de su esposa sabotea los sueños. En el segundo nivel la gravedad cambia; el tercero es una fortaleza en la nieve.",
+    "Acto 3 y final (uso interno, nunca en la voz): la camioneta cae del puente antes de tiempo; improvisan patadas sincronizadas. La esposa mata al heredero en el tercer nivel; él y la arquitecta lo rescatan del limbo y la idea queda plantada. Él confiesa que plantó en su esposa la idea de que el mundo era un sueño y por eso ella se quitó la vida. Rescata al empresario envejecido; todos despiertan en el avión; vuelve a casa, hace girar el trompo y se va con sus hijos antes de ver si cae."
+   ],
+   "hitos": [
+    {
+     "hito": "el ladrón de sueños prófugo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "el trato del empresario",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "la arquitecta y los laberintos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "tres niveles y el tiempo más lento",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "el avión y la ciudad con lluvia",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10
+     ]
+    },
+    {
+     "hito": "el limbo y la esposa que sabotea",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "la gravedad y la base en la nieve",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14
+     ]
+    },
+    {
+     "hito": "la camioneta que cae del puente",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "la idea plantada y el rescate del limbo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la verdad sobre la esposa y el trompo final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "cobb": "Ladrón de sueños prófugo, de traje oscuro y corbata gris; quiere volver con sus hijos.",
+    "arthur": "Su socio, impecable: traje gris, chaleco café y corbata roja; planifica cada detalle.",
+    "saito": "Empresario poderoso de traje negro y corbata dorada; ofrece borrar el pasado del ladrón.",
+    "ariadne": "Joven estudiante de arquitectura, de pelo corto, chaqueta café y pañuelo rojo; diseña los laberintos.",
+    "fischer": "Heredero del imperio rival: traje azul, corbata oscura y lentes; el blanco del trabajo.",
+    "esposa": "La esposa fallecida del ladrón, de vestido claro, pañuelo rojo oscuro y pelo largo; sabotea los sueños."
+   },
+   "palabras_spoiler": [
+    "se quitó la vida",
+    "suicidio",
+    "trompo cae",
+    "envejecido",
+    "plantada"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Inception",
+    "https://es.wikipedia.org/wiki/Inception"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia_ficcion",
+    "accion"
+   ],
+   "tono": "golpe de ciencia ficción: ciudad nocturna azul y ámbar, lluvia gris, nieve blanca y un vacío sin fondo; cada nivel con su clima",
+   "gancho": "yt-script",
+   "por_que": "la obra vive de una cifra (cincuenta años en una noche) y de una regla (el tiempo corre más lento en cada nivel); cada frase baja un nivel"
+  },
+  "ambiente": {
+   "ciudad": {
+    "luz": "noche azul con luces ámbar, día gris y lluvia en el primer nivel",
+    "clima": "lluvia",
+    "color": "azul y ámbar"
+   },
+   "avion": {
+    "luz": "cabina de primera clase de día",
+    "clima": "interior",
+    "color": "crema y azul"
+   },
+   "base": {
+    "luz": "día blanco sobre la nieve",
+    "clima": "nieve",
+    "color": "blanco y gris"
+   },
+   "espacio": {
+    "luz": "vacío oscuro sin fondo",
+    "clima": "ninguno",
+    "color": "negro y azul"
+   },
+   "carretera": {
+    "luz": "noche con lluvia",
+    "clima": "lluvia",
+    "color": "gris y azul"
+   }
+  },
+  "caracterizacion": {
+   "cobb": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "traje oscuro y corbata gris, empapado en la lluvia"
+   },
+   "ariadne": {
+    "ambiente": "base",
+    "rasgos_en_escena": "chaqueta café y pañuelo rojo en la nieve"
+   },
+   "arthur": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "traje gris con chaleco, flotando sin gravedad"
+   },
+   "esposa": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "vestido claro y pañuelo rojo bajo la lluvia"
+   },
+   "fischer": {
+    "ambiente": "avion",
+    "rasgos_en_escena": "traje azul y lentes, dormido en el vuelo"
+   },
+   "saito": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "traje negro y corbata dorada al ofrecer el trato"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "En un sueño compartido, puedes vivir cincuenta años en una sola noche.",
+   "clave": "50 AÑOS",
+   "promesa": true,
+   "inserto": "dato 50 años",
+   "escena": "ciudad noche | cobb:caminar:sorpresa@-1.2~-0.35> | reloj@-1.4, luces | general>medio",
+   "ve": {
+    "años": "reloj",
+    "noche": "noche",
+    "vivir": "caminar"
+   }
+  },
+  {
+   "texto": "Imagina que eres un ladrón que entra en los sueños para robar ideas.",
+   "clave": "LADRÓN DE SUEÑOS",
+   "kicker": "IMAGINA QUE…",
+   "escena": "calle tarde | cobb:buscar:decidido@-0.35, arthur:parado:neutral@0.45< | luces, nubes | contrapicado",
+   "ve": {
+    "ladrón": "cobb",
+    "ideas": "buscar",
+    "sueños": "luces"
+   }
+  },
+  {
+   "texto": "Pero te acusan de un crimen, y no puedes volver a ver a tus hijos.",
+   "clave": "SIN VOLVER",
+   "escena": "calle dia | cobb:pensar:triste@-0.35 | nubes, pajaros | lateral",
+   "ve": {
+    "acusan": "triste",
+    "volver": "pensar",
+    "hijos": "cobb"
+   }
+  },
+  {
+   "texto": "Hasta que un empresario poderoso te ofrece borrar tu pasado, a cambio de un trabajo.",
+   "clave": "EL TRATO",
+   "kicker": "EL DETONANTE",
+   "escena": "comisaria dia | saito:hablar:decidido@0.4<, cobb:parado:sorpresa@-0.4 | nubes | general>medio",
+   "ve": {
+    "empresario": "saito",
+    "ofrece": "hablar",
+    "trabajo": "cobb"
+   }
+  },
+  {
+   "texto": "No robas una idea: tienes que plantar una nueva en la mente de un heredero.",
+   "clave": "PLANTAR",
+   "inserto": "lista robar;plantar",
+   "escena": "comisaria dia | cobb:senalar:decidido@-0.35, saito:parado:neutral@-1.0> | luces | medio",
+   "ve": {
+    "heredero": "cobb",
+    "plantar": "inserto",
+    "idea": "senalar"
+   }
+  },
+  {
+   "texto": "Una joven arquitecta diseña cada mundo como un laberinto, pero nadie sabe si resistirá.",
+   "clave": "LA ARQUITECTA",
+   "escena": "aula dia | ariadne:senalar:feliz@0.35<, cobb:parado:sorpresa@-0.45 | laberinto@0.0 | general",
+   "ve": {
+    "laberinto": "laberinto",
+    "arquitecta": "ariadne",
+    "diseña": "senalar"
+   }
+  },
+  {
+   "texto": "Para lograrlo, te sumerges tres niveles: un sueño dentro de otro.",
+   "clave": "3 NIVELES",
+   "inserto": "dato 3 niveles",
+   "escena": "calle tarde | cobb:caminar:decidido@-1.2~-0.35>, ariadne:caminar:decidido@-0.9~0.05> | luces | lateral",
+   "ve": {
+    "sumerges": "caminar",
+    "niveles": "inserto",
+    "sueño": "luces"
+   }
+  },
+  {
+   "texto": "Pero en cada nivel, el tiempo corre más lento que arriba.",
+   "clave": "MÁS LENTO",
+   "escena": "calle dia | cobb:sorpresa:sorpresa@-0.35 | reloj@0.5+, nubes | contrapicado",
+   "ve": {
+    "tiempo": "reloj",
+    "corre": "reloj",
+    "lento": "sorpresa"
+   }
+  },
+  {
+   "texto": "Todo empieza en un avión, donde te duermes junto al heredero.",
+   "clave": "EL VUELO",
+   "escena": "avion dia | cobb:sentado:neutral@-0.35, fischer:sentado:neutral@0.45< | | general",
+   "ve": {
+    "avión": "avion",
+    "duerme": "sentado",
+    "heredero": "fischer"
+   }
+  },
+  {
+   "texto": "En el primer nivel, una ciudad con lluvia, la mente del heredero te ataca.",
+   "clave": "LA LLUVIA",
+   "inserto": "lista lluvia;ataca",
+   "escena": "ciudad dia lluvia | cobb:correr:miedo@-0.35~0.1, arthur:correr:miedo@-1.0~-0.5 | sombra@1.3+ | general temblor",
+   "ve": {
+    "lluvia": "lluvia",
+    "ataca": "sombra",
+    "ciudad": "ciudad"
+   }
+  },
+  {
+   "texto": "Lo peor: si mueres aquí no despiertas, y caes a una dimensión sin fondo.",
+   "clave": "EL LIMBO",
+   "kicker": "LO PEOR",
+   "escena": "espacio noche | cobb:flotar:miedo@-0.1 | | general>medio",
+   "ve": {
+    "dimensión": "espacio",
+    "caes": "flotar",
+    "peor": "miedo"
+   }
+  },
+  {
+   "texto": "Y en la ciudad, tu esposa fallecida aparece para sabotearlo todo.",
+   "clave": "TU ESPOSA",
+   "kicker": "EL PROBLEMA",
+   "inserto": "foto Tu esposa",
+   "escena": "ciudad tarde lluvia | esposa:parado:neutral@-0.35, cobb:miedo:miedo@-1.0> | luces | medio",
+   "ve": {
+    "esposa": "esposa",
+    "ciudad": "ciudad",
+    "sabotearlo": "esposa"
+   }
+  },
+  {
+   "texto": "Entonces el segundo piso pierde la gravedad, y todos flotan en el aire.",
+   "clave": "SIN GRAVEDAD",
+   "escena": "ciudad tarde | arthur:flotar:decidido@-0.4, fischer:flotar:miedo@0.45< | nubes | picado temblor",
+   "ve": {
+    "flotan": "flotar",
+    "gravedad": "arthur",
+    "aire": "nubes"
+   }
+  },
+  {
+   "texto": "Mientras, en una base en la nieve, cada minuto ahí dura años.",
+   "clave": "LA BASE",
+   "estribillo": true,
+   "escena": "base dia nieve | cobb:correr:decidido@-0.9~-0.3, ariadne:correr:decidido@-0.4~0.25 | reloj@1.2 | general",
+   "ve": {
+    "base": "base",
+    "años": "reloj",
+    "nieve": "base"
+   }
+  },
+  {
+   "texto": "Y justo cuando arriba el auto cae de un puente y los mundos se derrumban…",
+   "clave": "LA CAÍDA",
+   "escena": "carretera noche lluvia | cobb:miedo:miedo@-0.4 | auto@0.5+ | general>primer_plano temblor",
+   "ve": {
+    "auto": "auto",
+    "cae": "miedo",
+    "mundos": "lluvia"
+   }
+  },
+  {
+   "texto": "Se trata de El origen, la película que te hace dudar si estás despierto.",
+   "titulo": true,
+   "escena": "ciudad noche | cobb:parado:decidido@-1.1, ariadne:parado:neutral@1.1< | luces | general"
+  },
+  {
+   "texto": "Compártelo con quien siempre te cuenta lo que soñó ayer.",
+   "compartir": true,
+   "escena": "calle dia extras2 | cobb:telefono:feliz@-0.35 | nubes, pajaros | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "ayer": "nubes",
+    "cuenta": "cobb"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿entrarías en un sueño aunque pudieras no volver jamás?",
+   "clave": "¿ENTRARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "ciudad noche | cobb:caminar:decidido@-1.1~-0.2> | luces, reloj@0.9 | general>primer_plano",
+   "ve": {
+    "entrarías": "caminar",
+    "sueño": "luces",
+    "volver": "cobb"
+   }
+  }
+ ]
+}
