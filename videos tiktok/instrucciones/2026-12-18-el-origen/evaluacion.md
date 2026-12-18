@@ -155,7 +155,7 @@ revisión visual: ok
 - **Primera línea:** «50 años en una sola noche. ¿Entrarías en ese sueño?» (title.py 100/100). También se probaron:
   - «Puedes vivir 50 años dentro de un sueño de una sola noche» (98)
   - «3 niveles de sueño y cada uno corre más lento» (98)
-- **Portada:** la tarjeta del título (EL ORIGEN).
+- **Portada:** la tarjeta del título (EL ORIGEN), segundo 60,5.
 - **Descripción:** 50 años en una sola noche. ¿Entrarías en ese sueño? El origen (2010): Cobb roba ideas dentro de los sueños, y para volver con sus hijos debe plantar una idea tres niveles más abajo, donde el tiempo corre más lento y el trompo dice si estás despierto. Película de ciencia ficción y acción. Reseña sin spoilers.
 - **Hashtags:** #elorigen #reseñadepeliculas #peliculasrecomendadas #cienciaficcion #peliculasdeaccion
 - **Comentario fijado:** «¿El trompo cae o no cae?»
