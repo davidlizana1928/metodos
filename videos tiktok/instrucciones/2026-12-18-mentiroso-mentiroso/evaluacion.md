@@ -41,7 +41,7 @@
 7. Porque solo le queda la verdad, corre al aeropuerto antes del vuelo [aeropuerto, pista].
 
 ## Tratamiento
-- Comedia luminosa: azules limpios de oficina, sol de Los Ángeles, tarde dorada y noche azul en la pista. Cortes rápidos de cámara en cada metida de pata (medio, lateral, picado: 9), 3 temblores (objeción, Boston no; objeción, pista y cierre de cámara), música de comedia.
+- Comedia luminosa: azules limpios de oficina, sol de Los Ángeles, tarde dorada y noche azul en la pista. Cortes rápidos de cámara en cada metida de pata (medio, lateral, picado: 9), 2 temblores (la objeción y la pista), música de comedia.
 - Se distingue de El origen (ciencia ficción, noche fría y temblor de acción) por la luz de día y la cámara cómica.
 
 ## Ambiente
@@ -101,7 +101,7 @@ ambiente y personajes: ok
 
 ## Publicación
 - Primera línea (title.py 100/100): «24 horas sin poder mentir. ¿Aguantarías un día entero?»
-- Portada: «MENTIROSO, MENTIROSO»
+- Portada: «MENTIROSO, MENTIROSO» (tarjeta del título en el segundo 61)
 - Búsquedas: «película de comedia de abogado que no puede mentir», «comedia de los 90 recomendada», «película de un deseo de cumpleaños».
 - Hashtags: #mentirosomentiroso #reseñadepeliculas #peliculasrecomendadas #comedia #peliculasdelos90
 - Comentario fijado: «¿Sí o no: aguantarías 24 horas sin mentir?»
