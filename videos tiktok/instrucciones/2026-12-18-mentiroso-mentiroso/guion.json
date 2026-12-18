@@ -1,0 +1,445 @@
+{
+ "titulo": "Mentiroso, mentiroso",
+ "anio": 1997,
+ "tipo": "película",
+ "animo": "comedia",
+ "paleta": {
+  "a": "#1e2c4a",
+  "b": "#3a8ad8",
+  "acento": "#ff4a2e"
+ },
+ "reparto": {
+  "fletcher": "hombre pelo=corto colorPelo=#3a2618 piel=#f2d2b4 saco=#2c4a8c corbata=#e0302a ropa=#f6f6fa pantalon=#2c4a8c escala=1.08",
+  "hijo": "nino pelo=corto colorPelo=#6a4a2a piel=#f4d8bc ropa=#f2c83a pantalon=#3a5ab8 gorra=#e0302a botas=#ffffff",
+  "esposa": "mujer pelo=largo colorPelo=#5a3a22 piel=#f4d6bc ropa=#e86a9a pantalon=#3a3a6a panuelo=#f2d43a cinturon=#5a3a22",
+  "clienta": "mujer pelo=largo colorPelo=#1a1a1a piel=#f6dcc4 ropa=#c8205a pantalon=#c8205a aviador=#1a1a1a sombrero=#c8205a",
+  "testigo": "hombre pelo=corto colorPelo=#c8a050 piel=#f0d0b0 barba chaleco=#8a6a3a ropa=#e8e0d0 pantalon=#4a3a2a",
+  "juez": "anciano colorPelo=gris piel=#e8c8a8 lentes cuello=#ffffff ropa=#1a1a22 pantalon=#1a1a22",
+  "policia": "hombre pelo=corto colorPelo=#2a2a2a piel=#d8b090 gorra=#1a2a5a aviador=#1a1a1a ropa=#2a3a6a pantalon=#1a2a4a placa",
+  "novio": "hombre pelo=corto colorPelo=#d8b060 piel=#f4dcc4 lentes chaleco=#5a8a5a ropa=#f0f0f0 pantalon=#5a5a6a"
+ },
+ "firma": {
+  "paleta": "azul del traje y rojo de la corbata, oficinas claras de Los Ángeles, tarde dorada y noche azul en la pista",
+  "lugares": [
+   "comisaria",
+   "calle",
+   "comedor",
+   "ciudad",
+   "pista"
+  ],
+  "personajes": [
+   "fletcher",
+   "hijo",
+   "esposa",
+   "clienta",
+   "juez"
+  ],
+  "objetos": [
+   "reloj",
+   "auto",
+   "patrulla",
+   "maleta",
+   "avion"
+  ],
+  "escenas": [
+   {
+    "frase": 7,
+    "momento": "el policía que lo detiene y él confiesa todas sus multas"
+   },
+   {
+    "frase": 11,
+    "momento": "el abogado que objeta sus propias preguntas"
+   },
+   {
+    "frase": 5,
+    "momento": "el deseo de cumpleaños del hijo"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "el cumpleaños perdido y el deseo de que no mienta por un día"
+   },
+   {
+    "frases": [
+     9,
+     10,
+     11
+    ],
+    "momento": "el juicio de la clienta, el testigo mentiroso y las objeciones contra sí mismo"
+   },
+   {
+    "frases": [
+     12,
+     13
+    ],
+    "momento": "la exesposa que se va a Boston con el hijo"
+   }
+  ],
+  "tema": "si la verdad sirve para recuperar a un hijo que ya no cree en tus promesas",
+  "spoilers": [
+   "cómo gana el juicio sin mentir",
+   "el arresto por desacato",
+   "si alcanza el avión",
+   "si la familia se queda",
+   "el cumpleaños siguiente"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un abogado defensor divorciado de Los Ángeles miente por costumbre y prioriza su carrera; falta al quinto cumpleaños de su hijo por quedarse en la oficina con una socia que le promete un ascenso. El hijo pide como deseo que su padre no pueda mentir durante un día, y el deseo se cumple.",
+    "Acto 2: no puede mentir ni callar la verdad: ofende a su socia y a su secretaria, un policía lo detiene y él confiesa todas sus infracciones y multas impagas, y le incautan el auto. Defiende a una clienta que quiere anular su acuerdo prenupcial; su testigo planea mentir y él no puede permitirlo, así que objeta sus propias preguntas. Su exesposa acepta irse a Boston con su novio, llevándose al hijo. Intenta pedir un aplazamiento golpeándose en el baño, sin éxito.",
+    "Acto 3 y final (uso interno, nunca en la voz): descubre que la clienta firmó el acuerdo siendo menor y gana el caso sin mentir, pero ella pide la custodia de sus hijos solo por dinero; él pide revertir el fallo y el juez lo arresta por desacato. Su secretaria paga la fianza, persigue el avión con una escalera de embarque por la pista, lo detiene y se rompe las piernas; promete ser honesto, la exesposa decide quedarse y un año después celebran juntos el sexto cumpleaños."
+   ],
+   "hitos": [
+    {
+     "hito": "el abogado mentiroso que falla a su hijo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "el cumpleaños perdido y el deseo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "la boca que no obedece y el policía",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "el juicio, el testigo y las objeciones",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "la exesposa que se va a Boston",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "la carrera al avión en la pista",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "gana el juicio por la edad de la clienta y lo arrestan por desacato",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la escalera de embarque, las piernas rotas y la familia que se queda",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "fletcher": "Abogado defensor encantador y mentiroso compulsivo: traje azul, corbata roja y camisa blanca, siempre apurado.",
+    "hijo": "Su hijo de cinco años, que ya no cree en sus promesas: polera amarilla y gorra roja.",
+    "esposa": "Su exesposa, cansada de las excusas, que piensa mudarse a Boston: blusa rosada y pañuelo amarillo.",
+    "clienta": "La clienta adinerada que quiere anular su acuerdo prenupcial: vestido fucsia, sombrero y lentes oscuros.",
+    "testigo": "El testigo de la clienta, rubio y con barba, que llega preparado para mentir en el juicio.",
+    "juez": "El juez del caso: anciano de toga negra, cuello blanco y lentes, cada vez más molesto.",
+    "policia": "El policía de tránsito que lo detiene: uniforme azul, gorra, placa y lentes oscuros.",
+    "novio": "El novio de la exesposa, rubio, amable y con lentes, que tiene trabajo en Boston."
+   },
+   "palabras_spoiler": [
+    "desacato",
+    "menor de edad",
+    "escalera",
+    "piernas",
+    "se queda",
+    "arrestan"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Liar_Liar",
+    "https://es.wikipedia.org/wiki/Liar_Liar"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "comedia"
+   ],
+   "tono": "comedia luminosa de oficina y tribunal: azules limpios, tarde dorada y cámara que corta en cada metida de pata",
+   "gancho": "yt-script",
+   "por_que": "la gracia está en la regla: un hombre que vive de mentir no puede mentir por 24 horas; cada frase es una verdad que lo hunde un poco más"
+  },
+  "ambiente": {
+   "comisaria": {
+    "luz": "oficina y sala de juicio claras con ventanales",
+    "clima": "interior",
+    "color": "azul, blanco y madera"
+   },
+   "calle": {
+    "luz": "sol de Los Ángeles",
+    "clima": "despejado",
+    "color": "celeste, palmeras y autos de colores"
+   },
+   "comedor": {
+    "luz": "luces de cumpleaños",
+    "clima": "interior",
+    "color": "amarillo y rosado"
+   },
+   "ciudad": {
+    "luz": "tarde dorada entre edificios",
+    "clima": "despejado",
+    "color": "naranja y azul"
+   },
+   "pista": {
+    "luz": "noche con luces de pista",
+    "clima": "despejado",
+    "color": "azul noche y luces amarillas"
+   }
+  },
+  "caracterizacion": {
+   "fletcher": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "traje azul impecable, corbata roja y camisa blanca en la oficina y el juicio"
+   },
+   "hijo": {
+    "ambiente": "comedor",
+    "rasgos_en_escena": "polera amarilla y gorra roja en su fiesta de cumpleaños"
+   },
+   "esposa": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "blusa rosada y pañuelo amarillo, con la maleta lista para el viaje"
+   },
+   "clienta": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "vestido fucsia, sombrero y lentes oscuros en pleno juicio"
+   },
+   "juez": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "toga negra, cuello blanco y lentes sentado en su estrado"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "24 horas sin poder decir una sola mentira. Así empieza tu peor día.",
+   "clave": "24 HORAS",
+   "promesa": true,
+   "inserto": "dato 24 horas",
+   "escena": "comisaria dia extras2 | fletcher:caminar:sorpresa@-1.3~-0.35> | reloj@1.2 | general>medio",
+   "ve": {
+    "horas": "reloj",
+    "mentira": "fletcher",
+    "día": "comisaria"
+   }
+  },
+  {
+   "texto": "En tu oficina de abogado, ganas cada caso mintiendo mejor que nadie.",
+   "clave": "ABOGADO",
+   "escena": "comisaria dia | fletcher:hablar:feliz@-0.35, clienta:caminar:feliz@1.3~0.45< | mesa@0.2 | medio",
+   "ve": {
+    "oficina": "comisaria",
+    "abogado": "fletcher",
+    "caso": "clienta"
+   }
+  },
+  {
+   "texto": "Imagina que también le mientes a tu hijo, y siempre le fallas.",
+   "clave": "LE FALLAS",
+   "kicker": "IMAGINA QUE…",
+   "escena": "comisaria tarde | fletcher:telefono:feliz@-0.35, hijo:caminar:triste@1.3~0.45< | mesa@0.9 | lateral",
+   "ve": {
+    "hijo": "hijo",
+    "mientes": "telefono",
+    "fallas": "triste"
+   }
+  },
+  {
+   "texto": "Pero un día faltas a su cumpleaños por quedarte en la oficina.",
+   "clave": "FALTAS",
+   "kicker": "EL DETONANTE",
+   "escena": "comisaria noche | fletcher:telefono:neutral@-1.2~-0.35> | reloj@1.2, luces | picado",
+   "ve": {
+    "oficina": "comisaria",
+    "faltas": "reloj",
+    "cumpleaños": "luces"
+   }
+  },
+  {
+   "texto": "En casa, tu hijo pide un deseo: que no puedas mentir por un día.",
+   "clave": "EL DESEO",
+   "inserto": "documento DESEO",
+   "escena": "comedor noche | hijo:pensar:triste@-0.35, esposa:caminar:triste@-1.6~-0.85> | luces, mesa@0.4 | primer_plano",
+   "ve": {
+    "hijo": "hijo",
+    "deseo": "luces",
+    "mentir": "inserto"
+   }
+  },
+  {
+   "texto": "A la mañana siguiente, tu boca ya no te obedece, y nadie sabe por qué.",
+   "clave": "SIN FILTRO",
+   "escena": "calle dia extras2 | fletcher:sorpresa:sorpresa@-1.2~-0.35> | auto@1.3, nubes | medio",
+   "ve": {
+    "boca": "sorpresa",
+    "mañana": "dia",
+    "obedece": "fletcher"
+   }
+  },
+  {
+   "texto": "Un policía te detiene en el auto, y confiesas cada multa impaga.",
+   "clave": "MULTAS",
+   "escena": "calle dia | fletcher:hablar:miedo@-0.35, policia:senalar:enojo@-0.9> | auto@1.0, patrulla@1.6 | lateral",
+   "ve": {
+    "policía": "policia",
+    "auto": "auto",
+    "multa": "patrulla"
+   }
+  },
+  {
+   "texto": "Se llevan tu auto, así que llegas caminando al juicio.",
+   "clave": "A PIE",
+   "escena": "calle dia extras3 | fletcher:caminar:triste@-1.3~-0.3> | auto@1.3 | general>primer_plano",
+   "ve": {
+    "caminando": "caminar",
+    "auto": "auto",
+    "llegas": "calle"
+   }
+  },
+  {
+   "texto": "En el despacho del juez, defiendes a una clienta y su contrato prenupcial.",
+   "clave": "LA CLIENTA",
+   "inserto": "documento PRENUPCIAL",
+   "escena": "comisaria dia extras2 | fletcher:caminar:neutral@-1.3~-0.35>, clienta:hablar:feliz@-0.85>, juez:sentado:neutral@0.5< | mesa@0.5 | medio",
+   "ve": {
+    "clienta": "clienta",
+    "contrato": "inserto",
+    "juez": "juez"
+   }
+  },
+  {
+   "texto": "Su testigo viene preparado para mentir, pero tú no puedes permitirlo.",
+   "clave": "EL TESTIGO",
+   "kicker": "EL PROBLEMA",
+   "escena": "comisaria dia | fletcher:pensar:miedo@-0.35, testigo:hablar:feliz@0.6~0.4< | mesa@1.3 | lateral",
+   "ve": {
+    "testigo": "testigo",
+    "mentir": "hablar",
+    "permitirlo": "miedo"
+   }
+  },
+  {
+   "texto": "Así terminas objetando tus propias preguntas, frente al juez.",
+   "clave": "¡OBJECIÓN!",
+   "escena": "comisaria dia extras2 | fletcher:gritar:sorpresa@-0.35, juez:sentado:enojo@0.45< | mesa@0.45 | contrapicado temblor",
+   "ve": {
+    "juez": "juez",
+    "objetando": "gritar",
+    "preguntas": "fletcher"
+   }
+  },
+  {
+   "texto": "Lo peor: tu exesposa se muda de Los Ángeles a Boston con su novio.",
+   "clave": "A BOSTON",
+   "kicker": "LO PEOR",
+   "escena": "ciudad tarde | esposa:caminar:decidido@-1.2~-0.35>, novio:caminar:feliz@1.3~0.4< | maleta@-0.9+ | general",
+   "ve": {
+    "exesposa": "esposa",
+    "novio": "novio",
+    "muda": "maleta"
+   }
+  },
+  {
+   "texto": "Y se lleva a tu hijo, cansada de tus promesas rotas.",
+   "clave": "SE LO LLEVA",
+   "escena": "calle tarde | hijo:caminar:triste@-1.1~-0.35>, esposa:caminar:triste@-1.6~-0.85> | maleta@0.5, auto@1.4 | lateral",
+   "ve": {
+    "hijo": "hijo",
+    "lleva": "maleta",
+    "promesas": "triste"
+   }
+  },
+  {
+   "texto": "Entonces entiendes algo: sin poder mentir, la verdad es tu única salida.",
+   "clave": "LA VERDAD",
+   "estribillo": true,
+   "inserto": "lista verdad;única salida",
+   "escena": "comisaria tarde | fletcher:pensar:decidido@-0.35 | mesa@0.9 | primer_plano>medio",
+   "ve": {
+    "verdad": "inserto",
+    "mentir": "fletcher",
+    "entiendes": "pensar"
+   }
+  },
+  {
+   "texto": "Mientras tanto, el reloj corre y el vuelo a Boston sale esta noche.",
+   "clave": "ESTA NOCHE",
+   "inserto": "dato vuelo esta noche",
+   "escena": "aeropuerto noche extras2 | fletcher:correr:decidido@-1.3~-0.3> | reloj@1.2, maleta@0.8 | picado",
+   "ve": {
+    "reloj": "reloj",
+    "vuelo": "inserto",
+    "corre": "correr"
+   }
+  },
+  {
+   "texto": "Y justo cuando su avión ya rueda por la pista del aeropuerto…",
+   "clave": "LA PISTA",
+   "escena": "pista noche | fletcher:correr:miedo@-1.3~-0.4> | avion@0.6 | general temblor",
+   "ve": {
+    "avión": "avion",
+    "pista": "pista",
+    "rueda": "avion"
+   }
+  },
+  {
+   "texto": "Se trata de Mentiroso, mentiroso, la comedia que te hará cuidar cada palabra.",
+   "titulo": true,
+   "escena": "comisaria tarde | fletcher:senalar:feliz@-1.1, hijo:parado:feliz@1.1< | mesa@0 | general"
+  },
+  {
+   "texto": "Compártelo con quien siempre llega tarde con una excusa.",
+   "compartir": true,
+   "escena": "calle dia | fletcher:telefono:feliz@-0.35, hijo:caminar:feliz@1.3~0.45< | auto@-1.4 | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "tarde": "hijo",
+    "excusa": "fletcher"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿aguantarías 24 horas sin mentir para recuperar a tu hijo?",
+   "clave": "¿AGUANTARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "comedor dia | fletcher:abrazar:feliz@-0.35, hijo:parado:feliz@0.35< | reloj@1.3, luces | general>primer_plano",
+   "ve": {
+    "horas": "reloj",
+    "hijo": "hijo",
+    "recuperar": "abrazar"
+   }
+  }
+ ]
+}
