@@ -103,7 +103,7 @@ ambiente y personajes: ok
 
 ## Publicación
 - Primera línea (title.py 84/100, la mejor verificada del lote): «116 años en su reloj y te los regala antes de morir.»
-- Portada: «EL PRECIO DEL MAÑANA»
+- Portada: «EL PRECIO DEL MAÑANA» (tarjeta del título limpia en el segundo 64,5)
 - Búsquedas: «película donde el tiempo es dinero», «película de ciencia ficción distópica recomendada», «película del reloj en el brazo».
 - Hashtags: #elpreciodelmañana #reseñadepeliculas #peliculasrecomendadas #cienciaficcion #peliculasdeaccion
 - Comentario fijado: «¿Cuánto tiempo crees que tendrías en tu reloj? ⏳»
