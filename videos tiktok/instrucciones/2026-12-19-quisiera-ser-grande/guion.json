@@ -1,0 +1,467 @@
+{
+ "titulo": "Quisiera ser grande",
+ "anio": 1988,
+ "tipo": "película",
+ "animo": "comedia",
+ "paleta": {
+  "a": "#1e2a4a",
+  "b": "#e8603a",
+  "acento": "#ffd23a"
+ },
+ "reparto": {
+  "josh": "hombre pelo=rizado colorPelo=#5a3a22 piel=#f2d4b8 ropa=#3a8ad8 pantalon=#2a3a5a cuello=#ffffff botas=#ffffff escala=1.1",
+  "josh_traje": "hombre pelo=rizado colorPelo=#5a3a22 piel=#f2d4b8 saco=#3a3a48 corbata=#e8603a ropa=#ffffff pantalon=#3a3a48 escala=1.1",
+  "nino": "nino pelo=rizado colorPelo=#5a3a22 piel=#f2d4b8 ropa=#3a8ad8 pantalon=#2a3a5a gorra=#e8603a botas=#ffffff",
+  "amigo": "nino pelo=corto colorPelo=#c86a2a piel=#f6dcc4 ropa=#e8c83a pantalon=#3a4a6a gorra=#2a6ac8 chaleco=#c8302a",
+  "mama": "mujer pelo=rizado colorPelo=#2a1a12 piel=#f0d0b0 ropa=#8a5ab8 pantalon=#3a3a5a panuelo=#ffd23a cinturon=#3a2a1a",
+  "dueno": "anciano colorPelo=gris piel=#f0d0b0 barba saco=#2a2a34 corbata=#c8202a ropa=#ffffff pantalon=#2a2a34",
+  "robot": "hombre ficticio juguete robot antena=#ffd23a panel=#3ac8e8 escala=0.6 ropa=#c8c8d8 pantalon=#8a8a9a"
+ },
+ "firma": {
+  "paleta": "luces de feria de noche, azul de la polera, naranja y amarillo de juguetería y gris de oficina",
+  "lugares": [
+   "dormitorio",
+   "calle",
+   "aula",
+   "ciudad",
+   "comisaria",
+   "prado"
+  ],
+  "personajes": [
+   "josh",
+   "nino",
+   "amigo",
+   "mama",
+   "dueno"
+  ],
+  "objetos": [
+   "cartel",
+   "luces",
+   "bloques",
+   "reloj",
+   "cama"
+  ],
+  "escenas": [
+   {
+    "frase": 2,
+    "momento": "la vieja máquina adivina de la feria"
+   },
+   {
+    "frase": 5,
+    "momento": "el niño que despierta convertido en hombre"
+   },
+   {
+    "frase": 11,
+    "momento": "el baile sobre las teclas gigantes del piso con el dueño"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     2,
+     3,
+     4
+    ],
+    "momento": "la feria, el rechazo y la máquina desenchufada que concede el deseo"
+   },
+   {
+    "frases": [
+     5,
+     6,
+     7
+    ],
+    "momento": "el despertar de adulto, la madre que lo echa y el amigo que le cree"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12
+    ],
+    "momento": "el trabajo en la empresa de juguetes, el baile con el dueño y el ascenso"
+   }
+  ],
+  "tema": "si crecer de golpe vale lo que se pierde de la infancia",
+  "spoilers": [
+   "si vuelve a ser niño",
+   "qué pasa con la ejecutiva",
+   "la despedida",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un niño de casi 13 años es rechazado en un juego de feria por bajito; le pide a una vieja máquina adivina ser grande y recibe una tarjeta de deseo concedido, aunque la máquina estaba desenchufada. Al día siguiente despierta convertido en un adulto de unos 30 años. La feria se fue; su madre lo echa creyéndolo un extraño. Su mejor amigo le cree gracias a una canción que solo ellos conocen.",
+    "Acto 2: encontrar la máquina tomará al menos seis semanas; arrienda un cuarto barato en Nueva York y entra como digitador en una empresa de juguetes. Conoce al dueño en una gran juguetería y bailan juntos sobre un piano gigante de piso; el dueño lo asciende a vicepresidente. Una ejecutiva se interesa en él; él se aleja de su amigo y empieza a olvidar cómo ser niño. Intenta decirle la verdad a la ejecutiva, que no le cree.",
+    "Acto 3 y final (uso interno, nunca en la voz): su amigo encuentra la máquina en un parque; él abandona una presentación, la desenchufa y pide volver a ser niño. La ejecutiva comprende que decía la verdad, rechaza volverse niña y lo lleva a casa; él vuelve a tener 13 años y se reencuentra con su familia y su amigo."
+   ],
+   "hitos": [
+    {
+     "hito": "la feria y el deseo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "el despertar de adulto y la madre",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "el amigo y las seis semanas",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "Nueva York y la empresa de juguetes",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10
+     ]
+    },
+    {
+     "hito": "el baile con el dueño y el ascenso",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "olvidar ser niño y el amigo solo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "hito": "el amigo encuentra la máquina",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      17
+     ]
+    },
+    {
+     "hito": "vuelve a ser niño y la despedida",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la ejecutiva que descubre la verdad",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "josh": "El niño convertido en adulto, de pelo rizado, polera azul holgada, zapatillas blancas y gestos de niño.",
+    "josh_traje": "El mismo, ya de jefe en la empresa, con traje gris, corbata naranja y cara de cansado.",
+    "nino": "El niño de casi 13 años antes del deseo, bajito, de gorra naranja y polera azul.",
+    "amigo": "Su mejor amigo de la escuela, pelirrojo, con gorra azul y chaleco rojo, el único que le cree.",
+    "mama": "Su madre, de pelo rizado oscuro, que no reconoce al hombre que aparece en su casa.",
+    "dueno": "El dueño canoso de la empresa de juguetes, de barba, traje oscuro y corbata roja.",
+    "robot": "Un robot de juguete de la oficina, pequeño, plateado, con antena amarilla y panel celeste."
+   },
+   "palabras_spoiler": [
+    "vuelve a ser niño",
+    "se despide",
+    "ejecutiva",
+    "desenchufa de nuevo"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Big_(film)",
+    "https://es.wikipedia.org/wiki/Big_(pel%C3%ADcula)"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "comedia"
+   ],
+   "tono": "comedia de fantasía nostálgica: luces de feria, colores de juguetería y una oficina gris que va apagando al protagonista",
+   "gancho": "yt-script",
+   "por_que": "la gracia está en el choque: cuerpo de adulto y cabeza de niño; cada frase es un mundo adulto visto con ojos de 13 años"
+  },
+  "ambiente": {
+   "dormitorio": {
+    "luz": "mañana clara en la pieza de un niño",
+    "clima": "interior",
+    "color": "azul y amarillo"
+   },
+   "calle": {
+    "luz": "noche de feria con luces, y días de barrio",
+    "clima": "despejado",
+    "color": "luces de colores, verde y celeste"
+   },
+   "aula": {
+    "luz": "sala de clases de día",
+    "clima": "interior",
+    "color": "verde pizarra y madera"
+   },
+   "ciudad": {
+    "luz": "noche de Nueva York",
+    "clima": "despejado",
+    "color": "azul noche y ventanas amarillas"
+   },
+   "comisaria": {
+    "luz": "oficina fría de la empresa",
+    "clima": "interior",
+    "color": "gris con juguetes de colores"
+   },
+   "prado": {
+    "luz": "tarde en el parque",
+    "clima": "despejado",
+    "color": "verde y naranja"
+   }
+  },
+  "caracterizacion": {
+   "josh": {
+    "ambiente": "dormitorio",
+    "rasgos_en_escena": "polera azul holgada de niño y zapatillas blancas en un cuerpo de adulto"
+   },
+   "nino": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "gorra naranja y polera azul bajo las luces de la feria"
+   },
+   "amigo": {
+    "ambiente": "aula",
+    "rasgos_en_escena": "gorra azul y chaleco rojo en la sala de clases"
+   },
+   "mama": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "pelo rizado y pañuelo amarillo, enojada en la puerta"
+   },
+   "dueno": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "traje oscuro y corbata roja, bailando como un niño"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que a los 13 pides un deseo, y despiertas con 30 años.",
+   "clave": "30 AÑOS",
+   "promesa": true,
+   "inserto": "dato 13 → 30 años",
+   "escena": "dormitorio dia | josh:sorpresa:sorpresa@-1.2~-0.35> | cama@0.9, reloj@1.4 | general>primer_plano",
+   "ve": {
+    "despiertas": "cama",
+    "años": "inserto",
+    "deseo": "josh"
+   }
+  },
+  {
+   "texto": "Todo empieza en una feria, frente a una vieja máquina adivina.",
+   "clave": "LA MÁQUINA",
+   "escena": "calle noche extras2 | nino:caminar:sorpresa@-1.3~-0.35> | cartel@0.8, luces | general>primer_plano",
+   "ve": {
+    "máquina": "cartel",
+    "feria": "luces",
+    "vieja": "nino"
+   }
+  },
+  {
+   "texto": "Te rechazan en un juego por bajito, así que le pides ser grande.",
+   "clave": "SER GRANDE",
+   "escena": "calle noche | nino:pensar:triste@-1.2~-0.35> | cartel@0.8, luces | primer_plano",
+   "ve": {
+    "bajito": "nino",
+    "grande": "cartel",
+    "juego": "luces"
+   }
+  },
+  {
+   "texto": "Pero la máquina estaba desenchufada, y aun así te dice: deseo concedido.",
+   "clave": "DESEO CONCEDIDO",
+   "kicker": "EL DETONANTE",
+   "inserto": "documento CONCEDIDO",
+   "escena": "calle noche | nino:sorpresa:miedo@-0.35 | luces | acercar temblor",
+   "ve": {
+    "deseo": "inserto",
+    "máquina": "luces",
+    "desenchufada": "sorpresa"
+   }
+  },
+  {
+   "texto": "A la mañana siguiente, en tu pieza, te miras y eres un hombre.",
+   "clave": "UN HOMBRE",
+   "escena": "dormitorio dia | josh:sorpresa:sorpresa@-1.2~-0.35> | cama@0.9 | medio",
+   "ve": {
+    "pieza": "dormitorio",
+    "hombre": "josh",
+    "miras": "sorpresa"
+   }
+  },
+  {
+   "texto": "Pero tu mamá no te reconoce, y te echa de la casa como a un extraño.",
+   "clave": "UN EXTRAÑO",
+   "kicker": "EL PROBLEMA",
+   "escena": "calle dia | josh:correr:miedo@-1.2~-0.35>, mama:senalar:enojo@0.45< | luces | lateral",
+   "ve": {
+    "mamá": "mama",
+    "echa": "senalar",
+    "casa": "calle"
+   }
+  },
+  {
+   "texto": "En la escuela, solo tu mejor amigo te cree, gracias a una canción secreta.",
+   "clave": "TU AMIGO",
+   "escena": "aula dia extras2 | josh:hablar:feliz@-0.35, amigo:sorpresa:sorpresa@0.45< | pizarra@1.2 | medio",
+   "ve": {
+    "escuela": "aula",
+    "amigo": "amigo",
+    "canción": "hablar"
+   }
+  },
+  {
+   "texto": "La feria se fue, y encontrarla otra vez tomará al menos seis semanas.",
+   "clave": "6 SEMANAS",
+   "inserto": "dato seis semanas",
+   "escena": "aula dia | josh:pensar:triste@-1.2~-0.35> | pizarra@1.3 | picado",
+   "ve": {
+    "semanas": "inserto",
+    "feria": "pizarra",
+    "encontrarla": "josh"
+   }
+  },
+  {
+   "texto": "Entonces arriendas un cuarto barato en Nueva York, solo y asustado.",
+   "clave": "NUEVA YORK",
+   "escena": "ciudad noche extras3 | josh:caminar:miedo@-1.3~-0.35> | luces | general",
+   "ve": {
+    "York": "ciudad",
+    "solo": "josh",
+    "asustado": "miedo"
+   }
+  },
+  {
+   "texto": "Y consigues trabajo en la oficina de una empresa de juguetes.",
+   "clave": "JUGUETES",
+   "inserto": "documento JUGUETES",
+   "escena": "comisaria dia | josh:caminar:neutral@-1.2~-0.35>, robot:parado:feliz@0.5< | mesa@0.9 | medio",
+   "ve": {
+    "oficina": "comisaria",
+    "juguetes": "robot",
+    "empresa": "inserto"
+   }
+  },
+  {
+   "texto": "En una tienda gigante de la ciudad, bailas sobre teclas en el piso con el dueño.",
+   "clave": "LAS TECLAS",
+   "escena": "calle dia extras3 | josh:caminar:feliz@-1.2~-0.4>, dueno:caminar:feliz@0.6~0.4< | luces, bloques@1.4 | general>primer_plano",
+   "ve": {
+    "dueño": "dueno",
+    "bailas": "caminar",
+    "tienda": "luces"
+   }
+  },
+  {
+   "texto": "Así que te hace jefe en su oficina, porque solo tú sabes qué es divertido.",
+   "clave": "EL JEFE",
+   "inserto": "documento JEFE",
+   "escena": "comisaria dia | josh:senalar:feliz@-0.35 | bloques@1.0 | contrapicado",
+   "ve": {
+    "jefe": "inserto",
+    "oficina": "comisaria",
+    "divertido": "bloques"
+   }
+  },
+  {
+   "texto": "Hasta tu juguete favorito de la oficina se vuelve tu único amigo.",
+   "clave": "TU OFICINA",
+   "escena": "comisaria tarde | josh:sentado:triste@-0.35, robot:parado:feliz@0.45< | mesa@0.4 | lateral",
+   "ve": {
+    "juguete": "robot",
+    "oficina": "comisaria",
+    "amigo": "triste"
+   }
+  },
+  {
+   "texto": "Lo peor: entre reuniones y trajes, empiezas a olvidar cómo jugar.",
+   "clave": "OLVIDAS",
+   "kicker": "LO PEOR",
+   "escena": "comisaria tarde extras2 | josh_traje:parado:triste@-0.35 | mesa@0.6, reloj@1.3 | picado",
+   "ve": {
+    "trajes": "josh_traje",
+    "reuniones": "extras",
+    "olvidar": "triste"
+   }
+  },
+  {
+   "texto": "Y tu amigo de verdad, que sigue buscando la feria, se queda solo.",
+   "clave": "SOLO",
+   "escena": "calle tarde | amigo:caminar:triste@-1.3~-0.35> | cartel@1.2 | lateral",
+   "ve": {
+    "amigo": "amigo",
+    "buscando": "caminar",
+    "feria": "cartel"
+   }
+  },
+  {
+   "texto": "Ese deseo te dio una vida de 30 años, pero te robó tu infancia.",
+   "clave": "TU INFANCIA",
+   "estribillo": true,
+   "escena": "dormitorio tarde | josh:pensar:triste@-0.35 | cama@0.9, reloj@1.4 | primer_plano>medio",
+   "ve": {
+    "años": "reloj",
+    "infancia": "pensar",
+    "vida": "cama"
+   }
+  },
+  {
+   "texto": "Y justo cuando tu amigo encuentra la máquina en un parque…",
+   "clave": "EL PARQUE",
+   "escena": "prado tarde | amigo:correr:sorpresa@-1.3~-0.35> | cartel@0.8, arbol@1.4 | general>primer_plano temblor",
+   "ve": {
+    "parque": "prado",
+    "máquina": "cartel",
+    "encuentra": "correr"
+   }
+  },
+  {
+   "texto": "Se trata de Quisiera ser grande, la comedia que te hará extrañar ser niño.",
+   "titulo": true,
+   "escena": "calle noche | josh:parado:feliz@-1.1, amigo:parado:feliz@1.1< | luces | general"
+  },
+  {
+   "texto": "Compártelo con quien de niño soñaba con ser grande.",
+   "compartir": true,
+   "escena": "calle dia | josh:telefono:feliz@-0.35, amigo:caminar:feliz@1.3~0.45< | arbol@-1.4 | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "niño": "amigo",
+    "grande": "josh"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿cambiarías tus 13 años por una vida de adulto?",
+   "clave": "¿CAMBIARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "calle tarde | josh:pensar:decidido@-1.2~-0.35> | luces, reloj@1.3 | general>primer_plano",
+   "ve": {
+    "años": "reloj",
+    "adulto": "josh",
+    "cambiarías": "pensar"
+   }
+  }
+ ]
+}
