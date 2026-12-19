@@ -1,0 +1,461 @@
+{
+ "titulo": "El precio del mañana",
+ "anio": 2011,
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#14202a",
+  "b": "#2ac87a",
+  "acento": "#3aff8a"
+ },
+ "reparto": {
+  "will": "hombre pelo=corto colorPelo=#3a2a1a piel=#f0d0b0 ropa=#2a2a2e pantalon=#3a3a44 botas=#1a1a1a cinturon=#5a3a22 escala=1.05",
+  "mama": "mujer pelo=largo colorPelo=#3a2618 piel=#f4d6bc ropa=#5a6a8a pantalon=#3a3a4a panuelo=#c8a050 cinturon=#3a2a1a",
+  "hamilton": "hombre pelo=corto colorPelo=#d8b060 piel=#f4dcc4 saco=#2a2a3a corbata=#2ac87a ropa=#f0f0f0 pantalon=#2a2a3a",
+  "guardian": "hombre pelo=corto colorPelo=#1a1a1a piel=#f0d8c4 saco=#1a1a1e guantes=#1a1a1a ropa=#3a3a40 pantalon=#1a1a1e placa",
+  "hija": "mujer pelo=corto colorPelo=#c8502a piel=#f8e0cc ropa=#1a1a1a pantalon=#1a1a1a cuello=#2ac87a cinturon=#e8c84a",
+  "ladron": "hombre pelo=corto colorPelo=#e8d08a piel=#f0d0b0 chaleco=#4a3a2a guantes=#2a2a2a ropa=#6a6a6a pantalon=#2a2a2a"
+ },
+ "firma": {
+  "paleta": "verde neón de los relojes en el brazo, gris del gueto, dorado y negro de la zona rica",
+  "lugares": [
+   "calle",
+   "bar",
+   "muralla",
+   "ciudad",
+   "sala",
+   "carretera",
+   "banco"
+  ],
+  "personajes": [
+   "will",
+   "mama",
+   "hamilton",
+   "guardian",
+   "hija"
+  ],
+  "objetos": [
+   "reloj",
+   "dinero",
+   "patrulla",
+   "auto"
+  ],
+  "escenas": [
+   {
+    "frase": 4,
+    "momento": "el rescate del hombre con 116 años en el bar"
+   },
+   {
+    "frase": 9,
+    "momento": "la carrera hacia la madre que llega un segundo tarde"
+   },
+   {
+    "frase": 11,
+    "momento": "el póker de mil años"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5,
+     6
+    ],
+    "momento": "el hombre de 116 años que le regala su tiempo"
+   },
+   {
+    "frases": [
+     8,
+     9
+    ],
+    "momento": "la madre sin minutos para el pasaje"
+   },
+   {
+    "frases": [
+     11,
+     12,
+     13
+    ],
+    "momento": "el póker, la heredera y los guardianes que le quitan el tiempo"
+   }
+  ],
+  "tema": "si es justo que unos vivan para siempre mientras otros cuentan los minutos",
+  "spoilers": [
+   "los robos a los bancos de tiempo",
+   "la cápsula de un millón de años",
+   "qué pasa con el guardián",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en el futuro la gente deja de envejecer a los 25 y desde entonces un reloj en el antebrazo cuenta un año; al llegar a cero, muere. El tiempo es la moneda. En el gueto de Dayton casi nadie tiene más de un día. Un obrero de 28 años salva en un bar a un hombre de 105 años con 116 años en su reloj, que le revela que los ricos acaparan el tiempo; a la mañana el hombre le transfiere su tiempo y muere. Los guardianes del tiempo creen que él lo robó.",
+    "Acto 2: su madre se queda sin tiempo para el pasaje porque subió la tarifa y muere en sus brazos un segundo antes de que la alcance. Él cruza los peajes a New Greenwich, le gana mil años al póker a un banquero y conoce a su hija. En la fiesta de la mansión los guardianes le confiscan todo salvo dos horas; escapa con la hija como rehén. Los ladrones de tiempo los emboscan en la carretera y les roban casi todo. Ella decide quedarse con él.",
+    "Acto 3 y final (uso interno, nunca en la voz): roban los bancos de tiempo del padre y reparten las cápsulas entre los pobres; roban una cápsula de un millón de años y la reparten en el gueto; el jefe de los guardianes olvida recargar su tiempo y muere frente a ellos; sobreviven tomando el tiempo de su patrulla; el sistema empieza a caer y ellos siguen robando bancos más grandes."
+   ],
+   "hitos": [
+    {
+     "hito": "la regla del reloj y el tiempo como dinero",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "el hombre de 116 años y su regalo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "los guardianes lo culpan",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "la madre sin minutos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "los peajes, el póker y la heredera",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "la fiesta, las dos horas y la huida",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "hito": "los robos a los bancos",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "el millón de años y la muerte del guardián",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el sistema que cae y el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "will": "Obrero del gueto de 28 años que aparenta 25, de polera oscura, botas y un reloj verde brillante en el brazo.",
+    "mama": "Su madre, que también aparenta 25, obrera textil del gueto con pañuelo y ropa gastada.",
+    "hamilton": "Hombre rico de 105 años con aspecto joven, traje oscuro y más de un siglo en su reloj.",
+    "guardian": "Jefe de los guardianes del tiempo, de abrigo negro largo, guantes y placa, frío y obsesivo.",
+    "hija": "Hija del banquero, de pelo corto rojizo y vestido negro, aburrida de una vida eterna sin riesgos.",
+    "ladron": "Jefe de una banda de ladrones de tiempo del gueto, rubio, de chaleco y guantes."
+   },
+   "palabras_spoiler": [
+    "millón",
+    "cápsula",
+    "olvida recargar",
+    "se derrumba",
+    "reparten"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/In_Time",
+    "https://es.wikipedia.org/wiki/In_Time"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia ficción",
+    "acción"
+   ],
+   "tono": "distopía con contraste: gueto gris de día, zona rica dorada de noche y el verde neón del reloj siempre en cuadro",
+   "gancho": "yt-script",
+   "por_que": "la regla es la amenaza: cada frase muestra el reloj bajando y algo que cuesta minutos"
+  },
+  "ambiente": {
+   "calle": {
+    "luz": "día gris y polvoriento del gueto",
+    "clima": "seco",
+    "color": "gris, ocre y verde del reloj"
+   },
+   "bar": {
+    "luz": "bar oscuro del gueto con neón",
+    "clima": "interior",
+    "color": "café y verde neón"
+   },
+   "muralla": {
+    "luz": "día frente a los muros de los peajes",
+    "clima": "despejado",
+    "color": "concreto y señales verdes"
+   },
+   "ciudad": {
+    "luz": "noche de torres de lujo iluminadas",
+    "clima": "despejado",
+    "color": "dorado y negro"
+   },
+   "sala": {
+    "luz": "fiesta en la mansión con luces cálidas",
+    "clima": "interior",
+    "color": "dorado y crema"
+   },
+   "carretera": {
+    "luz": "noche en la ruta de vuelta al gueto",
+    "clima": "despejado",
+    "color": "azul noche y focos"
+   },
+   "banco": {
+    "luz": "bóveda de mármol iluminada",
+    "clima": "interior",
+    "color": "blanco y verde"
+   }
+  },
+  "caracterizacion": {
+   "will": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "polera oscura gastada, botas y el reloj verde brillante del brazo"
+   },
+   "mama": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "ropa gastada de obrera y pañuelo, corriendo de noche"
+   },
+   "hamilton": {
+    "ambiente": "bar",
+    "rasgos_en_escena": "traje oscuro y corbata verde, fuera de lugar en el bar del gueto"
+   },
+   "guardian": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "abrigo negro largo, guantes negros y placa de guardián"
+   },
+   "hija": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "vestido negro elegante, cuello verde y pelo corto rojizo"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que al cumplir 25, tu brazo empieza una cuenta regresiva de un año.",
+   "clave": "UN AÑO",
+   "promesa": true,
+   "inserto": "dato 25 un año",
+   "escena": "calle dia extras2 | will:sorpresa:sorpresa@-1.2~-0.35> | reloj@1.2 | general>primer_plano",
+   "ve": {
+    "brazo": "will",
+    "regresiva": "reloj",
+    "año": "inserto"
+   }
+  },
+  {
+   "texto": "Si llega a cero, mueres en el acto, porque el tiempo es el dinero.",
+   "clave": "TIEMPO = DINERO",
+   "escena": "calle dia | will:miedo:miedo@-0.35 | reloj@1.2, dinero@0.8 | medio",
+   "ve": {
+    "tiempo": "reloj",
+    "dinero": "dinero",
+    "cero": "miedo"
+   }
+  },
+  {
+   "texto": "En el gueto trabajas en una fábrica, y nunca tienes más de un día.",
+   "clave": "UN DÍA",
+   "escena": "calle tarde extras3 | will:caminar:triste@-1.3~-0.35>, mama:parado:triste@0.45< | reloj@1.3 | picado",
+   "ve": {
+    "gueto": "calle",
+    "fábrica": "extras",
+    "día": "reloj"
+   }
+  },
+  {
+   "texto": "Pero una noche, en un bar, salvas a un hombre con 116 años en su reloj.",
+   "clave": "116 AÑOS",
+   "kicker": "EL DETONANTE",
+   "escena": "bar noche extras2 | will:pelear:decidido@-0.35, hamilton:miedo:miedo@0.45< | reloj@1.3 | contrapicado temblor",
+   "ve": {
+    "bar": "bar",
+    "hombre": "hamilton",
+    "salvas": "pelear"
+   }
+  },
+  {
+   "texto": "Él te cuenta un secreto: los ricos guardan tiempo para vivir para siempre.",
+   "clave": "EL SECRETO",
+   "escena": "bar noche | hamilton:hablar:triste@-0.35, will:sentado:sorpresa@0.45< | reloj@1.3, mesa@0.4 | medio",
+   "ve": {
+    "secreto": "hamilton",
+    "ricos": "hablar",
+    "tiempo": "reloj"
+   }
+  },
+  {
+   "texto": "Al despertar, te regaló un siglo entero, y nadie sabe dónde está él.",
+   "clave": "UN SIGLO",
+   "escena": "calle dia | will:sorpresa:sorpresa@-1.2~-0.35> | reloj@1.2 | general>primer_plano",
+   "ve": {
+    "siglo": "reloj",
+    "despertar": "sorpresa",
+    "nadie": "will"
+   }
+  },
+  {
+   "texto": "Entonces los guardianes creen que tú lo mataste para robarle.",
+   "clave": "LOS GUARDIANES",
+   "kicker": "EL PROBLEMA",
+   "escena": "calle dia | will:miedo:miedo@-0.35, guardian:caminar:enojo@1.3~0.45< | patrulla@1.4 | lateral",
+   "ve": {
+    "guardianes": "guardian",
+    "robarle": "patrulla",
+    "mataste": "miedo"
+   }
+  },
+  {
+   "texto": "Lo peor: tu mamá se queda sin minutos, porque subieron el pasaje.",
+   "clave": "SIN MINUTOS",
+   "kicker": "LO PEOR",
+   "inserto": "documento PASAJE",
+   "escena": "calle noche | mama:correr:miedo@-1.3~-0.35> | reloj@1.2 | picado",
+   "ve": {
+    "mamá": "mama",
+    "minutos": "reloj",
+    "pasaje": "inserto"
+   }
+  },
+  {
+   "texto": "Corres hacia ella con horas de sobra, pero llegas un segundo tarde.",
+   "clave": "UN SEGUNDO",
+   "inserto": "dato un segundo",
+   "escena": "calle noche | will:correr:miedo@-1.3~-0.35> | reloj@1.3 | general>primer_plano temblor",
+   "ve": {
+    "corres": "correr",
+    "segundo": "inserto",
+    "horas": "reloj"
+   }
+  },
+  {
+   "texto": "Así que cruzas los muros de la zona rica, pagando meses en cada peaje.",
+   "clave": "LOS MUROS",
+   "escena": "muralla dia | will:caminar:decidido@-1.3~-0.35> | reloj@1.3 | general",
+   "ve": {
+    "muros": "muralla",
+    "peaje": "reloj",
+    "cruzas": "caminar"
+   }
+  },
+  {
+   "texto": "Entre sus edificios de lujo, le ganas mil años al póker a un banquero.",
+   "clave": "MIL AÑOS",
+   "inserto": "dato mil años",
+   "escena": "ciudad noche | will:sentado:feliz@-0.35 | mesa@0.6, reloj@1.4 | medio",
+   "ve": {
+    "edificios": "ciudad",
+    "póker": "mesa",
+    "años": "inserto"
+   }
+  },
+  {
+   "texto": "Su hija se fija en ti, aburrida de una vida eterna sin riesgos.",
+   "clave": "LA HEREDERA",
+   "escena": "ciudad noche | will:parado:feliz@-0.35, hija:caminar:feliz@1.3~0.45< | luces | lateral",
+   "ve": {
+    "hija": "hija",
+    "eterna": "luces",
+    "fija": "feliz"
+   }
+  },
+  {
+   "texto": "Pero en la fiesta de su mansión, los guardianes te dejan solo dos horas.",
+   "clave": "DOS HORAS",
+   "inserto": "dato dos horas",
+   "escena": "sala noche extras2 | will:miedo:miedo@-0.35 | luces, reloj@1.3 | contrapicado",
+   "ve": {
+    "mansión": "sala",
+    "guardianes": "extras",
+    "horas": "inserto"
+   }
+  },
+  {
+   "texto": "Tu cuenta regresiva vuelve a bajar, así que tomas a la hija y escapas.",
+   "clave": "HACIA CERO",
+   "estribillo": true,
+   "escena": "sala noche | will:correr:decidido@-1.3~-0.35>, hija:correr:miedo@0.45< | reloj@1.3 | general>primer_plano",
+   "ve": {
+    "regresiva": "reloj",
+    "hija": "hija",
+    "escapas": "correr"
+   }
+  },
+  {
+   "texto": "Mientras tanto, una banda de ladrones los embosca en la carretera.",
+   "clave": "EMBOSCADA",
+   "escena": "carretera noche | ladron:pelear:enojo@-0.35 | auto@1.0, reloj@-1.3 | lateral temblor",
+   "ve": {
+    "ladrones": "ladron",
+    "carretera": "carretera",
+    "banda": "ladron"
+   }
+  },
+  {
+   "texto": "Y justo cuando tú miras el banco más grande de la ciudad…",
+   "clave": "EL BANCO",
+   "escena": "banco noche | will:parado:decidido@-0.35, hija:parado:decidido@0.45< | dinero@1.3 | general",
+   "ve": {
+    "banco": "banco",
+    "ciudad": "dinero",
+    "miras": "will"
+   }
+  },
+  {
+   "texto": "Se trata de El precio del mañana, ciencia ficción con el reloj en contra.",
+   "titulo": true,
+   "escena": "calle noche | will:parado:decidido@-1.1, hija:parado:decidido@1.1< | reloj@0 | general"
+  },
+  {
+   "texto": "Compártelo con quien siempre dice que no tiene tiempo.",
+   "compartir": true,
+   "escena": "calle dia | will:telefono:feliz@-0.35, hija:caminar:feliz@1.3~0.45< | reloj@-1.3 | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "tiempo": "reloj",
+    "dice": "hija"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿le robarías años a los ricos para regalarlos?",
+   "clave": "¿ROBARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "calle tarde extras2 | will:senalar:decidido@-1.2~-0.35> | dinero@0.9, reloj@1.4 | general>primer_plano",
+   "ve": {
+    "años": "reloj",
+    "ricos": "dinero",
+    "regalarlos": "extras"
+   }
+  }
+ ]
+}
