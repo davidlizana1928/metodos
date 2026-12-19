@@ -53,3 +53,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 - 2026-12-18 · La ventana indiscreta (1954) · suspenso · tarea 5:46 · regla (solo puedes mirar por la ventana) y crimen contado con sonido, maleta y cama vacía; el final con los flashes y la confesión no se cuenta · 75,3 s · promedio de cuadros 8,5 · plataforma en Chile sin confirmar
 - 2026-12-19 · El precio del mañana (2011) · ciencia ficción y acción · tarea 3:46 · cifra y regla (a los 25 te queda un año en el brazo; el tiempo es dinero); los robos a los bancos y el final no se cuentan · 75,1 s · promedio de cuadros 8,6 · plataforma en Chile sin confirmar
 - 2026-12-19 · Quisiera ser grande (1988) · comedia de fantasía · gancho «De 13 a 30 años en una noche» · 78 s · cuadros 8,6 · ejecución programada 4:46
+- 2026-12-19 · Alien, el octavo pasajero (1979) · terror y suspenso · gancho «7 + 1» · 79,8 s · cuadros 8,5 · ejecución programada 5:46

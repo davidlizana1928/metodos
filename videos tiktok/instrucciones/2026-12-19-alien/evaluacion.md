@@ -101,7 +101,7 @@ ambiente y personajes: ok
 
 ## Publicación
 - Primera línea (title.py 84/100): «7 personas, una nave sin salida y algo en los ductos. ¿Qué harías?»
-- Portada: «ALIEN, EL OCTAVO PASAJERO»
+- Portada: «ALIEN, EL OCTAVO PASAJERO» (segundo 68,5)
 - Búsquedas: «película de terror en el espacio», «clásico de terror recomendado», «película de una criatura en una nave».
 - Hashtags: #alienoctavopasajero #reseñadepeliculas #peliculasrecomendadas #peliculasdeterror #suspenso
 - Comentario fijado: «¿Abrirías la puerta para salvar a tu compañero? ¿Sí o no? 👽»
