@@ -1,0 +1,470 @@
+{
+ "titulo": "Alien, el octavo pasajero",
+ "anio": 1979,
+ "tipo": "película",
+ "animo": "terror",
+ "paleta": {
+  "a": "#10343e",
+  "b": "#22a07a",
+  "acento": "#ffd23a"
+ },
+ "reparto": {
+  "ripley": "mujer pelo=rizado colorPelo=#4a2e1c piel=#f2d6c0 ropa=#e0c890 pantalon=#8a7a52 chaleco=#5a8a3a cinturon=#2a2a2a botas=#3a3a3a",
+  "dallas": "hombre pelo=corto colorPelo=#6a4a2a piel=#f0d0b4 gorra=#2a5aa8 chaleco=#a86a2a ropa=#a8a08a pantalon=#5a5446",
+  "dallas_casco": "hombre pelo=corto colorPelo=#6a4a2a piel=#f0d0b4 casco=#d8d6cc ropa=#d8d6cc pantalon=#b8b6aa botas=#8a8a80 linterna",
+  "kane": "hombre pelo=corto colorPelo=#c8a06a piel=#f2d4bc casco=#d8d6cc ropa=#d8d6cc pantalon=#b8b6aa botas=#8a8a80",
+  "ash": "hombre pelo=corto colorPelo=#c8b8a0 piel=#f0d6c4 ropa=#e8e8e0 pantalon=#b8b8b0 lentes saco=#c8c8c0",
+  "lambert": "mujer pelo=corto colorPelo=#c8a26a piel=#f2d6c0 ropa=#8a8a7a pantalon=#5a5a4e chaleco=#3a6a9a",
+  "gato": "nino ficticio escala=0.5 orejas=gato orejasColor=#c8803a hocico pelaje=#d89a4a cola=#d89a4a bigotes ropa=#d89a4a pantalon=#d89a4a",
+  "criatura": "hombre ficticio escala=1.3 piel=#1c1e24 pelo=ninguno ropa=#22252c pantalon=#1a1c22 cola=#2a2e36 colmillos brillo=#b8d8e8 antena=#2a2e36 aura=#2e6a5a",
+  "cria": "nino ficticio escala=0.5 piel=#c8b8a0 pelo=ninguno ropa=#b8a890 pantalon=#a8987e cola=#b8a890 colmillos brillo=#e8e0d0 antena=#a8987e"
+ },
+ "firma": {
+  "paleta": "verde oscuro de la nave, luces de alarma amarillas, gris metálico, la tormenta parda de la luna y el negro de la criatura",
+  "lugares": [
+   "nave",
+   "espacio",
+   "desierto",
+   "cueva"
+  ],
+  "personajes": [
+   "ripley",
+   "dallas",
+   "kane",
+   "criatura",
+   "gato"
+  ],
+  "objetos": [
+   "pantalla",
+   "luces",
+   "restos",
+   "mesa",
+   "puerta"
+  ],
+  "escenas": [
+   {
+    "frase": 6,
+    "momento": "el piloto gigante fosilizado con el agujero en el pecho"
+   },
+   {
+    "frase": 8,
+    "momento": "lo que salta y se pega a la cara del compañero"
+   },
+   {
+    "frase": 12,
+    "momento": "la cena en que algo sale del pecho"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "momento": "la señal, las reglas de la empresa y la estructura abandonada con el piloto fosilizado"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "momento": "lo que se pega a la cara, la cuarentena rota y la sangre de ácido"
+   },
+   {
+    "frases": [
+     12,
+     13,
+     14
+    ],
+    "momento": "la cena, la criatura que escapa por los ductos y la nave sin ayuda"
+   }
+  ],
+  "tema": "qué estás dispuesto a arriesgar por un compañero cuando romper una regla puede condenar a todos",
+  "spoilers": [
+   "quién muere en los ductos",
+   "el secreto del oficial científico",
+   "la autodestrucción de la nave",
+   "quién sobrevive",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: el remolcador espacial comercial vuelve a la Tierra con 7 tripulantes en hipersueño y el gato de a bordo. La computadora capta una transmisión de una luna cercana y los despierta; la política de la empresa los obliga a investigar. Aterrizan y la nave se daña. El capitán, el oficial ejecutivo y la navegante encuentran una nave alienígena abandonada con un piloto gigante fosilizado con un agujero en el torso. La suboficial descubre que la señal es una advertencia y no un pedido de auxilio. El oficial ejecutivo encuentra una cámara con cientos de huevos; algo salta, rompe su casco y se pega a su cara.",
+    "Acto 2: la suboficial se niega a dejarlos entrar por la cuarentena, pero el oficial científico abre. La criatura tiene sangre de ácido que corroe el casco de la nave; luego se suelta sola y muere. El compañero despierta bien, pero en la última cena antes del hipersueño una pequeña criatura sale de su pecho y escapa. La criatura crece y se mueve por los ductos de aire; el capitán entra a los ductos con un lanzallamas para llevarla a una esclusa.",
+    "Acto 3 y final (uso interno, nunca en la voz): el capitán muere en los ductos; la suboficial descubre que la computadora tenía órdenes de traer la criatura a la empresa sin importar la tripulación, y que el oficial científico es un androide. Activan la autodestrucción; la criatura mata a los últimos dos tripulantes; ella escapa en la lanzadera con el gato, descubre que la criatura está a bordo, la expulsa al espacio y entra en hipersueño rumbo a la Tierra."
+   ],
+   "hitos": [
+    {
+     "hito": "la señal y el despertar",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "la estructura abandonada y el piloto fosilizado",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "la señal era una advertencia",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "algo se pega a la cara del compañero",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "la cuarentena rota y la sangre de ácido",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "la cena y la criatura que escapa",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "el capitán entra armado a los ductos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "lo que pasa en los ductos",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      17
+     ]
+    },
+    {
+     "hito": "el oficial científico es un androide",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "autodestrucción, escape y final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "ripley": "La suboficial, la que sigue las reglas: pelo castaño rizado, overol beige gastado y chaleco verde oliva.",
+    "dallas": "El capitán del carguero, de gorra azul gastada y chaleco café; en la superficie, con traje y casco blanco.",
+    "dallas_casco": "El capitán con traje espacial blanco y casco, con linterna en la tormenta.",
+    "kane": "El oficial ejecutivo, rubio, con traje espacial blanco y casco: el que entra a la cámara oscura.",
+    "ash": "El oficial científico, canoso, de lentes y uniforme blanco, que abre la puerta.",
+    "lambert": "La navegante, de pelo corto rubio y chaleco oscuro, que vigila la pantalla.",
+    "gato": "El gato anaranjado de la tripulación, que duerme con ellos y solo quiere esconderse del peligro.",
+    "criatura": "La criatura alienígena: alta, negra y brillante, sin ojos, con cabeza alargada, cola y colmillos.",
+    "cria": "La criatura recién nacida, pequeña, pálida, con cola y dientes."
+   },
+   "palabras_spoiler": [
+    "androide",
+    "autodestrucción",
+    "lanzadera",
+    "sobrevive",
+    "muere el capitán"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Alien_(film)",
+    "https://es.wikipedia.org/wiki/Alien:_el_octavo_pasajero"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "terror",
+    "suspenso"
+   ],
+   "tono": "terror claustrofóbico: pasillos verdes y oscuros, luces de alarma, sombras, temblor en los sustos y planos cerrados",
+   "gancho": "yt-script",
+   "por_que": "el miedo crece por encierro: 7 personas, una nave sin salida y algo que nadie ve; cada frase cierra una puerta más"
+  },
+  "ambiente": {
+   "nave": {
+    "luz": "pasillos en penumbra con luces de alarma",
+    "clima": "interior metálico y húmedo",
+    "color": "verde oscuro, gris y amarillo de alarma"
+   },
+   "espacio": {
+    "luz": "negro con la Tierra lejana",
+    "clima": "vacío",
+    "color": "negro y azul"
+   },
+   "desierto": {
+    "luz": "noche con tormenta de polvo",
+    "clima": "viento y niebla parda",
+    "color": "pardo y gris"
+   },
+   "cueva": {
+    "luz": "interior de la estructura, oscuro, con linternas",
+    "clima": "niebla baja",
+    "color": "gris hueso y azul"
+   }
+  },
+  "caracterizacion": {
+   "ripley": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "overol beige gastado y chaleco verde oliva, sudada bajo las alarmas"
+   },
+   "dallas": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "gorra azul y chaleco café en el puente de mando"
+   },
+   "kane": {
+    "ambiente": "desierto",
+    "rasgos_en_escena": "traje espacial blanco y casco en la tormenta"
+   },
+   "criatura": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "negra y brillante en la penumbra de los ductos"
+   },
+   "gato": {
+    "ambiente": "espacio",
+    "rasgos_en_escena": "el gato anaranjado durmiendo junto a la tripulación"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que viajas en una nave con 7 tripulantes, y sube un octavo pasajero.",
+   "clave": "7 + 1",
+   "promesa": true,
+   "inserto": "dato 7 + 1",
+   "escena": "nave noche | ripley:sorpresa:miedo@-0.35, criatura:caminar:enojo@1.4~0.7< | luces | general>primer_plano temblor",
+   "ve": {
+    "nave": "nave",
+    "pasajero": "criatura",
+    "tripulantes": "inserto"
+   }
+  },
+  {
+   "texto": "Vuelves a la Tierra en un carguero espacial, dormido junto a un gato.",
+   "clave": "EL CARGUERO",
+   "escena": "espacio noche | ripley:sentado:neutral@-0.35, gato:parado:neutral@0.6~0.45< | tierra@1.2 | general",
+   "ve": {
+    "Tierra": "tierra",
+    "gato": "gato",
+    "carguero": "espacio"
+   }
+  },
+  {
+   "texto": "Pero la computadora los despierta: capta una señal desde una luna cercana.",
+   "clave": "LA SEÑAL",
+   "kicker": "EL DETONANTE",
+   "inserto": "mensaje SEÑAL DESCONOCIDA",
+   "escena": "nave noche | ripley:sorpresa:sorpresa@-1.2~-0.35>, dallas:pensar:neutral@0.45< | pantalla@1.0 | acercar",
+   "ve": {
+    "computadora": "pantalla",
+    "señal": "inserto",
+    "despierta": "sorpresa"
+   }
+  },
+  {
+   "texto": "Las reglas de la empresa los obligan a bajar a investigar.",
+   "clave": "LAS REGLAS",
+   "inserto": "documento INVESTIGAR",
+   "escena": "nave noche | dallas:senalar:decidido@-0.35, ripley:caminar:enojo@1.3~0.45< | pantalla@1.3 | contrapicado",
+   "ve": {
+    "reglas": "inserto",
+    "empresa": "pantalla",
+    "bajar": "senalar"
+   }
+  },
+  {
+   "texto": "Pero afuera, entre polvo y tormenta, tus compañeros encuentran una estructura abandonada.",
+   "clave": "LA TORMENTA",
+   "escena": "desierto noche | kane:caminar:miedo@-1.3~-0.35>, dallas_casco:caminar:miedo@0.5~0.45< | polvo, restos@1.3+ | general>primer_plano",
+   "ve": {
+    "polvo": "polvo",
+    "tormenta": "polvo",
+    "estructura": "restos"
+   }
+  },
+  {
+   "texto": "Adentro hay un piloto gigante fosilizado, con un agujero en el pecho.",
+   "clave": "EL FÓSIL",
+   "escena": "cueva noche | kane:sorpresa:miedo@-0.35, dallas_casco:sorpresa:sorpresa@0.6< | restos@1.2 | picado",
+   "ve": {
+    "piloto": "restos",
+    "fosilizado": "restos",
+    "agujero": "sorpresa"
+   }
+  },
+  {
+   "texto": "Mientras tanto, tú descubres que la señal no pedía ayuda: era una advertencia.",
+   "clave": "ADVERTENCIA",
+   "escena": "nave noche | ripley:pensar:miedo@-1.2~-0.35> | pantalla@0.9 | primer_plano",
+   "ve": {
+    "señal": "pantalla",
+    "advertencia": "pantalla",
+    "descubres": "pensar"
+   }
+  },
+  {
+   "texto": "Y en una cámara oscura, algo salta y se pega a la cara de tu compañero.",
+   "clave": "EN SU CARA",
+   "kicker": "EL PROBLEMA",
+   "escena": "cueva noche | kane:miedo:miedo@-0.35, cria:correr:enojo@1.3~0.4< | restos@-1.3 | acercar temblor",
+   "ve": {
+    "salta": "cria",
+    "compañero": "kane",
+    "oscura": "cueva"
+   }
+  },
+  {
+   "texto": "Tú no quieres abrir por la cuarentena, pero otro tripulante abre igual.",
+   "clave": "CUARENTENA",
+   "inserto": "documento CUARENTENA",
+   "escena": "nave noche | ripley:senalar:enojo@-0.35, ash:caminar:neutral@1.3~0.45< | puerta@1.3 | medio",
+   "ve": {
+    "abrir": "puerta",
+    "cuarentena": "inserto",
+    "tripulante": "ash"
+   }
+  },
+  {
+   "texto": "Esa cosa tiene ácido en la sangre: si la cortan, perfora el casco.",
+   "clave": "ÁCIDO",
+   "inserto": "dato SANGRE DE ÁCIDO",
+   "escena": "nave noche | ash:pensar:miedo@-0.35, ripley:sorpresa:miedo@1.3~0.45< | mesa@0.9 | medio",
+   "ve": {
+    "ácido": "inserto",
+    "cortan": "pensar",
+    "cosa": "mesa"
+   }
+  },
+  {
+   "texto": "Hasta que se suelta sola, y tu compañero despierta como si nada.",
+   "clave": "COMO SI NADA",
+   "escena": "nave dia | kane:sentado:feliz@-0.35, ripley:caminar:sorpresa@1.3~0.45< | mesa@0.9 | medio",
+   "ve": {
+    "compañero": "kane",
+    "despierta": "sentado",
+    "suelta": "sorpresa"
+   }
+  },
+  {
+   "texto": "Pero en la última cena antes de dormir, algo le sale del pecho.",
+   "clave": "LA CENA",
+   "escena": "nave noche extras3 | kane:miedo:miedo@-0.35, cria:correr:enojo@1.4~0.75< | mesa@0.6 | general>primer_plano temblor",
+   "ve": {
+    "cena": "mesa",
+    "pecho": "cria",
+    "algo": "cria"
+   }
+  },
+  {
+   "texto": "Y escapa por los ductos, creciendo a escondidas en la oscuridad.",
+   "clave": "LOS DUCTOS",
+   "escena": "nave noche | criatura:caminar:enojo@1.4~0.4<, ripley:linterna:miedo@-0.35 | sombra@0.6 | picado",
+   "ve": {
+    "ductos": "sombra",
+    "creciendo": "criatura",
+    "escapa": "caminar"
+   }
+  },
+  {
+   "texto": "Lo peor: está en tu nave, lejos de la Tierra, y nadie puede ayudarte.",
+   "clave": "SIN AYUDA",
+   "kicker": "LO PEOR",
+   "escena": "espacio noche | ripley:miedo:miedo@-1.2~-0.35> | tierra@1.3 | general",
+   "ve": {
+    "Tierra": "tierra",
+    "nave": "espacio",
+    "nadie": "miedo"
+   }
+  },
+  {
+   "texto": "Entonces tu capitán entra armado a los ductos para cazarla.",
+   "clave": "LA CACERÍA",
+   "inserto": "lista ENTRAR ARMADO; CAZARLA",
+   "escena": "nave noche | dallas:linterna:decidido@-1.3~-0.35>, ripley:pensar:miedo@0.45< | sombra@1.3 | medio",
+   "ve": {
+    "capitán": "dallas",
+    "ductos": "sombra",
+    "armado": "linterna"
+   }
+  },
+  {
+   "texto": "Eran 7 en la nave, pero el octavo pasajero es el que caza.",
+   "clave": "OCTAVO PASAJERO",
+   "estribillo": true,
+   "escena": "nave noche | criatura:parado:enojo@0.55, ripley:miedo:miedo@-1.3~-0.6> | luces | general",
+   "ve": {
+    "pasajero": "criatura",
+    "caza": "enojo",
+    "nave": "luces"
+   }
+  },
+  {
+   "texto": "Y justo cuando el punto en tu pantalla se acerca a él en la oscuridad…",
+   "clave": "EL PUNTO",
+   "escena": "nave noche | ripley:sorpresa:miedo@-0.35, lambert:miedo:miedo@1.3~0.45< | pantalla@0.9 | acercar temblor",
+   "ve": {
+    "pantalla": "pantalla",
+    "punto": "pantalla",
+    "oscuridad": "miedo"
+   }
+  },
+  {
+   "texto": "Se trata de Alien, el octavo pasajero, el clásico de terror en el espacio.",
+   "titulo": true,
+   "escena": "nave noche | ripley:parado:decidido@-1.1, dallas:parado:miedo@1.1< | luces | general"
+  },
+  {
+   "texto": "Compártelo con quien no aguantaría ni un minuto ahí adentro.",
+   "compartir": true,
+   "escena": "nave noche | ripley:telefono:miedo@-0.35, gato:caminar:neutral@1.3~0.45< | luces | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "adentro": "luces",
+    "minuto": "gato"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿abrirías la puerta para salvar a tu compañero?",
+   "clave": "¿ABRIRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "nave noche | ripley:pensar:decidido@-1.2~-0.35> | puerta@1.2 | general>primer_plano",
+   "ve": {
+    "puerta": "puerta",
+    "compañero": "pensar",
+    "abrirías": "ripley"
+   }
+  }
+ ]
+}
