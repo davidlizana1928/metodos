@@ -101,7 +101,7 @@ ambiente y personajes: ok
 
 ## Publicación
 - Primera línea (title.py 100/100): «De 13 a 30 años en una noche. ¿Lo cambiarías?»
-- Portada: «QUISIERA SER GRANDE»
+- Portada: «QUISIERA SER GRANDE» (segundo 66,5)
 - Búsquedas: «película de niño que se convierte en adulto», «comedia de los 80 recomendada», «película del deseo de ser grande».
 - Hashtags: #quisierasergrande #reseñadepeliculas #peliculasrecomendadas #comedia #peliculasdelos80
 - Comentario fijado: «¿Tú pedirías ser grande o volver a ser niño? 🎡»
