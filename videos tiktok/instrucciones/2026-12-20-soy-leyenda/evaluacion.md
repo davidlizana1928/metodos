@@ -81,6 +81,7 @@ ambiente y personajes: ok
 ## Validación de cuadros
 - 1.ª pasada: la emoción «pensar» no existe; los géneros eran 3; el rifle no se dibuja; 3 cambios de lugar sin nombrarlo (la noticia pasó a la calle; «Mientras tanto» para el muelle; «en la ciudad» para la trampa).
 - 2.ª pasada: el inserto tapaba a la criatura y pisaba los subtítulos en el muelle (se quitó ese inserto); el líder y la criatura salían de cuadro en 2 frases (cámara general).
+- Revisión del MP4: una silueta de sombra quedaba detrás de las letras del título; se cambió por luces y se renderizó de nuevo.
 - revisión visual: ok. Luz media 107 y saturación 23.
 - Prueba de reconocimiento: el hombre de barba con su pastora alemana en calles vacías, las criaturas pálidas de ojos rojos que esperan en la sombra y la carrera antes del atardecer.
 
@@ -99,7 +100,7 @@ ambiente y personajes: ok
 
 ## Publicación
 - Primera línea (title.py 98/100): «Una cura contra el cáncer acabó con el 90 % del mundo.»
-- Portada: «SOY LEYENDA»
+- Portada: «SOY LEYENDA» (segundo 60,5)
 - Búsquedas: «película postapocalíptica recomendada», «película del último hombre en la Tierra», «película de un hombre y su perro sobreviviendo».
 - Hashtags: #soyleyenda #reseñadepeliculas #peliculasrecomendadas #cienciaficcion #peliculasdesuspenso
 - Comentario fijado: «¿Seguirías buscando una cura aunque nadie responda? ¿Sí o no? 🐕»

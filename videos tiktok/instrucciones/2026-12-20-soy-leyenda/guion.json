@@ -389,7 +389,7 @@
   {
    "texto": "Se trata de Soy leyenda, la película que te hará temerle al atardecer.",
    "titulo": true,
-   "escena": "calle noche | neville:parado:decidido@-1.1, alfa:parado:enojo@1.1< | sombra | general"
+   "escena": "calle noche | neville:parado:decidido@-1.1, alfa:parado:enojo@1.1< | luces | general"
   },
   {
    "texto": "Compártelo con quien nunca vuelve a casa antes de que oscurezca.",
