@@ -55,3 +55,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 - 2026-12-19 · Quisiera ser grande (1988) · comedia de fantasía · gancho «De 13 a 30 años en una noche» · 78 s · cuadros 8,6 · ejecución programada 4:46
 - 2026-12-19 · Alien, el octavo pasajero (1979) · terror y suspenso · gancho «7 + 1» · 79,8 s · cuadros 8,5 · ejecución programada 5:46
 - 2026-12-20 · Soy leyenda (2007) · suspenso y terror · gancho «90 %» · 71,7 s · cuadros 8,4 · ejecución programada 3:46
+- 2026-12-20 · Todopoderoso (2003) · comedia fantástica · gancho «7 días» · 71,8 s · cuadros 8,4 · ejecución programada 4:46

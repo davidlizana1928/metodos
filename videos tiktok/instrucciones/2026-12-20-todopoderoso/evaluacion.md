@@ -99,7 +99,7 @@ ambiente y personajes: ok
 
 ## Publicación
 - Primera línea (title.py 100/100): «Dios te presta sus poderes por 7 días. ¿Qué harías primero?»
-- Portada: «TODOPODEROSO»
+- Portada: «TODOPODEROSO» (segundo 61,5)
 - Búsquedas: «comedia para ver en familia», «película de comedia recomendada», «película donde Dios le da sus poderes».
 - Hashtags: #todopoderoso #reseñadepeliculas #peliculasrecomendadas #comedia #peliculasdecomedia
 - Comentario fijado: «¿Qué es lo primero que harías con los poderes de Dios? 🙏»
