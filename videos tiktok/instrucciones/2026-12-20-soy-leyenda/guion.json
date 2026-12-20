@@ -1,0 +1,416 @@
+{
+ "titulo": "Soy leyenda",
+ "anio": 2007,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1e3a4a",
+  "b": "#e8903a",
+  "acento": "#ffd23a"
+ },
+ "reparto": {
+  "neville": "hombre pelo=corto colorPelo=#1a1a1a piel=#8a5a3a barba ropa=#6a7a4a pantalon=#3a3a3a chaleco=#3a4a2a botas=#3a2a1a escala=1.1",
+  "perro": "nino ficticio escala=0.6 orejas=perro orejasColor=#2a1e14 hocico pelaje=#b8843a cola=#b8843a ropa=#b8843a pantalon=#2a1e14",
+  "perro_inf": "nino ficticio escala=0.6 orejas=perro orejasColor=#5a5a52 hocico pelaje=#9a9a8e cola=#9a9a8e colmillos brillo=#ff4a2a ropa=#9a9a8e pantalon=#6a6a62",
+  "alfa": "hombre ficticio escala=1.15 piel=#d4d8d0 pelo=ninguno ropa=#7a7a74 pantalon=#4a4a46 colmillos cicatriz brillo=#ff5a3a aura=#4a4a52",
+  "infectada": "mujer ficticio piel=#d4d8d0 pelo=ninguno ropa=#9a8a84 pantalon=#5a5a56 colmillos cicatriz brillo=#ff5a3a"
+ },
+ "firma": {
+  "paleta": "Nueva York vacía de día con pasto y autos abandonados, tarde naranja de alerta y noche azul con criaturas pálidas de ojos rojos",
+  "lugares": [
+   "calle",
+   "ciudad",
+   "sotano",
+   "ferry"
+  ],
+  "personajes": [
+   "neville",
+   "perro",
+   "alfa",
+   "infectada"
+  ],
+  "objetos": [
+   "auto",
+   "reloj",
+   "sombra",
+   "mesa"
+  ],
+  "escenas": [
+   {
+    "frase": 6,
+    "momento": "las calles vacías de Nueva York con autos abandonados"
+   },
+   {
+    "frase": 7,
+    "momento": "el mensaje de radio para que lo busquen en el muelle al mediodía"
+   },
+   {
+    "frase": 10,
+    "momento": "el líder de las criaturas que lo mira desde la sombra"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5,
+     6
+    ],
+    "momento": "las criaturas que no soportan el sol, la regla de volver antes del atardecer y la ciudad vacía"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10
+    ],
+    "momento": "la cura con su sangre, la criatura atrapada y el líder que lo mira desde la sombra"
+   },
+   {
+    "frases": [
+     11,
+     12,
+     13
+    ],
+    "momento": "la trampa igual a las suyas, el atardecer y las criaturas que aprenden"
+   }
+  ],
+  "tema": "si vale la pena seguir buscando una cura y esperando a alguien cuando nadie responde",
+  "spoilers": [
+   "qué le pasa a su perra",
+   "los sobrevivientes que llegan",
+   "si encuentra la cura",
+   "su sacrificio",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en 2009 un virus de sarampión modificado para curar el cáncer muta: mata al 90 % de la humanidad y convierte a otro 9 % en criaturas que cazan de noche y no soportan el sol. En 2012, tres años después, un virólogo del ejército, inmune, vive en Manhattan desierta con su pastora alemana. Su rutina: experimentar con ratas en el sótano de su casa fortificada, buscar provisiones y transmitir por radio un mensaje para que los sobrevivientes lo busquen en el muelle al mediodía.",
+    "Acto 2: atrapa a una criatura con una trampa de su sangre para probar su tratamiento; el líder de las criaturas lo persigue hasta el borde del sol. Luego cae en una trampa igual a las suyas, despierta al atardecer y el líder suelta perros infectados que muerden a su perra.",
+    "Acto 3 y final (uso interno, nunca en la voz): su perra se infecta y debe matarla; ataca a las criaturas con su camioneta y lo rescatan una sobreviviente y un niño que oyeron su mensaje. Las criaturas atacan su casa; en el sótano descubre que la criatura tratada se está curando; entrega la muestra a la sobreviviente, la esconde y se sacrifica con una granada. Ella lleva la cura a una colonia de sobrevivientes."
+   ],
+   "hitos": [
+    {
+     "hito": "el virus y el 90 %",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "tres años solo con su perra",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      6
+     ]
+    },
+    {
+     "hito": "la regla del sol",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el mensaje de radio y la cura en el sótano",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "la criatura atrapada y el líder",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10
+     ]
+    },
+    {
+     "hito": "la trampa y el atardecer",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "los perros infectados",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "la muerte de su perra",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "los sobrevivientes, la cura y el sacrificio",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "neville": "El virólogo militar inmune, de barba corta, chaqueta verde oliva y chaleco, siempre con su perra.",
+    "perro": "Su pastora alemana, café y negra, su única compañía y su guardiana en la ciudad vacía.",
+    "perro_inf": "Los perros infectados, grises, de ojos rojos y colmillos, que salen de la oscuridad.",
+    "alfa": "El líder de las criaturas: calvo, pálido, de ojos rojos y colmillos, furioso desde la sombra.",
+    "infectada": "La criatura que atrapa: pálida, calva, de ojos rojos, que no soporta la luz."
+   },
+   "palabras_spoiler": [
+    "sacrificio",
+    "granada",
+    "sobrevivientes llegan",
+    "colonia",
+    "se cura"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/I_Am_Legend_(film)",
+    "https://es.wikipedia.org/wiki/Soy_leyenda_(pel%C3%ADcula)"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "terror"
+   ],
+   "tono": "suspenso de supervivencia: días luminosos y silenciosos en una ciudad vacía, tardes naranjas de cuenta regresiva y noches azules con ojos rojos",
+   "gancho": "yt-script",
+   "por_que": "el reloj del sol es la regla del mundo: cada frase empuja hacia el atardecer"
+  },
+  "ambiente": {
+   "calle": {
+    "luz": "día claro y vacío; tarde naranja de alerta; noche azul",
+    "clima": "despejado, polvo y pasto",
+    "color": "gris de edificios, naranja de tarde y azul noche"
+   },
+   "ciudad": {
+    "luz": "noche de Nueva York sin gente",
+    "clima": "despejado",
+    "color": "azul noche"
+   },
+   "sotano": {
+    "luz": "luz blanca de trabajo bajo tierra",
+    "clima": "interior cerrado",
+    "color": "blanco frío y gris"
+   },
+   "ferry": {
+    "luz": "mediodía en el muelle",
+    "clima": "despejado con nubes",
+    "color": "azul y madera"
+   }
+  },
+  "caracterizacion": {
+   "neville": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "chaqueta verde oliva, chaleco y barba, caminando con su perra por la ciudad vacía"
+   },
+   "perro": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "pastora alemana café y negra, siempre a su lado"
+   },
+   "alfa": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "pálido y furioso en la sombra, al borde de la luz"
+   },
+   "infectada": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "pálida y de ojos rojos, encandilada por el sol"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que un virus borra al 90 % del mundo, y tú eres inmune.",
+   "clave": "90 %",
+   "promesa": true,
+   "inserto": "dato 90 %",
+   "escena": "calle dia | neville:caminar:decidido@-1.3~-0.35>, perro:correr:neutral@1.4~0.5< | auto@1.2, polvo | general>primer_plano",
+   "ve": {
+    "mundo": "calle",
+    "inmune": "neville",
+    "virus": "polvo"
+   }
+  },
+  {
+   "texto": "Hace tres años que vives solo en Nueva York, con tu perra como única compañía.",
+   "clave": "TRES AÑOS",
+   "escena": "calle dia | neville:caminar:triste@-1.2~-0.35>, perro:caminar:neutral@0.6< | reloj@1.3, auto@-1.3 | lateral",
+   "ve": {
+    "años": "reloj",
+    "York": "calle",
+    "perra": "perro"
+   }
+  },
+  {
+   "texto": "Pero un día, una cura contra el cáncer muta y se vuelve un virus.",
+   "clave": "LA CURA",
+   "kicker": "EL DETONANTE",
+   "inserto": "documento CURA",
+   "escena": "calle noche | neville:pensar:triste@-0.35 | pantalla@0.9 | primer_plano",
+   "ve": {
+    "cura": "inserto",
+    "virus": "pantalla",
+    "muta": "triste"
+   }
+  },
+  {
+   "texto": "Otro 9 % no murió: se volvió criaturas que no soportan la luz del sol.",
+   "clave": "9 %",
+   "inserto": "dato 9 %",
+   "escena": "calle noche | neville:miedo:miedo@-0.35, infectada:caminar:enojo@1.3~0.5< | sombra@0.9 | medio temblor",
+   "ve": {
+    "criaturas": "infectada",
+    "sol": "sombra",
+    "murió": "miedo"
+   }
+  },
+  {
+   "texto": "Por eso tu regla es simple: antes de que caiga el sol, debes estar en casa.",
+   "clave": "TU REGLA",
+   "inserto": "lista ANTES DEL SOL; EN CASA",
+   "escena": "calle tarde | neville:correr:miedo@-1.3~-0.35>, perro:correr:miedo@0.5< | reloj@1.3 | general>primer_plano",
+   "ve": {
+    "sol": "tarde",
+    "casa": "calle",
+    "regla": "inserto"
+   }
+  },
+  {
+   "texto": "De día, recorres calles vacías buscando comida entre autos abandonados.",
+   "clave": "CALLES VACÍAS",
+   "escena": "calle dia extras0 | neville:caminar:decidido@-1.3~-0.35>, perro:caminar:neutral@1.3~0.55< | auto@1.0, auto@-1.4 | general",
+   "ve": {
+    "calles": "calle",
+    "autos": "auto",
+    "comida": "caminar"
+   }
+  },
+  {
+   "texto": "Mientras tanto, por radio, repites un mensaje: búsquenme en el muelle al mediodía.",
+   "clave": "EL MENSAJE",
+   "escena": "ferry dia | neville:telefono:neutral@-0.35, perro:parado:neutral@0.6< | nubes | medio",
+   "ve": {
+    "muelle": "ferry",
+    "radio": "telefono",
+    "mensaje": "telefono",
+    "mediodía": "nubes"
+   }
+  },
+  {
+   "texto": "Pero nadie responde, así que en tu sótano buscas una cura con tu sangre.",
+   "clave": "TU SANGRE",
+   "kicker": "EL PROBLEMA",
+   "escena": "sotano noche | neville:pensar:triste@-1.2~-0.35> | mesa@0.9, pantalla@1.4 | picado",
+   "ve": {
+    "sótano": "sotano",
+    "sangre": "mesa",
+    "nadie": "triste"
+   }
+  },
+  {
+   "texto": "Para probarla, en la ciudad atrapas a una criatura a plena luz del día.",
+   "clave": "LA TRAMPA",
+   "escena": "calle dia | neville:correr:decidido@-1.3~-0.35>, infectada:miedo:miedo@0.6< | sombra@1.3 | general temblor",
+   "ve": {
+    "criaturas": "infectada",
+    "atrapas": "correr",
+    "día": "calle"
+   }
+  },
+  {
+   "texto": "Pero su líder te mira desde la sombra, furioso, sin poder salir.",
+   "clave": "EL LÍDER",
+   "escena": "calle tarde | neville:miedo:miedo@-0.35, alfa:parado:enojo@1.2~0.5< | sombra@0.8 | contrapicado",
+   "ve": {
+    "líder": "alfa",
+    "sombra": "sombra",
+    "furioso": "enojo"
+   }
+  },
+  {
+   "texto": "Días después, caes en una trampa igual a las tuyas y despiertas al atardecer.",
+   "clave": "AL ATARDECER",
+   "inserto": "documento TRAMPA",
+   "escena": "calle tarde | neville:miedo:miedo@-1.2~-0.35>, perro:correr:miedo@1.3~0.5< | reloj@1.3 | acercar",
+   "ve": {
+    "atardecer": "tarde",
+    "trampa": "inserto",
+    "despiertas": "miedo"
+   }
+  },
+  {
+   "texto": "Lo peor: el sol ya se va, y ellos aprenden tus propios trucos.",
+   "clave": "APRENDEN",
+   "kicker": "LO PEOR",
+   "escena": "calle tarde extras2 | alfa:caminar:enojo@1.3~0.45<, neville:miedo:miedo@-0.35 | sombra@0.9 | general",
+   "ve": {
+    "sol": "tarde",
+    "ellos": "alfa",
+    "trucos": "extras"
+   }
+  },
+  {
+   "texto": "Eres el último inmune de Nueva York, y cada noche ellos están más cerca.",
+   "clave": "EL ÚLTIMO",
+   "estribillo": true,
+   "escena": "ciudad noche | neville:parado:triste@-1.2~-0.35>, alfa:caminar:enojo@1.4~0.6< | luces | general",
+   "ve": {
+    "York": "ciudad",
+    "noche": "ciudad",
+    "cerca": "alfa"
+   }
+  },
+  {
+   "texto": "Y justo cuando unos perros infectados salen de la oscuridad hacia tu perra…",
+   "clave": "LA OSCURIDAD",
+   "escena": "calle noche | perro:miedo:miedo@-0.5, perro_inf:correr:enojo@1.4~0.6< | sombra@1.2 | general temblor",
+   "ve": {
+    "perros": "perro_inf",
+    "perra": "perro",
+    "oscuridad": "sombra"
+   }
+  },
+  {
+   "texto": "Se trata de Soy leyenda, la película que te hará temerle al atardecer.",
+   "titulo": true,
+   "escena": "calle noche | neville:parado:decidido@-1.1, alfa:parado:enojo@1.1< | sombra | general"
+  },
+  {
+   "texto": "Compártelo con quien nunca vuelve a casa antes de que oscurezca.",
+   "compartir": true,
+   "escena": "calle tarde | neville:telefono:miedo@-0.35, perro:caminar:neutral@1.3~0.55< | reloj@1.3 | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "casa": "calle",
+    "oscurezca": "tarde"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿seguirías buscando una cura, aunque nadie responda?",
+   "clave": "¿SEGUIRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sotano noche | neville:pensar:decidido@-1.2~-0.35> | mesa@0.9, pantalla@1.4 | general>primer_plano",
+   "ve": {
+    "cura": "mesa",
+    "nadie": "pensar",
+    "buscando": "neville"
+   }
+  }
+ ]
+}
