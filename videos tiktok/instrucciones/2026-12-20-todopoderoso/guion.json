@@ -1,0 +1,430 @@
+{
+ "titulo": "Todopoderoso",
+ "anio": 2003,
+ "tipo": "película",
+ "animo": "comedia",
+ "paleta": {
+  "a": "#2a3a6a",
+  "b": "#f2a03a",
+  "acento": "#ffd23a"
+ },
+ "reparto": {
+  "bruce": "hombre pelo=corto colorPelo=#3a2a1a piel=#f2d4b8 saco=#4a6aa8 corbata=#e8603a ropa=#ffffff pantalon=#2a3a5a escala=1.1",
+  "bruce_poder": "hombre pelo=corto colorPelo=#3a2a1a piel=#f2d4b8 saco=#4a6aa8 corbata=#ffd23a ropa=#ffffff pantalon=#2a3a5a escala=1.1 ficticio aura=#ffd23a brillo=#fff2a8 emblema=#ffd23a forma=circulo guantes=#fff2a8",
+  "bruce_traje": "hombre pelo=corto colorPelo=#3a2a1a piel=#f2d4b8 saco=#2a2a34 corbata=#c8202a ropa=#ffffff pantalon=#2a2a34 escala=1.1",
+  "dios": "anciano colorPelo=gris piel=#6a4a32 barba saco=#f4f4ee corbata=#e8e8e0 ropa=#ffffff pantalon=#f4f4ee",
+  "rival": "hombre pelo=corto colorPelo=#1a1a1a piel=#f0d0b4 saco=#3a3a46 corbata=#2a6ac8 ropa=#dde6f2 pantalon=#3a3a46 lentes",
+  "novia": "mujer pelo=largo colorPelo=#c8a06a piel=#f4dcc8 ropa=#e88aa8 pantalon=#3a4a6a"
+ },
+ "firma": {
+  "paleta": "cielo celeste de día, dorado de los poderes, blanco del traje de Dios y noche azul de la ciudad",
+  "lugares": [
+   "calle",
+   "ciudad",
+   "comisaria",
+   "sala"
+  ],
+  "personajes": [
+   "bruce",
+   "dios",
+   "rival",
+   "novia"
+  ],
+  "objetos": [
+   "cartel",
+   "pantalla",
+   "dinero",
+   "luces"
+  ],
+  "escenas": [
+   {
+    "frase": 4,
+    "momento": "el reportero que explota en vivo y culpa a Dios"
+   },
+   {
+    "frase": 5,
+    "momento": "Dios de traje blanco esperándolo en un edificio vacío"
+   },
+   {
+    "frase": 10,
+    "momento": "las oraciones convertidas en notas pegadas por toda la casa"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "momento": "el rival ascendido, el estallido en vivo, el encuentro con Dios y sus dos reglas"
+   },
+   {
+    "frases": [
+     7,
+     8
+    ],
+    "momento": "los poderes usados para sí mismo: el trabajo, el rival humillado y el puesto de presentador"
+   },
+   {
+    "frases": [
+     9,
+     10,
+     11,
+     12
+    ],
+    "momento": "las voces de las oraciones, las notas, el sí a todo y la lotería de 17 dólares"
+   }
+  ],
+  "tema": "qué harías con todo el poder si no puedes cambiar lo que otros sienten",
+  "spoilers": [
+   "la fiesta y el beso que separa a la pareja",
+   "la última oración de la novia",
+   "el camión en la carretera",
+   "el cielo blanco y el hospital",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un reportero de la tele de Buffalo sueña con ser el presentador; en un reportaje en vivo se entera de que su rival fue ascendido, estalla frente a la cámara y lo despiden. Culpa a Dios. Un mensaje en su localizador lo lleva a un almacén donde Dios, en forma humana y de traje blanco, le da todos sus poderes para probarlo, con dos reglas: no contarle a nadie y no alterar el libre albedrío.",
+    "Acto 2: usa los poderes para sí: recupera su trabajo, consigue exclusivas, hace que su rival se humille al aire y se vuelve presentador. Empieza a oír voces: son oraciones. Las ordena en archiveros, luego en notas adhesivas por todo el departamento y luego en un correo que responde sí a todo. Miles ganan la lotería y reciben unos pocos dólares (unos 17): la ciudad se llena de disturbios. Su novia lo deja tras verlo con una compañera y no puede obligarla a volver.",
+    "Acto 3 y final (uso interno, nunca en la voz): Dios le dice que él debe resolverlo; empieza a ayudar sin poderes y devuelve el puesto a su rival. Lee las oraciones de su novia, todas por él, y la última pide dejar de amarlo. En la carretera bajo la lluvia se rinde y lo atropella un camión; en un vacío blanco solo pide que ella sea feliz; despierta en el hospital, se reconcilian y vuelve feliz a su trabajo de reportero."
+   ],
+   "hitos": [
+    {
+     "hito": "el rival ascendido y el despido",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "el encuentro con Dios y las dos reglas",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "los poderes para sí mismo y el puesto de presentador",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "las oraciones, las notas y el sí a todo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "la lotería y los disturbios",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "la novia que se va",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14
+     ]
+    },
+    {
+     "hito": "las oraciones de la novia",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "el camión, el cielo blanco y el hospital",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la reconciliación y el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "bruce": "El reportero de la tele, de saco azul y corbata naranja, gesticulador, que culpa a Dios de su mala suerte.",
+    "bruce_poder": "El mismo con los poderes de Dios: brillo dorado en las manos y en el pecho, corbata dorada, sonrisa enorme y cara de niño con juguete nuevo.",
+    "bruce_traje": "El mismo ya presentador, de traje oscuro y corbata roja, frente a la cámara.",
+    "dios": "Dios en forma humana: un señor canoso, de barba, sereno, con traje blanco impecable.",
+    "rival": "Su rival del noticiero, de pelo negro engominado, lentes, saco gris y corbata azul.",
+    "novia": "Su novia, rubia de pelo largo, cariñosa y paciente, de blusa rosada."
+   },
+   "palabras_spoiler": [
+    "camión",
+    "hospital",
+    "atropella",
+    "beso",
+    "dejar de amarlo"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Bruce_Almighty",
+    "https://es.wikipedia.org/wiki/Bruce_Almighty"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "comedia"
+   ],
+   "tono": "comedia fantástica: luz de día brillante, el dorado de los poderes, cortes rápidos en los gags y temblor cómico en los estallidos",
+   "gancho": "yt-script",
+   "por_que": "la gracia está en el abuso del poder: cada frase es un deseo cumplido que sale mal"
+  },
+  "ambiente": {
+   "calle": {
+    "luz": "día brillante de reportaje y noche de disturbios",
+    "clima": "despejado",
+    "color": "celeste, naranja y luces"
+   },
+   "ciudad": {
+    "luz": "noche de la ciudad",
+    "clima": "despejado",
+    "color": "azul noche y ventanas amarillas"
+   },
+   "comisaria": {
+    "luz": "oficina del noticiero",
+    "clima": "interior",
+    "color": "gris con pantallas"
+   },
+   "sala": {
+    "luz": "departamento de día y de noche, lleno de notas",
+    "clima": "interior",
+    "color": "amarillo de notas y madera"
+   }
+  },
+  "caracterizacion": {
+   "bruce": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "saco azul y corbata naranja de reportero, con el micrófono"
+   },
+   "dios": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "traje blanco impecable en el edificio vacío"
+   },
+   "rival": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "pelo engominado, lentes y corbata azul en el noticiero"
+   },
+   "novia": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "blusa rosada, alejándose en la noche"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que Dios te presta todos sus poderes por 7 días.",
+   "clave": "7 DÍAS",
+   "promesa": true,
+   "inserto": "dato 7 DÍAS",
+   "escena": "calle dia extras2 | bruce_poder:parado:feliz@-0.35, dios:caminar:feliz@1.4~0.5< | luces | general>primer_plano",
+   "ve": {
+    "poderes": "bruce_poder",
+    "Dios": "dios",
+    "días": "inserto"
+   }
+  },
+  {
+   "texto": "Eres un reportero de la tele que sueña con presentar las noticias.",
+   "clave": "EL REPORTERO",
+   "escena": "calle dia extras3 | bruce:telefono:feliz@-1.3~-0.35> | cartel@1.2 | lateral",
+   "ve": {
+    "reportero": "telefono",
+    "tele": "cartel",
+    "sueña": "bruce"
+   }
+  },
+  {
+   "texto": "Pero en plena transmisión en vivo, te enteras de que ascendieron a tu rival.",
+   "clave": "TU RIVAL",
+   "kicker": "EL DETONANTE",
+   "inserto": "documento ASCENDIDO",
+   "escena": "calle dia | bruce:parado:sorpresa@-0.35, rival:caminar:feliz@1.3~0.45< | cartel@1.3 | acercar",
+   "ve": {
+    "rival": "rival",
+    "ascendieron": "inserto",
+    "vivo": "sorpresa"
+   }
+  },
+  {
+   "texto": "Explotas frente a la cámara, te despiden, y culpas a Dios de todo.",
+   "clave": "DESPEDIDO",
+   "escena": "calle tarde | bruce:senalar:enojo@-1.2~-0.35> | nubes | medio temblor",
+   "ve": {
+    "explotas": "enojo",
+    "Dios": "nubes",
+    "despiden": "bruce"
+   }
+  },
+  {
+   "texto": "Entonces un mensaje te lleva a un edificio vacío, donde Dios te espera.",
+   "clave": "DIOS",
+   "escena": "ciudad noche | bruce:caminar:sorpresa@-1.3~-0.35>, dios:parado:feliz@0.55< | luces | general",
+   "ve": {
+    "edificio": "ciudad",
+    "Dios": "dios",
+    "mensaje": "caminar"
+   }
+  },
+  {
+   "texto": "Te da sus poderes con dos reglas: no contarlo y no tocar la voluntad de nadie.",
+   "clave": "DOS REGLAS",
+   "inserto": "lista NO CONTARLO; VOLUNTAD",
+   "escena": "ciudad noche | bruce_poder:parado:feliz@-0.35, dios:senalar:neutral@0.45< | luces | medio",
+   "ve": {
+    "poderes": "bruce_poder",
+    "reglas": "inserto",
+    "nadie": "senalar"
+   }
+  },
+  {
+   "texto": "Al principio, usas tus poderes para ti: recuperas tu trabajo y humillas a tu rival.",
+   "clave": "PARA TI",
+   "escena": "comisaria dia | bruce_poder:parado:feliz@-0.35, rival:sorpresa:triste@1.3~0.45< | mesa@0.9 | lateral",
+   "ve": {
+    "trabajo": "comisaria",
+    "rival": "rival",
+    "poderes": "aura"
+   }
+  },
+  {
+   "texto": "Consigues noticias exclusivas y te vuelves el nuevo presentador.",
+   "clave": "PRESENTADOR",
+   "inserto": "documento PRESENTADOR",
+   "escena": "comisaria dia | bruce_traje:parado:feliz@-1.2~-0.35> | mesa@0.9, pantalla@1.4 | contrapicado",
+   "ve": {
+    "presentador": "bruce_traje",
+    "noticias": "pantalla",
+    "exclusivas": "inserto"
+   }
+  },
+  {
+   "texto": "Pero empiezas a oír voces en tu cabeza: son las oraciones de toda la ciudad.",
+   "clave": "LAS VOCES",
+   "kicker": "EL PROBLEMA",
+   "escena": "ciudad noche extras3 | bruce:miedo:miedo@-0.35 | luces | acercar temblor",
+   "ve": {
+    "voces": "miedo",
+    "ciudad": "ciudad",
+    "oraciones": "extras"
+   }
+  },
+  {
+   "texto": "Las pegas en notas por toda tu casa, pero no paran de llegar.",
+   "clave": "MILES DE NOTAS",
+   "escena": "sala dia | bruce:caminar:miedo@-1.3~-0.35> | cartel@0.9, cartel@1.4 | general",
+   "ve": {
+    "notas": "cartel",
+    "casa": "sala",
+    "llegar": "caminar"
+   }
+  },
+  {
+   "texto": "Así que respondes que sí a todas, sin leer ni una.",
+   "clave": "SÍ A TODO",
+   "escena": "sala noche | bruce:senalar:feliz@-0.35 | pantalla@0.9 | medio",
+   "ve": {
+    "respondes": "pantalla",
+    "todas": "senalar",
+    "leer": "feliz"
+   }
+  },
+  {
+   "texto": "Lo peor: miles ganan la lotería, y cada uno recibe apenas 17 dólares.",
+   "clave": "17 DÓLARES",
+   "kicker": "LO PEOR",
+   "inserto": "dato 17 DÓLARES",
+   "escena": "calle noche extras3 | bruce:sorpresa:miedo@-0.35 | dinero@0.9, luces | general>primer_plano",
+   "ve": {
+    "lotería": "dinero",
+    "miles": "extras",
+    "dólares": "inserto"
+   }
+  },
+  {
+   "texto": "Y la ciudad se llena de disturbios, mientras tu novia se aleja de ti.",
+   "clave": "EL CAOS",
+   "escena": "ciudad noche extras3 | bruce:parado:triste@-0.35, novia:caminar:triste@0.4~0.8> | luces | general",
+   "ve": {
+    "ciudad": "ciudad",
+    "novia": "novia",
+    "disturbios": "extras"
+   }
+  },
+  {
+   "texto": "Tienes los poderes de Dios por 7 días, pero no puedes obligarla a quedarse.",
+   "clave": "SU VOLUNTAD",
+   "estribillo": true,
+   "escena": "calle noche | bruce_poder:parado:triste@-0.35, novia:caminar:triste@0.45~0.85> | luces | general",
+   "ve": {
+    "poderes": "bruce_poder",
+    "quedarse": "novia",
+    "días": "triste"
+   }
+  },
+  {
+   "texto": "Y justo cuando lees todo lo que ella le pide al cielo por ti…",
+   "clave": "SUS ORACIONES",
+   "escena": "sala noche | bruce:sorpresa:sorpresa@-1.2~-0.35> | pantalla@0.9 | acercar temblor",
+   "ve": {
+    "lees": "pantalla",
+    "cielo": "sorpresa",
+    "ella": "bruce"
+   }
+  },
+  {
+   "texto": "Se trata de Todopoderoso, la comedia que te hará pensar qué pedirías tú.",
+   "titulo": true,
+   "escena": "calle noche | bruce:parado:feliz@-1.1, dios:parado:feliz@1.1< | luces | general"
+  },
+  {
+   "texto": "Compártelo con quien siempre le reclama al cielo.",
+   "compartir": true,
+   "escena": "calle dia | bruce:telefono:feliz@-0.35, dios:caminar:feliz@1.3~0.45< | nubes | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "cielo": "nubes",
+    "reclama": "dios"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿dirías que sí a todo lo que te pidan?",
+   "clave": "¿DIRÍAS QUE SÍ?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "calle tarde | bruce_poder:pensar:decidido@-1.2~-0.35> | luces, nubes | general>primer_plano",
+   "ve": {
+    "pidan": "nubes",
+    "sí": "bruce_poder",
+    "todo": "luces"
+   }
+  }
+ ]
+}
