@@ -1,0 +1,409 @@
+{
+ "titulo": "El cubo",
+ "anio": 1997,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1a3a6a",
+  "b": "#ff7a2a",
+  "acento": "#ffd23a"
+ },
+ "reparto": {
+  "leaven": "mujer pelo=largo colorPelo=#4a2e1c piel=#f2d6c0 ropa=#3a8ad8 pantalon=#2a3a6a chaleco=#ffb020 cinturon=#2a2a2a",
+  "policia": "hombre pelo=corto colorPelo=#1a1a1a piel=#6a4a32 ropa=#2aa05a pantalon=#2a3a3a placa chaleco=#2a5ac8 escala=1.15",
+  "doctora": "mujer pelo=corto colorPelo=#8a8a8a piel=#f0d4c0 ropa=#e84a6a pantalon=#5a5a8a lentes",
+  "escapista": "anciano colorPelo=gris piel=#f0d0b4 ropa=#d8602a pantalon=#5a3a2a gorra=#8a2a2a barba",
+  "disenador": "hombre pelo=corto colorPelo=#6a4a2a piel=#f2d4bc saco=#6a4ac8 corbata=#c82a2a ropa=#e8e8e0 pantalon=#3a3a42 lentes"
+ },
+ "firma": {
+  "paleta": "metal gris de los cubos, luces rojas y ámbar de alerta y escotillas redondas",
+  "lugares": [
+   "interrogatorio",
+   "nave",
+   "boveda"
+  ],
+  "personajes": [
+   "leaven",
+   "policia",
+   "escapista",
+   "disenador"
+  ],
+  "objetos": [
+   "puerta",
+   "luces",
+   "sombra",
+   "pizarra"
+  ],
+  "escenas": [
+   {
+    "frase": 2,
+    "momento": "el cubo con una escotilla en cada lado"
+   },
+   {
+    "frase": 5,
+    "momento": "el escapista que prueba cada cubo lanzando su bota"
+   },
+   {
+    "frase": 7,
+    "momento": "los tres números grabados en cada escotilla"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5,
+     6
+    ],
+    "momento": "los desconocidos, la bota del escapista y el cubo que parecía seguro"
+   },
+   {
+    "frases": [
+     7,
+     8,
+     9
+    ],
+    "momento": "los tres números, la teoría de los números primos y el error que casi mata al policía"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12
+    ],
+    "momento": "el diseñador que confiesa, la caminata hacia el borde y el policía cada vez más peligroso"
+   }
+  ],
+  "tema": "si se puede confiar en la lógica, y en las personas, cuando todo está diseñado para matarte",
+  "spoilers": [
+   "quién muere en el borde",
+   "que los cubos se mueven",
+   "quién descifra la clave final",
+   "el puente de salida",
+   "quién sale"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un hombre despierta en un cubo con escotillas en cada lado y muere en una trampa de malla. Un policía, un escapista, un diseñador, una estudiante de matemáticas y una médica se encuentran en otro cubo, sin saber cómo llegaron. El escapista prueba los cubos lanzando su bota, pero un cubo con ácido lo mata. La estudiante nota que cada escotilla lleva tres números de tres dígitos y supone que los números primos marcan las trampas.",
+    "Acto 2: se les suma un hombre con discapacidad que la médica protege. La teoría falla y una trampa de cables casi mata al policía. El diseñador confiesa que diseñó la cáscara exterior; con sus medidas, la estudiante calcula 26 cubos por lado y 17.576 en total. Caminan al borde; el policía se vuelve violento.",
+    "Acto 3 y final (uso interno, nunca en la voz): en el borde hay un vacío; la médica baja con una cuerda de ropa y el policía la deja caer. Descubren que los cubos se mueven y que un puente se alinea con la salida; las trampas están marcadas por potencias de primos y el hombre con discapacidad resulta un calculista prodigio. En el puente, el policía mata a la estudiante y hiere al diseñador, que lo retiene hasta que el puente lo parte; solo el calculista sale a la luz."
+   ],
+   "hitos": [
+    {
+     "hito": "el cubo y las escotillas",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "los desconocidos y la bota",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "el cubo de ácido",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "los tres números y los primos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "la trampa que casi mata al policía",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "el diseñador y el camino al borde",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "lo que hay al borde",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "los cubos que se mueven y el calculista",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el puente y quién sale",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "leaven": "La estudiante de matemáticas, de pelo largo castaño, chaleco naranja y mirada analítica, que lee los números.",
+    "policia": "El policía, alto y fornido, de chaleco azul, polera verde y placa, que pasa de líder a amenaza.",
+    "doctora": "La médica, de pelo corto gris, lentes y blusa rosada, que protege a los más débiles.",
+    "escapista": "El escapista veterano, canoso, de barba, gorra y chaqueta café, que prueba los cubos con su bota.",
+    "disenador": "El diseñador apático, de lentes, saco morado y corbata granate, que esconde que ayudó a construir el cubo."
+   },
+   "palabras_spoiler": [
+    "se mueven",
+    "puente",
+    "calculista",
+    "la deja caer",
+    "sale a la luz"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Cube_(1997_film)",
+    "https://es.wikipedia.org/wiki/Cube"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "ciencia_ficcion"
+   ],
+   "tono": "suspenso de encierro: un solo lugar metálico que se repite, luces rojas de alarma, planos cerrados y temblor en cada trampa",
+   "gancho": "yt-script",
+   "por_que": "el miedo es matemático: cada escotilla es una apuesta y cada frase abre una nueva"
+  },
+  "ambiente": {
+   "nave": {
+    "luz": "cubos de paneles azules con escotillas y luces de colores",
+    "clima": "interior cerrado",
+    "color": "azul, gris y ámbar"
+   },
+   "interrogatorio": {
+    "luz": "el primer cubo, blanco y frío, con una lámpara",
+    "clima": "interior cerrado",
+    "color": "blanco y gris"
+   },
+   "boveda": {
+    "luz": "luz roja y ámbar de alerta sobre paneles de metal",
+    "clima": "interior cerrado, sin ventanas",
+    "color": "gris metálico, rojo y ámbar"
+   }
+  },
+  "caracterizacion": {
+   "leaven": {
+    "ambiente": "boveda",
+    "rasgos_en_escena": "chaleco naranja y pelo largo, sudada bajo la luz roja"
+   },
+   "policia": {
+    "ambiente": "boveda",
+    "rasgos_en_escena": "chaleco azul y placa, cada vez más agresivo"
+   },
+   "escapista": {
+    "ambiente": "boveda",
+    "rasgos_en_escena": "gorra y barba canosa, con una bota en la mano"
+   },
+   "disenador": {
+    "ambiente": "boveda",
+    "rasgos_en_escena": "saco morado arrugado y lentes, apático"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que despiertas en un cubo de metal, rodeado de 17.576 cubos más.",
+   "clave": "17.576",
+   "promesa": true,
+   "inserto": "dato 17.576 CUBOS",
+   "escena": "interrogatorio noche | leaven:sorpresa:miedo@-0.35, policia:caminar:sorpresa@1.4~0.5< | luces | general>primer_plano temblor",
+   "ve": {
+    "cubo": "interrogatorio",
+    "despiertas": "sorpresa",
+    "cubos": "inserto"
+   }
+  },
+  {
+   "texto": "Cada cubo tiene seis salidas, y cada una lleva a otro cubo igual.",
+   "clave": "SEIS ESCOTILLAS",
+   "escena": "nave noche | leaven:caminar:miedo@-1.3~-0.35> | puerta@1.0, luces | lateral",
+   "ve": {
+    "salidas": "puerta",
+    "cubo": "nave",
+    "lleva": "caminar"
+   }
+  },
+  {
+   "texto": "Pero algunos esconden trampas mortales, y nadie sabe cuáles.",
+   "clave": "TRAMPAS",
+   "kicker": "EL DETONANTE",
+   "escena": "boveda noche | leaven:miedo:miedo@-0.35 | sombra@1.0, luces | acercar",
+   "ve": {
+    "trampas": "sombra",
+    "nadie": "miedo",
+    "esconden": "luces"
+   }
+  },
+  {
+   "texto": "Despiertas junto a un policía, una doctora, un escapista y un tipo callado.",
+   "clave": "DESCONOCIDOS",
+   "escena": "nave noche | leaven:parado:miedo@-0.9, policia:parado:decidido@-0.3, doctora:parado:miedo@0.3, escapista:parado:neutral@0.9 | luces | general",
+   "ve": {
+    "policía": "policia",
+    "doctora": "doctora",
+    "escapista": "escapista"
+   }
+  },
+  {
+   "texto": "Nadie recuerda cómo llegó, y el escapista prueba cada cubo lanzando su bota.",
+   "clave": "LA BOTA",
+   "escena": "nave noche | escapista:caminar:decidido@-1.3~-0.35>, leaven:miedo:miedo@0.5< | puerta@1.2 | medio",
+   "ve": {
+    "escapista": "escapista",
+    "cubo": "puerta",
+    "lanzando": "caminar"
+   }
+  },
+  {
+   "texto": "Hasta que un cubo que parecía seguro lo ataca con ácido.",
+   "clave": "ÁCIDO",
+   "inserto": "dato ÁCIDO",
+   "escena": "boveda noche | escapista:miedo:miedo@-0.35, leaven:sorpresa:miedo@1.3~0.6< | luces | general temblor",
+   "ve": {
+    "ácido": "inserto",
+    "ataca": "miedo",
+    "seguro": "luces"
+   }
+  },
+  {
+   "texto": "Entonces tú ves que cada escotilla lleva tres números grabados.",
+   "clave": "TRES NÚMEROS",
+   "inserto": "documento TRES NÚMEROS",
+   "escena": "nave noche | leaven:pensar:sorpresa@-1.2~-0.35> | puerta@1.0, luces | primer_plano",
+   "ve": {
+    "escotilla": "puerta",
+    "números": "inserto",
+    "ves": "pensar"
+   }
+  },
+  {
+   "texto": "Y como estudias matemáticas, sospechas que los números primos marcan las trampas.",
+   "clave": "NÚMEROS PRIMOS",
+   "inserto": "lista NÚMEROS PRIMOS; TRAMPAS",
+   "escena": "nave noche | leaven:senalar:decidido@-0.35, policia:pensar:neutral@0.5< | pizarra@1.3, luces | medio",
+   "ve": {
+    "matemáticas": "pizarra",
+    "primos": "inserto",
+    "sospechas": "senalar"
+   }
+  },
+  {
+   "texto": "Pero un cubo que dijiste seguro casi corta en pedazos al policía.",
+   "clave": "TE EQUIVOCAS",
+   "kicker": "EL PROBLEMA",
+   "escena": "boveda noche | policia:miedo:miedo@-0.35, leaven:sorpresa:miedo@1.3~0.5< | luces | acercar temblor",
+   "ve": {
+    "policía": "policia",
+    "corta": "miedo",
+    "seguro": "sorpresa"
+   }
+  },
+  {
+   "texto": "Y el tipo callado te confiesa que él diseñó la cáscara exterior del cubo.",
+   "clave": "EL DISEÑADOR",
+   "escena": "nave noche | disenador:parado:triste@-0.35, leaven:senalar:enojo@1.3~0.5< | luces | lateral",
+   "ve": {
+    "callado": "disenador",
+    "confiesa": "triste",
+    "cubo": "nave"
+   }
+  },
+  {
+   "texto": "Con sus medidas calculas el borde, y empiezan a caminar hacia afuera.",
+   "clave": "HACIA AFUERA",
+   "inserto": "documento MEDIDAS",
+   "escena": "nave noche | leaven:caminar:decidido@-1.3~-0.35>, disenador:caminar:neutral@1.3~0.5< | puerta@1.3 | general>primer_plano",
+   "ve": {
+    "medidas": "inserto",
+    "caminar": "caminar",
+    "borde": "puerta"
+   }
+  },
+  {
+   "texto": "Lo peor: para ti, el policía se vuelve más peligroso que cualquier trampa.",
+   "clave": "EL POLICÍA",
+   "kicker": "LO PEOR",
+   "escena": "nave noche | policia:caminar:enojo@1.3~0.45<, leaven:miedo:miedo@-0.35 | sombra@-1.3, luces | contrapicado",
+   "ve": {
+    "policía": "policia",
+    "peligroso": "enojo",
+    "trampa": "sombra"
+   }
+  },
+  {
+   "texto": "Son 17.576 cubos de metal, y el peor peligro viaja contigo.",
+   "clave": "EL PELIGRO",
+   "estribillo": true,
+   "escena": "nave noche | leaven:parado:miedo@-1.2~-0.35>, policia:parado:enojo@0.6< | luces | picado",
+   "ve": {
+    "cubos": "nave",
+    "peligro": "policia",
+    "contigo": "leaven"
+   }
+  },
+  {
+   "texto": "Y justo cuando llegan al borde y abres la última escotilla…",
+   "clave": "LA ÚLTIMA",
+   "escena": "boveda noche | leaven:sorpresa:sorpresa@-1.2~-0.35> | puerta@0.9, luces | acercar temblor",
+   "ve": {
+    "escotilla": "puerta",
+    "borde": "luces",
+    "abres": "sorpresa"
+   }
+  },
+  {
+   "texto": "Se trata de El cubo, el suspenso que convierte las matemáticas en supervivencia.",
+   "titulo": true,
+   "escena": "nave noche | leaven:parado:decidido@-1.1, policia:parado:enojo@1.1< | luces | general"
+  },
+  {
+   "texto": "Compártelo con quien siempre se pierde en los laberintos.",
+   "compartir": true,
+   "escena": "nave noche | leaven:telefono:miedo@-0.35, doctora:caminar:neutral@1.3~0.5< | laberinto | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "laberintos": "laberinto",
+    "pierde": "doctora"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿confiarías en tus números para abrir la siguiente escotilla?",
+   "clave": "¿CONFIARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "nave noche | leaven:pensar:decidido@-1.2~-0.35> | puerta@1.2, luces | general>primer_plano",
+   "ve": {
+    "escotilla": "puerta",
+    "números": "pensar",
+    "confiarías": "leaven"
+   }
+  }
+ ]
+}
