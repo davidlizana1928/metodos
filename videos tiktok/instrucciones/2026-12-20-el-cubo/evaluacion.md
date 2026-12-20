@@ -97,7 +97,7 @@ ambiente y personajes: ok
 
 ## Publicación
 - Primera línea (title.py 98/100): «17.576 cubos de metal y algunos esconden trampas mortales.»
-- Portada: «EL CUBO»
+- Portada: «EL CUBO» (segundo 61)
 - Búsquedas: «película de suspenso de encierro», «película de ciencia ficción recomendada», «película de personas atrapadas en un cubo».
 - Hashtags: #elcubo #reseñadepeliculas #peliculasrecomendadas #peliculasdesuspenso #cienciaficcion
 - Comentario fijado: «¿Confiarías en los números para abrir la siguiente escotilla? ¿Sí o no? 🔢»
