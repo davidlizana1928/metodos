@@ -1,10 +1,25 @@
 #!/usr/bin/env python3
-"""validar_guion.py - revisa que el guion tenga un solo hilo coherente antes de producir el video.
+"""validar_guion.py - antes de producir el video, busca incongruencias e incoherencias en la trama.
 
     python3 validar_guion.py <carpeta>/guion.json        # informe; sale con 1 si hay errores
     python3 validar_guion.py <carpeta>/guion.json --json
 
-Revisa:
+Su trabajo principal (pedido del usuario, 21-12-2026) es que el video se siga sin esfuerzo: más que
+cuidar una plantilla, encuentra lo que corta la fluidez de la historia. Primero revisa:
+
+0. Coherencia de la trama («incoherencia: …»):
+   - Saltos en el hilo: cada frase retoma algo de las 2 anteriores (un nexo, una palabra, «él/ella/eso…»,
+     el «tú»); si no, el espectador no sabe de dónde sale (aviso; 3 saltos frenan el video).
+   - Un solo protagonista: el «tú» se presenta una vez («Eres un…»); una segunda presentación reinicia.
+   - Reinicios a mitad del video («todo empieza…», «esta es la historia de…»).
+   - La hora que dice la voz es la que se ve (la voz dice «de noche» y la escena es de día).
+   - El reloj del plazo muestra lo que se escucha, y la pregunta final vuelve al tema o al comienzo.
+   - Además (ver abajo): frases que dicen lo mismo, preguntas sueltas, personajes que la voz nombra y no
+     están en el reparto, el «tú» que desaparece, la promesa que el estribillo no paga, insertos que
+     muestran algo que la frase no dice, spoilers. `construir.py` completa con la escena: el lugar, la
+     acción y el objeto que nombra la voz se ven en pantalla.
+
+Después, la estructura que sostiene esa fluidez:
 1. Estructura de la reseña (cambio del usuario, 12-12-2026), en orden:
    apertura → promesa → detonante → escaladas que enganchan → estribillo (clímax) → «Y justo cuando…» →
    título → pregunta final → cierre para compartir (cambio del usuario, 21-12-2026: las 3 últimas frases
@@ -119,11 +134,74 @@ def apertura_de(t):
     return "cifra"
 
 
-def validar(g):
+ANAFORA = re.compile(r"^(y |pero |)?(\w+ ){0,2}(él|ella|ellos|ellas|ustedes|ambos|ese|esa|eso|esos|esas|este|esta|esto|ahí|allí|así|su|sus|adentro|afuera|dentro|al otro lado)\b|^y [a-záéíóúñ]+(a|e|an|en)\b|^para [a-záéíóúñ]+(ar|er|ir|arla|arlo|erla|erlo|irla|irlo)\b")
+REINICIO = re.compile(r"\b(todo (empieza|comienza)|esta es la historia|déjame contarte|te cuento|empecemos|volvamos al (inicio|principio))\b")
+NOCHE = re.compile(r"\b(noche|medianoche|madrugada)\b")
+DIA = re.compile(r"\b(al amanecer|de día|mediodía|a pleno sol|esta mañana|a plena luz)\b")
+PASADO = re.compile(r"\b([a-záéíóúñ]{3,}(?:aste|iste|abas))\b")
+PASADO_OK = {"insiste", "resiste", "existe", "consiste", "asiste", "persiste", "desiste", "triste", "chiste", "conquiste"}
+
+
+def raices(t, minimo=4):
+    return {raiz(w) for w in palabras(t) if w not in STOP and len(w) >= minimo}
+
+
+def coherencia(g):
+    """Incoherencias de la trama: lo que corta la fluidez y hace difícil seguir el video."""
     E, A = [], []
+    fr = g.get("frases") or []
+    n = len(fr)
+    if not n:
+        return E, A
+    tx = [f.get("texto", "").strip() for f in fr]
+    low = [t.lower() for t in tx]
+    pq = n - 2 if fr[-1].get("compartir") else n - 1
+    cierre = {i for i, f in enumerate(fr) if f.get("titulo") or f.get("compartir")} | {pq}
+    R = [raices(t) for t in tx]
+    # 1. saltos de hilo: cada frase se engancha con lo anterior (nexo, palabra compartida o referencia)
+    for i in range(1, n):
+        if i in cierre:
+            continue
+        if CONECTORES.search(low[i]) or CONSECUENCIA.search(low[i]) or ENGANCHE.search(low[i]) or ANAFORA.search(low[i]) or en_segunda(low[i]):
+            continue
+        if R[i] & (R[i - 1] | (R[i - 2] if i >= 2 else set())):
+            continue
+        A.append(f"frase {i + 1}: salto en el hilo: no retoma nada de las 2 frases anteriores (ni nexo, ni palabra, ni «él/ella/eso…»); el espectador no sabe de dónde sale")
+    # 2. un solo protagonista: el «tú» se presenta una vez
+    pres = [i + 1 for i, t in enumerate(low) if re.search(r"^(y )?(tú )?eres (un|una)\b", t)]
+    if len(pres) > 1:
+        E.append(f"el protagonista se presenta {len(pres)} veces (frases {pres}): el «tú» es uno solo; una segunda presentación reinicia la historia")
+    # 3. reinicios y relleno que rompen el hilo
+    for i, t in enumerate(low):
+        if i >= 2 and REINICIO.search(t):
+            E.append(f"frase {i + 1}: «{REINICIO.search(t)[0]}» reinicia la historia a mitad del video")
+    # 6. la hora que dice la voz es la que se ve
+    for i, f in enumerate(fr):
+        esc = (f.get("escena") or "").split("|")[0].lower().split()
+        if NOCHE.search(low[i]) and "dia" in esc:
+            E.append(f"frase {i + 1}: la voz dice que es de noche y la escena es de día")
+        if DIA.search(low[i]) and "noche" in esc:
+            E.append(f"frase {i + 1}: la voz dice que es de día y la escena es de noche")
+    # 8. el reloj del plazo muestra lo que se escucha
+    pz = g.get("plazo") or {}
+    if isinstance(pz.get("desde"), int) and pz.get("texto"):
+        d = pz["desde"] - 1
+        cerca = " ".join(low[max(0, d - 1): d + 2])
+        if not (raices(pz["texto"].lower(), 3) & raices(cerca, 3)):
+            A.append(f"plazo: «{pz['texto']}» no aparece en la voz cerca de la frase {pz['desde']}: el reloj muestra algo que nadie dijo")
+    # 9. la pregunta final vuelve al tema o a la frase 1
+    tema = ((g.get("firma") or {}).get("tema") or "").lower()
+    if R[pq] and not (R[pq] & (raices(tema) | R[0] | raices(" ".join(low[: 4])))):
+        A.append("la pregunta final no retoma el tema ni el comienzo: el cierre queda suelto de la historia")
+    return E, A
+
+
+def validar(g):
     fr = g.get("frases") or []
     if not fr:
         return ["el guion no tiene frases"], []
+    ce, ca = coherencia(g)
+    E, A = [f"incoherencia: {x}" for x in ce], [f"incoherencia: {x}" for x in ca]
     tx = [f.get("texto", "").strip() for f in fr]
     low = [t.lower() for t in tx]
     n = len(fr)
@@ -161,7 +239,7 @@ def validar(g):
         if t != pq - 1:
             E.append("la frase del título va justo antes de la pregunta final: el video cierra con título → pregunta → compartir")
         if cierre == "se trata" and len(palabras(tx[t])) > len(palabras(g.get("titulo", ""))) + 4:
-            E.append(f"frase {t + 1}: el título va solo, «Se trata de <título>.»; el porqué de verla va en la descripción (cierre de menos de 5 s)")
+            E.append(f"frase {t + 1}: el título va solo, «Se trata de <título>.»; el porqué de verla va en la descripción (cierre corto)")
         if titulo_pal and not (titulo_pal & {raiz(w) for w in palabras(tx[t])}):
             E.append(f"la frase del título ({t + 1}) debe decir el título de la obra")
     if not low[pq].endswith("?"):
@@ -324,7 +402,7 @@ def validar(g):
         if i == pq or (i == 0 and apertura == "pregunta"):
             continue
         if "?" in t and not fr[i].get("titulo"):
-            E.append(f"frase {i + 1} es una pregunta suelta a mitad del relato: rompe el hilo (solo la última pregunta)")
+            E.append(f"frase {i + 1} es una pregunta suelta a mitad del relato: rompe el hilo (solo la pregunta final)")
     for i, t in enumerate(low):
         if SPOILER.search(t):
             E.append(f"frase {i + 1} adelanta el final (spoiler)")
