@@ -59,3 +59,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 - 2026-12-20 · El cubo (1997) · suspenso y ciencia ficción · gancho «17.576» · 72,3 s · cuadros 8,3 · ejecución programada 5:46
 - 2026-12-21 · Hombres de negro (1997) · comedia de ciencia ficción · gancho «1.500» · 70,4 s · cuadros 8,6 · ejecución programada 3:46 · primera con la skill de ojos visibles y portada centrada
 - 2026-12-21 · Enlace mortal (2002) · suspenso de un solo lugar · gancho «si cuelgas, te dispara» · 68,8 s · cuadros 8,4 · ejecución programada 4:46 · objetos nuevos: teléfono público y mira láser
+- 2026-12-21 · El juego del miedo (2004) · terror de encierro · gancho «matar antes de las 6» · 72,0 s · cuadros 8,6 · ejecución programada 5:46 · lugar nuevo: baño en ruinas; objetos: cadena, sierra y grabadora

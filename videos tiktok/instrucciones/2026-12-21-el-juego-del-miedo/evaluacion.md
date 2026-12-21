@@ -61,7 +61,7 @@ bano (azulejos sucios, tubos oxidados, bañera, inodoro, espejo, tubo que parpad
 
 ## Publicación
 - Primera línea (title.py 100/100): «Tienes hasta las 6 para matar a un desconocido. ¿Lo harías?»
-- Portada: EL JUEGO DEL MIEDO (tarjeta del título en el segundo PORTADA_S, centrada)
+- Portada: EL JUEGO DEL MIEDO (tarjeta del título en el segundo 60,7, centrada)
 - Búsquedas: «película de terror encerrados en un baño», «el juego del miedo reseña», «película de terror de encierro».
 - Hashtags: #eljuegodelmiedo #reseñadepeliculas #peliculasrecomendadas #peliculasdeterror #terror
 - Comentario fijado: «¿Matarías a un desconocido para salvar a tu familia? ¿Sí o no? ⏰»
