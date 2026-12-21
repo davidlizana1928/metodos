@@ -304,7 +304,7 @@ Para cada video:
 
 - 🎬 **Solo el MP4** (`videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`), enviado por el chat con `SendUserFile` (los MP4 no se suben a git). No se envía `.txt`.
 - 📋 En el chat, el texto va en **dos partes**:
-  - **1. Descripción y hashtags:** un bloque para copiar con 4 partes separadas por una línea en blanco (pedido del usuario, 21-12-2026): el título de YouTube Shorts (§4 c, 1 b), la primera línea, la descripción y los 5 hashtags. Aparte, la portada y el segundo en que aparece. Ejemplo:
+  - **1. Descripción y hashtags:** un bloque para copiar con 4 partes separadas por una línea en blanco (pedido del usuario, 21-12-2026): el título de YouTube Shorts (§4 c, 1 b), la primera línea, la descripción y los 5 hashtags (siempre `#fyp #<película> #movies #recommendations #<género>`, §4 c, 3; confirmado por el usuario el 21-12-2026). Aparte, la portada y el segundo en que aparece. Ejemplo:
 
     ```
     ¿Arriesgarías no nacer por volver a casa? | Volver al futuro (1985)
@@ -313,7 +313,7 @@ Para cada video:
 
     Volver al futuro (1985): Marty viaja a 1955 en el auto máquina del tiempo de Doc y debe lograr que sus papás se enamoren antes de borrarse de su propia vida. Clásico de ciencia ficción y comedia sobre viajes en el tiempo. Reseña sin spoilers.
 
-    #volveralfuturo #reseñadepeliculas #peliculasrecomendadas #cienciaficcion #viajeseneltiempo
+    #fyp #volveralfuturo #movies #recommendations #cienciaficcion
     ```
   - **2. Comentarios y respuestas posibles:** el comentario fijado y 3 a 5 comentarios probables de la audiencia (ej. «Primer comentario», «¿Dónde la veo?», «¿Es para mayores?»), cada uno con una respuesta corta que termine en pregunta. Las respuestas son sugerencias: no incluyen datos que no estén verificados (si no se confirmó la plataforma, se dice).
 - 📌 Un resumen corto:
