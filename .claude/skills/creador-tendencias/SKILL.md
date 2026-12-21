@@ -58,6 +58,9 @@ Trabaja en `videos tiktok/`. El estilo visual y sonoro vive en `.claude/skills/c
   - **El ambiente:** también siguen a la voz los elementos gráficos, la hora (día, tarde o noche), el clima, los colores y las tonalidades del lugar y del momento de la historia.
   - **El apoyo visual:** el video gira en torno al guion narrativo y se apoya en movimiento, detalle, escenas, destellos, insertos y temblor en los picos. Nada decorativo que no salga de la historia.
   - **Se mantiene la tarjeta del título:** casi al final, sobre fondo oscuro y con letras legibles.
+  - **La tarjeta del título es el clip de portada** (pedido del usuario, 21-12-2026): el título va **centrado en el cuadro**, limpio, sin subtítulos ni personajes detrás de las letras (dos personajes a los costados, @-1.1 y @1.1). `validar_frames.mjs` mide el centrado y se detiene si se corre.
+  - **Trama fiel al guion** (pedido del usuario, 21-12-2026): cada acción que dice la voz la hace en pantalla quien la dice, con el objeto que nombra (el escapista lanza su bota: se mueve y la bota aparece). `construir.py` se detiene si la voz dice un verbo de acción y la escena no lo muestra.
+  - **Ningún ojo tapado** (pedido del usuario, 21-12-2026): ni el inserto, ni los textos, ni un brazo, ni otro personaje tapan los ojos de nadie; es error, no aviso.
 - ⏱️ **Duración:** 9:16, **mínimo 61 s y máximo 150 s**. Objetivo de **65 a 70 s** (195 a 230 palabras con Alex). Es una guía, no una regla rígida: **la calidad va antes que la duración**. Si la obra necesita más tiempo para entenderse, se alarga y se dice por qué. Un video de menos de 61 s no se entrega.
 
 - 🎥 **Escenas que se mueven y con luz** (pedido del usuario, 10-12-2026: «las escenas se volvieron muy estáticas» y «se ven más apagadas»). Cada frase se dirige como en ref08 (*The Discovery*, la más vista del canal): alguien entra, cruza o sale (`@x~x2`), cortes de dos planos en los momentos fuertes (`general>primer_plano`), planos abiertos con el lugar lleno, figurantes, plano detalle, objetos que aparecen y color plano vivo por lugar. **La voz manda:** se escucha cada palabra y se retrata con el máximo detalle; cada frase lleva un campo `ve` que dice qué palabras de la voz se ven y con qué elemento de su escena (libros que caen de una librería, tormenta de polvo, cohete que despega, ola que se levanta…). Si la voz nombra algo que el motor no dibuja, **se dibuja antes del video**. De la referencia se toma el espíritu (color, rapidez, elementos que parpadean), **nunca una copia literal**: un efecto que queda mal se quita. **El texto no cambia.** Reglas y cuotas en `estilo/ESTILO.md` § Dirección de escena y § Luz y color; `construir.py` y `validar_frames.mjs` detienen el video si no se cumplen.
@@ -241,7 +244,9 @@ Ningún video se genera sin « ambiente y personajes: ok » (§ 4 a c).
    - ¿El fondo es el lugar que nombra la voz (o el último que nombró)? ¿Se ve la entrada o el movimiento que narra (subir al avión, cruzar la muralla, caminar por el aeropuerto)?
    - ¿El inserto muestra lo que se narra y se entiende?
    - ¿Cada personaje ficticio se distingue de un humano a primera vista y recuerda al original sin copiarlo?
-   - ¿Alguna cara tapada, cortada o personaje fuera de cuadro?
+   - ¿Alguna cara u **ojo** tapado (por el inserto, un texto, un brazo u otro personaje), cortado o personaje fuera de cuadro?
+   - **Trama fiel:** frase por frase, ¿lo que hace cada personaje en el cuadro es lo que dice la voz (quién hace qué, con qué objeto)? Si la voz dice «lanza su bota», ¿se ve la bota?
+   - **Portada:** ¿el título está centrado y limpio (nada detrás ni encima de las letras)?
    - **Ambiente:** ¿los colores, la hora, el clima y los elementos gráficos son los del lugar y el momento que narra la voz?
    - **La voz manda:** frase por frase, escucha cada palabra: ¿cada cosa que dice se ve, con detalle (si dice «libros» hay una librería y caen; si dice «polvo» hay tormenta)? Mira también la secuencia de 6 instantes de las frases con animación para confirmar que se mueven. ¿Algún efecto quedó mal o no se entiende? Se quita o se rehace.
    - **Movimiento y luz:** ¿se ve un video vivo, como ref08 (alguien llega, cruza o sale; la cámara corta; el fondo tiene gente u objetos que se mueven)? ¿Algún cuadro se ve oscuro o gris? Mira la línea «luz media · saturación» que imprime `validar_frames.mjs` y los planos abiertos: el personaje de cuerpo entero con el lugar lleno.
@@ -255,7 +260,7 @@ Ningún video se genera sin « ambiente y personajes: ok » (§ 4 a c).
    - Anota la tabla de puntajes en `evaluacion.md` § Autoevaluación de cuadros (una línea por cuadro). **Un cuadro con menos de 8 se corrige** y se vuelve al paso 3. El promedio final va en la entrega.
 6. Recién entonces, el render: `construir.py <carpeta>` (repite la validación y renderiza).
 7. Si el render falla dos veces por una causa técnica, detente y di en qué paso falló.
-8. **Revisión del MP4 final:** saca un cuadro cada 2 s (`ffmpeg -i video.mp4 -vf "fps=1/2,scale=180:-1,tile=9x5" -frames:v 1 hoja.jpg`) y míralo. Busca lo que la validación por frase no ve: caras tapadas a mitad de plano, textos que se pisan en la transición, voz y subtítulo distintos. Si algo falla, corrige y vuelve a renderizar.
+8. **Revisión del MP4 final:** saca un cuadro cada 2 s (`ffmpeg -i video.mp4 -vf "fps=1/2,scale=180:-1,tile=9x5" -frames:v 1 hoja.jpg`) y míralo. Busca lo que la validación por frase no ve: caras u ojos tapados a mitad de plano, textos que se pisan en la transición, voz y subtítulo distintos. Si algo falla, corrige y vuelve a renderizar.
 9. Copia el MP4 a `videos tiktok/exportables/AAAA-MM-DD-titulo.mp4`. Las carpetas `proyecto/` y `frames/` no se suben a git (pesan); sí `guion.json`, `guion.txt` y `evaluacion.md`.
 
 ## 4 c. Empaque con yt-package y yt-seo
