@@ -170,14 +170,14 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco"}
+           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
-         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado"} | {f"salida{n}" for n in range(9)}
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
@@ -646,6 +646,7 @@ LUGAR_REGLAS = [
     (r"templo|monasterio|santuario", ("templo",), (), "el templo (lugar templo)"),
     (r"base militar|cuartel|campamento militar|\ben la base\b", ("base",), (), "la base (lugar base)"),
     (r"sótano", ("sotano",), (), "sotano"),
+    (r"\bba[ñn]os?\b|ba[ñn]era|inodoro|retrete|azulejos", ("bano",), (), "el baño (lugar bano: azulejos sucios, tubos, bañera e inodoro)"),
     (r"bosque", ("bosque",), (), "bosque"),
     (r"hospital|cl[ií]nica|quir[oó]fano|cirug", ("hospital",), (), "hospital"),
     (r"carretera|autopista", ("carretera",), (), "carretera"),
@@ -795,6 +796,37 @@ def revisar_ve(g, esc):
     return err
 
 
+# Trama fiel al guion (pedido del usuario, 21-12-2026): si la voz dice una acción, la acción se ve.
+# Raíz del verbo (sin tildes) -> qué movimiento de la escena la muestra.
+ACCIONES = [
+    (r"\b(camin(a|an|as|ar|ando|amos)|corre(n|s)?|correr|corriendo|huy(e|en|es|endo)|hui(r|mos)|escap(a|an|as|ar|ando)|"
+     r"entr(a|an|as|ar|ando)|sal(e|en|es|ir|iendo)|cruz(a|an|as|ar|ando)|avanz(a|an|as|ar|ando)|persigu(e|en|es|iendo)|"
+     r"regres(a|an|as|ar)|vuelv(e|en|es)|sub(e|en|es|ir)|baj(a|an|as|ar)|lleg(a|an|as|ar|ando)|se acerca(n|s)?)\b",
+     {"recorrido", "camina"}, "alguien que entra, cruza, sale o camina (pj:caminar@-1.3~0 o caminar con < o >)"),
+    (r"\b(lanz(a|an|as|ar|ando)|tir(a|an|as|ar|ando)|atac(a|an|as|ar|ando)|cae(n|s)?|caer|explot(a|an|ar)|"
+     r"dispar(a|an|as|ar|ando)|golpe(a|an|as|ar)|estall(a|an|ar)|derrumb(a|an|ar)|rompe(n|s)?|romper)\b",
+     {"objeto", "temblor"}, "el objeto de la acción apareciendo en escena (prop@x+) o temblor en el golpe"),
+]
+
+
+def revisar_acciones(g, esc):
+    """Cada acción que dice la voz tiene su movimiento en la escena; si no, la imagen no cuenta la trama."""
+    err = []
+    for i, (f, e) in enumerate(zip(g["frases"], esc)):
+        if f.get("titulo") or i == len(g["frases"]) - 1:
+            continue  # la tarjeta del título y la pregunta final no narran acción
+        txt = _norm(f["texto"])
+        mov = set(movimientos(e)) | ({"temblor"} if e.get("temblor") else set())
+        for patron, sirve, como in ACCIONES:
+            m = re.search(patron, txt)
+            if m and re.search(r"\bsi\b", txt[:m.start()]):
+                continue  # condición o amenaza («si cuelgas, te dispara»): no es una acción que pase en la frase
+            if m and not (mov & sirve):
+                err.append(f"frase {i + 1}: la voz dice «{m.group(0)}» y la escena no lo muestra; agrega {como}")
+                break
+    return err
+
+
 def coherencia(g, esc):
     avisos, narrado = [], None  # narrado = (lugares, props, nombre, frase) del último lugar que dijo la voz
     ultima = len(g["frases"]) - 1
@@ -867,11 +899,13 @@ def construir_html(g, tiempos, total):
                          f'<div class="clave ajustar" data-max="{fs}" style="font-size:{fs}px">{e(clave)}</div></div>')
             if i > 0:
                 js.append(f'tl.fromTo("#p{i} .clave", {{scale: 1.5, opacity: 0, filter: "blur(14px)"}}, {{scale: 1, opacity: 1, filter: "blur(0px)", duration: .28, ease: "expo.out"}}, {a + .04});')
-        if f.get("kicker"):
+        if f.get("kicker") and not f.get("titulo"):  # la portada lleva solo el título
             clips.append(f'<div id="k{i}" class="clip kicker" data-start="{a}" data-duration="{dd}" data-track-index="2"><span>{e(f["kicker"])}</span></div>')
             if i > 0:
                 js.append(f'tl.from("#k{i} span", {{opacity: 0, y: -16, duration: .45, ease: "power3.out"}}, {a});')
-        ws = palabras(f["texto"], tiempos[i]["inicio"], tiempos[i]["fin"])
+        # Portada (pedido del usuario, 21-12-2026): el cuadro del título es el clip de portada, así que
+        # va centrado y limpio, sin subtítulos encima; la voz sigue sonando.
+        ws = [] if f.get("titulo") else palabras(f["texto"], tiempos[i]["inicio"], tiempos[i]["fin"])
         for gi in range(0, len(ws), 4):
             grupo = ws[gi:gi + 4]
             ga = round(grupo[0][1], 3)
@@ -914,9 +948,9 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #050505
 .clavebox, .tarjeta {{ position: absolute; inset: 0; }}
 .clave {{ position: absolute; left: 120px; width: 768px; top: 370px; height: 230px; display: flex; align-items: center; justify-content: center; text-align: center;
   font-family: "League Gothic"; line-height: .92; color: #fff; text-transform: uppercase; letter-spacing: .01em; text-shadow: 0 6px 0 rgba(0,0,0,.35), 0 10px 40px rgba(0,0,0,.7); }}
-.velo {{ position: absolute; inset: 0; background: radial-gradient(ellipse 80% 40% at 50% 46%, rgba(0,0,0,.25), rgba(0,0,0,.78)); }}
-.tbox {{ position: absolute; left: 120px; width: 768px; top: 560px; height: 560px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; }}
-.titulo {{ width: 768px; text-align: center; font-family: "League Gothic"; font-size: 168px; line-height: .92; color: var(--acento); text-shadow: 0 10px 40px rgba(0,0,0,.6); }}
+.velo {{ position: absolute; inset: 0; background: radial-gradient(ellipse 80% 40% at 50% 50%, rgba(0,0,0,.25), rgba(0,0,0,.78)); }}
+.tbox {{ position: absolute; left: 140px; width: 800px; top: 640px; height: 640px; padding-top: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; }}
+.titulo {{ width: 800px; text-align: center; font-family: "League Gothic"; font-size: 168px; line-height: .92; color: var(--acento); text-shadow: 0 10px 40px rgba(0,0,0,.6); }}
 .linea {{ display: block; white-space: nowrap; overflow: hidden; padding: 0 4px; }}
 .letra {{ display: inline-block; }}
 .ficha {{ text-align: center; white-space: nowrap; font-family: "Oswald"; font-weight: 500; font-size: 24px; letter-spacing: .16em; color: #fff; opacity: .9; }}
@@ -975,7 +1009,7 @@ function ajustar() {{
     const lim = el.classList.contains("clave") ? el.clientHeight : 9999;
     for (let k = 0; k < 40; k++) {{
       const ancho = Math.max(el.scrollWidth, ...[...el.querySelectorAll(".linea")].map((l) => l.scrollWidth));
-      if (ancho <= 768 && el.scrollHeight <= lim + 1) break;
+      if (ancho <= el.clientWidth + 1 && el.scrollHeight <= lim + 1) break;
       fs = Math.floor(fs * 0.95); el.style.fontSize = fs + "px";
     }}
   }}
@@ -1010,7 +1044,7 @@ def main():
     errores += revisar_firma(g, esc)
     errores += revisar_tratamiento(g, esc)
     em, am = revisar_movimiento(g, esc)
-    errores += em + revisar_ve(g, esc)
+    errores += em + revisar_ve(g, esc) + revisar_acciones(g, esc)
     for x in am:
         print("AVISO:", x)
     avisos = coherencia(g, esc)
