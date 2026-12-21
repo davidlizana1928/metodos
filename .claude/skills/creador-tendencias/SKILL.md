@@ -197,9 +197,15 @@ Carpeta del video: `videos tiktok/instrucciones/AAAA-MM-DD-titulo/` (es `<carpet
 ## 4 a. Validar el guion (obligatorio, antes del video)
 
 1. `python3 -I .claude/skills/creador-tendencias/validar_guion.py <carpeta>/guion.json`
-2. Revisa estructura y orden de la reseña, largo (195-470 palabras, objetivo 195-230; frases de 16 palabras o menos), repeticiones (frases parecidas, arranques iguales, palabras repetidas, claves o kickers repetidos), hilo (el «tú» no desaparece más de 3 frases, conectores, personajes del reparto, sin preguntas sueltas ni spoilers) e insertos (cantidad, ligados a su frase, sin tipo repetido seguido).
-3. Corrige y vuelve a correr hasta que diga `guion ok` (0 errores y 2 avisos como máximo). Al corregir, reescribe la frase desde el hilo; no la parches con sinónimos.
-4. `construir.py` corre el mismo validador y se detiene si el guion no pasa.
+2. **Primero, la coherencia de la trama** (pedido del usuario, 21-12-2026): el validador es ante todo un detector de incongruencias, porque la fluidez es lo que hace fácil de consumir el video. Marca con «incoherencia:»:
+   - **Saltos en el hilo:** una frase que no retoma nada de las 2 anteriores (ni nexo, ni palabra, ni «él/ella/eso…», ni el «tú»). Uno es aviso; 3 frenan el video.
+   - **Dos presentaciones del protagonista** («Eres un…» dos veces) y **reinicios** a mitad del video («todo empieza…», «esta es la historia de…»).
+   - **La hora que dice la voz contra la que se ve** (dice «de noche» y la escena es de día).
+   - **El reloj del plazo** que muestra algo que la voz no dijo, y **la pregunta final** que no vuelve al tema ni al comienzo.
+   - Lo demás que rompe la historia: frases que dicen lo mismo, preguntas sueltas, personajes que la voz nombra y no están en el reparto, el «tú» que desaparece, la promesa que el estribillo no paga, insertos que muestran algo que la frase no dice y spoilers. `construir.py` completa con la escena: lugar, acción y objeto que nombra la voz.
+3. Después, la estructura que sostiene esa fluidez: orden de la reseña, largo (195-470 palabras, objetivo 195-230; frases de 16 palabras o menos), repeticiones (frases parecidas, arranques iguales, palabras repetidas, claves o kickers repetidos), hilo (el «tú» no desaparece más de 3 frases, conectores, personajes del reparto, sin preguntas sueltas ni spoilers) e insertos (cantidad, ligados a su frase, sin tipo repetido seguido).
+4. Corrige y vuelve a correr hasta que diga `guion ok` (0 errores y 2 avisos como máximo). Al corregir, reescribe la frase desde el hilo; no la parches con sinónimos.
+5. `construir.py` corre el mismo validador y se detiene si el guion no pasa.
 
 ## 4 a b. Segunda validación (guía: `guion-pelicula`)
 
