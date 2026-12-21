@@ -29,8 +29,8 @@ guion.json (el reparto se define una vez; cada escena es una línea):
    {"texto": "...", "estribillo": true, "escena": "..."},          # clímax que paga la promesa, último tercio
    {"texto": "Y justo cuando…", "escena": "..."},
    {"texto": "Perdida: un thriller que te hace dudar de todos.", "titulo": true, "escena": "sala noche | esposa:parado:neutral | | general"},
-   {"texto": "Envíasela a quien confía ciegamente en su pareja.", "compartir": true, "escena": "..."},
-   {"texto": "Después de cinco años, ¿le creerías?", "clave": "¿LE CREERÍAS?", "escena": "..."}   # bucle con la frase 1
+   {"texto": "Después de cinco años, ¿le creerías?", "clave": "¿LE CREERÍAS?", "escena": "..."},   # bucle con la frase 1
+   {"texto": "Envíasela a quien confía ciegamente en su pareja.", "compartir": true, "escena": "..."}   # invitación a compartir, al final
  ]
 }
 Escena: "lugar [noche|dia|tarde] [lluvia|nieve] [extrasN] | rol:pose:emoción[@x[~x2]][<|>], ... | objeto[@x][+], ... | cámara[>cámara2] [temblor]"
@@ -60,8 +60,8 @@ SR = 48000
 W, H = 1080, 1920
 PANEL_Y, PANEL_H = 734, 452             # franja 2,39:1 centrada en la zona segura de TikTok
 PAUSA, PAUSA_SUSP = 0.12, 0.35
-COLA = 0.2                              # segundos de imagen después de la última frase (cierre de menos de 5 s tras el título)
-CIERRE_MAX = 5.0                        # segundos máximos desde que aparece el título hasta el final del video
+COLA = 0.2                              # segundos de imagen después de la última frase
+CIERRE_MAX = 8.0                        # segundos máximos desde el título hasta el final: título, pregunta y compartir
 
 ANIMOS = {  # bpm, acordes (midi de la fundamental, menor=1)
     "suspenso": (92, [(57, 1), (53, 0), (60, 0), (55, 0)]),
@@ -1140,7 +1140,7 @@ def main():
     cierre = total - tiempos[idx_t]["inicio"]
     print(f"cierre tras el título: {cierre:.1f} s (máximo {CIERRE_MAX:.0f})")
     if cierre > CIERRE_MAX and "--forzar" not in a:
-        sys.exit(f"ERROR: el cierre dura {cierre:.1f} s después del título; máximo {CIERRE_MAX:.0f}: acorta el título («Se trata de <título>.») o la pregunta final")
+        sys.exit(f"ERROR: el cierre dura {cierre:.1f} s después del título; máximo {CIERRE_MAX:.0f}: acorta el título («Se trata de <título>.»), la pregunta final o la invitación a compartir")
     musica(g.get("animo", "suspenso"), total, tiempos[idx_t]["inicio"], proy)
     for s in ("whoosh-cinematic.mp3", "impact-bass-1.mp3"):
         shutil.copy(SFX / s, proy / "assets" / s)

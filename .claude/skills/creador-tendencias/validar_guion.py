@@ -7,9 +7,10 @@
 Revisa:
 1. Estructura de la reseña (cambio del usuario, 12-12-2026), en orden:
    apertura → promesa → detonante → escaladas que enganchan → estribillo (clímax) → «Y justo cuando…» →
-   cierre para compartir → «Y justo cuando…» → título → pregunta final (cambio del usuario, 21-12-2026:
-   el cierre dura menos de 5 s tras el título; el título es solo «Se trata de <título>.» y la pregunta,
-   9 palabras o menos).
+   título → pregunta final → cierre para compartir (cambio del usuario, 21-12-2026: las 3 últimas frases
+   son el nombre de la película, la pregunta que genera conversación y la invitación a compartir; el
+   título es solo «Se trata de <título>.», la pregunta tiene 9 palabras o menos y el cierre dura 8 s o
+   menos tras el título).
    - Una sola apertura: «Imagina que…» solo puede ir en la frase 1 (nunca una segunda presentación).
    - Momentos (máximo 6): "momentos": [{"desde": 1, "nombre": "..."}, ...] en guion.json; cada momento
      después del primero abre con su consecuencia («Pero…», «El problema…», «Lo peor…», «Entonces…»).
@@ -21,7 +22,7 @@ Revisa:
      para que el video vuelva a empezar sin que se note; 2) «se trata»: «Se trata de <título>» y
      «Si fueras tú, ¿…?».
    - "promesa": true en una de las frases 1-4 (abre la pregunta grande) y "estribillo": true en el
-     último tercio, antes del corte (la paga sin spoiler). "compartir": true justo antes de «Y justo cuando…».
+     último tercio, antes del corte (la paga sin spoiler). "compartir": true en la última frase, después de la pregunta.
 2. Largo: 195-470 palabras (61-150 s; objetivo 195-230, 65-70 s); frases de 16 palabras o menos; cifra en la
    primera frase; sin pedir interacción a cambio de algo.
 3. Repeticiones: frases casi iguales, misma palabra de arranque seguida, palabras de contenido
@@ -140,12 +141,13 @@ def validar(g):
         if re.search(r"\bimagina que\b", low[i]):
             E.append(f"frase {i + 1}: segunda apertura («Imagina que…»): el video tiene una sola apertura, en la frase 1; sigue la misma historia sin volver a presentarla")
     comp = [i for i, f in enumerate(fr) if f.get("compartir")]
+    pq = n - 2 if fr[-1].get("compartir") else n - 1   # la pregunta final va justo antes de la invitación a compartir
     if len(comp) != 1:
-        E.append("debe haber exactamente una frase con \"compartir\": true (cierre para compartir, la penúltima)")
+        E.append("debe haber exactamente una frase con \"compartir\": true (la invitación a compartir, la última)")
     else:
         c = comp[0]
-        if c != n - 4:
-            E.append("la frase para compartir va justo antes de «Y justo cuando…» (después del título solo quedan 5 s: título y pregunta)")
+        if c != n - 1:
+            E.append("la invitación a compartir es la última frase: el video cierra con título → pregunta → compartir")
         if not COMPARTIR.search(low[c]):
             E.append(f"frase {c + 1}: el cierre para compartir va dirigido a alguien concreto («Envíasela a quien…», «Mándasela a ese amigo que…»)")
         if len(palabras(tx[c])) > 12:
@@ -156,16 +158,16 @@ def validar(g):
     else:
         t = tit[0]
         cierre = "se trata" if low[t].startswith("se trata de") else "bucle"
-        if t != n - 2:
-            E.append("la frase del título va justo antes de la pregunta final (penúltima): el cierre dura menos de 5 s tras el título")
+        if t != pq - 1:
+            E.append("la frase del título va justo antes de la pregunta final: el video cierra con título → pregunta → compartir")
         if cierre == "se trata" and len(palabras(tx[t])) > len(palabras(g.get("titulo", ""))) + 4:
             E.append(f"frase {t + 1}: el título va solo, «Se trata de <título>.»; el porqué de verla va en la descripción (cierre de menos de 5 s)")
         if titulo_pal and not (titulo_pal & {raiz(w) for w in palabras(tx[t])}):
             E.append(f"la frase del título ({t + 1}) debe decir el título de la obra")
-    if not low[-1].endswith("?"):
-        E.append("la última frase debe ser la pregunta final «¿…?»")
-    elif len(palabras(tx[-1])) > 9:
-        E.append(f"la pregunta final tiene {len(palabras(tx[-1]))} palabras; máximo 9 para cerrar en menos de 5 s tras el título")
+    if not low[pq].endswith("?"):
+        E.append("la pregunta final «¿…?» va entre el título y la invitación a compartir")
+    elif len(palabras(tx[pq])) > 9:
+        E.append(f"la pregunta final tiene {len(palabras(tx[pq]))} palabras; máximo 9 para que el cierre no se alargue")
     # momentos: una sola línea con máximo 6 momentos, cada uno abierto con su consecuencia
     mo = g.get("momentos")
     if not isinstance(mo, list) or not mo:
@@ -200,12 +202,12 @@ def validar(g):
             E.append("plazo: «tipo» es «reloj» o «foto»")
         if not pz.get("texto") or len(pz["texto"]) > 18:
             E.append("plazo: «texto» de 1 a 18 letras (la hora o lo que se acaba: «10:04 EL RAYO», «ANTES DE LAS 6»)")
-    if cierre == "se trata" and not low[-1].startswith("si fueras tú"):
-        E.append("con el cierre «Se trata de…» (opción 2), la última frase es «Si fueras tú, ¿…?»")
+    if cierre == "se trata" and not low[pq].startswith("si fueras tú"):
+        E.append("con el cierre «Se trata de…» (opción 2), la pregunta final es «Si fueras tú, ¿…?»")
     if cierre == "bucle":
         r0 = {raiz(w) for w in palabras(tx[0]) if w not in STOP and len(w) >= 4} - {"imagin"}
-        rf = {raiz(w) for w in palabras(tx[-1]) if w not in STOP and len(w) >= 4}
-        if not ((numeros(low[0]) - {0, 1}) & numeros(low[-1]) or (r0 & rf)):
+        rf = {raiz(w) for w in palabras(tx[pq]) if w not in STOP and len(w) >= 4}
+        if not ((numeros(low[0]) - {0, 1}) & numeros(low[pq]) or (r0 & rf)):
             E.append("cierre en bucle (opción 1): la pregunta final debe repetir la cifra o una palabra de la frase 1 para que el video vuelva a empezar sin que se note")
     prom = [i for i, f in enumerate(fr) if f.get("promesa")]
     estr = [i for i, f in enumerate(fr) if f.get("estribillo")]
@@ -312,14 +314,14 @@ def validar(g):
     # cada frase engancha con la siguiente: abre una pregunta o responde la anterior con un nexo
     racha = 0
     for i, t in enumerate(low):
-        if fr[i].get("titulo") or fr[i].get("compartir") or i == n - 1:
+        if fr[i].get("titulo") or fr[i].get("compartir") or i == pq:
             racha = 0
             continue
         racha = 0 if (CONECTORES.search(t) or ENGANCHE.search(t) or tx[i].rstrip().endswith(("…", ":"))) else racha + 1
         if racha == 3:
             A.append(f"frases {i - 1} a {i + 1} no abren ninguna pregunta (pero, hasta que, nadie, el problema…): cada frase debe dejar algo pendiente")
-    for i, t in enumerate(low[:-1]):
-        if i == 0 and apertura == "pregunta":
+    for i, t in enumerate(low):
+        if i == pq or (i == 0 and apertura == "pregunta"):
             continue
         if "?" in t and not fr[i].get("titulo"):
             E.append(f"frase {i + 1} es una pregunta suelta a mitad del relato: rompe el hilo (solo la última pregunta)")
@@ -344,7 +346,7 @@ def validar(g):
         tipo, dato = INS.parse(txt)
         for x in INS.errores(txt):
             E.append(f"frase {i + 1}: inserto {x}")
-        if fr[i].get("titulo") or fr[i].get("compartir") or i == n - 1:
+        if fr[i].get("titulo") or fr[i].get("compartir") or i == pq:
             E.append(f"frase {i + 1}: sin inserto en el título, en el cierre para compartir ni en la pregunta final")
         if tipos_prev and tipos_prev[0] == i - 1 and tipos_prev[1] == tipo:
             E.append(f"frases {i} y {i + 1}: el mismo tipo de inserto («{tipo}») seguido")

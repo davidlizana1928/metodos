@@ -354,16 +354,6 @@
    }
   },
   {
-   "texto": "Mándasela a ese amigo que siempre llega tarde a todo.",
-   "compartir": true,
-   "escena": "calle dia extras2 | marty:caminar:feliz@-1.2~-0.35> | reloj@0.8 | medio",
-   "ve": {
-    "amigo": "marty",
-    "tarde": "reloj",
-    "llega": "caminar"
-   }
-  },
-  {
    "texto": "Y justo cuando tu papá por fin se acerca a besarla en el baile…",
    "clave": "EL BAILE",
    "escena": "aula noche | papa:caminar:decidido@-1.2~-0.5>, mama:parado:feliz@0.6 | luces | medio>primer_plano",
@@ -387,6 +377,16 @@
     "nacer": "pensar",
     "volver": "maquina_tiempo",
     "arriesgarías": "decidido"
+   }
+  },
+  {
+   "texto": "Mándasela a ese amigo que siempre llega tarde a todo.",
+   "compartir": true,
+   "escena": "calle dia extras2 | marty:caminar:feliz@-1.2~-0.35> | reloj@0.8 | medio",
+   "ve": {
+    "amigo": "marty",
+    "tarde": "reloj",
+    "llega": "caminar"
    }
   }
  ],
