@@ -1,0 +1,395 @@
+{
+ "titulo": "Enlace mortal",
+ "anio": 2002,
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1e3a6e",
+  "b": "#ff3a3a",
+  "acento": "#ffd23a"
+ },
+ "reparto": {
+  "stu": "hombre pelo=corto colorPelo=negro piel=#f0d0b4 saco=#c8c2b2 ropa=#7a3a9a corbata=#5a2a7a pantalon=#c8c2b2 zapatos=#3a2a1a",
+  "esposa": "mujer pelo=largo colorPelo=rubio piel=#f4dcc8 ropa=#e8ecf4 pantalon=#3a4a6a",
+  "pam": "mujer pelo=largo colorPelo=castano piel=#f2d4bc ropa=#e86a8a pantalon=#2a2a3a",
+  "matón": "hombre pelo=corto colorPelo=negro piel=#6a4a32 saco=#c83a5a ropa=#1a1a1a pantalon=#1a1a1a sombrero=#1a1a1a escala=1.1",
+  "policia": "hombre pelo=corto colorPelo=negro piel=#5a3a26 saco=#3a3a42 corbata=#8a2a2a ropa=#ffffff pantalon=#3a3a42 placa escala=1.15"
+ },
+ "firma": {
+  "paleta": "amarillo de los taxis y letreros de la ciudad, azul del letrero del teléfono, rojo de la mira láser",
+  "lugares": [
+   "ciudad",
+   "calle"
+  ],
+  "personajes": [
+   "stu",
+   "policia",
+   "esposa",
+   "matón"
+  ],
+  "objetos": [
+   "telefono_publico",
+   "laser",
+   "patrulla"
+  ],
+  "escenas": [
+   {
+    "frase": 4,
+    "momento": "el teléfono público que suena justo después de colgar"
+   },
+   {
+    "frase": 8,
+    "momento": "el hombre que rompe el vidrio del teléfono"
+   },
+   {
+    "frase": 10,
+    "momento": "la policía rodeando el teléfono público"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "momento": "la llamada, las dos personas que no sobrevivieron, el disparo de prueba y la regla"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10
+    ],
+    "momento": "el hombre que rompe el vidrio, el sí sin pensar y la policía que lo cree culpable"
+   },
+   {
+    "frases": [
+     11,
+     12,
+     13
+    ],
+    "momento": "la pistola sobre el teléfono, el capitán que negocia y la confesión frente a la esposa"
+   }
+  ],
+  "tema": "si serías capaz de confesar tus mentiras frente a todos para salvar tu vida",
+  "spoilers": [
+   "que la esposa escucha a escondidas por el celular",
+   "quién es el francotirador y el cuerpo que encuentra la policía",
+   "la bala de goma",
+   "el final en la ambulancia"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un publicista arrogante y mentiroso de Nueva York usa un teléfono público de Times Square para llamar a una clienta con la que planea engañar a su esposa. Rechaza de mala manera a un repartidor de pizza. Al colgar, el teléfono suena: un hombre que sabe su nombre le dice que no salga, que ya probó a dos personas antes y ninguna sobrevivió, y dispara con un rifle con silenciador para demostrarlo.",
+    "Acto 2: unas mujeres exigen usar el teléfono; un proxeneta rompe el vidrio y lo golpea. La voz ofrece 'hacer que pare', él acepta sin pensar y el francotirador lo mata. Las mujeres lo culpan y llega la policía con el capitán Ramey, que negocia; la voz le muestra una pistola puesta sobre el techo del teléfono. Llegan su esposa y la otra mujer y la voz exige que confiese la verdad.",
+    "Acto 3 y final (uso interno, nunca en la voz): con el celular deja que su esposa escuche la conversación y ella avisa al capitán; confiesa ante todos que su vida es una mentira; la policía rastrea la llamada a un edificio cercano. Cuando la voz amenaza a su esposa, sale con la pistola pidiendo que le disparen a él; la policía le dispara una bala de goma. En el edificio encuentran el rifle y el cadáver del repartidor de pizza. En la ambulancia, el verdadero francotirador pasa a su lado y se va."
+   ],
+   "hitos": [
+    {
+     "hito": "el mentiroso y la llamada a la otra mujer",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "la llamada, las dos personas y el disparo de prueba",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "el vidrio roto y el sí sin pensar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "la policía, la pistola y el capitán",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "la esposa y la exigencia de confesar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "la policía rastrea la llamada",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "la bala de goma y el cuerpo del repartidor",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el francotirador en la ambulancia",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "stu": "El publicista: traje claro caro, camisa morada, peinado perfecto, siempre al teléfono y mintiendo.",
+    "esposa": "Su esposa: rubia, de blusa clara, que llega asustada a la esquina.",
+    "pam": "La otra mujer: castaña, joven, de blusa rosada.",
+    "matón": "El hombre que exige el teléfono: saco fucsia, camisa negra y sombrero negro.",
+    "policia": "El capitán de policía: grande, sereno, de saco gris, corbata granate y placa, que negocia con calma."
+   },
+   "palabras_spoiler": [
+    "repartidor",
+    "pizza",
+    "bala de goma",
+    "ambulancia",
+    "celular"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Phone_Booth_(film)",
+    "https://es.wikipedia.org/wiki/Phone_Booth"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso"
+   ],
+   "tono": "suspenso en tiempo real en un solo lugar: la esquina llena de gente de día, el punto rojo que no se va, acercamientos y temblor en cada disparo",
+   "gancho": "yt-script",
+   "por_que": "todo pasa en una esquina y en tiempo real: la tensión crece porque él no puede moverse ni colgar"
+  },
+  "ambiente": {
+   "ciudad": {
+    "luz": "día de ciudad y tarde que cae",
+    "clima": "despejado",
+    "color": "edificios, letreros amarillos y el azul del teléfono"
+   },
+   "calle": {
+    "luz": "día de barrio",
+    "clima": "despejado",
+    "color": "casas y luces"
+   }
+  },
+  "caracterizacion": {
+   "stu": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "traje claro y camisa morada dentro del teléfono público, con el punto rojo encima"
+   },
+   "policia": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "saco gris y placa junto a las patrullas"
+   },
+   "esposa": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "blusa clara y pelo rubio suelto, llegando asustada a la esquina"
+   },
+   "matón": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "saco fucsia y sombrero, golpeando el vidrio"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que contestas un teléfono público, y si cuelgas, un francotirador te dispara.",
+   "clave": "SI CUELGAS…",
+   "promesa": true,
+   "inserto": "dato SI CUELGAS",
+   "escena": "ciudad dia extras3 | stu:telefono:miedo@-0.35 | telefono_publico@-0.35, laser@-0.35 | general>primer_plano",
+   "ve": {
+    "teléfono": "telefono_publico",
+    "francotirador": "laser",
+    "cuelgas": "inserto"
+   }
+  },
+  {
+   "texto": "Eres un publicista que miente a todos, y nadie lo sabe, ni tu esposa en casa.",
+   "clave": "EL MENTIROSO",
+   "escena": "calle dia | stu:caminar:feliz@-1.3~-0.35>, esposa:parado:feliz@0.6< | luces | lateral",
+   "ve": {
+    "publicista": "stu",
+    "esposa": "esposa",
+    "casa": "calle"
+   }
+  },
+  {
+   "texto": "En plena ciudad, usas un teléfono público para llamar a otra mujer.",
+   "clave": "LA OTRA",
+   "escena": "ciudad dia extras2 | stu:telefono:feliz@-0.35, pam:telefono:feliz@1.2 | telefono_publico@-0.35 | medio",
+   "ve": {
+    "teléfono": "telefono_publico",
+    "mujer": "pam",
+    "ciudad": "ciudad"
+   }
+  },
+  {
+   "texto": "Pero al colgar, el teléfono suena, y una voz sabe tu nombre.",
+   "clave": "SABE TU NOMBRE",
+   "kicker": "EL DETONANTE",
+   "escena": "ciudad dia | stu:telefono:sorpresa@-0.35 | telefono_publico@-0.35, laser@-0.35 | acercar",
+   "ve": {
+    "teléfono": "telefono_publico",
+    "voz": "laser",
+    "nombre": "sorpresa"
+   }
+  },
+  {
+   "texto": "Te cuenta que ya probó a dos personas antes que tú, y ninguna sobrevivió.",
+   "clave": "DOS ANTES QUE TÚ",
+   "inserto": "dato DOS PERSONAS",
+   "escena": "ciudad dia | stu:telefono:miedo@-0.35 | telefono_publico@-0.35, laser@-0.35 | contrapicado",
+   "ve": {
+    "personas": "inserto",
+    "sobrevivió": "laser",
+    "cuenta": "telefono"
+   }
+  },
+  {
+   "texto": "Para probarlo, dispara con silenciador a pocos metros de ti.",
+   "clave": "UN DISPARO",
+   "escena": "ciudad dia extras3 | stu:miedo:miedo@-0.35 | telefono_publico@-0.35, laser@0.4 | general temblor",
+   "ve": {
+    "dispara": "laser",
+    "metros": "extras",
+    "silenciador": "miedo"
+   }
+  },
+  {
+   "texto": "Su regla: si sales o cuelgas, eres el siguiente, y nadie puede ayudarte.",
+   "clave": "LA REGLA",
+   "inserto": "lista SI SALES; SI CUELGAS",
+   "escena": "ciudad dia | stu:telefono:miedo@-0.35 | telefono_publico@-0.35, laser@-0.35 | medio",
+   "ve": {
+    "regla": "inserto",
+    "siguiente": "laser",
+    "cuelgas": "telefono"
+   }
+  },
+  {
+   "texto": "Entonces un hombre rompe el vidrio y te golpea para quitarte el aparato.",
+   "clave": "EL VIDRIO",
+   "escena": "ciudad dia extras2 | stu:miedo:miedo@-0.35, matón:pelear:enojo@1.3~0.5< | telefono_publico@-0.35, restos@0.2+ | lateral",
+   "ve": {
+    "vidrio": "restos",
+    "golpea": "pelear",
+    "hombre": "matón"
+   }
+  },
+  {
+   "texto": "La voz ofrece detenerlo, dices que sí sin pensar, y le dispara.",
+   "clave": "SÍ, SIN PENSAR",
+   "kicker": "EL PROBLEMA",
+   "escena": "ciudad dia extras2 | stu:sorpresa:miedo@-0.35, matón:miedo:miedo@0.6 | telefono_publico@-0.35, laser@0.6 | general>primer_plano temblor",
+   "ve": {
+    "voz": "laser",
+    "detenerlo": "matón",
+    "pensar": "sorpresa"
+   }
+  },
+  {
+   "texto": "Ahora la policía te rodea, convencida de que tú lo mataste.",
+   "clave": "EL CULPABLE",
+   "inserto": "titular TÚ LO MATASTE",
+   "escena": "ciudad dia extras3 | stu:telefono:miedo@-0.35, policia:caminar:decidido@-1.6~-1.05> | patrulla@1.2, telefono_publico@-0.35 | general",
+   "ve": {
+    "policía": "patrulla",
+    "rodea": "extras",
+    "mataste": "inserto"
+   }
+  },
+  {
+   "texto": "Lo peor: justo arriba de ti dejaron una pistola, y todos creen que es tuya.",
+   "clave": "LA PISTOLA",
+   "kicker": "LO PEOR",
+   "escena": "ciudad dia extras3 | stu:sorpresa:miedo@-0.35 | telefono_publico@-0.35, luces | picado",
+   "ve": {
+    "arriba": "telefono_publico",
+    "todos": "extras",
+    "pistola": "sorpresa"
+   }
+  },
+  {
+   "texto": "Un capitán intenta negociar, pero no puedes decirle con quién hablas.",
+   "clave": "EL CAPITÁN",
+   "escena": "ciudad dia | stu:telefono:miedo@-0.35, policia:senalar:neutral@0.65< | telefono_publico@-0.35, patrulla@1.4 | lateral",
+   "ve": {
+    "capitán": "policia",
+    "hablas": "telefono",
+    "negociar": "senalar"
+   }
+  },
+  {
+   "texto": "Tu esposa llega, y la voz exige que confieses todo, o te dispara.",
+   "clave": "CONFIESA",
+   "estribillo": true,
+   "inserto": "mensaje CONFIESA TODO",
+   "escena": "ciudad dia extras2 | stu:telefono:triste@-0.35, esposa:caminar:sorpresa@-1.6~-1.05> | telefono_publico@-0.35, laser@-0.35+ | medio",
+   "ve": {
+    "esposa": "esposa",
+    "confieses": "inserto",
+    "dispara": "laser"
+   }
+  },
+  {
+   "texto": "Y justo cuando la policía descubre de dónde viene la llamada…",
+   "clave": "LA LLAMADA",
+   "escena": "ciudad tarde extras2 | stu:telefono:sorpresa@-0.35, policia:caminar:decidido@1.5~0.6< | telefono_publico@-0.35, laser@-0.35 | general",
+   "ve": {
+    "policía": "policia",
+    "llamada": "telefono",
+    "descubre": "caminar"
+   }
+  },
+  {
+   "texto": "Se trata de Enlace mortal, el suspenso donde una sola llamada decide tu vida.",
+   "titulo": true,
+   "escena": "ciudad tarde | stu:parado:miedo@-1.1, policia:parado:decidido@1.1< | patrulla@1.6 | general"
+  },
+  {
+   "texto": "Compártelo con quien nunca contesta números desconocidos.",
+   "compartir": true,
+   "escena": "calle dia extras2 | esposa:telefono:feliz@-0.35, pam:caminar:feliz@1.4~0.6< | luces | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "números": "esposa",
+    "contesta": "pam"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿confesarías todas tus mentiras frente a todos para salvarte?",
+   "clave": "¿CONFESARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "ciudad tarde | stu:telefono:decidido@-0.35 | telefono_publico@-0.35, laser@-0.35 | general>primer_plano",
+   "ve": {
+    "mentiras": "stu",
+    "salvarte": "laser",
+    "confesarías": "telefono"
+   }
+  }
+ ]
+}
