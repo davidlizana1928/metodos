@@ -1,0 +1,398 @@
+{
+ "titulo": "El juego del miedo",
+ "anio": 2004,
+ "tipo": "película",
+ "animo": "terror",
+ "paleta": {
+  "a": "#2a3a1e",
+  "b": "#c8d48a",
+  "acento": "#ff3030"
+ },
+ "reparto": {
+  "doc": "hombre pelo=corto colorPelo=#a07a50 piel=#f2d4bc ropa=#f4f4f0 corbata=#5a6a8a pantalon=#4a4a52 zapatos=#1a1a1a",
+  "adam": "hombre pelo=corto colorPelo=#3a2a1a piel=#f0d0b4 barba ropa=#5a6a7a pantalon=#3a4a6a zapatos=#2a2a2a",
+  "poli": "hombre pelo=corto colorPelo=negro piel=#6a4a32 saco=#4a4a52 corbata=#8a2a2a ropa=#ffffff pantalon=#4a4a52 placa escala=1.1",
+  "cuerpo": "hombre pelo=corto colorPelo=gris piel=#e8d0c0 ropa=#3a3a40 pantalon=#2a2a30"
+ },
+ "firma": {
+  "paleta": "azulejos blancos sucios con manchas verdes, tubos oxidados y la luz verdosa que parpadea; el rojo de la luz de la grabadora",
+  "lugares": [
+   "bano",
+   "interrogatorio"
+  ],
+  "personajes": [
+   "doc",
+   "adam"
+  ],
+  "objetos": [
+   "cadena",
+   "sierra",
+   "grabadora",
+   "reloj"
+  ],
+  "escenas": [
+   {
+    "frase": 4,
+    "momento": "el cuerpo en medio del baño con el revólver y la grabadora"
+   },
+   {
+    "frase": 8,
+    "momento": "las dos sierras escondidas en el inodoro"
+   },
+   {
+    "frase": 14,
+    "momento": "el reloj de la pared que avanza hacia las seis"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     5,
+     6,
+     7
+    ],
+    "momento": "las cintas en los bolsillos y la orden de matar antes de las seis"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10
+    ],
+    "momento": "las sierras del inodoro que no cortan el metal y la regla que entiende el médico"
+   },
+   {
+    "frases": [
+     12,
+     13,
+     14
+    ],
+    "momento": "la cámara tras el espejo, el teléfono que solo recibe y el reloj"
+   }
+  ],
+  "tema": "hasta dónde llegarías por sobrevivir y salvar a los tuyos",
+  "spoilers": [
+   "quién vigila a la familia y qué pasa en la casa",
+   "lo que hace el médico con la sierra",
+   "quién es el cuerpo del medio",
+   "dónde estaba la llave y el final del juego"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un fotógrafo despierta en una bañera de un baño en ruinas, con el tobillo encadenado a un tubo. Al otro lado, encadenado igual, está un oncólogo. Entre ellos yace un cuerpo con un revólver y una grabadora de microcasete. Cada uno tiene una cinta: la del fotógrafo lo insta a sobrevivir; la del médico le ordena matar al fotógrafo antes de las seis o su familia morirá.",
+    "Acto 2: una pista lleva al fotógrafo a una bolsa con dos sierras dentro del inodoro. Intentan cortar las cadenas, pero la sierra del fotógrafo se rompe. El médico entiende que las sierras son para los pies y reconoce al captor: el asesino del rompecabezas, del que él fue sospechoso. En flashbacks se ven otros juegos y a un detective obsesionado con el caso. El médico encuentra dos cigarrillos, un encendedor y un celular que solo recibe llamadas; alguien los observa con una cámara escondida.",
+    "Acto 3 y final (uso interno, nunca en la voz): un enfermero que vigila a la familia intenta matarlas; la esposa se libera y el detective la salva. El médico, desesperado al oír disparos, se corta el pie y dispara al fotógrafo, que sobrevive y mata al enfermero. El médico sale arrastrándose. El cuerpo del medio se levanta: es el verdadero asesino. Revela que la llave se fue por el desagüe de la bañera y cierra la puerta, dejando al fotógrafo encerrado: el juego terminó."
+   ],
+   "hitos": [
+    {
+     "hito": "el despertar encadenados en el baño con el cuerpo en medio",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "las cintas y la orden de matar antes de las seis",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "las sierras en el inodoro que no cortan el metal",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "hito": "el médico reconoce el juego porque la policía lo interrogó",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "la cámara escondida y el teléfono que solo recibe",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "la hora límite y la llamada",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "lo que hace el médico con la sierra",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el cuerpo que se levanta y la llave en el desagüe",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "doc": "El médico oncólogo: pelo castaño claro, camisa blanca de cuello con corbata floja, sereno y calculador; quiere salvar a su familia.",
+    "adam": "El joven fotógrafo: pelo oscuro desordenado, barba de días, camiseta gris azulada; nervioso, grita y quiere salir vivo.",
+    "poli": "El detective que lo interrogó: saco gris, corbata granate y placa, que lo cree culpable de los crímenes.",
+    "cuerpo": "El cuerpo inmóvil en medio del baño, de ropa oscura y pelo gris, con un revólver y una grabadora en las manos."
+   },
+   "palabras_spoiler": [
+    "pie",
+    "desagüe",
+    "llave",
+    "enfermero",
+    "detective",
+    "se levanta"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Saw_(2004_film)",
+    "https://es.wikipedia.org/wiki/Saw_(película)"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "terror"
+   ],
+   "tono": "terror de encierro en un solo cuarto: luz verdosa que parpadea, picados y primeros planos, temblor en cada golpe y el reloj que no para",
+   "gancho": "yt-script",
+   "por_que": "todo pasa en un baño: la tensión viene de la regla, la cuenta regresiva y lo que no se ve"
+  },
+  "ambiente": {
+   "interrogatorio": {
+    "luz": "lámpara colgante sobre la mesa",
+    "clima": "sala cerrada",
+    "color": "paredes grises y mesa metálica"
+   },
+   "bano": {
+    "luz": "tubo fluorescente verdoso que parpadea",
+    "clima": "encierro húmedo y sin ventanas",
+    "color": "azulejos blancos sucios, manchas verdes y tubos oxidados"
+   }
+  },
+  "caracterizacion": {
+   "doc": {
+    "ambiente": "bano",
+    "rasgos_en_escena": "camisa blanca sucia y corbata floja, encadenado por el tobillo al tubo de la derecha"
+   },
+   "adam": {
+    "ambiente": "bano",
+    "rasgos_en_escena": "camiseta gris mojada y barba de días, encadenado al tubo junto a la bañera"
+   },
+   "cuerpo": {
+    "ambiente": "bano",
+    "rasgos_en_escena": "ropa oscura, boca abajo en el centro del piso con la grabadora al lado"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que despiertas encadenado en un baño, y debes matar antes de las seis.",
+   "clave": "ANTES DE LAS 6",
+   "promesa": true,
+   "inserto": "dato ANTES DE LAS SEIS",
+   "escena": "bano noche | doc:miedo:miedo@-0.35, adam:sorpresa:miedo@-1.4 | cadena@-0.35, reloj | general>primer_plano temblor",
+   "ve": {
+    "encadenado": "cadena",
+    "baño": "bano",
+    "seis": "reloj"
+   }
+  },
+  {
+   "texto": "Eres un médico respetado, y abres los ojos sobre un piso mugriento.",
+   "clave": "EL MÉDICO",
+   "escena": "bano noche | doc:acostado:sorpresa@0.6 | cadena@0.6+ | picado>primer_plano",
+   "ve": {
+    "médico": "doc",
+    "ojos": "sorpresa",
+    "piso": "acostado"
+   }
+  },
+  {
+   "texto": "Al otro lado, un joven fotógrafo grita, atado a un tubo, sin saber por qué.",
+   "clave": "EL OTRO",
+   "escena": "bano noche | adam:gritar:grito@-1.1~-0.75> | cadena@-0.75 | medio",
+   "ve": {
+    "fotógrafo": "adam",
+    "tubo": "cadena",
+    "grita": "gritar"
+   }
+  },
+  {
+   "texto": "Y entre ustedes, un cuerpo inmóvil sostiene un revólver y una grabadora.",
+   "clave": "EL CUERPO",
+   "escena": "bano noche | cuerpo:acostado:neutral@0, doc:miedo:miedo@0.75, adam:miedo:miedo@-0.75 | grabadora@-0.3+, cadena@0.75, cadena@-0.75 | picado",
+   "ve": {
+    "cuerpo": "cuerpo",
+    "grabadora": "grabadora",
+    "ustedes": "doc"
+   }
+  },
+  {
+   "texto": "Pero tú y él encuentran una cinta escondida en el bolsillo.",
+   "clave": "LA CINTA",
+   "kicker": "EL DETONANTE",
+   "escena": "bano noche | doc:pensar:sorpresa@1.0~0.6<, adam:parado:sorpresa@-0.6 | grabadora@0+, cadena@0.6, cadena@-0.6 | acercar",
+   "ve": {
+    "cinta": "grabadora",
+    "encuentra": "sorpresa",
+    "bolsillo": "pensar"
+   }
+  },
+  {
+   "texto": "La tuya ordena matar al fotógrafo antes de que den las seis.",
+   "clave": "MÁTALO",
+   "inserto": "mensaje MATAR AL FOTÓGRAFO",
+   "escena": "bano noche | doc:miedo:miedo@-0.35, adam:sorpresa:miedo@-1.4 | grabadora@0.3, reloj, cadena@-0.35 | general>primer_plano",
+   "ve": {
+    "ordena": "grabadora",
+    "fotógrafo": "adam",
+    "seis": "reloj"
+   }
+  },
+  {
+   "texto": "Si fallas, tu familia paga el precio, y nadie vendrá a ayudarte.",
+   "clave": "TU FAMILIA",
+   "escena": "bano noche | doc:parado:triste@0.4~0 | cadena@0 | primer_plano",
+   "ve": {
+    "familia": "triste",
+    "nadie": "cadena",
+    "fallas": "parado"
+   }
+  },
+  {
+   "texto": "Entonces, dentro del inodoro, el fotógrafo encuentra dos sierras.",
+   "clave": "DOS SIERRAS",
+   "escena": "bano noche | adam:agachado:sorpresa@-0.75, doc:senalar:decidido@0.75 | sierra@-0.4+, cadena@0.75, cadena@-0.75 | medio",
+   "ve": {
+    "inodoro": "bano",
+    "sierras": "sierra",
+    "encuentra": "agachado"
+   }
+  },
+  {
+   "texto": "Cortan con furia las cadenas, pero el metal resiste, y una sierra se quiebra.",
+   "clave": "NO CORTA",
+   "escena": "bano noche | doc:pelear:enojo@1.05~0.75<, adam:pelear:enojo@-1.05~-0.75> | sierra@0, cadena@0.75, cadena@-0.75 | general temblor",
+   "ve": {
+    "cadenas": "cadena",
+    "sierra": "sierra",
+    "furia": "pelear"
+   }
+  },
+  {
+   "texto": "Ahí entiendes la regla: esas sierras no fueron hechas para la cadena.",
+   "clave": "LA REGLA",
+   "kicker": "EL PROBLEMA",
+   "inserto": "lista NO ES PARA LA CADENA",
+   "escena": "bano noche | doc:pensar:miedo@-0.35 | sierra@0.3+, cadena@-0.35 | medio>primer_plano",
+   "ve": {
+    "regla": "inserto",
+    "sierras": "sierra",
+    "cadena": "cadena"
+   }
+  },
+  {
+   "texto": "Reconoces el juego, porque la policía una vez te interrogó por esos crímenes.",
+   "clave": "SOSPECHOSO",
+   "inserto": "titular TE INTERROGÓ",
+   "escena": "interrogatorio | doc:sentado:miedo@0.6, poli:senalar:enojo@-1.5~-0.6> | luces | primer_plano",
+   "ve": {
+    "policía": "poli",
+    "interrogó": "senalar",
+    "reconoces": "miedo"
+   }
+  },
+  {
+   "texto": "Lo peor: en el baño, alguien los observa con una cámara tras el espejo.",
+   "clave": "LOS OBSERVAN",
+   "kicker": "LO PEOR",
+   "escena": "bano noche | adam:caminar:sorpresa@-1.0~-0.6>, doc:miedo:miedo@0.6 | sombra@0.2+, cadena@0.6, cadena@-0.6 | contrapicado",
+   "ve": {
+    "espejo": "bano",
+    "cámara": "sombra",
+    "observa": "sorpresa"
+   }
+  },
+  {
+   "texto": "Hallas cigarrillos, un encendedor y un teléfono que solo recibe llamadas.",
+   "clave": "UN TELÉFONO",
+   "inserto": "lista CIGARRILLOS; ENCENDEDOR; TELÉFONO",
+   "escena": "bano noche | doc:telefono:sorpresa@-0.35 | cadena@-0.35, grabadora@0.4+ | acercar",
+   "ve": {
+    "teléfono": "telefono",
+    "cigarrillos": "inserto",
+    "llamadas": "telefono"
+   }
+  },
+  {
+   "texto": "Mientras, el reloj de la pared avanza, minuto a minuto, hacia las seis.",
+   "clave": "EL RELOJ",
+   "estribillo": true,
+   "escena": "bano noche | doc:caminar:miedo@1.1~0.75<, adam:miedo:miedo@-0.75 | reloj, cadena@0.75, cadena@-0.75 | picado temblor",
+   "ve": {
+    "reloj": "reloj",
+    "pared": "bano",
+    "minuto": "reloj"
+   }
+  },
+  {
+   "texto": "Y justo cuando las agujas marcan la hora, y el teléfono suena…",
+   "clave": "LA HORA",
+   "escena": "bano noche | doc:telefono:grito@0.75, adam:gritar:grito@-0.75 | reloj, cadena@0.75, cadena@-0.75 | general>primer_plano temblor",
+   "ve": {
+    "agujas": "reloj",
+    "teléfono": "telefono",
+    "suena": "gritar"
+   }
+  },
+  {
+   "texto": "Se trata de El juego del miedo, el terror donde sobrevivir cuesta muy caro.",
+   "titulo": true,
+   "escena": "bano noche | adam:parado:miedo@-1.1, doc:parado:miedo@1.1 | cadena@1.1, cadena@-1.1 | general"
+  },
+  {
+   "texto": "Compártelo con quien jura que escaparía de cualquier encierro.",
+   "compartir": true,
+   "escena": "bano noche | adam:caminar:decidido@-1.0~-0.6>, doc:senalar:decidido@0.6 | cadena@0.6, cadena@-0.6 | medio",
+   "ve": {
+    "escaparía": "cadena",
+    "encierro": "bano",
+    "jura": "senalar"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿matarías a un desconocido para salvar a tu familia?",
+   "clave": "¿LO MATARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "bano noche | doc:pensar:decidido@0.75, adam:miedo:miedo@-0.75 | cadena@0.75, cadena@-0.75 | general>primer_plano",
+   "ve": {
+    "desconocido": "adam",
+    "familia": "pensar",
+    "matarías": "decidido"
+   }
+  }
+ ]
+}
