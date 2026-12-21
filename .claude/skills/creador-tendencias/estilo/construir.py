@@ -177,7 +177,7 @@ EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", 
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
-         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota"} | {f"salida{n}" for n in range(9)}
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
@@ -818,6 +818,8 @@ def revisar_acciones(g, esc):
         mov = set(movimientos(e)) | ({"temblor"} if e.get("temblor") else set())
         for patron, sirve, como in ACCIONES:
             m = re.search(patron, txt)
+            if m and re.search(r"\bsi\b", txt[:m.start()]):
+                continue  # condición o amenaza («si cuelgas, te dispara»): no es una acción que pase en la frase
             if m and not (mov & sirve):
                 err.append(f"frase {i + 1}: la voz dice «{m.group(0)}» y la escena no lo muestra; agrega {como}")
                 break

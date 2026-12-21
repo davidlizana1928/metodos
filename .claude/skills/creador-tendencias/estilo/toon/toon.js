@@ -1008,6 +1008,14 @@ const PROPS = {
     + Ci(-80, -90, 46, "#fff", 'opacity=".45"') + Ci(0, 0, 254, "none", 'stroke="#cfe8ff" stroke-width="8" opacity=".8"')) },
   // ola gigante que se levanta detrás
   ola: { capa: "mid", f: (x) => `<g data-a="sube" data-b="" transform="translate(0,1100)">${Pa(`M${x - 1300},${PISO + 600} L${x - 1300},${PISO - 300} Q${x - 700},${PISO - 520} ${x - 200},${PISO - 1050} Q${x + 160},${PISO - 1420} ${x + 520},${PISO - 1180} Q${x + 300},${PISO - 1160} ${x + 250},${PISO - 980} Q${x + 620},${PISO - 520} ${x + 1300},${PISO - 340} L${x + 1300},${PISO + 600}Z`, grad([[0, "#4ab0e8"], [1, "#1a5a9a"]]), ol(8))}${Pa(`M${x - 200},${PISO - 1050} Q${x + 160},${PISO - 1420} ${x + 520},${PISO - 1180} Q${x + 300},${PISO - 1160} ${x + 250},${PISO - 980}`, "#f4fbff", ol(6))}${Array.from({ length: 6 }, (_, i) => Pa(`M${x - 900 + i * 300},${PISO - 300 - i * 90} q80,-40 160,0`, "none", 'stroke="#d8f0ff" stroke-width="10" stroke-linecap="round" opacity=".8"')).join("")}</g>` },
+  // teléfono público de esquina: marco metálico, vidrios celestes, letrero azul arriba y el aparato en el panel derecho
+  telefono_publico: { capa: "main", f: (x) => G(`translate(${x},${PISO})`,
+    R(-150, -640, 300, 640, "#bfe4f4", `opacity=".35"`) + R(-160, -660, 320, 24, "#5a6470", ol(5)) + R(-160, -660, 18, 660, "#5a6470", ol(4)) + R(142, -660, 18, 660, "#5a6470", ol(4))
+    + R(-160, -720, 320, 64, "#1e5ab4", `rx="8" ${ol(5)}`) + `<text x="0" y="-676" text-anchor="middle" font-family="Oswald" font-weight="600" font-size="40" fill="#fff" letter-spacing="4">TELÉFONO</text>`
+    + R(96, -470, 52, 120, "#3a3e44", `rx="6" ${ol(4)}`) + R(104, -456, 36, 40, "#9aa4ae") + Pa("M100,-350 Q70,-300 110,-260", "none", `stroke="${OL}" stroke-width="5"`)
+    + R(-160, -260, 320, 10, "#5a6470") + Li(-120, -620, -60, -380, "#fff", 6, 'opacity=".5"')) },
+  // mira láser del francotirador: línea roja que baja desde lo alto y un punto rojo que tiembla sobre el blanco (la amenaza invisible)
+  laser: { capa: "fore", f: (x) => `<g data-a="laser" data-b="" data-v="${x}">${Li(x + 900, PISO - 1500, x, PISO - 340, "#ff2a2a", 4, 'opacity=".55"')}${Ci(x, PISO - 340, 26, "#ff2a2a", 'opacity=".35"')}${Ci(x, PISO - 340, 11, "#ff3030")}</g>` },
   // bota lanzada: sale de x (la mano de quien lanza) y sale a la altura de la mano, sube por encima de los subtítulos y cae 500 px más adelante desde el 38 % de la frase (con «+» aparece justo antes); y rebota en el piso (alguien lanza un objeto para probar algo)
   bota: { capa: "main", f: (x) => `<g data-a="arco" data-b="translate(${x},${PISO - 380}) scale(1.5)" data-v="0" transform="translate(${x},${PISO - 380}) scale(1.5)">${Pa("M-30,-70 L14,-70 L14,-10 L52,4 Q62,14 56,26 L-34,26 Q-42,0 -30,-70Z", "#6a4428", ol(6))}${R(-36, 16, 96, 12, "#2a1a10", 'rx="5"')}${R(-28, -58, 40, 10, "#8a5e3a")}</g>` },
   // maleta junto al personaje
@@ -1177,6 +1185,7 @@ export function crearToon(svg, spec) {
       else if (a === "mira") { const k = +v, dx = Math.sin(lt * 1.3) * 9; el.setAttribute("transform", `translate(${dx},${Math.cos(lt * 0.9) * 4})`); }
       else if (a === "arco") { const t0 = p.pl.d * 0.38, ka = Math.min(1, Math.max(0, (lt - t0) / Math.max(0.8, p.pl.d * 0.5))), ax = lerp(-30, 330, ka), ay = lerp(0, 220, ka) - Math.sin(Math.PI * ka) * 300 + (ka >= 1 ? -Math.abs(Math.sin((lt - t0) * 9)) * 18 * Math.max(0, 1.6 - lt / p.pl.d) : 0);
         el.setAttribute("transform", `${el.dataset.b} translate(${ax.toFixed(1)},${ay.toFixed(1)}) rotate(${(ka * 540).toFixed(1)})`); }
+      else if (a === "laser") el.setAttribute("transform", `translate(${(Math.sin(lt * 1.7) * 26 + Math.sin(lt * 5.3) * 6).toFixed(1)},${(Math.cos(lt * 1.3) * 30 + Math.sin(lt * 4.1) * 5).toFixed(1)})`);
       else if (a === "huella") el.setAttribute("opacity", lt > 0.2 + v * 0.28 ? 1 : 0);
       else if (a === "barre") el.setAttribute("transform", `${el.dataset.b} translate(${Math.sin(lt * 1.6) * 180},${Math.cos(lt * 3.2) * 20})`);
       else if (a === "pop") { const kp = Math.min(1, Math.max(0, (lt - p.pl.d * 0.35) / 0.3)), sc = kp < 1 ? 0.2 + ease(kp) * 0.92 : 1; el.setAttribute("transform", `translate(${v},${PISO}) scale(${sc}) translate(${-v},${-PISO})`); el.setAttribute("opacity", kp > 0 ? 1 : 0); }
