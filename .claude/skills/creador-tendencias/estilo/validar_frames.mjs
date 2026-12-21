@@ -7,6 +7,8 @@
 // tarjeta del título) y mide:
 //   ERROR  texto cortado (título, palabra clave, subtítulos, insertos), texto fuera de la zona segura
 //          de TikTok, textos que se pisan, inserto que tapa una cara, cara del protagonista fuera de cuadro.
+//          Ojos tapados de CUALQUIER personaje (inserto, textos, brazos o cabezas), en 3 instantes por frase.
+//          Tarjeta del título descentrada o con subtítulos encima (es el cuadro de portada).
 //   AVISO  palabra clave o subtítulos sobre una cara, otro personaje casi fuera de cuadro, cabeza enorme.
 // Deja una captura por frase (fNN.png, con el número y el texto de la frase), contactos.jpg (hoja de
 // contactos para la revisión visual) e informe.json. Sale con 1 si hay errores.
@@ -89,9 +91,7 @@ function medirLuz(png) {
     return { y: v("YAVG"), sat: v("SATAVG") };
   } catch { return null; }
 }
-for (const [i, p] of planos.entries()) {
-  const t = p.titulo ? p.a + Math.min(p.d - 0.1, 1.5) : p.a + Math.min(p.d - 0.25, Math.max(0.95, p.d * 0.55));
-  const r = await page.evaluate(async ({ i, t }) => {
+const medir = (i, t) => page.evaluate(async ({ i, t }) => {
     for (const el of document.querySelectorAll("#root [data-start]")) {
       const s = +el.dataset.start, d = +el.dataset.duration;
       el.style.visibility = t >= s && t < s + d ? "" : "hidden";
@@ -109,6 +109,7 @@ for (const [i, p] of planos.entries()) {
       if (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1) o.cortes.push(`palabra clave «${el.textContent}» no cabe en su caja`);
     }
     for (const el of document.querySelectorAll(".kicker span")) if (vis(el)) o.textos.push({ k: "kicker", r: R(el), txt: el.textContent });
+    for (const el of document.querySelectorAll(".plazo .pz")) if (vis(el)) o.textos.push({ k: "plazo", r: R(el), txt: el.textContent });
     for (const el of document.querySelectorAll(".sub")) if (vis(el)) {
       for (const w of el.querySelectorAll(".w b")) o.textos.push({ k: "subtítulo", r: R(w), txt: w.textContent });
       const ws = [...el.querySelectorAll(".w")];  // medidas de layout (sin las transformaciones de la entrada)
@@ -130,21 +131,69 @@ for (const [i, p] of planos.entries()) {
     o.brazos = []; o.alas = [];
     if (pl) for (const g of [...pl.querySelectorAll(`g[id^="pl${i}pj"]`)].sort((x, y) => +x.id.split("pj")[1] - +y.id.split("pj")[1])) {  // orden de la lista (el DOM pone al protagonista al final)
       const c = g.querySelector(".cab"); if (c) o.caras.push(R(c));
+      (o.ojos ||= []).push([...g.querySelectorAll(".oI, .oD")].map(R));  // ojos (para el pedido «ningún ojo tapado»)
       o.brazos.push([...g.querySelectorAll(".cI, .cD")].map(R));  // antebrazos con la mano
       o.alas.push([...g.querySelectorAll(".ala > path")].map(R));  // hojas de alas (alas, alasMec)
     }
     return o;
   }, { i, t });
 
+// ── Ojos tapados (pedido del usuario, 21-12-2026: «muchos personajes tienen los ojos tapados»).
+// Revisa los ojos de TODOS los personajes, no solo del protagonista, en 3 instantes de la frase
+// (los personajes se mueven): ningún inserto, palabra clave, kicker, subtítulo, brazo ni cabeza de otro
+// personaje puede tapar más del 15 % de un ojo. Es error, no aviso.
+function ojosTapados(r, p, n, sale) {
+  const area = (b) => Math.max(0, b.w) * Math.max(0, b.h);
+  const inter = (a, b) => area({ w: Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x), h: Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y) });
+  const z = (q) => (q === 0 ? 1e9 : q);  // orden de dibujo: el protagonista va al frente
+  const textos = r.textos.filter((x) => ["clave", "kicker", "subtítulo", "título", "ficha", "plazo"].includes(x.k));
+  (r.ojos || []).forEach((os, k) => {
+    const rol = p.roles[k] || `personaje ${k + 1}`;
+    for (const o of os) {
+      const a = area(o) || 1;
+      const enCuadro = area({ w: Math.min(o.x + o.w, 1080) - Math.max(o.x, 0), h: Math.min(o.y + o.h, 1780) - Math.max(o.y, 0) }) / a;
+      if (enCuadro < 0.5) continue;  // fuera de cuadro: lo revisa la regla de caras
+      const tapa = (b, lim = 0.15) => inter(o, b) / a > lim;
+      let quien = null;
+      if (r.ins && tapa(r.ins)) quien = "el inserto";
+      for (const x of textos) if (!quien && tapa(x.r)) quien = x.k === "subtítulo" ? "los subtítulos" : `la ${x.k === "clave" ? "palabra clave" : x.k}`;
+      for (const [j, bs] of (r.brazos || []).entries()) for (const b of bs) if (!quien && tapa(b, 0.25)) quien = j === k ? "su propio brazo" : `el brazo de «${p.roles[j] || "otro"}»`;
+      for (const [j, c] of (r.caras || []).entries()) if (!quien && j !== k && z(j) > z(k) && tapa(c)) quien = `la cabeza de «${p.roles[j] || "otro"}»`;
+      if (quien) { sale(`frase ${n}: ${quien} tapa un ojo de «${rol}»: mueve el personaje (@x), cambia la cámara o la pose, o acorta el texto`); return; }
+    }
+  });
+}
+const vistos = new Set();
+for (const [i, p] of planos.entries()) {
+  const t = p.titulo ? p.a + Math.min(p.d - 0.1, 1.5) : p.a + Math.min(p.d - 0.25, Math.max(0.95, p.d * 0.55));
+  const r = await medir(i, t);
+  const errOjo = (m) => { if (!vistos.has(m)) { vistos.add(m); E.push(m); } };
+  ojosTapados(r, p, i + 1, errOjo);
+  if (!p.titulo) for (const f of [0.3, 0.85]) {
+    const tx = p.a + Math.max(0.35, Math.min(p.d - 0.15, p.d * f));
+    if (Math.abs(tx - t) > 0.2) ojosTapados(await medir(i, tx), p, i + 1, errOjo);
+  }
+  if (!p.titulo) await medir(i, t);  // vuelve al instante de la captura
+
   const n = i + 1, area = (b) => Math.max(0, b.w) * Math.max(0, b.h);
   const inter = (a, b) => area({ w: Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x), h: Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y) });
   const dentro = (b, x0, y0, x1, y1, tol = 6) => b.x >= x0 - tol && b.y >= y0 - tol && b.x + b.w <= x1 + tol && b.y + b.h <= y1 + tol;
   const err = (m) => E.push(`frase ${n}: ${m}`), av = (m) => A.push(`frase ${n}: ${m}`);
   r.cortes.forEach(err);
-  for (const x of r.textos) if (x.r.w > 0 && !dentro(x.r, 100, 280, 908, 1262)) err(`${x.k} «${x.txt.trim().slice(0, 30)}» sale de la zona segura (x ${Math.round(x.r.x)}-${Math.round(x.r.x + x.r.w)}, y ${Math.round(x.r.y)}-${Math.round(x.r.y + x.r.h)})`);
-  for (const l of r.letras) if (!dentro(l, 100, 280, 908, 1262)) { err("una letra del título queda fuera del cuadro"); break; }
+  const zonaX = p.titulo ? 980 : 908;  // la tarjeta del título va centrada en el cuadro (es la portada)
+  for (const x of r.textos) if (x.r.w > 0 && !dentro(x.r, 100, 280, zonaX, 1262)) err(`${x.k} «${x.txt.trim().slice(0, 30)}» sale de la zona segura (x ${Math.round(x.r.x)}-${Math.round(x.r.x + x.r.w)}, y ${Math.round(x.r.y)}-${Math.round(x.r.y + x.r.h)})`);
+  for (const l of r.letras) if (!dentro(l, 100, 280, zonaX, 1262)) { err("una letra del título queda fuera del cuadro"); break; }
+  // Portada (pedido del usuario, 21-12-2026): el título va lo más centrado posible en el cuadro.
+  if (p.titulo && r.letras.length) {
+    const x0 = Math.min(...r.letras.map((l) => l.x)), x1 = Math.max(...r.letras.map((l) => l.x + l.w));
+    const y0 = Math.min(...r.letras.map((l) => l.y)), y1 = Math.max(...r.letras.map((l) => l.y + l.h));
+    const dx = Math.round((x0 + x1) / 2 - 540), dy = Math.round((y0 + y1) / 2 - 960);
+    if (y1 - y0 < 110) err(`el título se ve chico (${Math.round(y1 - y0)} px de alto; mínimo 110): es la portada`);
+    if (Math.abs(dx) > 14 || Math.abs(dy) > 40) err(`el título no queda centrado (corrido ${dx} px en horizontal y ${dy} px en vertical; máximo 14 y 40): es el cuadro de portada`);
+    if (r.textos.some((x) => x.k === "subtítulo" || x.k === "clave" || x.k === "kicker" || x.k === "plazo")) err("la tarjeta del título lleva subtítulos, palabra clave, kicker o reloj: en la portada solo va el título y su ficha");
+  }
   const tipos = (k) => r.textos.filter((x) => x.k === k).map((x) => x.r);
-  for (const [k1, k2] of [["clave", "subtítulo"], ["kicker", "clave"], ["título", "subtítulo"], ["ficha", "subtítulo"]])
+  for (const [k1, k2] of [["clave", "subtítulo"], ["kicker", "clave"], ["plazo", "kicker"], ["plazo", "clave"], ["título", "subtítulo"], ["ficha", "subtítulo"]])
     for (const a of tipos(k1)) for (const b of tipos(k2)) if (inter(a, b) > 40) { err(`${k1} y ${k2} se pisan`); break; }
   if (r.ins) {
     if (!dentro(r.ins, 100, 280, 920, 1262, 12)) err("el inserto sale de la zona segura");
@@ -156,7 +205,7 @@ for (const [i, p] of planos.entries()) {
     const rol = p.roles[k] || `personaje ${k + 1}`;
     if (k === 0 && visible < 0.75 && p.camara !== "detalle") err(`la cara de «${rol}» (protagonista del plano) queda fuera de cuadro (${Math.round(visible * 100)} % visible)`);
     else if (k > 0 && visible < 0.4 && !["primer_plano", "medio"].includes(p.camara)) av(`«${rol}» casi fuera de cuadro`);
-    if (r.ins && inter(c, r.ins) / (area(c) || 1) > 0.12) (k === 0 ? err : av)(`el inserto tapa la cara de «${rol}»`);
+    if (r.ins && inter(c, r.ins) / (area(c) || 1) > 0.12) err(`el inserto tapa la cara de «${rol}»`);
     for (const [j, bs] of (r.brazos || []).entries()) if (j !== k) for (const b of bs)
       if (inter(c, b) / (area(c) || 1) > 0.1) { (k === 0 ? err : av)(`el brazo de «${p.roles[j] || "otro"}» cruza la cara de «${rol}»: cambia la pose o la posición`); break; }
     // Un ala dibujada después tapa la cara. Orden de dibujo: la lista, salvo el protagonista, que va al frente.

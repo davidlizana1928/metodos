@@ -1,6 +1,6 @@
 ---
 name: "adivina-pelicula"
-description: "Formato «Adivina la película» para la cuenta de cine en TikTok: produce 2 MP4 verticales con el motor Toon de cine de creador-tendencias (voz Alex, sin imágenes de la obra). Video 1: 5 pistas dibujadas con cronómetro y tictac hasta 0, cierre «¿La adivinaste? Te leo en comentarios». Video 2: «¡Sí! Se trata de…» y llamado al perfil, donde la reseña está en el video anclado. Solo para obras ya reseñadas en el canal. Usar al pedir «adivina la película», «acertijo de [obra]» o /adivina-pelicula <obra>."
+description: "Formato «Adivina la película» para la cuenta de cine en TikTok: produce 2 MP4 verticales con el motor Toon de cine de creador-tendencias (voz Alex, sin imágenes de la obra). Video 1: 5 pistas dibujadas con cronómetro y tictac hasta 0, cierre «¿La adivinaste? Te leo en comentarios». Video 2: «¡Sí! Se trata de…» y llamado al perfil, donde la reseña está en el video anclado. Solo para obras ya reseñadas en el canal. Incluye el formato trivia «¿Conocías [obra] de verdad?» (3-5 preguntas con reloj, respuesta y «¿Cuántas acertaste?»), sobre una película viral de la última semana. Usar al pedir «adivina la película», «acertijo de [obra]», «trivia», «¿conocías de verdad?» o /adivina-pelicula <obra>."
 ---
 
 # Adivina la película
@@ -10,7 +10,9 @@ Dos videos cortos que mandan tráfico nuevo a una **reseña que ya existe** en e
 - 🧩 **Video 1 · Acertijo (16–30 s):** 5 detalles clave dibujados, del más difícil al más fácil, **sin numerarlos** (ni «Pista uno:» en la voz ni «PISTA 1 DE 5» en pantalla), con un **cronómetro** que baja hasta 0 y suena (tictac, más rápido en los últimos 3 s, alarma al final). Cierra con «¿La adivinaste? Te leo en comentarios». **Nunca dice el título.**
 - ✅ **Video 2 · Respuesta (9–20 s):** asume que el espectador acertó: «¡Sííí! Se trata de…», un recuerdo de la premisa y «La reseña completa ya está en mi perfil, en el video anclado», con la tarjeta 📌 ANCLADO y una flecha hacia el perfil.
 
-Comando: `python3 -I .claude/skills/adivina-pelicula/construir_acertijo.py <carpeta>` lee `<carpeta>/acertijo.json` y deja `<carpeta>/acertijo.mp4` y `<carpeta>/respuesta.mp4`.
+- 🎮 **Trivia «¿Conocías [obra] de verdad?» (25–50 s, un solo video):** reto de fan, 3 a 5 preguntas con 3 opciones, un reloj de 3 s con tictac tras cada una, la respuesta con sonido de acierto y el cierre «¿Cuántas acertaste? Te leo en comentarios». Detalle en §6.
+
+Comando: `python3 -I .claude/skills/adivina-pelicula/construir_acertijo.py <carpeta>` lee `<carpeta>/acertijo.json` y deja `<carpeta>/acertijo.mp4` y `<carpeta>/respuesta.mp4` (o `<carpeta>/trivia.mp4` si el JSON trae `trivia`).
 
 ## 0. Reglas
 
@@ -85,3 +87,58 @@ Entrega en el chat, para **cada** video, en bloques de código separados: la **d
 ## 5. Respuestas a comentarios
 
 Cuando el usuario pida responder comentarios de un acertijo, usa `respuestas-comentarios.md`: respuestas por caso («primero», acierta, se equivoca, pide pista, después de la respuesta, críticas). Regla clave: **mientras no salga el Video 2, no se confirma ni se niega la película** en público. Entrega 2 o 3 opciones por comentario, variando las palabras, listas para copiar.
+
+## 6. Trivia «¿Conocías [obra] de verdad?»
+
+Formato tomado de reels que despegaron (12-2026). Lo que los movió:
+- 🎮 **El espectador juega como fan.** «¿La conocías de verdad?» lo reta, y responder es presumir.
+- 💬 **El comentario cuesta nada:** «4/4», «3 de 4», «Todas».
+- 🔁 **Hay que mirar hasta el final** para contar los aciertos.
+- 📅 **La obra está en la conversación de esa semana**, por un estreno, una secuela o un top.
+
+### 6.1 Repaso viral (obligatorio, rápido: máximo 3 fuentes)
+
+Antes de elegir la obra, revisa qué películas están virales **en los últimos 7 días**:
+1. 🎬 **Estrenos:** búsqueda web «estrenos cine Chile esta semana» y «taquilla fin de semana». Incluye los grandes estrenos de los próximos 14 días.
+2. 📺 **Streaming:** el top semanal de `top10.netflix.com` o `flixpatrol.com`.
+3. 📱 **Redes:** búsqueda de YouTube o TikTok con `yt-dlp` («trivia <película>», «trailer <película>»). Ordena por vistas de la última semana.
+
+Elige la obra con más ruido en esas fuentes. Si el ruido viene de un estreno que aún no se ve (por ejemplo, *Avengers: Doomsday* antes del 18-12-2026), la trivia es de la **película anterior de la saga** o de la obra del mismo universo que la gente repasa antes del estreno.
+
+Anota en `<carpeta>/tendencia.md`, en 3 a 6 líneas:
+- la fecha;
+- las fuentes con su enlace;
+- la obra elegida y por qué está viral ahora.
+
+### 6.2 Reglas de la trivia
+
+- 📌 **No exige reseña previa:** manda la conversación del momento, no el perfil. Si la obra ya está reseñada, agrega una última frase con `"perfil": true` («La reseña completa está en mi perfil, en el video anclado.»). Esa frase sí exige la reseña, y el constructor lo revisa.
+- 🔁 **Una trivia por obra:** `registro_acertijos.py buscar "trivia <obra>"` antes de empezar y `crear "trivia <obra>" "<URL>"` al publicar.
+- ✅ **Cada respuesta verificada** en 2 fuentes (IMDb, Wikipedia, la distribuidora). Si un dato es discutible, no se usa: un error se corrige en los comentarios y quita credibilidad.
+- 🎚️ **Dificultad en escalera:** la pregunta 1 la acierta casi todo el que vio la película. La última es para fans (cifra, detalle, premio). Así el puntaje varía y la gente lo comenta.
+- 🚫 **Las mismas reglas de §0:** dibujo toon, sin fotogramas ni nombres de actores o personajes («el guía», «el villano», «su compañero»). Nada de spoilers del final.
+- 🗣️ **La voz lee la pregunta y las 3 opciones**, y la pantalla las muestra en `clave` («¿LOBO, OSA O PUMA?»). Las cifras en la voz van en palabras.
+
+### 6.3 Estructura del JSON
+
+`acertijo.json` lleva `trivia` en lugar de `acertijo` y `respuesta`. Ejemplo completo: `ejemplos/trivia-el-renacido.json`.
+
+1. **Gancho:** «¿Conocías <obra> de verdad? Cuenta tus aciertos.», con `kicker` «¿LA CONOCÍAS DE VERDAD?» y `clave` «4 PREGUNTAS». Aquí **sí** se dice el título.
+2. **De 3 a 5 pares pregunta → respuesta:**
+   - Pregunta: `"pregunta": true`, frase con «¿…?» y las 3 opciones, `clave` con las opciones. `espera` es opcional: va de 2,5 a 4 s y por defecto son 3 s de reloj en silencio.
+   - Respuesta: la frase siguiente, con `"respuesta": true`, corta y con exclamación («¡Una osa gigante!»), `clave` con ✅.
+   - Sin numerar en la voz ni en el `kicker` («Pregunta uno»): el constructor lo rechaza.
+3. **Cierre:** «¿Cuántas acertaste? Te leo en comentarios.», con `clave` «¿CUÁNTAS DE 4?».
+4. **Perfil (opcional):** solo si la obra está reseñada (§6.2).
+
+La escena de cada respuesta muestra la respuesta dibujada (la osa, el abandono, el premio), no un fondo genérico.
+
+### 6.4 Producción y publicación
+
+1. Igual que §3: primero `--sin-render` y la revisión de `contactos.jpg`. Luego el render. Después, la hoja de cuadros del MP4: el reloj tiene que verse 3-2-1-0 en cada pregunta.
+2. Entrega `trivia.mp4` en el chat y cópialo a `videos tiktok/exportables/AAAA-MM-DD-obra-trivia.mp4`.
+3. Publicación, en bloques de código para copiar:
+   - **Descripción:** «¿Conocías <obra> de verdad? 🎬 4 preguntas, ¿cuántas acertaste? Comenta tu puntaje 👇». Agrega una línea que ligue la obra con lo viral («Antes del estreno de…»).
+   - **Hashtags (5), en el orden del canal:** `#fyp #<titulosinespacios> #movies #recommendations #trivia`.
+   - **Comentario fijado:** «¿Cuántas sacaste? Apuesto a que pocos sacan 4/4 👀». Se responde con una cifra.
+
