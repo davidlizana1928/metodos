@@ -60,3 +60,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 - 2026-12-21 · Hombres de negro (1997) · comedia de ciencia ficción · gancho «1.500» · 70,4 s · cuadros 8,6 · ejecución programada 3:46 · primera con la skill de ojos visibles y portada centrada
 - 2026-12-21 · Enlace mortal (2002) · suspenso de un solo lugar · gancho «si cuelgas, te dispara» · 68,8 s · cuadros 8,4 · ejecución programada 4:46 · objetos nuevos: teléfono público y mira láser
 - 2026-12-21 · El juego del miedo (2004) · terror de encierro · gancho «matar antes de las 6» · 72,0 s · cuadros 8,6 · ejecución programada 5:46 · lugar nuevo: baño en ruinas; objetos: cadena, sierra y grabadora
+- 2026-12-21 · Clayface (2026) · terror corporal · gancho cifra «una inyección te devuelve la cara… arcilla viva» · 63,8 s · cuadros 8,5 · pedido del usuario · objetos nuevos: cara de arcilla y jeringa de nanitos; laboratorio turquesa de noche
