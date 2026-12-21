@@ -300,6 +300,14 @@ La voz es la autoridad. Se escucha **cada palabra** y se retrata con el máximo 
 
 Si una obra necesita un lugar u objeto que no existe, se agrega en `toon/toon.js` (`LUG`, `PROPS`), se suma a las listas de `construir.py` (`LUGARES` y `LUGAR_REGLAS` con las palabras que lo nombran; si estaba en `SIN_DIBUJO`, se saca de ahí) y se anota aquí. El lugar nuevo se prueba con `--sin-render` y se mira su cuadro antes del render. Un inserto nuevo se agrega en `insertos.py` (`TIPOS` y su dibujo) y en la lista de arriba.
 
+- **Lugares y objetos agregados el 21-12-2026:** lugar `bano` (baño en ruinas: azulejos verdosos sucios, tubos oxidados, bañera, inodoro, espejo y tubo fluorescente que parpadea); objetos `cadena` (de la tubería al tobillo del personaje en x), `sierra` (dos sierras de arco en el piso), `grabadora` (microcasete con la luz roja), `maquina_tiempo` (auto plateado de puertas de ala de gaviota abiertas y bobina azul que chisporrotea), `maquina_88` (el mismo auto cruzando el cuadro y dejando dos estelas de fuego que siguen ardiendo: el icono en acción) y `torre_reloj` (torre del pueblo con el reloj detenido y el rayo en zigzag sobre la punta).
+
+## Objeto icónico y reloj del plazo (blow-up de *Volver al futuro*, 21-12-2026)
+
+- **Objeto icónico (`firma.icono`):** el objeto que define la obra, dibujado para ella. Los objetos genéricos del motor (`auto`, `cartel`, `reloj`, `pantalla`, `luces`…) no sirven como icono: si la voz dice «máquina del tiempo», va `maquina_tiempo` o `maquina_88`, no el auto del barrio; si dice «torre del reloj», va `torre_reloj`, no un inserto de expediente. Sale en la frase 1 en acción (en plano `general` para que se vea entero; un corte a `primer_plano` lo deja fuera) y vuelve en su momento cumbre.
+- **Reloj del plazo (`plazo`):** una píldora oscura arriba (x 290-790, y 286-364, la línea del kicker) con un reloj cuya aguja gira (`"tipo": "reloj"`) o una foto cuyas figuras se borran una a una (`"tipo": "foto"`), el texto («10:04 EL RAYO», «LA FOTO SE BORRA», 18 letras o menos) y una barra que se acaba hasta «Y justo cuando…». En el último cuarto el borde titila en rojo. No va en la tarjeta del título, ni junto a un kicker. `validar_frames.mjs` lo trata como texto: no puede tapar ojos ni pisar la palabra clave.
+- **Cierre:** `COLA` es de 0,2 s y `construir.py` mide desde el inicio del título hasta el final del video: máximo 5 s.
+
 ## Ambiente y caracterización (cada escenario tiene su propio clima)
 
 Pedido del usuario (10-12-2026), a partir de *Interestelar*: el video sacó la granja, las naves, el espacio y el cuarto de la hija, pero ninguno se vio **característico**. Un escenario recurrente de la obra se reconoce por su ambiente, no solo por el lugar.

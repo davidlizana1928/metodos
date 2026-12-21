@@ -897,6 +897,13 @@ function laberinto(x, y, r, tam = 300) {
   for (const m of muros) { const [i, j] = m.slice(1).split(",").map(Number); if (m[0] === "h" && j > 0) s += Li(x0 + i * c, y0 + j * c, x0 + (i + 1) * c, y0 + j * c, "#2a2020", 5); if (m[0] === "v" && i > 0) s += Li(x0 + i * c, y0 + j * c, x0 + i * c, y0 + (j + 1) * c, "#2a2020", 5); }
   return s + R(x0, y0, tam, tam, "none", `stroke="#2a2020" stroke-width="6"`);
 }
+const autoTiempo = () => El(0, 12, 420, 34, "#000", 'opacity=".4"')
+  + Pa("M-400,-40 L-400,-150 Q-380,-176 -260,-184 L-170,-262 L120,-262 L230,-184 Q370,-176 400,-130 L404,-40Z", grad([[0, "#eef2f6"], [0.5, "#b8c0ca"], [1, "#8a929c"]]), ol(7))
+  + Pa("M-160,-250 L-250,-188 L-30,-188 L-30,-250Z", "#3a4a5a", ol(4)) + Pa("M-10,-250 L-10,-188 L210,-188 L118,-250Z", "#3a4a5a", ol(4))
+  + Pa("M-160,-262 L-250,-400 L-60,-430 L-30,-262Z", "#c8d0d8", ol(5)) + Pa("M-10,-262 L40,-440 L230,-400 L118,-262Z", "#c8d0d8", ol(5))
+  + Array.from({ length: 6 }, (_, i) => Li(-390, -140 + i * 14, -300, -140 + i * 14, "#5a626c", 5)).join("")
+  + R(-330, -110, 660, 10, "#6a727c") + [-250, 250].map((cx) => Ci(cx, -36, 62, "#2a2a2e", ol(6)) + Ci(cx, -36, 28, "#9aa2ac", ol(4))).join("")
+  + `<g data-a="titila" data-b="" data-v="7">${Li(-60, -200, 80, -200, "#9af0ff", 8)}${luz(10, -200, 160, "#7ae8ff", 0.7)}</g>` + R(330, -170, 60, 24, "#ff4a2a", `rx="6" ${ol(3)}`);
 const PROPS = {
   casa_rodante: { capa: "main", f: (x) => El(x, PISO + 10, 440, 40, "#000", 'opacity=".35"') + G(`translate(${x},${PISO})`, R(-380, -360, 640, 310, "#d9ccb0", `rx="40" ${ol(7)}`) + R(-380, -230, 640, 44, "#8a5a3a") + R(220, -280, 160, 230, "#cfc0a2", `rx="34" ${ol(7)}`) + R(250, -258, 100, 90, "#2a3542", `rx="12" ${ol(5)}`)
     + R(-330, -330, 130, 80, "#6a5a30", ol(5)) + R(-170, -330, 130, 80, "#6a5a30", ol(5)) + R(0, -320, 90, 260, "#c4b490", ol(5)) + El(-250, -120, 50, 26, "#8a5a3a", 'opacity=".5"') + El(120, -300, 40, 20, "#8a5a3a", 'opacity=".45"')
@@ -1030,6 +1037,17 @@ const PROPS = {
   sierra: { capa: "main", f: (x) => G(`translate(${x},${PISO + 40})`, `<g data-a="titila" data-b="" data-v="1.5">${luz(0, 0, 180, "#fff6c8", 0.4)}</g>` + [0, 1].map((k) => G(`translate(${k * 60 - 30},${k * 50}) rotate(${-10 + k * 16})`, Pa("M-150,-50 L130,-50 L130,-90 L-150,-90", "none", `stroke="${OL}" stroke-width="14"`) + Pa("M-150,-50 L130,-50 L130,-90 L-150,-90", "none", 'stroke="#c0c4cc" stroke-width="7"') + R(-150, -58, 280, 16, "#e0e4ea", ol(3)) + Array.from({ length: 14 }, (_, i) => Pa(`M${-146 + i * 20},-42 l10,-8 l10,8`, "#8a9098")).join("") + R(130, -100, 50, 110, "#c83a2a", `rx="12" ${ol(5)}`))).join("")) },
   // grabadora de microcasete en el piso, con la cinta que gira y su luz roja encendida
   grabadora: { capa: "main", f: (x) => G(`translate(${x},${PISO + 10})`, R(-90, -70, 180, 110, "#2a2a30", `rx="12" ${ol(6)}`) + R(-70, -52, 140, 50, "#4a4a52", ol(3)) + `<g data-a="gira" data-b="" data-v="2">${Ci(-34, -27, 16, "#c8c8d0", ol(3))}${Li(-34, -40, -34, -14, OL, 3)}</g><g data-a="gira" data-b="" data-v="2">${Ci(34, -27, 16, "#c8c8d0", ol(3))}${Li(34, -40, 34, -14, OL, 3)}</g>` + Ci(64, 20, 9, "#ff3030", 'data-a="titila" data-v="3"') + Array.from({ length: 4 }, (_, i) => R(-70 + i * 30, 10, 22, 14, "#8a8a92", ol(2))).join("")) },
+  // máquina del tiempo: auto plateado bajo, de puertas de ala de gaviota abiertas, rejillas atrás y una bobina azul que chisporrotea (quieto)
+  maquina_tiempo: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, autoTiempo()) },
+  // la máquina a toda velocidad: cruza el cuadro de izquierda a derecha y deja dos estelas de fuego en el piso que siguen ardiendo (llega a la velocidad del salto)
+  maquina_88: { capa: "main", f: (x) => `<g data-a="m88" data-b="" data-v="${x}"><g class="fuego">${[0, 1].map((k) => R(x - 700, PISO - 8 + k * 40, 10, 30, "#ff6a10", `class="ft" rx="12" ${ol(3)}`) + R(x - 700, PISO + k * 40, 10, 12, "#ffe07a", 'class="ft" rx="6"')).join("")}<g data-a="titila" data-b="" data-v="8">${luz(x, PISO + 20, 520, "#ff8a2a", 0.55)}</g></g><g class="carro" transform="translate(${x - 700},${PISO})">${autoTiempo()}${[0, 1, 2].map((k) => Pa(`M${-420 - k * 30},${-120 + k * 30} l-${120 + k * 40},0`, "none", 'stroke="#bfe8ff" stroke-width="8" stroke-linecap="round" opacity=".7"')).join("")}</g></g>` },
+  // torre del reloj del pueblo: fachada con columnas, el gran reloj detenido y el rayo que cae en zigzag sobre la punta (siempre visible) y enciende el cielo
+  torre_reloj: { capa: "mid", f: (x) => G(`translate(${x},220)`, R(-360, 760, 720, 640, "#c8b89a", ol(7)) + Array.from({ length: 5 }, (_, i) => R(-300 + i * 140, 820, 60, 560, "#e4d8c0", ol(4))).join("") + Pa("M-400,770 L0,600 L400,770Z", "#b8a888", ol(6))
+      + R(-150, 260, 300, 360, "#d8ccb4", ol(7)) + Pa("M-170,270 L0,120 L170,270Z", "#8a5a3a", ol(6)) + Li(0, 120, 0, 40, OL, 6)
+      + Ci(0, 420, 118, "#f8f2e0", ol(7)) + Array.from({ length: 12 }, (_, i) => { const a = (i * Math.PI) / 6; return Li(Math.cos(a) * 92, 420 + Math.sin(a) * 92, Math.cos(a) * 106, 420 + Math.sin(a) * 106, OL, 6); }).join("")
+      + Li(0, 420, -52, 380, OL, 10) + Li(0, 420, 18, 330, OL, 7) + Ci(0, 420, 10, OL)
+      + `<g data-a="titila" data-b="" data-v="9">${luz(0, 80, 900, "#e8f0ff", 0.8)}</g>`
+      + ["M-330,-150 L-170,-40 L-230,-20 L-60,70 L-110,80 L0,120", "M-170,-40 L-120,-110"].map((d) => Pa(d, "none", 'stroke="#fff" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"') + Pa(d, "none", 'stroke="#8ac0ff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"')).join("")) },
   telefono_publico: { capa: "main", f: (x) => G(`translate(${x},${PISO})`,
     R(-150, -640, 300, 640, "#bfe4f4", `opacity=".35"`) + R(-160, -660, 320, 24, "#5a6470", ol(5)) + R(-160, -660, 18, 660, "#5a6470", ol(4)) + R(142, -660, 18, 660, "#5a6470", ol(4))
     + R(-160, -720, 320, 64, "#1e5ab4", `rx="8" ${ol(5)}`) + `<text x="0" y="-676" text-anchor="middle" font-family="Oswald" font-weight="600" font-size="40" fill="#fff" letter-spacing="4">TELÉFONO</text>`
@@ -1211,6 +1229,9 @@ export function crearToon(svg, spec) {
       else if (a === "mira") { const k = +v, dx = Math.sin(lt * 1.3) * 9; el.setAttribute("transform", `translate(${dx},${Math.cos(lt * 0.9) * 4})`); }
       else if (a === "arco") { const t0 = p.pl.d * 0.38, ka = Math.min(1, Math.max(0, (lt - t0) / Math.max(0.8, p.pl.d * 0.5))), ax = lerp(-30, 330, ka), ay = lerp(0, 220, ka) - Math.sin(Math.PI * ka) * 300 + (ka >= 1 ? -Math.abs(Math.sin((lt - t0) * 9)) * 18 * Math.max(0, 1.6 - lt / p.pl.d) : 0);
         el.setAttribute("transform", `${el.dataset.b} translate(${ax.toFixed(1)},${ay.toFixed(1)}) rotate(${(ka * 540).toFixed(1)})`); }
+      else if (a === "m88") { const k88 = Math.min(1, Math.max(0, (lt - p.pl.d * 0.12) / Math.max(0.9, p.pl.d * 0.55))), x0 = +v, cx = lerp(-700, 520, ease(k88));
+        el.querySelector(".carro").setAttribute("transform", `translate(${(x0 + cx).toFixed(1)},${PISO})`);
+        el.querySelectorAll(".ft").forEach((r) => r.setAttribute("width", Math.max(10, cx + 300).toFixed(1))); }
       else if (a === "laser") el.setAttribute("transform", `translate(${(Math.sin(lt * 1.7) * 26 + Math.sin(lt * 5.3) * 6).toFixed(1)},${(Math.cos(lt * 1.3) * 30 + Math.sin(lt * 4.1) * 5).toFixed(1)})`);
       else if (a === "huella") el.setAttribute("opacity", lt > 0.2 + v * 0.28 ? 1 : 0);
       else if (a === "barre") el.setAttribute("transform", `${el.dataset.b} translate(${Math.sin(lt * 1.6) * 180},${Math.cos(lt * 3.2) * 20})`);
