@@ -98,6 +98,7 @@ def voz(frases, d):
             run(["ffmpeg", "-v", "error", "-y", "-i", str(crudo), "-ar", str(SR), "-ac", "1", str(norm)])
         x, _ = sf.read(norm)
         pausa = PAUSA_SUSP if texto.endswith("…") else PAUSA
+        pausa = max(pausa, float(f.get("espera", 0)))  # silencio extra tras la frase (p. ej., tiempo para responder una trivia)
         tiempos.append({"inicio": t, "fin": t + len(x) / SR})
         piezas += [x, np.zeros(int(pausa * SR))]
         t += len(x) / SR + pausa
