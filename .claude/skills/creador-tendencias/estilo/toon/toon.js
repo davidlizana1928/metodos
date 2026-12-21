@@ -112,7 +112,7 @@ function oveja(o, P) {
   const cuerpo = bultos + El(0, -250, 160, 100, lana) + rizos + El(-40, -300, 60, 26, "#fff", 'opacity=".35"') + Ci(-185, -270, 30, lana, ol(5));
   const [cr, cy] = CEJAS[emo] || [0, 0];
   const ojo = (k, x) => {
-    const lid = emo === "triste" ? Pa(`M-22,-28 L22,-28 L22,${-8 + (x < 0 ? -8 : 8)} L-22,${-8 - (x < 0 ? -8 : 8)}Z`, cara) : (emo === "enojo" || emo === "decidido") ? Pa(`M-22,-28 L22,-28 L22,${-6 + (x < 0 ? 8 : -8)} L-22,${-6 - (x < 0 ? 8 : -8)}Z`, cara) : "";
+    const lid = emo === "triste" ? Pa(`M-22,-28 L22,-28 L22,${-15 + (x < 0 ? -4 : 4)} L-22,${-15 - (x < 0 ? -4 : 4)}Z`, cara) : (emo === "enojo" || emo === "decidido") ? Pa(`M-22,-28 L22,-28 L22,${-15 + (x < 0 ? 4 : -4)} L-22,${-15 - (x < 0 ? 4 : -4)}Z`, cara) : "";
     return `<g class="o${k}" data-b="translate(${x},-14)" transform="translate(${x},-14)">${El(0, 0, 21, 25, "#fff", ol(4))}<g class="pu">${Ci(2, 3, emo === "miedo" ? 7 : 11, "#1a1210")}${Ci(5, -2, 4, "#fff")}</g>${lid}</g>`;
   };
   const cuernos = o.cuernos ? [-1, 1].map((k) => Ci(k * 62, -46, 34, "none", `stroke="${OL}" stroke-width="26"`) + Ci(k * 62, -46, 34, "none", `stroke="${o.cuernos}" stroke-width="16"`) + Ci(k * 62, -46, 14, "none", `stroke="${osc(o.cuernos, 0.3)}" stroke-width="6"`)).join("") : "";
@@ -141,7 +141,7 @@ function oso(o, P) {
   const pD = `<g class="pD" data-b="translate(0,-170)" transform="translate(0,-170)">${leg(-80, osc(pel, 0.25))}${leg(120, osc(pel, 0.25))}</g>`;
   let mechones = ""; for (let i = 0; i < 9; i++) mechones += Pa(`M${-170 + i * 40},-330 l12,-22 l10,20`, "none", `stroke="${osc(pel, 0.3)}" stroke-width="5" stroke-linecap="round"`);
   const cuerpo = El(0, -260, 210, 120, pel, ol(7)) + El(-40, -345, 110, 60, pel, ol(6)) + El(-40, -300, 190, 90, pel) + mechones + El(-60, -320, 80, 22, cla(pel, 0.2), 'opacity=".4"');
-  const ojo = (k, x) => `<g class="o${k}" data-b="translate(${x},-20)" transform="translate(${x},-20)">${El(0, 0, 11, 12, fiero ? "#ffcf40" : "#fff", ol(3))}<g class="pu">${Ci(1, 2, 6, "#120c08")}</g>${fiero ? Pa(`M-14,-16 L14,${x < 0 ? -4 : -4} L14,-16Z`, pel) : ""}</g>`;
+  const ojo = (k, x) => `<g class="o${k}" data-b="translate(${x},-20)" transform="translate(${x},-20)">${El(0, 0, 11, 12, fiero ? "#ffcf40" : "#fff", ol(3))}<g class="pu">${Ci(1, 2, 6, "#120c08")}</g>${fiero ? Pa(`M-14,-16 L14,-10 L14,-16Z`, pel) : ""}</g>`;
   const oreja = (k) => Ci(k * 58, -78, 26, pel, ol(5)) + Ci(k * 58, -78, 13, osc(pel, 0.35));
   const dientes = [-18, -6, 6, 18].map((x) => Pa(`M${x - 5},52 L${x},66 L${x + 5},52Z`, "#fff", ol(2))).join("");
   const cabeza = `<g class="cab" data-b="translate(190,-300)" transform="translate(190,-300)">
@@ -216,8 +216,10 @@ export function personaje(o, P, sem) {
   const ojo = (k, x) => {
     const medio = emo === "enojo" || emo === "decidido", caido = emo === "triste";
     const s = x < 0 ? 1 : -1;
-    const lid = medio ? Pa(`M-32,-36 L32,-36 L32,${-10 + s * 8} L-32,${-10 - s * 8}Z`, piel) + Li(-28, -10 - s * 7, 28, -10 + s * 7, OL, 5)
-      : caido ? Pa(`M-32,-36 L32,-36 L32,${-6 - s * 10} L-32,${-6 + s * 10}Z`, piel) + Li(-28, -6 + s * 9, 28, -6 - s * 9, OL, 5) : "";
+    // Párpado de enojo, decidido o triste: baja solo hasta el borde de la pupila, nunca la tapa
+    // (pedido del usuario, 21-12-2026: «muchos personajes tienen los ojos tapados»). El gesto lo da la ceja.
+    const lid = medio ? Pa(`M-32,-36 L32,-36 L32,${-22 + s * 5} L-32,${-22 - s * 5}Z`, piel) + Li(-28, -22 - s * 4, 28, -22 + s * 4, OL, 5)
+      : caido ? Pa(`M-32,-36 L32,-36 L32,${-20 - s * 6} L-32,${-20 + s * 6}Z`, piel) + Li(-28, -20 + s * 5, 28, -20 - s * 5, OL, 5) : "";
     const pr = emo === "miedo" ? 9 : 14;
     if (o.brillo || robot) { const c = o.brillo || acento; return `<g class="o${k}" data-b="translate(${x},-122)" transform="translate(${x},-122)">${Ci(0, 0, 46, glow(c))}${El(0, 0, 27, robot ? 22 : 33, c, ol(5))}<g class="pu">${Ci(0, 0, 8, "#fff")}</g>${lid}</g>`; }
     return `<g class="o${k}" data-b="translate(${x},-122)" transform="translate(${x},-122)">${El(0, 0, 27, 33, "#fff", ol(5))}<g class="pu">${Ci(0, 4, pr, "#1a1210")}${Ci(4, -2, 5, "#fff")}</g>${lid}</g>`;
@@ -271,7 +273,7 @@ function pose(n, t) {
     case "correr": { const w = s(t * 11); Object.assign(p, { bob: -Math.abs(w) * 22, lI: Math.max(0, w) * 1.3, lD: Math.max(0, -w) * 1.3, hI: 25 + w * 30, cI: -95, hD: -25 + w * 30, cD: 95, tor: w * 3, vel: 420 }); break; }
     case "sentado": Object.assign(p, { bob: 150, lI: 1.25, lD: 1.25, hI: 14, cI: -40, hD: -14, cD: 40 }); break;
     case "senalar": Object.assign(p, { hD: -96 + s(t * 2) * 3, cD: 0, cab: 6 }); break;
-    case "sorpresa": Object.assign(p, { hI: 140, cI: -30, hD: -140, cD: 30, temb: 2 }); break;
+    case "sorpresa": Object.assign(p, { hI: 165, cI: -45, hD: -165, cD: 45, temb: 2 }); break;  // manos sobre la cabeza, sin cruzar los ojos
     case "miedo": Object.assign(p, { hI: 160, cI: 25, hD: -160, cD: -25, temb: 4, bob: 10 }); break;
     case "llorar": Object.assign(p, { hI: 150, cI: 75, hD: -150, cD: -75, cab: 8, bob: 16 + s(t * 9) * 4, lagr: true }); break;
     case "hablar": Object.assign(p, { hD: -30 + s(t * 3) * 14, cD: 70 + s(t * 4) * 22, hI: 12 + s(t * 2.3) * 6, habla: true }); break;
@@ -1006,6 +1008,8 @@ const PROPS = {
     + Ci(-80, -90, 46, "#fff", 'opacity=".45"') + Ci(0, 0, 254, "none", 'stroke="#cfe8ff" stroke-width="8" opacity=".8"')) },
   // ola gigante que se levanta detrás
   ola: { capa: "mid", f: (x) => `<g data-a="sube" data-b="" transform="translate(0,1100)">${Pa(`M${x - 1300},${PISO + 600} L${x - 1300},${PISO - 300} Q${x - 700},${PISO - 520} ${x - 200},${PISO - 1050} Q${x + 160},${PISO - 1420} ${x + 520},${PISO - 1180} Q${x + 300},${PISO - 1160} ${x + 250},${PISO - 980} Q${x + 620},${PISO - 520} ${x + 1300},${PISO - 340} L${x + 1300},${PISO + 600}Z`, grad([[0, "#4ab0e8"], [1, "#1a5a9a"]]), ol(8))}${Pa(`M${x - 200},${PISO - 1050} Q${x + 160},${PISO - 1420} ${x + 520},${PISO - 1180} Q${x + 300},${PISO - 1160} ${x + 250},${PISO - 980}`, "#f4fbff", ol(6))}${Array.from({ length: 6 }, (_, i) => Pa(`M${x - 900 + i * 300},${PISO - 300 - i * 90} q80,-40 160,0`, "none", 'stroke="#d8f0ff" stroke-width="10" stroke-linecap="round" opacity=".8"')).join("")}</g>` },
+  // bota lanzada: sale de x (la mano de quien lanza) y sale a la altura de la mano, sube por encima de los subtítulos y cae 500 px más adelante desde el 38 % de la frase (con «+» aparece justo antes); y rebota en el piso (alguien lanza un objeto para probar algo)
+  bota: { capa: "main", f: (x) => `<g data-a="arco" data-b="translate(${x},${PISO - 380}) scale(1.5)" data-v="0" transform="translate(${x},${PISO - 380}) scale(1.5)">${Pa("M-30,-70 L14,-70 L14,-10 L52,4 Q62,14 56,26 L-34,26 Q-42,0 -30,-70Z", "#6a4428", ol(6))}${R(-36, 16, 96, 12, "#2a1a10", 'rx="5"')}${R(-28, -58, 40, 10, "#8a5e3a")}</g>` },
   // maleta junto al personaje
   maleta: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, R(-110, -230, 220, 200, "#8a4a2a", `rx="18" ${ol(6)}`) + R(-45, -270, 90, 44, "none", `rx="14" stroke="${OL}" stroke-width="12"`) + R(-110, -150, 220, 18, "#5a2e1a") + R(-80, -238, 20, 216, "#c89a4a") + R(60, -238, 20, 216, "#c89a4a") + Ci(-70, -14, 14, OL) + Ci(70, -14, 14, OL)) },
   // fajos de billetes y billetes que caen
@@ -1129,7 +1133,7 @@ export function crearToon(svg, spec) {
       set(Q.cad, "", `translate(0,${ps.bob})`); set(Q.tor, "", `rotate(${ps.tor})`); set(Q.cab, "", `rotate(${ps.cab})`);
       set(Q.hI, "", `rotate(${ps.hI})`); set(Q.cI, "", `rotate(${ps.cI})`); set(Q.hD, "", `rotate(${ps.hD})`); set(Q.cD, "", `rotate(${ps.cD})`);
       set(Q.pI, "", `scale(1,${1 - 0.42 * Math.min(1.3, ps.lI)})`); set(Q.pD, "", `scale(1,${1 - 0.42 * Math.min(1.3, ps.lD)})`);
-      const parp = ((lt + n * 1.3) % 3.4) < 0.12 ? 0.12 : 1; set(Q.oI, "", `scale(1,${parp})`); set(Q.oD, "", `scale(1,${parp})`);
+      const parp = !p.pl.titulo && ((lt + n * 1.3) % 3.4) < 0.12 ? 0.12 : 1;  // en la portada nadie parpadea set(Q.oI, "", `scale(1,${parp})`); set(Q.oD, "", `scale(1,${parp})`);
       const mx = (ps.mira || Math.sin(lt * 0.6 + n) * 0.25) * 9; for (const u of q.pu) u.setAttribute("transform", `translate(${mx},0)`);
       const abre = ps.habla && Math.sin(lt * 17) > 0; if (Q.boca) Q.boca.style.display = abre ? "none" : ""; if (Q.bocaA) Q.bocaA.style.display = abre ? "" : "none";
       if (Q.lint) Q.lint.style.display = ps.lint ? "" : "none"; if (Q.tel) Q.tel.style.display = ps.tel ? "" : "none";
@@ -1176,6 +1180,8 @@ export function crearToon(svg, spec) {
       else if (a === "sube") el.setAttribute("transform", `translate(0,${lerp(1100, 0, ease(Math.min(1, lt / Math.max(0.8, p.pl.d * 0.5))))})`);
       else if (a === "gira") el.setAttribute("stroke-dashoffset", (-lt * 120 * v).toFixed(1));
       else if (a === "mira") { const k = +v, dx = Math.sin(lt * 1.3) * 9; el.setAttribute("transform", `translate(${dx},${Math.cos(lt * 0.9) * 4})`); }
+      else if (a === "arco") { const t0 = p.pl.d * 0.38, ka = Math.min(1, Math.max(0, (lt - t0) / Math.max(0.8, p.pl.d * 0.5))), ax = lerp(-30, 330, ka), ay = lerp(0, 220, ka) - Math.sin(Math.PI * ka) * 300 + (ka >= 1 ? -Math.abs(Math.sin((lt - t0) * 9)) * 18 * Math.max(0, 1.6 - lt / p.pl.d) : 0);
+        el.setAttribute("transform", `${el.dataset.b} translate(${ax.toFixed(1)},${ay.toFixed(1)}) rotate(${(ka * 540).toFixed(1)})`); }
       else if (a === "huella") el.setAttribute("opacity", lt > 0.2 + v * 0.28 ? 1 : 0);
       else if (a === "barre") el.setAttribute("transform", `${el.dataset.b} translate(${Math.sin(lt * 1.6) * 180},${Math.cos(lt * 3.2) * 20})`);
       else if (a === "pop") { const kp = Math.min(1, Math.max(0, (lt - p.pl.d * 0.35) / 0.3)), sc = kp < 1 ? 0.2 + ease(kp) * 0.92 : 1; el.setAttribute("transform", `translate(${v},${PISO}) scale(${sc}) translate(${-v},${-PISO})`); el.setAttribute("opacity", kp > 0 ? 1 : 0); }
