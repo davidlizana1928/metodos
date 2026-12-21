@@ -1,0 +1,443 @@
+{
+ "titulo": "Hombres de negro",
+ "anio": 1997,
+ "tipo": "película",
+ "animo": "comedia",
+ "paleta": {
+  "a": "#1e3a6e",
+  "b": "#38d07a",
+  "acento": "#ffd23a"
+ },
+ "reparto": {
+  "j": "hombre pelo=corto colorPelo=negro piel=#7a4a2c saco=#15151c corbata=#15151c ropa=#ffffff pantalon=#15151c zapatos=#0a0a0a aviador",
+  "policia": "hombre pelo=corto colorPelo=negro piel=#7a4a2c ropa=#2a4a9a pantalon=#1e2a4a placa gorra=#1e2a4a",
+  "k": "anciano pelo=corto colorPelo=gris piel=#e8c4a4 saco=#15151c corbata=#15151c ropa=#ffffff pantalon=#15151c zapatos=#0a0a0a aviador",
+  "laurel": "mujer pelo=largo colorPelo=rojo piel=#f4dcc8 ropa=#f6f6f2 pantalon=#5a6a8a lentes",
+  "alien": "hombre ficticio piel=#7ad06a antena=#38d07a un_ojo guantes=#2a8a4a emblema=#ffd23a forma=circulo ropa=#e8603a pantalon=#3a3a5a",
+  "bicho": "hombre ficticio piel=#a8a070 cicatriz colmillos antena=#6a5a2a botas=#3a2a1a ropa=#5a7ab0 pantalon=#3a4a6a sombrero=#8a6a3a escala=1.15"
+ },
+ "firma": {
+  "paleta": "negro de los trajes, verde de los extraterrestres, azul noche de la ciudad y blanco del cuartel",
+  "lugares": [
+   "ciudad",
+   "calle",
+   "aeropuerto",
+   "carretera",
+   "espacio",
+   "hospital"
+  ],
+  "personajes": [
+   "j",
+   "k",
+   "alien",
+   "bicho",
+   "laurel"
+  ],
+  "objetos": [
+   "pantalla",
+   "tierra",
+   "reloj",
+   "restos"
+  ],
+  "escenas": [
+   {
+    "frase": 2,
+    "momento": "el policía que persigue a un ladrón demasiado rápido por Nueva York"
+   },
+   {
+    "frase": 4,
+    "momento": "el destello que borra la memoria"
+   },
+   {
+    "frase": 7,
+    "momento": "el cuartel que parece aeropuerto, con llegadas de otras galaxias"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     2,
+     3,
+     4
+    ],
+    "momento": "la persecución, la advertencia en la azotea y el destello del agente de negro"
+   },
+   {
+    "frases": [
+     5,
+     6,
+     7
+    ],
+    "momento": "la prueba, el último traje y el cuartel con llegadas de otras galaxias"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "momento": "el bicho disfrazado de granjero, la galaxia diminuta y el ultimátum de la flota"
+   }
+  ],
+  "tema": "si la verdad se le puede contar a todos o si un secreto protege a la gente",
+  "spoilers": [
+   "que la galaxia está en el collar del gato y quién se lo queda",
+   "quién secuestra a la forense",
+   "la pelea final en el parque",
+   "quién se come al agente y cómo sale",
+   "que el compañero estaba entrenando a su reemplazo",
+   "el final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: los Hombres de negro, una agencia secreta, vigilan a los extraterrestres refugiados en la Tierra (unos 1.500, la mayoría en Manhattan) y borran la memoria de los testigos con el neuralizador. Un policía de Nueva York persigue a un sospechoso increíblemente rápido que, antes de saltar de una azotea, le dice que el mundo se acaba. El agente K lo interroga, lo neuraliza y lo cita; tras unas pruebas, lo recluta: se convierte en el agente J.",
+    "Acto 2: un Bicho cae en una granja, mata al granjero Edgar y usa su cuerpo como disfraz. Mata a dos extraterrestres, uno de ellos un príncipe arquiliano que protegía una galaxia diminuta. En la morgue, la forense Laurel Weaver oye 'la galaxia está en el cinturón de Orión'. Una nave arquiliana exige la galaxia o destruirá la Tierra y empieza la cuenta regresiva. J y el Bicho descubren que la galaxia cuelga del collar del gato Orión, que está con Laurel.",
+    "Acto 3 y final (uso interno, nunca en la voz): el Bicho secuestra a Laurel y huye hacia una nave escondida en los platillos de Flushing Meadows. K y J la derriban; el Bicho se come a K, que lo revienta desde dentro, y Laurel lo remata. Devuelven la galaxia. K revela que entrenaba a J para reemplazarlo; J lo neuraliza para que se retire y Laurel se une como agente L."
+   ],
+   "hitos": [
+    {
+     "hito": "la agencia secreta y los 1.500 extraterrestres",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "la persecución y la advertencia en la azotea",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "el neuralizador y el reclutamiento",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "el bicho que cae y se disfraza de granjero",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "la galaxia diminuta y el ultimátum",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "la forense que guarda la pista",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "el bicho encuentra la galaxia",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el secuestro y la pelea en el parque",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el retiro del compañero y la nueva agente",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "j": "El policía reclutado: joven, rápido, bromista, de traje negro, corbata negra, camisa blanca y lentes oscuros.",
+    "policia": "El mismo antes del reclutamiento: uniforme azul de policía de Nueva York, gorra y placa.",
+    "k": "El agente veterano: canoso, serio, de traje negro y lentes oscuros, con el aparato del destello.",
+    "alien": "Un extraterrestre disfrazado de persona: piel verde, un solo ojo, antena y guantes, siempre sonriente.",
+    "bicho": "El villano: un insecto gigante metido en el cuerpo de un granjero, con piel arrugada, colmillos, sombrero y botas.",
+    "laurel": "La forense: pelirroja, de bata blanca y lentes, curiosa y aburrida de los muertos comunes."
+   },
+   "palabras_spoiler": [
+    "gato",
+    "collar",
+    "se come",
+    "parque",
+    "retira",
+    "agente L"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Men_in_Black_(1997_film)",
+    "https://es.wikipedia.org/wiki/Men_in_Black_(pel%C3%ADcula)",
+    "https://www.imdb.com/title/tt0119654/quotes/"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "comedia",
+    "ciencia_ficcion"
+   ],
+   "tono": "comedia de ciencia ficción: el negro de los trajes contra el verde de los extraterrestres, cortes rápidos en los gags y destellos",
+   "gancho": "yt-script",
+   "por_que": "la gracia está en que lo extraordinario es rutina: extraterrestres en cada esquina y dos agentes de traje que lo tapan todo"
+  },
+  "ambiente": {
+   "ciudad": {
+    "luz": "día de Manhattan y noche de azoteas",
+    "clima": "despejado",
+    "color": "azul noche y ventanas amarillas"
+   },
+   "calle": {
+    "luz": "noche de persecución",
+    "clima": "despejado",
+    "color": "azul y luces de la calle"
+   },
+   "aeropuerto": {
+    "luz": "cuartel blanco y luminoso",
+    "clima": "interior",
+    "color": "blanco, gris y pantallas"
+   },
+   "carretera": {
+    "luz": "noche en el campo",
+    "clima": "despejado",
+    "color": "verde oscuro y fuego de la nave"
+   },
+   "espacio": {
+    "luz": "oscuridad con la Tierra",
+    "clima": "vacío",
+    "color": "negro y azul"
+   },
+   "hospital": {
+    "luz": "morgue fría",
+    "clima": "interior",
+    "color": "blanco verdoso"
+   }
+  },
+  "caracterizacion": {
+   "j": {
+    "ambiente": "aeropuerto",
+    "rasgos_en_escena": "traje negro, corbata negra y lentes oscuros desde que entra al cuartel"
+   },
+   "policia": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "uniforme azul de policía y gorra en la persecución"
+   },
+   "k": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "traje negro y lentes oscuros, con el aparato del destello"
+   },
+   "alien": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "piel verde y un solo ojo entre la gente"
+   },
+   "bicho": {
+    "ambiente": "carretera",
+    "rasgos_en_escena": "disfraz de granjero arrugado, con sombrero y botas, junto a la nave caída"
+   },
+   "laurel": {
+    "ambiente": "hospital",
+    "rasgos_en_escena": "bata blanca y lentes en la morgue"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que 1.500 extraterrestres viven escondidos en tu ciudad, disfrazados de personas.",
+   "clave": "1.500",
+   "promesa": true,
+   "inserto": "dato 1.500 ESCONDIDOS",
+   "escena": "ciudad dia extras3 | alien:caminar:feliz@-1.5~-0.25>, policia:sorpresa:sorpresa@-1.15 | luces | general",
+   "ve": {
+    "extraterrestres": "alien",
+    "ciudad": "ciudad",
+    "escondidos": "inserto"
+   }
+  },
+  {
+   "texto": "Eres un policía de Nueva York, pero el ladrón que persigues corre demasiado.",
+   "clave": "EL POLICÍA",
+   "escena": "ciudad noche | alien:correr:miedo@-0.9~1.7>, policia:correr:decidido@-1.8~0.1> | luces | lateral",
+   "ve": {
+    "policía": "policia",
+    "persigues": "correr",
+    "ladrón": "alien"
+   }
+  },
+  {
+   "texto": "En la azotea, antes de saltar, te advierte que el mundo se va a acabar.",
+   "clave": "EL FIN DEL MUNDO",
+   "escena": "ciudad noche | policia:sorpresa:miedo@-0.35, alien:senalar:feliz@0.6< | luces | contrapicado",
+   "ve": {
+    "azotea": "ciudad",
+    "advierte": "senalar",
+    "mundo": "sorpresa"
+   }
+  },
+  {
+   "texto": "Pero un agente de traje negro te borra la memoria con un destello.",
+   "clave": "EL DESTELLO",
+   "kicker": "EL DETONANTE",
+   "escena": "calle noche | policia:sorpresa:sorpresa@-0.35, k:linterna:neutral@1.4~0.55< | luces | general>primer_plano temblor",
+   "ve": {
+    "agente": "k",
+    "destello": "linterna",
+    "memoria": "sorpresa"
+   }
+  },
+  {
+   "texto": "Después te pone a prueba y te ofrece el último traje que usarás.",
+   "clave": "EL ÚLTIMO TRAJE",
+   "inserto": "documento AGENTE J",
+   "escena": "aeropuerto dia extras2 | j:parado:feliz@-0.1, k:parado:neutral@-1.05 | pantalla@1.3 | medio",
+   "ve": {
+    "traje": "j",
+    "prueba": "aeropuerto",
+    "último": "inserto"
+   }
+  },
+  {
+   "texto": "Tu nuevo trabajo es vigilar a cada extraterrestre que llega aquí.",
+   "clave": "VIGILAR",
+   "escena": "aeropuerto dia extras3 | j:caminar:sorpresa@-1.3~-0.35>, alien:caminar:feliz@1.5~0.6< | pantalla@1.3 | general",
+   "ve": {
+    "extraterrestre": "alien",
+    "llega": "caminar",
+    "vigilar": "pantalla"
+   }
+  },
+  {
+   "texto": "Su cuartel parece un aeropuerto, con llegadas desde otros planetas.",
+   "clave": "LLEGADAS",
+   "inserto": "lista LLEGADAS; OTROS PLANETAS",
+   "escena": "aeropuerto dia extras3 | j:sorpresa:sorpresa@-0.3 | pantalla@1.3, planeta@0.9 | medio",
+   "ve": {
+    "aeropuerto": "aeropuerto",
+    "llegadas": "pantalla",
+    "planetas": "inserto"
+   }
+  },
+  {
+   "texto": "Mientras tanto, algo cae del cielo en el campo, y un bicho se disfraza de granjero.",
+   "clave": "EL BICHO",
+   "kicker": "EL PROBLEMA",
+   "escena": "carretera noche | bicho:caminar:enojo@-1.3~-0.35> | restos@1.0+, maizal | general temblor",
+   "ve": {
+    "cae": "restos",
+    "campo": "maizal",
+    "bicho": "bicho"
+   }
+  },
+  {
+   "texto": "Busca una galaxia diminuta, tan poderosa que vale más que la Tierra.",
+   "clave": "LA GALAXIA",
+   "inserto": "dato GALAXIA DIMINUTA",
+   "escena": "espacio noche | bicho:parado:enojo@-0.1 | tierra@-1.0, planeta@-0.9 | picado",
+   "ve": {
+    "galaxia": "inserto",
+    "Tierra": "tierra",
+    "poderosa": "planeta"
+   }
+  },
+  {
+   "texto": "Lo peor: una flota exige esa galaxia, o destruirá tu planeta.",
+   "clave": "EL ULTIMÁTUM",
+   "kicker": "LO PEOR",
+   "inserto": "mensaje ENTREGUEN LA GALAXIA",
+   "escena": "espacio noche | j:miedo:miedo@-0.1, k:parado:decidido@-1.05 | tierra@-0.4, nubes | general>primer_plano temblor",
+   "ve": {
+    "flota": "nubes",
+    "planeta": "tierra",
+    "exige": "inserto"
+   }
+  },
+  {
+   "texto": "Entonces empieza la cuenta regresiva, y nadie en la ciudad lo sabe.",
+   "clave": "LA CUENTA REGRESIVA",
+   "escena": "ciudad noche extras3 | j:telefono:miedo@-0.35 | reloj@1.0, luces | general",
+   "ve": {
+    "regresiva": "reloj",
+    "ciudad": "ciudad",
+    "nadie": "extras"
+   }
+  },
+  {
+   "texto": "Quieres avisarle a la ciudad, pero tu compañero dice que la gente entraría en pánico.",
+   "clave": "EL SECRETO",
+   "estribillo": true,
+   "escena": "ciudad noche | j:senalar:enojo@-0.35, k:pensar:neutral@0.6< | luces | lateral",
+   "ve": {
+    "compañero": "k",
+    "avisarle": "senalar",
+    "pánico": "enojo"
+   }
+  },
+  {
+   "texto": "En el hospital, una forense que vio demasiado guarda la pista sin saberlo.",
+   "clave": "LA FORENSE",
+   "inserto": "documento LA PISTA",
+   "escena": "hospital noche | laurel:pensar:neutral@-0.1, j:caminar:sorpresa@-1.6~-1.05> | mesa@0.9 | medio",
+   "ve": {
+    "hospital": "hospital",
+    "forense": "laurel",
+    "pista": "inserto"
+   }
+  },
+  {
+   "texto": "Y justo cuando el bicho descubre dónde está escondida la galaxia…",
+   "clave": "LA PISTA",
+   "escena": "hospital noche | laurel:miedo:miedo@-0.35, bicho:caminar:enojo@1.5~0.55< | luces | general temblor",
+   "ve": {
+    "bicho": "bicho",
+    "descubre": "caminar",
+    "escondida": "miedo"
+   }
+  },
+  {
+   "texto": "Se trata de Hombres de negro, la comedia que te hará desconfiar de tu vecino.",
+   "titulo": true,
+   "escena": "ciudad noche | j:parado:decidido@-1.1, k:parado:neutral@1.1< | luces | general"
+  },
+  {
+   "texto": "Compártelo con quien jura que su vecino es de otro planeta.",
+   "compartir": true,
+   "escena": "calle dia extras2 | j:telefono:feliz@-0.35, alien:caminar:feliz@1.4~0.6< | planeta@1.0, luces | lateral",
+   "ve": {
+    "compártelo": "telefono",
+    "vecino": "alien",
+    "planeta": "planeta"
+   }
+  },
+  {
+   "texto": "Si fueras tú, ¿borrarías tu vida entera para proteger el secreto?",
+   "clave": "¿BORRARÍAS TU VIDA?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "ciudad tarde | j:pensar:decidido@-1.2~-0.35> | luces, nubes | general>primer_plano",
+   "ve": {
+    "vida": "j",
+    "secreto": "pensar",
+    "borrarías": "nubes"
+   }
+  }
+ ]
+}
