@@ -109,6 +109,7 @@ const medir = (i, t) => page.evaluate(async ({ i, t }) => {
       if (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1) o.cortes.push(`palabra clave «${el.textContent}» no cabe en su caja`);
     }
     for (const el of document.querySelectorAll(".kicker span")) if (vis(el)) o.textos.push({ k: "kicker", r: R(el), txt: el.textContent });
+    for (const el of document.querySelectorAll(".plazo .pz")) if (vis(el)) o.textos.push({ k: "plazo", r: R(el), txt: el.textContent });
     for (const el of document.querySelectorAll(".sub")) if (vis(el)) {
       for (const w of el.querySelectorAll(".w b")) o.textos.push({ k: "subtítulo", r: R(w), txt: w.textContent });
       const ws = [...el.querySelectorAll(".w")];  // medidas de layout (sin las transformaciones de la entrada)
@@ -145,7 +146,7 @@ function ojosTapados(r, p, n, sale) {
   const area = (b) => Math.max(0, b.w) * Math.max(0, b.h);
   const inter = (a, b) => area({ w: Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x), h: Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y) });
   const z = (q) => (q === 0 ? 1e9 : q);  // orden de dibujo: el protagonista va al frente
-  const textos = r.textos.filter((x) => ["clave", "kicker", "subtítulo", "título", "ficha"].includes(x.k));
+  const textos = r.textos.filter((x) => ["clave", "kicker", "subtítulo", "título", "ficha", "plazo"].includes(x.k));
   (r.ojos || []).forEach((os, k) => {
     const rol = p.roles[k] || `personaje ${k + 1}`;
     for (const o of os) {
@@ -189,10 +190,10 @@ for (const [i, p] of planos.entries()) {
     const dx = Math.round((x0 + x1) / 2 - 540), dy = Math.round((y0 + y1) / 2 - 960);
     if (y1 - y0 < 110) err(`el título se ve chico (${Math.round(y1 - y0)} px de alto; mínimo 110): es la portada`);
     if (Math.abs(dx) > 14 || Math.abs(dy) > 40) err(`el título no queda centrado (corrido ${dx} px en horizontal y ${dy} px en vertical; máximo 14 y 40): es el cuadro de portada`);
-    if (r.textos.some((x) => x.k === "subtítulo" || x.k === "clave" || x.k === "kicker")) err("la tarjeta del título lleva subtítulos, palabra clave o kicker: en la portada solo va el título y su ficha");
+    if (r.textos.some((x) => x.k === "subtítulo" || x.k === "clave" || x.k === "kicker" || x.k === "plazo")) err("la tarjeta del título lleva subtítulos, palabra clave, kicker o reloj: en la portada solo va el título y su ficha");
   }
   const tipos = (k) => r.textos.filter((x) => x.k === k).map((x) => x.r);
-  for (const [k1, k2] of [["clave", "subtítulo"], ["kicker", "clave"], ["título", "subtítulo"], ["ficha", "subtítulo"]])
+  for (const [k1, k2] of [["clave", "subtítulo"], ["kicker", "clave"], ["plazo", "kicker"], ["plazo", "clave"], ["título", "subtítulo"], ["ficha", "subtítulo"]])
     for (const a of tipos(k1)) for (const b of tipos(k2)) if (inter(a, b) > 40) { err(`${k1} y ${k2} se pisan`); break; }
   if (r.ins) {
     if (!dentro(r.ins, 100, 280, 920, 1262, 12)) err("el inserto sale de la zona segura");

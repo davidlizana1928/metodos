@@ -1,350 +1,108 @@
 {
- "titulo": "Prisioneros",
- "anio": 2013,
+ "titulo": "Volver al futuro",
+ "anio": 1985,
  "tipo": "película",
- "animo": "suspenso",
+ "animo": "accion",
  "paleta": {
-  "a": "#24506e",
-  "b": "#6b9aa6",
-  "acento": "#ffc94c"
+  "a": "#180f30",
+  "b": "#3a5ab0",
+  "acento": "#ff8a2a"
  },
- "frases": [
-  {
-   "texto": "Dos niñas salen a jugar bajo la lluvia… y nunca vuelven.",
-   "clave": "NUNCA VUELVEN",
-   "kicker": "DOS NIÑAS",
-   "escena": "calle tarde lluvia extras2 | hija:caminar:feliz@-1.3~-0.3 | cartel@-0.75 | general>acercar",
-   "inserto": "foto Nunca vuelven",
-   "ve": {
-    "niñas": "hija",
-    "lluvia": "lluvia",
-    "vuelven": "cartel"
-   }
-  },
-  {
-   "texto": "Imagina que una es tu hija, y tú cenas con tus vecinos.",
-   "clave": "DÍA DE FIESTA",
-   "escena": "comedor tarde | padre:hablar:feliz@-0.55, madre:parado:feliz@0.05, vecino:caminar:feliz@1.4~0.6, hija:sentado:feliz@0.6 | | general",
-   "ve": {
-    "cenas": "comedor",
-    "hija": "padre",
-    "vecinos": "vecino"
-   },
-   "kicker": "IMAGINA QUE…"
-  },
-  {
-   "texto": "Ríen y brindan, sin saber que una sola pista lo cambiará todo.",
-   "clave": "BRINDIS",
-   "escena": "comedor tarde | vecino:hablar:feliz@-0.5, vecina:parado:feliz@0.1, padre:parado:feliz@0.65 | | orbitar",
-   "ve": {
-    "brindan": "comedor",
-    "ríen": "vecino",
-    "pista": "padre"
-   },
-   "promesa": true
-  },
-  {
-   "texto": "Mientras tanto, tu hija y la niña de al lado salen a la calle.",
-   "clave": "AFUERA",
-   "escena": "calle tarde lluvia extras3 | hija:caminar:feliz@-0.35>, amiga:caminar:feliz@0.05> | casa_rodante@0.8 | lateral",
-   "ve": {
-    "hija": "hija",
-    "niña": "amiga",
-    "calle": "calle"
-   }
-  },
-  {
-   "texto": "Una hora después, ninguna de las dos ha vuelto.",
-   "clave": "UNA HORA",
-   "kicker": "DESAPARECIDAS",
-   "escena": "sala tarde | padre:buscar:miedo@-0.25, madre:miedo:miedo@0.4 | reloj@0+ | general>acercar",
-   "inserto": "contador 01:00:00",
-   "ve": {
-    "hora": "reloj",
-    "vuelto": "contador"
-   }
-  },
-  {
-   "texto": "Solo recuerdas una casa rodante vieja estacionada en la esquina.",
-   "clave": "LA CASA RODANTE",
-   "escena": "calle tarde lluvia | padre:correr:miedo@-1.3~-0.65 | casa_rodante@0.45 | lateral",
-   "inserto": "documento CASA RODANTE",
-   "ve": {
-    "casa": "casa_rodante",
-    "esquina": "calle"
-   }
-  },
-  {
-   "texto": "Esa noche, la policía detiene a su conductor.",
-   "clave": "EL CONDUCTOR",
-   "escena": "calle noche lluvia | detective:linterna:decidido@-0.5, sospechoso:miedo:miedo@0.3 | patrulla@0.95 | general",
-   "ve": {
-    "policía": "patrulla",
-    "detiene": "detective",
-    "noche": "noche"
-   }
-  },
-  {
-   "texto": "Pero no hay pruebas, así que lo dejan libre.",
-   "clave": "LIBRE",
-   "escena": "interrogatorio | detective:pensar:enojo@-0.45, sospechoso:sentado:neutral@0.35 | | detalle>medio",
-   "inserto": "dato 0 pruebas",
-   "ve": {
-    "pruebas": "dato",
-    "libre": "interrogatorio"
-   }
-  },
-  {
-   "texto": "Lo peor es que tú lo oyes decir algo que te hiela la sangre.",
-   "clave": "ÉL SABE ALGO",
-   "kicker": "LO PEOR",
-   "escena": "calle noche lluvia | padre:sorpresa:miedo@-0.4, sospechoso:caminar:neutral@1.4~0.4 | casa_rodante@0.9 | contrapicado",
-   "ve": {
-    "oyes": "padre",
-    "sangre": "noche",
-    "hiela": "miedo"
-   }
-  },
-  {
-   "texto": "Por eso dejas de esperar a la justicia.",
-   "clave": "SIN ESPERAR",
-   "escena": "comisaria | padre:gritar:grito@-0.35, detective:hablar:decidido@0.4 | | general>orbitar",
-   "ve": {
-    "justicia": "comisaria",
-    "esperar": "comisaria"
-   }
-  },
-  {
-   "texto": "Decides buscar la verdad con tus propias manos.",
-   "clave": "TUS MANOS",
-   "escena": "sotano | padre:pelear:enojo | puerta@0.6 | primer_plano temblor",
-   "ve": {
-    "buscar": "sotano",
-    "manos": "puerta"
-   }
-  },
-  {
-   "texto": "Pero tu vecino descubre lo que haces y empieza a dudar de ti.",
-   "clave": "DUDAS",
-   "escena": "sotano | vecino:caminar:miedo@-1.3~-0.4, padre:parado:enojo@0.4 | | general",
-   "inserto": "mensaje Vecino: ¿qué haces?",
-   "ve": {
-    "vecino": "vecino",
-    "dudar": "vecino",
-    "descubre": "vecino"
-   }
-  },
-  {
-   "texto": "En casa, tu esposa ya no sale de la cama, pero nadie se rinde.",
-   "clave": "SIN FUERZAS",
-   "escena": "dormitorio noche | madre:acostado:triste@0.05 | cama@0.05 | general>medio",
-   "ve": {
-    "esposa": "madre",
-    "cama": "cama",
-    "casa": "cama"
-   }
-  },
-  {
-   "texto": "Afuera, el pueblo entero busca en bosques y ríos, pero nada aparece.",
-   "clave": "TODO EL PUEBLO",
-   "escena": "bosque noche | vecino:linterna:miedo@-0.65, padre:linterna:decidido@0.05, vecina:buscar:miedo@0.65 | | general",
-   "inserto": "lista bosques;ríos;calles",
-   "ve": {
-    "pueblo": "bosque",
-    "bosques": "lista"
-   }
-  },
-  {
-   "texto": "Cada noche que pasa, en algún sótano, tu hija tiene menos tiempo.",
-   "clave": "MENOS TIEMPO",
-   "kicker": "EL RELOJ",
-   "escena": "sotano | hija:correr:miedo@1.4~-0.25, amiga:miedo:miedo@0.3 | reloj@0 | acercar temblor",
-   "ve": {
-    "sótano": "sotano",
-    "tiempo": "reloj"
-   }
-  },
-  {
-   "texto": "Al mismo tiempo, un detective que nunca falla sigue un camino que nadie ve.",
-   "clave": "EL DETECTIVE",
-   "escena": "carretera noche | detective:caminar:decidido@-1.3~0 | patrulla@0.75 | general",
-   "inserto": "documento DETECTIVE",
-   "ve": {
-    "detective": "detective",
-    "camino": "carretera",
-    "falla": "detective"
-   }
-  },
-  {
-   "texto": "Sus pistas lo llevan a laberintos dibujados, serpientes y un sótano escondido.",
-   "clave": "LABERINTOS",
-   "kicker": "LAS PISTAS",
-   "escena": "sotano | detective:linterna:sorpresa@-0.45 | laberinto@0.3, serpientes@0.65+ | lateral",
-   "inserto": "lista laberintos;serpientes;sótano",
-   "ve": {
-    "laberintos": "laberinto",
-    "serpientes": "serpientes",
-    "sótano": "sotano"
-   },
-   "estribillo": true
-  },
-  {
-   "texto": "Cada respuesta que encuentra lo aleja de lo que tú crees.",
-   "clave": "OTRA VERDAD",
-   "escena": "sotano | detective:pensar:decidido | | detalle>primer_plano",
-   "ve": {
-    "respuesta": "detective",
-    "encuentra": "pensar",
-    "aleja": "sotano"
-   }
-  },
-  {
-   "texto": "Entonces entiendes que cruzaste una línea sin regreso.",
-   "clave": "SIN REGRESO",
-   "escena": "sotano | padre:llorar:triste | | contrapicado temblor",
-   "ve": {
-    "entiendes": "padre",
-    "línea": "sotano"
-   }
-  },
-  {
-   "texto": "Y justo cuando crees que tienes al culpable…",
-   "clave": "EL CULPABLE",
-   "escena": "calle noche lluvia | padre:senalar:enojo@-0.5, sospechoso:miedo:miedo@0.4 | sombra@0.95+ | general>orbitar",
-   "ve": {
-    "culpable": "sombra",
-    "crees": "calle"
-   }
-  },
-  {
-   "texto": "Prisioneros: un thriller que no te suelta hasta el último segundo.",
-   "titulo": true,
-   "escena": "calle noche lluvia | padre:parado:decidido | casa_rodante@0.8 | general"
-  },
-  {
-   "texto": "Envíasela a ese amigo que siempre adivina al culpable.",
-   "compartir": true,
-   "clave": "ENVÍASELA",
-   "escena": "calle tarde | padre:telefono:decidido@-0.4 | | medio",
-   "ve": {
-    "envíasela": "padre",
-    "amigo": "padre"
-   }
-  },
-  {
-   "texto": "Si fueran tus hijas las que nunca vuelven, ¿hasta dónde llegarías?",
-   "clave": "¿HASTA DÓNDE?",
-   "kicker": "SI FUERAS TÚ",
-   "escena": "calle tarde | padre:caminar:decidido@-1.3~-0.3, hija:parado:triste@0.35 | | general>acercar",
-   "ve": {
-    "hijas": "hija",
-    "vuelven": "hija",
-    "llegarías": "padre"
-   }
-  }
- ],
  "reparto": {
-  "padre": "hombre barba pelo=corto colorPelo=castano ropa=#7a3a2e pantalon=#2e3440 gorra=#3a3e46",
-  "madre": "mujer colorPelo=castano ropa=#8a6a8a",
-  "hija": "nina pelo=coletas colorPelo=castano ropa=#c43b3b",
-  "vecino": "hombre piel=#6b432e colorPelo=negro ropa=#3b5a3b",
-  "vecina": "mujer piel=#6b432e colorPelo=negro ropa=#c8a050",
-  "amiga": "nina pelo=mono piel=#6b432e colorPelo=negro ropa=#e3c04a",
-  "detective": "hombre colorPelo=negro ropa=#e9e4d5 saco=#2b2b33 corbata=#5a1a1a placa",
-  "sospechoso": "hombre lentes pelo=largo colorPelo=castano ropa=#8a8a7a"
+  "marty": "hombre pelo=corto colorPelo=#6a4a2e piel=#f0d0b0 ropa=#e8e0d0 chaleco=#c8282a pantalon=#3a5a8a",
+  "doc": "hombre pelo=rizado colorPelo=blanco piel=#f0d8c0 saco=#f4f4f0 ropa=#8a8a90 lentes pantalon=#4a4a50 escala=1.08",
+  "mama": "mujer pelo=largo colorPelo=#8a4a2a piel=#f4d8c0 ropa=#f0a0b8 cuello=#ffffff",
+  "papa": "hombre pelo=corto colorPelo=negro piel=#f0d8c0 lentes ropa=#e0d8b8 chaleco=#8a7a5a pantalon=#5a5040"
  },
  "firma": {
-  "paleta": "gris lluvioso, ocre y rojo",
+  "paleta": "noche azul con neón naranja de los ochenta, cielo celeste de 1955 y el rojo del chaleco",
   "lugares": [
    "calle",
-   "sotano",
-   "comedor"
+   "dormitorio",
+   "aula"
   ],
   "personajes": [
-   "padre",
-   "detective",
-   "sospechoso"
+   "marty",
+   "doc",
+   "mama",
+   "papa"
   ],
   "objetos": [
-   "casa_rodante",
-   "laberinto",
-   "serpientes"
+   "maquina_88",
+   "maquina_tiempo",
+   "torre_reloj"
   ],
   "escenas": [
    {
-    "frase": 2,
-    "momento": "la cena de Acción de Gracias con los vecinos"
+    "frase": 1,
+    "momento": "el auto que llega a 88 y deja estelas de fuego"
    },
    {
-    "frase": 6,
-    "momento": "la casa rodante vieja en la esquina bajo la lluvia"
+    "frase": 8,
+    "momento": "la foto donde desaparecen los hermanos"
    },
    {
-    "frase": 17,
-    "momento": "los laberintos dibujados y las serpientes"
+    "frase": 11,
+    "momento": "el rayo en la torre del reloj"
    }
   ],
   "claves": [
    {
     "frases": [
-     2,
-     3,
-     4,
-     5
+     5,
+     6,
+     7,
+     8,
+     9
     ],
-    "momento": "la cena de Acción de Gracias y la desaparición"
+    "momento": "el atropello, la mamá enamorada y la foto que se borra"
    },
    {
     "frases": [
-     16,
-     17,
-     18
+     10,
+     11,
+     12
     ],
-    "momento": "la investigación del detective: laberintos y serpientes"
+    "momento": "el científico joven, el rayo de las 10:04 y la torre del reloj"
    }
   ],
-  "tema": "hasta dónde llega un padre cuando la justicia no basta",
+  "tema": "si te atreverías a cambiar el pasado aunque te cueste tu propia existencia",
   "spoilers": [
-   "quién se llevó a las niñas",
-   "qué hay en el sótano",
+   "si los papás se besan",
+   "si el rayo lo devuelve",
+   "qué pasa con el científico al volver",
+   "cómo cambió su familia",
    "el final"
   ],
   "ficha": {
    "actos": [
-    "Acto 1: en Acción de Gracias dos familias vecinas cenan juntas; sus hijas pequeñas salen a jugar y desaparecen; recuerdan una casa rodante en la esquina; la policía detiene a su conductor, un joven con la mente de un niño, y lo libera por falta de pruebas, pero el padre lo oye decir que las niñas no lloraron hasta que él se fue.",
-    "Acto 2: el padre secuestra al sospechoso y lo tortura en un edificio abandonado con ayuda del vecino, que duda; la madre se hunde en la cama; el detective halla un cadáver en el sótano de un sacerdote y sigue a otro sospechoso que dibuja laberintos y guarda serpientes y ropa de niñas, quien se quita la vida en custodia.",
-    "Acto 3 y final (uso interno, nunca en la voz): una de las niñas aparece y dice que el padre estuvo ahí; él entiende que la tía del sospechoso es la secuestradora, que lo droga y lo encierra en un pozo bajo su patio; el detective la mata y rescata a la otra niña; el final queda abierto con el silbato que suena bajo la tierra."
+    "Acto 1: en 1985 un joven músico es amigo de un científico excéntrico. De noche, en el estacionamiento de un centro comercial, el científico muestra su máquina del tiempo hecha con un auto y alimentada con plutonio robado; llegan los terroristas a quienes se lo robó, y el joven huye en el auto, que a 88 millas por hora viaja a 1955.",
+    "Acto 2: sin plutonio no puede volver. Salva a su futuro padre de un atropello y su futura madre se enamora de él. Busca al científico joven: solo un rayo da los 1,21 gigavatios; un volante del futuro dice cuándo caerá en la torre del reloj. En su foto, sus hermanos se borran. Planea que sus padres se besen en el baile.",
+    "Acto 3 y final (uso interno, nunca en la voz): en el baile su padre noquea al matón y besa a su madre; el rayo cae en la torre y el auto lo devuelve a 1985; el científico sobrevive gracias a un chaleco antibalas por la carta que recompuso; su familia es exitosa; el científico vuelve del futuro."
    ],
    "hitos": [
     {
-     "hito": "la cena de Acción de Gracias con los vecinos",
+     "hito": "el auto máquina del tiempo y la huida",
      "acto": 1,
      "tipo": "seguro",
      "frases": [
-      2,
-      3
-     ]
-    },
-    {
-     "hito": "las dos niñas desaparecen",
-     "acto": 1,
-     "tipo": "seguro",
-     "frases": [
+      1,
       4,
       5
      ]
     },
     {
-     "hito": "la casa rodante de la esquina",
-     "acto": 1,
+     "hito": "1955 y sin forma de volver",
+     "acto": 2,
      "tipo": "seguro",
      "frases": [
+      2,
       6
      ]
     },
     {
-     "hito": "detienen y liberan al conductor",
-     "acto": 1,
+     "hito": "el atropello y la mamá enamorada",
+     "acto": 2,
      "tipo": "seguro",
      "frases": [
       7,
@@ -352,107 +110,315 @@
      ]
     },
     {
-     "hito": "lo oye decir algo que lo hiela",
-     "acto": 1,
-     "tipo": "seguro",
-     "frases": [
-      9
-     ]
-    },
-    {
-     "hito": "toma la justicia en sus manos",
+     "hito": "la foto que se borra",
      "acto": 2,
      "tipo": "seguro",
      "frases": [
-      10,
+      9,
+      10
+     ]
+    },
+    {
+     "hito": "el científico joven, el rayo y la torre",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
       11,
-      12
-     ]
-    },
-    {
-     "hito": "la madre rota por el miedo",
-     "acto": 2,
-     "tipo": "seguro",
-     "frases": [
+      12,
       13
      ]
     },
     {
-     "hito": "la búsqueda del pueblo",
-     "acto": 2,
-     "tipo": "seguro",
-     "frases": [
-      14,
-      15
-     ]
-    },
-    {
-     "hito": "el detective, los laberintos y las serpientes",
-     "acto": 2,
-     "tipo": "seguro",
-     "frases": [
-      16,
-      17,
-      18
-     ]
-    },
-    {
-     "hito": "crees tener al culpable",
+     "hito": "la carrera hacia el rayo",
      "acto": 3,
      "tipo": "insinuado",
-     "frases": [
-      20
-     ]
-    },
-    {
-     "hito": "el segundo sospechoso se quita la vida",
-     "acto": 2,
-     "tipo": "spoiler",
      "frases": []
     },
     {
-     "hito": "quién se llevó a las niñas",
+     "hito": "el beso en el baile y el regreso",
      "acto": 3,
      "tipo": "spoiler",
      "frases": []
     },
     {
-     "hito": "el pozo bajo el patio",
-     "acto": 3,
-     "tipo": "spoiler",
-     "frases": []
-    },
-    {
-     "hito": "el silbato del final",
+     "hito": "el chaleco antibalas y la familia cambiada",
      "acto": 3,
      "tipo": "spoiler",
      "frases": []
     }
    ],
    "personajes": {
-    "padre": "carpintero creyente y duro, preparado para todo; quiere recuperar a su hija a cualquier precio; barba, gorra, chaqueta de trabajo y rosario",
-    "detective": "detective que nunca ha dejado un caso sin resolver; quiere la verdad con método; tatuajes en manos y cuello, anillo masónico, pelo engominado y parpadeo nervioso",
-    "sospechoso": "joven conductor de la casa rodante con la mente de un niño; no sabe explicarse; lentes gruesos, pelo grasoso, ropa vieja y mirada perdida"
+    "marty": "Joven músico de pelo castaño, chaleco rojo inflado, camisa clara y jeans.",
+    "doc": "Científico excéntrico alto, de pelo blanco desordenado, lentes y bata blanca.",
+    "mama": "Su futura mamá en 1955: pelo castaño largo, vestido rosado de cuello blanco.",
+    "papa": "Su futuro papá en 1955: tímido, de lentes, pelo negro y chaleco de lana."
    },
-   "fuentes": [
-    "Wikipedia: Prisoners (2013), trama",
-    "búsqueda web de escenas: casa rodante, laberintos, serpientes"
-   ],
    "palabras_spoiler": [
-    "tía",
-    "pozo",
-    "silbato",
-    "suicida",
-    "sacerdote"
+    "chaleco antibalas",
+    "noquea",
+    "plutonio",
+    "terroristas",
+    "libios"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Back_to_the_Future",
+    "https://es.wikipedia.org/wiki/Regreso_al_futuro"
    ]
   },
   "tratamiento": {
    "genero": [
-    "suspenso"
+    "ciencia_ficcion",
+    "comedia"
    ],
-   "tono": "frío, lluvioso y angustiante, sin respiro",
+   "tono": "aventura veloz y divertida: neón de los ochenta, cielo limpio de 1955 y tormenta eléctrica",
    "gancho": "yt-script",
-   "por_que": "es un thriller de desaparición: el reloj corre y cada pista pesa, por eso manda el acercamiento lento, los primeros planos del padre y casi ningún temblor"
+   "por_que": "la película vive de una cifra (88 millas por hora) y de una regla (si tus papás no se enamoran, desapareces): la cifra abre y cada frase acelera la cuenta atrás"
+  },
+  "ambiente": {
+   "calle": {
+    "luz": "neón naranja de noche en 1985, sol limpio en 1955 y relámpagos en la tormenta",
+    "clima": "seco y luego tormenta",
+    "color": "azul noche, naranja y celeste"
+   },
+   "sala": {
+    "luz": "lámparas y aparatos encendidos del taller del científico",
+    "clima": "interior",
+    "color": "cálido con destellos"
+   },
+   "dormitorio": {
+    "luz": "luz de día de los cincuenta",
+    "clima": "interior",
+    "color": "pastel rosado"
+   },
+   "aula": {
+    "luz": "luces de colores del baile",
+    "clima": "interior",
+    "color": "azul y rosado"
+   }
+  },
+  "caracterizacion": {
+   "marty": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "chaleco rojo inflado sobre camisa clara y jeans, igual en las dos épocas"
+   },
+   "doc": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "pelo blanco despeinado, lentes y bata blanca"
+   },
+   "mama": {
+    "ambiente": "dormitorio",
+    "rasgos_en_escena": "vestido rosado de los cincuenta con cuello blanco"
+   },
+   "papa": {
+    "ambiente": "aula",
+    "rasgos_en_escena": "lentes, pelo negro peinado y chaleco de lana"
+   }
+  },
+  "icono": {
+   "objeto": "maquina_88",
+   "frases": [
+    1,
+    3,
+    12
+   ]
   }
+ },
+ "frases": [
+  {
+   "texto": "A 88 millas por hora, este auto te lanza treinta años al pasado.",
+   "clave": "88 MILLAS",
+   "promesa": true,
+   "inserto": "dato 88 MILLAS",
+   "escena": "calle noche | marty:sorpresa:sorpresa@-0.35 | maquina_88@0.2 | general>primer_plano temblor",
+   "ve": {
+    "auto": "maquina_88",
+    "millas": "inserto",
+    "pasado": "sorpresa"
+   }
+  },
+  {
+   "texto": "Eres un chico de 1985, y tu amigo científico de pelo blanco acaba de inventarlo.",
+   "clave": "EL INVENTO",
+   "escena": "calle noche | marty:sorpresa:feliz@-0.6, doc:senalar:feliz@1.0~0.55< | maquina_tiempo@0 | medio",
+   "ve": {
+    "científico": "doc",
+    "inventarlo": "maquina_tiempo",
+    "chico": "marty"
+   }
+  },
+  {
+   "texto": "Pero unos hombres armados lo atacan, y tú escapas en el auto a toda velocidad.",
+   "clave": "A TODA VELOCIDAD",
+   "escena": "calle noche | marty:correr:miedo@0.4~-0.35< | maquina_88@0, sombra@1.2+ | lateral temblor",
+   "ve": {
+    "hombres": "sombra",
+    "auto": "maquina_88",
+    "escapas": "correr"
+   }
+  },
+  {
+   "texto": "Entonces apareces en tu mismo pueblo, pero en el año 1955.",
+   "clave": "1955",
+   "kicker": "EL DETONANTE",
+   "inserto": "dato AÑO 1955",
+   "escena": "calle dia extras3 | marty:sorpresa:sorpresa@-0.35 | maquina_tiempo@0.9 | general>medio",
+   "ve": {
+    "pueblo": "extras",
+    "1955": "inserto",
+    "apareces": "maquina_tiempo"
+   }
+  },
+  {
+   "texto": "Ahí salvas a tu papá joven de un atropello, y quedas inconsciente.",
+   "clave": "TU PAPÁ",
+   "escena": "calle dia | marty:correr:miedo@-1.3~-0.3>, papa:sorpresa:miedo@0.6< | auto@1.4 | lateral",
+   "ve": {
+    "papá": "papa",
+    "atropello": "auto",
+    "salvas": "correr"
+   }
+  },
+  {
+   "texto": "El problema: la chica que te cuida es tu mamá, y se enamora de ti.",
+   "clave": "TU MAMÁ",
+   "kicker": "EL PROBLEMA",
+   "escena": "dormitorio dia | marty:sentado:sorpresa@-0.4, mama:caminar:feliz@1.1~0.35< | cama@0 | medio",
+   "ve": {
+    "mamá": "mama",
+    "cuida": "cama",
+    "enamora": "feliz"
+   }
+  },
+  {
+   "texto": "Y para volver a 1985, al auto le falta el combustible que lo encendió.",
+   "clave": "SIN COMBUSTIBLE",
+   "escena": "calle dia | marty:pensar:miedo@-0.35 | maquina_tiempo@0.5 | primer_plano",
+   "ve": {
+    "auto": "maquina_tiempo",
+    "volver": "pensar",
+    "combustible": "miedo"
+   }
+  },
+  {
+   "texto": "Lo peor: en tu foto familiar, tus hermanos empiezan a borrarse.",
+   "clave": "LA FOTO",
+   "kicker": "LO PEOR",
+   "inserto": "documento FOTO FAMILIAR",
+   "escena": "calle dia | marty:miedo:miedo@-0.35 | maquina_tiempo@1.3 | acercar temblor",
+   "ve": {
+    "foto": "inserto",
+    "hermanos": "miedo",
+    "borrarse": "inserto"
+   }
+  },
+  {
+   "texto": "Porque si tus papás no se besan en el baile, tú tampoco vas a existir.",
+   "clave": "NO EXISTIR",
+   "escena": "calle tarde | marty:pensar:triste@-0.4, mama:caminar:feliz@1.3~0.5< | luces | lateral",
+   "ve": {
+    "papás": "mama",
+    "existir": "triste",
+    "baile": "luces"
+   }
+  },
+  {
+   "texto": "Entonces buscas al científico joven, y te dice que solo un rayo da la energía.",
+   "clave": "UN RAYO",
+   "escena": "calle noche lluvia | marty:caminar:decidido@-1.3~-0.6>, doc:senalar:decidido@0.55 | torre_reloj@0.9 | contrapicado",
+   "ve": {
+    "científico": "doc",
+    "rayo": "torre_reloj",
+    "buscas": "caminar"
+   }
+  },
+  {
+   "texto": "Y un volante dice que el rayo caerá en la torre del reloj a las 10:04.",
+   "clave": "10:04",
+   "inserto": "titular RAYO A LAS 10:04",
+   "escena": "calle noche lluvia | marty:senalar:decidido@-0.35 | torre_reloj@0.6 | general",
+   "ve": {
+    "torre": "torre_reloj",
+    "volante": "inserto",
+    "rayo": "torre_reloj"
+   }
+  },
+  {
+   "texto": "Pero el auto debe pasar a 88 millas justo bajo ese rayo, sin fallar.",
+   "clave": "BAJO EL RAYO",
+   "estribillo": true,
+   "escena": "calle noche lluvia | doc:miedo:miedo@-0.35 | torre_reloj@0.4, maquina_88@0 | general>primer_plano temblor",
+   "ve": {
+    "auto": "maquina_88",
+    "rayo": "torre_reloj",
+    "millas": "maquina_88"
+   }
+  },
+  {
+   "texto": "Mándasela a ese amigo que siempre llega tarde a todo.",
+   "compartir": true,
+   "escena": "calle dia extras2 | marty:caminar:feliz@-1.2~-0.35> | reloj@0.8 | medio",
+   "ve": {
+    "amigo": "marty",
+    "tarde": "reloj",
+    "llega": "caminar"
+   }
+  },
+  {
+   "texto": "Y justo cuando tu papá por fin se acerca a besarla en el baile…",
+   "clave": "EL BAILE",
+   "escena": "aula noche | papa:caminar:decidido@-1.2~-0.5>, mama:parado:feliz@0.6 | luces | medio>primer_plano",
+   "ve": {
+    "papá": "papa",
+    "besarla": "mama",
+    "baile": "luces"
+   }
+  },
+  {
+   "texto": "Se trata de Volver al futuro.",
+   "titulo": true,
+   "escena": "calle noche | marty:parado:sorpresa@-1.1, doc:parado:sorpresa@1.1 | torre_reloj@0 | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿arriesgarías no nacer por volver?",
+   "clave": "¿TE ARRIESGAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "calle noche | marty:pensar:decidido@-0.35 | maquina_tiempo@0.6 | acercar",
+   "ve": {
+    "nacer": "pensar",
+    "volver": "maquina_tiempo",
+    "arriesgarías": "decidido"
+   }
+  }
+ ],
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la regla de las 88 millas"
+  },
+  {
+   "desde": 4,
+   "nombre": "el salto a 1955"
+  },
+  {
+   "desde": 6,
+   "nombre": "la mamá enamorada"
+  },
+  {
+   "desde": 8,
+   "nombre": "la foto que se borra"
+  },
+  {
+   "desde": 10,
+   "nombre": "el rayo de las 10:04"
+  },
+  {
+   "desde": 12,
+   "nombre": "el auto bajo el rayo"
+  }
+ ],
+ "plazo": {
+  "desde": 9,
+  "texto": "LA FOTO SE BORRA",
+  "tipo": "foto"
  }
 }
