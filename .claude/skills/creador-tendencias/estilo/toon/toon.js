@@ -585,6 +585,21 @@ const LUG = {
     const fore = R(240, PISO - 180, 600, 50, "#7a4a2a", `rx="14" ${ol(7)}`) + R(250, PISO - 180, 580, 14, cla("#7a4a2a", 0.25)) + R(510, PISO - 130, 60, 500, "#3a2a20", ol(5)) + taza(410) + taza(670);
     return { far: "", mid, main, fore };
   },
+  bano(op, P, r) {
+    // baño industrial en ruinas: azulejos blancos sucios con manchas verdosas, tubos oxidados en las paredes, bañera a la izquierda, inodoro a la derecha, espejo y un tubo fluorescente que parpadea
+    let mid = pared("#a8c46a");
+    for (let j = 0; j < 24; j++) for (let i = 0; i < 30; i++) mid += R(-800 + i * 92, -480 + j * 86, 88, 82, mix("#e4f0a4", "#8ab45a", r() * 0.6), 'opacity=".95"');
+    for (let k = 0; k < 9; k++) mid += El(-700 + k * 300 + r() * 120, 300 + r() * 900, 60 + r() * 90, 120 + r() * 160, "#4a6a1a", 'opacity=".25"');
+    for (const y of [380, 470]) mid += Li(-800, y, 1900, y, "#9a5a2a", 26) + Li(-800, y - 6, 1900, y - 6, "#a88a5a", 6, 'opacity=".6"');
+    for (const x of [-120, 1200]) mid += Li(x, 380, x, PISO - 60, "#6a5440", 30) + Li(x - 6, 380, x - 6, PISO - 60, "#a88a5a", 6, 'opacity=".55"') + R(x - 34, PISO - 140, 68, 40, "#5a4434", ol(4));
+    mid += R(380, 620, 320, 380, "#8a9aa0", ol(7)) + R(400, 640, 280, 340, "#c8d8dc", 'opacity=".55"') + Li(420, 700, 520, 660, "#fff", 8, 'opacity=".5"') + Li(470, 960, 660, 700, "#6a7a80", 4);
+    mid += R(380, 120, 320, 30, "#e8f4ff", `${ol(4)} data-a="parp" data-b=""`) + luz(540, 160, 900, "#e8fff0", 0.55, 'data-a="parp" data-b=""');
+    const main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#8aa050"], [1, "#3a4a1c"]])) + Array.from({ length: 10 }, (_, i) => Li(-800 + i * 300, PISO - 140, -1000 + i * 380, PISO + 900, "#5a5c4a", 4, 'opacity=".5"')).join("")
+      + El(540, PISO + 160, 90, 30, "#2a2a24", ol(4)) + Ci(540, PISO + 160, 10, "#111")
+      + R(-700, PISO - 330, 560, 230, "#e8e4d8", `rx="40" ${ol(8)}`) + R(-680, PISO - 320, 520, 40, "#9aa088", 'rx="16"') + R(-660, PISO - 110, 40, 70, "#c8c2b0", ol(4)) + R(-220, PISO - 110, 40, 70, "#c8c2b0", ol(4))
+      + R(1300, PISO - 420, 170, 220, "#ece8dc", `rx="14" ${ol(6)}`) + R(1290, PISO - 440, 190, 30, "#d8d2c4", ol(5)) + El(1340, PISO - 170, 150, 60, "#ece8dc", ol(6)) + R(1300, PISO - 150, 90, 120, "#ece8dc", ol(5));
+    return { far: "", mid, main, fore: "" };
+  },
   banco(op, P, r) {
     // banco del centro de día: fachada de piedra con columnas, frontón, escalinata y puertas de vidrio; torres de oficinas detrás
     const n = op.noche, piedra = n ? "#8a8478" : "#e4dccc";
@@ -1009,6 +1024,12 @@ const PROPS = {
   // ola gigante que se levanta detrás
   ola: { capa: "mid", f: (x) => `<g data-a="sube" data-b="" transform="translate(0,1100)">${Pa(`M${x - 1300},${PISO + 600} L${x - 1300},${PISO - 300} Q${x - 700},${PISO - 520} ${x - 200},${PISO - 1050} Q${x + 160},${PISO - 1420} ${x + 520},${PISO - 1180} Q${x + 300},${PISO - 1160} ${x + 250},${PISO - 980} Q${x + 620},${PISO - 520} ${x + 1300},${PISO - 340} L${x + 1300},${PISO + 600}Z`, grad([[0, "#4ab0e8"], [1, "#1a5a9a"]]), ol(8))}${Pa(`M${x - 200},${PISO - 1050} Q${x + 160},${PISO - 1420} ${x + 520},${PISO - 1180} Q${x + 300},${PISO - 1160} ${x + 250},${PISO - 980}`, "#f4fbff", ol(6))}${Array.from({ length: 6 }, (_, i) => Pa(`M${x - 900 + i * 300},${PISO - 300 - i * 90} q80,-40 160,0`, "none", 'stroke="#d8f0ff" stroke-width="10" stroke-linecap="round" opacity=".8"')).join("")}</g>` },
   // teléfono público de esquina: marco metálico, vidrios celestes, letrero azul arriba y el aparato en el panel derecho
+  // cadena gruesa que baja de la tubería de la pared hasta el tobillo del personaje que está en x
+  cadena: { capa: "main", f: (x) => { const ox = x < 540 ? x - 330 : x + 330; let s = ""; for (let i = 0; i < 9; i++) { const k = i / 8, cx = ox + (x - ox) * k, cy = PISO - 120 + Math.sin(k * Math.PI) * 50; s += El(cx, cy, 26, 15, "none", `stroke="${OL}" stroke-width="12"`) + El(cx, cy, 26, 15, "none", 'stroke="#9aa0a8" stroke-width="6"'); } return s + R(ox - 30, PISO - 150, 60, 60, "#5a5e66", `rx="8" ${ol(5)}`) + R(x - 40, PISO - 50, 80, 34, "#7a8088", `rx="10" ${ol(5)}`); } },
+  // dos sierras de arco que aparecen en el piso (la herramienta que no corta el metal)
+  sierra: { capa: "main", f: (x) => G(`translate(${x},${PISO + 40})`, `<g data-a="titila" data-b="" data-v="1.5">${luz(0, 0, 180, "#fff6c8", 0.4)}</g>` + [0, 1].map((k) => G(`translate(${k * 60 - 30},${k * 50}) rotate(${-10 + k * 16})`, Pa("M-150,-50 L130,-50 L130,-90 L-150,-90", "none", `stroke="${OL}" stroke-width="14"`) + Pa("M-150,-50 L130,-50 L130,-90 L-150,-90", "none", 'stroke="#c0c4cc" stroke-width="7"') + R(-150, -58, 280, 16, "#e0e4ea", ol(3)) + Array.from({ length: 14 }, (_, i) => Pa(`M${-146 + i * 20},-42 l10,-8 l10,8`, "#8a9098")).join("") + R(130, -100, 50, 110, "#c83a2a", `rx="12" ${ol(5)}`))).join("")) },
+  // grabadora de microcasete en el piso, con la cinta que gira y su luz roja encendida
+  grabadora: { capa: "main", f: (x) => G(`translate(${x},${PISO + 10})`, R(-90, -70, 180, 110, "#2a2a30", `rx="12" ${ol(6)}`) + R(-70, -52, 140, 50, "#4a4a52", ol(3)) + `<g data-a="gira" data-b="" data-v="2">${Ci(-34, -27, 16, "#c8c8d0", ol(3))}${Li(-34, -40, -34, -14, OL, 3)}</g><g data-a="gira" data-b="" data-v="2">${Ci(34, -27, 16, "#c8c8d0", ol(3))}${Li(34, -40, 34, -14, OL, 3)}</g>` + Ci(64, 20, 9, "#ff3030", 'data-a="titila" data-v="3"') + Array.from({ length: 4 }, (_, i) => R(-70 + i * 30, 10, 22, 14, "#8a8a92", ol(2))).join("")) },
   telefono_publico: { capa: "main", f: (x) => G(`translate(${x},${PISO})`,
     R(-150, -640, 300, 640, "#bfe4f4", `opacity=".35"`) + R(-160, -660, 320, 24, "#5a6470", ol(5)) + R(-160, -660, 18, 660, "#5a6470", ol(4)) + R(142, -660, 18, 660, "#5a6470", ol(4))
     + R(-160, -720, 320, 64, "#1e5ab4", `rx="8" ${ol(5)}`) + `<text x="0" y="-676" text-anchor="middle" font-family="Oswald" font-weight="600" font-size="40" fill="#fff" letter-spacing="4">TELÉFONO</text>`
@@ -1098,7 +1119,7 @@ export function crearToon(svg, spec) {
     const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? [...pjs.slice(1), ...pjs.slice(0, 1)].map((p) => `<g id="${p.id}">${p.svg}</g>`).join("")  /* el protagonista (el primero de la lista) se dibuja al final: queda al frente */ + extra.sobre : ""}</g>`;
     const nevada = e.nieve ? `<g data-a="nevada" data-b="">${(() => { let s = ""; const rr = rng(91 + i); for (let k = 0; k < 140; k++) { const x = rr() * 1300 - 100, y = rr() * 1920, rad = 4 + rr() * 7; s += Ci(x, y, rad, "#ffffff", `opacity="${(0.55 + rr() * 0.45).toFixed(2)}"`) + Ci(x, y - 1920, rad, "#ffffff", `opacity="${(0.55 + rr() * 0.45).toFixed(2)}"`); } return s; })()}</g>` : "";
     const lluvia = e.lluvia ? `<g class="lluvia" data-a="lluvia" data-b="">${(() => { let s = ""; const rr = rng(77 + i); for (let k = 0; k < 170; k++) { const x = rr() * 1300 - 100, y = rr() * 1920; s += Li(x, y, x - 14, y + 60, "#b8c8e8", 3, 'opacity=".5"') + Li(x, y - 1920, x - 14, y - 1860, "#b8c8e8", 3, 'opacity=".5"'); } return s; })()}</g>` : "";
-    const tinte = e.noche && !["sotano", "interrogatorio", "nave", "espacio"].includes(e.lugar) ? R(0, 0, W, H, P.a, 'opacity=".06"') : "";
+    const tinte = e.noche && !["sotano", "interrogatorio", "nave", "espacio", "bano"].includes(e.lugar) ? R(0, 0, W, H, P.a, 'opacity=".06"') : "";
     return { pl, e, pjs, ext, html: `<g class="plano" id="pl${i}" style="display:none">${CAPAS.map(([c]) => capa(c)).join("")}<g class="pant">${nevada}${lluvia}${tinte}${[e.camara, e.camara2].includes("detalle") ? `<g class="foco" style="display:none">${R(0, 0, W, H, "#000", 'mask="url(#focoM)" opacity=".78"')}${Ci(540, 960, 380, "none", 'stroke="#fff6d0" stroke-width="10" opacity=".5"')}</g>` : ""}</g></g>` };
   });
   svg.innerHTML = `<defs>${DEF.join("")}<mask id="focoM"><rect width="${W}" height="${H}" fill="#fff"/><circle cx="540" cy="960" r="380" fill="#000"/></mask></defs>${planos.map((p) => p.html).join("")}`;
