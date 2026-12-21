@@ -1,0 +1,457 @@
+{
+ "titulo": "Clayface",
+ "anio": 2026,
+ "tipo": "película",
+ "animo": "terror",
+ "paleta": {
+  "a": "#2a1450",
+  "b": "#e07a30",
+  "acento": "#30d0ff"
+ },
+ "reparto": {
+  "matt": "hombre pelo=corto colorPelo=#3a281c piel=#f2d6bc saco=#1c1c24 ropa=#ffffff corbata=#1a1a1a pantalon=#1c1c24 zapatos=#111111",
+  "matt_herido": "hombre pelo=corto colorPelo=#3a281c piel=#f2d6bc cicatriz ropa=#3a3a44 pantalon=#2a2a30 zapatos=#111111",
+  "matt_barro": "hombre ficticio pelo=corto colorPelo=#7a5634 piel=#b08a5e cicatriz capucha=#3a3a42 aura=#7ad4ff guantes=#94683f ropa=#3a3a42 pantalon=#2a2a30",
+  "caitlyn": "mujer pelo=rizado colorPelo=#1a1210 piel=#7a4e34 saco=#f4f4f0 ropa=#4a6a9a pantalon=#2a2a3a",
+  "mia": "mujer pelo=largo colorPelo=#2a1a14 piel=#d8a882 ropa=#c8202a",
+  "szabo": "hombre pelo=calvo piel=#e8c8a8 barba colorPelo=gris saco=#121216 ropa=#2a2a30 pantalon=#121216 escala=1.08"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la inyección que te vuelve arcilla"
+  },
+  {
+   "desde": 4,
+   "nombre": "la venganza del mafioso"
+  },
+  {
+   "desde": 7,
+   "nombre": "los nanitos de la científica"
+  },
+  {
+   "desde": 10,
+   "nombre": "la piel que se cae"
+  },
+  {
+   "desde": 12,
+   "nombre": "el cuerpo de arcilla"
+  },
+  {
+   "desde": 14,
+   "nombre": "la venganza"
+  }
+ ],
+ "plazo": {
+  "desde": 10,
+  "texto": "TU CARA SE CAE",
+  "tipo": "foto"
+ },
+ "firma": {
+  "paleta": "Gotham de noche bajo la lluvia, neones fríos del club y el café terroso de la arcilla, con el celeste de los nanitos",
+  "lugares": [
+   "bar",
+   "hospital",
+   "ciudad"
+  ],
+  "personajes": [
+   "matt",
+   "matt_barro",
+   "caitlyn",
+   "szabo"
+  ],
+  "objetos": [
+   "cara_arcilla",
+   "jeringa"
+  ],
+  "icono": {
+   "objeto": "cara_arcilla",
+   "frases": [
+    1,
+    10,
+    14,
+    18
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 5,
+    "momento": "los matones del mafioso en el callejón"
+   },
+   {
+    "frase": 8,
+    "momento": "el actor que se ofrece como conejillo de los nanitos"
+   },
+   {
+    "frase": 13,
+    "momento": "el rostro que se deforma en el avión con turbulencia"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5,
+     6
+    ],
+    "momento": "la noche con la novia del mafioso, el ataque y la caída de su carrera"
+   },
+   {
+    "frases": [
+     7,
+     8,
+     9
+    ],
+    "momento": "la científica de los nanitos, la prueba y la cara que vuelve"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12
+    ],
+    "momento": "la piel que se cae, la dosis completa y el cuerpo de arcilla que copia caras"
+   }
+  ],
+  "tema": "hasta dónde llegarías por recuperar tu cara y la vida que construiste, aunque pierdas tu humanidad",
+  "spoilers": [
+   "a quién mata y cómo",
+   "qué pasa en el club con el mafioso y su novia",
+   "el detective suplantado",
+   "el interruptor de apagado y el final en las alcantarillas"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un actor de Gotham nominado al Óscar pasa la noche con una actriz que resulta ser la novia de un capo. Los matones del capo le cortan la cara y una campaña de desprestigio hunde su carrera; su equipo lo abandona y varias cirugías fallan.",
+    "Acto 2: una científica desarrolla nanitos que reparan tejido. Duda, pero su prometido, un detective que investiga al capo, la anima. El tratamiento funciona y el actor vuelve a la vida pública, hasta que su cara empieza a caerse; se inyecta todos los nanitos, se vuelve arcilla, sana de cualquier herida y aprende a copiar caras y voces. En un vuelo pierde el control. Descubre que su mánager y su amigo lo traicionaron.",
+    "Acto 3 y final (uso interno, nunca en la voz): mata al mánager y a su amigo, entra al club del capo, mata a la banda, a la novia y al capo con sus nanitos. Suplanta al detective, que también murió; la científica lo descubre, lo aturde y activa el interruptor que lo derrite hacia las alcantarillas. Sobrevive como un vagabundo y modela una réplica de ella."
+   ],
+   "hitos": [
+    {
+     "hito": "el actor nominado y la noche con la novia del capo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "el ataque de los matones y la caída de su carrera",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "la científica de los nanitos y la prueba que funciona",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "la cara que se cae y la dosis completa",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "el cuerpo de arcilla que copia caras y voces, y el vuelo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "la entrada al club del capo",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "las muertes del mánager, el amigo, la novia y el capo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el detective suplantado y el interruptor final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "matt": "El actor de Gotham: pelo castaño oscuro, esmoquin negro y camisa blanca, encantador y ambicioso; quiere recuperar su cara y su carrera.",
+    "matt_herido": "El mismo actor tras el ataque: cicatrices rojas en la mejilla y ropa gris apagada, hundido.",
+    "matt_barro": "El actor convertido en arcilla: piel café terrosa con grietas, cicatriz, capucha gris, manos de barro y un brillo celeste de nanitos.",
+    "caitlyn": "La científica de los nanitos: pelo rizado negro, bata blanca y blusa azul; brillante y cautelosa.",
+    "mia": "La actriz de vestido rojo, novia del capo.",
+    "szabo": "El capo de Gotham: calvo, barba gris, traje negro, frío y temido."
+   },
+   "palabras_spoiler": [
+    "alcantarilla",
+    "interruptor",
+    "detective",
+    "mata",
+    "asesina",
+    "muere",
+    "derrite"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Clayface_(film)",
+    "https://theblogofdelights.blogspot.com/2026/10/clayface-2026.html",
+    "https://www.justwatch.com/id/movie/clayface"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "terror",
+    "suspenso"
+   ],
+   "tono": "horror corporal oscuro y trágico: Gotham lluviosa, neones fríos, primeros planos de la piel que se deforma y temblor en cada golpe",
+   "gancho": "yt-script",
+   "por_que": "es el origen de un villano contado como terror corporal: la tensión viene de la cara que se cae y de lo que su cuerpo puede hacer"
+  },
+  "ambiente": {
+   "bar": {
+    "luz": "neones fríos y focos de fiesta",
+    "clima": "club cerrado y lleno",
+    "color": "negro con destellos magenta y celeste"
+   },
+   "hospital": {
+    "luz": "luz blanca de laboratorio y el celeste de los nanitos",
+    "clima": "sala estéril de noche",
+    "color": "blanco frío y acero"
+   },
+   "ciudad": {
+    "luz": "farolas y letreros bajo la lluvia",
+    "clima": "lluvia y asfalto mojado",
+    "color": "azul petróleo y ámbar"
+   }
+  },
+  "caracterizacion": {
+   "matt": {
+    "ambiente": "bar",
+    "rasgos_en_escena": "esmoquin negro y camisa blanca impecable en la fiesta"
+   },
+   "matt_herido": {
+    "ambiente": "hospital",
+    "rasgos_en_escena": "cicatrices rojas y ropa gris, sentado en la camilla"
+   },
+   "matt_barro": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "capucha gris mojada por la lluvia, piel de barro con brillo celeste"
+   },
+   "caitlyn": {
+    "ambiente": "hospital",
+    "rasgos_en_escena": "bata blanca de laboratorio con la jeringa de nanitos"
+   },
+   "szabo": {
+    "ambiente": "bar",
+    "rasgos_en_escena": "traje negro en su club, rodeado de matones"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Una inyección te devuelve la cara, pero tu cuerpo se vuelve arcilla viva.",
+   "clave": "ARCILLA VIVA",
+   "promesa": true,
+   "escena": "hospital noche | matt:caminar:miedo@-0.9~-0.5> | cara_arcilla@0.45+, jeringa@-0.05 | general temblor",
+   "ve": {
+    "inyección": "jeringa",
+    "cara": "cara_arcilla",
+    "arcilla": "cara_arcilla"
+   }
+  },
+  {
+   "texto": "Eres un actor de Gotham nominado al Óscar, la estrella del momento.",
+   "clave": "NOMINADO",
+   "inserto": "titular NOMINADO AL ÓSCAR",
+   "escena": "bar noche extras3 | matt:hablar:feliz@-0.35 | luces | medio",
+   "ve": {
+    "actor": "matt",
+    "estrella": "luces",
+    "nominado": "inserto"
+   }
+  },
+  {
+   "texto": "En una fiesta conoces a una actriz, y pasas la noche con ella.",
+   "clave": "LA ACTRIZ",
+   "escena": "bar noche extras2 | matt:caminar:feliz@-0.95~-0.65>, mia:parado:feliz@0.7 | luces | lateral",
+   "ve": {
+    "fiesta": "extras",
+    "actriz": "mia",
+    "conoces": "caminar"
+   }
+  },
+  {
+   "texto": "Pero ella es la novia del jefe mafioso que domina este club.",
+   "clave": "EL MAFIOSO",
+   "kicker": "EL DETONANTE",
+   "escena": "bar noche | szabo:senalar:enojo@0.5, matt:miedo:miedo@-0.5 | sombra@1.2+ | lateral",
+   "ve": {
+    "mafioso": "szabo",
+    "novia": "senalar",
+    "club": "bar"
+   }
+  },
+  {
+   "texto": "Sus matones te atrapan en un callejón y te desfiguran el rostro.",
+   "clave": "DESFIGURADO",
+   "escena": "calle noche lluvia | matt_herido:miedo:grito@-0.35 | sombra@0.6+, sombra@-1.2 | general>primer_plano temblor",
+   "ve": {
+    "matones": "sombra",
+    "callejón": "calle",
+    "desfiguran": "matt_herido"
+   }
+  },
+  {
+   "texto": "Tu equipo te abandona, y ninguna cirugía logra reparar el daño.",
+   "clave": "SIN SALIDA",
+   "inserto": "lista SIN EQUIPO; SIN CIRUGÍA; SIN CARA",
+   "escena": "hospital tarde | matt_herido:sentado:triste@-0.35 | cama@0.4 | primer_plano",
+   "ve": {
+    "cirugía": "hospital",
+    "daño": "matt_herido",
+    "abandona": "triste"
+   }
+  },
+  {
+   "texto": "Entonces encuentras a una científica que repara la piel con nanitos.",
+   "clave": "NANITOS",
+   "kicker": "LA CURA",
+   "escena": "hospital noche | caitlyn:senalar:decidido@0.6, matt_herido:sorpresa:sorpresa@-0.9~-0.6> | jeringa@0+ | medio>primer_plano",
+   "ve": {
+    "científica": "caitlyn",
+    "nanitos": "jeringa",
+    "encuentras": "sorpresa"
+   }
+  },
+  {
+   "texto": "Nunca lo probó en humanos, pero tú le ruegas ser el primero.",
+   "clave": "EL PRIMERO",
+   "escena": "hospital noche | matt_herido:hablar:decidido@-0.6, caitlyn:parado:miedo@0.6 | jeringa@0.05+ | picado",
+   "ve": {
+    "humanos": "matt_herido",
+    "ruegas": "hablar",
+    "probó": "jeringa"
+   }
+  },
+  {
+   "texto": "Y funciona: tu cara vuelve, perfecta, y regresas a la fama.",
+   "clave": "TU CARA VUELVE",
+   "inserto": "titular LA CARA VUELVE",
+   "escena": "ciudad dia extras3 | matt:caminar:feliz@-0.9~-0.45> | luces | general",
+   "ve": {
+    "cara": "matt",
+    "fama": "extras",
+    "regresas": "caminar"
+   }
+  },
+  {
+   "texto": "El problema: semanas después, tu piel empieza a caerse como barro.",
+   "clave": "SE CAE",
+   "escena": "dormitorio noche | matt:miedo:miedo@-0.3 | cara_arcilla@0.28+ | medio temblor",
+   "ve": {
+    "piel": "cara_arcilla",
+    "barro": "cara_arcilla",
+    "caerse": "miedo"
+   }
+  },
+  {
+   "texto": "Desesperado, te inyectas todos los nanitos de una sola vez.",
+   "clave": "TODOS",
+   "inserto": "dato TODOS LOS NANITOS",
+   "escena": "dormitorio noche | matt:gritar:grito@-0.35 | jeringa@0.3+ | picado temblor",
+   "ve": {
+    "inyectas": "jeringa",
+    "nanitos": "jeringa",
+    "desesperado": "gritar"
+   }
+  },
+  {
+   "texto": "Lo peor: tu cuerpo se convierte en arcilla y copia cualquier rostro y voz.",
+   "clave": "CUALQUIER ROSTRO",
+   "inserto": "lista CARA; VOZ; CUERPO",
+   "escena": "dormitorio noche | matt_barro:sorpresa:sorpresa@-0.35 | sombra@0.5+ | general",
+   "ve": {
+    "arcilla": "matt_barro",
+    "rostro": "sombra",
+    "copia": "sorpresa"
+   }
+  },
+  {
+   "texto": "En pleno vuelo, con turbulencia, tus facciones se deforman sin control.",
+   "clave": "TURBULENCIA",
+   "escena": "avion noche | matt_barro:parado:miedo@-0.35 | luces | picado>primer_plano temblor",
+   "ve": {
+    "vuelo": "avion",
+    "turbulencia": "miedo",
+    "facciones": "matt_barro"
+   }
+  },
+  {
+   "texto": "Ahora, en la ciudad, tu arcilla imita a cualquiera, y solo quieres venganza.",
+   "clave": "VENGANZA",
+   "estribillo": true,
+   "escena": "ciudad noche lluvia | matt_barro:caminar:enojo@-0.8~-0.3> | cara_arcilla@0.28 | contrapicado",
+   "ve": {
+    "arcilla": "cara_arcilla",
+    "venganza": "enojo",
+    "ciudad": "ciudad"
+   }
+  },
+  {
+   "texto": "Mándasela a ese amigo que jamás perdona una traición.",
+   "compartir": true,
+   "escena": "ciudad noche extras2 | matt:senalar:decidido@-0.35 | luces | medio",
+   "ve": {
+    "amigo": "matt",
+    "traición": "senalar",
+    "perdona": "decidido"
+   }
+  },
+  {
+   "texto": "Y justo cuando entras al club del mafioso con el aspecto de otro…",
+   "clave": "EL CLUB",
+   "escena": "bar noche extras2 | matt_barro:caminar:decidido@-1.2~-0.75>, szabo:sentado:neutral@0.75 | luces | general>primer_plano",
+   "ve": {
+    "club": "bar",
+    "mafioso": "szabo",
+    "entras": "caminar"
+   }
+  },
+  {
+   "texto": "Se trata de Clayface.",
+   "titulo": true,
+   "escena": "ciudad noche lluvia | matt:parado:miedo@-1.1, matt_barro:parado:enojo@1.1 | luces | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿perderías tu humanidad por tu cara?",
+   "clave": "¿TU CARA?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "dormitorio noche | matt:pensar:decidido@-0.3 | cara_arcilla@0.28 | medio",
+   "ve": {
+    "cara": "cara_arcilla",
+    "humanidad": "pensar",
+    "perderías": "decidido"
+   }
+  }
+ ]
+}
