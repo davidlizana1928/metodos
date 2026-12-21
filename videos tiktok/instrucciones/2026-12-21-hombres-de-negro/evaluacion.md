@@ -62,7 +62,7 @@ ciudad (noche azul, ventanas amarillas), calle (persecución nocturna), aeropuer
 
 ## Publicación
 - Primera línea (title.py 100/100): «1.500 extraterrestres viven entre nosotros. ¿Qué harías?»
-- Portada: HOMBRES DE NEGRO
+- Portada: HOMBRES DE NEGRO (tarjeta del título en el segundo 59, centrada)
 - Búsquedas: «película de extraterrestres comedia», «hombres de negro reseña», «película de agentes secretos».
 - Hashtags: #hombresdenegro #reseñadepeliculas #peliculasrecomendadas #cienciaficcion #comedia
 - Comentario fijado: «¿Borrarías tu vida entera por proteger el secreto? ¿Sí o no? 🕶️»

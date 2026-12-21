@@ -57,3 +57,4 @@ Formato: AAAA-MM-DD · hora · tipo (fijo/variable) · película o serie · áng
 - 2026-12-20 · Soy leyenda (2007) · suspenso y terror · gancho «90 %» · 71,7 s · cuadros 8,4 · ejecución programada 3:46
 - 2026-12-20 · Todopoderoso (2003) · comedia fantástica · gancho «7 días» · 71,8 s · cuadros 8,4 · ejecución programada 4:46
 - 2026-12-20 · El cubo (1997) · suspenso y ciencia ficción · gancho «17.576» · 72,3 s · cuadros 8,3 · ejecución programada 5:46
+- 2026-12-21 · Hombres de negro (1997) · comedia de ciencia ficción · gancho «1.500» · 70,4 s · cuadros 8,6 · ejecución programada 3:46 · primera con la skill de ojos visibles y portada centrada
