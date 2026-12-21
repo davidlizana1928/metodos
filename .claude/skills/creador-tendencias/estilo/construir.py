@@ -60,7 +60,8 @@ SR = 48000
 W, H = 1080, 1920
 PANEL_Y, PANEL_H = 734, 452             # franja 2,39:1 centrada en la zona segura de TikTok
 PAUSA, PAUSA_SUSP = 0.12, 0.35
-COLA = 2.0                              # segundos de imagen después de la última frase
+COLA = 0.2                              # segundos de imagen después de la última frase (cierre de menos de 5 s tras el título)
+CIERRE_MAX = 5.0                        # segundos máximos desde que aparece el título hasta el final del video
 
 ANIMOS = {  # bpm, acordes (midi de la fundamental, menor=1)
     "suspenso": (92, [(57, 1), (53, 0), (60, 0), (55, 0)]),
@@ -177,7 +178,7 @@ EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", 
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
-         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora"} | {f"salida{n}" for n in range(9)}
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora", "maquina_tiempo", "maquina_88", "torre_reloj"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
@@ -581,7 +582,7 @@ def movimientos(e):
         m.append("corte")
     if e.get("extras"):
         m.append("figurantes")
-    if any(p.get("aparece") or p.get("nombre") in ("nubes", "pajaros", "caza", "escuadron") for p in e.get("props", [])):
+    if any(p.get("aparece") or p.get("nombre") in ("nubes", "pajaros", "caza", "escuadron", "maquina_88") for p in e.get("props", [])):
         m.append("objeto")
     if "detalle" in (e.get("camara"), e.get("camara2")):
         m.append("detalle")
@@ -646,11 +647,12 @@ LUGAR_REGLAS = [
     (r"templo|monasterio|santuario", ("templo",), (), "el templo (lugar templo)"),
     (r"base militar|cuartel|campamento militar|\ben la base\b", ("base",), (), "la base (lugar base)"),
     (r"sótano", ("sotano",), (), "sotano"),
+    (r"torre del reloj|campanario", (), ("torre_reloj",), "la torre del reloj (objeto torre_reloj)"),
     (r"\bba[ñn]os?\b|ba[ñn]era|inodoro|retrete|azulejos", ("bano",), (), "el baño (lugar bano: azulejos sucios, tubos, bañera e inodoro)"),
     (r"bosque", ("bosque",), (), "bosque"),
     (r"hospital|cl[ií]nica|quir[oó]fano|cirug", ("hospital",), (), "hospital"),
     (r"carretera|autopista", ("carretera",), (), "carretera"),
-    (r"\bautos?\b|al volante|conduc[eií]|manej|barranco|choque", ("carretera", "calle", "ciudad"), ("auto", "patrulla", "casa_rodante"), "el auto en la calle o la carretera"),
+    (r"\bautos?\b|al volante|conduc[eií]|manej|barranco|choque", ("carretera", "calle", "ciudad"), ("auto", "patrulla", "casa_rodante", "maquina_tiempo", "maquina_88"), "el auto en la calle o la carretera"),
     (r"b[oó]veda|b[uú]nker|instalaci[oó]n secreta", ("boveda",), (), "la bóveda (lugar boveda)"),
     (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle", "aldea", "cosecha"), (), "el pueblo (aldea, villa o calle)"),
     (r"\bmetro\b|subterr[aá]ne|\band[eé]n|pasillo del metro", ("metro", "anden"), (), "el pasillo del metro (lugar metro)"),
@@ -698,7 +700,9 @@ REGLAS = [
     (r"\bcama\b", lambda e: _tiene(e, ("hospital",), ("cama",)), "cama"),
     (r"serpiente", lambda e: _tiene(e, props=("serpientes",)), "serpientes"),
     (r"laberint", lambda e: _tiene(e, props=("laberinto",)), "laberinto"),
-    (r"reloj|(menos|sin|poco|contra el) tiempo|tiempo se (acaba|agota)|\bhoras?\b", lambda e: _tiene(e, props=("reloj",)) or e["camara"] in ("aerea",), "reloj"),
+    (r"m[aá]quina del tiempo", lambda e: _tiene(e, props=("maquina_tiempo", "maquina_88")), "la máquina del tiempo (objeto maquina_tiempo o maquina_88)"),
+    (r"\brayos?\b|rel[aá]mpago", lambda e: _tiene(e, props=("torre_reloj",)) or e["lluvia"], "el rayo (objeto torre_reloj o tormenta con lluvia)"),
+    (r"reloj|(menos|sin|poco|contra el) tiempo|tiempo se (acaba|agota)|(?<!por )\bhoras?\b", lambda e: _tiene(e, props=("reloj", "torre_reloj")) or e["camara"] in ("aerea",), "reloj (objeto reloj o torre_reloj)"),
     (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",), roles=("hija", "nina", "hijas", "hija_adulta")), "la hija (o hija_adulta) o una niña en escena"),
     (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",), roles=("hijo", "nino", "hijo_adulto")), "el hijo (o hijo_adulto) o un niño en escena"),
     (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
@@ -807,6 +811,33 @@ ACCIONES = [
      r"dispar(a|an|as|ar|ando)|golpe(a|an|as|ar)|estall(a|an|ar)|derrumb(a|an|ar)|rompe(n|s)?|romper)\b",
      {"objeto", "temblor"}, "el objeto de la acción apareciendo en escena (prop@x+) o temblor en el golpe"),
 ]
+
+
+# Objetos que el motor usa para cualquier obra: no sirven como objeto icónico (blow-up de Volver al futuro,
+# 21-12-2026: la máquina del tiempo era el auto morado del barrio y la torre del reloj, un cartel de expediente).
+GENERICOS = {"auto", "patrulla", "cartel", "pizarra", "puerta", "mesa", "luces", "sombra", "nubes", "pajaros", "cama", "arbol",
+             "estante", "polvo", "restos", "maleta", "dinero", "pantalla", "reloj", "libro", "lupa", "huellas"}
+
+
+def revisar_icono(g, esc):
+    """El objeto icónico de la obra, dibujado para ella y en acción desde el primer cuadro."""
+    ic = (g.get("firma") or {}).get("icono")
+    if not isinstance(ic, dict) or not ic.get("objeto"):
+        return ["firma: falta «icono»: el objeto que define la obra, dibujado para ella ({\"objeto\": \"maquina_88\", \"frases\": [1, 12]})"]
+    o = ic["objeto"]
+    if o not in PROPS:
+        return [f"firma: el icono «{o}» no existe en el motor: dibújalo en toon/toon.js (PROPS) antes del guion"]
+    if o in GENERICOS:
+        return [f"firma: el icono «{o}» es un objeto genérico del motor; dibuja el de la obra (el auto plateado de alas de gaviota, no el auto del barrio; la torre con el rayo, no un cartel)"]
+    err = []
+    con = [i for i, e in enumerate(esc) if any(p["nombre"] == o for p in e["props"])]
+    if 0 not in con:
+        err.append(f"frase 1: el primer cuadro muestra el icono «{o}» en acción (lo que define a la obra)")
+    elif not movimientos(esc[0]):
+        err.append(f"frase 1: el icono «{o}» está quieto; muéstralo en acción (que aparezca con «+», que alguien cruce o un corte de cámara)")
+    if len(con) < 2:
+        err.append(f"firma: el icono «{o}» aparece en {len(con)} frase; ponlo también en su momento cumbre")
+    return err
 
 
 def revisar_acciones(g, esc):
@@ -925,6 +956,29 @@ def construir_html(g, tiempos, total):
             audio.append((f"sw{i}", "whoosh-cinematic.mp3", max(0, a - .25), .5))
     t_tit = tramo(idx_titulo)[0]
     audio.append(("impacto", "impact-bass-1.mp3", t_tit, .7))
+    # Plazo visible desde la mitad (blow-up de Volver al futuro, 21-12-2026): un reloj o la foto que se borra,
+    # en la línea del kicker (zona segura), con una barra que se acaba hasta el «Y justo cuando…»; nunca en la tarjeta del título.
+    pz = g.get("plazo") or {}
+    if pz.get("desde") and 1 <= pz["desde"] <= idx_titulo:
+        pa = tramo(pz["desde"] - 1)[0]
+        pd = round(max(1.0, t_tit - 0.06 - pa), 3)
+        if pz.get("tipo") == "foto":
+            ico = ('<svg width="50" height="57" viewBox="0 0 74 84"><rect x="3" y="3" width="68" height="78" rx="4" fill="#f4efe4" stroke="#111" stroke-width="4"/>'
+                   '<rect x="10" y="10" width="54" height="48" fill="#7aa8c8"/>'
+                   + "".join(f'<g class="fig{k}"><circle cx="{20 + k * 17}" cy="30" r="6" fill="#f0c8a0" stroke="#111" stroke-width="2"/><rect x="{14 + k * 17}" y="37" width="12" height="20" rx="4" fill="{c}" stroke="#111" stroke-width="2"/></g>'
+                             for k, c in enumerate(("#c83a3a", "#3a6ac8", "#e8b83a"))) + '</svg>')
+            for k in range(3):
+                js.append(f'tl.to("#plazo .fig{k}", {{opacity: {0.12 if k < 2 else 0.35}, duration: .6}}, {pa + pd * (0.25 + 0.25 * k):.3f});')
+        else:
+            ico = ('<svg width="54" height="54" viewBox="0 0 78 78"><circle cx="39" cy="39" r="34" fill="#f4efe4" stroke="#111" stroke-width="5"/>'
+                   + "".join(f'<line x1="{39 + 26 * math.cos(k * math.pi / 6):.1f}" y1="{39 + 26 * math.sin(k * math.pi / 6):.1f}" x2="{39 + 31 * math.cos(k * math.pi / 6):.1f}" y2="{39 + 31 * math.sin(k * math.pi / 6):.1f}" stroke="#111" stroke-width="3"/>' for k in range(12))
+                   + '<line class="aguja" x1="39" y1="39" x2="39" y2="12" stroke="#c02a2a" stroke-width="5" stroke-linecap="round"/><circle cx="39" cy="39" r="5" fill="#111"/></svg>')
+            js.append(f'tl.fromTo("#plazo .aguja", {{rotation: 0}}, {{rotation: 720, svgOrigin: "39 39", duration: {pd}, ease: "none"}}, {pa});')
+        clips.append(f'<div id="plazo" class="clip plazo" data-start="{pa}" data-duration="{pd}" data-track-index="6"><div class="pz">{ico}'
+                     f'<span class="pzt">{e(str(pz.get("texto", "")).upper())}</span><div class="pzb"><i></i></div></div></div>')
+        js.append(f'tl.from("#plazo .pz", {{y: -30, opacity: 0, duration: .4, ease: "power3.out"}}, {pa});')
+        js.append(f'tl.fromTo("#plazo .pzb i", {{scaleX: 1}}, {{scaleX: .03, duration: {pd}, ease: "none"}}, {pa});')
+        js.append(f'tl.to("#plazo .pz", {{borderColor: "#ff3030", duration: .3, repeat: 7, yoyo: true}}, {pa + pd * 0.72:.3f});')
     for k in range(int(total * 15)):
         js.append(f'tl.set("#grano", {{x: {rnd.randint(-40, 40)}, y: {rnd.randint(-40, 40)}}}, {k / 15:.3f});')
     js.append(f'tl.fromTo("#barra", {{scaleX: 0}}, {{scaleX: 1, duration: {total}, ease: "none"}}, 0);')
@@ -957,6 +1011,12 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #050505
 .ins {{ position: absolute; left: 520px; top: 615px; width: {insertos.DW}px; height: {insertos.DH}px; filter: drop-shadow(0 16px 26px rgba(0,0,0,.65)); }}
 .ins svg {{ display: block; overflow: visible; }}
 .kicker span {{ display: inline-block; }}
+.plazo {{ position: absolute; inset: 0; }}
+.pz {{ position: absolute; left: 290px; top: 286px; width: 500px; height: 78px; display: flex; align-items: center; justify-content: center; gap: 16px; padding: 0 20px 8px;
+  background: rgba(10,10,14,.8); border: 4px solid var(--acento); border-radius: 22px; box-shadow: 0 10px 30px rgba(0,0,0,.5); }}
+.pzt {{ font-family: "Oswald"; font-weight: 700; font-size: 38px; letter-spacing: .05em; color: #fff; white-space: nowrap; }}
+.pzb {{ position: absolute; left: 20px; right: 20px; bottom: 8px; height: 8px; border-radius: 5px; background: rgba(255,255,255,.2); overflow: hidden; }}
+.pzb i {{ display: block; height: 100%; background: var(--acento); transform-origin: 0 50%; }}
 .kicker {{ position: absolute; left: 120px; width: 768px; top: 300px; text-align: center; font-family: "Oswald"; font-weight: 600; font-size: 40px; letter-spacing: .32em; color: var(--acento); text-shadow: 0 3px 12px rgba(0,0,0,.8); }}
 .sub {{ position: absolute; left: 120px; width: 768px; top: 1010px; height: 230px; display: flex; flex-wrap: wrap; align-content: flex-end; justify-content: center; gap: 6px 12px; }}
 .w {{ position: relative; display: inline-block; padding: 4px 12px 6px; }}
@@ -1044,7 +1104,7 @@ def main():
     errores += revisar_firma(g, esc)
     errores += revisar_tratamiento(g, esc)
     em, am = revisar_movimiento(g, esc)
-    errores += em + revisar_ve(g, esc) + revisar_acciones(g, esc)
+    errores += em + revisar_ve(g, esc) + revisar_acciones(g, esc) + revisar_icono(g, esc)
     for x in am:
         print("AVISO:", x)
     avisos = coherencia(g, esc)
@@ -1060,6 +1120,10 @@ def main():
     tiempos, fin_voz = voz(g["frases"], proy)
     total = round(fin_voz + COLA, 3)
     idx_t = next((i for i, f in enumerate(g["frases"]) if f.get("titulo")), len(g["frases"]) - 1)
+    cierre = total - tiempos[idx_t]["inicio"]
+    print(f"cierre tras el título: {cierre:.1f} s (máximo {CIERRE_MAX:.0f})")
+    if cierre > CIERRE_MAX and "--forzar" not in a:
+        sys.exit(f"ERROR: el cierre dura {cierre:.1f} s después del título; máximo {CIERRE_MAX:.0f}: acorta el título («Se trata de <título>.») o la pregunta final")
     musica(g.get("animo", "suspenso"), total, tiempos[idx_t]["inicio"], proy)
     for s in ("whoosh-cinematic.mp3", "impact-bass-1.mp3"):
         shutil.copy(SFX / s, proy / "assets" / s)

@@ -7,14 +7,21 @@
 Revisa:
 1. Estructura de la reseña (cambio del usuario, 12-12-2026), en orden:
    apertura → promesa → detonante → escaladas que enganchan → estribillo (clímax) → «Y justo cuando…» →
-   título → cierre para compartir → pregunta final.
+   cierre para compartir → «Y justo cuando…» → título → pregunta final (cambio del usuario, 21-12-2026:
+   el cierre dura menos de 5 s tras el título; el título es solo «Se trata de <título>.» y la pregunta,
+   9 palabras o menos).
+   - Una sola apertura: «Imagina que…» solo puede ir en la frase 1 (nunca una segunda presentación).
+   - Momentos (máximo 6): "momentos": [{"desde": 1, "nombre": "..."}, ...] en guion.json; cada momento
+     después del primero abre con su consecuencia («Pero…», «El problema…», «Lo peor…», «Entonces…»).
+   - Plazo visible desde la mitad: "plazo": {"desde": n, "texto": "...", "tipo": "reloj|foto"} (o
+     {"ninguno": "<motivo>"} si la obra no tiene un reloj que corra).
    - Apertura (frase 1), por prioridad: 1) «cifra»: la cifra o la regla en las 3 primeras palabras;
      2) «imagina»: «Imagina que…» (insignia del canal); 3) «pregunta»: una pregunta-gancho «¿…?».
    - Cierre, por prioridad: 1) «bucle»: la pregunta final repite la cifra o una palabra de la frase 1,
      para que el video vuelva a empezar sin que se note; 2) «se trata»: «Se trata de <título>» y
      «Si fueras tú, ¿…?».
    - "promesa": true en una de las frases 1-4 (abre la pregunta grande) y "estribillo": true en el
-     último tercio, antes del corte (la paga sin spoiler). "compartir": true en la penúltima.
+     último tercio, antes del corte (la paga sin spoiler). "compartir": true justo antes de «Y justo cuando…».
 2. Largo: 195-470 palabras (61-150 s; objetivo 195-230, 65-70 s); frases de 16 palabras o menos; cifra en la
    primera frase; sin pedir interacción a cambio de algo.
 3. Repeticiones: frases casi iguales, misma palabra de arranque seguida, palabras de contenido
@@ -36,6 +43,7 @@ la las le les lo los más me mi mis muy nada ni no nos nunca o otra otro para pe
 sí sin sobre solo son su sus también te ti tiene tienen todo todos tras tu tú tus un una uno unos unas ya y yo él ese esa
 va van vez ver puede hacer cree crees está estás eres""".split())
 SEGUNDA = re.compile(r"\b(tú|tu|tus|te|ti|contigo|imagina|fueras|eres|estás|tienes|sabes|puedes|decides|dejas|crees|cruzas|recuerdas|cenas|ves|oyes|buscas|llegarías)\b")
+CONSECUENCIA = re.compile(r"^(y )?(pero|el problema|lo peor|entonces|por eso|así que|hasta que|sin embargo|ahora|mientras|de pronto|un día|y justo cuando)\b")
 CONECTORES = re.compile(r"\b(pero|por eso|entonces|porque|así que|cuando|mientras|hasta que|después|luego|ahora|de pronto|sin embargo|aunque|lo peor|y justo|en cambio|al final del día)\b")
 ENGANCHE = re.compile(r"\b(pero|hasta que|el problema|lo peor|nadie|todavía|aún no|sin saber|solo que|excepto|salvo|algo|alguien|un detalle|una regla|el precio|lo que no sabes|por qué|qué pasa si|cuánto)\b")
 COMPARTIR = re.compile(r"^(envíasel[ao]|mándasel[ao]|pásasel[ao]|compártel[ao])\b.*\b(a quien|a ese|a esa|a tu|al amigo|a la amiga|con quien|con ese|con esa|con tu)\b")
@@ -128,15 +136,16 @@ def validar(g):
         E.append("la frase 1 debe abrir con la cifra o la regla en sus 3 primeras palabras (opción 1), con «Imagina que…» (opción 2) o con una pregunta-gancho «¿…?» (opción 3)")
     if apertura == "pregunta" and not tx[0].rstrip().endswith("?"):
         E.append("la pregunta-gancho de la frase 1 debe cerrar con «?»")
-    if apertura == "cifra" and n > 2 and not any(t.startswith("imagina que") for t in low[1:3]):
-        A.append("opción 1 sin «Imagina que…» en la frase 2 o 3: la insignia del canal ayuda a que te reconozcan")
+    for i in range(1, n):
+        if re.search(r"\bimagina que\b", low[i]):
+            E.append(f"frase {i + 1}: segunda apertura («Imagina que…»): el video tiene una sola apertura, en la frase 1; sigue la misma historia sin volver a presentarla")
     comp = [i for i, f in enumerate(fr) if f.get("compartir")]
     if len(comp) != 1:
         E.append("debe haber exactamente una frase con \"compartir\": true (cierre para compartir, la penúltima)")
     else:
         c = comp[0]
-        if c != n - 2:
-            E.append("la frase para compartir debe ser la penúltima")
+        if c != n - 4:
+            E.append("la frase para compartir va justo antes de «Y justo cuando…» (después del título solo quedan 5 s: título y pregunta)")
         if not COMPARTIR.search(low[c]):
             E.append(f"frase {c + 1}: el cierre para compartir va dirigido a alguien concreto («Envíasela a quien…», «Mándasela a ese amigo que…»)")
         if len(palabras(tx[c])) > 12:
@@ -147,12 +156,50 @@ def validar(g):
     else:
         t = tit[0]
         cierre = "se trata" if low[t].startswith("se trata de") else "bucle"
-        if t != n - 3:
-            E.append("la frase del título debe ir justo antes del cierre para compartir (antepenúltima)")
+        if t != n - 2:
+            E.append("la frase del título va justo antes de la pregunta final (penúltima): el cierre dura menos de 5 s tras el título")
+        if cierre == "se trata" and len(palabras(tx[t])) > len(palabras(g.get("titulo", ""))) + 4:
+            E.append(f"frase {t + 1}: el título va solo, «Se trata de <título>.»; el porqué de verla va en la descripción (cierre de menos de 5 s)")
         if titulo_pal and not (titulo_pal & {raiz(w) for w in palabras(tx[t])}):
             E.append(f"la frase del título ({t + 1}) debe decir el título de la obra")
     if not low[-1].endswith("?"):
         E.append("la última frase debe ser la pregunta final «¿…?»")
+    elif len(palabras(tx[-1])) > 9:
+        E.append(f"la pregunta final tiene {len(palabras(tx[-1]))} palabras; máximo 9 para cerrar en menos de 5 s tras el título")
+    # momentos: una sola línea con máximo 6 momentos, cada uno abierto con su consecuencia
+    mo = g.get("momentos")
+    if not isinstance(mo, list) or not mo:
+        E.append("falta \"momentos\": la lista de momentos del video ([{\"desde\": 1, \"nombre\": \"la regla\"}, …], máximo 6)")
+    else:
+        ds = [m.get("desde") if isinstance(m, dict) else None for m in mo]
+        lim = (tit[0] + 1) if tit else n
+        if len(mo) > 6:
+            E.append(f"{len(mo)} momentos; máximo 6: junta los que cuentan lo mismo o quita los que no empujan la línea principal")
+        if ds[0] != 1:
+            E.append("el primer momento empieza en la frase 1 (la apertura)")
+        if any(not isinstance(x, int) or not 1 <= x < lim for x in ds) or ds != sorted(set(ds)):
+            E.append("\"momentos\": cada «desde» es un número de frase creciente y anterior al título")
+        else:
+            for m, x in zip(mo[1:], ds[1:]):
+                if not CONSECUENCIA.search(low[x - 1]):
+                    E.append(f"frase {x}: abre el momento «{m.get('nombre', '')}» y no dice su consecuencia: empieza con «Pero…», «El problema…», «Lo peor…» o «Entonces…»")
+    # plazo: un reloj visible desde la mitad (o el motivo por el que la obra no lo tiene)
+    pz = g.get("plazo")
+    if not isinstance(pz, dict) or not (pz.get("ninguno") or pz.get("desde")):
+        E.append("falta \"plazo\": el reloj visible desde la mitad ({\"desde\": n, \"texto\": \"10:04 EL RAYO\", \"tipo\": \"reloj\"} o \"foto\"), o {\"ninguno\": \"<motivo>\"}")
+    elif pz.get("desde"):
+        x = pz["desde"]
+        if not isinstance(x, int) or not 2 <= x <= (n + 1) // 2 + 1:
+            E.append(f"plazo: «desde» va entre la frase 2 y la {(n + 1) // 2 + 1} (a más tardar la mitad del video)")
+        jc = [i for i, t in enumerate(low) if "justo cuando" in t]
+        if isinstance(x, int) and jc:
+            kk = [i + 1 for i in range(x - 1, jc[-1] + 1) if fr[i].get("kicker")]
+            if kk:
+                E.append(f"plazo: el reloj ocupa la línea del kicker desde la frase {x}; mueve el kicker de la frase {kk[0]} antes del reloj o empieza el reloj después")
+        if pz.get("tipo", "reloj") not in ("reloj", "foto"):
+            E.append("plazo: «tipo» es «reloj» o «foto»")
+        if not pz.get("texto") or len(pz["texto"]) > 18:
+            E.append("plazo: «texto» de 1 a 18 letras (la hora o lo que se acaba: «10:04 EL RAYO», «ANTES DE LAS 6»)")
     if cierre == "se trata" and not low[-1].startswith("si fueras tú"):
         E.append("con el cierre «Se trata de…» (opción 2), la última frase es «Si fueras tú, ¿…?»")
     if cierre == "bucle":
