@@ -61,7 +61,7 @@ ciudad (esquina de edificios encendidos, letreros y patrullas) y calle (barrio d
 
 ## Publicación
 - Primera línea (title.py 84/100): «Confiesa todo o te disparan. ¿Qué harías?»
-- Portada: ENLACE MORTAL
+- Portada: ENLACE MORTAL (tarjeta del título en el segundo 56,5, centrada)
 - Búsquedas: «película de suspenso en un solo lugar», «enlace mortal reseña», «película del teléfono público».
 - Hashtags: #enlacemortal #reseñadepeliculas #peliculasrecomendadas #peliculasdesuspenso #suspenso
 - Comentario fijado: «¿Confesarías todas tus mentiras frente a todos para salvarte? ¿Sí o no? 📞»
