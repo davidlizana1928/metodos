@@ -1069,6 +1069,11 @@ const PROPS = {
   // lupa que barre el suelo buscando pistas
   lupa: { capa: "fore", f: (x) => `<g data-a="barre" data-b="translate(${x},${PISO - 40})" transform="translate(${x},${PISO - 40})">${Li(60, 60, 170, 170, "#6a4426", 30)}${Li(60, 60, 170, 170, OL, 6, 'opacity=".5"')}${Ci(0, 0, 92, "#cfeaff", `opacity=".35"`)}${Ci(0, 0, 92, "none", `stroke="${OL}" stroke-width="20"`)}${Ci(0, 0, 92, "none", 'stroke="#c8a040" stroke-width="12"')}${Pa("M-50,-40 q20,-30 54,-34", "none", 'stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8"')}</g>` },
   arbol: { capa: "fore", f: (x) => pino(x, PISO + 200, 1300, "#0e1a12") },
+  // pelota de vóleibol con una cara pintada con la mano en rojo: el único compañero del náufrago
+  pelota: { capa: "main", f: (x) => El(x, PISO + 6, 130, 22, "#000", 'opacity=".3"') + G(`translate(${x},${PISO - 120})`, Ci(0, 0, 120, "#f4f0e6", ol(7))
+    + Pa("M-118,-20 Q0,-70 118,-20", "none", `stroke="#c8c0b0" stroke-width="6"`) + Pa("M-60,-104 Q-10,0 -60,104", "none", `stroke="#c8c0b0" stroke-width="6"`) + Pa("M60,-104 Q110,0 60,104", "none", `stroke="#c8c0b0" stroke-width="6"`)
+    + Pa("M-70,-60 q20,-30 40,-6 q14,-34 34,-4 q20,-30 36,6 q22,-10 24,24 q-10,40 -30,70 q-40,30 -84,8 q-30,-30 -20,-98Z", "#c8282a", 'opacity=".88"')
+    + Ci(-30, -10, 12, "#f4f0e6") + Ci(26, -10, 12, "#f4f0e6") + Pa("M-34,40 q30,22 62,0", "none", `stroke="#f4f0e6" stroke-width="9" stroke-linecap="round"`)) },
   fogata: { capa: "main", f: (x) => luz(x, PISO - 80, 500, "#ff9a3a", 0.8, 'data-a="parp" data-b=""') + Pa(`M${x - 60},${PISO} Q${x},${PISO - 220} ${x + 60},${PISO}Z`, "#ffb03a", anim("llama", "")) + Li(x - 80, PISO, x + 80, PISO - 20, "#5a3a20", 22) },
 };
 for (let n = 0; n <= 8; n++) PROPS["salida" + n] = { capa: "main", f: (x) => G(`translate(${x},${PISO - 830})`, Li(-120, -260, -120, -60, "#5a5a5a", 10) + Li(120, -260, 120, -60, "#5a5a5a", 10) + R(-260, -70, 520, 190, "#ffd21a", `rx="14" ${ol(7)}`)

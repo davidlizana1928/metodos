@@ -175,7 +175,7 @@ POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
-         "puerta", "sombra", "arbol", "fogata", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
+         "puerta", "sombra", "arbol", "fogata", "pelota", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
          "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
@@ -726,6 +726,7 @@ REGLAS = [
     (r"noche", lambda e: e["noche"], "de noche"),
     (r"llor", lambda e: _tiene(e, pose="llorar"), "alguien llorando"),
     (r"tel[eé]fono|llamada", lambda e: _tiene(e, pose="telefono"), "alguien al teléfono"),
+    (r"\bpelota|\bbal[oó]n", lambda e: _tiene(e, props=("pelota",)), "la pelota (objeto pelota)"),
     (r"\blibros?\b|librer[ií]a|estanter[ií]a|biblioteca|novelas?\b", lambda e: _tiene(e, props=("estante", "libros_caen", "libro")), "los libros (objeto libro, estante o libros_caen)"),
     (r"(caen?|tira[ns]?|bota[ns]?|derrumba[ns]?)\b[^.,;]{0,25}\blibros?|\blibros?\b[^.,;]{0,15}\b(caen?|vuelan)", lambda e: _tiene(e, props=("libros_caen",)), "los libros cayendo (objeto libros_caen)"),
     (r"fantasma|esp[ií]ritu|presencia invisible", lambda e: _tiene(e, props=("sombra", "libros_caen"), attr="aura"), "el fantasma (objeto sombra, un personaje con aura o lo que provoca: libros_caen)"),
@@ -746,7 +747,7 @@ REGLAS = [
 # Objetos que el motor todavía no dibuja: si la voz los nombra, se dibujan en toon.js (PROPS) antes de seguir,
 # salvo que un inserto los muestre (una carta como mensaje o documento, una foto).
 SIN_OBJETO = (r"cuchillo|\bbomba\b|corona|anillo|diamante|\bjoyas?\b|guitarra|micr[oó]fono|\bpiano\b|\bmotos?\b|helic[oó]ptero"
-              r"|caballo|tibur[oó]n|dinosaurio|pelota|bal[oó]n|botella|\bcarta\b|caja fuerte|\bvelas?\b|\bespada|escopeta|rifle|jeringa|\bp[ií]ldora")
+              r"|caballo|tibur[oó]n|dinosaurio|botella|\bcarta\b|caja fuerte|\bvelas?\b|\bespada|escopeta|rifle|jeringa|\bp[ií]ldora")
 
 
 def _norm(t):
