@@ -837,9 +837,24 @@ def revisar_icono(g, esc):
         err.append(f"frase 1: el primer cuadro muestra el icono «{o}» en acción (lo que define a la obra)")
     elif not movimientos(esc[0]):
         err.append(f"frase 1: el icono «{o}» está quieto; muéstralo en acción (que aparezca con «+», que alguien cruce o un corte de cámara)")
-    if len(con) < 2:
-        err.append(f"firma: el icono «{o}» aparece en {len(con)} frase; ponlo también en su momento cumbre")
+    if len(con) < 3:
+        err.append(f"firma: el icono «{o}» aparece en {len(con)} frase(s); lo que hace única a la obra se ve en acción 3 veces o más (blow-up de Nada es lo que parece)")
     return err
+
+
+FONDOS_GENERICOS = {"calle", "ciudad", "carretera"}
+
+
+def revisar_fondos(g, esc):
+    """Avisos: un fondo genérico que no es lugar de la firma no pasa de un tercio de los cuadros (blow-up de Nada es lo que parece)."""
+    firma = set((g.get("firma") or {}).get("lugares") or [])
+    idx = [i for i, f in enumerate(g["frases"]) if not f.get("titulo")]
+    av = []
+    for lu in sorted(FONDOS_GENERICOS - firma):
+        k = sum(esc[i]["lugar"] == lu for i in idx)
+        if k > len(idx) / 3:
+            av.append(f"fondos: «{lu}» ocupa {k} de {len(idx)} cuadros y no es un lugar de la obra; cada momento tiene su propio lugar (máximo un tercio)")
+    return av
 
 
 def revisar_acciones(g, esc):
@@ -1107,7 +1122,7 @@ def main():
     errores += revisar_tratamiento(g, esc)
     em, am = revisar_movimiento(g, esc)
     errores += em + revisar_ve(g, esc) + revisar_acciones(g, esc) + revisar_icono(g, esc)
-    for x in am:
+    for x in am + revisar_fondos(g, esc):
         print("AVISO:", x)
     avisos = coherencia(g, esc)
     for x in errores + avisos:
