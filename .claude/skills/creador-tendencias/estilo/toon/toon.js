@@ -452,9 +452,11 @@ const LUG = {
     return { far, mid, main, fore: "" };
   },
   hospital(op, P, r) {
-    const mid = pared("#b8ccc8") + ventana(760, 560, 320, 380, op.noche, P) + R(-300, 700, 300, 260, "#10181c", ol(6)) + Pa("M-280,840 L-220,840 L-200,780 L-170,900 L-140,840 L-20,840", "none", `stroke="#3dff9a" stroke-width="6" ${anim("monitor", "")}`)
-      + R(-760, 400, 300, 1100, "#8fb8b4", ol(6)) + Array.from({ length: 6 }, (_, i) => Li(-720 + i * 48, 420, -720 + i * 48, 1480, "#7aa49f", 6)).join("");
-    return { far: "", mid, main: R(-800, PISO - 140, 2700, 1400, grad([[0, "#c8d4d2"], [1, "#8a9a98"]])) + lampara(540, 600, "#eafaff"), fore: "" };
+    // de noche, el laboratorio toma la luz celeste de sus equipos (paredes y piso turquesa)
+    const lab = op.noche ? ["#62b4c6", "#3e94a8", "#3a8698", "#8ad0da", "#3e7c8c"] : ["#b8ccc8", "#8fb8b4", "#7aa49f", "#c8d4d2", "#8a9a98"];
+    const mid = pared(lab[0]) + ventana(760, 560, 320, 380, op.noche, P) + R(-300, 700, 300, 260, "#10181c", ol(6)) + Pa("M-280,840 L-220,840 L-200,780 L-170,900 L-140,840 L-20,840", "none", `stroke="#3dff9a" stroke-width="6" ${anim("monitor", "")}`)
+      + R(-760, 400, 300, 1100, lab[1], ol(6)) + Array.from({ length: 6 }, (_, i) => Li(-720 + i * 48, 420, -720 + i * 48, 1480, lab[2], 6)).join("");
+    return { far: "", mid, main: R(-800, PISO - 140, 2700, 1400, grad([[0, lab[3]], [1, lab[4]]])) + lampara(540, 600, "#eafaff"), fore: "" };
   },
   nave(op, P, r) {
     const ac = P.acento;
@@ -1037,6 +1039,21 @@ const PROPS = {
   sierra: { capa: "main", f: (x) => G(`translate(${x},${PISO + 40})`, `<g data-a="titila" data-b="" data-v="1.5">${luz(0, 0, 180, "#fff6c8", 0.4)}</g>` + [0, 1].map((k) => G(`translate(${k * 60 - 30},${k * 50}) rotate(${-10 + k * 16})`, Pa("M-150,-50 L130,-50 L130,-90 L-150,-90", "none", `stroke="${OL}" stroke-width="14"`) + Pa("M-150,-50 L130,-50 L130,-90 L-150,-90", "none", 'stroke="#c0c4cc" stroke-width="7"') + R(-150, -58, 280, 16, "#e0e4ea", ol(3)) + Array.from({ length: 14 }, (_, i) => Pa(`M${-146 + i * 20},-42 l10,-8 l10,8`, "#8a9098")).join("") + R(130, -100, 50, 110, "#c83a2a", `rx="12" ${ol(5)}`))).join("")) },
   // grabadora de microcasete en el piso, con la cinta que gira y su luz roja encendida
   grabadora: { capa: "main", f: (x) => G(`translate(${x},${PISO + 10})`, R(-90, -70, 180, 110, "#2a2a30", `rx="12" ${ol(6)}`) + R(-70, -52, 140, 50, "#4a4a52", ol(3)) + `<g data-a="gira" data-b="" data-v="2">${Ci(-34, -27, 16, "#c8c8d0", ol(3))}${Li(-34, -40, -34, -14, OL, 3)}</g><g data-a="gira" data-b="" data-v="2">${Ci(34, -27, 16, "#c8c8d0", ol(3))}${Li(34, -40, 34, -14, OL, 3)}</g>` + Ci(64, 20, 9, "#ff3030", 'data-a="titila" data-v="3"') + Array.from({ length: 4 }, (_, i) => R(-70 + i * 30, 10, 22, 14, "#8a8a92", ol(2))).join("")) },
+  // cara de arcilla: un rostro de barro flotando en el aire, la mitad sana y la otra que se derrite en gotas que caen; los nanitos chispean celestes alrededor
+  cara_arcilla: { capa: "main", f: (x) => G(`translate(${x},${PISO - 430}) scale(0.82)`, `<g data-a="titila" data-b="" data-v="2.2">${luz(0, -20, 300, "#7ad4ff", 0.38)}</g>`
+    + [[20, 140, 0], [62, 128, 1], [98, 96, 2], [122, 30, 3]].map(([dx, dy, i]) => `<g data-a="gotea" data-b="translate(${dx},${dy})" data-v="${i}" transform="translate(${dx},${dy})">${R(-15, -10, 30, 150 + i * 20, "#94683f", `rx="15" ${ol(4)}`)}</g>`).join("")
+    + Pa("M-130,-40 Q-140,-205 0,-212 Q140,-205 130,-40 Q126,92 60,150 Q0,182 -60,150 Q-126,92 -130,-40Z", "#c09a70", ol(7))
+    + Pa("M0,-212 Q140,-205 130,-40 Q126,92 60,150 Q30,166 0,172Z", "#9c7046")
+    + Pa("M-90,-120 Q-60,-150 -20,-128", "none", `stroke="${OL}" stroke-width="6" stroke-linecap="round"`)
+    + El(-52, -62, 26, 17, "#fff", ol(4)) + Ci(-50, -62, 10, OL) + El(56, -40, 22, 30, "#3a2416", ol(4))
+    + Pa("M-20,-30 Q-6,10 -24,24", "none", `stroke="${OL}" stroke-width="5" stroke-linecap="round"`)
+    + Pa("M-54,74 Q0,98 52,86", "none", `stroke="${OL}" stroke-width="7" stroke-linecap="round"`)
+    + [[-170, -150], [160, -190], [190, 40], [-180, 60], [-110, 200], [150, 210]].map(([a, b], i) => `<g data-a="titila" data-b="" data-v="${3 + i}">${Ci(a, b, 9, "#bff0ff", ol(2))}</g>`).join("")) },
+  // jeringa de nanitos: un tubo con líquido celeste que brilla, la aguja hacia abajo y el émbolo apretado
+  jeringa: { capa: "main", f: (x) => G(`translate(${x},${PISO - 330}) rotate(-28)`, `<g data-a="titila" data-b="" data-v="3">${luz(0, -20, 170, "#5ad8ff", 0.5)}</g>`
+    + R(-26, -140, 52, 210, "#eef8fb", `rx="10" ${ol(5)}`) + `<g data-a="titila" data-b="" data-v="4">${R(-18, -50, 36, 112, "#4ad0ff", 'rx="6"')}</g>`
+    + [-110, -80, -50, -20, 10, 40].map((y) => Li(-26, y, -10, y, OL, 3)).join("") + R(-9, -220, 18, 84, "#8a8a92", ol(4)) + R(-40, -230, 80, 16, "#8a8a92", `rx="6" ${ol(4)}`)
+    + R(-34, 66, 68, 14, "#8a8a92", ol(4)) + Li(0, 80, 0, 170, "#c8ccd4", 6)) },
   // máquina del tiempo: auto plateado bajo, de puertas de ala de gaviota abiertas, rejillas atrás y una bobina azul que chisporrotea (quieto)
   maquina_tiempo: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, autoTiempo()) },
   // la máquina a toda velocidad: cruza el cuadro de izquierda a derecha y deja dos estelas de fuego en el piso que siguen ardiendo (llega a la velocidad del salto)
@@ -1232,6 +1249,7 @@ export function crearToon(svg, spec) {
       else if (a === "m88") { const k88 = Math.min(1, Math.max(0, (lt - p.pl.d * 0.12) / Math.max(0.9, p.pl.d * 0.55))), x0 = +v, cx = lerp(-700, 520, ease(k88));
         el.querySelector(".carro").setAttribute("transform", `translate(${(x0 + cx).toFixed(1)},${PISO})`);
         el.querySelectorAll(".ft").forEach((r) => r.setAttribute("width", Math.max(10, cx + 300).toFixed(1))); }
+      else if (a === "gotea") { const kg = Math.min(1, Math.max(0, (lt - 0.1 - v * 0.18) / Math.max(0.8, p.pl.d * 0.7))); el.setAttribute("transform", `${el.dataset.b} scale(1,${(0.12 + 0.88 * ease(kg)).toFixed(3)})`); }
       else if (a === "laser") el.setAttribute("transform", `translate(${(Math.sin(lt * 1.7) * 26 + Math.sin(lt * 5.3) * 6).toFixed(1)},${(Math.cos(lt * 1.3) * 30 + Math.sin(lt * 4.1) * 5).toFixed(1)})`);
       else if (a === "huella") el.setAttribute("opacity", lt > 0.2 + v * 0.28 ? 1 : 0);
       else if (a === "barre") el.setAttribute("transform", `${el.dataset.b} translate(${Math.sin(lt * 1.6) * 180},${Math.cos(lt * 3.2) * 20})`);
