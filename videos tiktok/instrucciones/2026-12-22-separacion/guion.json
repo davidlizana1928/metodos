@@ -1,0 +1,493 @@
+{
+ "titulo": "Separación",
+ "anio": 2022,
+ "tipo": "serie",
+ "animo": "misterio",
+ "paleta": {
+  "a": "#0c4a55",
+  "b": "#cfeee8",
+  "acento": "#37e6c4"
+ },
+ "reparto": {
+  "tu": "mujer pelo=melena colorPelo=#a3431f piel=#f6d3b8 ropa=#2f6fc0 credencial=#1f9a8c pantalon=#1f3f78 zapatos=#1a1a22",
+  "tu_afuera": "mujer pelo=melena colorPelo=#a3431f piel=#f6d3b8 saco=#5a1f3c ropa=#f0e6da panuelo=#e0a83a pantalon=#2a2430 zapatos=#1a1a22",
+  "mark": "hombre pelo=corto colorPelo=#4a3022 piel=#eec6a4 saco=#3c5270 ropa=#ffffff corbata=#1f6f8c credencial=#1f9a8c pantalon=#3c5270",
+  "irving": "hombre pelo=corto colorPelo=gris piel=#e6bd98 saco=#2c2f3c ropa=#e9eef2 corbata=#7a2a34 credencial=#1f9a8c pantalon=#2c2f3c",
+  "dylan": "hombre pelo=rizado colorPelo=negro barba piel=#9a6443 ropa=#8fc6e8 corbata=#c8503a credencial=#1f9a8c pantalon=#4a4438",
+  "jefe": "hombre pelo=corto colorPelo=negro bigote piel=#6b432e ropa=#ffffff corbata=#1f3f8c pantalon=#1c1e28 escala=1.06"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el descanso de un segundo"
+  },
+  {
+   "desde": 5,
+   "nombre": "la puerta que te devuelve"
+  },
+  {
+   "desde": 6,
+   "nombre": "el chip que parte la memoria"
+  },
+  {
+   "desde": 10,
+   "nombre": "la renuncia que no depende de ti"
+  },
+  {
+   "desde": 13,
+   "nombre": "la respuesta de tu otra mitad"
+  }
+ ],
+ "plazo": {
+  "desde": 9,
+  "texto": "FIN DEL TRIMESTRE",
+  "tipo": "reloj"
+ },
+ "firma": {
+  "paleta": "blancos fríos con verde agua, alfombra verde intenso, azul de los terminales antiguos y el rojo de la alarma del ascensor",
+  "lugares": [
+   "pasillo",
+   "oficina",
+   "sala_juntas",
+   "sala_castigo"
+  ],
+  "personajes": [
+   "tu",
+   "tu_afuera",
+   "jefe",
+   "dylan"
+  ],
+  "objetos": [
+   "ascensor",
+   "terminal",
+   "memoria_partida",
+   "tele_gemela"
+  ],
+  "icono": {
+   "objeto": "ascensor",
+   "frases": [
+    1,
+    11,
+    15
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 2,
+    "momento": "la empleada nueva despierta sobre la mesa de una sala cerrada"
+   },
+   {
+    "frase": 5,
+    "momento": "la puerta de salida que la devuelve al mismo pasillo"
+   },
+   {
+    "frase": 9,
+    "momento": "los cuatro escritorios de la alfombra verde y los números que dan miedo"
+   },
+   {
+    "frase": 11,
+    "momento": "la nota detectada en el ascensor con la alarma roja"
+   },
+   {
+    "frase": 12,
+    "momento": "la disculpa repetida 1.072 veces"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     2,
+     3
+    ],
+    "momento": "despertar en la mesa y las cinco preguntas con puntaje perfecto"
+   },
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "la huida por la puerta que siempre devuelve al pasillo"
+   },
+   {
+    "frases": [
+     10,
+     11,
+     12
+    ],
+    "momento": "la renuncia, la nota en el ascensor y el castigo de las 1.072 disculpas"
+   },
+   {
+    "frases": [
+     13,
+     14
+    ],
+    "momento": "el video donde tu otra mitad niega que seas una persona"
+   }
+  ],
+  "tema": "qué queda de ti si borras el trabajo de tu memoria, y quién decide por la parte de ti que se queda encerrada",
+  "spoilers": [
+   "la identidad de la protagonista fuera de la oficina",
+   "quién es en realidad la consejera",
+   "quién es la vecina del jefe del equipo",
+   "el intento más grave de escapar (tema sensible)",
+   "lo que pasa cuando despiertan afuera"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: una mujer despierta sobre una mesa sin recuerdos y responde cinco preguntas. Le explican que un procedimiento separó su memoria del trabajo de la personal. Intenta irse por la puerta de salida y siempre vuelve al mismo pasillo. Conoce a sus tres compañeros. Afuera, el jefe del equipo, viudo, recibe a un excolega que dice haber revertido el procedimiento.",
+    "Acto 2: ella pide renunciar y su mitad de afuera lo rechaza. Los sensores del ascensor detectan sus mensajes; tras romper un vidrio para pasar una nota, la obligan a leer una disculpa 1.072 veces. Amenaza con hacerse daño para grabar un video y su otra mitad responde que ella es una persona y la de adentro no. El equipo explora los pasillos, halla otros departamentos y una sala con cabritas, y descubre que existe una forma de despertarlos afuera.",
+    "Acto 3 y final (uso interno, nunca en la voz): cumplen la meta del trimestre, uno gana la fiesta y se queda a activar el despertar. La protagonista descubre que afuera es la hija del dueño de la empresa y habla ante todos; el jefe del equipo descubre que su esposa está viva y trabaja como consejera; otro encuentra al hombre que ama con pareja. Los desconectan justo cuando lo grita."
+   ],
+   "hitos": [
+    {
+     "hito": "despierta sobre la mesa y responde las cinco preguntas",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "la puerta que la devuelve al mismo pasillo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "el chip que separa la memoria del trabajo y la personal",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "el trabajo de ordenar números que dan miedo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "la nota detectada en el ascensor y la renuncia rechazada",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "las 1.072 disculpas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "el video donde su otra mitad le dice que no es una persona",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14
+     ]
+    },
+    {
+     "hito": "el plan para despertar afuera al cierre del trimestre",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "la protagonista es la hija del dueño de la empresa",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la esposa del jefe del equipo está viva",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el intento de quitarse la vida en el ascensor",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "La empleada nueva: pelo rojizo largo, conjunto azul de oficina y credencial verde agua; rebelde, quiere salir como sea.",
+    "tu_afuera": "La misma mujer fuera de la oficina: abrigo burdeo, pañuelo mostaza y ropa clara; elegante, fría y segura de su decisión.",
+    "jefe": "El supervisor del piso: camisa blanca impecable, corbata azul y bigote; sonríe siempre, premia y castiga con la misma calma.",
+    "dylan": "El compañero más veloz: barba y rizos negros, camisa celeste y corbata roja; ama los premios absurdos de la empresa.",
+    "mark": "El jefe del equipo: traje azul gris y corbata, amable y resignado.",
+    "irving": "El compañero más antiguo: pelo gris, traje oscuro y corbata burdeo, fiel a las reglas."
+   },
+   "palabras_spoiler": [
+    "hija",
+    "dueño",
+    "esposa",
+    "viva",
+    "consejera",
+    "cabritas",
+    "suicidio"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+    "https://en.wikipedia.org/wiki/Good_News_About_Hell",
+    "https://en.wikipedia.org/wiki/In_Perpetuity",
+    "https://severance.wiki/s1e3",
+    "https://scrapsfromtheloft.com/tv-series/severance-s01e04-the-you-you-are-transcript",
+    "https://collider.com/severance-break-room-explained",
+    "https://tv.apple.com/cl/show/severance/umc.cmc.1srk2goyh2q2zdxcx605w8vtx"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "ciencia_ficcion"
+   ],
+   "tono": "inquietante, limpio y absurdo: blancos fríos, simetría de oficina y una sonrisa que esconde el encierro",
+   "gancho": "yt-script",
+   "por_que": "es una pesadilla de oficina: la tensión no viene de monstruos sino de pasillos iguales, puertas que devuelven y una enemiga que tiene tu cara"
+  },
+  "ambiente": {
+   "pasillo": {
+    "luz": "tubos blancos sin sombra que nunca se apagan",
+    "clima": "aire quieto de subterráneo, sin ventanas",
+    "color": "blanco y verde agua, rojo cuando suena la alarma"
+   },
+   "oficina": {
+    "luz": "paneles blancos en un cielo bajo",
+    "clima": "silencio de una sala enorme casi vacía",
+    "color": "alfombra verde intenso, blanco y azul de los terminales"
+   },
+   "sala_juntas": {
+    "luz": "un foco cálido sobre la mesa",
+    "clima": "sala cerrada con llave",
+    "color": "madera café, alfombra verde y puerta verde agua"
+   },
+   "sala_castigo": {
+    "luz": "un foco ámbar en la oscuridad",
+    "clima": "cuarto angosto y frío",
+    "color": "petróleo oscuro con letras ámbar"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "pasillo",
+    "rasgos_en_escena": "conjunto azul de oficina y credencial, siempre la misma ropa de trabajo"
+   },
+   "tu_afuera": {
+    "ambiente": "pasillo",
+    "rasgos_en_escena": "abrigo burdeo y pañuelo mostaza, ropa de invierno del mundo de afuera"
+   },
+   "jefe": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "camisa blanca y corbata azul, sonriendo frente a quien quiere renunciar"
+   },
+   "dylan": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "camisa celeste, corbata roja y credencial junto a su terminal"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Un segundo de descanso: sales del trabajo y ya estás entrando otra vez.",
+   "clave": "1 SEGUNDO",
+   "escena": "pasillo dia | tu:caminar:miedo@0~-0.02, tu:caminar:feliz@-0.75~0 | ascensor@0 | general",
+   "ve": {
+    "sales": "ascensor",
+    "entrando": "miedo",
+    "trabajo": "pasillo"
+   }
+  },
+  {
+   "texto": "Eres una oficinista, pero despiertas sobre una mesa sin recordar ni tu nombre.",
+   "clave": "SIN NOMBRE",
+   "inserto": "foto SIN NOMBRE",
+   "escena": "sala_juntas dia | tu:acostado:miedo@0.35 | mesa_juntas@0.1 | medio",
+   "ve": {
+    "mesa": "mesa_juntas",
+    "despiertas": "acostado",
+    "oficinista": "tu"
+   }
+  },
+  {
+   "texto": "Una voz te hace cinco preguntas, no sabes casi nada, y te felicita: puntaje perfecto.",
+   "clave": "5 PREGUNTAS",
+   "inserto": "documento PERFECTO",
+   "escena": "sala_juntas dia | tu:hablar:sorpresa@-0.45 | mesa_juntas@0.1, parlante@0.12 | picado",
+   "ve": {
+    "voz": "parlante",
+    "perfecto": "inserto",
+    "preguntas": "hablar"
+   }
+  },
+  {
+   "texto": "Corres a la salida, sin saber que quien te encerró tiene tu misma cara.",
+   "clave": "TU MISMA CARA",
+   "promesa": true,
+   "escena": "pasillo dia | tu:correr:decidido@-1.1~-0.3 | puerta_salida@0.58 | general",
+   "ve": {
+    "corres": "correr",
+    "salida": "puerta_salida",
+    "cara": "tu"
+   }
+  },
+  {
+   "texto": "Pero cruzas la puerta y apareces en el mismo pasillo blanco, una y otra vez.",
+   "clave": "EL MISMO PASILLO",
+   "kicker": "LA TRAMPA",
+   "escena": "pasillo dia | tu:correr:miedo@-1.2~-0.3, tu:correr:feliz@-0.4~1.8 | puerta_salida@0.58 | general temblor",
+   "ve": {
+    "cruzas": "recorrido",
+    "puerta": "puerta_salida",
+    "pasillo": "pasillo"
+   }
+  },
+  {
+   "texto": "Entonces te explican: una cirugía te puso un chip que partió tu memoria en dos.",
+   "clave": "EL CHIP",
+   "escena": "hospital noche | tu:miedo:sorpresa@-0.72 | memoria_partida@0.14 | general",
+   "ve": {
+    "chip": "memoria_partida",
+    "cirugía": "hospital",
+    "memoria": "memoria_partida"
+   }
+  },
+  {
+   "texto": "Afuera, tu otra mitad duerme, ve el sol y no sabe nada de ti.",
+   "clave": "TU OTRA MITAD",
+   "inserto": "foto TU OTRA MITAD",
+   "escena": "calle tarde nieve extras3 | tu_afuera:caminar:feliz@-1.1~-0.4 | | picado",
+   "ve": {
+    "afuera": "calle",
+    "sol": "tarde",
+    "mitad": "tu_afuera"
+   }
+  },
+  {
+   "texto": "Tú solo existes en la oficina: sin sol, sin domingos, sin familia.",
+   "clave": "SOLO EXISTES AQUÍ",
+   "inserto": "lista SIN SOL; SIN DOMINGOS; SIN FAMILIA",
+   "escena": "oficina dia | tu:parado:triste@-0.4 | | general>medio",
+   "ve": {
+    "oficina": "oficina",
+    "existes": "tu",
+    "familia": "inserto"
+   }
+  },
+  {
+   "texto": "Cada trimestre, con tres compañeros, ordenas números que dan miedo sin saber para qué.",
+   "clave": "NÚMEROS",
+   "escena": "oficina dia | tu:pensar:miedo@0.02, mark:parado:neutral@-0.5, irving:parado:neutral@1.02, dylan:parado:sorpresa@-1.4~-1.02 | terminal@0.52 | general",
+   "ve": {
+    "números": "terminal",
+    "compañeros": "mark+irving+dylan",
+    "miedo": "miedo"
+   }
+  },
+  {
+   "texto": "El problema: quieres renunciar, y solo tu otra mitad puede aprobarlo.",
+   "clave": "RENUNCIAR",
+   "escena": "oficina dia | tu:hablar:decidido@-0.55, jefe:parado:feliz@1.4~0.55 | | general",
+   "ve": {
+    "renunciar": "hablar",
+    "problema": "jefe",
+    "quieres": "decidido"
+   }
+  },
+  {
+   "texto": "Por eso escondes una nota en el ascensor, pero los sensores la detectan.",
+   "clave": "LA NOTA",
+   "escena": "pasillo noche | tu:gritar:miedo@0 | ascensor@0, nota@0, alarma@0 | general temblor",
+   "ve": {
+    "nota": "nota",
+    "ascensor": "ascensor",
+    "sensores": "alarma"
+   }
+  },
+  {
+   "texto": "Insistes, y en el cuarto de castigo pides perdón mil setenta y dos veces.",
+   "clave": "1.072 VECES",
+   "inserto": "dato 1.072 veces perdón",
+   "escena": "sala_castigo noche | tu:hablar:triste@-0.35 | | general>primer_plano",
+   "ve": {
+    "perdón": "hablar",
+    "cuarto": "sala_castigo",
+    "castigo": "noche"
+   }
+  },
+  {
+   "texto": "Lo peor: de vuelta en la oficina, tu otra mitad por fin responde en un video.",
+   "clave": "RESPONDE",
+   "escena": "oficina noche | tu:caminar:sorpresa@-1.4~-0.68 | tele_gemela@0.24 | general",
+   "ve": {
+    "video": "tele_gemela",
+    "mitad": "tele_gemela",
+    "responde": "tele_gemela"
+   }
+  },
+  {
+   "texto": "Quien te encerró tiene tu misma cara y te dice: tú no eres una persona.",
+   "clave": "NO ERES PERSONA",
+   "estribillo": true,
+   "escena": "oficina noche | tu_afuera:hablar:enojo@0 | dentro_tele@0 | medio>primer_plano temblor",
+   "ve": {
+    "cara": "tu_afuera",
+    "dice": "hablar",
+    "encerró": "dentro_tele"
+   }
+  },
+  {
+   "texto": "Y justo cuando acaba el trimestre y encuentras cómo despertar afuera…",
+   "clave": "DESPERTAR AFUERA",
+   "escena": "pasillo noche | tu:caminar:decidido@-0.85~0 | ascensor@0 | general>primer_plano",
+   "ve": {
+    "despertar": "ascensor",
+    "afuera": "ascensor",
+    "encuentras": "decidido"
+   }
+  },
+  {
+   "texto": "Se trata de Separación.",
+   "titulo": true,
+   "escena": "pasillo noche | tu:parado:miedo@-1.1, tu_afuera:parado:enojo@1.1 | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿borrarías el trabajo de tu memoria?",
+   "clave": "¿LO BORRARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "hospital noche | tu:pensar:decidido@-0.72 | memoria_partida@0.14 | general",
+   "ve": {
+    "memoria": "memoria_partida",
+    "borrarías": "pensar"
+   }
+  },
+  {
+   "texto": "Mándasela a ese amigo que odia los lunes.",
+   "clave": "ODIA LOS LUNES",
+   "compartir": true,
+   "escena": "oficina dia | dylan:pensar:triste@-0.1, tu:caminar:feliz@-1.4~-0.72 | terminal@0.62 | general",
+   "ve": {
+    "amigo": "dylan",
+    "lunes": "oficina"
+   }
+  }
+ ]
+}
