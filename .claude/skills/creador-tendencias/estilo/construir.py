@@ -53,6 +53,7 @@ import soundfile as sf
 AQUI = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import insertos  # noqa: E402
+import voz as voz_alex  # noqa: E402
 PLANTILLA = AQUI / "plantilla"
 SFX = AQUI.parent.parent / "media-use" / "audio" / "assets" / "sfx"
 HF_VOZ = "hyperframes@0.9.104"          # versión con la que la voz Alex salió fluida (04-12-2026)
@@ -84,9 +85,7 @@ def dur(wav):
 
 
 # ───────────────────────── voz ─────────────────────────
-def voz(frases, d):
-    tmp = d / "_voz"
-    tmp.mkdir(exist_ok=True)
+def voz_por_frase(frases, tmp):
     piezas, t, tiempos = [], 0.0, []
     for i, f in enumerate(frases):
         texto = f["texto"].strip()
@@ -103,7 +102,23 @@ def voz(frases, d):
         tiempos.append({"inicio": t, "fin": t + len(x) / SR})
         piezas += [x, np.zeros(int(pausa * SR))]
         t += len(x) / SR + pausa
-    y = np.concatenate(piezas)
+    return np.concatenate(piezas), tiempos, t
+
+
+def voz(g, d):
+    """Voz Alex fluida por párrafos (voz.py). Si el modelo con tiempos no está, vuelve a la voz por frase y lo avisa."""
+    tmp = d / "_voz"
+    tmp.mkdir(exist_ok=True)
+    try:
+        y, tiempos, avisos = voz_alex.sintetizar(g, tmp)
+        t = len(y) / SR
+        rit = [x["ritmo"] for x in tiempos]
+        print(f"voz fluida: {np.mean(rit):.1f} sílabas/s (de {min(rit):.1f} a {max(rit):.1f})")
+        for x in avisos:
+            print("AVISO VOZ:", x)
+    except Exception as ex:  # sin red o sin el paquete: la voz anterior sirve, pero se dice
+        print(f"AVISO VOZ: no se pudo usar la voz fluida ({ex}); sale la voz por frase, con menos ritmo")
+        y, tiempos, t = voz_por_frase(g["frases"], tmp)
     sf.write(tmp / "voz_cruda.wav", y, SR)
     run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp / "voz_cruda.wav"), "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
          "-ar", str(SR), str(d / "assets" / "voz.wav")])
@@ -174,7 +189,8 @@ CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado"
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
            "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano",
-           "pasillo", "oficina", "sala_juntas", "sala_castigo"}
+           "pasillo", "oficina", "sala_juntas", "sala_castigo",
+           "barrio_pastel", "bano_pastel", "cuarto_pastel", "casa_modelo", "boda", "cabina_camion"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
@@ -182,10 +198,11 @@ PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpi
          "puerta", "sombra", "arbol", "fogata", "pelota", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
          "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora", "maquina_tiempo", "maquina_88", "torre_reloj", "cara_arcilla", "jeringa",
-         "ascensor", "memoria_partida", "terminal", "mesa_juntas", "parlante", "tele_gemela", "nota", "alarma", "puerta_salida", "dentro_tele"} | {f"salida{n}" for n in range(9)}
+         "ascensor", "memoria_partida", "terminal", "mesa_juntas", "parlante", "tele_gemela", "nota", "alarma", "puerta_salida", "dentro_tele",
+         "votos", "espejo", "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "tablero", "zapatos", "invitacion", "discurso"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
-PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
+PJ_RE = re.compile(r"^(\w+)(?::(\w*(?:\+\w+)?))?(?::(\w*(?:\+\w+)?))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?(?:#([\d.]+|\?)(?:_([\d.]+))?)?([<>])?$")
 
 
 def parse_pj(desc):
@@ -530,7 +547,9 @@ def escenas(g):
             if not m:
                 errores.append(f"frase {i + 1}: personaje mal escrito «{tok}»")
                 continue
-            nombre, pose, emo, x, x2, d = m.groups()
+            nombre, pose, emo, x, x2, nota, nota2, d = m.groups()
+            pose, _, pose2 = (pose or "").partition("+")   # «caminar+telefono»: llega caminando y contesta
+            emo, _, emo2 = (emo or "").partition("+")      # «feliz+miedo»: la cara cambia a mitad de frase
             base = reparto.get(nombre) or ({"tipo": nombre} if nombre in TIPOS else None)
             if base is None:
                 errores.append(f"frase {i + 1}: «{nombre}» no está en el reparto")
@@ -542,6 +561,18 @@ def escenas(g):
                 o["x2"] = float(x2)  # recorrido: entra, cruza o sale del cuadro durante la frase
             if d:
                 o["dir"] = d
+            if pose2:
+                o["pose2"] = pose2
+                if pose2 not in POSES:
+                    errores.append(f"frase {i + 1}: pose «{pose2}» no existe")
+            if emo2:
+                o["emocion2"] = emo2
+                if emo2 not in EMOS:
+                    errores.append(f"frase {i + 1}: emoción «{emo2}» no existe")
+            if nota:
+                o["nota"] = nota                          # «#4.2_2.6»: nota que flota sobre la cabeza y baja o sube
+            if nota2:
+                o["nota2"] = nota2
             if o["pose"] not in POSES:
                 errores.append(f"frase {i + 1}: pose «{o['pose']}» no existe")
             if o["emocion"] not in EMOS:
@@ -567,7 +598,15 @@ def escenas(g):
             errores += [f"frase {i + 1}: inserto {x}" for x in insertos.errores(f["inserto"])]
         out.append(e)
         previa = e
+    desde = (g.get("plazo") or {}).get("desde")
+    for i, e in enumerate(out):
+        out[i] = dict(e, plazo=True) if desde and desde <= i + 1 <= ((g.get("plazo") or {}).get("hasta") or 999) else e  # el reloj del plazo ya se ve arriba
     return out, errores
+
+
+# Objetos con animación por etapas: enseñan una idea de la obra paso a paso (la nota que baja, el chip que parte la memoria).
+EXPLICAN = {"ascensor", "memoria_partida", "alarma", "maquina_88", "torre_reloj", "cara_arcilla", "tele_gemela", "votos", "espejo",
+            "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "zapatos", "invitacion"}
 
 
 # Movimiento (ref08): la escena cambia, alguien entra o cruza, la cámara corta, el fondo vive.
@@ -582,11 +621,13 @@ def movimientos(e):
         m.append("recorrido")
     if any(o.get("dir") and o.get("pose") in CAMINAN for o in e.get("personajes", [])):
         m.append("camina")
+    if any(o.get("pose2") or o.get("emocion2") or o.get("nota2") for o in e.get("personajes", [])):
+        m.append("cambia")
     if e.get("camara2"):
         m.append("corte")
     if e.get("extras"):
         m.append("figurantes")
-    if any(p.get("aparece") or p.get("nombre") in ("nubes", "pajaros", "caza", "escuadron", "maquina_88", "cara_arcilla", "ascensor", "memoria_partida", "alarma") for p in e.get("props", [])):
+    if any(p.get("aparece") or p.get("nombre") in EXPLICAN or p.get("nombre") in ("nubes", "pajaros", "caza", "escuadron", "maquina_88", "cara_arcilla", "ascensor", "memoria_partida", "alarma") for p in e.get("props", [])):
         m.append("objeto")
     if "detalle" in (e.get("camara"), e.get("camara2")):
         m.append("detalle")
@@ -650,13 +691,15 @@ LUGAR_REGLAS = [
     (r"\bcabina\b|cockpit", ("cabina", "avion"), (), "la cabina (lugar cabina del caza o avion por dentro)"),
     (r"templo|monasterio|santuario", ("templo",), (), "el templo (lugar templo)"),
     (r"base militar|cuartel|campamento militar|\ben la base\b", ("base",), (), "la base (lugar base)"),
+    (r"cami[oó]n\b|camioner[oa]", ("cabina_camion",), (), "la cabina del camión (lugar cabina_camion)"),
+    (r"\bfiesta de bodas?|\ben (la|una|su) boda\b", ("boda", "carretera"), ("invitacion",), "la boda (lugar boda) o la invitación"),
     (r"sótano", ("sotano",), (), "sotano"),
     (r"torre del reloj|campanario", (), ("torre_reloj",), "la torre del reloj (objeto torre_reloj)"),
-    (r"\bba[ñn]os?\b|ba[ñn]era|inodoro|retrete|azulejos", ("bano",), (), "el baño (lugar bano: azulejos sucios, tubos, bañera e inodoro)"),
+    (r"\bba[ñn]os?\b|ba[ñn]era|inodoro|retrete|azulejos", ("bano", "bano_pastel"), (), "el baño (lugar bano: azulejos sucios, tubos, bañera e inodoro)"),
     (r"bosque", ("bosque",), (), "bosque"),
     (r"hospital|cl[ií]nica|quir[oó]fano|cirug", ("hospital",), (), "hospital"),
     (r"carretera|autopista", ("carretera",), (), "carretera"),
-    (r"\bautos?\b|al volante|conduc[eií]|manej|barranco|choque", ("carretera", "calle", "ciudad"), ("auto", "patrulla", "casa_rodante", "maquina_tiempo", "maquina_88"), "el auto en la calle o la carretera"),
+    (r"\bautos?\b|al volante|conduc[eií]|manej|barranco|choque", ("carretera", "calle", "ciudad"), ("auto", "auto_viejo", "patrulla", "casa_rodante", "maquina_tiempo", "maquina_88"), "el auto en la calle o la carretera"),
     (r"b[oó]veda|b[uú]nker|instalaci[oó]n secreta", ("boveda",), (), "la bóveda (lugar boveda)"),
     (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle", "aldea", "cosecha"), (), "el pueblo (aldea, villa o calle)"),
     (r"\bmetro\b|subterr[aá]ne|\band[eé]n|pasillo del metro", ("metro", "anden"), (), "el pasillo del metro (lugar metro)"),
@@ -674,7 +717,7 @@ LUGAR_REGLAS = [
     (r"muralla|murall[oó]n", ("muralla",), (), "la muralla (lugar muralla)"),
     (r"oficina\b|despacho", ("oficina", "comisaria"), (), "la oficina (lugar oficina: alfombra verde y terminales; o comisaria: escritorio y persianas)"),
     (r"ascensor|elevador", (), ("ascensor",), "el ascensor (objeto ascensor, con sus puertas)"),
-    (r"^\W*afuera\b", ("calle", "ciudad", "villa", "aldea", "prado", "playa", "carretera", "bosque"), (), "el mundo de afuera (calle, ciudad, villa, prado…)"),
+    (r"^\W*afuera\b", ("calle", "ciudad", "villa", "aldea", "prado", "playa", "carretera", "bosque", "barrio_pastel", "boda"), (), "el mundo de afuera (calle, ciudad, villa, prado…)"),
     (r"cuarto (de castigo|oscuro)|sala de castigo", ("sala_castigo",), (), "el cuarto de castigo (lugar sala_castigo)"),
     (r"sala de (juntas|reuniones)", ("sala_juntas",), (), "la sala de juntas (lugar sala_juntas)"),
     (r"pasillo blanco|pasillos? de la oficina", ("pasillo",), (), "el pasillo blanco (lugar pasillo)"),
@@ -684,7 +727,7 @@ LUGAR_REGLAS = [
     (r"escuela|colegio|\bclase\b|universidad", ("aula",), (), "aula"),
     (r"\bbar\b|cantina", ("bar",), (), "bar"),
     (r"\bciudad\b|nueva york|londres|\bpar[ií]s\b|metr[oó]polis|edificios", ("ciudad", "calle"), (), "la ciudad (ciudad o calle)"),
-    (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle", "metro", "anden", "pasillo"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
+    (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle", "metro", "anden", "pasillo", "casa_modelo", "bano_pastel", "cuarto_pastel"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
 ]
 # Lugares que el motor todavía no dibuja: si la voz los nombra, se agregan a toon.js (LUG) antes de seguir.
 SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|\bisla\b|selva|\bmina\b|submarino|museo|laboratorio|\bhotel\b|casino|estadio|\bcirco\b|cementerio|\bpalacio\b"
@@ -711,7 +754,7 @@ REGLAS = [
     (r"laberint", lambda e: _tiene(e, props=("laberinto",)), "laberinto"),
     (r"m[aá]quina del tiempo", lambda e: _tiene(e, props=("maquina_tiempo", "maquina_88")), "la máquina del tiempo (objeto maquina_tiempo o maquina_88)"),
     (r"\brayos?\b|rel[aá]mpago", lambda e: _tiene(e, props=("torre_reloj",)) or e["lluvia"], "el rayo (objeto torre_reloj o tormenta con lluvia)"),
-    (r"reloj|(menos|sin|poco|contra el) tiempo|tiempo se (acaba|agota)|(?<!por )\bhoras?\b", lambda e: _tiene(e, props=("reloj", "torre_reloj")) or e["camara"] in ("aerea",), "reloj (objeto reloj o torre_reloj)"),
+    (r"reloj|(menos|sin|poco|contra el) tiempo|tiempo se (acaba|agota)|(?<!por )\bhoras?\b", lambda e: _tiene(e, props=("reloj", "torre_reloj")) or e.get("plazo") or e["camara"] in ("aerea",), "reloj (objeto reloj o torre_reloj)"),
     (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",), roles=("hija", "nina", "hijas", "hija_adulta")), "la hija (o hija_adulta) o una niña en escena"),
     (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",), roles=("hijo", "nino", "hijo_adulto")), "el hijo (o hijo_adulto) o un niño en escena"),
     (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
@@ -775,7 +818,7 @@ def elementos(e):
     v |= {"extras"} if e.get("extras") else set()
     v |= {p["nombre"] for p in e["props"]}
     for o in e["personajes"]:
-        v |= {o.get("rol", ""), o["tipo"], o["pose"], o.get("emocion", "")} | {k for k, x in o.items() if x is True or k in DISTINTIVOS}
+        v |= {o.get("rol", ""), o["tipo"], o["pose"], o.get("pose2", ""), o.get("emocion", ""), o.get("emocion2", ""), "marcador" if o.get("nota") else ""} | {k for k, x in o.items() if x is True or k in DISTINTIVOS}
         if "x2" in o:
             v.add("recorrido")
     if e.get("inserto"):
@@ -847,6 +890,63 @@ def revisar_icono(g, esc):
         err.append(f"frase 1: el icono «{o}» está quieto; muéstralo en acción (que aparezca con «+», que alguien cruce o un corte de cámara)")
     if len(con) < 3:
         err.append(f"firma: el icono «{o}» aparece en {len(con)} frase(s); lo que hace única a la obra se ve en acción 3 veces o más (blow-up de Nada es lo que parece)")
+    return err
+
+
+def revisar_pide(g, esc):
+    """El guion manda (pedido del usuario, 22-12-2026): primero se escribe qué pide el guion, como se ve en la obra, y después se
+    busca o se dibuja en el motor. «pide» en guion.json: [{"frases": [3], "que": "espejo donde ensaya la risa", "obra": "cada mañana
+    practica risas frente al espejo del baño", "elemento": "espejo"}]. Un objeto parecido del motor no vale como reemplazo."""
+    err, pide = [], g.get("pide")
+    if not isinstance(pide, list) or not pide:
+        return ["falta «pide»: antes de mirar el motor, escribe qué objetos y lugares pide cada frase y cómo se ven en la obra (SKILL § 4, 2 d)"]
+    cubiertas, elems = set(), []
+    for n, q in enumerate(pide, 1):
+        if not isinstance(q, dict) or not all(q.get(k) for k in ("frases", "que", "obra", "elemento")):
+            err.append(f"pide {n}: necesita frases, que, obra (cómo se ve en la película o serie) y elemento")
+            continue
+        if len(str(q["obra"]).split()) < 5:
+            err.append(f"pide {n} («{q['que']}»): «obra» explica en 5 palabras o más cómo es en la película o serie")
+        for i in q["frases"]:
+            if not 1 <= i <= len(esc):
+                err.append(f"pide {n}: la frase {i} no existe")
+                continue
+            cubiertas.add(i)
+            hay = elementos(esc[i - 1])
+            if not set(str(q["elemento"]).split("+")) & hay:
+                err.append(f"frase {i}: el guion pide «{q['que']}» y la escena no lo tiene (falta «{q['elemento']}»): dibújalo en toon/toon.js, no lo cambies por otro parecido")
+        elems += str(q["elemento"]).split("+")
+    for i, f in enumerate(g["frases"], 1):
+        if i not in cubiertas and not f.get("titulo") and not f.get("compartir"):
+            err.append(f"frase {i} («{f['texto'][:40]}…»): «pide» no dice qué necesita para verse como en la obra")
+    gen = [x for x in elems if x in GENERICOS]
+    if len(gen) > max(2, len(pide) // 4):
+        err.append(f"pide: {len(gen)} elementos son genéricos del motor ({', '.join(sorted(set(gen)))}); el video debe verse como la obra: dibuja los suyos")
+    return err
+
+
+def revisar_explica(g, esc):
+    """Animaciones que explican (pedido del usuario, 22-12-2026): la idea difícil se ve ocurrir por etapas, como la mente que se
+    divide a mitad del ascensor. «explica»: [{"frase": 10, "idea": "cada mal voto vale doble", "elemento": "voto_doble",
+    "etapas": ["cae una estrella roja", "se parte en dos golpes"]}]"""
+    err, ex = [], g.get("explica")
+    if not isinstance(ex, list) or len(ex) < 3:
+        return ["falta «explica»: 3 o más animaciones que enseñen por etapas una idea de la obra (SKILL § 4, 2 e)"]
+    for n, q in enumerate(ex, 1):
+        if not isinstance(q, dict) or not all(q.get(k) for k in ("frase", "idea", "elemento", "etapas")) or len(q["etapas"]) < 2:
+            err.append(f"explica {n}: necesita frase, idea, elemento y 2 etapas o más")
+            continue
+        i, el = q["frase"], q["elemento"]
+        if not 1 <= i <= len(esc):
+            err.append(f"explica {n}: la frase {i} no existe")
+            continue
+        e = esc[i - 1]
+        vivo = el in EXPLICAN and any(p["nombre"] == el for p in e["props"])
+        vivo = vivo or (el == "marcador" and any(o.get("nota2") for o in e["personajes"]))
+        if not vivo:
+            err.append(f"explica {n} (frase {i}): «{el}» no está en la escena o no cambia por etapas; dibújalo con «paso(…)» en toon/toon.js y agrégalo a EXPLICAN")
+    if len({q.get("frase") for q in ex if isinstance(q, dict)}) < 3:
+        err.append("explica: las animaciones van en 3 frases distintas o más")
     return err
 
 
@@ -961,7 +1061,7 @@ def construir_html(g, tiempos, total):
                 js.append(f'tl.from("#k{i} span", {{opacity: 0, y: -16, duration: .45, ease: "power3.out"}}, {a});')
         # Portada (pedido del usuario, 21-12-2026): el cuadro del título es el clip de portada, así que
         # va centrado y limpio, sin subtítulos encima; la voz sigue sonando.
-        ws = [] if f.get("titulo") else palabras(f["texto"], tiempos[i]["inicio"], tiempos[i]["fin"])
+        ws = [] if f.get("titulo") else tiempos[i].get("palabras") or palabras(f["texto"], tiempos[i]["inicio"], tiempos[i]["fin"])
         for gi in range(0, len(ws), 4):
             grupo = ws[gi:gi + 4]
             ga = round(grupo[0][1], 3)
@@ -986,7 +1086,8 @@ def construir_html(g, tiempos, total):
     pz = g.get("plazo") or {}
     if pz.get("desde") and 1 <= pz["desde"] <= idx_titulo:
         pa = tramo(pz["desde"] - 1)[0]
-        pd = round(max(1.0, t_tit - 0.06 - pa), 3)
+        fin_pz = tramo(pz["hasta"])[0] if pz.get("hasta") and pz["desde"] < pz["hasta"] < idx_titulo else t_tit  # «hasta»: el plazo ya llegó (la boda es hoy)
+        pd = round(max(1.0, fin_pz - 0.06 - pa), 3)
         if pz.get("tipo") == "foto":
             ico = ('<svg width="50" height="57" viewBox="0 0 74 84"><rect x="3" y="3" width="68" height="78" rx="4" fill="#f4efe4" stroke="#111" stroke-width="4"/>'
                    '<rect x="10" y="10" width="54" height="48" fill="#7aa8c8"/>'
@@ -1129,7 +1230,7 @@ def main():
     errores += revisar_firma(g, esc)
     errores += revisar_tratamiento(g, esc)
     em, am = revisar_movimiento(g, esc)
-    errores += em + revisar_ve(g, esc) + revisar_acciones(g, esc) + revisar_icono(g, esc)
+    errores += em + revisar_ve(g, esc) + revisar_acciones(g, esc) + revisar_icono(g, esc) + revisar_pide(g, esc) + revisar_explica(g, esc)
     for x in am + revisar_fondos(g, esc):
         print("AVISO:", x)
     avisos = coherencia(g, esc)
@@ -1138,11 +1239,15 @@ def main():
     if (errores or avisos) and "--forzar" not in a:
         sys.exit("Corrige las escenas de guion.json (o usa --forzar) y vuelve a correr.")
     g["_escenas"] = esc
+    # un error de sintaxis en el motor deja la pantalla en blanco y se nota recién minutos después: se revisa antes
+    mod = subprocess.run(["node", "--input-type=module", "--check"], input=(AQUI / "toon" / "toon.js").read_text(encoding="utf-8"), capture_output=True, text=True)
+    if mod.returncode:
+        sys.exit("ERROR: toon/toon.js no compila:\n" + mod.stderr[:600])
     proy = d / "proyecto"
     shutil.copytree(PLANTILLA, proy, dirs_exist_ok=True,
                     ignore=shutil.ignore_patterns("index.html", "renders", "snapshots", ".hyperframes", ".gitignore"))
     (proy / "assets").mkdir(exist_ok=True)
-    tiempos, fin_voz = voz(g["frases"], proy)
+    tiempos, fin_voz = voz(g, proy)
     total = round(fin_voz + COLA, 3)
     idx_t = next((i for i, f in enumerate(g["frases"]) if f.get("titulo")), len(g["frases"]) - 1)
     cierre = total - tiempos[idx_t]["inicio"]

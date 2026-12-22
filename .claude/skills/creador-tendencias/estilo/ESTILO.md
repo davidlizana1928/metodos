@@ -200,6 +200,8 @@ Corre sola dentro de `construir.py`, después del chequeo y antes del render (un
 
 Escena = `lugar [noche|dia|tarde] [lluvia|nieve] [extrasN] | rol:pose:emoción[@x[~x2]][<|>], … | objeto[@x][+], … | cámara[>cámara2] [temblor]`.
 
+- **Dos poses y dos caras en una frase (22-12-2026):** `tu:caminar+telefono:feliz+miedo@-0.9~0#4.2_2.6` = llega caminando feliz, y en el acento de la frase saca el teléfono y se asusta. `pose+pose2`, `emocion+emocion2`.
+- `#4.2` = **marcador** sobre la cabeza (nota, vidas, puntaje); `#4.2_2.6` baja o sube durante la frase y cambia de color; `#?` deja la duda. Solo si la obra tiene un número pegado a la gente.
 - `@x~x2` = **recorrido**: el personaje va de `x` a `x2` durante la frase y la cámara lo sigue. Fuera de cuadro es ±1,3 (`@-1.3~0` entra por la izquierda; `@0~1.4` sale por la derecha). Con `caminar` o `correr` mueve las piernas; al llegar se queda parado.
 - `extrasN` = N figurantes (1 a 6; `extras` = 3) que cruzan el fondo caminando: calle, ciudad, aeropuerto, base, aula, hospital, bar.
 - `objeto@x+` = el objeto **aparece** a mitad de frase con un salto (la maleta al decidir quedarte, el reloj cuando empieza la cuenta).
@@ -292,16 +294,33 @@ La voz es la autoridad. Se escucha **cada palabra** y se retrata con el máximo 
 
 ## Sonido
 
-- **Voz:** Alex (Kokoro em_alex, velocidad 1,1), −16 LUFS, pausas de 0,12 s entre frases y 0,35 s tras «…».
+- **Voz fluida (22-12-2026, `estilo/voz.py`):** Alex (Kokoro `em_alex`) lee por **párrafos** (un momento del guion a la vez), así la entonación sigue de una frase a la otra. Ritmo objetivo de 6,5 sílabas por segundo; cada frase queda entre 5,9 y 7,1. Las pausas salen de la puntuación (coma corta, punto, «…») y hay un respiro de 0,4 s entre momentos. Los subtítulos usan el tiempo real de cada palabra. −16 LUFS.
+  - Si el modelo con tiempos no se puede bajar, usa la voz por frase de antes y lo avisa.
 - **Música propia** (código) según el ánimo, volumen 0,45. Ánimos: suspenso 92 BPM, misterio 84, drama 76, emoción 80, acción 118, terror 70, comedia 108.
 - **Efectos** (Pixabay, uso libre): whoosh en los destellos, golpe grave en el título.
 
+## Movimiento fluido (pedido del usuario, 22-12-2026)
+
+La fluidez y la fidelidad al guion mandan. Un plano nunca es una foto con zoom.
+
+- **Primero la historia:** cada frase tiene un antes, un cambio y un después. Se logra con segunda pose y segunda cara, un marcador que cambia o un objeto con etapas.
+- **Etapas con `paso(t0, t1, de, a, svg, ox, oy, rebote)`** en `toon/toon.js`: `t0` y `t1` van de 0 a 1 dentro de la frase; `de` y `a` son `[x, y, giro, escala, opacidad]`. Se encadenan para explicar: aparece, se transforma, deja el resultado.
+- **Ya viene en el motor:** pasos ligados a la distancia, llegada suave, respiración, balanceo del torso, cámara que respira y se asienta en cada frase, motas en el primer plano y paralaje más marcado.
+- **Lo que vuela** (estrellas, papeles, votos) va **detrás** de los personajes y nunca cruza una cara.
+
 ## Ampliar el motor
+
+- **El guion pide, el motor apoya:** se dibuja lo que falta para la obra antes de buscar un parecido (SKILL § 4, 2 d).
 
 Si una obra necesita un lugar u objeto que no existe, se agrega en `toon/toon.js` (`LUG`, `PROPS`), se suma a las listas de `construir.py` (`LUGARES` y `LUGAR_REGLAS` con las palabras que lo nombran; si estaba en `SIN_DIBUJO`, se saca de ahí) y se anota aquí. El lugar nuevo se prueba con `--sin-render` y se mira su cuadro antes del render. Un inserto nuevo se agrega en `insertos.py` (`TIPOS` y su dibujo) y en la lista de arriba.
 
 - **Lugares y objetos agregados el 21-12-2026:** lugar `bano` (baño en ruinas: azulejos verdosos sucios, tubos oxidados, bañera, inodoro, espejo y tubo fluorescente que parpadea); objetos `cadena` (de la tubería al tobillo del personaje en x), `sierra` (dos sierras de arco en el piso), `grabadora` (microcasete con la luz roja), `maquina_tiempo` (auto plateado de puertas de ala de gaviota abiertas y bobina azul que chisporrotea), `maquina_88` (el mismo auto cruzando el cuadro y dejando dos estelas de fuego que siguen ardiendo: el icono en acción) y `torre_reloj` (torre del pueblo con el reloj detenido y el rayo en zigzag sobre la punta).
 - **Objetos y ambiente agregados el 21-12-2026 (*Clayface*):** `cara_arcilla` (rostro de barro flotando junto al personaje, mitad sano y mitad que se derrite en gotas que se alargan durante el plano, con nanitos celestes que chispean; cuenta como objeto en movimiento) y `jeringa` (tubo con líquido celeste brillante y aguja). Va cerca del protagonista (unos 0,55 de distancia en @x, por ejemplo personaje @-0,3 y cara @0,28): más lejos, la cámara `medio` lo corta. De noche, `hospital` es un laboratorio turquesa (de día sigue gris verdoso).
+- **Lugares, objetos y rasgos agregados el 22-12-2026 (*Black Mirror*, «Caída en picada»):**
+  - **Lugares:** `barrio_pastel` (casas iguales, césped perfecto), `bano_pastel`, `cuarto_pastel`, `casa_modelo` (ventanal al mar), `boda` (arco de flores y guirnaldas frente al mar) y `cabina_camion` (asientos, volante, ruta que pasa).
+  - **Objetos por etapas:** `votos` (estrellas que suben a la nota; rojas si a la protagonista le va mal, verde agua si le va bien), `espejo` (tres risas de prueba), `holograma`, `muneco`, `cafe_derrama`, `mostrador` (A TIEMPO → CANCELADO → asiento con candado), `groseria`, `voto_doble`, `auto_viejo` (batería a 0 %), `tablero`, `zapatos`, `invitacion` (se rasga) y `discurso`.
+  - **Rasgo:** `vestido=largo` o `vestido=corto` (falda del color de `ropa`).
+  - **Plazo con fin:** `"plazo": {…, "hasta": <frase>}` quita el reloj cuando deja de ser cierto (la boda ya no es mañana).
 - **Lugares, objetos y rasgos agregados el 22-12-2026 (*Separación*):**
   - **Lugares:** `pasillo` (pasillo blanco en fuga, puertas verde agua y luces en el techo), `oficina` (alfombra verde, islas de escritorios y terminales antiguos), `sala_juntas` (paneles de madera) y `sala_castigo` (cuarto angosto con un foco ámbar y la palabra PERDÓN repetida, tenue para no pelear con el texto).
   - **Ascensor:** `ascensor` se cierra y se abre delante de los personajes; el letrero pasa de SALIDA 17:00 a ENTRADA 09:00. Con `alarma` se pone rojo y dice ALERTA. Cuenta como objeto en movimiento.
