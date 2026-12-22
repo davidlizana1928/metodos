@@ -118,3 +118,6 @@ revisión visual: ok
 - **Búsquedas:** «películas recomendadas de acción», «película del bus que no puede frenar», «películas de acción en Disney Plus».
 - **Hashtags:** #fyp #maximavelocidad #movies #recommendations #accion
 - **Comentario fijado:** ¿Tomarías el volante, sí o no? En mi perfil hay otra donde si cuelgas el teléfono, te disparan.
+
+## MP4 final
+81,3 s · 18 cuadros ok, 0 avisos · luz media 135 · revisado con un cuadro cada 2 s, los primeros 3,6 s y la entrada del título por separado. Se rehízo el render una vez: la tarjeta cortaba la tilde de «MÁXIMA» (corregido en la plantilla).
