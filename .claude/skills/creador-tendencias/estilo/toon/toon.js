@@ -31,6 +31,14 @@ const luz = (x, y, r, c, op = 1, e = "") => El(x, y, r, r, glow(c), `opacity="${
 const G = (t, s, e = "") => `<g transform="${t}" ${e}>${s}</g>`;
 const anim = (tipo, base, extra = "") => `data-a="${tipo}" data-b="${base}" ${extra}`;
 
+// Animación por etapas (pedido del usuario, 22-12-2026: animaciones que explican). Cada pieza va de un estado a otro entre
+// dos momentos de la frase (0 a 1): de y a = [x, y, giro, escala, opacidad]; (ox, oy) es el eje; «rebote» la hace llegar con golpe.
+const paso = (t0, t1, de, a, svg, ox = 0, oy = 0, rebote = 0) => `<g data-a="paso" data-p="[${t0},${t1},[${de}],[${a}],${ox},${oy},${rebote}]">${svg}</g>`;
+const estrella = (x, y, k, c, e = "") => Pa(Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, q = (i % 2 ? 0.45 : 1) * k; return `${i ? "L" : "M"}${(x + Math.cos(a) * q).toFixed(1)},${(y + Math.sin(a) * q).toFixed(1)}`; }).join(" ") + "Z", c, `stroke-linejoin="round" ${e}`);
+const tx = (x, y, t, k, c, e = "") => `<text x="${x}" y="${y}" text-anchor="middle" font-size="${k}" font-weight="900" font-family="Arial Black, Arial, sans-serif" fill="${c}" ${e}>${t}</text>`;
+const colorNota = (v) => (v >= 4.4 ? "#2fc4b2" : v >= 3.6 ? "#ff8fb1" : v >= 2.9 ? "#ff9a4a" : "#f0384a");
+const marca = (id, n) => `<g id="${id}" class="marca">${Pa("M-14,46 L14,46 L0,70Z", "#ffffff", ol(5))}${R(-92, -48, 184, 98, "#ffffff", `rx="49" ${ol(7)}`)}<g class="mc">${Ci(-50, 1, 34, "#fff")}</g>${tx(28, 22, n, 60, "#23202c", 'class="mt"')}</g>`;
+
 // ───────────── personajes ─────────────
 const PIELES = ["#f3cfb1", "#e5b08a", "#c98d63", "#9a6443", "#6b432e"];
 const PELOS = { negro: "#221815", castano: "#5a3520", rubio: "#e2b862", rojo: "#b4482a", gris: "#b5b5b8", blanco: "#efefef" };
@@ -257,6 +265,7 @@ export function personaje(o, P, sem) {
     ${brazo("I", -an - 4).replace('class="hI"', 'class="hI"')}
     ${Pa(torsoD, ropa, ol(6))}${ropaExtra}${Pa(torsoD, sombraH)}
     ${R(-an + 2, -24, 2 * an - 4, 40, pant, `rx="14" ${ol(5)}`)}
+    ${o.vestido ? `<g data-a="mece" data-v="${(sem % 7) / 7}" data-o="0,-20">${Pa(o.vestido === "largo" ? `M${-an + 2},-34 Q0,-20 ${an - 2},-34 L${an + 58},216 Q0,246 ${-an - 58},216Z` : `M${-an + 2},-34 Q0,-20 ${an - 2},-34 L${an + 40},104 Q0,126 ${-an - 40},104Z`, ropa, ol(6)) + Pa(`M${-an * 0.35},-14 L${-an * 0.7},${o.vestido === "largo" ? 214 : 104} M${an * 0.3},-14 L${an * 0.65},${o.vestido === "largo" ? 214 : 104}`, "none", `stroke="${osc(ropa, 0.18)}" stroke-width="6" stroke-linecap="round"`)}</g>` : ""}
     ${Pa(`M${-an - 4},-30 C${-an - 12},-120 ${-an - 14},-190 ${-an + 10},-228`, "none", `stroke="${acento}" stroke-width="7" opacity=".8" stroke-linecap="round"`)}
     ${cabeza}${brazo("D", an + 4)}
   </g>`;
@@ -276,12 +285,12 @@ export function personaje(o, P, sem) {
 // ángulos en grados: brazo I (izq. de pantalla) positivo = hacia afuera; brazo D negativo = hacia afuera
 function pose(n, t) {
   const s = Math.sin;
-  const p = { bob: 0, tor: 0, cab: s(t * 1.1) * 3, hI: 8 + s(t * 1.3) * 2, cI: -6, hD: -8 - s(t * 1.3) * 2, cD: 6, lI: 0, lD: 0, vel: 0, habla: false, lint: false, tel: false, lagr: false, mira: 0, temb: 0 };
+  const p = { bob: 0, tor: 0, cab: s(t * 1.1) * 3, hI: 9 + s(t * 1.3) * 4, cI: -8 + s(t * 1.7) * 5, hD: -9 - s(t * 1.3 + 0.6) * 4, cD: 8 - s(t * 1.9) * 5, lI: 0, lD: 0, vel: 0, habla: false, lint: false, tel: false, lagr: false, mira: 0, temb: 0 };
   switch (n) {
     case "caminar": { const w = s(t * 6.5); Object.assign(p, { bob: -Math.abs(w) * 10, lI: Math.max(0, w), lD: Math.max(0, -w), hI: 10 + w * 14, hD: -10 + w * 14, tor: w * 2, vel: 150 }); break; }
     case "correr": { const w = s(t * 11); Object.assign(p, { bob: -Math.abs(w) * 22, lI: Math.max(0, w) * 1.3, lD: Math.max(0, -w) * 1.3, hI: 25 + w * 30, cI: -95, hD: -25 + w * 30, cD: 95, tor: w * 3, vel: 420 }); break; }
     case "sentado": Object.assign(p, { bob: 150, lI: 1.25, lD: 1.25, hI: 14, cI: -40, hD: -14, cD: 40 }); break;
-    case "senalar": Object.assign(p, { hD: -96 + s(t * 2) * 3, cD: 0, cab: 6 }); break;
+    case "senalar": Object.assign(p, { hD: -96 + s(t * 2) * 3 + Math.max(0, s(t * 5)) * 8, cD: 0, cab: 6 + s(t * 2.4) * 3 }); break;
     case "sorpresa": Object.assign(p, { hI: 165, cI: -45, hD: -165, cD: 45, temb: 2 }); break;  // manos sobre la cabeza, sin cruzar los ojos
     case "miedo": Object.assign(p, { hI: 160, cI: 25, hD: -160, cD: -25, temb: 4, bob: 10 }); break;
     case "llorar": Object.assign(p, { hI: 150, cI: 75, hD: -150, cD: -75, cab: 8, bob: 16 + s(t * 9) * 4, lagr: true }); break;
@@ -382,6 +391,68 @@ function casaQuien(x, base, w, h, col, r) {
 const FUGA = (x, y, k) => [540 + (x - 540) * k, 905 + (y - 905) * k];
 const quad = (pts, f, e = "") => Pa("M" + pts.map((q) => q.map((v) => v.toFixed(1)).join(",")).join(" L") + "Z", f, e);
 const LUG = {
+  // barrio pastel de la nota social: casas idénticas rosa, menta y durazno, césped perfecto y todos sonriendo
+  barrio_pastel(op, P, r) {
+    const C = ["#ffd3dc", "#c9efe3", "#ffe0c2", "#d5e4ff", "#fff0b8"], n = op.noche;
+    let far = R(-800, -500, 2700, 2200, grad(n ? [[0, "#34406e"], [1, "#a988b4"]] : op.tarde ? [[0, "#9ac4e6"], [0.55, "#ffd0c4"], [1, "#ffe9c4"]] : [[0, "#8fd6ee"], [1, "#eefbf4"]])) + (n ? "" : sol(860, 330, "#fff3c4"));
+    for (let i = 0; i < 7; i++) far += El(-700 + i * 420, 1220, 300, 170, i % 2 ? "#a9dfc4" : "#bfe9cf");
+    let mid = "";
+    for (let i = 0; i < 6; i++) { const x = -760 + i * 440, c = C[i % 5], y = 1330;
+      mid += R(x, y - 470, 370, 480, c, ol(6)) + Pa(`M${x - 34},${y - 466} L${x + 185},${y - 660} L${x + 404},${y - 466}Z`, osc(c, 0.2), ol(6)) + R(x + 145, y - 210, 84, 220, "#ffffff", `rx="10" ${ol(5)}`) + Ci(x + 214, y - 100, 7, "#e8b83a")
+        + [40, 262].map((d) => R(x + d, y - 390, 70, 90, n ? "#ffe9a0" : "#dff6ff", `rx="8" ${ol(5)}`) + Li(x + d + 35, y - 390, x + d + 35, y - 300, OL, 3)).join("") + R(x + 40, y - 180, 74, 70, n ? "#ffe9a0" : "#dff6ff", `rx="8" ${ol(5)}`) + El(x + 60, y - 20, 62, 40, "#7fc7a0", ol(5)) + El(x + 320, y - 20, 62, 40, "#7fc7a0", ol(5)) + [40, 72, 300, 334].map((d, j) => Ci(x + d, y - 34 + (j % 2) * 12, 8, "#ff8fb1")).join(""); }
+    let main = R(-800, 1318, 2700, 120, "#a4e0b8", ol(5)) + R(-800, 1430, 2700, 40, "#fff6ec", ol(4)) + R(-800, 1470, 2700, 1200, grad([[0, "#f6cfd2"], [1, "#d8a6b4"]]));
+    for (let i = 0; i < 12; i++) main += Li(-800 + i * 240, 1470, -1150 + i * 300, 2300, "#e6b2bc", 4);
+    const fore = [-250, 1330].map((x) => El(x, 1790, 330, 150, "#7fc7a0", ol(7)) + Array.from({ length: 9 }, (_, i) => Ci(x - 230 + i * 58, 1700 + (i % 3) * 34, 17, i % 2 ? "#ff8fb1" : "#fff0b8", ol(4))).join("")).join("");
+    return { far, mid, main, fore };
+  },
+  // cuarto pastel: papel mural durazno, repisa ordenada, ventana al barrio y cama tendida
+  cuarto_pastel(op, P, r) {
+    let mid = R(-800, -500, 2700, 2000, "#ffe3cf") + Array.from({ length: 20 }, (_, i) => R(-800 + i * 140, -500, 62, 1900, "#ffd6bf")).join("") + R(-800, 1290, 2700, 34, "#ffffff", ol(4));
+    mid += R(90, 560, 330, 380, "#ffffff", `rx="16" ${ol(6)}`) + R(114, 584, 282, 332, op.noche ? "#3a4480" : "#a8e0f4") + El(200, 916, 130, 60, "#a9dfc4") + El(340, 916, 110, 80, "#bfe9cf") + Li(255, 584, 255, 916, "#ffffff", 14) + Pa("M70,540 L190,540 Q170,760 80,960Z M440,540 L320,540 Q340,760 430,960Z", "#ffb8c8", ol(5));
+    mid += R(620, 640, 420, 26, "#ffffff", ol(5)) + [0, 1, 2, 3, 4, 5].map((i) => R(640 + i * 40, 540 + (i % 3) * 14, 34, 100 - (i % 3) * 14, ["#c9efe3", "#ffb8c8", "#ffe0a8", "#a8d8ff", "#d8c4ff", "#c9efe3"][i], ol(4))).join("") + Ci(950, 596, 40, "#fff0b8", ol(5)) + luz(950, 596, 150, "#fff0b8", 0.8);
+    const main = R(-800, PISO - 180, 2700, 1400, grad([[0, "#e8c8b0"], [1, "#c89a84"]])) + El(540, PISO + 40, 620, 120, "#fff2ea", ol(5)) + El(540, PISO + 40, 500, 88, "#ffd3dc");
+    return { far: "", mid, main, fore: "" };
+  },
+  // baño pastel ordenado al milímetro (el espejo es el objeto «espejo»)
+  bano_pastel(op, P, r) {
+    let mid = R(-800, -500, 2700, 2000, "#c9efe3");
+    for (let j = 0; j < 14; j++) for (let i = 0; i < 20; i++) mid += R(-800 + i * 136, 380 + j * 74, 130, 68, (i + j) % 5 ? "#dcf7ee" : "#c3ebde", 'rx="5"');
+    mid += R(-800, 340, 2700, 34, "#ffb8c8", ol(4)) + R(-520, 560, 400, 300, "#fff6ec", `rx="20" ${ol(6)}`) + Array.from({ length: 4 }, (_, i) => R(-490 + i * 92, 640, 62, 120, ["#ffb8c8", "#ffe0a8", "#a8d8ff", "#d8c4ff"][i], `rx="14" ${ol(4)}`)).join("") + Li(-520, 762, -120, 762, OL, 6);
+    const main = R(-800, PISO - 120, 2700, 1400, grad([[0, "#fff2ea"], [1, "#e6c4c8"]])) + Array.from({ length: 10 }, (_, i) => Li(-800 + i * 300, PISO - 120, -1000 + i * 380, 2400, "#efc9cc", 4)).join("");
+    const fore = R(-160, 1560, 1400, 90, "#ffffff", `rx="40" ${ol(7)}`) + R(-120, 1646, 1320, 700, "#ffd3dc", ol(6)) + El(540, 1590, 300, 26, "#d5eef2", ol(5)) + R(520, 1440, 40, 130, "#e8d49a", `rx="16" ${ol(5)}`) + [150, 900].map((x, i) => R(x, 1450, 60, 116, i ? "#a8d8ff" : "#ffe0a8", `rx="14" ${ol(5)}`)).join("");
+    return { far: "", mid, main, fore };
+  },
+  // departamento modelo frente al mar: cocina blanca, ventanal y flores; la casa que se compra con la nota
+  casa_modelo(op, P, r) {
+    let far = R(-800, -500, 2700, 1700, grad([[0, "#8fd6f2"], [1, "#eafaff"]])) + sol(800, 420, "#fff3c4") + R(-800, 960, 2700, 400, "#4fb8cc") + Array.from({ length: 6 }, (_, i) => `<g data-a="ola" data-b="" data-v="${i}">${Pa(`M${-800 + i * 130},${990 + i * 34} q60,-16 120,0 t120,0 t120,0`, "none", 'stroke="#ffffff" stroke-width="7" opacity=".7"')}</g>`).join("");
+    let mid = R(-800, -500, 2700, 840, "#fff8f0") + R(-800, 1130, 2700, 400, "#fff8f0", ol(5)) + [-420, 60, 560, 1060, 1560].map((x) => R(x, 330, 26, 820, "#ffffff", ol(5))).join("") + R(-800, 326, 2700, 26, "#ffd3dc", ol(4));
+    mid += [260, 560, 860].map((x) => Li(x, -500, x, 420, OL, 5) + Pa(`M${x - 60},470 Q${x},380 ${x + 60},470Z`, "#ffb8a8", ol(5)) + luz(x, 480, 150, "#fff0c0", 0.7)).join("");
+    let main = R(-800, PISO - 120, 2700, 1400, grad([[0, "#f4dcc4"], [1, "#d8b898"]])) + Array.from({ length: 10 }, (_, i) => Li(-800 + i * 300, PISO - 120, -1000 + i * 380, 2400, "#e2c2a2", 4)).join("");
+    main += R(150, PISO - 400, 1100, 330, "#c9efe3", ol(7)) + R(110, PISO - 440, 1180, 60, "#ffffff", `rx="14" ${ol(7)}`) + [0, 1, 2, 3].map((i) => R(190 + i * 262, PISO - 350, 226, 240, "#b8e6d6", `rx="12" ${ol(5)}`) + Ci(390 + i * 262, PISO - 230, 9, "#fff")).join("");
+    return { far, mid, main, fore: "" };
+  },
+  // boda en el jardín de una isla: arco de flores, guirnaldas de luces, mesas blancas y el mar detrás
+  boda(op, P, r) {
+    const t = op.tarde || op.noche;
+    let far = R(-800, -500, 2700, 1750, grad(op.noche ? [[0, "#2b2f63"], [0.7, "#8d5f94"], [1, "#e79a9a"]] : t ? [[0, "#7f8fd0"], [0.55, "#ffb3a8"], [1, "#ffe0a8"]] : [[0, "#8fd6f2"], [1, "#fdf3e6"]])) + sol(540, op.noche ? 520 : t ? 900 : 380, t ? "#ffd59a" : "#fff3c4") + R(-800, 1040, 2700, 260, t ? "#8a78b4" : "#58bfd0") + Array.from({ length: 5 }, (_, i) => `<g data-a="ola" data-b="" data-v="${i}">${Pa(`M${-700 + i * 420},${1080 + i * 28} q70,-14 140,0 t140,0`, "none", 'stroke="#fff" stroke-width="7" opacity=".6"')}</g>`).join("");
+    let mid = R(-800, 1240, 2700, 400, "#8fd0a0", ol(5));
+    for (let k = 0; k < 2; k++) for (let i = 0; i < 18; i++) { const u = i / 17, x = -500 + u * 2080, y = 330 + k * 130 + Math.sin(u * Math.PI * 3) * 60; mid += Ci(x, y, 13, "#fff0b0", ol(3)) + (i % 2 ? luz(x, y, 60, "#fff0b0", 0.8, `data-a="titila" data-v="${(1.2 + r() * 2).toFixed(2)}"`) : ""); }
+    mid += Pa(`M190,1330 L190,820 Q190,560 540,560 Q890,560 890,820 L890,1330`, "none", `stroke="${OL}" stroke-width="44"`) + Pa(`M190,1330 L190,820 Q190,560 540,560 Q890,560 890,820 L890,1330`, "none", 'stroke="#ffffff" stroke-width="30"');
+    for (let i = 0; i < 30; i++) { const u = i / 29, a = Math.PI * (1 - u), x = u < 0.22 ? 190 : u > 0.78 ? 890 : 540 + Math.cos(Math.PI * (1 - (u - 0.22) / 0.56)) * 350, y = u < 0.22 ? 1300 - u / 0.22 * 480 : u > 0.78 ? 820 + (u - 0.78) / 0.22 * 480 : 820 - Math.sin(Math.PI * (u - 0.22) / 0.56) * 260; mid += Ci(x + (r() - 0.5) * 34, y + (r() - 0.5) * 34, 24 + r() * 16, ["#ff9ab4", "#d9b8ff", "#fff3e6", "#ffc2a8"][i % 4], ol(4)); }
+    let main = R(-800, PISO - 100, 2700, 1400, grad([[0, "#7cc48e"], [1, "#4f9a70"]])) + quad([[400, PISO - 100], [680, PISO - 100], [1120, 2400], [-40, 2400]], "#fff6f0", ol(5));
+    for (let i = 0; i < 22; i++) main += El(420 + r() * 260 + (i % 2 ? 60 : -60), PISO - 60 + r() * 420, 12, 7, "#ff9ab4", 'opacity=".8"');
+    const mesa = (x) => El(x, 1660, 270, 40, "#000", 'opacity=".2"') + Pa(`M${x - 230},1500 L${x + 230},1500 L${x + 270},1800 L${x - 270},1800Z`, "#fff8f4", ol(6)) + El(x, 1500, 232, 34, "#ffffff", ol(6)) + [-90, 0, 90].map((d, i) => Li(x + d, 1494, x + d, 1430, "#dfeff4", 7) + Pa(`M${x + d - 20},1390 L${x + d + 20},1390 L${x + d + 10},1434 L${x + d - 10},1434Z`, i === 1 ? "#ffd3dc" : "#fff0b8", ol(4))).join("");
+    return { far, mid, main, fore: mesa(-250) + mesa(1330) };
+  },
+  // cabina de un camión de noche: parabrisas grande, líneas de la ruta que pasan, tablero y volante
+  cabina_camion(op, P, r) {
+    let far = R(-800, -500, 2700, 1700, grad([[0, "#141a3a"], [0.65, "#3a3a78"], [1, "#a8607a"]])) + estrellas(r, 60, 800) + luna(820, 360) + Pa("M-800,1060 L-400,860 L-100,980 L260,820 L560,960 L900,840 L1300,990 L1900,880 L1900,1200 L-800,1200Z", "#1b1e40") + quad([[500, 1040], [580, 1040], [1500, 1500], [-420, 1500]], "#2c2c3a") + [0, 1, 2, 3].map((i) => `<g data-a="cruza_ruta" data-v="${i / 4}">${R(-8, -10, 16, 60, "#ffe39a")}</g>`).join("");
+    far += [0, 1, 2].map((i) => `<g data-a="corre" data-b="" data-v="${i * 960}" data-c="${-620}">${Li(0, 860, 0, 1100, "#0f1128", 16) + El(0, 840, 70, 90, "#171a3c")}</g>`).join("");
+    let main = Pa("M-800,-500 L1900,-500 L1900,2600 L-800,2600Z M20,420 L1060,420 Q1130,420 1150,500 L1210,1130 L-130,1130 L-70,500 Q-50,420 20,420Z", "#4a2f38", `fill-rule="evenodd" ${ol(9)}`) + R(516, 420, 40, 712, "#3a232c", ol(6)) + R(400, 440, 270, 74, "#251820", `rx="24" ${ol(6)}`);
+    main += `<g data-a="mece" data-b="translate(300,470)" data-v="2" transform="translate(300,470)">${Li(0, 0, 0, 90, "#e8d49a", 5) + estrella(0, 120, 34, "#ff9ab4", ol(4))}</g>`;
+    const fore = "";
+    return { far, mid: "", main, fore };
+  },
   // pasillo blanco e infinito de una oficina subterránea: puertas iguales a los lados y un tubo de luz sin fin
   pasillo(op, P, r) {
     const n = op.noche, izq = n ? "#8fc3c8" : "#e4f6f3", der = n ? "#6fa9b2" : "#bfe6e3", tec = n ? "#5f97a0" : "#d2efec", fin = 0.13;
@@ -972,6 +1043,57 @@ function terminal(x, base, s, r) {
 }
 const letrero = (x, y, w, txt, c, tam = 38, hora = "") => R(x - w / 2, y - 44 - (hora ? 62 : 0), w, 88 + (hora ? 62 : 0), "#10272c", `rx="12" ${ol(6)}`) + `<text x="${x}" y="${y + 14}" text-anchor="middle" font-size="${tam}" font-weight="900" font-family="Arial Black, Arial, sans-serif" fill="${c}">${txt}</text>` + (hora ? `<text x="${x}" y="${y - 42}" text-anchor="middle" font-size="58" font-weight="700" font-family="Courier New, monospace" fill="#ffffff">${hora}</text>` : "");
 const PROPS = {
+  // ── nota social (una serie sobre calificarse unos a otros) ──
+  // teléfonos que apuntan desde los dos lados y le lanzan estrellas al protagonista: verdes si le va bien, rojas si lo castigan
+  votos: { capa: "main", parte: (x, P, r, e, cual) => { const o = (e.personajes || [])[0] || {}, mal = ["miedo", "triste", "enojo", "grito", "sorpresa"].includes(o.emocion2 || o.emocion), c = mal ? "#f0384a" : "#2fc4b2", dx = o.x2 !== undefined ? o.x2 : o.x || 0, cx = 540 + dx * 430;
+    const mano = (k, y, v, piel) => { const x0 = 540 + k * 440; return `<g data-a="bota" data-b="translate(${x0},${y}) rotate(${k * -16})" data-v="${v}" transform="translate(${x0},${y})">${Li(k * 40, 60, k * 230, 190, OL, 62) + Li(k * 40, 60, k * 230, 190, piel, 48) + R(-56, -112, 112, 196, "#ffffff", `rx="26" ${ol(7)}`) + R(-42, -92, 84, 150, mal ? "#ffd8dc" : "#d8f7f0", 'rx="14"') + [0, 1, 2, 3, 4].map((i) => estrella(-28 + i * 14, 30, 9, mal && i ? "#d8c8cc" : c)).join("") + estrella(0, -30, 32, c, ol(4)) + Ci(k * 26, 66, 26, piel, ol(5))}</g>`; };
+    const tiro = (k, y, v) => `<g data-a="vota" data-c="${cx + k * 360},${y - 60},${cx + k * 165},${PISO - 800}" data-v="${v}" opacity="0">${estrella(0, 0, 38, c, ol(5))}</g>`;
+    return cual === "manos" ? mano(-1, 1240, 0, "#e5b08a") + mano(1, 1210, 1.4, "#9a6443") : [0, 0.33, 0.66].map((v) => tiro(-1, 1240, v) + tiro(1, 1210, v + 0.16)).join(""); },
+    f: (x, P, r, e) => PROPS.votos.parte(x, P, r, e, "tiros"),  // las estrellas vuelan por detrás de todos: nunca tapan una cara
+    sobre: (x, P, r, e) => PROPS.votos.parte(x, P, r, e, "manos") },
+  // espejo donde ensaya la risa: el reflejo prueba tres caras y cada una recibe su medida
+  espejo: { capa: "mid", f: (x, P, r, e) => { const id = "esp" + NID++, o = { ...e.personajes[0], x: 0 }; delete o.emocion2; delete o.nota;
+    DEF.push(`<clipPath id="${id}"><rect x="-250" y="-330" width="500" height="620" rx="150"/></clipPath>`);
+    const sem = [...(o.rol || "tu")].reduce((h, c) => h * 31 + c.charCodeAt(0), 7) % 997, cara = (em) => G("translate(0,840) scale(1.42)", personaje({ ...o, emocion: em, pose: "parado" }, P, sem)), ap = [0, 0, 0, 1, 0], pr = [0, 0, 0, 1, 1];
+    const tres = paso(0.3, 0.32, pr, ap, cara("neutral")) + paso(0.3, 0.32, ap, pr, paso(0.62, 0.64, pr, ap, cara("sorpresa"))) + paso(0.62, 0.64, ap, pr, cara("feliz"));
+    return G(`translate(${x},800)`, R(-272, -352, 544, 664, "#ffb8c8", `rx="170" ${ol(8)}`) + `<g clip-path="url(#${id})">${R(-250, -330, 500, 620, grad([[0, "#e8fbff"], [1, "#b8e4ee"]]))}${tres}${Li(-190, -120, -60, -290, "#fff", 22, 'opacity=".55"')}</g>`)
+      + [0, 1, 2].map((i) => paso(0.1 + i * 0.32, 0.18 + i * 0.32, [0, 0, -40, 0, 0], [0, 0, 0, 1, 1], estrella(x - 90 + i * 90, 1150, 36, i === 2 ? "#2fc4b2" : "#ffc23d", ol(5)), x - 90 + i * 90, 1150, 1)).join(""); } },
+  // holograma de la casa soñada: ella misma cocinando feliz con un galán que se enciende de a poco
+  holograma: { capa: "main", f: (x, P, r, e) => { const o = { ...e.personajes[0], emocion: "feliz", ropa: "#bff4ff", pantalon: "#8fdcf0", piel: "#d8fbff", colorPelo: "#7fd0e8" }, h = { tipo: "hombre", ropa: "#bff4ff", pantalon: "#8fdcf0", piel: "#d8fbff", colorPelo: "#7fd0e8", emocion: "feliz" }; delete o.nota; delete o.emocion2; delete o.saco;
+    return El(x, PISO, 330, 46, glow("#5fe4ff"), 'opacity=".9"') + paso(0.12, 0.4, [0, 60, 0, 0.6, 0], [0, 0, 0, 1, 0.82], `<g data-a="parp" data-b="">${G(`translate(${x - 120},${PISO}) scale(.92)`, personaje(o, P, 3))}${G(`translate(${x + 130},${PISO}) scale(-.98,.98)`, personaje(h, P, 5))}${Array.from({ length: 13 }, (_, i) => R(x - 290, PISO - 760 + i * 58, 590, 6, "#ffffff", 'opacity=".35"')).join("")}</g>`, x, PISO, 1); } },
+  // muñeco de trapo con costuras y ojos de botón, y la foto que le toma
+  muneco: { capa: "main", f: () => "", sobre: (x) => { const y = 1190; const m = G(`translate(${x},${y})`, R(-300, 118, 600, 40, "#d8a878", `rx="10" ${ol(6)}`) + R(-270, 158, 30, 260, "#b88858", ol(5)) + R(240, 158, 30, 260, "#b88858", ol(5)) + `<g data-a="mece" data-b="" data-v="1">${[-1, 1].map((k) => Li(k * 34, 50, k * 64, 116, OL, 42) + Li(k * 34, 50, k * 64, 116, "#8fb4e0", 30) + El(k * 72, 118, 30, 18, "#c0503c", ol(4)) + Li(k * 46, -40, k * 124, 26, OL, 38) + Li(k * 46, -40, k * 124, 26, "#f2d9b0", 26)).join("") + Pa("M-62,-64 L62,-64 L52,64 L-52,64Z", "#c0503c", ol(6)) + R(-24, -20, 44, 42, "#ffd37a", ol(4)) + Li(-16, -12, 12, 14, OL, 3, 'stroke-dasharray="5 5"') + Ci(0, -138, 80, "#f2d9b0", ol(7)) + [-1, 1].map((k) => Ci(k * 30, -146, 15, k < 0 ? "#2a2a3a" : "#3a6ac8", ol(4)) + Ci(k * 30 - 4, -150, 3, "#fff") + Ci(k * 30 + 4, -142, 3, "#fff")).join("") + Pa("M-34,-106 Q0,-82 34,-106", "none", `stroke="${OL}" stroke-width="6" stroke-dasharray="11 6"`) + [-60, -36, -12, 12, 36, 60].map((d, i) => Li(d * 0.8, -204, d * 1.25, -240 + (i % 2) * 14, "#d8763a", 13)).join("") + Li(46, -186, 62, -166, OL, 4) + Li(58, -188, 50, -164, OL, 4)}</g>`);
+    return m + paso(0.24, 0.28, [0, 0, 0, 1, 0], [0, 0, 0, 1, 1], paso(0.28, 0.4, [0, 0, 0, 1, 1], [0, 0, 0, 1.2, 0], luz(x, y - 70, 520, "#ffffff", 1) + R(x - 190, y - 290, 380, 460, "none", 'stroke="#ffffff" stroke-width="18"'), x, y))
+      + [0, 1, 2, 3, 4].map((i) => paso(0.42 + i * 0.05, 0.52 + i * 0.05, [0, 90, -60, 0, 0], [0, 0, 0, 1, 1], estrella(x - 130 + i * 65, y - 330 - Math.sin(i / 4 * Math.PI) * 40, 34, "#2fc4b2", ol(5)), x - 130 + i * 65, y - 330, 1)).join(""); } },
+  // café que salta por el aire en el choque
+  cafe_derrama: { capa: "main", f: () => "", sobre: (x) => G("translate(0,190)", paso(0.34, 0.62, [0, 60, 0, 0.7, 0], [0, -60, 150, 1, 1], Pa(`M${x - 44},860 L${x + 44},860 L${x + 32},980 L${x - 32},980Z`, "#ffffff", ol(6)) + R(x - 50, 846, 100, 24, "#ff9ab4", `rx="10" ${ol(5)}`) + R(x - 38, 890, 76, 40, "#c9efe3"), x, 920) + Array.from({ length: 9 }, (_, i) => paso(0.36, 0.7, [0, 0, 0, 0.3, 0], [Math.round(Math.cos(i * 0.72 + 3) * 150), Math.round(-30 + Math.abs(Math.sin(i * 1.9)) * 200), 60, 1, 1], El(x, 920, 17 + (i % 3) * 8, 24 + (i % 3) * 9, "#7a4424", ol(4)), x, 920)).join("") + paso(0.34, 0.44, [0, 0, 0, 0.2, 0], [0, 0, 20, 1, 1], paso(0.5, 0.62, [0, 0, 0, 1, 1], [0, 0, 0, 1.2, 0], estrella(x - 40, 960, 90, "#ffe27a", ol(6)), x - 40, 960), x - 40, 960, 1)) },
+  // mostrador de la aerolínea: el tablero cambia a CANCELADO y el único asiento queda bajo candado de 4,2
+  mostrador: { capa: "mid", f: (x) => { const cx = x + 98; return R(x - 262, 620, 524, 350, "#22303c", `rx="24" ${ol(8)}`) + tx(x, 688, "VUELO 14:20", 46, "#ffffff") + paso(0.2, 0.24, [0, 0, 0, 1, 1], [0, 0, 0, 1, 0], R(x - 222, 716, 444, 82, "#2fc4b2", 'rx="16"') + tx(x, 774, "A TIEMPO", 48, "#ffffff")) + paso(0.2, 0.28, [0, 0, 0, 1.4, 0], [0, 0, -3, 1, 1], R(x - 232, 712, 464, 90, "#f0384a", `rx="16" ${ol(5)}`) + tx(x, 776, "CANCELADO", 54, "#ffffff"), x, 757, 1)
+      + [0, 1, 2, 3, 4].map((i) => R(x - 232 + i * 95, 850, 80, 80, i === 3 ? "#2fc4b2" : "#5a6470", `rx="14" ${ol(4)}`) + R(x - 232 + i * 95, 906, 80, 24, i === 3 ? "#1f9a8c" : "#48505c", `rx="8" ${ol(3)}`)).join("") + paso(0.5, 0.64, [0, -90, 0, 0, 0], [0, 0, 0, 1, 1], Pa(`M${cx - 30},860 L${cx - 30},838 Q${cx - 30},800 ${cx},800 Q${cx + 30},800 ${cx + 30},838 L${cx + 30},860`, "none", `stroke="${OL}" stroke-width="18"`) + R(cx - 66, 852, 132, 100, "#ffc23d", `rx="20" ${ol(7)}`) + tx(cx, 922, "4,2", 54, "#23202c"), cx, 900, 1); },
+    sobre: (x) => R(x + 60, PISO - 210, 760, 330, "#ffd3dc", ol(7)) + R(x + 20, PISO - 250, 840, 56, "#ffffff", `rx="16" ${ol(7)}`) },
+  // la grosería dicha a gritos: globo con símbolos que tiembla
+  groseria: { capa: "main", f: () => "", sobre: (x) => paso(0.06, 0.2, [0, 60, -20, 0, 0], [0, -60, -4, 0.72, 1], `<g data-a="bota" data-b="" data-v="0">${Pa(`M${x - 190},700 L${x - 150},640 L${x - 80},670 L${x - 20},610 L${x + 50},664 L${x + 130},620 L${x + 150},694 L${x + 220},730 L${x + 160},790 L${x + 170},860 L${x + 80},836 L${x + 10},880 L${x - 50},836 L${x - 150},930 L${x - 130},820 L${x - 210},780Z`, "#ffffff", ol(8)) + tx(x + 6, 786, "#$%&!", 100, "#f0384a")}</g>`, x, 760, 1) },
+  // castigo: una estrella roja se convierte en dos golpes; explica qué es «doble»
+  voto_doble: { capa: "main", f: () => "", sobre: (x) => { const y = 830; return paso(0.36, 0.48, [0, -240, -90, 0.4, 0], [0, 0, 0, 1, 1], paso(0.6, 0.7, [0, 0, 0, 1, 1], [-84, 0, -14, 0.94, 1], estrella(x, y, 86, "#f0384a", ol(7)) + tx(x, y + 26, "1", 72, "#fff"), x, y), x, y, 1) + paso(0.6, 0.7, [0, 0, 0, 0.6, 0], [84, 0, 14, 0.94, 1], estrella(x, y, 86, "#f0384a", ol(7)) + tx(x, y + 26, "1", 72, "#fff"), x, y, 1) + paso(0.7, 0.8, [0, 40, 0, 0, 0], [0, 0, 0, 1, 1], R(x - 92, y + 92, 184, 98, "#23202c", `rx="30" ${ol(6)}`) + tx(x, y + 164, "×2", 72, "#ffc23d"), x, y + 140, 1); } },
+  // el auto más viejo del arriendo: llega tosiendo, las luces se apagan, sale humo y la batería cae a cero
+  auto_viejo: { capa: "main", f: (x) => { const y = PISO - 30, humo = (i) => paso(0.5 + i * 0.09, 0.95, [0, 0, 0, 0.3, 0], [-40 - i * 26, -250 - i * 40, 40, 1.5, 0.85], Ci(x - 250, y - 230, 52, "#b8b4c4", ol(4)), x - 250, y - 230);
+    return paso(0, 0.42, [900, 0, 0, 1, 1], [0, 0, 0, 1, 1], `<g data-a="bota" data-b="" data-v="0">${El(x, y + 14, 370, 30, "#000", 'opacity=".28"') + Pa(`M${x - 340},${y - 40} L${x - 340},${y - 190} L${x - 200},${y - 216} L${x - 130},${y - 370} L${x + 170},${y - 370} L${x + 250},${y - 210} L${x + 340},${y - 190} L${x + 340},${y - 40}Z`, "#d9a441", ol(8)) + Pa(`M${x - 170},${y - 220} L${x - 108},${y - 338} L${x + 8},${y - 338} L${x + 8},${y - 220}Z`, "#cfeaf2", ol(6)) + Pa(`M${x + 34},${y - 220} L${x + 34},${y - 338} L${x + 150},${y - 338} L${x + 206},${y - 220}Z`, "#cfeaf2", ol(6)) + R(x - 340, y - 110, 680, 20, "#8a5a28") + Pa(`M${x + 120},${y - 180} L${x + 210},${y - 176} L${x + 190},${y - 120} L${x + 130},${y - 126}Z`, "#a8662c", 'opacity=".8"') + R(x - 60, y - 190, 50, 12, "#6a4420") + Ci(x - 316, y - 150, 26, "#fff6d0", ol(5))}${[-210, 210].map((d) => `<g data-a="aguja" data-b="translate(${x + d},${y - 34})" data-v="0" transform="translate(${x + d},${y - 34})">${Ci(0, 0, 64, "#2a2a30", ol(6)) + Ci(0, 0, 30, "#a8a8b0", ol(4))}</g>`).join("")}</g>${paso(0.42, 0.5, [0, 0, 0, 1, 1], [0, 0, 0, 1, 0], luz(x - 420, y - 150, 240, "#fff2b0", 1))}`) + [0, 1, 2, 3].map(humo).join("")
+      + paso(0.44, 0.54, [0, 60, 0, 0, 0], [0, 0, 0, 1, 1], R(x - 120, y - 600, 240, 120, "#ffffff", `rx="22" ${ol(8)}`) + R(x + 120, y - 566, 22, 52, "#ffffff", ol(6)) + paso(0.54, 0.8, [0, 0, 0, 1, 1], [0, 0, 0, 0.001, 1], R(x - 102, y - 582, 204, 84, "#2fc4b2", 'rx="12"'), x - 102, y - 540) + paso(0.8, 0.86, [0, 0, 0, 1, 0], [0, 0, 0, 1, 1], tx(x, y - 512, "0%", 76, "#f0384a")), x, y - 540, 1); } },
+  // asientos, tablero y volante del camión, delante de quienes viajan
+  tablero: { capa: "main", f: (x) => [235, 845].map((c) => R(c - 190, 800, 380, 900, "#7a4450", `rx="70" ${ol(8)}`) + R(c - 110, 700, 220, 130, "#7a4450", `rx="40" ${ol(7)}`)).join(""), sobre: () => Pa("M-800,1360 Q540,1270 1900,1360 L1900,2600 L-800,2600Z", "#3a232c", ol(9)) + Pa("M-800,1372 Q540,1284 1900,1372 L1900,1420 Q540,1334 -800,1420Z", "#5a3844") + [470, 600, 730].map((c, i) => Ci(c, 1440, 44, "#141018", ol(6)) + `<g data-a="serp" data-b="translate(${c},1440)" data-v="${i}" transform="translate(${c},1440)">${Li(0, 0, 18, -26, "#ff9a4a", 7)}</g>`).join("") + `<g data-a="serp" data-b="translate(180,1470)" data-v="1" transform="translate(180,1470)">${Ci(0, 0, 170, "none", `stroke="${OL}" stroke-width="48"`) + Ci(0, 0, 170, "none", 'stroke="#8a5a4a" stroke-width="32"') + Li(-160, 0, 160, 0, OL, 30) + Ci(0, 0, 44, "#5a3844", ol(6))}</g>` },
+  // fingir es un zapato apretado: el pie late rojo, el zapato salta lejos y los dedos se abren
+  zapatos: { capa: "main", f: () => "", sobre: (x) => { const y = 1020, chico = (q) => G(`translate(${x},910) scale(.8) translate(${-x},-910)`, q), dedos = [0, 1, 2, 3, 4].map((i) => Ci(x - 176 + i * 20 - (i > 2 ? 6 : 0), y - 16 - i * 17, 25 - i * 2.4, "#f0b58c", ol(5)));
+    const pie = Pa(`M${x + 70},${y - 330} L${x + 170},${y - 330} C${x + 176},${y - 170} ${x + 190},${y - 90} ${x + 178},${y - 20} Q${x + 170},${y + 26} ${x + 100},${y + 22} L${x - 150},${y + 22} Q${x - 206},${y + 10} ${x - 178},${y - 40} C${x - 90},${y - 110} ${x + 40},${y - 130} ${x + 70},${y - 330}Z`, "#f0b58c", ol(8));
+    const zap = Pa(`M${x + 186},${y - 170} C${x + 214},${y - 90} ${x + 214},${y - 40} ${x + 206},${y + 30} L${x + 196},${y + 104} L${x + 158},${y + 104} L${x + 148},${y + 40} L${x - 120},${y + 52} L${x - 232},${y + 50} Q${x - 262},${y + 26} ${x - 226},${y - 16} C${x - 130},${y - 90} ${x - 20},${y - 60} ${x + 40},${y - 66} C${x + 100},${y - 80} ${x + 150},${y - 120} ${x + 186},${y - 170}Z`, "#ff6f91", ol(8)) + Li(x - 190, y + 4, x - 110, y - 34, "#ffd3dc", 12);
+    return chico(R(x - 330, 640, 660, 540, "#fff3e6", `rx="60" ${ol(8)}`) + `<g data-a="bota" data-b="" data-v="0">${paso(0.62, 0.72, [0, 0, 0, 0.7, 1], [-14, 4, -6, 1.08, 1], dedos.join(""), x - 140, y - 40, 1)}${pie}</g>` + paso(0.56, 0.66, [0, 0, 0, 1, 1], [0, 0, 0, 1.1, 0], [0, 1, 2].map((i) => Li(x - 250 - i * 6, y - 60 - i * 44, x - 290 - i * 8, y - 84 - i * 52, "#f0384a", 12, `data-a="titila" data-v="${5 + i}"`)).join("") + Ci(x - 160, y - 10, 90, glow("#f0384a"))) + paso(0.58, 0.8, [0, 0, 0, 1, 1], [420, -420, 260, 0.8, 0], zap, x, y)
+      + [0, 1, 2, 3].map((i) => paso(0.68 + i * 0.03, 0.8 + i * 0.03, [0, 30, 0, 0, 0], [0, 0, 0, 1, 1], estrella(x - 250 + i * 60, y - 250 - (i % 2) * 50, 26, "#2fc4b2", ol(4)), x - 250 + i * 60, y - 250, 1)).join("")); } },
+  // invitación de boda que se parte en dos mientras habla por teléfono
+  invitacion: { capa: "main", f: () => "", sobre: (x) => { const y = 860, mit = (k) => Pa(k < 0 ? `M${x},${y - 200} L${x - 190},${y - 200} L${x - 190},${y + 200} L${x - 14},${y + 200} L${x + 16},${y + 120} L${x - 18},${y + 40} L${x + 18},${y - 40} L${x - 14},${y - 120}Z` : `M${x},${y - 200} L${x + 190},${y - 200} L${x + 190},${y + 200} L${x - 14},${y + 200} L${x + 16},${y + 120} L${x - 18},${y + 40} L${x + 18},${y - 40} L${x - 14},${y - 120}Z`, "#fff6f0", ol(7)) + [-1, 1].map((j) => Ci(x + k * 150, y + j * 158, 24, j > 0 ? "#ff9ab4" : "#d9b8ff", ol(4))).join("") + (k < 0 ? Ci(x - 74, y - 40, 50, "none", 'stroke="#e8b83a" stroke-width="16"') : Ci(x + 74, y - 40, 50, "none", 'stroke="#e8b83a" stroke-width="16"'));
+    const caja = (k) => { const id = "inv" + NID++; DEF.push(`<clipPath id="${id}"><path d="${k < 0 ? `M${x - 260},${y - 260} L${x - 14},${y - 260} L${x - 14},${y - 120} L${x + 18},${y - 40} L${x - 18},${y + 40} L${x + 16},${y + 120} L${x - 14},${y + 260} L${x - 260},${y + 260}Z` : `M${x + 260},${y - 260} L${x - 14},${y - 260} L${x - 14},${y - 120} L${x + 18},${y - 40} L${x - 18},${y + 40} L${x + 16},${y + 120} L${x - 14},${y + 260} L${x + 260},${y + 260}Z`}"/></clipPath>`); return `<g clip-path="url(#${id})">${tx(x, y + 90, "BODA", 84, "#b0567a")}</g>`; };
+    return paso(0.5, 0.72, [0, 0, 0, 1, 1], [-6, 40, -8, 1, 1], mit(-1) + caja(-1), x - 90, y + 200) + paso(0.5, 0.72, [0, 0, 0, 1, 1], [70, 70, 20, 1, 1], mit(1) + caja(1), x + 90, y + 200); } },
+  // hoja del discurso escrita a mano, en la mano levantada
+  discurso: { capa: "main", f: () => "", sobre: (x) => `<g data-a="mece" data-b="translate(${x},900)" data-v="1" transform="translate(${x},900)">${R(-90, -130, 180, 240, "#ffffff", `rx="8" ${ol(6)}`) + [0, 1, 2, 3, 4, 5].map((i) => Pa(`M-64,${-92 + i * 32} q16,-10 32,0 t32,0 t32,0 ${i === 5 ? "" : "t24,0"}`, "none", 'stroke="#6a7ac8" stroke-width="6" stroke-linecap="round"')).join("") + Pa("M44,84 c-14,-20 -34,2 0,24 c34,-22 14,-44 0,-24Z", "#ff6f91", ol(3)) + Ci(-70, 112, 26, "#f3cfb1", ol(5))}</g>` },
+
   // Ascensor: las hojas pasan por delante de los personajes. Si el mismo rol va dos veces en la escena («antes y después»),
   // las puertas se cierran a mitad de frase y se abren con el segundo aspecto: sale del trabajo y ya está entrando otra vez.
   ascensor: { capa: "main",
@@ -1232,7 +1354,7 @@ const CAMARAS = {
   detalle: (k, F) => { const z = lerp(2.5, 2.7, k); return { x: F.x, y: F.y + 260, z }; },
   aerea: (k, F) => ({ x: lerp(380, 700, k), y: 900, z: lerp(0.98, 1.08, k) }),
 };
-const CAPAS = [["far", 0.3], ["mid", 0.68], ["main", 1], ["fore", 1.3]];
+const CAPAS = [["far", 0.26], ["mid", 0.68], ["main", 1], ["fore", 1.3]];
 
 // El mismo rol dos veces en una escena = antes y después: el primero de la lista es el «después» y el segundo, el «antes».
 const doble = (e) => (e.personajes || []).length > 1 && !!e.personajes[0].rol && e.personajes[0].rol === e.personajes[1].rol;
@@ -1249,15 +1371,22 @@ export function crearToon(svg, spec) {
     const pjs = (e.personajes || []).map((o, k) => {
       const n = e.personajes.length, x = o.x !== undefined ? x0(o.x) : x0(n === 1 ? 0 : (k - (n - 1) / 2) * (n > 2 ? 0.75 : 0.95));
       const sc = (/^nin/.test(o.tipo) ? 0.7 : /ancian/.test(o.tipo) ? 0.94 : 1) * (o.escala || 1);
-      return { o, x, x2: o.x2 !== undefined ? x0(o.x2) : undefined, suelo: o.pose === "acostado" && !(e.props || []).some((p) => ["cama", "mesa_juntas"].includes(p.nombre)), sc, id: `pl${i}pj${k}`, svg: personaje(o, P, o.rol ? [...o.rol].reduce((h, c) => h * 31 + c.charCodeAt(0), 7) % 997 : i * 7 + k + (o.semilla || 0)) };  // mismo rol = mismo tono de piel en todo el video
+      return { o, x, x2: o.x2 !== undefined ? x0(o.x2) : undefined, suelo: o.pose === "acostado" && !(e.props || []).some((p) => ["cama", "mesa_juntas"].includes(p.nombre)), sc, id: `pl${i}pj${k}`, svg: ((sem) => o.emocion2 ? `<g class="va">${personaje(o, P, sem)}</g><g class="vb" style="display:none">${personaje({ ...o, emocion: o.emocion2 }, P, sem)}</g>` : personaje(o, P, sem))(o.rol ? [...o.rol].reduce((h, c) => h * 31 + c.charCodeAt(0), 7) % 997 : i * 7 + k + (o.semilla || 0)) };  // mismo rol = mismo tono de piel en todo el video
     });
     const TEX = ["hombre", "mujer", "anciano", "mujer", "hombre", "nina"], ROPA = ["#c8503a", "#3a7ac8", "#e0a83a", "#7a4ac8", "#3aa87a", "#c83a8a"];
     const ext = Array.from({ length: e.extras || 0 }, (_, k) => {
       const o = { tipo: TEX[(k + i) % 6], ropa: ROPA[(k * 2 + i) % 6], pose: "caminar", emocion: "neutral", dir: k % 2 ? "<" : ">" };
       return { o, ex: true, sc: 0.6 * (/^nin/.test(o.tipo) ? 0.7 : 1), id: `pl${i}ex${k}`, fase: r() * 2100, vel: 170 + r() * 130, svg: personaje(o, P, 500 + i * 13 + k) };
     });
-    extra.mid += ext.map((q) => `<g id="${q.id}">${q.svg}</g>`).join("");
-    const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? [...pjs.slice(1), ...pjs.slice(0, 1)].map((p) => `<g id="${p.id}">${p.svg}</g>`).join("")  /* el protagonista (el primero de la lista) se dibuja al final: queda al frente */ + extra.sobre : ""}</g>`;
+    // si alguien lleva nota, los figurantes también (en ese mundo todos la tienen)
+    const conNota = pjs.some((q) => q.o.nota !== undefined);
+    if (conNota) ext.forEach((q, k) => { q.o.nota = [3.4, 4.6, 3.9, 4.3, 2.8, 4.7][(k + i) % 6]; });
+    const marcas = pjs.filter((q) => q.o.nota !== undefined).map((q) => marca(q.id + "m", q.o.nota)).join("");
+    // motas de luz que flotan delante: dan aire y profundidad a todos los planos
+    const motas = pl.titulo ? "" : `<g opacity="${e.noche ? 0.5 : 0.7}">${Array.from({ length: 14 }, (_, k) => `<circle cx="${-200 + r() * 1500}" cy="${500 + r() * 1200}" r="${3 + r() * 6}" fill="${e.noche ? "#ffe9b0" : "#ffffff"}" opacity="${(0.25 + r() * 0.4).toFixed(2)}" data-a="mota" data-v="${(r() * 20).toFixed(2)}"/>`).join("")}</g>`;
+    extra.mid += ext.map((q) => `<g id="${q.id}">${q.svg}</g>`).join("") + ext.filter((q) => q.o.nota !== undefined).map((q) => marca(q.id + "m", q.o.nota)).join("");
+    extra.fore += motas;
+    const capa = (nombre) => `<g class="capa" data-c="${nombre}">${L[nombre] || ""}${extra[nombre]}${nombre === "main" ? [...pjs.slice(1), ...pjs.slice(0, 1)].map((p) => `<g id="${p.id}">${p.svg}</g>`).join("")  /* el protagonista (el primero de la lista) se dibuja al final: queda al frente */ + extra.sobre + marcas : ""}</g>`;
     const nevada = e.nieve ? `<g data-a="nevada" data-b="">${(() => { let s = ""; const rr = rng(91 + i); for (let k = 0; k < 140; k++) { const x = rr() * 1300 - 100, y = rr() * 1920, rad = 4 + rr() * 7; s += Ci(x, y, rad, "#ffffff", `opacity="${(0.55 + rr() * 0.45).toFixed(2)}"`) + Ci(x, y - 1920, rad, "#ffffff", `opacity="${(0.55 + rr() * 0.45).toFixed(2)}"`); } return s; })()}</g>` : "";
     const lluvia = e.lluvia ? `<g class="lluvia" data-a="lluvia" data-b="">${(() => { let s = ""; const rr = rng(77 + i); for (let k = 0; k < 170; k++) { const x = rr() * 1300 - 100, y = rr() * 1920; s += Li(x, y, x - 14, y + 60, "#b8c8e8", 3, 'opacity=".5"') + Li(x, y - 1920, x - 14, y - 1860, "#b8c8e8", 3, 'opacity=".5"'); } return s; })()}</g>` : "";
     const tinte = e.noche && !["sotano", "interrogatorio", "nave", "espacio", "bano"].includes(e.lugar) ? R(0, 0, W, H, P.a, 'opacity=".06"') : "";
@@ -1269,7 +1398,9 @@ export function crearToon(svg, spec) {
     p.capas = [...p.el.querySelectorAll(".capa")];
     p.anims = [...p.el.querySelectorAll("[data-a]")];
     p.foco = p.el.querySelector(".foco");
-    for (const q of [...p.pjs, ...p.ext]) { const g = document.getElementById(q.id); q.g = g; q.q = {}; for (const c of ["cad", "tor", "cab", "hI", "cI", "hD", "cD", "pI", "pD", "oI", "oD", "boca", "bocaA", "lint", "tel", "lagr"]) q.q[c] = g.querySelector("." + c); q.pu = [...g.querySelectorAll(".pu")]; }
+    for (const q of [...p.pjs, ...p.ext]) { const g = document.getElementById(q.id); q.g = g; q.mk = document.getElementById(q.id + "m");
+      q.caras = (q.o.emocion2 ? [g.querySelector(".va"), g.querySelector(".vb")] : [g]).map((v) => { const Q = { v }; for (const c of ["cad", "tor", "cab", "hI", "cI", "hD", "cD", "pI", "pD", "oI", "oD", "boca", "bocaA", "lint", "tel", "lagr"]) Q[c] = v.querySelector("." + c); Q.pu = [...v.querySelectorAll(".pu")]; return Q; });
+      q.q = q.caras[0]; }
   }
   let activo = null;
   const set = (el, base, extra) => { if (el) el.setAttribute("transform", (el.dataset.b || base || "") + " " + extra); };
@@ -1282,26 +1413,49 @@ export function crearToon(svg, spec) {
     // posición en x: recorrido (x→x2), figurante que cruza o avance de la pose
     const dob = doble(p.e), medio = p.pl.d * ((p.e.props || []).some((q) => q.nombre === "ascensor") ? 0.5 : 0.4);
     if (dob) p.pjs.slice(0, 2).forEach((q, n) => { q.g.style.display = (lt >= medio) === (n === 0) ? "" : "none"; });
+    const D = p.pl.d, une = (A, B, m) => { const C = { ...B }; for (const c in A) if (typeof A[c] === "number") C[c] = lerp(A[c], B[c], m); return C; };
     const mover = (q, n) => {
-      const o = q.o, ps = pose(o.pose === "acostado" ? "parado" : o.pose, lt + n * 0.7);
-      let dir = o.dir === "<" ? -1 : 1, x;
-      if (q.ex) x = dir > 0 ? -560 + ((q.fase + lt * q.vel) % 2200) : 1640 - ((q.fase + lt * q.vel) % 2200);
+      const o = q.o, tp = lt + n * 0.7, fin = o.pose2 || "parado";
+      let ps = pose(o.pose === "acostado" ? "parado" : o.pose, tp), dir = o.dir === "<" ? -1 : 1, x;
+      if (q.ex) { const av = (q.fase + lt * q.vel) % 2200; x = dir > 0 ? -560 + av : 1640 - av; ps = pose("caminar", av / 42); }
       else if (q.x2 !== undefined) {
-        const tr = dob && !q.ex && n === 0 ? Math.max(0, lt - medio) : lt, kk = ease(Math.min(1, tr / Math.max(0.6, p.pl.d * (dob ? 0.4 : 0.45))));
+        const tr = dob && n === 0 ? Math.max(0, lt - medio) : lt, dur = Math.max(0.7, D * (dob ? 0.42 : 0.5)), kk = ease(Math.min(1, tr / dur));
         x = lerp(q.x, q.x2, kk); dir = q.x2 < q.x ? -1 : 1;
-        if (kk >= 1) Object.assign(ps, pose("parado", lt), { cab: ps.cab });  // llega y se queda
-      } else x = q.x + (o.dir && ps.vel ? (lt - p.pl.d / 2) * ps.vel * 0.5 * dir : 0);
+        // cada paso avanza lo mismo que el cuerpo: los pies no patinan aunque frene o acelere
+        if (ps.vel) ps = pose(o.pose, Math.abs(x - q.x) / (o.pose === "correr" ? 62 : 42) + n);
+        const m = ease(Math.min(1, Math.max(0, (tr - dur * 0.82) / 0.4)));
+        if (m > 0) ps = une(ps, pose(fin, tp), m);  // llega, se acomoda y sigue actuando
+        if (m > 0 && m < 1) ps.bob += Math.sin(m * Math.PI) * 14;
+      } else {
+        x = q.x + (o.dir && ps.vel ? (lt - D / 2) * ps.vel * 0.5 * dir : 0);
+        if (o.pose2) ps = une(ps, pose(o.pose2, tp), ease(Math.min(1, Math.max(0, (lt - D * 0.42) / 0.35))));
+      }
+      // acento: a mitad de frase el cuerpo reacciona (la cabeza asiente y el peso cambia de pie)
+      const ac = Math.max(0, 1 - Math.abs(lt - D * 0.58) / 0.28);
+      if (!q.ex && !p.pl.titulo) { ps.cab += ease(ac) * 5; ps.bob += ease(ac) * 7; ps.tor += Math.sin(lt * 1.15 + n * 2) * 1.4; }
       return { o, ps, dir, x: x + (ps.temb ? Math.sin(lt * 40) * ps.temb : 0) };
     };
     const postura = (q, o, ps, dir, x, n) => {
+      if (q.caras.length > 1) { const seg = lt >= D * 0.5 ? 1 : 0; q.caras.forEach((c, j) => { c.v.style.display = j === seg ? "" : "none"; }); q.q = q.caras[seg]; }
+      if (q.mk) {
+        const v1 = +o.nota, v2 = o.nota2 === undefined ? v1 : +o.nota2, kn = ease(Math.min(1, Math.max(0, (lt - D * 0.3) / Math.max(0.5, D * 0.35)))), v = lerp(v1, v2, kn), cae = v2 !== v1 && kn > 0 && kn < 1;
+        const dec = (String(o.nota2 ?? o.nota).split(".")[1] || "").length > 1 && kn > 0 ? 2 : 1, col = isNaN(v) ? "#ffc23d" : colorNota(v);
+        const my = PISO + ps.bob * q.sc - (o.pose === "acostado" ? 520 : 790) * q.sc + Math.sin(lt * 2.1 + n) * 7, zoom = p.e.camara2 && lt >= D * 0.5 ? p.e.camara2 : p.e.camara, cerca = !q.ex && ["medio", "acercar", "contrapicado", "orbitar"].includes(zoom), lado = cerca ? (p.pl.ins || x > 700 ? -205 : 205) * q.sc : 0;
+        q.mk.style.display = !q.ex && ["primer_plano", "detalle"].includes(zoom) ? "none" : "";
+        q.mk.setAttribute("transform", `translate(${(x + lado + (cae ? Math.sin(lt * 46) * 7 : 0)).toFixed(1)},${(my + (cerca ? 150 * q.sc : 0)).toFixed(1)}) scale(${(q.sc * (cae ? 1.18 : 1)).toFixed(3)})`);
+        const T = q.mk.querySelector(".mt"), M = q.mk.querySelector(".mc"), txt = isNaN(v) ? "?" : v.toFixed(dec).replace(".", ",");
+        if (T.textContent !== txt) T.textContent = txt;
+        T.setAttribute("font-size", txt.length > 3 ? 48 : 60); T.setAttribute("fill", cae ? "#f0384a" : "#23202c");
+        if (M.dataset.c !== col) { M.dataset.c = col; M.innerHTML = estrella(-48, 2, 36, col, ol(4)); }
+      }
       if (o.pose === "acostado") q.g.setAttribute("transform", q.suelo ? `translate(${x - 300 * q.sc},${PISO - 90}) rotate(90) scale(${q.sc})` : `translate(${x + 300},${PISO - 385}) rotate(-90) scale(${q.sc})`);
       else q.g.setAttribute("transform", `translate(${x},${PISO}) scale(${q.sc * dir},${q.sc})`);
       const Q = q.q;
-      set(Q.cad, "", `translate(0,${ps.bob})`); set(Q.tor, "", `rotate(${ps.tor})`); set(Q.cab, "", `rotate(${ps.cab})`);
+      set(Q.cad, "", `translate(0,${ps.bob}) scale(1,${(1 + Math.sin(lt * 2.3 + n) * 0.006).toFixed(4)})`); set(Q.tor, "", `rotate(${ps.tor})`); set(Q.cab, "", `rotate(${ps.cab})`);
       set(Q.hI, "", `rotate(${ps.hI})`); set(Q.cI, "", `rotate(${ps.cI})`); set(Q.hD, "", `rotate(${ps.hD})`); set(Q.cD, "", `rotate(${ps.cD})`);
       set(Q.pI, "", `scale(1,${1 - 0.42 * Math.min(1.3, ps.lI)})`); set(Q.pD, "", `scale(1,${1 - 0.42 * Math.min(1.3, ps.lD)})`);
       const parp = !p.pl.titulo && ((lt + 1.7 + n * 1.3) % 3.4) < 0.12 ? 0.12 : 1;  /* en la portada nadie parpadea */ set(Q.oI, "", `scale(1,${parp})`); set(Q.oD, "", `scale(1,${parp})`);
-      const mx = (ps.mira || Math.sin(lt * 0.6 + n) * 0.25) * 9; for (const u of q.pu) u.setAttribute("transform", `translate(${mx},0)`);
+      const mx = (ps.mira || Math.sin(lt * 0.6 + n) * 0.25) * 9; for (const u of Q.pu) u.setAttribute("transform", `translate(${mx},0)`);
       const abre = ps.habla && Math.sin(lt * 17) > 0; if (Q.boca) Q.boca.style.display = abre ? "none" : ""; if (Q.bocaA) Q.bocaA.style.display = abre ? "" : "none";
       if (Q.lint) Q.lint.style.display = ps.lint ? "" : "none"; if (Q.tel) Q.tel.style.display = ps.tel ? "" : "none";
       if (Q.lagr) { Q.lagr.style.display = ps.lagr ? "" : "none"; Q.lagr.setAttribute("transform", `translate(0,${(lt * 90) % 70})`); }
@@ -1324,11 +1478,27 @@ export function crearToon(svg, spec) {
     if (p.foco) p.foco.style.display = cam === "detalle" ? "" : "none";
     const c = (CAMARAS[cam] || CAMARAS.medio)(kc, F);
     if (p.pl.ins) c.x += 260 / c.z;  // con inserto, el personaje va al tercio izquierdo y la tarjeta a la derecha
+    // cámara en mano: deriva suave y, al cambiar de frase, un asentamiento corto que lleva la vista de una escena a la otra
+    if (!p.pl.titulo) {
+      c.x += Math.sin(lt * 0.83 + idx) * 11 / c.z; c.y += Math.sin(lt * 1.07 + idx * 2) * 8 / c.z;
+      const kw = idx === 0 ? 0 : 1 - ease(Math.min(1, lt / 0.42)); c.x += (idx % 2 ? 70 : -70) * kw / c.z; c.z *= 1 + 0.05 * kw;
+    }
     if (p.e.temblor) { c.x += Math.sin(lt * 31) * 6; c.y += Math.sin(lt * 23) * 6; }
     p.capas.forEach((g, j) => { const f = CAPAS[j][1], z = 1 + (c.z - 1) * f, cx = 540 + (c.x - 540) * f, cy = 960 + (c.y - 960) * f; g.setAttribute("transform", `translate(540,960) scale(${z}) translate(${-cx},${-cy})`); });
     for (const el of p.anims) {
       const a = el.dataset.a, v = +(el.dataset.v || 0);
       if (a === "hoja") { const D = p.pl.d, kb = (t0, t1) => ease(Math.min(1, Math.max(0, (lt - t0) / (t1 - t0)))); let c = 0; if (v) c = kb(D * 0.28, D * 0.43) - kb(D * 0.54, D * 0.68); else if (+el.dataset.c) c = 0.5 * kb(D * 0.45, D * 0.6) * (0.75 + 0.25 * Math.sin(lt * 14)); else c = 1 - kb(0.1, 0.75); el.setAttribute("transform", `${el.dataset.b} scale(${Math.max(0.001, c).toFixed(3)},1)`); el.style.display = c < 0.02 ? "none" : ""; }
+      else if (a === "paso") {
+        const q = el._p || (el._p = JSON.parse(el.dataset.p)), [t0, t1, A, B, ox, oy, rb] = q, u = Math.min(1, Math.max(0, (lt / p.pl.d - t0) / Math.max(0.001, t1 - t0)));
+        const ku = rb ? (u >= 1 ? 1 : 1 + 2.7 * (u - 1) ** 3 + 1.7 * (u - 1) ** 2) : ease(u), v = A.map((w, j) => lerp(w, B[j], j === 4 ? ease(u) : ku));
+        el.setAttribute("transform", `translate(${(ox + v[0]).toFixed(1)},${(oy + v[1]).toFixed(1)}) rotate(${v[2].toFixed(2)}) scale(${Math.max(0.001, v[3]).toFixed(3)}) translate(${-ox},${-oy})`);
+        el.setAttribute("opacity", Math.min(1, Math.max(0, v[4])).toFixed(3)); el.style.display = v[4] <= 0.01 ? "none" : "";
+      }
+      else if (a === "mota") el.setAttribute("transform", `translate(${(Math.sin(lt * 0.5 + v) * 60).toFixed(1)},${(-((lt * 26 + v * 9) % 120)).toFixed(1)})`);
+      else if (a === "vota") { const u = ((lt * 0.95 + v) % 1), [x0, y0, x1, y1] = el.dataset.c.split(",").map(Number); el.setAttribute("transform", `translate(${lerp(x0, x1, u ** 3).toFixed(1)},${lerp(y0, y1, ease(u)).toFixed(1)}) rotate(${(u * 300).toFixed(0)}) scale(${(0.6 + 0.6 * Math.sin(u * Math.PI)).toFixed(3)})`); el.setAttribute("opacity", Math.min(1, u * 6, (1 - u) * 5).toFixed(2)); }
+      else if (a === "corre") el.setAttribute("transform", `translate(${(((lt * +el.dataset.c + v) % 2900) - 900).toFixed(1)},0)`);
+      else if (a === "cruza_ruta") { const u = (lt * 0.9 + v) % 1, q = u * u; el.setAttribute("transform", `translate(540,${(1040 + q * 460).toFixed(1)}) scale(${(0.3 + q * 3.2).toFixed(3)})`); }
+      else if (a === "bota") el.setAttribute("transform", `${el.dataset.b} translate(0,${(-Math.abs(Math.sin(lt * 7 + v)) * 9).toFixed(1)})`);
       else if (a === "antes") el.setAttribute("opacity", lt < p.pl.d * 0.5 ? 1 : 0);
       else if (a === "despues") el.setAttribute("opacity", lt < p.pl.d * 0.5 ? 0 : 1);
       else if (a === "parte") { const kp = ease(Math.min(1, Math.max(0, (lt - p.pl.d * 0.25) / 0.5))); el.setAttribute("transform", `${el.dataset.b} translate(${(v * (4 + kp * 34 + Math.sin(lt * 2.2) * 5 * kp)).toFixed(1)},0) rotate(${(v * kp * 4).toFixed(2)})`); }
