@@ -1,0 +1,705 @@
+{
+ "titulo": "Máxima velocidad",
+ "anio": "1994",
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#1e3f6a",
+  "b": "#ffd98a",
+  "acento": "#ff5a2a"
+ },
+ "reparto": {
+  "tu": "mujer pelo=largo colorPelo=#4a2c1e piel=#f2c8a6 ropa=#f4a8b8 estampado=estrellas estampadoColor=#ffffff saco=#c8505a pantalon=#7a4a6a zapatos=#3a241c",
+  "policia": "hombre pelo=corto colorPelo=#1a1412 piel=#efc6a2 ropa=#ffffff chaleco=#2c3a5a placa pantalon=#4a4438 zapatos=#1a1a1e",
+  "chofer": "hombre pelo=corto colorPelo=#1a1210 bigote piel=#8a5a3a gorra=#3a5a8a ropa=#a8c8e8 corbata=#2c3a5a pantalon=#2c3a5a zapatos=#1a1a1e",
+  "pasajero": "hombre pelo=corto colorPelo=#2a1a14 gorro=#5a6a3a piel=#c88a62 saco=#6a4a3a ropa=#c8b89a pantalon=#3a3a4a zapatos=#1a1a1e",
+  "vecino": "hombre pelo=corto colorPelo=#a86a3a lentes piel=#f0c8a4 ropa=#e8c84a estampado=cuadros estampadoColor=#b8882a pantalon=#7a6a4a zapatos=#3a2418",
+  "villano": "hombre pelo=calvo colorPelo=gris bigote piel=#e8b890 saco=#5a4a3a ropa=#7a8a5a pantalon=#3a3a42 zapatos=#1a1a1e",
+  "amigo": "hombre pelo=rizado colorPelo=negro piel=#a86e48 ropa=#ff8a3a lentes pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la regla de los 80"
+  },
+  {
+   "desde": 4,
+   "nombre": "el policía trae la noticia"
+  },
+  {
+   "desde": 6,
+   "nombre": "ella toma el volante"
+  },
+  {
+   "desde": 10,
+   "nombre": "el tramo que falta"
+  },
+  {
+   "desde": 13,
+   "nombre": "se acaba la gasolina"
+  }
+ ],
+ "plazo": {
+  "desde": 7,
+  "texto": "NO BAJAR DE 80",
+  "tipo": "reloj",
+  "hasta": 14
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "velocímetro que cae hacia 80",
+   "obra": "la bomba se arma al pasar de ochenta y estalla si la velocidad baja",
+   "elemento": "velocimetro"
+  },
+  {
+   "frases": [
+    1
+   ],
+   "que": "bus de ciudad con la bomba debajo",
+   "obra": "la bomba va pegada bajo un bus lleno de pasajeros",
+   "elemento": "bus_bomba"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "pasajera que conversa dentro del bus",
+   "obra": "ella cuenta que le quitaron la licencia por exceso de velocidad",
+   "elemento": "bus_dentro"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "ella corre detrás del bus",
+   "obra": "corre gritando el nombre del chofer y él le abre fuera del paradero",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "policía que salta de un descapotable",
+   "obra": "sube al bus desde un auto en marcha en plena autopista",
+   "elemento": "salto_auto"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "la aguja en 80 y todos encerrados",
+   "obra": "el bus ya pasó el límite cuando el policía avisa",
+   "elemento": "velocimetro"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "disparo dentro del bus",
+   "obra": "un pasajero cree que vienen por él y hiere al chofer",
+   "elemento": "disparo"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "ella al volante",
+   "obra": "ella toma el volante cuando el chofer no puede seguir",
+   "elemento": "volante"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "el hombre del teléfono y el dinero",
+   "obra": "exige tres coma siete millones de dólares para desactivar la bomba",
+   "elemento": "villano"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "coche de bebé lleno de latas",
+   "obra": "el bus golpea un coche de bebé y solo saltan latas",
+   "elemento": "coche_latas"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "autopista en obras con un tramo menos",
+   "obra": "falta un tramo de cincuenta pies en la vía elevada",
+   "elemento": "tramo_falta"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el bus en el aire",
+   "obra": "el bus acelera y salta el vacío hasta el otro lado",
+   "elemento": "salto_bus"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "pista del aeropuerto con el bus dando vueltas",
+   "obra": "usan las pistas vacías para no detenerse",
+   "elemento": "vueltas"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el policía bajo el bus y el tanque roto",
+   "obra": "se desliza bajo el bus y perfora el tanque sin querer",
+   "elemento": "bajo_bus"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "la aguja de gasolina en cero",
+   "obra": "pierden gasolina y cada vuelta puede ser la última",
+   "elemento": "sin_gasolina"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "cámara escondida en el bus",
+   "obra": "el hombre de la bomba sabe siempre lo que hacen adentro",
+   "elemento": "camara_espia"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "el volante esperando",
+   "obra": "nadie más podía manejar y ella aceptó",
+   "elemento": "volante"
+  },
+  {
+   "frases": [
+    18
+   ],
+   "que": "el bus manejado por el amigo",
+   "obra": "el bus termina en manos de quien maneja demasiado rápido",
+   "elemento": "amigo"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 1,
+   "idea": "bajar de 80 es explotar",
+   "elemento": "velocimetro",
+   "etapas": [
+    "la aguja viene alta",
+    "cae al borde rojo de 80 y titila",
+    "acelera y se salva"
+   ]
+  },
+  {
+   "frase": 4,
+   "idea": "el policía aborda en movimiento",
+   "elemento": "salto_auto",
+   "etapas": [
+    "el auto alcanza al bus",
+    "el policía vuela",
+    "cae en el bus"
+   ]
+  },
+  {
+   "frase": 9,
+   "idea": "el susto era falso",
+   "elemento": "coche_latas",
+   "etapas": [
+    "el coche cruza",
+    "el bus lo golpea",
+    "saltan latas de colores"
+   ]
+  },
+  {
+   "frase": 10,
+   "idea": "cuánto falta de autopista",
+   "elemento": "tramo_falta",
+   "etapas": [
+    "el bus se acerca",
+    "la flecha mide el vacío: 15 metros"
+   ]
+  },
+  {
+   "frase": 11,
+   "idea": "solo acelerar los salva",
+   "elemento": "salto_bus",
+   "etapas": [
+    "toma vuelo",
+    "queda en el aire",
+    "cae al otro lado"
+   ]
+  },
+  {
+   "frase": 13,
+   "idea": "el rescate empeora todo",
+   "elemento": "bajo_bus",
+   "etapas": [
+    "el policía llega al tanque",
+    "se abre un hoyo",
+    "la gasolina cae"
+   ]
+  },
+  {
+   "frase": 15,
+   "idea": "alguien los observa",
+   "elemento": "camara_espia",
+   "etapas": [
+    "una cámara apagada",
+    "se enciende el ojo rojo",
+    "su mirada cae sobre ellos"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "cielo celeste, asfalto claro, bus blanco con franja azul y naranja; rojo solo en la bomba y el límite",
+  "lugares": [
+   "autopista",
+   "bus_dentro",
+   "bus_volante",
+   "puente_cortado",
+   "pista",
+   "sala"
+  ],
+  "personajes": [
+   "tu",
+   "policia",
+   "chofer",
+   "villano"
+  ],
+  "objetos": [
+   "bus_bomba",
+   "velocimetro",
+   "volante",
+   "coche_latas"
+  ],
+  "icono": {
+   "objeto": "bus_bomba",
+   "frases": [
+    1,
+    3,
+    4
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 4,
+    "momento": "el policía salta del auto al bus"
+   },
+   {
+    "frase": 7,
+    "momento": "ella toma el volante"
+   },
+   {
+    "frase": 9,
+    "momento": "el coche de bebé lleno de latas"
+   },
+   {
+    "frase": 11,
+    "momento": "el bus salta el tramo que falta"
+   },
+   {
+    "frase": 13,
+    "momento": "el policía bajo el bus"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "el salto al bus y la regla de la bomba"
+   },
+   {
+    "frases": [
+     6,
+     7
+    ],
+    "momento": "el disparo y ella al volante"
+   },
+   {
+    "frases": [
+     10,
+     11
+    ],
+    "momento": "el tramo que falta y el salto"
+   }
+  ],
+  "tema": "aceptar el control cuando nadie más puede y fallar no es opción",
+  "spoilers": [
+   "cómo sacan a los pasajeros",
+   "qué pasa con el bus",
+   "qué hace el hombre de la bomba con ella",
+   "quién muere en el camino"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: dos policías rescatan a trece personas de un ascensor con una bomba. El hombre que la puso parece morir, pero vuelve: hace estallar un bus vacío y llama al policía más joven. Puso otra bomba en un segundo bus, que se arma al pasar de 80 kilómetros por hora y estalla si baja de ahí. Pide 3,7 millones de dólares y prohíbe bajar pasajeros. El policía alcanza el bus en un descapotable y salta adentro.",
+    "Acto 2: un pasajero cree que lo van a detener, dispara y hiere al chofer. Una pasajera a la que le quitaron la licencia por exceso de velocidad toma el volante. Golpean un coche de bebé lleno de latas, saltan un tramo de autopista sin construir y llegan al aeropuerto. El policía se mete bajo el bus para desarmar la bomba y rompe el tanque.",
+    "Acto 3 y final (uso interno, nunca en la voz): descubren la cámara, engañan al hombre con una grabación repetida y sacan a todos por debajo; el bus vacío choca con un avión. Él la secuestra en el metro. El policía lo vence en el techo del tren, y el tren descarrila y sale a la calle. Los dos quedan vivos y se besan."
+   ],
+   "hitos": [
+    {
+     "hito": "ella corre para alcanzar el bus",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "el policía salta al bus",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "el disparo y el chofer herido",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "la pasajera sin licencia toma el volante",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      7
+     ]
+    },
+    {
+     "hito": "el coche de bebé lleno de latas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "el salto del tramo que falta",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "las vueltas en la pista del aeropuerto",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "el tanque roto",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "alguien los está mirando",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "la grabación repetida y el escape",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el secuestro y el tren",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Pasajera de pelo castaño largo, vestido rosado y chaqueta roja; bromista y rápida para reaccionar.",
+    "policia": "Policía joven: pelo negro muy corto, polera blanca, chaleco azul y placa; actúa antes de pensar.",
+    "chofer": "Chofer del bus: gorra, camisa celeste y bigote; amable con sus pasajeros de siempre.",
+    "pasajero": "Pasajero nervioso: gorro verde y chaqueta café; cree que vienen por él.",
+    "villano": "El hombre de la bomba: calvo, bigote canoso y chaqueta café; se divierte con las reglas."
+   },
+   "palabras_spoiler": [
+    "secuestr",
+    "descarril",
+    "grabación",
+    "se besan",
+    "decapit"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Speed_(1994_film)",
+    "https://www.imdb.com/title/tt0111257/plotsummary",
+    "https://subslikescript.com/movie/Speed-111257",
+    "https://catalog.afi.com/Catalog/moviedetails/60242",
+    "https://www.rogerebert.com/reviews/speed-1994"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "accion",
+    "suspenso"
+   ],
+   "tono": "urgencia luminosa: pleno día, todo corre y nadie puede parar",
+   "gancho": "yt-script",
+   "por_que": "la regla se entiende en una frase y cada obstáculo la vuelve a poner a prueba"
+  },
+  "ambiente": {
+   "autopista": {
+    "luz": "sol fuerte de mañana",
+    "clima": "aire seco, palmeras que pasan corriendo",
+    "color": "celeste, crema y verde"
+   },
+   "bus_dentro": {
+    "luz": "tubos blancos y ventanas llenas de sol",
+    "clima": "encierro, la ciudad pasa por las ventanas",
+    "color": "gris claro, azul y amarillo"
+   },
+   "bus_volante": {
+    "luz": "parabrisas encandilado",
+    "clima": "la ruta se viene encima",
+    "color": "celeste con tablero oscuro"
+   },
+   "puente_cortado": {
+    "luz": "cielo abierto",
+    "clima": "altura y vacío",
+    "color": "celeste, cemento y naranjo de obra"
+   },
+   "sala": {
+    "luz": "noche, con la luz de una pantalla",
+    "clima": "cuarto cerrado y quieto",
+    "color": "café y verde"
+   },
+   "pista": {
+    "luz": "tarde dorada",
+    "clima": "pista vacía y enorme",
+    "color": "gris asfalto con naranjo"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "bus_volante",
+    "rasgos_en_escena": "chaqueta roja sobre rosado, las dos manos en el volante"
+   },
+   "policia": {
+    "ambiente": "bus_dentro",
+    "rasgos_en_escena": "polera blanca con chaleco y placa, siempre apuntando al siguiente problema"
+   },
+   "chofer": {
+    "ambiente": "bus_dentro",
+    "rasgos_en_escena": "uniforme celeste y gorra, herido en el pasillo"
+   },
+   "villano": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "al teléfono frente a una pantalla y el dinero"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "80 por hora o mueres: hay una bomba bajo tu bus y nadie puede bajarse.",
+   "clave": "80 O MUERES",
+   "escena": "autopista dia | tu:sorpresa+gritar:sorpresa+miedo@0.5 | bus_bomba@-0.4, velocimetro@-0.5 | general temblor",
+   "ve": {
+    "hora": "velocimetro",
+    "bomba": "bus_bomba",
+    "nadie": "tu"
+   }
+  },
+  {
+   "texto": "Eres una pasajera sin licencia: te la quitaron por manejar muy rápido.",
+   "clave": "SIN LICENCIA",
+   "promesa": true,
+   "escena": "bus_dentro dia | tu:caminar+hablar:feliz+neutral@-1.3~-0.1, vecino:sentado:sorpresa@0.72 | | lateral>medio",
+   "ve": {
+    "pasajera": "tu",
+    "rápido": "bus_dentro",
+    "quitaron": "hablar"
+   }
+  },
+  {
+   "texto": "Esa mañana corres tras el bus, sin saber qué lleva abajo.",
+   "clave": "ALGO VA ABAJO",
+   "escena": "calle dia extras2 | tu:correr+gritar:decidido+feliz@-1.5~-0.62 | bus_bomba@1.25 | general",
+   "ve": {
+    "corres": "correr",
+    "bus": "bus_bomba",
+    "abajo": "bus_bomba"
+   }
+  },
+  {
+   "texto": "Pero un policía salta desde un auto en marcha y se sube al bus.",
+   "clave": "SALTA AL BUS",
+   "kicker": "EL DETONANTE",
+   "escena": "autopista dia | chofer:sorpresa:sorpresa@0.5 | bus_bomba@-0.4, salto_auto@-0.3 | general temblor",
+   "ve": {
+    "policía": "salto_auto",
+    "salta": "salto_auto",
+    "bus": "bus_bomba"
+   }
+  },
+  {
+   "texto": "Te avisa: la bomba se activó al pasar los 80, y si el bus frena, explota.",
+   "clave": "SI FRENA, EXPLOTA",
+   "escena": "bus_dentro dia | policia:caminar+senalar:decidido@-1.4~-0.72, tu:sorpresa+miedo:neutral+miedo@0.72 | velocimetro@0, bomba_oculta@0 | general",
+   "ve": {
+    "bomba": "bomba_oculta",
+    "80": "velocimetro",
+    "explota": "miedo"
+   }
+  },
+  {
+   "texto": "Entonces un pasajero se asusta, dispara, y el chofer cae herido.",
+   "clave": "UN DISPARO",
+   "escena": "bus_volante dia | chofer:parado+agachado:neutral+triste@0.45, pasajero:caminar+senalar:miedo+grito@-1.5~-0.62 | volante@0.45, disparo@-0.08 | general temblor",
+   "ve": {
+    "pasajero": "pasajero",
+    "dispara": "disparo",
+    "chofer": "chofer"
+   }
+  },
+  {
+   "texto": "Por eso tomas tú el volante, y ya no puedes bajar de 80.",
+   "clave": "TOMAS EL VOLANTE",
+   "escena": "bus_volante dia | tu:sorpresa+gritar:miedo+decidido@0, policia:caminar+senalar:decidido@1.5~0.85< | volante@0 | general>contrapicado",
+   "ve": {
+    "tomas": "tu",
+    "volante": "volante",
+    "puedes": "gritar"
+   }
+  },
+  {
+   "texto": "Lejos de ahí, un hombre exige 3,7 millones de dólares, o aprieta el botón.",
+   "clave": "3,7 MILLONES",
+   "escena": "sala noche | villano:telefono:enojo+feliz@-0.45 | dinero@0.55, pantalla@0.55 | general",
+   "ve": {
+    "hombre": "villano",
+    "millones": "dinero",
+    "botón": "pantalla"
+   }
+  },
+  {
+   "texto": "De pronto aparece un coche de bebé, no alcanzas a frenar… y estaba lleno de latas.",
+   "clave": "LLENO DE LATAS",
+   "escena": "calle dia | | coche_latas@0 | general temblor",
+   "ve": {
+    "coche": "coche_latas",
+    "latas": "coche_latas",
+    "frenar": "coche_latas"
+   }
+  },
+  {
+   "texto": "Lo peor: a la autopista le faltan 15 metros, y no hay otra salida.",
+   "clave": "FALTAN 15 METROS",
+   "escena": "puente_cortado dia | | tramo_falta@0 | aerea",
+   "ve": {
+    "autopista": "puente_cortado",
+    "faltan": "tramo_falta",
+    "metros": "tramo_falta"
+   }
+  },
+  {
+   "texto": "No puedes frenar, así que aceleras, y el bus vuela.",
+   "clave": "EL BUS VUELA",
+   "escena": "puente_cortado dia | | salto_bus@0 | aerea temblor",
+   "ve": {
+    "aceleras": "salto_bus",
+    "bus": "salto_bus",
+    "vuela": "salto_bus"
+   }
+  },
+  {
+   "texto": "Caes al otro lado y llegas a un aeropuerto, a dar vueltas por la pista.",
+   "clave": "VUELTAS EN LA PISTA",
+   "escena": "pista tarde nubes | | vueltas@0 | general temblor",
+   "ve": {
+    "aeropuerto": "pista",
+    "vueltas": "vueltas",
+    "pista": "pista"
+   }
+  },
+  {
+   "texto": "Pero el policía se mete bajo el bus en marcha, y se rompe el tanque.",
+   "clave": "SE ROMPE EL TANQUE",
+   "escena": "autopista dia | policia:acostado:decidido+sorpresa@-0.35 | bajo_bus@-0.1 | general temblor",
+   "ve": {
+    "policía": "policia",
+    "bajo": "bajo_bus",
+    "tanque": "bajo_bus"
+   }
+  },
+  {
+   "texto": "Ir rápido te quitó la licencia, y ahora es lo único que te mantiene viva.",
+   "clave": "RÁPIDO O MUERES",
+   "estribillo": true,
+   "escena": "bus_volante tarde | tu:gritar+pensar:miedo+decidido@0 | volante@0, sin_gasolina@0.74 | general",
+   "ve": {
+    "licencia": "volante",
+    "rápido": "bus_volante",
+    "viva": "tu"
+   }
+  },
+  {
+   "texto": "Y justo cuando se acaba la gasolina, el policía siente que alguien los mira…",
+   "clave": "ALGUIEN LOS MIRA",
+   "escena": "bus_volante tarde | policia:caminar+senalar:sorpresa+miedo@-1.4~-0.72, tu:parado+sorpresa:miedo@0.05 | volante@0.05, camara_espia@0.8 | general temblor",
+   "ve": {
+    "policía": "policia",
+    "mira": "camara_espia",
+    "alguien": "camara_espia"
+   }
+  },
+  {
+   "texto": "Se trata de Máxima velocidad.",
+   "titulo": true,
+   "escena": "autopista tarde | tu:parado:miedo@-1.1, policia:parado:decidido@1.1 | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿manejarías ese bus?",
+   "clave": "¿LO MANEJARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "bus_volante dia | tu:pensar+hablar:neutral+sorpresa@0 | volante@0 | contrapicado",
+   "ve": {
+    "bus": "bus_volante",
+    "fueras": "pensar",
+    "manejarías": "volante"
+   }
+  },
+  {
+   "texto": "Mándasela al amigo que maneja como loco.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "autopista dia | amigo:gritar+senalar:feliz@0.5 | bus_bomba@-0.4 | general>medio",
+   "ve": {
+    "amigo": "amigo",
+    "maneja": "bus_bomba"
+   }
+  }
+ ]
+}
