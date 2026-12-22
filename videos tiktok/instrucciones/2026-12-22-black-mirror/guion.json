@@ -1,0 +1,708 @@
+{
+ "titulo": "Black Mirror",
+ "anio": "Caída en picada · 2016",
+ "tipo": "serie",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#5a2f63",
+  "b": "#ffd3dc",
+  "acento": "#ff8fb1"
+ },
+ "reparto": {
+  "tu": "mujer pelo=melena colorPelo=#d8703a piel=#f8d8bf ropa=#ffb0c2 panuelo=#ffffff pantalon=#f2869f zapatos=#ffffff",
+  "tu_boda": "mujer pelo=melena colorPelo=#c8602e piel=#f0c8a8 ropa=#d98aa6 estampado=manchas estampadoColor=#7a4a30 vestido=largo pantalon=#b86a86 zapatos=#7a4a30",
+  "amiga": "mujer pelo=mono colorPelo=#f0cf7a piel=#f8dcc4 ropa=#ffffff vestido=largo pantalon=#fffaf6 zapatos=#ffffff",
+  "vecina": "mujer pelo=largo colorPelo=#3a2418 piel=#b87a52 ropa=#bfe9dc panuelo=#ffd37a pantalon=#8fcfbf zapatos=#ffffff",
+  "mujer": "mujer pelo=largo colorPelo=#6a4a3a piel=#edc4a0 saco=#a8c4f0 ropa=#ffffff pantalon=#7f9fd8 zapatos=#3a3a5a",
+  "agente": "mujer pelo=mono colorPelo=#2a1a16 piel=#d9a07a saco=#2fa8a0 ropa=#ffffff panuelo=#ff8fb1 pantalon=#2fa8a0 zapatos=#1a1a22",
+  "guardia": "hombre pelo=corto colorPelo=negro bigote piel=#8a5a3a gorra=#2c3a5a ropa=#8fa8d8 corbata=#2c3a5a placa cinturon=#22283a pantalon=#2c3a5a escala=1.08",
+  "camionera": "anciana pelo=largo colorPelo=#c4beb8 piel=#e6b894 gorra=#a8482e chaleco=#5a6a48 ropa=#c8503a pantalon=#3a4a6a zapatos=#4a3224",
+  "hermano": "hombre pelo=rizado colorPelo=#a85a2e barba piel=#f2ceb0 ropa=#8a8f9c pantalon=#5a5f70 zapatos=#d8d8de"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el mundo donde todos ponen nota"
+  },
+  {
+   "desde": 5,
+   "nombre": "la invitación a la boda"
+  },
+  {
+   "desde": 7,
+   "nombre": "el viaje que sale mal"
+  },
+  {
+   "desde": 10,
+   "nombre": "el castigo doble"
+  },
+  {
+   "desde": 14,
+   "nombre": "la amiga se arrepiente"
+  }
+ ],
+ "plazo": {
+  "desde": 7,
+  "texto": "LA BODA ES MAÑANA",
+  "tipo": "reloj",
+  "hasta": 13
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "notas flotando sobre cada persona",
+   "obra": "en la serie, los lentes implantados muestran la nota de cada persona junto a su cara",
+   "elemento": "marcador"
+  },
+  {
+   "frases": [
+    1
+   ],
+   "que": "teléfonos que califican",
+   "obra": "la gente desliza estrellas en su teléfono y apunta a quien tiene al frente",
+   "elemento": "votos"
+  },
+  {
+   "frases": [
+    1
+   ],
+   "que": "barrio pastel perfecto",
+   "obra": "casas claras e iguales, todo rosa, menta y durazno, con una alegría falsa",
+   "elemento": "barrio_pastel"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "el saludo con teléfonos en mano",
+   "obra": "los vecinos se saludan y se dan cinco estrellas uno al otro",
+   "elemento": "votos"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "espejo donde ensaya la risa",
+   "obra": "practica varias risas frente al espejo del baño antes de salir",
+   "elemento": "espejo"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "la casa modelo con su holograma",
+   "obra": "la vendedora proyecta una versión de ella cocinando con un galán en el departamento",
+   "elemento": "holograma"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "el muñeco de trapo de la infancia",
+   "obra": "le toma una foto al muñeco de trapo que hizo con su amiga cuando eran niñas",
+   "elemento": "muneco"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "la boda en una isla privada",
+   "obra": "la amiga se casa en la isla de la familia del novio, con cientos de invitados",
+   "elemento": "boda"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "el discurso escrito a mano",
+   "obra": "ella prepara el discurso en hojas escritas a mano",
+   "elemento": "discurso"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "el choque con el café en la calle",
+   "obra": "al salir apurada choca con una mujer que derrama su bebida y la califica mal",
+   "elemento": "cafe_derrama"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "el mostrador con el asiento bloqueado",
+   "obra": "la agente dice que el único asiento libre es para gente de 4,2 o más",
+   "elemento": "mostrador"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "la fila que la castiga",
+   "obra": "grita una grosería a la agente y quienes esperan detrás le bajan la nota",
+   "elemento": "votos"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "el guardia y el castigo doble",
+   "obra": "el guardia le quita un punto completo y duplica los votos malos por 24 horas",
+   "elemento": "voto_doble"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el auto viejo sin batería",
+   "obra": "solo le arriendan un modelo antiguo que se queda sin carga y sin adaptador",
+   "elemento": "auto_viejo"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "la cabina del camión de noche",
+   "obra": "una camionera de 1,4 la lleva en su camión y conversan toda la noche",
+   "elemento": "cabina_camion"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "los zapatos apretados",
+   "obra": "la camionera dice que soltar las apariencias fue como sacarse unos zapatos apretados",
+   "elemento": "zapatos"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "la casa rodante y la invitación que se rompe",
+   "obra": "la amiga la llama cuando viaja con unas fanáticas en su casa rodante y la desinvita",
+   "elemento": "casa_rodante"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "la fiesta con luces y el vestido embarrado",
+   "obra": "llega con el vestido de dama de honor sucio y se mete en la recepción",
+   "elemento": "tu_boda"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "la nota de la familia",
+   "obra": "vive con su hermano, que no cree en las notas y se lo dice en la cara",
+   "elemento": "hermano"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 1,
+   "idea": "una mala nota te derrumba en un día",
+   "elemento": "marcador",
+   "etapas": [
+    "camina feliz con 4,2",
+    "le llueven estrellas rojas",
+    "la nota cae a 2,6 y cambia de color"
+   ]
+  },
+  {
+   "frase": 3,
+   "idea": "su simpatía es un ensayo",
+   "elemento": "espejo",
+   "etapas": [
+    "cara seria",
+    "risa exagerada",
+    "sonrisa aprobada con tres estrellas"
+   ]
+  },
+  {
+   "frase": 8,
+   "idea": "sin la nota no hay asiento",
+   "elemento": "mostrador",
+   "etapas": [
+    "vuelo a tiempo",
+    "cae CANCELADO",
+    "queda un asiento con candado de 4,2"
+   ]
+  },
+  {
+   "frase": 10,
+   "idea": "cada mal voto vale doble",
+   "elemento": "voto_doble",
+   "etapas": [
+    "cae una estrella roja",
+    "se parte en dos golpes",
+    "aparece ×2"
+   ]
+  },
+  {
+   "frase": 13,
+   "idea": "fingir aprieta y soltar alivia",
+   "elemento": "zapatos",
+   "etapas": [
+    "el pie late rojo dentro del zapato",
+    "el zapato sale volando",
+    "los dedos se abren"
+   ]
+  },
+  {
+   "frase": 14,
+   "idea": "la amistad dependía de la nota",
+   "elemento": "invitacion",
+   "etapas": [
+    "invitación entera",
+    "se rasga en dos"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "rosa, menta y durazno demasiado dulces para esconder la angustia; rojo solo cuando castigan",
+  "lugares": [
+   "barrio_pastel",
+   "bano_pastel",
+   "casa_modelo",
+   "boda",
+   "cabina_camion",
+   "aeropuerto"
+  ],
+  "personajes": [
+   "tu",
+   "amiga",
+   "camionera",
+   "guardia"
+  ],
+  "objetos": [
+   "votos",
+   "muneco",
+   "holograma",
+   "discurso"
+  ],
+  "icono": {
+   "objeto": "votos",
+   "frases": [
+    1,
+    2,
+    9
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 3,
+    "momento": "ensaya la risa frente al espejo"
+   },
+   {
+    "frase": 4,
+    "momento": "el holograma de ella misma en la casa modelo"
+   },
+   {
+    "frase": 5,
+    "momento": "la foto del muñeco de trapo"
+   },
+   {
+    "frase": 10,
+    "momento": "el guardia que le quita un punto"
+   },
+   {
+    "frase": 13,
+    "momento": "la camionera y los zapatos apretados"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5,
+     6
+    ],
+    "momento": "la casa que exige 4,5 y la boda que puede dársela"
+   },
+   {
+    "frases": [
+     8,
+     9,
+     10
+    ],
+    "momento": "el vuelo cancelado, la grosería y el castigo doble"
+   },
+   {
+    "frases": [
+     12,
+     13
+    ],
+    "momento": "la conversación con la camionera que dejó de fingir"
+   }
+  ],
+  "tema": "cuánto vale tu vida si depende de la nota que te ponen los demás",
+  "spoilers": [
+   "lo que dice ella en la boda",
+   "la nota con la que termina",
+   "dónde termina y con quién",
+   "lo que su amiga le hizo cuando eran jóvenes"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en una sociedad donde todos se califican de una a cinco estrellas, una mujer de 4,2 necesita 4,5 para el descuento de un departamento de lujo. Un asesor le aconseja ganarse a gente de nota alta. Publica la foto del muñeco de trapo que hizo con su amiga de infancia; la amiga, de 4,8, la llama y le pide el discurso de su boda.",
+    "Acto 2: el día del viaje pelea con su hermano, choca con una mujer y llega al aeropuerto con 4,183. Cancelan el vuelo y el asiento libre exige 4,2. Grita una grosería, el guardia le quita un punto y le pone daño doble por 24 horas. Arrienda un auto viejo que se queda sin carga. Una camionera de 1,4, que fue 4,6, la lleva y le cuenta por qué dejó de fingir. Luego viaja con unas fanáticas en su casa rodante, y la amiga la desinvita por tener 2,6.",
+    "Acto 3 y final (uso interno, nunca en la voz): llega igual, embarrada, toma el micrófono y su discurso termina en acusaciones contra la amiga; amenaza al muñeco con un cuchillo y la detienen con menos de una estrella. Presa y sin los lentes que ponen notas, intercambia insultos con otro preso y los dos se sienten libres."
+   ],
+   "hitos": [
+    {
+     "hito": "la risa ensayada frente al espejo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "la casa soñada que exige 4,5",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "el muñeco de trapo y la llamada de la amiga",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "el choque que la baja a 4,18",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "el vuelo cancelado y la grosería",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "el guardia y el castigo doble",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "la camionera de 1,4 que fue 4,6",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "la amiga la desinvita por tener 2,6",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "se mete en la fiesta con el discurso",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "el discurso termina en acusaciones y la detienen",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "presa y sin nota, se siente libre",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Oficinista de 4,2: pelo cobrizo ordenado, ropa rosa pastel y pañuelo blanco; sonríe a todos y vive pendiente de su nota.",
+    "tu_boda": "La misma mujer al llegar a la fiesta: vestido de dama de honor manchado de barro y pelo revuelto.",
+    "amiga": "La amiga de infancia, 4,8: rubia de moño, vestido blanco de novia; perfecta y calculadora.",
+    "camionera": "Mujer mayor de 1,4: pelo canoso, gorra y camisa roja de trabajo; dice lo que piensa y vive tranquila.",
+    "guardia": "Guardia del aeropuerto: gorra, placa y corbata azul; amable y frío al castigar.",
+    "hermano": "Su hermano: barba y rizos cobrizos, polera gris; juega en línea y se burla de las notas."
+   },
+   "palabras_spoiler": [
+    "cárcel",
+    "presa",
+    "celda",
+    "cuchillo",
+    "micrófono",
+    "libre"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Nosedive_(Black_Mirror)",
+    "https://es.wikipedia.org/wiki/Nosedive",
+    "https://scrapsfromtheloft.com/tv-series/black-mirror-s03e01-nosedive-transcript",
+    "https://www.tvmaze.com/recaps/1160/black-mirror-nosedive-recap",
+    "https://www.screenspy.com/black-mirror-season-3-episode-1"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia_ficcion",
+    "suspenso"
+   ],
+   "tono": "dulce y asfixiante: colores de pastel, sonrisas falsas y un número que cae",
+   "gancho": "yt-script",
+   "por_que": "el terror no viene de un monstruo sino de caerle mal a alguien; todo se ve lindo mientras la nota se derrumba"
+  },
+  "ambiente": {
+   "barrio_pastel": {
+    "luz": "mañana clara sin sombras duras",
+    "clima": "cielo despejado y césped perfecto",
+    "color": "rosa, menta y durazno"
+   },
+   "bano_pastel": {
+    "luz": "luz blanca y pareja",
+    "clima": "baño impecable, todo alineado",
+    "color": "menta con marco rosa"
+   },
+   "casa_modelo": {
+    "luz": "ventanal lleno de sol",
+    "clima": "mar tranquilo y aire de catálogo",
+    "color": "blanco, crema y celeste"
+   },
+   "boda": {
+    "luz": "sol dorado y guirnaldas encendidas",
+    "clima": "jardín en una isla frente al mar",
+    "color": "flores rosas y lila sobre blanco"
+   },
+   "cabina_camion": {
+    "luz": "noche azul con luces del tablero",
+    "clima": "ruta vacía que pasa por el parabrisas",
+    "color": "burdeo, café y naranjo"
+   },
+   "aeropuerto": {
+    "luz": "ventanal de día",
+    "clima": "fila de pasajeros impacientes",
+    "color": "gris claro con rosa y rojo de CANCELADO"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "barrio_pastel",
+    "rasgos_en_escena": "ropa rosa impecable y sonrisa puesta, con la nota sobre la cabeza"
+   },
+   "amiga": {
+    "ambiente": "boda",
+    "rasgos_en_escena": "vestido blanco de novia, moño rubio y nota de 4,8"
+   },
+   "camionera": {
+    "ambiente": "cabina_camion",
+    "rasgos_en_escena": "gorra y chaleco de trabajo, relajada al volante con su 1,4"
+   },
+   "guardia": {
+    "ambiente": "aeropuerto",
+    "rasgos_en_escena": "uniforme azul con placa, señalando a quien castiga"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "De 4,2 a 2,6 en un día: todos los que te miran te ponen nota.",
+   "clave": "DE 4,2 A 2,6",
+   "escena": "barrio_pastel dia extras3 | tu:caminar+miedo:feliz+miedo@-0.8~0#4.2_2.6 | votos | general>medio",
+   "ve": {
+    "nota": "marcador",
+    "miran": "votos",
+    "día": "dia"
+   }
+  },
+  {
+   "texto": "Eres una mujer de 4,2 donde todos se califican, pero nadie dice la verdad.",
+   "clave": "NADIE DICE LA VERDAD",
+   "escena": "barrio_pastel dia extras4 | tu:caminar+telefono:feliz@-1.2~-0.35#4.2, vecina:caminar+telefono:feliz@1.3~0.5#4.6 | votos | general",
+   "ve": {
+    "mujer": "tu",
+    "califican": "votos",
+    "todos": "extras"
+   }
+  },
+  {
+   "texto": "Por eso cada mañana ensayas la risa frente al espejo.",
+   "clave": "LA RISA",
+   "kicker": "CADA MAÑANA",
+   "escena": "bano_pastel dia | tu:hablar+senalar:neutral+feliz@-0.72 | espejo@0.3 | general",
+   "ve": {
+    "risa": "espejo",
+    "espejo": "espejo"
+   }
+  },
+  {
+   "texto": "Quieres un 4,5 para la casa soñada, sin saber cuánto cuesta un grito.",
+   "clave": "LA CASA SOÑADA",
+   "promesa": true,
+   "escena": "casa_modelo dia | tu:caminar+sorpresa:feliz@-1.3~-0.5#4.2 | holograma@0.4 | general",
+   "ve": {
+    "casa": "casa_modelo",
+    "soñada": "holograma",
+    "quieres": "feliz"
+   }
+  },
+  {
+   "texto": "Entonces publicas un muñeco de trapo, y tu amiga de infancia te llama.",
+   "clave": "TE LLAMA",
+   "kicker": "EL DETONANTE",
+   "escena": "cuarto_pastel dia | tu:senalar+telefono:neutral+sorpresa@-0.6#4.2 | muneco@0.3 | general>medio",
+   "ve": {
+    "muñeco": "muneco",
+    "llama": "telefono",
+    "publicas": "muneco"
+   }
+  },
+  {
+   "texto": "Ella es 4,8, y te pide el discurso de su boda.",
+   "clave": "EL DISCURSO",
+   "escena": "boda dia extras3 | amiga:hablar:feliz@0.35#4.8, tu:caminar+sorpresa:feliz@-1.3~-0.45#4.2 | discurso@-0.02 | general",
+   "ve": {
+    "discurso": "discurso",
+    "boda": "boda",
+    "pide": "hablar"
+   }
+  },
+  {
+   "texto": "Pero la boda es mañana: corres, chocas con una mujer y bajas a 4,18.",
+   "clave": "4,18",
+   "escena": "barrio_pastel dia extras3 | tu:correr+miedo:decidido+miedo@-1.3~-0.28#4.2_4.18, mujer:caminar+gritar:neutral+enojo@1.3~0.48#4.4 | cafe_derrama@0.12 | general temblor",
+   "ve": {
+    "corres": "correr",
+    "chocas": "cafe_derrama",
+    "mujer": "mujer"
+   }
+  },
+  {
+   "texto": "En el aeropuerto cancelan tu vuelo, y el único asiento exige 4,2.",
+   "clave": "CANCELADO",
+   "escena": "aeropuerto dia extras2 | tu:caminar+sorpresa:feliz+miedo@-1.3~-0.62#4.18, agente:hablar:neutral@0.98 | mostrador@0.2 | general",
+   "ve": {
+    "aeropuerto": "aeropuerto",
+    "cancelan": "mostrador",
+    "asiento": "mostrador"
+   }
+  },
+  {
+   "texto": "Gritas una grosería, y la fila entera te castiga con sus teléfonos.",
+   "clave": "LA FILA TE CASTIGA",
+   "escena": "aeropuerto dia | tu:gritar:grito@-0.62#4.18_4.1, mujer:telefono:enojo@0.3, vecina:telefono:enojo@0.98 | votos, groseria@-0.13 | general temblor",
+   "ve": {
+    "gritas": "gritar",
+    "grosería": "groseria",
+    "teléfonos": "votos"
+   }
+  },
+  {
+   "texto": "Lo peor: un guardia te quita un punto, y por 24 horas todo voto malo vale doble.",
+   "clave": "VALE DOBLE",
+   "escena": "aeropuerto dia | tu:sorpresa:miedo@-0.5#4.1_3.1, guardia:caminar+senalar:decidido@1.4~0.75< | voto_doble@0.06 | general",
+   "ve": {
+    "guardia": "guardia",
+    "voto": "voto_doble",
+    "doble": "voto_doble"
+   }
+  },
+  {
+   "texto": "Por eso te arriendan un auto viejo, y se apaga en plena ruta.",
+   "clave": "EL AUTO SE APAGA",
+   "escena": "carretera tarde | tu:caminar+sorpresa:triste@1.3~-0.55 | auto_viejo@0.38 | general",
+   "ve": {
+    "auto": "auto_viejo",
+    "apaga": "auto_viejo",
+    "ruta": "carretera"
+   }
+  },
+  {
+   "texto": "Te recoge una camionera de 1,4, y pregunta qué sentiste con ese grito.",
+   "clave": "¿QUÉ SENTISTE?",
+   "estribillo": true,
+   "escena": "cabina_camion noche | camionera:hablar:feliz@-0.72#1.4, tu:pensar:triste+sorpresa@0.72#2.8 | tablero | general",
+   "ve": {
+    "camionera": "camionera",
+    "pregunta": "hablar",
+    "sentiste": "pensar"
+   }
+  },
+  {
+   "texto": "Ella fue 4,6, y dejar de fingir fue como sacarse unos zapatos apretados.",
+   "clave": "DEJAR DE FINGIR",
+   "escena": "cabina_camion noche | camionera:hablar:neutral+feliz@-0.62#4.6_1.4 | tablero, zapatos@0.38 | general",
+   "ve": {
+    "zapatos": "zapatos",
+    "fingir": "feliz",
+    "ella": "camionera"
+   }
+  },
+  {
+   "texto": "El problema: tu amiga llama, y con 2,6 ya no te quiere en su boda.",
+   "clave": "YA NO VENGAS",
+   "escena": "carretera dia | tu:telefono:feliz+triste@-0.5#2.8_2.6 | casa_rodante@0.75, invitacion@0.42 | general",
+   "ve": {
+    "llama": "telefono",
+    "boda": "invitacion",
+    "quiere": "triste"
+   }
+  },
+  {
+   "texto": "Y justo cuando te cuelas en la fiesta con el discurso en la mano…",
+   "clave": "CON EL DISCURSO",
+   "escena": "boda tarde extras3 | tu_boda:caminar+senalar:decidido@-1.4~-0.35, amiga:parado+sorpresa:feliz+miedo@0.62 | discurso@0.08 | general>medio",
+   "ve": {
+    "cuelas": "recorrido",
+    "fiesta": "boda",
+    "discurso": "discurso"
+   }
+  },
+  {
+   "texto": "Se trata de Black Mirror.",
+   "titulo": true,
+   "escena": "boda noche | tu_boda:parado:miedo@-1.1, amiga:parado:enojo@1.1 | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿qué nota te pondría tu familia?",
+   "clave": "¿QUÉ NOTA?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "barrio_pastel tarde extras3 | tu:pensar:neutral@-0.05#?, hermano:caminar+telefono:neutral+feliz@1.3~0.6#3.4 | | general",
+   "ve": {
+    "nota": "marcador",
+    "familia": "hermano"
+   }
+  },
+  {
+   "texto": "Mándasela a esa amiga que vive por los likes.",
+   "clave": "ESA AMIGA",
+   "compartir": true,
+   "escena": "barrio_pastel dia extras3 | vecina:caminar+telefono:feliz@-1.2~-0.05#4.6_4.8 | votos | general",
+   "ve": {
+    "amiga": "vecina",
+    "likes": "votos"
+   }
+  }
+ ]
+}
