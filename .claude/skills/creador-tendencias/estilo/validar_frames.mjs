@@ -203,6 +203,7 @@ for (const [i, p] of planos.entries()) {
   if (!p.titulo) r.caras.forEach((c, k) => {
     const visible = area({ w: Math.min(c.x + c.w, 1080) - Math.max(c.x, 0), h: Math.min(c.y + c.h, 1920) - Math.max(c.y, 0) }) / (area(c) || 1);
     const rol = p.roles[k] || `personaje ${k + 1}`;
+    if (k > 0 && !area(c)) return;  // el «antes» de una escena antes y después: ya salió
     if (k === 0 && visible < 0.75 && p.camara !== "detalle") err(`la cara de «${rol}» (protagonista del plano) queda fuera de cuadro (${Math.round(visible * 100)} % visible)`);
     else if (k > 0 && visible < 0.4 && !["primer_plano", "medio"].includes(p.camara)) av(`«${rol}» casi fuera de cuadro`);
     if (r.ins && inter(c, r.ins) / (area(c) || 1) > 0.12) err(`el inserto tapa la cara de «${rol}»`);

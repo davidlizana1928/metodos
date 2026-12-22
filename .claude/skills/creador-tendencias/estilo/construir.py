@@ -45,6 +45,7 @@ Inserto (opcional, uno por frase): "<tipo> <dato>", tipos en insertos.py (contad
 telefono, mensaje, numero, pasaportes, foto, pulso, dato, lista, mira).
 """
 import hashlib, html, json, math, os, pathlib, random, re, shutil, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np
 import soundfile as sf
@@ -172,14 +173,16 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano"}
+           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano",
+           "pasillo", "oficina", "sala_juntas", "sala_castigo"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "pelota", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
-         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora", "maquina_tiempo", "maquina_88", "torre_reloj", "cara_arcilla", "jeringa"} | {f"salida{n}" for n in range(9)}
+         "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora", "maquina_tiempo", "maquina_88", "torre_reloj", "cara_arcilla", "jeringa",
+         "ascensor", "memoria_partida", "terminal", "mesa_juntas", "parlante", "tele_gemela", "nota", "alarma", "puerta_salida", "dentro_tele"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
 PJ_RE = re.compile(r"^(\w+)(?::(\w*))?(?::(\w*))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?([<>])?$")
@@ -241,13 +244,13 @@ def revisar_reparto(g):
 
 # Firma visual: lo que hace reconocible la obra sin nombrarla (lugares, personajes, objetos y escenas característicos).
 SELLO_HUMANO = {"barba", "lentes", "aviador", "casco_piloto", "estampado", "placa", "gorra", "gorro", "saco", "corbata", "chaleco", "casco", "sombrero", "panuelo",
-                "guantes", "botas", "cinturon", "capucha", "cicatriz", "escala", "careta", "cuello"}
+                "guantes", "botas", "cinturon", "capucha", "cicatriz", "escala", "careta", "cuello", "credencial", "bigote"}
 
 
 def sello(o):
     """Rasgos que distinguen a un humano de otro (además de la ropa)."""
     r = {k for k in o if k in SELLO_HUMANO}
-    if o.get("pelo") in ("calvo", "coletas", "mono", "rizado", "ninguno", "largo"):
+    if o.get("pelo") in ("calvo", "melena", "coletas", "mono", "rizado", "ninguno", "largo"):
         r.add("pelo")
     if o.get("colorPelo") in ("rojo", "rubio", "blanco", "gris") or str(o.get("colorPelo", "")).startswith("#"):
         r.add("colorPelo")
@@ -583,7 +586,7 @@ def movimientos(e):
         m.append("corte")
     if e.get("extras"):
         m.append("figurantes")
-    if any(p.get("aparece") or p.get("nombre") in ("nubes", "pajaros", "caza", "escuadron", "maquina_88", "cara_arcilla") for p in e.get("props", [])):
+    if any(p.get("aparece") or p.get("nombre") in ("nubes", "pajaros", "caza", "escuadron", "maquina_88", "cara_arcilla", "ascensor", "memoria_partida", "alarma") for p in e.get("props", [])):
         m.append("objeto")
     if "detalle" in (e.get("camara"), e.get("camara2")):
         m.append("detalle")
@@ -669,14 +672,19 @@ LUGAR_REGLAS = [
     (r"\bferry\b|transbordador", ("ferry",), (), "el ferry (lugar ferry)"),
     (r"desierto|dunas", ("desierto",), (), "el desierto (lugar desierto)"),
     (r"muralla|murall[oó]n", ("muralla",), (), "la muralla (lugar muralla)"),
-    (r"oficina|despacho", ("comisaria",), (), "la oficina (lugar comisaria: escritorio y persianas)"),
+    (r"oficina\b|despacho", ("oficina", "comisaria"), (), "la oficina (lugar oficina: alfombra verde y terminales; o comisaria: escritorio y persianas)"),
+    (r"ascensor|elevador", (), ("ascensor",), "el ascensor (objeto ascensor, con sus puertas)"),
+    (r"^\W*afuera\b", ("calle", "ciudad", "villa", "aldea", "prado", "playa", "carretera", "bosque"), (), "el mundo de afuera (calle, ciudad, villa, prado…)"),
+    (r"cuarto (de castigo|oscuro)|sala de castigo", ("sala_castigo",), (), "el cuarto de castigo (lugar sala_castigo)"),
+    (r"sala de (juntas|reuniones)", ("sala_juntas",), (), "la sala de juntas (lugar sala_juntas)"),
+    (r"pasillo blanco|pasillos? de la oficina", ("pasillo",), (), "el pasillo blanco (lugar pasillo)"),
     (r"\bnave\b|espacial", ("nave", "espacio"), (), "nave o espacio"),
     (r"otros mundos|dimensi[oó]n|universo|\bcosmos\b|plano astral", ("espacio",), (), "el espacio (lugar espacio)"),
     (r"playa", ("playa",), (), "playa"),
     (r"escuela|colegio|\bclase\b|universidad", ("aula",), (), "aula"),
     (r"\bbar\b|cantina", ("bar",), (), "bar"),
     (r"\bciudad\b|nueva york|londres|\bpar[ií]s\b|metr[oó]polis|edificios", ("ciudad", "calle"), (), "la ciudad (ciudad o calle)"),
-    (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle", "metro", "anden"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
+    (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle", "metro", "anden", "pasillo"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
 ]
 # Lugares que el motor todavía no dibuja: si la voz los nombra, se agregan a toon.js (LUG) antes de seguir.
 SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|\bisla\b|selva|\bmina\b|submarino|museo|laboratorio|\bhotel\b|casino|estadio|\bcirco\b|cementerio|\bpalacio\b"
@@ -747,7 +755,7 @@ REGLAS = [
     (r"dinero|billetes|fortuna|millones de (pesos|d[oó]lares)", lambda e: _tiene(e, props=("dinero",)) or "dato" in str(e.get("inserto", "")), "el dinero (objeto dinero o inserto dato)"),
     (r"blindado", lambda e: _tiene(e, props=("blindado",)), "el camión blindado (objeto blindado)"),
     (r"\bradar", lambda e: _tiene(e, ("cabina", "canon"), ("pantalla", "caza", "escuadron")), "el radar (cabina, pantalla o el caza que lo esquiva)"),
-    (r"computador|ordenador|monitor|pantalla|televis", lambda e: _tiene(e, props=("pantalla",)), "la pantalla (objeto pantalla)"),
+    (r"computador|ordenador|monitor|pantalla|televis", lambda e: _tiene(e, props=("pantalla", "terminal", "tele_gemela", "dentro_tele")), "la pantalla (objeto pantalla, terminal o tele_gemela)"),
 ]
 # Objetos que el motor todavía no dibuja: si la voz los nombra, se dibujan en toon.js (PROPS) antes de seguir,
 # salvo que un inserto los muestre (una carta como mensaje o documento, una foto).
@@ -969,7 +977,7 @@ def construir_html(g, tiempos, total):
         # corte de escena: destello + whoosh cuando cambia el ambiente, cada 3 frases y en el título
         cambia = i > 0 and esc[i]["lugar"] != esc[i - 1]["lugar"]
         if i > 0 and (cambia or i % 3 == 0 or i == idx_titulo):
-            js.append(f'tl.fromTo("#flash", {{opacity: .5}}, {{opacity: 0, duration: .22, ease: "power2.out"}}, {a});')
+            js.append(f'tl.fromTo("#flash", {{opacity: .5}}, {{opacity: 0, duration: .22, ease: "power2.out", immediateRender: false}}, {a});')  # sin immediateRender: el cuadro 0 salía blanco
             audio.append((f"sw{i}", "whoosh-cinematic.mp3", max(0, a - .25), .5))
     t_tit = tramo(idx_titulo)[0]
     audio.append(("impacto", "impact-bass-1.mp3", t_tit, .7))
@@ -1034,7 +1042,7 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #050505
 .pzt {{ font-family: "Oswald"; font-weight: 700; font-size: 38px; letter-spacing: .05em; color: #fff; white-space: nowrap; }}
 .pzb {{ position: absolute; left: 20px; right: 20px; bottom: 8px; height: 8px; border-radius: 5px; background: rgba(255,255,255,.2); overflow: hidden; }}
 .pzb i {{ display: block; height: 100%; background: var(--acento); transform-origin: 0 50%; }}
-.kicker {{ position: absolute; left: 120px; width: 768px; top: 300px; text-align: center; font-family: "Oswald"; font-weight: 600; font-size: 40px; letter-spacing: .32em; color: var(--acento); text-shadow: 0 3px 12px rgba(0,0,0,.8); }}
+.kicker {{ position: absolute; left: 120px; width: 768px; top: 300px; text-align: center; font-family: "Oswald"; font-weight: 600; font-size: 40px; letter-spacing: .32em; color: var(--acento); text-shadow: 0 0 10px rgba(0,0,0,.95), 0 2px 4px rgba(0,0,0,.95); -webkit-text-stroke: 7px rgba(8,22,26,.9); paint-order: stroke fill; }}
 .sub {{ position: absolute; left: 120px; width: 768px; top: 1010px; height: 230px; display: flex; flex-wrap: wrap; align-content: flex-end; justify-content: center; gap: 6px 12px; }}
 .w {{ position: relative; display: inline-block; padding: 4px 12px 6px; }}
 .w i {{ position: absolute; inset: 0; background: var(--acento); border-radius: 8px; transform-origin: 0 50%; opacity: 0; }}
@@ -1151,11 +1159,14 @@ def main():
         print("AVISO: la voz dura más de 150 s; acorta el guion (objetivo 65-70 s).")
     if fin_voz < 61:
         print("AVISO: la voz dura menos de 61 s; alarga el guion (objetivo 65-70 s, máximo 150 s).")
-    chk = subprocess.run(["node", str(CLI), "check", "--json"], cwd=proy, capture_output=True, text=True)
+    # el chequeo y los cuadros solo leen el proyecto: corren a la vez para esperar menos
+    with ThreadPoolExecutor(2) as ex:
+        t_chk = ex.submit(subprocess.run, ["node", str(CLI), "check", "--json"], cwd=proy, capture_output=True, text=True)
+        t_fr = None if "--sin-frames" in a else ex.submit(subprocess.run, ["node", str(AQUI / "validar_frames.mjs"), str(proy), str(d / "frames")], capture_output=True, text=True)
+        chk, fr = t_chk.result(), t_fr and t_fr.result()
     (d / "check.json").write_text(chk.stdout or chk.stderr, encoding="utf-8")
     print("check:", "ok" if chk.returncode == 0 else f"con avisos/errores (ver {d / 'check.json'})")
-    if "--sin-frames" not in a:
-        fr = subprocess.run(["node", str(AQUI / "validar_frames.mjs"), str(proy), str(d / "frames")], capture_output=True, text=True)
+    if fr:
         print((fr.stdout or "").strip() or fr.stderr.strip()[-800:])
         if fr.returncode != 0 and "--forzar" not in a:
             sys.exit("Corrige los cuadros (ver frames/informe.json y frames/contactos.jpg) y vuelve a correr.")
