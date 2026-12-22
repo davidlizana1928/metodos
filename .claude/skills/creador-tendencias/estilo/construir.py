@@ -190,19 +190,23 @@ LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatori
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
            "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano",
            "pasillo", "oficina", "sala_juntas", "sala_castigo",
-           "barrio_pastel", "bano_pastel", "cuarto_pastel", "casa_modelo", "boda", "cabina_camion"}
+           "barrio_pastel", "bano_pastel", "cuarto_pastel", "casa_modelo", "boda", "cabina_camion",
+           "casa_nevada", "cielo_navidad", "taller_polo", "jugueteria", "juzgado", "bano_casa",
+           "autopista", "bus_dentro", "bus_volante", "puente_cortado"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
-         "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar"}
+         "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar", "bajar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
 PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "pelota", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
          "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora", "maquina_tiempo", "maquina_88", "torre_reloj", "cara_arcilla", "jeringa",
          "ascensor", "memoria_partida", "terminal", "mesa_juntas", "parlante", "tele_gemela", "nota", "alarma", "puerta_salida", "dentro_tele",
-         "votos", "espejo", "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "tablero", "zapatos", "invitacion", "discurso"} | {f"salida{n}" for n in range(9)}
+         "votos", "espejo", "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "tablero", "zapatos", "invitacion", "discurso",
+         "traje_rojo", "santa_cae", "traje_nieve", "trineo_vuela", "duendes", "letra_chica", "identidad", "calendario", "balanza", "afeitada", "mazo", "estrado", "saco_regalos", "boca_chimenea", "contrato",
+         "bus_bomba", "velocimetro", "salto_auto", "disparo", "volante", "coche_latas", "tramo_falta", "salto_bus", "vueltas", "bajo_bus", "sin_gasolina", "camara_espia", "bomba_oculta"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
-PJ_RE = re.compile(r"^(\w+)(?::(\w*(?:\+\w+)?))?(?::(\w*(?:\+\w+)?))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?(?:#([\d.]+|\?)(?:_([\d.]+))?)?([<>])?$")
+PJ_RE = re.compile(r"^(\w+(?:>\w+)?)(?::(\w*(?:\+\w+)?))?(?::(\w*(?:\+\w+)?))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?(?:#([\d.]+|\?)(?:_([\d.]+))?)?([<>])?$")
 
 
 def parse_pj(desc):
@@ -548,6 +552,7 @@ def escenas(g):
                 errores.append(f"frase {i + 1}: personaje mal escrito «{tok}»")
                 continue
             nombre, pose, emo, x, x2, nota, nota2, d = m.groups()
+            nombre, _, otro = nombre.partition(">")        # «tu>tu_santa»: a mitad de frase se transforma en el otro personaje
             pose, _, pose2 = (pose or "").partition("+")   # «caminar+telefono»: llega caminando y contesta
             emo, _, emo2 = (emo or "").partition("+")      # «feliz+miedo»: la cara cambia a mitad de frase
             base = reparto.get(nombre) or ({"tipo": nombre} if nombre in TIPOS else None)
@@ -555,6 +560,12 @@ def escenas(g):
                 errores.append(f"frase {i + 1}: «{nombre}» no está en el reparto")
                 continue
             o = dict(base, pose=pose or "parado", emocion=emo or "neutral", rol=nombre)
+            if otro:
+                if otro not in reparto:
+                    errores.append(f"frase {i + 1}: «{otro}» no está en el reparto")
+                else:
+                    o["cambia"] = dict(reparto[otro])
+                    o["cambia_rol"] = otro
             if x is not None:
                 o["x"] = float(x)
             if x2 is not None:
@@ -606,22 +617,30 @@ def escenas(g):
 
 # Objetos con animación por etapas: enseñan una idea de la obra paso a paso (la nota que baja, el chip que parte la memoria).
 EXPLICAN = {"ascensor", "memoria_partida", "alarma", "maquina_88", "torre_reloj", "cara_arcilla", "tele_gemela", "votos", "espejo",
-            "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "zapatos", "invitacion"}
+            "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "zapatos", "invitacion",
+            "traje_rojo", "santa_cae", "traje_nieve", "letra_chica", "identidad", "calendario", "balanza", "afeitada", "mazo", "contrato", "transforma",
+            "velocimetro", "salto_auto", "coche_latas", "tramo_falta", "salto_bus", "bajo_bus", "sin_gasolina", "camara_espia"}
 
 
 # Movimiento (ref08): la escena cambia, alguien entra o cruza, la cámara corta, el fondo vive.
-CAMINAN = {"caminar", "correr"}
+CAMINAN = {"caminar", "correr", "bajar"}
 ABIERTAS = {"general", "lateral", "picado", "aerea"}
+
+
+# Objetos que ya dibujan a alguien o algo que cruza el cuadro (el policía que salta al bus, el bus que vuela)
+CRUZAN = {"salto_auto", "coche_latas", "tramo_falta", "salto_bus", "vueltas"}
 
 
 def movimientos(e):
     """Qué se mueve de verdad en la escena (la deriva lenta de cámara no cuenta)."""
     m = []
+    if any(p.get("nombre") in CRUZAN for p in e.get("props", [])):
+        m.append("recorrido")
     if any("x2" in o for o in e.get("personajes", [])):
         m.append("recorrido")
-    if any(o.get("dir") and o.get("pose") in CAMINAN for o in e.get("personajes", [])):
+    if any((o.get("dir") or o.get("pose") == "bajar") and o.get("pose") in CAMINAN for o in e.get("personajes", [])):
         m.append("camina")
-    if any(o.get("pose2") or o.get("emocion2") or o.get("nota2") for o in e.get("personajes", [])):
+    if any(o.get("cambia") or o.get("pose2") or o.get("emocion2") or o.get("nota2") for o in e.get("personajes", [])):
         m.append("cambia")
     if e.get("camara2"):
         m.append("corte")
@@ -693,13 +712,17 @@ LUGAR_REGLAS = [
     (r"base militar|cuartel|campamento militar|\ben la base\b", ("base",), (), "la base (lugar base)"),
     (r"cami[oó]n\b|camioner[oa]", ("cabina_camion",), (), "la cabina del camión (lugar cabina_camion)"),
     (r"\bfiesta de bodas?|\ben (la|una|su) boda\b", ("boda", "carretera"), ("invitacion",), "la boda (lugar boda) o la invitación"),
+    (r"\ben la calle\b|\bvereda\b|por la calle", ("calle", "ciudad", "barrio_pastel"), (), "la calle (lugar calle)"),
+    (r"\bbus\b|autob[uú]s|\bmicro\b", ("bus_dentro", "bus_volante"), ("bus_bomba", "coche_latas", "salto_bus", "tramo_falta", "vueltas", "bajo_bus"), "el bus (objeto bus_bomba, o por dentro: bus_dentro, bus_volante)"),
+    (r"polo norte|taller de", ("taller_polo",), (), "el taller del Polo Norte (lugar taller_polo)"),
+    (r"juzgado|tribunal|\bjuez|\bjueza", ("juzgado",), (), "el juzgado (lugar juzgado)"),
     (r"sótano", ("sotano",), (), "sotano"),
     (r"torre del reloj|campanario", (), ("torre_reloj",), "la torre del reloj (objeto torre_reloj)"),
     (r"\bba[ñn]os?\b|ba[ñn]era|inodoro|retrete|azulejos", ("bano", "bano_pastel"), (), "el baño (lugar bano: azulejos sucios, tubos, bañera e inodoro)"),
     (r"bosque", ("bosque",), (), "bosque"),
     (r"hospital|cl[ií]nica|quir[oó]fano|cirug", ("hospital",), (), "hospital"),
-    (r"carretera|autopista", ("carretera",), (), "carretera"),
-    (r"\bautos?\b|al volante|conduc[eií]|manej|barranco|choque", ("carretera", "calle", "ciudad"), ("auto", "auto_viejo", "patrulla", "casa_rodante", "maquina_tiempo", "maquina_88"), "el auto en la calle o la carretera"),
+    (r"carretera|autopista", ("carretera", "autopista", "puente_cortado", "bus_volante"), (), "carretera"),
+    (r"\bautos?\b|al volante|conduc[eií]|manej|barranco|choque", ("carretera", "calle", "ciudad", "autopista", "bus_volante", "bus_dentro"), ("auto", "auto_viejo", "salto_auto", "patrulla", "casa_rodante", "maquina_tiempo", "maquina_88"), "el auto en la calle o la carretera"),
     (r"b[oó]veda|b[uú]nker|instalaci[oó]n secreta", ("boveda",), (), "la bóveda (lugar boveda)"),
     (r"\bpueblo\b|\bvilla\b|aldea|\bplaza\b", ("villa", "calle", "aldea", "cosecha"), (), "el pueblo (aldea, villa o calle)"),
     (r"\bmetro\b|subterr[aá]ne|\band[eé]n|pasillo del metro", ("metro", "anden"), (), "el pasillo del metro (lugar metro)"),
@@ -727,7 +750,7 @@ LUGAR_REGLAS = [
     (r"escuela|colegio|\bclase\b|universidad", ("aula",), (), "aula"),
     (r"\bbar\b|cantina", ("bar",), (), "bar"),
     (r"\bciudad\b|nueva york|londres|\bpar[ií]s\b|metr[oó]polis|edificios", ("ciudad", "calle"), (), "la ciudad (ciudad o calle)"),
-    (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle", "metro", "anden", "pasillo", "casa_modelo", "bano_pastel", "cuarto_pastel"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
+    (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle", "metro", "anden", "pasillo", "casa_modelo", "bano_pastel", "cuarto_pastel", "casa_nevada", "cielo_navidad", "bano_casa"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
 ]
 # Lugares que el motor todavía no dibuja: si la voz los nombra, se agregan a toon.js (LUG) antes de seguir.
 SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|\bisla\b|selva|\bmina\b|submarino|museo|laboratorio|\bhotel\b|casino|estadio|\bcirco\b|cementerio|\bpalacio\b"
@@ -745,7 +768,7 @@ REGLAS = [
     (r"lluvi|llueve", lambda e: e["lluvia"], "lluvia en el lugar (flag lluvia)"),
     (r"\bcena|acción de gracias|almuerzo", lambda e: _tiene(e, ("comedor",), ("mesa",)), "comedor o mesa"),
     (r"casa rodante|caravana|motorhome", lambda e: _tiene(e, props=("casa_rodante",)), "casa_rodante"),
-    (r"polic[ií]a|patrulla|comisar", lambda e: _tiene(e, ("comisaria", "interrogatorio"), ("patrulla",), attr="placa"), "comisaria, patrulla o alguien con placa"),
+    (r"polic[ií]a|patrulla|comisar", lambda e: _tiene(e, ("comisaria", "interrogatorio"), ("patrulla", "salto_auto"), attr="placa"), "comisaria, patrulla o alguien con placa"),
     (r"detective|inspector", lambda e: _tiene(e, props=("lupa", "huellas", "libro"), attr="placa") or _tiene(e, attr="saco"), "personaje con placa o saco, la investigación (lupa o huellas) o la novela de detectives (libro)"),
     (r"ovejas?\b|reba[ñn]o|cordero|carnero", lambda e: _tiene(e, tipos=("oveja",)), "las ovejas (personaje tipo oveja)"),
     (r"\bpistas\b|rastro|huellas?\b|investiga", lambda e: _tiene(e, props=("lupa", "huellas")) or bool(e.get("inserto")), "la pista (objeto lupa o huellas, o un inserto)"),
@@ -756,7 +779,7 @@ REGLAS = [
     (r"\brayos?\b|rel[aá]mpago", lambda e: _tiene(e, props=("torre_reloj",)) or e["lluvia"], "el rayo (objeto torre_reloj o tormenta con lluvia)"),
     (r"reloj|(menos|sin|poco|contra el) tiempo|tiempo se (acaba|agota)|(?<!por )\bhoras?\b", lambda e: _tiene(e, props=("reloj", "torre_reloj")) or e.get("plazo") or e["camara"] in ("aerea",), "reloj (objeto reloj o torre_reloj)"),
     (r"\bhija\b|\bniña", lambda e: _tiene(e, tipos=("nina",), roles=("hija", "nina", "hijas", "hija_adulta")), "la hija (o hija_adulta) o una niña en escena"),
-    (r"\bhijo\b|\bniño", lambda e: _tiene(e, tipos=("nino",), roles=("hijo", "nino", "hijo_adulto")), "el hijo (o hijo_adulto) o un niño en escena"),
+    (r"\bhijo\b|\bniño", lambda e: _tiene(e, props=("mazo",), tipos=("nino",), roles=("hijo", "nino", "hijo_adulto")), "el hijo (o hijo_adulto) o un niño en escena"),
     (r"esposa|\bmadre\b|\bmujer\b", lambda e: _tiene(e, tipos=("mujer", "anciana")), "una mujer en escena"),
     (r"\bpadre\b|esposo|\bmarido\b", lambda e: _tiene(e, tipos=("hombre", "anciano")), "un hombre en escena"),
     (r"\bfuego\b|incendi|llamas|\barde\b|\barda\b|en llamas", lambda e: _tiene(e, props=("fogata", "incendio")), "el fuego (objeto incendio o fogata)"),
@@ -768,10 +791,10 @@ REGLAS = [
     (r"n[uú]cleo|carga alien", lambda e: _tiene(e, props=("nucleo",)), "el núcleo alienígena (objeto nucleo)"),
     (r"escombros|restos de", lambda e: _tiene(e, props=("restos",)), "los escombros (objeto restos)"),
     (r"lo parte en dos|partid[oa] en dos", lambda e: _tiene(e, props=("grieta",)), "la cubierta partida (objeto grieta)"),
-    (r"trineo", lambda e: _tiene(e, props=("trineo",)), "el trineo (objeto trineo)"),
-    (r"chimenea", lambda e: _tiene(e, props=("chimenea",)), "la chimenea (objeto chimenea)"),
+    (r"trineo", lambda e: _tiene(e, props=("trineo", "trineo_vuela")), "el trineo (objeto trineo, o trineo_vuela con renos)"),
+    (r"chimenea", lambda e: _tiene(e, ("casa_nevada",), props=("chimenea", "boca_chimenea")), "la chimenea (objeto chimenea)"),
     (r"[aá]rbol de navidad|arbolito", lambda e: _tiene(e, ("villa",), ("arbol_navidad",)), "el árbol de Navidad (objeto arbol_navidad o lugar villa)"),
-    (r"juguete", lambda e: _tiene(e, attr="juguete"), "un personaje juguete (atributo juguete)"),
+    (r"juguete", lambda e: _tiene(e, ("jugueteria", "taller_polo"), attr="juguete"), "un personaje juguete (atributo juguete) o las repisas (lugar jugueteria o taller_polo)"),
     (r"\brobot|androide|cyborg", lambda e: _tiene(e, attr="robot") or _tiene(e, attr="reactor"), "un robot (atributo robot)"),
     (r"superh[eé]roe|poderes?\b|\bh[eé]roes?\b", lambda e: any(o.get(a) for o in e["personajes"] for a in ("capa", "antifaz", "mascara", "armadura", "aura", "brillo")), "un héroe con capa, antifaz, máscara, armadura, aura o brillo"),
     (r"mutante", lambda e: any(o.get("aura") or o.get("brillo") or o.get("arma") == "garras" or piel_no_humana(o.get("piel")) for o in e["personajes"]), "un mutante con aura, brillo, garras o piel de color"),
@@ -798,11 +821,12 @@ REGLAS = [
     (r"dinero|billetes|fortuna|millones de (pesos|d[oó]lares)", lambda e: _tiene(e, props=("dinero",)) or "dato" in str(e.get("inserto", "")), "el dinero (objeto dinero o inserto dato)"),
     (r"blindado", lambda e: _tiene(e, props=("blindado",)), "el camión blindado (objeto blindado)"),
     (r"\bradar", lambda e: _tiene(e, ("cabina", "canon"), ("pantalla", "caza", "escuadron")), "el radar (cabina, pantalla o el caza que lo esquiva)"),
+    (r"\bbombas?\b", lambda e: _tiene(e, props=("bus_bomba", "bomba_oculta", "bajo_bus", "coche_latas")), "la bomba (objeto bus_bomba, bomba_oculta o bajo_bus)"),
     (r"computador|ordenador|monitor|pantalla|televis", lambda e: _tiene(e, props=("pantalla", "terminal", "tele_gemela", "dentro_tele")), "la pantalla (objeto pantalla, terminal o tele_gemela)"),
 ]
 # Objetos que el motor todavía no dibuja: si la voz los nombra, se dibujan en toon.js (PROPS) antes de seguir,
 # salvo que un inserto los muestre (una carta como mensaje o documento, una foto).
-SIN_OBJETO = (r"cuchillo|\bbomba\b|corona|anillo|diamante|\bjoyas?\b|guitarra|micr[oó]fono|\bpiano\b|\bmotos?\b|helic[oó]ptero"
+SIN_OBJETO = (r"cuchillo|corona|anillo|diamante|\bjoyas?\b|guitarra|micr[oó]fono|\bpiano\b|\bmotos?\b|helic[oó]ptero"
               r"|caballo|tibur[oó]n|dinosaurio|botella|\bcarta\b|caja fuerte|\bvelas?\b|\bespada|escopeta|rifle|jeringa|\bp[ií]ldora")
 
 
@@ -818,7 +842,7 @@ def elementos(e):
     v |= {"extras"} if e.get("extras") else set()
     v |= {p["nombre"] for p in e["props"]}
     for o in e["personajes"]:
-        v |= {o.get("rol", ""), o["tipo"], o["pose"], o.get("pose2", ""), o.get("emocion", ""), o.get("emocion2", ""), "marcador" if o.get("nota") else ""} | {k for k, x in o.items() if x is True or k in DISTINTIVOS}
+        v |= {o.get("rol", ""), o.get("cambia_rol", ""), "transforma" if o.get("cambia") else "", o["tipo"], o["pose"], o.get("pose2", ""), o.get("emocion", ""), o.get("emocion2", ""), "marcador" if o.get("nota") else ""} | {k for k, x in o.items() if x is True or k in DISTINTIVOS}
         if "x2" in o:
             v.add("recorrido")
     if e.get("inserto"):
