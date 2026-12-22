@@ -407,7 +407,7 @@ def validar(g):
         if SPOILER.search(t):
             E.append(f"frase {i + 1} adelanta el final (spoiler)")
     if roles:
-        txt = " ".join(low)
+        txt = re.sub(r"(papá|viejito|viejo|san) (noel|pascuero|nicolás)", "", " ".join(low))  # «Papá Noel» no es el papá de nadie
         for gr in GRUPOS:
             usados = [w for w in gr if re.search(rf"\b{w}\b", txt)]
             if usados and not (gr & set(roles)) and not any(raiz(r) in {raiz(w) for w in gr} for r in roles):
