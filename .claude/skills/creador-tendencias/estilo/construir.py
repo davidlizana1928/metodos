@@ -192,7 +192,7 @@ LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatori
            "pasillo", "oficina", "sala_juntas", "sala_castigo",
            "barrio_pastel", "bano_pastel", "cuarto_pastel", "casa_modelo", "boda", "cabina_camion",
            "casa_nevada", "cielo_navidad", "taller_polo", "jugueteria", "juzgado", "bano_casa",
-           "autopista", "bus_dentro", "bus_volante", "puente_cortado"}
+           "autopista", "bus_dentro", "bus_volante", "puente_cortado", "escenario", "casino", "mansion", "oficina_lujo"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar", "bajar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
@@ -203,7 +203,8 @@ PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpi
          "ascensor", "memoria_partida", "terminal", "mesa_juntas", "parlante", "tele_gemela", "nota", "alarma", "puerta_salida", "dentro_tele",
          "votos", "espejo", "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "tablero", "zapatos", "invitacion", "discurso",
          "traje_rojo", "santa_cae", "traje_nieve", "trineo_vuela", "duendes", "letra_chica", "identidad", "calendario", "balanza", "afeitada", "mazo", "estrado", "saco_regalos", "boca_chimenea", "contrato",
-         "bus_bomba", "velocimetro", "salto_auto", "disparo", "volante", "coche_latas", "tramo_falta", "salto_bus", "vueltas", "bajo_bus", "sin_gasolina", "camara_espia", "bomba_oculta"} | {f"salida{n}" for n in range(9)}
+         "bus_bomba", "velocimetro", "salto_auto", "disparo", "volante", "coche_latas", "tramo_falta", "salto_bus", "vueltas", "bajo_bus", "sin_gasolina", "camara_espia", "bomba_oculta",
+         "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
 PJ_RE = re.compile(r"^(\w+(?:>\w+)?)(?::(\w*(?:\+\w+)?))?(?::(\w*(?:\+\w+)?))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?(?:#([\d.]+|\?)(?:_([\d.]+))?)?([<>])?$")
@@ -619,7 +620,8 @@ def escenas(g):
 EXPLICAN = {"ascensor", "memoria_partida", "alarma", "maquina_88", "torre_reloj", "cara_arcilla", "tele_gemela", "votos", "espejo",
             "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "zapatos", "invitacion",
             "traje_rojo", "santa_cae", "traje_nieve", "letra_chica", "identidad", "calendario", "balanza", "afeitada", "mazo", "contrato", "transforma",
-            "velocimetro", "salto_auto", "coche_latas", "tramo_falta", "salto_bus", "bajo_bus", "sin_gasolina", "camara_espia"}
+            "velocimetro", "salto_auto", "coche_latas", "tramo_falta", "salto_bus", "bajo_bus", "sin_gasolina", "camara_espia",
+            "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula"}
 
 
 # Movimiento (ref08): la escena cambia, alguien entra o cruza, la cámara corta, el fondo vive.
@@ -713,6 +715,7 @@ LUGAR_REGLAS = [
     (r"cami[oó]n\b|camioner[oa]", ("cabina_camion",), (), "la cabina del camión (lugar cabina_camion)"),
     (r"\bfiesta de bodas?|\ben (la|una|su) boda\b", ("boda", "carretera"), ("invitacion",), "la boda (lugar boda) o la invitación"),
     (r"\ben la calle\b|\bvereda\b|por la calle", ("calle", "ciudad", "barrio_pastel"), (), "la calle (lugar calle)"),
+    (r"casino|ruleta", ("casino",), ("ruleta", "premio"), "el casino (lugar casino)"),
     (r"\bbus\b|autob[uú]s|\bmicro\b", ("bus_dentro", "bus_volante"), ("bus_bomba", "coche_latas", "salto_bus", "tramo_falta", "vueltas", "bajo_bus"), "el bus (objeto bus_bomba, o por dentro: bus_dentro, bus_volante)"),
     (r"polo norte|taller de", ("taller_polo",), (), "el taller del Polo Norte (lugar taller_polo)"),
     (r"juzgado|tribunal|\bjuez|\bjueza", ("juzgado",), (), "el juzgado (lugar juzgado)"),
@@ -753,7 +756,7 @@ LUGAR_REGLAS = [
     (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle", "metro", "anden", "pasillo", "casa_modelo", "bano_pastel", "cuarto_pastel", "casa_nevada", "cielo_navidad", "bano_casa"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
 ]
 # Lugares que el motor todavía no dibuja: si la voz los nombra, se agregan a toon.js (LUG) antes de seguir.
-SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|\bisla\b|selva|\bmina\b|submarino|museo|laboratorio|\bhotel\b|casino|estadio|\bcirco\b|cementerio|\bpalacio\b"
+SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|\bisla\b|selva|\bmina\b|submarino|museo|laboratorio|\bhotel\b|estadio|\bcirco\b|cementerio|\bpalacio\b"
 
 
 # La voz anuncia que la acción salta a otra parte: el fondo puede cambiar sin nombrar el lugar.
@@ -821,13 +824,16 @@ REGLAS = [
     (r"dinero|billetes|fortuna|millones de (pesos|d[oó]lares)", lambda e: _tiene(e, props=("dinero",)) or "dato" in str(e.get("inserto", "")), "el dinero (objeto dinero o inserto dato)"),
     (r"blindado", lambda e: _tiene(e, props=("blindado",)), "el camión blindado (objeto blindado)"),
     (r"\bradar", lambda e: _tiene(e, ("cabina", "canon"), ("pantalla", "caza", "escuadron")), "el radar (cabina, pantalla o el caza que lo esquiva)"),
+    (r"\banillo\b", lambda e: _tiene(e, props=("anillo", "rebobina", "recuerda", "anillo_cae")), "el anillo (objeto anillo)"),
+    (r"\bbotella", lambda e: _tiene(e, props=("botellazo",)), "la botella (objeto botellazo)"),
+    (r"caja fuerte", lambda e: _tiene(e, props=("caja_secreta",)), "la caja fuerte (objeto caja_secreta)"),
     (r"\bbombas?\b", lambda e: _tiene(e, props=("bus_bomba", "bomba_oculta", "bajo_bus", "coche_latas")), "la bomba (objeto bus_bomba, bomba_oculta o bajo_bus)"),
     (r"computador|ordenador|monitor|pantalla|televis", lambda e: _tiene(e, props=("pantalla", "terminal", "tele_gemela", "dentro_tele")), "la pantalla (objeto pantalla, terminal o tele_gemela)"),
 ]
 # Objetos que el motor todavía no dibuja: si la voz los nombra, se dibujan en toon.js (PROPS) antes de seguir,
 # salvo que un inserto los muestre (una carta como mensaje o documento, una foto).
-SIN_OBJETO = (r"cuchillo|corona|anillo|diamante|\bjoyas?\b|guitarra|micr[oó]fono|\bpiano\b|\bmotos?\b|helic[oó]ptero"
-              r"|caballo|tibur[oó]n|dinosaurio|botella|\bcarta\b|caja fuerte|\bvelas?\b|\bespada|escopeta|rifle|jeringa|\bp[ií]ldora")
+SIN_OBJETO = (r"cuchillo|corona|diamante|\bjoyas?\b|guitarra|micr[oó]fono|\bpiano\b|\bmotos?\b|helic[oó]ptero"
+              r"|caballo|tibur[oó]n|dinosaurio|\bcarta\b|\bvelas?\b|\bespada|escopeta|rifle|jeringa|\bp[ií]ldora")
 
 
 def _norm(t):
@@ -1155,7 +1161,8 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #050505
 .velo {{ position: absolute; inset: 0; background: radial-gradient(ellipse 80% 40% at 50% 50%, rgba(0,0,0,.25), rgba(0,0,0,.78)); }}
 .tbox {{ position: absolute; left: 140px; width: 800px; top: 640px; height: 640px; padding-top: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; }}
 .titulo {{ width: 800px; text-align: center; font-family: "League Gothic"; font-size: 168px; line-height: .92; color: var(--acento); text-shadow: 0 10px 40px rgba(0,0,0,.6); }}
-.linea {{ display: block; white-space: nowrap; overflow: hidden; padding: 0 4px; }}
+/* el aire arriba y abajo evita que se corten las tildes de las mayúsculas y la sombra (22-12-2026: «MÁXIMA», «CLÁUSULA») */
+.linea {{ display: block; white-space: nowrap; overflow: hidden; padding: .24em 4px .16em; margin: -.24em 0 -.16em; }}
 .letra {{ display: inline-block; }}
 .ficha {{ text-align: center; white-space: nowrap; font-family: "Oswald"; font-weight: 500; font-size: 24px; letter-spacing: .16em; color: #fff; opacity: .9; }}
 .ins {{ position: absolute; left: 520px; top: 615px; width: {insertos.DW}px; height: {insertos.DH}px; filter: drop-shadow(0 16px 26px rgba(0,0,0,.65)); }}
