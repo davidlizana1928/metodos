@@ -130,9 +130,10 @@ const medir = (i, t) => page.evaluate(async ({ i, t }) => {
     const pl = document.getElementById("pl" + i);
     o.brazos = []; o.alas = [];
     if (pl) for (const g of [...pl.querySelectorAll(`g[id^="pl${i}pj"]`)].sort((x, y) => +x.id.split("pj")[1] - +y.id.split("pj")[1])) {  // orden de la lista (el DOM pone al protagonista al final)
-      const c = g.querySelector(".cab"); if (c) o.caras.push(R(c));
-      (o.ojos ||= []).push([...g.querySelectorAll(".oI, .oD")].map(R));  // ojos (para el pedido «ningún ojo tapado»)
-      o.brazos.push([...g.querySelectorAll(".cI, .cD")].map(R));  // antebrazos con la mano
+      const ve = (q) => [...g.querySelectorAll(q)].filter((el) => !el.closest(".va, .vb") || el.closest(".va, .vb").style.display !== "none");  // si la cara cambia a mitad de frase, mide la que se ve
+      const c = ve(".cab")[0]; if (c) o.caras.push(R(c));
+      (o.ojos ||= []).push([...ve(".oI, .oD")].map(R));  // ojos (para el pedido «ningún ojo tapado»)
+      o.brazos.push([...ve(".cI, .cD")].map(R));  // antebrazos con la mano
       o.alas.push([...g.querySelectorAll(".ala > path")].map(R));  // hojas de alas (alas, alasMec)
     }
     return o;

@@ -38,7 +38,7 @@ Después, la estructura que sostiene esa fluidez:
      «Si fueras tú, ¿…?».
    - "promesa": true en una de las frases 1-4 (abre la pregunta grande) y "estribillo": true en el
      último tercio, antes del corte (la paga sin spoiler). "compartir": true en la última frase, después de la pregunta.
-2. Largo: 195-470 palabras (61-150 s; objetivo 195-230, 65-70 s); frases de 16 palabras o menos; cifra en la
+2. Largo: 175-425 palabras (61-150 s con la voz fluida; objetivo 185-210, 65-75 s); frases de 16 palabras o menos; cifra en la
    primera frase; sin pedir interacción a cambio de algo.
 3. Repeticiones: frases casi iguales, misma palabra de arranque seguida, palabras de contenido
    repetidas, palabras clave o kickers repetidos.
@@ -316,14 +316,14 @@ def validar(g):
 
     # 2. largo
     total = sum(len(palabras(t)) for t in tx)
-    # Duración (pedido del usuario, 09-12-2026): mínimo 61 s y máximo 150 s; objetivo 65-70 s (~195-230 palabras con Alex).
+    # Duración (pedido del usuario, 09-12-2026): mínimo 61 s y máximo 150 s; objetivo 65-75 s (~185-210 palabras con la voz fluida de Alex, 22-12-2026).
     # La calidad manda: un guion más largo se acepta si la obra lo necesita, con aviso.
-    if total < 195:
-        E.append(f"el guion tiene {total} palabras; con menos de 195 la voz no llega a 61 s")
-    elif total > 470:
-        E.append(f"el guion tiene {total} palabras; con más de 470 la voz pasa de 150 s")
+    if total < 175:
+        E.append(f"el guion tiene {total} palabras; con menos de 175 la voz no llega a 61 s")
+    elif total > 425:
+        E.append(f"el guion tiene {total} palabras; con más de 425 la voz pasa de 150 s")
     elif total > 250:
-        A.append(f"el guion tiene {total} palabras (~{round(total / 3.25)} s): el objetivo es 65-70 s (195-230 palabras); alarga solo si la obra lo necesita")
+        A.append(f"el guion tiene {total} palabras (~{round(total / 2.85)} s): el objetivo es 65-75 s (185-210 palabras); alarga solo si la obra lo necesita")
     if tx and not numeros(low[0]):
         A.append("la primera frase no trae una cifra concreta: los 2 videos patrón la dicen en los primeros 2 s («125 años», «300 veces»)")
     for i, t in enumerate(low):
@@ -407,7 +407,7 @@ def validar(g):
         if SPOILER.search(t):
             E.append(f"frase {i + 1} adelanta el final (spoiler)")
     if roles:
-        txt = " ".join(low)
+        txt = re.sub(r"(papá|viejito|viejo|san) (noel|pascuero|nicolás)", "", " ".join(low))  # «Papá Noel» no es el papá de nadie
         for gr in GRUPOS:
             usados = [w for w in gr if re.search(rf"\b{w}\b", txt)]
             if usados and not (gr & set(roles)) and not any(raiz(r) in {raiz(w) for w in gr} for r in roles):
@@ -415,8 +415,10 @@ def validar(g):
     # 5. insertos
     ins = [(i, f["inserto"]) for i, f in enumerate(fr) if f.get("inserto")]
     minimo = 5 if n >= 18 else 4
-    if len(ins) < minimo:
-        E.append(f"hay {len(ins)} insertos; pon al menos {minimo} (el reloj, la ruta, el expediente, el titular… lo que dice la frase)")
+    # una animación que explica (campo «explica») da el mismo peso que un inserto, y se ve como la obra (22-12-2026)
+    ex = {q.get("frase") for q in g.get("explica") or [] if isinstance(q, dict)} - {i + 1 for i, _ in ins}
+    if len(ins) + len(ex) < minimo:
+        E.append(f"hay {len(ins)} insertos y {len(ex)} animaciones que explican; pon al menos {minimo} entre ambos (el reloj, la ruta, el expediente, el titular… lo que dice la frase)")
     elif len(ins) > n // 2:
         A.append(f"{len(ins)} insertos en {n} frases: demasiados, deja solo los que mueven la trama")
     tipos_prev = None
