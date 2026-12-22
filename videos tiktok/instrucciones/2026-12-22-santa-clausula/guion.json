@@ -1,0 +1,725 @@
+{
+ "titulo": "Santa Cláusula",
+ "anio": "1994",
+ "tipo": "película",
+ "animo": "comedia",
+ "paleta": {
+  "a": "#1b2c5e",
+  "b": "#ffe2a8",
+  "acento": "#ff4a4a"
+ },
+ "reparto": {
+  "tu": "hombre pelo=corto colorPelo=castano piel=#f0c8a4 saco=#4a6a9a ropa=#ffffff corbata=#2f8a4a pantalon=#3a4a6a zapatos=#2a1c16",
+  "tu_pijama": "hombre pelo=corto colorPelo=castano piel=#f0c8a4 ropa=#6fb0d8 estampado=cuadros estampadoColor=#4a8ab8 pantalon=#6fb0d8 zapatos=#8a5638",
+  "tu_traje": "hombre pelo=corto colorPelo=castano piel=#f0c8a4 ropa=#d8283a santa cuello=#ffffff pantalon=#d8283a botas=#22222a zapatos=#22222a guantes=#ffffff",
+  "tu_gordo": "hombre pelo=corto colorPelo=#b8b0a8 piel=#f0c8a4 ropa=#e8a83a panza pantalon=#4a5a78 zapatos=#2a1c16",
+  "tu_barba": "hombre pelo=corto colorPelo=#f6f6f6 barba piel=#f2c4a4 ropa=#2f8a4a panza pantalon=#4a5a78 zapatos=#2a1c16",
+  "tu_noel": "hombre pelo=corto colorPelo=#f6f6f6 barba piel=#f2c4a4 ropa=#d8283a santa panza cuello=#ffffff pantalon=#d8283a botas=#22222a zapatos=#22222a guantes=#ffffff",
+  "duende": "hombre ficticio pelo=rizado colorPelo=#2a1a16 piel=#e8b890 orejas=punta gorro=#7a3a4a panuelo=#7a3a4a saco=#7a4a2e ropa=#e0b860 cinturon=#3a2418 pantalon=#3f5a3a botas=#5a3422 escala=0.86",
+  "medico": "hombre pelo=calvo colorPelo=#6a5a50 lentes piel=#c88a62 saco=#ffffff ropa=#8fd0d8 pantalon=#5a7a90 zapatos=#2a2a30",
+  "juez": "anciano pelo=calvo colorPelo=gris lentes piel=#e8b894 ropa=#23232e panuelo=#ffffff pantalon=#23232e zapatos=#111118",
+  "hijo": "nino pelo=corto colorPelo=#a86a3a piel=#f4d2b0 ropa=#e8584a estampado=rayas estampadoColor=#ffffff pantalon=#4a5a8a zapatos=#2a1c16",
+  "amigo": "hombre pelo=rizado colorPelo=negro piel=#a86e48 ropa=#ff8a3a pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el traje que te convierte"
+  },
+  {
+   "desde": 3,
+   "nombre": "el hombre que cae del techo"
+  },
+  {
+   "desde": 5,
+   "nombre": "el viaje al Polo Norte y la letra chica"
+  },
+  {
+   "desde": 9,
+   "nombre": "once meses para despedirse"
+  },
+  {
+   "desde": 12,
+   "nombre": "lo que se pierde"
+  },
+  {
+   "desde": 14,
+   "nombre": "se acaba el plazo"
+  }
+ ],
+ "plazo": {
+  "desde": 9,
+  "texto": "PLAZO: 11 MESES",
+  "tipo": "reloj",
+  "hasta": 14
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "el traje rojo que transforma a quien se lo pone",
+   "obra": "el hombre se pone el traje del que cayó del techo y desde ahí empieza a cambiar",
+   "elemento": "traje_rojo"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "repisas llenas de juguetes",
+   "obra": "trabaja en el área de ventas de una empresa de juguetes",
+   "elemento": "jugueteria"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "casa nevada con el techo y el hombre de rojo que cae",
+   "obra": "lo asusta con un grito y el hombre resbala desde el techo a la nieve",
+   "elemento": "santa_cae"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "el traje vacío en la nieve con su tarjeta",
+   "obra": "el cuerpo desaparece y queda el traje con una tarjeta de instrucciones",
+   "elemento": "traje_nieve"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "trineo con renos sobre los techos",
+   "obra": "los renos lo llevan casa por casa a repartir los regalos",
+   "elemento": "trineo_vuela"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "taller de juguetes en el Polo Norte",
+   "obra": "el trineo entra bajo el hielo a un taller lleno de duendes",
+   "elemento": "taller_polo"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "cientos de duendes que se asoman",
+   "obra": "los duendes lo reciben como el nuevo jefe",
+   "elemento": "duendes"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "lupa sobre la tarjeta",
+   "obra": "el duende jefe le muestra con una lupa la cláusula escrita en el borde",
+   "elemento": "letra_chica"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "la identidad que se tacha",
+   "obra": "la cláusula dice que renuncia a toda identidad anterior",
+   "elemento": "identidad"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "los meses que se van",
+   "obra": "tiene once meses para ordenar sus asuntos y volver al Polo Norte",
+   "elemento": "calendario"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "balanza del médico",
+   "obra": "sube cuarenta y cinco libras en una semana y el médico lo encuentra sano",
+   "elemento": "balanza"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "espejo donde la barba reaparece",
+   "obra": "se afeita y la barba completa vuelve apenas termina",
+   "elemento": "afeitada"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "juez con mazo y la foto que se parte",
+   "obra": "el juez suspende las visitas de su hijo",
+   "elemento": "mazo"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "calle nevada donde ya no lo reconocen",
+   "obra": "los niños lo miran como si fuera el verdadero hombre de rojo",
+   "elemento": "tu_barba"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el duende jefe en su sala",
+   "obra": "el duende jefe aparece para llevarlo de vuelta en la fecha del plazo",
+   "elemento": "duende"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "la chimenea del techo y el saco",
+   "obra": "entra a las casas por la chimenea con el saco de regalos",
+   "elemento": "boca_chimenea"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "el traje colgado esperando",
+   "obra": "la tarjeta pide que alguien se ponga el traje",
+   "elemento": "traje_rojo"
+  },
+  {
+   "frases": [
+    18
+   ],
+   "que": "contrato que nadie lee completo",
+   "obra": "la gracia de la historia es la cláusula que nadie leyó a tiempo",
+   "elemento": "contrato"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 1,
+   "idea": "el traje cambia a quien se lo pone",
+   "elemento": "traje_rojo",
+   "etapas": [
+    "el traje vacío vuela hacia él",
+    "se le pega con un destello",
+    "queda con barba, panza y gorro"
+   ]
+  },
+  {
+   "frase": 3,
+   "idea": "el grito provoca la caída",
+   "elemento": "santa_cae",
+   "etapas": [
+    "el hombre de rojo está en el techo",
+    "resbala y cae",
+    "se vuelve una nube de nieve"
+   ]
+  },
+  {
+   "frase": 7,
+   "idea": "lo importante estaba escrito diminuto",
+   "elemento": "letra_chica",
+   "etapas": [
+    "la tarjeta parece simple",
+    "llega la lupa",
+    "se lee PARA SIEMPRE"
+   ]
+  },
+  {
+   "frase": 8,
+   "idea": "pierdes tu identidad",
+   "elemento": "identidad",
+   "etapas": [
+    "credencial con tu cara",
+    "tu cara se tacha",
+    "aparece la de Papá Noel con un timbre"
+   ]
+  },
+  {
+   "frase": 9,
+   "idea": "el plazo corre",
+   "elemento": "calendario",
+   "etapas": [
+    "11 meses en el calendario",
+    "las hojas se arrancan y caen"
+   ]
+  },
+  {
+   "frase": 10,
+   "idea": "el cuerpo cambia solo",
+   "elemento": "balanza",
+   "etapas": [
+    "la aguja sube",
+    "sale +20 kilos",
+    "la panza aparece"
+   ]
+  },
+  {
+   "frase": 11,
+   "idea": "no puedes volver atrás",
+   "elemento": "afeitada",
+   "etapas": [
+    "pasa la máquina y queda limpio",
+    "la barba blanca vuelve de golpe"
+   ]
+  },
+  {
+   "frase": 12,
+   "idea": "el juez separa a la familia",
+   "elemento": "mazo",
+   "etapas": [
+    "foto del papá y su hijo",
+    "golpe del mazo",
+    "la foto se parte"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "noche azul con nieve, ventanas cálidas, rojo del traje y verde de los duendes",
+  "lugares": [
+   "casa_nevada",
+   "cielo_navidad",
+   "taller_polo",
+   "jugueteria",
+   "juzgado",
+   "bano_casa"
+  ],
+  "personajes": [
+   "tu",
+   "tu_noel",
+   "duende",
+   "juez"
+  ],
+  "objetos": [
+   "traje_rojo",
+   "letra_chica",
+   "trineo_vuela",
+   "identidad"
+  ],
+  "icono": {
+   "objeto": "traje_rojo",
+   "frases": [
+    1,
+    14,
+    17
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 3,
+    "momento": "el hombre de rojo cae del techo tras el grito"
+   },
+   {
+    "frase": 5,
+    "momento": "el trineo con renos sobre los techos"
+   },
+   {
+    "frase": 7,
+    "momento": "la lupa sobre la tarjeta"
+   },
+   {
+    "frase": 10,
+    "momento": "los 20 kilos en una semana"
+   },
+   {
+    "frase": 11,
+    "momento": "la barba que vuelve apenas se afeita"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     3,
+     4
+    ],
+    "momento": "el hombre que cae del techo y deja el traje"
+   },
+   {
+    "frases": [
+     6,
+     7,
+     8
+    ],
+    "momento": "el Polo Norte y la cláusula que nadie leyó"
+   },
+   {
+    "frases": [
+     10,
+     11
+    ],
+    "momento": "el cuerpo que cambia sin permiso"
+   }
+  ],
+  "tema": "qué parte de ti entregas cuando aceptas algo sin leerlo",
+  "spoilers": [
+   "lo que pasa durante el segundo reparto de regalos",
+   "quién termina creyéndole",
+   "qué pasa con la custodia del niño",
+   "los dos regalos que nunca llegaron"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un ejecutivo de una empresa de juguetes, divorciado y sin fe en la Navidad, pasa Nochebuena con su hijo. Un ruido en el techo lo hace salir y gritar; el hombre de rojo cae y desaparece. Queda el traje con una tarjeta: si algo le pasa, que alguien se lo ponga. Reparte los regalos en el trineo y termina en el Polo Norte, donde el duende jefe le lee con una lupa la cláusula: quien usa el traje renuncia a su identidad y acepta el cargo para siempre.",
+    "Acto 2: tiene once meses para ordenar su vida. Sube 45 libras en una semana, la barba vuelve apenas se afeita y el pelo se le pone blanco. En el trabajo le piden que busque ayuda, los niños hacen fila para hablarle y su ex cree que está dañando al niño. Un juez suspende las visitas. En Acción de Gracias el duende jefe llega a buscarlo.",
+    "Acto 3 y final (uso interno, nunca en la voz): el niño se va con él al Polo Norte y la policía lo busca. Lo arrestan en pleno reparto y un grupo de duendes lo saca de la celda. Su ex y el marido de ella reciben los regalos que nunca les llegaron de niños y al fin le creen; ella quema los papeles de la custodia. El niño lo puede llamar con una bola de nieve."
+   ],
+   "hitos": [
+    {
+     "hito": "no cree en Papá Noel y vende juguetes",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "el grito y la caída desde el techo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "el reparto en trineo con renos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "la lupa y la cláusula",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "once meses de plazo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "20 kilos en una semana y la barba que vuelve",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "el juez suspende las visitas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "el duende jefe viene a buscarlo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "baja por la chimenea en su primera Navidad oficial",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "lo arrestan en pleno reparto",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la familia le cree y se rompen los papeles",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Ejecutivo de juguetes: pelo castaño, traje azul y corbata verde; irónico y descreído.",
+    "tu_pijama": "El mismo hombre en Nochebuena: pijama celeste a cuadros.",
+    "tu_traje": "El mismo hombre recién puesto el traje rojo: aún sin barba ni panza.",
+    "tu_gordo": "El mismo hombre a la semana: panza, suéter mostaza y las primeras canas.",
+    "tu_barba": "El mismo hombre meses después: barba y pelo blancos, panza y suéter verde.",
+    "tu_noel": "El mismo hombre al final del cambio: traje rojo, barba blanca, gorro, guantes y botas.",
+    "duende": "El duende jefe: rizos oscuros, orejas en punta, boina burdeo y chaqueta café; serio y mandón.",
+    "medico": "El médico: lentes y delantal blanco; no entiende el cambio.",
+    "juez": "El juez: toga negra, lentes y canas; decide por las visitas."
+   },
+   "palabras_spoiler": [
+    "arrest",
+    "celda",
+    "cárcel",
+    "custodia",
+    "bola de nieve",
+    "quema"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/The_Santa_Clause",
+    "https://es.wikipedia.org/wiki/The_Santa_Clause",
+    "https://scrapsfromtheloft.com/movies/the-santa-clause-1994-transcript",
+    "https://www.imdb.com/title/tt0111070/plotsummary",
+    "https://variety.com/1994/film/reviews/the-santa-clause-1200439443"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "comedia"
+   ],
+   "tono": "comedia navideña con una trampa legal: cálida por fuera, absurda por dentro",
+   "gancho": "yt-script",
+   "por_que": "la gracia es ver a un descreído perder su cuerpo y su vida por una frase escrita en letra diminuta"
+  },
+  "ambiente": {
+   "casa_nevada": {
+    "luz": "luna azul y ventanas cálidas",
+    "clima": "nieve que cae sobre el techo",
+    "color": "azul noche, blanco y amarillo"
+   },
+   "cielo_navidad": {
+    "luz": "luna enorme",
+    "clima": "viento y nieve sobre los techos",
+    "color": "azul profundo con rojo del trineo"
+   },
+   "taller_polo": {
+    "luz": "guirnaldas y madera cálida",
+    "clima": "taller lleno, cinta con regalos que avanza",
+    "color": "madera, rojo, blanco y verde"
+   },
+   "jugueteria": {
+    "luz": "luz de tienda, pareja",
+    "clima": "repisas llenas y gente que pasa",
+    "color": "amarillo, rojo y celeste"
+   },
+   "juzgado": {
+    "luz": "luz seria de tarde",
+    "clima": "sala callada con columnas",
+    "color": "madera oscura y dorado"
+   },
+   "bano_casa": {
+    "luz": "luz blanca de espejo",
+    "clima": "noche con nieve en la ventana",
+    "color": "celeste y blanco"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "jugueteria",
+    "rasgos_en_escena": "traje azul con corbata verde y sonrisa de vendedor"
+   },
+   "tu_noel": {
+    "ambiente": "cielo_navidad",
+    "rasgos_en_escena": "traje rojo completo, barba blanca y panza, nieve encima"
+   },
+   "duende": {
+    "ambiente": "taller_polo",
+    "rasgos_en_escena": "boina, chaqueta de trabajo y orejas en punta, apuntando a la tarjeta"
+   },
+   "juez": {
+    "ambiente": "juzgado",
+    "rasgos_en_escena": "toga negra detrás del estrado, con el mazo"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "11 meses para dejar de ser tú: te pusiste un traje y ahora eres Papá Noel.",
+   "clave": "11 MESES",
+   "escena": "casa_nevada noche nieve | tu_pijama>tu_noel:parado+sorpresa:sorpresa+miedo@0 | traje_rojo@0 | general>medio",
+   "ve": {
+    "traje": "traje_rojo",
+    "pusiste": "transforma",
+    "Papá": "tu_noel"
+   }
+  },
+  {
+   "texto": "Eres un vendedor de juguetes divorciado, y ni siquiera crees en él.",
+   "clave": "NO CREES EN ÉL",
+   "escena": "jugueteria dia extras2 | tu:caminar+hablar:feliz+neutral@-1.2~0 | | lateral>medio",
+   "ve": {
+    "vendedor": "tu",
+    "juguetes": "jugueteria"
+   }
+  },
+  {
+   "texto": "Pero en Nochebuena oyes pasos en el techo, gritas, y el hombre de rojo se cae.",
+   "clave": "EN EL TECHO",
+   "kicker": "EL DETONANTE",
+   "escena": "casa_nevada noche nieve | tu_pijama:caminar+gritar:sorpresa+grito@-1.3~-0.62 | santa_cae@0.55 | general",
+   "ve": {
+    "techo": "casa_nevada",
+    "gritas": "gritar",
+    "cae": "santa_cae"
+   }
+  },
+  {
+   "texto": "Se esfuma y deja su traje: nadie te avisa de la letra chica.",
+   "clave": "LA LETRA CHICA",
+   "promesa": true,
+   "escena": "casa_nevada noche nieve | tu_pijama:caminar+pensar:sorpresa+neutral@-1.3~-0.72 | traje_nieve@0.27 | general",
+   "ve": {
+    "traje": "traje_nieve",
+    "letra": "traje_nieve",
+    "deja": "traje_nieve"
+   }
+  },
+  {
+   "texto": "Entonces te lo pones, y los renos te llevan en trineo de casa en casa.",
+   "clave": "DE CASA EN CASA",
+   "escena": "cielo_navidad noche nieve | tu_traje:sentado+gritar:miedo+feliz@-0.42 | trineo_vuela@-0.35 | lateral",
+   "ve": {
+    "renos": "trineo_vuela",
+    "trineo": "trineo_vuela",
+    "casa": "cielo_navidad",
+    "pones": "tu_traje"
+   }
+  },
+  {
+   "texto": "Pero el trineo no te devuelve: aterriza en el Polo Norte, entre cientos de duendes.",
+   "clave": "EL POLO NORTE",
+   "escena": "taller_polo dia | tu_traje:caminar+sorpresa:sorpresa@-1.3~0 | duendes, trineo@1.5 | picado>medio",
+   "ve": {
+    "polo": "taller_polo",
+    "duendes": "duendes",
+    "trineo": "trineo"
+   }
+  },
+  {
+   "texto": "El duende jefe pone una lupa en tu tarjeta: nadie te mostró la letra chica.",
+   "clave": "CON UNA LUPA",
+   "escena": "taller_polo dia | tu_traje:pensar+sorpresa:neutral+miedo@-0.85, duende:caminar+senalar:decidido@1.4~0.9< | letra_chica@0 | general",
+   "ve": {
+    "duende": "duende",
+    "lupa": "letra_chica",
+    "tarjeta": "letra_chica"
+   }
+  },
+  {
+   "texto": "Según esa letra, pierdes tu identidad y quedas como Papá Noel para siempre.",
+   "clave": "PARA SIEMPRE",
+   "escena": "taller_polo dia | tu_traje:sorpresa+gritar:miedo+grito@-0.8, duende:hablar:neutral@0.88< | identidad@0 | general",
+   "ve": {
+    "identidad": "identidad",
+    "siempre": "identidad",
+    "letra": "duende"
+   }
+  },
+  {
+   "texto": "Por eso tienes 11 meses para despedirte de tu vida.",
+   "clave": "DESPÍDETE",
+   "escena": "sala dia | tu_pijama:sentado+pensar:triste@-0.72, hijo:parado+abrazar:neutral+triste@-0.18 | calendario@0.5 | general",
+   "ve": {
+    "meses": "calendario",
+    "despedirte": "triste",
+    "vida": "hijo"
+   }
+  },
+  {
+   "texto": "El problema: subes 20 kilos en una semana, y el médico no sabe qué decir.",
+   "clave": "20 KILOS",
+   "escena": "hospital dia | tu>tu_gordo:parado+sorpresa:neutral+sorpresa@-0.62, medico:caminar+pensar:neutral+sorpresa@1.4~0.88 | balanza@0.1 | general",
+   "ve": {
+    "kilos": "balanza",
+    "subes": "transforma",
+    "médico": "medico"
+   }
+  },
+  {
+   "texto": "Te afeitas, y la barba vuelve en un segundo.",
+   "clave": "LA BARBA VUELVE",
+   "escena": "bano_casa dia | tu_gordo>tu_barba:caminar+sorpresa:feliz+sorpresa@-1.3~-0.68 | afeitada@0.3 | general",
+   "ve": {
+    "afeitas": "afeitada",
+    "barba": "afeitada",
+    "vuelve": "transforma"
+   }
+  },
+  {
+   "texto": "Lo peor: un juez cree que perdiste la cabeza, y te prohíbe ver a tu hijo.",
+   "clave": "SIN VER A TU HIJO",
+   "escena": "juzgado dia | tu_barba:hablar+gritar:sorpresa+triste@-0.82, juez:hablar:enojo@0.8 | estrado@0.45, mazo@0 | general temblor",
+   "ve": {
+    "juez": "juez",
+    "prohíbe": "estrado",
+    "hijo": "mazo"
+   }
+  },
+  {
+   "texto": "En la calle nadie te reconoce: la letra chica te quitó la cara y la familia.",
+   "clave": "YA NO ERES TÚ",
+   "estribillo": true,
+   "escena": "calle tarde nieve extras2 | tu_barba:caminar+pensar:triste@1.3~-0.1 | arbol_navidad@0.75 | lateral>medio",
+   "ve": {
+    "cara": "tu_barba",
+    "familia": "triste",
+    "calle": "calle"
+   }
+  },
+  {
+   "texto": "Pero se acaban los 11 meses, y el duende jefe llega a tu casa a buscarte.",
+   "clave": "LLEGA A BUSCARTE",
+   "escena": "sala noche | tu_barba:sentado+sorpresa:triste+miedo@-0.72, duende:caminar+senalar:decidido@1.5~0.72< | traje_rojo@0.05 | general",
+   "ve": {
+    "duende": "duende",
+    "llega": "recorrido",
+    "buscarte": "senalar"
+   }
+  },
+  {
+   "texto": "Y justo cuando bajas por la chimenea con el saco al hombro…",
+   "clave": "POR LA CHIMENEA",
+   "escena": "cielo_navidad noche nieve | tu_noel:bajar:decidido+sorpresa@0 | saco_regalos@0.62, boca_chimenea@0 | general>medio temblor",
+   "ve": {
+    "chimenea": "boca_chimenea",
+    "saco": "saco_regalos"
+   }
+  },
+  {
+   "texto": "Se trata de Santa Cláusula.",
+   "titulo": true,
+   "escena": "cielo_navidad noche nieve | tu_noel:parado:sorpresa@-1.1, duende:parado:decidido@1.1 | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿te pondrías el traje?",
+   "clave": "¿TE LO PONDRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sala dia | tu_pijama:caminar+pensar:neutral+sorpresa@-1.3~-0.32 | traje_rojo@0.3 | medio",
+   "ve": {
+    "traje": "traje_rojo",
+    "fueras": "pensar"
+   }
+  },
+  {
+   "texto": "Mándasela al amigo que nunca lee contratos.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "jugueteria dia extras2 | amigo:caminar+hablar:feliz@-1.3~-0.38 | contrato@0.22 | medio",
+   "ve": {
+    "amigo": "amigo",
+    "contratos": "contrato"
+   }
+  }
+ ]
+}
