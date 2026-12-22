@@ -100,4 +100,4 @@ A tamaño grande: 1, 5, 9, 10, 13, 15, 16 y 17. Los demás, en 4 instantes a 450
 - **Búsquedas:** «Black Mirror mejores capítulos», «series y películas recomendadas de ciencia ficción», «capítulo de Black Mirror de las estrellas».
 - **Descripción:** Black Mirror, «Caída en picada» (temporada 3, episodio 1, 2016): si buscas series y películas recomendadas de ciencia ficción, parte por este capítulo. Lacie vive en un mundo donde todos se califican de una a cinco estrellas, y un solo grito pone en riesgo la boda, la casa y la vida que soñaba. Reseña sin spoilers del final.
 - **Hashtags:** #fyp #blackmirror #movies #recommendations #cienciaficcion
-- **Comentario fijado:** ¿Qué nota te pondrías hoy, del 1 al 5? En mi perfil hay otra serie donde tu trabajo te borra la memoria.
+- **Comentario fijado:** ¿Qué nota te pondrías hoy, del 1 al 5? En mi perfil hay otra donde el tiempo se paga con tu vida.
