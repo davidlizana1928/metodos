@@ -117,3 +117,6 @@ revisión visual: ok
 - **Búsquedas:** «películas recomendadas de ciencia ficción», «película del anillo que retrocede el tiempo», «películas en Prime Video».
 - **Hashtags:** #fyp #57segundos #movies #recommendations #cienciaficcion
 - **Comentario fijado:** ¿Usarías el anillo, sí o no? En mi perfil hay otra donde cada vez que mueres, el día vuelve a empezar.
+
+## MP4 final
+81,3 s · 18 cuadros ok, 0 avisos · luz media 110 · revisado con un cuadro cada 2 s, los primeros 3,6 s y la tarjeta del título por separado: sin ojos tapados ni textos pisados.
