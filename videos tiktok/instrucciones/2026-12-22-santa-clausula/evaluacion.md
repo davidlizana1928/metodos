@@ -124,3 +124,4 @@ revisión visual: ok
 
 ## MP4 final
 78,7 s · 18 cuadros ok, 0 avisos · luz media 123 · revisado con un cuadro cada 2 s y los primeros 3,6 s por separado: sin ojos tapados ni textos pisados.
+Se rehízo el render a las 5:34: la tarjeta cortaba la tilde de «CLÁUSULA» (corregido en la plantilla). Lo demás no cambió.
