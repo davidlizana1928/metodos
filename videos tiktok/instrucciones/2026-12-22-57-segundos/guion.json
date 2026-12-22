@@ -1,0 +1,689 @@
+{
+ "titulo": "57 segundos",
+ "anio": "2023",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1a2a6a",
+  "b": "#ff9ad0",
+  "acento": "#ff6a1f"
+ },
+ "reparto": {
+  "tu": "hombre pelo=corto colorPelo=#6a4028 piel=#f2c8a6 ropa=#d8dde4 saco=#4a7a5a mochila pantalon=#2c3a5a zapatos=#8a4a2a",
+  "genio": "hombre pelo=corto colorPelo=gris barba piel=#8a5a3a ropa=#1c1c24 saco=#5a4a8a pantalon=#2a2a34 zapatos=#14141a",
+  "ella": "mujer pelo=rizado colorPelo=#1a1210 piel=#a86e48 ropa=#ffc83d pantalon=#ffc83d zapatos=#c8505a",
+  "villano": "hombre pelo=corto colorPelo=#b8b0a8 piel=#f0c8a4 saco=#1f7a8a ropa=#ffffff corbata=#e8932a pantalon=#1a4a58 zapatos=#14141a",
+  "atacante": "hombre pelo=corto colorPelo=#3a2418 barba gorra=#7a2a2a piel=#e8b890 saco=#5a5a3a ropa=#a8a090 pantalon=#3a3a44 zapatos=#1a1a1e",
+  "guardia": "hombre pelo=calvo colorPelo=negro lentes piel=#c88a62 saco=#1c1c24 ropa=#ffffff corbata=#1c1c24 pantalon=#1c1c24 zapatos=#0c0c10",
+  "amigo": "hombre pelo=rizado colorPelo=negro piel=#a86e48 ropa=#ff8a3a lentes pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la regla del anillo"
+  },
+  {
+   "desde": 4,
+   "nombre": "el anillo se cae"
+  },
+  {
+   "desde": 8,
+   "nombre": "gana y lo echan"
+  },
+  {
+   "desde": 9,
+   "nombre": "adentro de la empresa del enemigo"
+  },
+  {
+   "desde": 11,
+   "nombre": "la fiesta"
+  },
+  {
+   "desde": 13,
+   "nombre": "ella recuerda"
+  }
+ ],
+ "plazo": {
+  "desde": 5,
+  "texto": "57 SEGUNDOS",
+  "tipo": "reloj",
+  "hasta": 14
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "anillo con una piedra azul que se toca",
+   "obra": "al apretar la piedra vuelve cincuenta y siete segundos atrás",
+   "elemento": "anillo"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "foto con la hermana gemela",
+   "obra": "ella murió y él guarda sus cosas en el departamento",
+   "elemento": "gemela"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "frasco de pastillas para el dolor",
+   "obra": "la hermana quedó adicta a un analgésico después de un choque",
+   "elemento": "pastillas"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "escenario con un ataque y el anillo en el piso",
+   "obra": "detiene a un atacante en la presentación y encuentra el anillo",
+   "elemento": "anillo_cae"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "el reloj que retrocede",
+   "obra": "descubre que la noche se repite desde hace cincuenta y siete segundos",
+   "elemento": "rebobina"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "la misma cita tres veces",
+   "obra": "repite la noche con ella hasta que sale bien",
+   "elemento": "intentos"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "ruleta con el siete y el quince",
+   "obra": "apuesta al siete, sale quince negro y rebobina",
+   "elemento": "ruleta"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "fichas, el premio y el guardia",
+   "obra": "un número paga tres mil quinientos dólares y seguridad lo saca",
+   "elemento": "premio"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "oficina del dueño de la farmacéutica",
+   "obra": "el dueño le ofrece escribir a favor de su empresa",
+   "elemento": "villano"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "los dos en la misma oficina",
+   "obra": "acepta para buscar pruebas desde adentro",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "fiesta en la mansión con un hombre armado",
+   "obra": "el viudo de una empleada dispara en la fiesta",
+   "elemento": "disparo"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "botella que se rompe",
+   "obra": "vuelve atrás y golpea al atacante con una botella",
+   "elemento": "botellazo"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "ella recuerda las repeticiones",
+   "obra": "quien toca al que usa el anillo también lo recuerda",
+   "elemento": "recuerda"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "él solo con el anillo encendido",
+   "obra": "ya no puede dejar de usarlo, como las pastillas",
+   "elemento": "anillo"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "caja fuerte con números",
+   "obra": "consigue la clave de la caja donde están las pruebas",
+   "elemento": "caja_secreta"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "el anillo ofrecido al público",
+   "obra": "la piedra espera que alguien la toque otra vez",
+   "elemento": "anillo"
+  },
+  {
+   "frases": [
+    18
+   ],
+   "que": "el amigo frente a la ruleta",
+   "obra": "quiere apostar otra vez después de perder",
+   "elemento": "amigo"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 1,
+   "idea": "tocar la piedra devuelve el tiempo",
+   "elemento": "anillo",
+   "etapas": [
+    "el dedo baja hacia la piedra",
+    "la toca",
+    "salen ondas azules"
+   ]
+  },
+  {
+   "frase": 3,
+   "idea": "el remedio era el problema",
+   "elemento": "pastillas",
+   "etapas": [
+    "frasco cerrado",
+    "se vuelca",
+    "caen las pastillas"
+   ]
+  },
+  {
+   "frase": 5,
+   "idea": "el tiempo retrocede",
+   "elemento": "rebobina",
+   "etapas": [
+    "escena normal",
+    "todo se tiñe de azul y el reloj va al revés",
+    "la escena vuelve"
+   ]
+  },
+  {
+   "frase": 6,
+   "idea": "solo él sabe de los intentos fallidos",
+   "elemento": "intentos",
+   "etapas": [
+    "cita 1 falla",
+    "cita 2 falla",
+    "cita 3 sale perfecta"
+   ]
+  },
+  {
+   "frase": 7,
+   "idea": "apostar sabiendo el resultado",
+   "elemento": "ruleta",
+   "etapas": [
+    "apuesta al 7 y sale 15",
+    "rebobina",
+    "apuesta al 15 y gana"
+   ]
+  },
+  {
+   "frase": 12,
+   "idea": "cambia lo que pasó",
+   "elemento": "botellazo",
+   "etapas": [
+    "la botella baja",
+    "se rompe",
+    "el atacante cae"
+   ]
+  },
+  {
+   "frase": 13,
+   "idea": "quien lo toca también recuerda",
+   "elemento": "recuerda",
+   "etapas": [
+    "ella lo toca",
+    "aparece la burbuja",
+    "ve cada vez que él volvió atrás"
+   ]
+  },
+  {
+   "frase": 15,
+   "idea": "la clave se marca sola",
+   "elemento": "caja_secreta",
+   "etapas": [
+    "pantalla vacía",
+    "aparecen los números",
+    "la manilla empieza a girar"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "azul eléctrico del anillo sobre lugares de color fuerte: escenario índigo, casino rojo y dorado, mansión de noche con piscina turquesa",
+  "lugares": [
+   "escenario",
+   "casino",
+   "mansion",
+   "oficina_lujo"
+  ],
+  "personajes": [
+   "tu",
+   "genio",
+   "ella",
+   "villano"
+  ],
+  "objetos": [
+   "anillo",
+   "ruleta",
+   "pastillas",
+   "caja_secreta"
+  ],
+  "icono": {
+   "objeto": "anillo",
+   "frases": [
+    1,
+    14,
+    17
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 4,
+    "momento": "salva al genio y encuentra el anillo"
+   },
+   {
+    "frase": 7,
+    "momento": "la ruleta con el 7 y el 15"
+   },
+   {
+    "frase": 12,
+    "momento": "la botella en la fiesta"
+   },
+   {
+    "frase": 13,
+    "momento": "ella descubre el anillo"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "el ataque y el descubrimiento del anillo"
+   },
+   {
+    "frases": [
+     7,
+     8
+    ],
+    "momento": "el casino"
+   },
+   {
+    "frases": [
+     11,
+     12
+    ],
+    "momento": "el tiroteo en la fiesta que él deshace"
+   }
+  ],
+  "tema": "poder repetir cada error también es una adicción: qué momento repetirías",
+  "spoilers": [
+   "qué encuentra en la caja fuerte",
+   "qué pasa con el dueño de las pastillas",
+   "qué hace el genio",
+   "qué pasa con el anillo"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un bloguero de tecnología que perdió a su hermana gemela por un analgésico adictivo se cuela en la presentación de un genio de la tecnología. Detiene a un atacante y encuentra un anillo en el escenario. Al tocar la piedra vuelve 57 segundos atrás. Lo usa para que su primera cita salga bien y para ganar en la ruleta, hasta que seguridad lo saca.",
+    "Acto 2: el dueño de la empresa del analgésico le ofrece trabajo y él acepta para buscar pruebas. En una fiesta, el viudo de una empleada dispara; él vuelve atrás y lo detiene con una botella. Su novia lo toca cuando usa el anillo, recuerda la repetición y lo deja. Él consigue la clave de la caja fuerte de la empresa.",
+    "Acto 3 y final (uso interno, nunca en la voz): con un amigo entrega las pruebas a los medios. El dueño lo rapta y huye en su avión, que cae tras la intervención de la policía; el dueño muere. El genio revela que sabía del anillo desde el comienzo y le ofrece trabajo. Él rechaza, rompe el anillo y se va con su novia."
+   ],
+   "hitos": [
+    {
+     "hito": "perdió a su hermana gemela por las pastillas",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "salva al genio y encuentra el anillo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "repite la cita",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "gana en la ruleta y lo echan",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "acepta trabajar para su enemigo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10
+     ]
+    },
+    {
+     "hito": "el tiroteo en la fiesta y la botella",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "ella descubre el anillo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "llega a la caja fuerte",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "las pruebas y la caída del avión",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "rompe el anillo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Bloguero de tecnología de pelo castaño, polera clara, chaqueta verde y mochila; vive con lo justo y no olvida a su hermana.",
+    "genio": "Genio de la tecnología, mayor, barba y pelo canos, polerón negro y abrigo morado; tranquilo, como si supiera algo.",
+    "ella": "Artista de pelo negro rizado y ropa amarilla; directa, se da cuenta de todo.",
+    "villano": "Dueño de la empresa de pastillas: traje turquesa, corbata naranja y sonrisa de vendedor.",
+    "atacante": "Hombre con barba, gorra roja y chaqueta verde oliva; furioso y desesperado."
+   },
+   "palabras_spoiler": [
+    "avión",
+    "androide",
+    "rompes el anillo",
+    "rapta"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/57_Seconds",
+    "https://transcripts.foreverdreaming.org/viewtopic.php?t=126569",
+    "https://www.whatsafterthemovie.com/summary/57-seconds",
+    "https://dmtalkies.com/57-seconds-ending-explained-and-summary-2023-film-rusty-cundieff/",
+    "https://movieweb.com/57-seconds-review"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia ficcion",
+    "suspenso"
+   ],
+   "tono": "juguetón al comienzo, cada vez más oscuro: de la cita y el casino a la culpa",
+   "gancho": "yt-script",
+   "por_que": "la regla se entiende al tiro y cada uso del anillo sube lo que está en juego"
+  },
+  "ambiente": {
+   "escenario": {
+    "luz": "focos de colores que barren",
+    "clima": "público en sombra, pantalla gigante",
+    "color": "índigo y celeste"
+   },
+   "casino": {
+    "luz": "lámparas doradas y tragamonedas que titilan",
+    "clima": "ruido y gente",
+    "color": "rojo, dorado y púrpura"
+   },
+   "mansion": {
+    "luz": "ventanales encendidos y guirnaldas",
+    "clima": "noche cálida junto a la piscina",
+    "color": "azul noche, crema y turquesa"
+   },
+   "oficina_lujo": {
+    "luz": "ventanal a la ciudad",
+    "clima": "silencio de oficina cara",
+    "color": "verde petróleo, madera y rojo"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "casino",
+    "rasgos_en_escena": "chaqueta verde y mochila, fuera de lugar entre el dorado"
+   },
+   "genio": {
+    "ambiente": "escenario",
+    "rasgos_en_escena": "abrigo morado y barba cana bajo los focos de colores"
+   },
+   "ella": {
+    "ambiente": "mansion",
+    "rasgos_en_escena": "ropa amarilla contra la noche azul"
+   },
+   "villano": {
+    "ambiente": "oficina_lujo",
+    "rasgos_en_escena": "traje turquesa junto a su cápsula de trofeo"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "57 segundos atrás: tocas este anillo y nadie recuerda lo que hiciste.",
+   "clave": "57 SEGUNDOS",
+   "escena": "escenario noche | tu:sorpresa+senalar:sorpresa+feliz@-0.62 | anillo@0.42 | general",
+   "ve": {
+    "segundos": "anillo",
+    "anillo": "anillo",
+    "tocas": "senalar"
+   }
+  },
+  {
+   "texto": "Eres un bloguero sin un peso, y perdiste a tu gemela.",
+   "clave": "TU GEMELA",
+   "escena": "sala tarde | tu:caminar+parado:neutral+triste@-1.4~-0.62 | gemela@0.42 | general",
+   "ve": {
+    "bloguero": "tu",
+    "perdiste": "triste",
+    "gemela": "gemela"
+   }
+  },
+  {
+   "texto": "Ella murió por unas pastillas para el dolor, y juraste hundir al que las vende.",
+   "clave": "JURASTE HUNDIRLO",
+   "promesa": true,
+   "escena": "sala tarde | tu:parado+senalar:triste+enojo@-0.62 | pastillas@0.36 | general>contrapicado",
+   "ve": {
+    "pastillas": "pastillas",
+    "juraste": "senalar",
+    "vende": "pastillas"
+   }
+  },
+  {
+   "texto": "Pero una noche salvas a un genio de un ataque, y se le cae el anillo.",
+   "clave": "SE LE CAE EL ANILLO",
+   "kicker": "EL DETONANTE",
+   "escena": "escenario noche | tu:correr+gritar:decidido@-0.5~0.02, atacante:senalar+agachado:enojo+triste@1.0<, genio:parado+sorpresa:neutral+sorpresa@-1.02 | anillo_cae@-0.5 | general temblor",
+   "ve": {
+    "salvas": "tu",
+    "genio": "genio",
+    "cae": "anillo_cae"
+   }
+  },
+  {
+   "texto": "Te lo pones, tocas la piedra, y el tiempo retrocede 57 segundos.",
+   "clave": "EL TIEMPO RETROCEDE",
+   "escena": "escenario noche | tu:parado+senalar:neutral+sorpresa@-0.5 | rebobina@0.45 | general",
+   "ve": {
+    "pones": "tu",
+    "tiempo": "rebobina",
+    "retrocede": "rebobina"
+   }
+  },
+  {
+   "texto": "Primero lo gastas en una cita: la arruinas, y la repites hasta que queda perfecta.",
+   "clave": "LA CITA PERFECTA",
+   "escena": "sala noche | tu:hablar+senalar:miedo+feliz@-0.82, ella:parado+hablar:enojo+feliz@0.82 | intentos@0 | general",
+   "ve": {
+    "cita": "intentos",
+    "arruinas": "enojo",
+    "perfecta": "feliz"
+   }
+  },
+  {
+   "texto": "Luego vas al casino: apuestas al 7, sale el 15, y vuelves a apostar.",
+   "clave": "SALE EL 15",
+   "escena": "casino noche extras2 | tu:caminar+senalar:decidido+feliz@-1.5~-0.66 | ruleta@0.24 | general",
+   "ve": {
+    "casino": "casino",
+    "apuestas": "ruleta",
+    "15": "ruleta"
+   }
+  },
+  {
+   "texto": "Por eso ganas 3.500 dólares en una vuelta, y el guardia te echa a la calle.",
+   "clave": "TE ECHA",
+   "escena": "casino noche extras2 | guardia:caminar+senalar:enojo@1.6~0.8<, tu:gritar+correr:feliz+miedo@-0.55~-0.95 | premio@0.0 | general temblor",
+   "ve": {
+    "ganas": "premio",
+    "dólares": "premio",
+    "guardia": "guardia"
+   }
+  },
+  {
+   "texto": "Entonces te llama él, el dueño de las pastillas: quiere que trabajes para él.",
+   "clave": "TRABAJA PARA MÍ",
+   "escena": "oficina_lujo dia | villano:hablar+pensar:feliz@0.72<, tu:caminar+pensar:enojo@-1.5~-0.72 | capsula@0 | general",
+   "ve": {
+    "dueño": "villano",
+    "pastillas": "capsula",
+    "trabajes": "tu"
+   }
+  },
+  {
+   "texto": "Aceptas, porque desde adentro es más fácil hundirlo.",
+   "clave": "DESDE ADENTRO",
+   "escena": "oficina_lujo dia | tu:parado+pensar:feliz+decidido@-0.35, villano:parado:feliz@0.45 | capsula@0 | general>contrapicado",
+   "ve": {
+    "aceptas": "feliz",
+    "adentro": "oficina_lujo",
+    "hundirlo": "decidido"
+   }
+  },
+  {
+   "texto": "Pero en su fiesta entra un hombre armado y dispara contra todos.",
+   "clave": "DISPARA A TODOS",
+   "escena": "mansion noche extras3 | atacante:caminar+senalar:enojo+grito@-1.7~-0.72, villano:hablar+gritar:feliz+miedo@0.62 | disparo@-0.05 | general temblor",
+   "ve": {
+    "fiesta": "mansion",
+    "armado": "atacante",
+    "dispara": "disparo"
+   }
+  },
+  {
+   "texto": "Retrocedes, le rompes una botella en la cabeza, y le salvas la vida a tu enemigo.",
+   "clave": "SALVAS A TU ENEMIGO",
+   "escena": "mansion noche | tu:correr+senalar:decidido@-1.7~-0.82, atacante:senalar+agachado:enojo+triste@0.02, villano:gritar+sorpresa:miedo+sorpresa@0.92 | rebobina_corta@0, botellazo@0.02 | general temblor",
+   "ve": {
+    "retrocedes": "rebobina_corta",
+    "botella": "botellazo",
+    "enemigo": "villano"
+   }
+  },
+  {
+   "texto": "Lo peor: tu novia te toca justo cuando lo usas, y ahora ella recuerda todo.",
+   "clave": "ELLA LO RECUERDA",
+   "escena": "mansion noche | ella:caminar+senalar:enojo@1.5~0.12<, tu:sorpresa+parado:sorpresa+miedo@-0.52 | recuerda@0.66 | general",
+   "ve": {
+    "novia": "ella",
+    "toca": "senalar",
+    "recuerda": "recuerda"
+   }
+  },
+  {
+   "texto": "Juraste hundir al que vendía adicción, y ahora el adicto al anillo eres tú.",
+   "clave": "EL ADICTO ERES TÚ",
+   "estribillo": true,
+   "escena": "sala noche | tu:pensar+gritar:triste+miedo@-0.62 | anillo@0.42 | general>contrapicado",
+   "ve": {
+    "adicción": "tu",
+    "anillo": "anillo",
+    "adicto": "miedo"
+   }
+  },
+  {
+   "texto": "Y justo cuando estás frente a la caja fuerte con sus secretos…",
+   "clave": "SUS SECRETOS",
+   "escena": "oficina_lujo noche | tu:caminar+senalar:decidido+sorpresa@-1.5~-0.6 | caja_secreta@0.4 | general temblor",
+   "ve": {
+    "frente": "tu",
+    "caja": "caja_secreta",
+    "secretos": "caja_secreta"
+   }
+  },
+  {
+   "texto": "Se trata de 57 segundos.",
+   "titulo": true,
+   "escena": "escenario noche | tu:parado:sorpresa@-1.1, genio:parado:neutral@1.1 | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿qué repetirías?",
+   "clave": "¿QUÉ REPETIRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sala noche | tu:pensar+senalar:neutral+sorpresa@-0.62 | anillo@0.42 | general",
+   "ve": {
+    "fueras": "tu",
+    "repetirías": "pensar"
+   }
+  },
+  {
+   "texto": "Mándasela al amigo que pide otra chance.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "casino noche extras2 | amigo:hablar+gritar:feliz@-0.66 | ruleta@0.24 | general",
+   "ve": {
+    "amigo": "amigo",
+    "chance": "ruleta",
+    "pide": "hablar"
+   }
+  }
+ ]
+}
