@@ -1,0 +1,744 @@
+{
+ "titulo": "Nadie",
+ "anio": "2021",
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#1c2a40",
+  "b": "#f2e6d0",
+  "acento": "#ff8ab0"
+ },
+ "reparto": {
+  "tu": "hombre pelo=corto colorPelo=#3a2418 barba piel=#e8b890 ropa=#2a3a5a pantalon=#5a5a64 zapatos=#14141a",
+  "esposa": "mujer pelo=largo colorPelo=#8a5a2a piel=#f2c8a6 ropa=#e8d8c0 pantalon=#3a3a44",
+  "hija": "nina pelo=largo colorPelo=#5a3a22 piel=#f2c8a6 ropa=#ff8ab0 pantalon=#3a4a6a zapatos=#c8505a",
+  "ladron1": "hombre pelo=corto colorPelo=#2a2018 barba piel=#b08060 ropa=#4a4a4a pantalon=#2a2a2a zapatos=#0c0c10",
+  "ladron2": "mujer pelo=largo colorPelo=#1a1210 piel=#c8905a ropa=#6a4a3a pantalon=#2a2a2a",
+  "matonA": "hombre pelo=calvo colorPelo=negro barba piel=#c88a62 ropa=#1c1c24 pantalon=#1c1c24 zapatos=#0c0c10",
+  "matonB": "hombre pelo=calvo colorPelo=negro barba piel=#a86e48 ropa=#5a3a2a pantalon=#2a2a2a zapatos=#0c0c10",
+  "joven": "mujer pelo=largo colorPelo=negro lentes piel=#f2c8a6 ropa=#ffcc3a pantalon=#2a2a2a",
+  "mafioso": "hombre pelo=calvo colorPelo=negro lentes piel=#c88a62 saco=#8a2a2a ropa=#ffffff corbata=#1c1c24 pantalon=#1c1c24 zapatos=#0c0c10",
+  "guardia1": "hombre pelo=calvo colorPelo=negro lentes piel=#c88a62 saco=#1c1c24 ropa=#ffffff corbata=#1c1c24 pantalon=#1c1c24 zapatos=#0c0c10",
+  "guardia2": "hombre pelo=calvo colorPelo=negro lentes piel=#a86e48 saco=#1c1c24 ropa=#ffffff corbata=#1c1c24 pantalon=#1c1c24 zapatos=#0c0c10",
+  "amigo": "hombre pelo=rizado colorPelo=negro lentes piel=#a86e48 ropa=#ff8a3a pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "los ladrones y la pulsera perdida"
+  },
+  {
+   "desde": 7,
+   "nombre": "la pelea en el bus"
+  },
+  {
+   "desde": 9,
+   "nombre": "el hermano del mafioso"
+  },
+  {
+   "desde": 10,
+   "nombre": "el ataque a la casa"
+  },
+  {
+   "desde": 12,
+   "nombre": "lo que dice la esposa"
+  },
+  {
+   "desde": 14,
+   "nombre": "volver a pelear sin reglas"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la obra no tiene un reloj verificado en las fuentes"
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "dos ladrones con pistola en la sala de noche",
+   "obra": "en la película, dos ladrones entran a la casa de noche y se llevan el reloj y algo de dinero",
+   "elemento": "ladron1"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "el contador en la sala con su esposa",
+   "obra": "en la película, el protagonista trabaja como contador en la empresa de su suegro",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "el protagonista pensando con decisión",
+   "obra": "en la película, el protagonista decide no volver a dejar que lo humillen tras el robo",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "la hija triste y la pulsera perdida",
+   "obra": "en la película, la pulsera de gato de la hija desaparece y el protagonista sale a buscarla",
+   "elemento": "hija"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "la ladrona hablando con el protagonista en la calle",
+   "obra": "en la película, el protagonista encuentra a los ladrones y ve que robaron por necesidad",
+   "elemento": "ladron2"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "el protagonista se va en silencio y su esposa lo mira",
+   "obra": "en la película, el protagonista se marcha en silencio mientras su familia lo desprecia",
+   "elemento": "esposa"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "los matones molestan a una joven en el bus",
+   "obra": "en la película, un grupo de matones borrachos molesta a una joven dentro de un bus",
+   "elemento": "matonA"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "los matones caídos y el protagonista de pie",
+   "obra": "en la película, el protagonista golpea a los matones con calma hasta que el bus queda en silencio",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "el jefe de los matones en el bus",
+   "obra": "en la película, el jefe de los matones es hermano del líder de una mafia rusa",
+   "elemento": "matonA"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "los hombres del mafioso atacan la casa",
+   "obra": "en la película, los hombres del mafioso atacan la casa del protagonista de noche",
+   "elemento": "guardia1"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "la esposa y la hija agachadas en el sótano",
+   "obra": "en la película, la familia se esconde en el sótano mientras el protagonista enfrenta solo a los hombres",
+   "elemento": "esposa"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "la esposa le dice al protagonista que lo extraña",
+   "obra": "en la película, la esposa le dice al protagonista que lo extraña en una charla tarde en la noche",
+   "elemento": "esposa"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el protagonista decidido junto a su esposa",
+   "obra": "en la película, el protagonista responde que solo quiere proteger a su familia",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el protagonista camina al bar, el mafioso espera",
+   "obra": "en la película, el protagonista vuelve a pelear sin reglas y busca al mafioso",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "el mafioso en el bar sabe dónde vive la familia",
+   "obra": "en la película, el mafioso localiza a la familia del protagonista a partir de una tarjeta de metro",
+   "elemento": "mafioso"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "el protagonista contesta el teléfono en la calle",
+   "obra": "en la película, el teléfono suena justo cuando el protagonista cree que su familia está a salvo",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    18
+   ],
+   "que": "un ladrón camina hacia la casa de noche",
+   "obra": "en la película, la pregunta final vuelve al robo de la casa, que es el tema de la obra",
+   "elemento": "ladron1"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 2,
+   "idea": "el contador firma un contrato",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato aparece en la mesa",
+    "el contador lo mira en la oficina",
+    "el contrato queda firmado"
+   ]
+  },
+  {
+   "frase": 10,
+   "idea": "la casa es atacada",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma roja aparece en la sala",
+    "la alarma se enciende",
+    "la casa queda en alerta"
+   ]
+  },
+  {
+   "frase": 12,
+   "idea": "la esposa le dice que lo extraña",
+   "elemento": "espejo",
+   "etapas": [
+    "el espejo aparece en el sótano",
+    "la esposa se mira en el espejo",
+    "la confesión queda en el aire"
+   ]
+  },
+  {
+   "frase": 15,
+   "idea": "el mafioso sabe dónde vive la familia",
+   "elemento": "camara_espia",
+   "etapas": [
+    "la cámara aparece en el bar",
+    "la cámara gira hacia la calle",
+    "la familia queda vigilada"
+   ]
+  },
+  {
+   "frase": 14,
+   "idea": "la pelea vuelve a ser violenta",
+   "elemento": "botellazo",
+   "etapas": [
+    "la botella aparece en el bar",
+    "la botella se levanta en la pelea",
+    "el golpe queda sin reglas"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "azul noche de la calle y del bus, ámbar cálido del bar, beige de la casa y rosa de la pulsera",
+  "lugares": [
+   "sala",
+   "calle",
+   "bus_dentro",
+   "sotano",
+   "bar"
+  ],
+  "personajes": [
+   "tu",
+   "esposa",
+   "hija",
+   "ladron1",
+   "matonA",
+   "matonB",
+   "mafioso",
+   "guardia1",
+   "guardia2",
+   "joven",
+   "amigo"
+  ],
+  "objetos": [
+   "pulsera_gato",
+   "puerta",
+   "alarma",
+   "espejo"
+  ],
+  "icono": {
+   "objeto": "pulsera_gato",
+   "frases": [
+    1,
+    4,
+    18
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "los dos ladrones entran a la casa"
+   },
+   {
+    "frase": 8,
+    "momento": "la pelea calmada en el bus"
+   },
+   {
+    "frase": 10,
+    "momento": "los hombres atacan la casa"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     7,
+     8
+    ],
+    "momento": "el bus y la pelea calmada"
+   },
+   {
+    "frases": [
+     12,
+     13
+    ],
+    "momento": "lo que dice la esposa"
+   },
+   {
+    "frases": [
+     15,
+     16
+    ],
+    "momento": "el mafioso que sabe dónde vive"
+   }
+  ],
+  "tema": "un hombre que nadie respeta descubre que proteger a su familia también es pelear",
+  "spoilers": [
+   "su pasado secreto y su trabajo de antes",
+   "la trampa en la fábrica",
+   "la pelea final con el mafioso",
+   "qué pasa con el hermano y el padre",
+   "el final de la familia"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un contador aburrido, que nadie respeta en su casa, deja que dos ladrones se vayan. Su hija pierde la pulsera; él busca a los ladrones, los encuentra y se va en silencio. En el bus, unos matones molestan a una joven y él los golpea uno por uno. El jefe de esos matones es hermano de un mafioso ruso.",
+    "Acto 2: el mafioso manda a sus hombres a atacar la casa. La familia se esconde en el sótano y él bloquea la puerta. Su esposa, en una charla tarde en la noche, le dice que lo extraña. Él responde que solo quiere proteger a su familia, aunque nadie le crea.",
+    "Acto 3 y final (uso interno, nunca en la voz): el pasado secreto sale a la luz, la familia se prepara para la pelea final y el mafioso no se rinde. Los hechos del final no se cuentan."
+   ],
+   "hitos": [
+    {
+     "hito": "dos ladrones entran a la casa y se llevan el reloj",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "el contador deja que se vayan y su familia lo desprecia",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "hito": "la hija pierde la pulsera y él sale a buscar a los ladrones",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "encuentra a los ladrones y ve que robaron por necesidad",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "golpea a los matones del bus",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "el jefe de los matones es hermano de un mafioso ruso",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "los hombres del mafioso atacan la casa",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "la esposa le dice que lo extraña",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "el mafioso sabe dónde vive la familia",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "suena el teléfono y algo cambia",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "vuelve a pelear sin reglas",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "su pasado de agente sale a la luz",
+     "acto": 2,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la trampa en la fábrica y la pelea final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Contador de oficina en la empresa de su suegro, barba corta y camisa azul; quiere paz y nadie lo toma en serio.",
+    "esposa": "Mujer de pelo largo castaño y blusa beige; se siente sola en el matrimonio y pregunta quién es él de verdad.",
+    "hija": "Niña de pelo largo oscuro y blusa rosa; su pulsera de gato es lo que se pierde.",
+    "ladron1": "Hombre de gorra oscura y chaqueta gris; entra a la casa con una pistola.",
+    "ladron2": "Mujer de pelo largo oscuro y chaqueta café; roba por necesidad y tiene un bebé.",
+    "matonA": "Hombre calvo de chaqueta negra; lidera a los matones del bus.",
+    "mafioso": "Hermano del líder de los matones; traje rojo y corbata oscura; manda a sus hombres a atacar la casa.",
+    "guardia1": "Hombre calvo de traje oscuro, lentes y corbata; trabaja para el mafioso.",
+    "guardia2": "Hombre calvo de traje oscuro y lentes; trabaja para el mafioso y ataca la casa.",
+    "matonB": "Matón de pelo rapado y camiseta café; va en el bus con su grupo, quiere imponer miedo y acaba en el suelo.",
+    "joven": "Joven de pelo suelto y blusa amarilla; va sola en el bus, asustada, y es a quien los matones molestan.",
+    "amigo": "Amigo de pelo rizado, lentes y camisa naranja; es quien pide revancha y grita emocionado al final de la reseña."
+   },
+   "palabras_spoiler": [
+    "agente",
+    "asesino",
+    "fábrica",
+    "trampa",
+    "pasado secreto",
+    "jurado"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Nobody_(2021_film)",
+    "https://www.imdb.com/title/tt7888964/plotsummary",
+    "https://arcplot.com/movies/nobody-2021",
+    "https://www.rottentomatoes.com/m/nobody_2021",
+    "https://www.moviespoilers.io/movie/nobody",
+    "https://latendencia.cl/top-10-de-netflix-chile-esta-semana-series-y-peliculas-mas-vistas"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "accion",
+    "comedia"
+   ],
+   "tono": "seco y cómico al principio, bruto en la pelea, emotivo en la familia",
+   "gancho": "giro",
+   "por_que": "la premisa se entiende en una frase: un hombre que nadie respeta derrota a una banda en un bus"
+  },
+  "ambiente": {
+   "sala": {
+    "luz": "lámpara cálida de noche",
+    "clima": "interior sencillo",
+    "color": "beige y marrón"
+   },
+   "calle": {
+    "luz": "farolas de noche",
+    "clima": "aire frío y calle vacía",
+    "color": "azul noche y amarillo"
+   },
+   "bus_dentro": {
+    "luz": "tubos de luz fría de noche",
+    "clima": "asientos vacíos y vidrios empañados",
+    "color": "azul metálico y gris"
+   },
+   "sotano": {
+    "luz": "bombilla desnuda",
+    "clima": "humedad y paredes frías",
+    "color": "gris concreto y naranja"
+   },
+   "bar": {
+    "luz": "lámparas cálidas de neón",
+    "clima": "ruido de vasos y gente",
+    "color": "ámbar y rojo"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "camisa azul de oficina y barba corta, sin saco"
+   },
+   "esposa": {
+    "ambiente": "sotano",
+    "rasgos_en_escena": "blusa beige arrugada y pelo recogido por el miedo"
+   },
+   "hija": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "blusa rosa y pulsera de gato que ya no tiene"
+   },
+   "ladron1": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "gorra oscura y chaqueta gris con pistola"
+   },
+   "matonA": {
+    "ambiente": "bus_dentro",
+    "rasgos_en_escena": "chaqueta negra y cabeza calva con golpes"
+   },
+   "mafioso": {
+    "ambiente": "bar",
+    "rasgos_en_escena": "traje rojo y corbata oscura junto a la barra"
+   },
+   "guardia1": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "traje oscuro, lentes y corbata, con la mano en la cintura en la sala"
+   },
+   "guardia2": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "traje oscuro y lentes, de pie junto a la puerta de la casa"
+   },
+   "matonB": {
+    "ambiente": "bus_dentro",
+    "rasgos_en_escena": "camiseta café con los puños apretados entre los asientos"
+   },
+   "joven": {
+    "ambiente": "bus_dentro",
+    "rasgos_en_escena": "blusa amarilla y pelo suelto, con miedo en el bus"
+   },
+   "amigo": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "camisa naranja y pantalón azul, gesto alegre"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "2 ladrones, 1 pulsera rosa y un hombre que nadie respeta.",
+   "clave": "2 LADRONES",
+   "escena": "sala noche | tu:parado+hablar:triste+miedo@-0.45, ladron1:caminar+senalar:enojo+feliz@0.9~0.5, ladron2:parado:miedo@1.4 | pulsera_gato@0.55 | general temblor",
+   "ve": {
+    "ladrones": "ladron1",
+    "pulsera": "pulsera_gato",
+    "nadie": "tu"
+   }
+  },
+  {
+   "texto": "Eres un contador aburrido, y en tu casa todos lo saben.",
+   "clave": "CONTADOR",
+   "escena": "sala dia | tu:parado+hablar:triste+neutral@-0.5, esposa:parado+senalar:enojo+triste@0.8 | contrato@0.4 | picado",
+   "ve": {
+    "contador": "tu",
+    "casa": "esposa",
+    "saben": "esposa"
+   }
+  },
+  {
+   "texto": "Juras que nunca más dejarás que se rían de ti.",
+   "clave": "NUNCA MÁS",
+   "promesa": true,
+   "escena": "sala noche | tu:pensar+senalar:decidido+enojo@-0.6, hija:parado:triste@0.45 | | contrapicado",
+   "ve": {
+    "juras": "tu",
+    "rían": "hija"
+   }
+  },
+  {
+   "texto": "Pero tu hija pierde su pulsera, y sales a buscar a los ladrones.",
+   "clave": "LA PULSERA",
+   "kicker": "EL DETONANTE",
+   "escena": "calle noche | tu:caminar+senalar:decidido+enojo@-1.2~-0.6, hija:parado:triste@0.9 | pulsera_gato@0.4 | general",
+   "ve": {
+    "pierde": "hija",
+    "pulsera": "pulsera_gato",
+    "sales": "tu",
+    "buscar": "tu"
+   }
+  },
+  {
+   "texto": "Los encuentras y descubres que robaron por necesidad, no por maldad.",
+   "clave": "POR NECESIDAD",
+   "escena": "calle noche | tu:parado+hablar:triste+sorpresa@-0.5, ladron2:parado+hablar:triste+miedo@0.6 | | general",
+   "ve": {
+    "encuentras": "ladron2",
+    "necesidad": "ladron2"
+   }
+  },
+  {
+   "texto": "Te vas en silencio, y tu esposa cree que eres un cobarde.",
+   "clave": "COBARDE",
+   "escena": "sala noche | tu:caminar+hablar:triste+neutral@-0.8~-0.4, esposa:parado+senalar:enojo+triste@0.7 | | general",
+   "ve": {
+    "vas": "tu",
+    "cobarde": "esposa"
+   }
+  },
+  {
+   "texto": "Entonces, de regreso, un bus se llena de matones que molestan a una joven.",
+   "clave": "EL BUS",
+   "kicker": "EL BUS",
+   "escena": "bus_dentro noche extras2 | tu:parado+senalar:neutral+sorpresa@-0.6, matonA:caminar+gritar:enojo@0.05~0.2, matonB:acostado+gritar:feliz@0.7, joven:parado:miedo@1.1 | | general",
+   "ve": {
+    "bus": "matonA",
+    "matones": "matonB",
+    "joven": "joven"
+   }
+  },
+  {
+   "texto": "Los golpeas uno por uno, con calma, hasta que el bus queda en silencio.",
+   "clave": "PELEA EN EL BUS",
+   "escena": "bus_dentro noche | tu:pelear:enojo@-0.4, matonA:pelear+acostado:miedo@0.4, matonB:pelear+acostado:miedo@1.0 | cartel@0.85 | lateral temblor",
+   "ve": {
+    "golpeas": "tu",
+    "calma": "tu",
+    "uno": "matonB",
+    "silencio": "matonA"
+   }
+  },
+  {
+   "texto": "Pero el jefe de esos matones es pariente de un capo ruso.",
+   "clave": "EL HERMANO",
+   "kicker": "EL PROBLEMA",
+   "escena": "bus_dentro noche | matonA:parado+senalar:enojo+feliz@0.2, matonB:parado:triste@-0.9, joven:parado:miedo@1.2 | | general",
+   "ve": {
+    "jefe": "matonA",
+    "matones": "matonB",
+    "capo": "matonA"
+   }
+  },
+  {
+   "texto": "Entonces, sus hombres atacan tu casa, y tú los enfrentas.",
+   "clave": "ATAQUE",
+   "escena": "sala noche | tu:parado+gritar:decidido+enojo@-0.5, guardia1:caminar+gritar:enojo@0.4~0.2, guardia2:caminar+pelear:enojo@1.3~0.9 | alarma@0.9 | picado temblor",
+   "ve": {
+    "atacan": "guardia1",
+    "enfrentas": "tu",
+    "casa": "alarma"
+   }
+  },
+  {
+   "texto": "Tu esposa y tu hija se esconden en el sótano, y tú enfrentas a los hombres solo.",
+   "clave": "EL SÓTANO",
+   "escena": "sotano noche | esposa:agachado+miedo@-0.12, hija:parado:miedo@-0.72, tu:parado+gritar:decidido@0.62 | puerta@0.95 | general>primer_plano",
+   "ve": {
+    "esposa": "esposa",
+    "hija": "hija",
+    "sótano": "esposa",
+    "enfrentas": "tu"
+   }
+  },
+  {
+   "texto": "Pero esa noche, tu esposa te dice que te extraña.",
+   "clave": "LA ESPOSA",
+   "escena": "sotano noche | esposa:parado+hablar:triste+sorpresa@-0.6, tu:parado+hablar:triste+miedo@0.6 | espejo@0.0 | general>primer_plano",
+   "ve": {
+    "esposa": "esposa",
+    "dice": "esposa",
+    "extraña": "tu"
+   }
+  },
+  {
+   "texto": "Tú solo quieres proteger a los tuyos, aunque nadie te crea.",
+   "clave": "PROTEGER",
+   "escena": "sotano noche | tu:parado+senalar:decidido+enojo@-0.5, esposa:parado:feliz+triste@0.8 | | general",
+   "ve": {
+    "proteger": "tu",
+    "tuyos": "esposa",
+    "nadie": "tu"
+   }
+  },
+  {
+   "texto": "Entonces vuelves a pelear, y nunca más dejarás que se rían de ti.",
+   "clave": "SIN REGLAS",
+   "estribillo": true,
+   "escena": "bar noche extras3 | tu:caminar+senalar:decidido+enojo@-1.2~-0.5, guardia1:parado:miedo@0.7, mafioso:parado+senalar:enojo@1.0 | botellazo@0.2 | medio temblor",
+   "ve": {
+    "vuelves": "tu",
+    "pelear": "tu",
+    "rían": "guardia1"
+   }
+  },
+  {
+   "texto": "Lo peor es que el mafioso ya sabe dónde vives.",
+   "clave": "EL MAFIOSO",
+   "kicker": "LO PEOR",
+   "escena": "bar noche | mafioso:hablar+senalar:enojo+feliz@-0.6, guardia1:parado:enojo@0.7 | camara_espia@0.9 | general>primer_plano",
+   "ve": {
+    "mafioso": "mafioso",
+    "sabe": "camara_espia",
+    "vive": "camara_espia"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees que los tuyos están a salvo, suena tu teléfono…",
+   "clave": "SUENA EL TELÉFONO",
+   "escena": "calle noche | tu:telefono:sorpresa+triste@-0.2, hija:parado:miedo@0.9 | | general",
+   "ve": {
+    "crees": "tu",
+    "teléfono": "tu",
+    "suena": "tu"
+   }
+  },
+  {
+   "texto": "Nadie.",
+   "titulo": true,
+   "clave": "NADIE",
+   "escena": "sala noche | tu:parado:triste@-1.1, esposa:parado:triste@1.1 | | general"
+  },
+  {
+   "texto": "¿Te quedarías callado si robaran tu pulsera?",
+   "clave": "¿CALLADO?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "sala noche | tu:pensar+senalar:neutral+sorpresa@-0.4, ladron1:caminar:miedo@0.9 | pulsera_gato@0.55 | general",
+   "ve": {
+    "callado": "tu",
+    "robaran": "ladron1",
+    "pulsera": "pulsera_gato"
+   }
+  },
+  {
+   "texto": "Envíasela al amigo que cree que nadie lo respeta.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "calle noche | amigo:hablar+gritar:feliz@-0.6, tu:parado:feliz@0.6 | | general",
+   "ve": {
+    "amigo": "amigo",
+    "cree": "amigo"
+   }
+  }
+ ]
+}
