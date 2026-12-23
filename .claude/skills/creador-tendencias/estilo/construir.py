@@ -192,11 +192,11 @@ LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatori
            "pasillo", "oficina", "sala_juntas", "sala_castigo",
            "barrio_pastel", "bano_pastel", "cuarto_pastel", "casa_modelo", "boda", "cabina_camion",
            "casa_nevada", "cielo_navidad", "taller_polo", "jugueteria", "juzgado", "bano_casa",
-           "autopista", "bus_dentro", "bus_volante", "puente_cortado", "escenario", "casino", "mansion", "oficina_lujo"}
+           "autopista", "bus_dentro", "bus_volante", "puente_cortado", "escenario", "casino", "mansion", "oficina_lujo", "cuadrilatero"}
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar", "bajar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
-PROPS = {"casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
+PROPS = {"guante", "casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "pelota", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
          "agujero_gusano", "ola", "maleta", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora", "maquina_tiempo", "maquina_88", "torre_reloj", "cara_arcilla", "jeringa",
@@ -739,6 +739,7 @@ LUGAR_REGLAS = [
     (r"\bcueva\b|monta[ñn]a|\bcima\b", ("cueva",), (), "la cueva de la montaña (lugar cueva)"),
     (r"monumento|obelisco|washington", ("monumento",), (), "el monumento (lugar monumento: el gran obelisco)"),
     (r"\bferry\b|transbordador", ("ferry",), (), "el ferry (lugar ferry)"),
+    (r"cuadril[aá]tero|\bring\b|boxeo|pelea de robots", ("cuadrilatero",), (), "el cuadrilátero de boxeo (lugar cuadrilatero)"),
     (r"desierto|dunas", ("desierto",), (), "el desierto (lugar desierto)"),
     (r"muralla|murall[oó]n", ("muralla",), (), "la muralla (lugar muralla)"),
     (r"oficina\b|despacho", ("oficina", "comisaria"), (), "la oficina (lugar oficina: alfombra verde y terminales; o comisaria: escritorio y persianas)"),

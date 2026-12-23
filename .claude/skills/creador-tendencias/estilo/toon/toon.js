@@ -723,6 +723,19 @@ const LUG = {
     const fore = R(-200, 1320, 1500, 60, "#5a3420", ol(6)) + R(-180, 1380, 1460, 500, "#3a2216", ol(6)) + R(300, 1250, 50, 70, "#d8b060", `opacity=".8" ${ol(4)}`);
     return { far: "", mid, main: pisoMadera("#3a2a20"), fore };
   },
+  cuadrilatero(op, P, r) {
+    // ring de boxeo: focos sobre la lona, cuerdas rojas, blancas y azules, y público en sombra alrededor
+    const n = op.noche;
+    let far = R(-800, -500, 2700, 2300, grad(n ? [[0, "#120c22"], [1, "#2a1a3a"]] : [[0, "#2a3656"], [1, "#56647e"]]));
+    far += Pa("M540,-420 L170,1050 L330,1050Z", "#fff6d0", 'opacity=".16"') + Pa("M540,-420 L700,1050 L910,1050Z", "#fff6d0", 'opacity=".16"');
+    let mid = "";
+    for (let i = 0; i < 34; i++) mid += Ci(-780 + i * 80 + r() * 18, 1020 + (i % 3) * 14 + r() * 10, 40 + r() * 8, n ? "#0c0a14" : "#2a2c3e", "");
+    mid += R(-800, 1085, 2700, 56, "#1a1a26") + R(-220, 680, 36, 430, "#3a3a46", ol(5)) + R(1244, 680, 36, 430, "#3a3a46", ol(5));
+    [[740, "#e6302a"], [810, "#ffffff"], [880, "#2a6ae6"]].forEach(([y, c]) => { mid += Li(-220, y, 1280, y, c, 12); });
+    const main = R(-800, PISO - 120, 2700, 620, grad([[0, n ? "#e6dcc6" : "#f2ead8"], [1, n ? "#b8a890" : "#d8ccb0"]])) + R(-800, PISO - 120, 2700, 16, "#c8102e");
+    const fore = R(-800, 1380, 2700, 200, "#2a2a34", ol(6)) + Li(-220, 1210, 1280, 1210, "#e6302a", 16);
+    return { far, mid, main, fore };
+  },
   aeropuerto(op, P, r) {
     // terminal: ventanal con aviones en la pista, pantalla de vuelos, filas de asientos y maletas
     const n = op.noche, w = mix(P.b, "#5a6470", 0.55);
@@ -1526,6 +1539,8 @@ const PROPS = {
   // mira láser del francotirador: línea roja que baja desde lo alto y un punto rojo que tiembla sobre el blanco (la amenaza invisible)
   laser: { capa: "fore", f: (x) => `<g data-a="laser" data-b="" data-v="${x}">${Li(x + 900, PISO - 1500, x, PISO - 340, "#ff2a2a", 4, 'opacity=".55"')}${Ci(x, PISO - 340, 26, "#ff2a2a", 'opacity=".35"')}${Ci(x, PISO - 340, 11, "#ff3030")}</g>` },
   // bota lanzada: sale de x (la mano de quien lanza) y sale a la altura de la mano, sube por encima de los subtítulos y cae 500 px más adelante desde el 38 % de la frase (con «+» aparece justo antes); y rebota en el piso (alguien lanza un objeto para probar algo)
+  // guante de boxeo: rojo, con la muñeca blanca y el pulgar marcado
+  guante: { capa: "main", f: (x) => G(`translate(${x},${PISO - 330}) rotate(-12) scale(1.5)`, Pa("M-70,-70 C-70,-170 70,-170 70,-70 L70,20 C70,84 40,104 -8,104 C-60,104 -70,64 -70,20Z", "#e0322a", ol(7)) + Pa("M-40,-40 C-20,-70 20,-70 40,-40", "none", 'stroke="#ff8a80" stroke-width="10" stroke-linecap="round"') + R(-62, 60, 124, 56, "#ffffff", `rx="10" ${ol(5)}`) + Ci(0, -120, 14, "#ff8a80", ol(3))) },
   bota: { capa: "main", f: (x) => `<g data-a="arco" data-b="translate(${x},${PISO - 380}) scale(1.5)" data-v="0" transform="translate(${x},${PISO - 380}) scale(1.5)">${Pa("M-30,-70 L14,-70 L14,-10 L52,4 Q62,14 56,26 L-34,26 Q-42,0 -30,-70Z", "#6a4428", ol(6))}${R(-36, 16, 96, 12, "#2a1a10", 'rx="5"')}${R(-28, -58, 40, 10, "#8a5e3a")}</g>` },
   // maleta junto al personaje
   maleta: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, R(-110, -230, 220, 200, "#8a4a2a", `rx="18" ${ol(6)}`) + R(-45, -270, 90, 44, "none", `rx="14" stroke="${OL}" stroke-width="12"`) + R(-110, -150, 220, 18, "#5a2e1a") + R(-80, -238, 20, 216, "#c89a4a") + R(60, -238, 20, 216, "#c89a4a") + Ci(-70, -14, 14, OL) + Ci(70, -14, 14, OL)) },

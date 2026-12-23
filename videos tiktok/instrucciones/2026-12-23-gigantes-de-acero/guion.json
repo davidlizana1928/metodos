@@ -1,0 +1,721 @@
+{
+ "titulo": "Gigantes de acero",
+ "anio": "2011",
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#2a3656",
+  "b": "#f2ead8",
+  "acento": "#ff6a1f"
+ },
+ "reparto": {
+  "tu": "hombre pelo=corto colorPelo=#3a2418 barba piel=#e8b890 ropa=#2a2a2a saco=#5a3a2a pantalon=#3a3a44 zapatos=#14141a",
+  "hijo": "nino pelo=corto colorPelo=#1a1210 piel=#f2c8a6 ropa=#e0a030 pantalon=#2c3a5a zapatos=#c8505a lentes",
+  "tia": "mujer pelo=largo colorPelo=#8a5a2a piel=#f2c8a6 ropa=#4a7a8a pantalon=#2c3a5a",
+  "villano": "hombre pelo=calvo colorPelo=negro lentes piel=#c88a62 saco=#1c1c24 ropa=#ffffff corbata=#8a2a2a pantalon=#1c1c24 zapatos=#0c0c10",
+  "guardia1": "hombre pelo=calvo colorPelo=negro lentes piel=#c88a62 saco=#1c1c24 ropa=#ffffff corbata=#1c1c24 pantalon=#1c1c24 zapatos=#0c0c10",
+  "guardia2": "hombre pelo=calvo colorPelo=negro lentes piel=#a86e48 saco=#1c1c24 ropa=#ffffff corbata=#1c1c24 pantalon=#1c1c24 zapatos=#0c0c10",
+  "amigo": "hombre pelo=rizado colorPelo=negro piel=#a86e48 ropa=#ff8a3a lentes pantalon=#3a5a8a zapatos=#ffffff",
+  "robot_viejo": "hombre robot piel=#8a7a6a ropa=#5a6a7a pantalon=#3a4a5a zapatos=#2a2a2a brillo=#5ad8ff armadura=#7a8898 reactor=#5ad8ff",
+  "robotA": "hombre robot piel=#c8102e ropa=#2a2a34 pantalon=#2a2f38 zapatos=#1c1c24 brillo=#ff4a3a armadura=#3a3a46 reactor=#ff4a3a",
+  "rival": "hombre robot piel=#4ac8a0 ropa=#1c1c24 pantalon=#2a2f38 zapatos=#1c1c24 brillo=#4affc8 armadura=#1c1c24 reactor=#4affc8",
+  "campeon": "hombre robot piel=#e8c84a ropa=#1c1c24 pantalon=#14141a zapatos=#0c0c10 brillo=#ffd23f armadura=#1c1c24 reactor=#ffd23f",
+  "invicto": "hombre robot piel=#2a2a34 ropa=#c8102e pantalon=#0c0c10 zapatos=#0c0c10 brillo=#ff4a3a armadura=#3a3a46 reactor=#ff4a3a"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el hijo y el robot de basura"
+  },
+  {
+   "desde": 3,
+   "nombre": "la deuda y la pelea perdida"
+  },
+  {
+   "desde": 5,
+   "nombre": "el hijo a cargo"
+  },
+  {
+   "desde": 8,
+   "nombre": "el robot viejo"
+  },
+  {
+   "desde": 11,
+   "nombre": "la liga y el campeón nacional"
+  },
+  {
+   "desde": 13,
+   "nombre": "el reto al invicto"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la pelea no tiene un reloj verificado en las fuentes"
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "un robot de basura en el ring frente a su rival",
+   "obra": "el robot viejo de chatarra se planta en el ring frente a su rival",
+   "elemento": "robot_viejo"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "un hombre con deuda en un bar, frente a quien le presta",
+   "obra": "el protagonista con traje gris conversa en la barra con el villano",
+   "elemento": "villano"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "el robot cae en la feria mientras el dueño grita",
+   "obra": "el robot de la feria cae al suelo y su dueño grita",
+   "elemento": "robotA"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "el protagonista pensando, con su gigante en la sala",
+   "obra": "el protagonista piensa en la sala junto a su robot viejo",
+   "elemento": "guante"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "el hijo triste en la sala, a cargo del adulto",
+   "obra": "el niño triste en la sala, a cargo del protagonista adulto",
+   "elemento": "hijo"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "la tía hablando con el protagonista en la sala",
+   "obra": "la tía habla con el protagonista en la sala de la casa",
+   "elemento": "dinero"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "el dinero y el robot caído en el ring",
+   "obra": "el dinero pasa de mano y el robot cae en el ring",
+   "elemento": "robotA"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "el niño entre la chatarra del basurero y un robot viejo",
+   "obra": "el niño entre la chatarra del basurero junto al robot viejo",
+   "elemento": "robot_viejo"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "el niño y el robot viejo hacen el mismo gesto",
+   "obra": "el niño y el robot viejo hacen el mismo gesto en el desierto",
+   "elemento": "robot_viejo"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "dos robots en el ring y uno que gana",
+   "obra": "dos robots en el ring y el robot viejo gana la pelea",
+   "elemento": "rival"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el campeón nacional de pie frente al protagonista",
+   "obra": "el campeón nacional de pie frente al protagonista en la liga",
+   "elemento": "campeon"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "el campeón cayendo tras el golpe del robot",
+   "obra": "el campeón cae al suelo tras el golpe del robot",
+   "elemento": "campeon"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el hijo frente al invicto",
+   "obra": "el hijo se planta frente al campeón invicto del mundo",
+   "elemento": "invicto"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "dos guardias rodeando al protagonista en la calle",
+   "obra": "dos secuaces rodean al protagonista en la calle de noche",
+   "elemento": "guardia1"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "el hijo hablando con el protagonista en la sala",
+   "obra": "el hijo habla con el protagonista en la sala de noche",
+   "elemento": "hijo"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "el robot viejo caminando al ring junto al protagonista",
+   "obra": "el robot viejo entra al ring junto al protagonista",
+   "elemento": "robot_viejo"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "el campeón invicto mirando desde su esquina",
+   "obra": "el campeón invicto mira desde su esquina cuando suena la campana",
+   "elemento": "invicto"
+  },
+  {
+   "frases": [
+    19
+   ],
+   "que": "el protagonista pensando frente al robot",
+   "obra": "el protagonista piensa frente al robot viejo en el ring de noche",
+   "elemento": "robot_viejo"
+  },
+  {
+   "frases": [
+    20
+   ],
+   "que": "un amigo gritando emocionado en el ring",
+   "obra": "un amigo grita emocionado en el ring junto al robot viejo",
+   "elemento": "amigo"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 2,
+   "idea": "la deuda que firmas crece",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato aparece sobre la barra",
+    "el villano señala la firma",
+    "la deuda queda firmada"
+   ]
+  },
+  {
+   "frase": 3,
+   "idea": "la deuda sube en la balanza",
+   "elemento": "balanza",
+   "etapas": [
+    "la balanza marca la deuda",
+    "el peso sube al lado de la deuda",
+    "la deuda queda más pesada"
+   ]
+  },
+  {
+   "frase": 9,
+   "idea": "el robot copia cada gesto",
+   "elemento": "espejo",
+   "etapas": [
+    "el niño levanta el brazo",
+    "el espejo lo refleja",
+    "el robot repite el mismo gesto"
+   ]
+  },
+  {
+   "frase": 6,
+   "idea": "un verano comprado",
+   "elemento": "calendario",
+   "etapas": [
+    "el calendario muestra el verano",
+    "los días se marcan uno a uno",
+    "el verano queda comprado"
+   ]
+  },
+  {
+   "frase": 14,
+   "idea": "la deuda cobrada a la fuerza",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato aparece en la calle",
+    "los secuaces señalan la firma",
+    "la deuda queda cobrada"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "gris de acero y naranja de la lona: desierto polvoriento de día, bar cálido de noche, ring con focos blancos y cuerdas rojas, azul y blanco",
+  "lugares": [
+   "desierto",
+   "bar",
+   "sala",
+   "cuadrilatero",
+   "calle"
+  ],
+  "personajes": [
+   "tu",
+   "hijo",
+   "villano",
+   "robot_viejo",
+   "campeon",
+   "invicto"
+  ],
+  "objetos": [
+   "guante",
+   "dinero"
+  ],
+  "icono": {
+   "objeto": "guante",
+   "frases": [
+    1,
+    4,
+    16
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 3,
+    "momento": "la primera pelea perdida con el robot rojo"
+   },
+   {
+    "frase": 9,
+    "momento": "el niño y el robot copian el mismo gesto"
+   },
+   {
+    "frase": 12,
+    "momento": "el golpe tardío que gana la pelea"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     8,
+     9
+    ],
+    "momento": "el robot viejo y su copia"
+   },
+   {
+    "frases": [
+     12,
+     13
+    ],
+    "momento": "el golpe tardío y el reto al invicto"
+   },
+   {
+    "frases": [
+     16,
+     17
+    ],
+    "momento": "la pelea final y la esquina del campeón"
+   }
+  ],
+  "tema": "ser padre también es pelear por alguien, aunque nadie crea que puedes ganar",
+  "spoilers": [
+   "resultado de la pelea final",
+   "el jurado y el título de pueblo",
+   "qué le pasa al campeón invicto",
+   "el destino del villano",
+   "el final de la familia"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un ex boxeador sin dinero pierde su robot, debe dinero a un hombre del negocio y se queda a cargo de su hijo de 11 años por un verano, a cambio de dinero. Compra un robot que se destruye en minutos; su hijo halla un robot viejo en el desierto, lo restaura y le enseña a copiar movimientos.",
+    "Acto 2: la liga oficial los invita a pelear contra el campeón nacional. El protagonista nota un retraso en su derecha y gana por nocaut. Su hijo toma el micrófono y reta al campeón invicto del mundo. Después lo asaltan y pierde el dinero; devuelve al niño con su tía, y él le responde que solo quería que pelearan juntos.",
+    "Acto 3 y final (uso interno, nunca en la voz): la pelea final con el invicto se decide por jurado; el robot viejo queda con el apodo de campeón del pueblo. Hay consecuencias para el villano y para el campeón, que no se cuentan."
+   ],
+   "hitos": [
+    {
+     "hito": "pierde su robot y debe dinero",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "se queda a cargo de su hijo de 11 años",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "compra un robot que se destruye",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "halla y restaura el robot viejo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      8,
+      9
+     ]
+    },
+    {
+     "hito": "el viejo gana y entra a la liga",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "gana por nocaut tras notar el retraso",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "el hijo reta al campeón invicto",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "lo asaltan y pierde el dinero",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "la pelea final con el invicto",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      17
+     ]
+    },
+    {
+     "hito": "resultado de la pelea y el jurado",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "qué pasa con el villano",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Ex boxeador sin dinero, de barba corta y chaqueta marrón; vive con lo justo y se mete en deudas.",
+    "hijo": "Niño de 11 años, pelo corto y camiseta blanca; no conoce a su padre y aprende rápido.",
+    "tia": "Tía de pelo largo castaño y blusa azul; quiere quedarse con el niño.",
+    "villano": "Hombre del negocio de traje oscuro y corbata roja; le presta dinero a quien se endeuda.",
+    "robot_viejo": "Gigante de entrenamiento, óxido naranja y brillo azul; copia los movimientos del que lo maneja.",
+    "campeon": "Robot campeón nacional de la liga, dorado con brillo amarillo, que cree que nadie puede vencerlo bajo los focos del ring.",
+    "invicto": "Robot campeón del mundo, negro y rojo, con brillo rojo; nunca ha perdido."
+   },
+   "palabras_spoiler": [
+    "jurado",
+    "título de pueblo",
+    "esquina del campeón",
+    "el final de la familia"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Real_Steel",
+    "https://www.imdb.com/title/tt0433035/plotsummary/",
+    "https://latendencia.cl/top-10-de-netflix-chile-esta-semana-series-y-peliculas-mas-vistas",
+    "https://flixpatrol.com/top10/netflix/chile/2026-12-19"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia_ficcion",
+    "accion"
+   ],
+   "tono": "bruto y cómico al principio, emotivo al final",
+   "gancho": "valor",
+   "por_que": "la premisa se entiende en una frase: robots pelean en lugar de humanos, y el corazón es padre e hijo"
+  },
+  "ambiente": {
+   "desierto": {
+    "luz": "sol fuerte de tarde",
+    "clima": "polvo y calor",
+    "color": "naranja tierra y gris de óxido"
+   },
+   "bar": {
+    "luz": "lámparas cálidas de neón",
+    "clima": "ruido de vasos y gente",
+    "color": "ámbar y rojo"
+   },
+   "sala": {
+    "luz": "luz de lámpara",
+    "clima": "interior sencillo",
+    "color": "beige y marrón"
+   },
+   "cuadrilatero": {
+    "luz": "focos blancos sobre la lona",
+    "clima": "público en sombra y cuerdas tensas",
+    "color": "rojo, blanco y azul"
+   },
+   "calle": {
+    "luz": "farolas de noche",
+    "clima": "aire frío y calle vacía",
+    "color": "azul noche y amarillo"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "cuadrilatero",
+    "rasgos_en_escena": "chaqueta marrón y vendas en las manos dentro del ring"
+   },
+   "hijo": {
+    "ambiente": "desierto",
+    "rasgos_en_escena": "camiseta blanca cubierta de polvo en el desierto"
+   },
+   "villano": {
+    "ambiente": "bar",
+    "rasgos_en_escena": "traje oscuro y corbata roja junto a la barra"
+   },
+   "robot_viejo": {
+    "ambiente": "desierto",
+    "rasgos_en_escena": "óxido naranja sobre el metal gris entre la chatarra"
+   },
+   "campeon": {
+    "ambiente": "cuadrilatero",
+    "rasgos_en_escena": "brillo amarillo bajo los focos del ring"
+   },
+   "invicto": {
+    "ambiente": "cuadrilatero",
+    "rasgos_en_escena": "cuerpo negro con franja roja bajo los focos"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "11 años de un hijo que no conoces, y un robot de basura que nadie quiere.",
+   "clave": "11 AÑOS",
+   "escena": "cuadrilatero dia | hijo:parado+senalar:feliz+sorpresa@-0.95, robot_viejo:pelear+senalar:feliz@0.05, rival:pelear+acostado:miedo@0.8 | guante@-0.05 | general temblor",
+   "ve": {
+    "hijo": "hijo",
+    "robot": "robot_viejo",
+    "basura": "robot_viejo"
+   }
+  },
+  {
+   "texto": "Eres un ex boxeador sin dinero, y debes una deuda que no puedes pagar.",
+   "clave": "EX BOXEADOR",
+   "escena": "bar noche | tu:parado+hablar:triste+miedo@-0.62, villano:parado+senalar:enojo+feliz@0.62 | contrato@0.42, dinero@-0.3 | general",
+   "ve": {
+    "deuda": "contrato",
+    "debes": "tu",
+    "boxeador": "tu",
+    "pagar": "contrato"
+   }
+  },
+  {
+   "texto": "Pero tu máquina cae en la feria, y la deuda crece.",
+   "clave": "CAE EN LA FERIA",
+   "escena": "calle dia | tu:caminar+gritar:miedo+enojo@-1.3~-0.7, villano:caminar+hablar:feliz@1.3~0.8, robotA:acostado:miedo@0.15 | balanza@0.5 | general temblor",
+   "ve": {
+    "cae": "robotA",
+    "deuda": "balanza"
+   }
+  },
+  {
+   "texto": "Juras volver a pelear, aunque sea con un robot de basura.",
+   "clave": "VOLVER A PELEAR",
+   "promesa": true,
+   "escena": "sala noche | tu:pensar+senalar:decidido+enojo@-0.7, robot_viejo:parado:neutral@0.5 | guante@-0.1 | general",
+   "ve": {
+    "juras": "tu",
+    "pelear": "guante",
+    "robot": "robot_viejo"
+   }
+  },
+  {
+   "texto": "El problema: tu ex murió, y su hijo de 11 años queda a tu cargo.",
+   "clave": "TU HIJO",
+   "kicker": "EL PROBLEMA",
+   "escena": "sala tarde | tu:parado+sorpresa:triste+sorpresa@-0.62, hijo:parado:triste+neutral@0.62 | | general",
+   "ve": {
+    "ex": "tu",
+    "hijo": "hijo",
+    "cargo": "hijo"
+   }
+  },
+  {
+   "texto": "Su tía quiere quedárselo, pero aceptas dinero por un verano con él.",
+   "clave": "UN VERANO",
+   "escena": "sala dia | tia:parado+hablar:enojo+neutral@-0.45, tu:parado+senalar:neutral+triste@0.5 | calendario@0.2, dinero@-0.3 | general",
+   "ve": {
+    "tía": "tia",
+    "verano": "calendario"
+   }
+  },
+  {
+   "texto": "Con ese pago compras un gigante famoso, pero lo destruyen en minutos.",
+   "clave": "ROBOT DESTRUIDO",
+   "escena": "cuadrilatero dia extras2 | tu:parado+senalar:neutral+sorpresa@-0.62, robotA:pelear+acostado:miedo@0.5 | dinero@-0.2 | general",
+   "ve": {
+    "compras": "tu",
+    "gigante": "robotA",
+    "destruyen": "robotA"
+   }
+  },
+  {
+   "texto": "Entonces, en un basurero, tu hijo baja por un pozo y halla un gigante viejo.",
+   "clave": "UN GIGANTE VIEJO",
+   "kicker": "EL DETONANTE",
+   "escena": "desierto dia | hijo:caminar+sorpresa:neutral+sorpresa@-0.6~0.1, robot_viejo:parado:neutral@0.7 | | general>primer_plano",
+   "ve": {
+    "pozo": "hijo",
+    "gigante": "robot_viejo",
+    "hijo": "hijo"
+   }
+  },
+  {
+   "texto": "Lo restaura, y nadie sabe que ese gigante copia cada gesto del que lo controla.",
+   "clave": "COPIA CADA GESTO",
+   "escena": "desierto dia | hijo:parado+senalar:feliz+sorpresa@-0.5, robot_viejo:parado+senalar:neutral+feliz@0.5 | espejo@0.0 | general>primer_plano",
+   "ve": {
+    "restaura": "robot_viejo",
+    "copia": "robot_viejo",
+    "gesto": "hijo",
+    "controla": "hijo"
+   }
+  },
+  {
+   "texto": "Tu hijo lo pone a boxear en el ring contra otro gigante, y el viejo gana.",
+   "clave": "EL VIEJO GANA",
+   "escena": "cuadrilatero dia | hijo:caminar+senalar:feliz+sorpresa@-1.3~-0.7, robot_viejo:caminar+pelear:feliz@1.3~-0.2, rival:pelear+acostado:miedo@0.95 | | general temblor",
+   "ve": {
+    "hijo": "hijo",
+    "gigante": "rival",
+    "viejo": "robot_viejo",
+    "gana": "robot_viejo"
+   }
+  },
+  {
+   "texto": "Por eso la liga los invita: el campeón nacional es el rival.",
+   "clave": "CAMPEÓN NACIONAL",
+   "kicker": "LA LIGA",
+   "escena": "cuadrilatero dia extras3 | tu:hablar+senalar:decidido+sorpresa@-0.45, campeon:parado:feliz@0.62 | | general",
+   "ve": {
+    "liga": "campeon",
+    "invita": "tu",
+    "campeón": "campeon",
+    "rival": "campeon"
+   }
+  },
+  {
+   "texto": "Notas un retraso en la derecha del campeón, y ganas la pelea.",
+   "clave": "RETRASO EN LA DERECHA",
+   "escena": "cuadrilatero dia | tu:gritar+senalar:feliz+sorpresa@-0.7, campeon:pelear+acostado:miedo@0.55 | cartel@0.92 | general temblor",
+   "ve": {
+    "retraso": "campeon",
+    "derecha": "campeon",
+    "ganas": "tu"
+   }
+  },
+  {
+   "texto": "Lo peor: tu hijo reta al campeón invicto del mundo, delante de todos.",
+   "clave": "RETA AL INVICTO",
+   "kicker": "LO PEOR",
+   "escena": "cuadrilatero dia | hijo:caminar+senalar:feliz+sorpresa@-1.3~-0.62, invicto:caminar+parado:feliz@1.3~0.62 | | general>primer_plano",
+   "ve": {
+    "reta": "hijo",
+    "invicto": "invicto",
+    "campeón": "invicto",
+    "mundo": "invicto"
+   }
+  },
+  {
+   "texto": "Pero después el hombre de la deuda te asalta con dos secuaces.",
+   "clave": "TE ASALTAN",
+   "escena": "calle noche extras2 | villano:parado+senalar:enojo+feliz@-0.5, tu:parado+miedo:triste+enojo@0.22, guardia1:caminar+senalar:enojo@0.95<, guardia2:caminar+senalar:enojo@1.5< | contrato@0.42 | general temblor",
+   "ve": {
+    "asalta": "guardia1",
+    "secuaces": "guardia2",
+    "deuda": "villano"
+   }
+  },
+  {
+   "texto": "Tu hijo te dice que solo quería que lucharas por él.",
+   "clave": "PELEA POR ÉL",
+   "escena": "sala noche | tu:parado:triste+sorpresa@-0.62, hijo:hablar:triste+neutral@0.85 | | general",
+   "ve": {
+    "hijo": "hijo",
+    "lucharas": "tu",
+    "él": "hijo"
+   }
+  },
+  {
+   "texto": "Así que vuelves a pelear: el gigante de basura sube al ring contra el invicto.",
+   "clave": "AL RING",
+   "estribillo": true,
+   "escena": "cuadrilatero noche | tu:caminar+senalar:decidido+sorpresa@-1.3~-0.55, robot_viejo:caminar+senalar:feliz+sorpresa@-0.9~0.1, invicto:parado+senalar:enojo@0.95 | guante@0.2 | general temblor",
+   "ve": {
+    "vuelves": "tu",
+    "gigante": "robot_viejo",
+    "invicto": "invicto"
+   }
+  },
+  {
+   "texto": "Y justo cuando suena la campana, el invicto te mira…",
+   "clave": "SUENA LA CAMPANA",
+   "escena": "cuadrilatero noche | tu:parado+senalar:decidido+enojo@-0.55, invicto:parado+senalar:enojo+feliz@0.55 | | general",
+   "ve": {
+    "campana": "invicto",
+    "mira": "invicto"
+   }
+  },
+  {
+   "texto": "Se trata de Gigantes de acero.",
+   "titulo": true,
+   "clave": "GIGANTES DE ACERO",
+   "escena": "cuadrilatero noche | tu:parado:sorpresa@-1.1, robot_viejo:parado:neutral@1.1 | | general"
+  },
+  {
+   "texto": "Si fueras tú, ¿pelearías?",
+   "clave": "¿PELEARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "cuadrilatero noche | tu:pensar+senalar:neutral+sorpresa@-0.4, hijo:parado:triste@0.85, robot_viejo:parado:neutral@1.25 | guante@0.3 | general",
+   "ve": {
+    "fueras": "tu",
+    "pelearías": "tu"
+   }
+  },
+  {
+   "texto": "Envíasela al amigo que pide revancha.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "cuadrilatero noche extras2 | amigo:hablar+gritar:feliz@-0.62, robot_viejo:parado:feliz@0.5 | guante@0.2 | general",
+   "ve": {
+    "pide": "amigo",
+    "revancha": "guante"
+   }
+  }
+ ]
+}
