@@ -176,7 +176,8 @@ Hoja del MP4 final (un cuadro cada 2 s, 69 s, 1080x1920, h264 + aac): revisada.
 - **Título de YouTube Shorts (fórmula vigente, prueba de blow-up hasta 22-12-2026; el usuario decide si sigue):** «¿Revivirías ocho minutos sin parar? | Código fuente (2011)» (pregunta de 5 palabras, título con año).
 - **Primera línea de TikTok** (`yt-package/title.py`, 8 candidatas): **«Código fuente (2011): ¿qué harías con 8 minutos y una bomba?»** (84/100, 60 caracteres). Las otras con 80: «Cada 8 minutos, un soldado muere en un tren y vuelve a empezar.» y «¿Revivirías ocho minutos sin parar? | Código fuente (2011)».
 - **Portada:** CÓDIGO FUENTE, tomada a los 62,7 s de la tarjeta del título (`portada.jpg`). La tarjeta empieza a los 61,7 s.
-- **Descripción:** «Código fuente (2011): un soldado revive ocho minutos de un tren, una y otra vez, hasta encontrar al bombardero. Reseña sin spoilers.» (con «películas recomendadas» en las dos primeras líneas).
+- **Descripción:** «Películas recomendadas: Código fuente (2011), un soldado revive ocho minutos de un tren, una y otra vez, hasta encontrar al bombardero.
+Reseña sin spoilers.»
 - **Hashtags:** #fyp #codigofuente #movies #recommendations #cienciaficcion
 - **Comentario fijado (3 versiones; se elige la de respuesta más fácil):** «¿Vivirías ocho minutos una y otra vez para salvar a todos? ¿Sí o no?» + «En mi perfil hay otra de ciencia ficción con una regla todavía peor.»
 
