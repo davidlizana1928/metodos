@@ -1,0 +1,749 @@
+{
+ "titulo": "Geostorm",
+ "anio": "2017",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#0f1a2e",
+  "b": "#e6ecf2",
+  "acento": "#ffb020"
+ },
+ "reparto": {
+  "ingeniero": "hombre pelo=revuelto colorPelo=#3a2a1e barba piel=#c08a60 chaqueta=#2a3a4a ropa=#2a3a4a pantalon=#2a2a2a zapatos=#0c0c10",
+  "hermano": "hombre pelo=corto lentes piel=#e8b890 saco=#4a4a4a ropa=#4a4a4a pantalon=#2a2a2a zapatos=#14141a",
+  "secretario": "hombre pelo=canoso lentes piel=#d8a878 saco=#1c1c24 corbata=#8a1c1c pantalon=#1c1c24 zapatos=#0c0c10",
+  "presidente": "hombre pelo=gris barba piel=#c88a62 saco=#2a3a6a ropa=#ffffff pantalon=#1c2a4a zapatos=#0c0c10",
+  "agente": "mujer pelo=largo colorPelo=#6a3a22 piel=#f2c8a6 ropa=#2a2a2a placa pantalon=#2a2a2a zapatos=#14141a",
+  "colega": "hombre pelo=rizado piel=#8a5a3a barba ropa=#c8a060 pantalon=#2a2a2a zapatos=#0c0c10",
+  "comandante": "mujer pelo=corto lentes piel=#e8b890 ropa=#ffffff saco=#3a4a5a pantalon=#2a2a2a zapatos=#14141a",
+  "amigo": "hombre pelo=corto colorPelo=rubio piel=#f2c8a6 lentes ropa=#ff8a3a pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "una red de satélites controla el clima"
+  },
+  {
+   "desde": 5,
+   "nombre": "la aldea congelada"
+  },
+  {
+   "desde": 9,
+   "nombre": "la geotormenta amenaza el planeta"
+  },
+  {
+   "desde": 10,
+   "nombre": "el secretario intenta matar al hermano"
+  },
+  {
+   "desde": 12,
+   "nombre": "el secuestro del presidente"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la película no fija una cuenta regresiva en pantalla"
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "el cohete lanza un satélite sobre la Tierra",
+   "obra": "en la película, una red de satélites controla el clima de todo el planeta",
+   "elemento": "cohete"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "funcionarios reunidos en el capitolio",
+   "obra": "en la película, una coalición internacional encarga el sistema tras los desastres",
+   "elemento": "capitolio"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "el hermano activa el sistema y las nubes del tifón se desvían",
+   "obra": "en la película, el sistema neutraliza un tifón sobre Shanghái",
+   "elemento": "tierra"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "el ingeniero castigado y su hermano que lo reemplaza",
+   "obra": "en la película, el ingeniero es reprendido y su hermano ocupa su lugar",
+   "elemento": "hermano"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "el agente frente al desierto",
+   "obra": "en la película, un equipo de la ONU encuentra una aldea congelada en el desierto",
+   "elemento": "agente"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "el colega cae en un accidente en la estación espacial",
+   "obra": "en la película, un ingeniero que copiaba datos muere en un accidente en la estación",
+   "elemento": "colega"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "el virus borra la pantalla de los accesos",
+   "obra": "en la película, un virus borra los accesos y los satélites comienzan a fallar",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "el hermano descubre el proyecto junto a la agente",
+   "obra": "en la película, el hermano descubre que el proyecto Zeus crea tormentas",
+   "elemento": "agente"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "la geotormenta sobre el planeta visto desde la ciudad",
+   "obra": "en la película, una geotormenta amenaza con arrasar el planeta",
+   "elemento": "tierra"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "el secretario de Estado mira al hermano con enojo",
+   "obra": "en la película, el secretario de Estado intenta matar al hermano",
+   "elemento": "secretario"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el presidente con el código frente a la pantalla",
+   "obra": "en la película, solo el presidente tiene el código para apagar el sistema",
+   "elemento": "presidente"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "el hermano y la agente se llevan al presidente",
+   "obra": "en la película, el hermano y la agente secuestran al presidente en un estadio",
+   "elemento": "presidente"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el estadio se incendia durante la tormenta",
+   "obra": "en la película, escapan del estadio justo antes de que una tormenta lo destruya",
+   "elemento": "incendio"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el secretario confiesa frente al hermano y la agente",
+   "obra": "en la película, el secretario confiesa que quiere eliminar a los sucesores",
+   "elemento": "secretario"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "el hermano frente al comandante en la nave",
+   "obra": "en la película, el hermano debe detener el sistema antes del desastre",
+   "elemento": "comandante"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "la nave con alarma roja y el comandante",
+   "obra": "en la película, el sistema vuelve a fallar justo cuando parecía controlado",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    18
+   ],
+   "que": "el hermano piensa con el planeta detrás",
+   "obra": "en la película, la tormenta vuelve a plantear la pregunta de confiar en la técnica",
+   "elemento": "tierra"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 2,
+   "idea": "la coalición aprueba el sistema",
+   "elemento": "votos",
+   "etapas": [
+    "los votos se cuentan en el capitolio",
+    "la coalición aprueba el sistema",
+    "el sistema queda encargado"
+   ]
+  },
+  {
+   "frase": 4,
+   "idea": "el hermano ocupa el puesto",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato aparece en la oficina",
+    "el hermano lo firma",
+    "el puesto queda asignado"
+   ]
+  },
+  {
+   "frase": 7,
+   "idea": "el virus borra los accesos",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma roja aparece en la nave",
+    "el virus borra los accesos",
+    "los satélites empiezan a fallar"
+   ]
+  },
+  {
+   "frase": 16,
+   "idea": "el sistema vuelve a fallar",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma roja aparece en la nave",
+    "la alarma suena otra vez",
+    "la nave queda en silencio"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "azul noche de la estación y de la tormenta, con ámbar de alarma",
+  "lugares": [
+   "espacio",
+   "nave",
+   "oficina",
+   "capitolio",
+   "ciudad",
+   "desierto",
+   "arena",
+   "sala"
+  ],
+  "personajes": [
+   "ingeniero",
+   "hermano",
+   "secretario",
+   "presidente",
+   "agente",
+   "colega",
+   "comandante",
+   "amigo"
+  ],
+  "objetos": [
+   "cohete",
+   "tierra",
+   "pantalla",
+   "nubes",
+   "alarma"
+  ],
+  "icono": {
+   "objeto": "tierra",
+   "frases": [
+    1,
+    9,
+    15
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "una red de satélites controla el clima"
+   },
+   {
+    "frase": 5,
+    "momento": "la aldea congelada"
+   },
+   {
+    "frase": 12,
+    "momento": "el secuestro del presidente"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "la red de satélites y su encargo"
+   },
+   {
+    "frases": [
+     9,
+     10
+    ],
+    "momento": "la geotormenta y el secretario"
+   },
+   {
+    "frases": [
+     14,
+     15
+    ],
+    "momento": "la confesión y el deber de detenerlo"
+   }
+  ],
+  "tema": "una tecnología que controla el clima puede volverse un arma en manos de quien la maneja",
+  "spoilers": [
+   "el código que no detiene la autodestrucción",
+   "la nave de rescate que escapa de la estación",
+   "el final de la estación y el ingeniero que queda dentro",
+   "la revelación del traidor de la estación"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: tras desastres naturales, una coalición encarga un sistema de satélites que controla el clima; un ingeniero lo enciende sin permiso, lo castigan y su hermano ocupa su puesto.",
+    "Acto 2: en una aldea congelada un ingeniero muere en un accidente, un virus borra los accesos y el hermano descubre el proyecto Zeus, que crea tormentas; el secretario de Estado trata de matarlo y es el responsable.",
+    "Acto 3 y final (uso interno, nunca en la voz): el sistema intenta autodestruirse, el código del presidente no basta, la estación se evacúa y el ingeniero reinicia el sistema con ayuda de la comandante; el final no se cuenta."
+   ],
+   "hitos": [
+    {
+     "hito": "una red de satélites controla el clima de la Tierra",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "una coalición encarga el sistema tras los desastres",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "el ingeniero enciende el sistema y desvía un tifón sobre Shanghái",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "el ingeniero es castigado y su hermano lo reemplaza",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "un equipo encuentra una aldea congelada en el desierto",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "un ingeniero que copiaba datos muere en un accidente",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "un virus borra los accesos y los satélites fallan",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "el proyecto Zeus crea tormentas a propósito",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "la geotormenta amenaza con arrasar el planeta",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "el secretario de Estado intenta matar al hermano",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "solo el presidente tiene el código",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "el hermano y la agente secuestran al presidente",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "el secretario confiesa que quiere eliminar a sus sucesores",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el sistema vuelve a fallar justo cuando parecía controlado",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "el código no detiene la autodestrucción",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la nave de rescate y el final",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "ingeniero": "Ingeniero jefe del sistema de satélites; barba, pelo revuelto y chaqueta azul grisácea; lo enciende sin permiso y lo castigan.",
+    "hermano": "Hermano del ingeniero, de pelo corto y lentes; ocupa su puesto y descubre el proyecto Zeus.",
+    "secretario": "Secretario de Estado, de pelo canoso, lentes y saco oscuro con corbata roja; es el responsable del plan.",
+    "presidente": "Presidente de Estados Unidos, de pelo gris y saco azul marino; tiene el código del sistema.",
+    "agente": "Agente del Servicio Secreto, de pelo largo castaño y placa; ayuda al hermano a secuestrar al presidente.",
+    "colega": "Ingeniero que copiaba datos del sistema; barba, pelo rizado y camisa color arena; muere en un accidente.",
+    "comandante": "Comandante de la estación espacial, de pelo corto y saco azul grisáceo; reinicia el sistema con el ingeniero.",
+    "amigo": "Amigo de pelo corto rubio, lentes y camisa naranja; el destinatario de la invitación final."
+   },
+   "palabras_spoiler": [
+    "autodestrucción",
+    "nave de rescate",
+    "código de autodestrucción",
+    "línea alterna"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Geostorm",
+    "https://m.imdb.com/title/tt1981128/plotsummary",
+    "https://www.sportskeeda.com/us/movies/geostorm-ending-explained-does-jake-survive",
+    "https://www.looper.com/1283979/geostorm-who-is-leonard-dekkom-and-his-evil-plan-explained",
+    "https://tvtropes.org/pmwiki/pmwiki.php/Film/GeoStorm"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia ficción",
+    "suspenso"
+   ],
+   "tono": "catastrófico y tenso, con tormentas que avanzan sobre el planeta",
+   "gancho": "giro",
+   "por_que": "la premisa se entiende en una frase: un sistema que controla el clima se vuelve un arma"
+  },
+  "ambiente": {
+   "espacio": {
+    "luz": "oscuridad con la Tierra iluminada debajo",
+    "clima": "silencio de órbita",
+    "color": "azul profundo y blanco"
+   },
+   "nave": {
+    "luz": "tubos blancos y alarmas rojas",
+    "clima": "metal frío y estrecho",
+    "color": "gris y ámbar"
+   },
+   "oficina": {
+    "luz": "pantallas azules de noche",
+    "clima": "aire acondicionado de oficina",
+    "color": "gris y azul"
+   },
+   "capitolio": {
+    "luz": "luz cálida de día",
+    "clima": "cielo despejado",
+    "color": "blanco y beige"
+   },
+   "ciudad": {
+    "luz": "nubes oscuras y luz de tormenta",
+    "clima": "lluvia y viento",
+    "color": "gris y verde oscuro"
+   },
+   "desierto": {
+    "luz": "sol pálido de día",
+    "clima": "frío y hielo sobre la arena",
+    "color": "ocre y blanco"
+   },
+   "aldea": {
+    "luz": "luz azul pálida",
+    "clima": "nieve sobre las casas",
+    "color": "blanco y azul"
+   },
+   "arena": {
+    "luz": "reflectores de noche",
+    "clima": "viento y lluvia",
+    "color": "verde y negro"
+   },
+   "sala": {
+    "luz": "lámpara cálida de noche",
+    "clima": "interior sencillo",
+    "color": "beige y marrón"
+   }
+  },
+  "caracterizacion": {
+   "ingeniero": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "chaqueta azul grisácea, barba y pelo revuelto; en la nave lleva la misma chaqueta"
+   },
+   "hermano": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "lentes y ropa gris; en la oficina conserva el mismo look sobrio"
+   },
+   "secretario": {
+    "ambiente": "capitolio",
+    "rasgos_en_escena": "saco oscuro y corbata roja; en el capitolio mantiene su traje y su tono serio"
+   },
+   "presidente": {
+    "ambiente": "capitolio",
+    "rasgos_en_escena": "saco azul marino; en el capitolio mantiene su traje y su porte sereno"
+   },
+   "agente": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "placa y pelo largo castaño; en la oficina sigue con la placa visible"
+   },
+   "colega": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "camisa color arena y barba; en la nave su ropa se ve gastada y sin chaqueta"
+   },
+   "comandante": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "saco azul grisáceo y pelo corto; en la nave mantiene el mismo saco"
+   },
+   "amigo": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "camisa naranja y lentes; en la sala lleva el mismo look con un gesto alegre"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Un sistema de satélites controla el clima del planeta, y alguien lo convierte en arma.",
+   "clave": "SATÉLITES",
+   "escena": "espacio noche | ingeniero:parado+senalar:decidido@-0.4 | cohete@0.6, tierra@0.2 | general",
+   "ve": {
+    "satélites": "cohete",
+    "clima": "tierra",
+    "planeta": "tierra"
+   }
+  },
+  {
+   "texto": "Tras una serie de desastres naturales, una coalición internacional lo encarga.",
+   "clave": "COALICIÓN",
+   "escena": "capitolio dia | secretario:hablar:neutral@0.5, presidente:parado:neutral@-0.6 | votos@0.85 | general",
+   "ve": {
+    "desastres": "capitolio",
+    "coalición": "presidente"
+   }
+  },
+  {
+   "texto": "Tu hermano lo enciende sin permiso, y desvía un tifón sobre Shanghái.",
+   "clave": "TIFÓN",
+   "escena": "ciudad dia extras3 | hermano:caminar+senalar:decidido@-0.5~-0.1 | nubes@0.8, tierra@0.2 | general temblor",
+   "ve": {
+    "hermano": "hermano",
+    "tifón": "nubes",
+    "shanghái": "ciudad"
+   }
+  },
+  {
+   "texto": "Por eso lo castigan, y tú ocupas su puesto para detener el desastre.",
+   "clave": "CASTIGO",
+   "promesa": true,
+   "kicker": "EL CASTIGO",
+   "escena": "capitolio dia | ingeniero:parado:enojo@-0.6, hermano:parado:neutral@0.6 | contrato@0.2 | medio",
+   "ve": {
+    "castigan": "ingeniero",
+    "puesto": "hermano",
+    "detener": "hermano"
+   }
+  },
+  {
+   "texto": "Pero tres años después, en el desierto, tu equipo encuentra una aldea congelada.",
+   "clave": "ALDEA",
+   "kicker": "EL DETONANTE",
+   "escena": "desierto dia extras3 | agente:parado+senalar:miedo@-0.5 | polvo@0.8 | general",
+   "ve": {
+    "desierto": "desierto",
+    "equipo": "agente",
+    "congelada": "desierto"
+   },
+   "inserto": "mapa desierto>aldea"
+  },
+  {
+   "texto": "En la nave, un colega que copiaba datos muere en un supuesto accidente.",
+   "clave": "ACCIDENTE",
+   "escena": "nave noche | colega:agachado:miedo@0.2, comandante:parado:miedo@-0.6 | alarma@0.85 | lateral temblor",
+   "ve": {
+    "colega": "colega",
+    "muere": "colega",
+    "accidente": "alarma"
+   }
+  },
+  {
+   "texto": "Entonces un virus borra los accesos, y los satélites empiezan a fallar.",
+   "clave": "VIRUS",
+   "escena": "nave noche | comandante:hablar+senalar:enojo@-0.5, ingeniero:parado:miedo@0.6 | pantalla@0.85, alarma@0.9 | general",
+   "ve": {
+    "virus": "pantalla",
+    "satélites": "alarma",
+    "fallar": "alarma"
+   }
+  },
+  {
+   "texto": "Descubres que el proyecto Zeus crea tormentas a propósito.",
+   "clave": "ZEUS",
+   "escena": "oficina noche | hermano:caminar+sorpresa:decidido@-0.5~-0.2, agente:parado:neutral@0.7 | pantalla@0.85 | general>primer_plano",
+   "ve": {
+    "descubres": "hermano",
+    "proyecto": "pantalla",
+    "zeus": "pantalla"
+   }
+  },
+  {
+   "texto": "Lo peor: si sigues, una geotormenta arrasará el planeta entero.",
+   "clave": "GEOTORMENTA",
+   "escena": "ciudad noche extras3 | hermano:correr+gritar:miedo@-0.3~0.1 | nubes@0.8, tierra@0.2 | general temblor",
+   "ve": {
+    "geotormenta": "nubes",
+    "arrasará": "ciudad",
+    "planeta": "tierra"
+   }
+  },
+  {
+   "texto": "El problema: el secretario de Estado intenta matarte, porque él está detrás del plan.",
+   "clave": "EL SECRETARIO",
+   "escena": "oficina noche | secretario:parado+senalar:enojo@-0.4, hermano:parado:miedo@0.8 | pantalla@0.9 | general>primer_plano",
+   "ve": {
+    "secretario": "secretario",
+    "matarte": "hermano",
+    "plan": "pantalla"
+   }
+  },
+  {
+   "texto": "Pero el código que puede apagarlo lo tiene el presidente.",
+   "clave": "CÓDIGO",
+   "escena": "capitolio dia | presidente:parado:decidido@-0.3, agente:parado:neutral@0.8 | pantalla@0.8 | medio",
+   "ve": {
+    "presidente": "presidente",
+    "código": "pantalla",
+    "apagarlo": "pantalla"
+   }
+  },
+  {
+   "texto": "Así que tú y una agente lo secuestran para obtener el código.",
+   "clave": "SECUESTRO",
+   "escena": "arena noche | hermano:correr@-0.8~-0.3, agente:correr@0.1~0.5, presidente:correr@0.9 | nubes@0.7 | lateral temblor",
+   "ve": {
+    "agente": "agente",
+    "secuestran": "presidente",
+    "tú": "hermano"
+   }
+  },
+  {
+   "texto": "Escapas del recinto justo antes de que una tormenta lo destruya.",
+   "clave": "ESTADIO",
+   "escena": "arena noche | hermano:correr+gritar:miedo@-0.6~-0.2, presidente:correr:miedo@0.4 | incendio@0.8, nubes@0.6 | general temblor",
+   "ve": {
+    "recinto": "arena",
+    "tormenta": "nubes",
+    "destruya": "incendio"
+   }
+  },
+  {
+   "texto": "Y el secretario confiesa que quiere eliminar a quien le sigue en el poder.",
+   "clave": "CONFESIÓN",
+   "escena": "oficina noche | secretario:hablar:enojo@0.0, agente:parado:decidido@-0.55, hermano:parado:neutral@0.55 | | general",
+   "ve": {
+    "secretario": "secretario",
+    "eliminar": "secretario",
+    "poder": "oficina"
+   }
+  },
+  {
+   "texto": "Ahora solo puedes detenerlo antes del desastre.",
+   "clave": "DETENERLO",
+   "estribillo": true,
+   "escena": "nave noche | hermano:parado+senalar:decidido@-0.5, comandante:parado:neutral@0.6 | pantalla@0.85 | general>primer_plano",
+   "ve": {
+    "detenerlo": "pantalla",
+    "puedes": "hermano",
+    "ahora": "comandante"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees que lo logras, el sistema vuelve a fallar…",
+   "clave": "DE NUEVO",
+   "escena": "nave noche | hermano:correr+gritar:miedo@-0.5~-0.1, comandante:parado+sorpresa:miedo@0.6 | alarma@0.9 | contrapicado temblor",
+   "ve": {
+    "logras": "hermano",
+    "fallar": "alarma",
+    "sistema": "alarma"
+   }
+  },
+  {
+   "texto": "Geostorm.",
+   "titulo": true,
+   "clave": "GEOSTORM",
+   "escena": "espacio noche | ingeniero:parado:triste@-1.1, agente:parado:triste@1.1 | | general"
+  },
+  {
+   "texto": "¿Confiarías el clima del planeta a un satélite?",
+   "clave": "¿CONFIARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "ciudad noche extras3 | hermano:pensar+senalar:neutral@-0.4 | nubes@0.8, tierra@0.2 | general",
+   "ve": {
+    "clima": "nubes",
+    "satélite": "tierra",
+    "planeta": "tierra"
+   }
+  },
+  {
+   "texto": "Envíasela a quien siempre dice que la ciencia lo puede todo.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "sala noche | amigo:hablar+gritar:feliz@-0.6, hermano:parado:feliz@0.6 | | general",
+   "ve": {
+    "quien": "amigo",
+    "ciencia": "amigo",
+    "Envíasela": "amigo"
+   }
+  }
+ ]
+}
