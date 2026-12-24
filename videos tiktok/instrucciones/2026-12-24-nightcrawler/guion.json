@@ -1,0 +1,666 @@
+{
+ "titulo": "Nightcrawler",
+ "anio": "2014",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1a1f2b",
+  "b": "#e8e4d8",
+  "acento": "#ff3b3b"
+ },
+ "reparto": {
+  "tu": "hombre pelo=corto barba lentes piel=#c8956c chaqueta=#2a2a2a ropa=#2a2a2a pantalon=#1c1c1c zapatos=#0c0c10",
+  "reportero": "hombre pelo=canoso lentes piel=#d8a878 saco=#4a4030 ropa=#e8e0c8 pantalon=#3a3a3a zapatos=#14141a",
+  "ayudante": "hombre pelo=rizado piel=#a86e48 barba ropa=#c8a060 pantalon=#2a2a2a zapatos=#0c0c10",
+  "jefa": "mujer pelo=largo colorPelo=#8a5a3a lentes piel=#f2c8a6 saco=#e6e6e6 ropa=#e6e6e6 pantalon=#2a2a2a zapatos=#14141a",
+  "detective": "mujer pelo=corto colorPelo=rojo placa piel=#e8b890 ropa=#3a3a44 pantalon=#2a2a2a zapatos=#14141a",
+  "amigo": "hombre pelo=corto colorPelo=rubio piel=#f2c8a6 lentes ropa=#ff8a3a pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la cadena paga más por la sangre"
+  },
+  {
+   "desde": 5,
+   "nombre": "la policía llega antes"
+  },
+  {
+   "desde": 9,
+   "nombre": "la jefa quiere sangre"
+  },
+  {
+   "desde": 11,
+   "nombre": "el ayudante amenaza"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la película no fija una cuenta regresiva en pantalla"
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "sangre en la escena de la frase",
+   "obra": "Una cadena de noticias te paga más mientras más sangre tenga tu video.",
+   "elemento": "camara_espia"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "ladrón en la escena de la frase",
+   "obra": "Eres un ladrón sin trabajo, y un choque te enseña cómo se gana dinero.",
+   "elemento": "coche_latas"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "reportero en la escena de la frase",
+   "obra": "Un reportero te explica que los videos de accidentes se pagan caro, pero no cómo.",
+   "elemento": "camara_espia"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "cámara en la escena de la frase",
+   "obra": "Compras una cámara con lo que robas, y sales a grabar sin saber qué hallarás.",
+   "elemento": "camara_espia"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "policía en la escena de la frase",
+   "obra": "Pero la escena llega antes que la policía, y eso cambia tu trabajo.",
+   "elemento": "camara_espia"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "lo peor en la escena de la frase",
+   "obra": "Lo peor: tu ayudante teme por los inocentes, y tú retrasas llamar a la policía.",
+   "elemento": "camara_espia"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "mentira en la escena de la frase",
+   "obra": "Mueves los restos del choque para que la imagen sea más dramática.",
+   "elemento": "camara_espia"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "villa en la escena de la frase",
+   "obra": "Llegas a una villa antes que la policía, y filmas a los asaltantes en la puerta.",
+   "elemento": "camara_espia"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "la jefa en la escena de la frase",
+   "obra": "El problema: la jefa de noticias, en su oficina, quiere sangre y te paga más.",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "coche en la escena de la frase",
+   "obra": "Pero el dinero sube, y compras un coche rápido y una cámara mejor.",
+   "elemento": "coche_latas"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "amenaza en la escena de la frase",
+   "obra": "Entonces tu ayudante quiere cobrar más, y amenaza con contar lo que hiciste.",
+   "elemento": "ayudante"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "disparo en la escena de la frase",
+   "obra": "Tu ayudante recibe un disparo en la calle mientras tú sigues filmando.",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "hasta dónde en la escena de la frase",
+   "obra": "Ahora sabes hasta dónde llegas por un solo video.",
+   "elemento": "camara_espia"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "de nuevo en la escena de la frase",
+   "obra": "Y justo cuando crees que lo logras, la detective empieza a buscarte…",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "¿filmarías? en la escena de la frase",
+   "obra": "¿Filmarías sangre ajena si te hiciera rico?",
+   "elemento": "camara_espia"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 1,
+   "idea": "la cámara graba el choque",
+   "elemento": "camara_espia",
+   "etapas": [
+    "la cámara aparece junto a la carretera",
+    "la cámara enfoca el choque",
+    "el video queda listo para vender"
+   ]
+  },
+  {
+   "frase": 4,
+   "idea": "compra la cámara",
+   "elemento": "camara_espia",
+   "etapas": [
+    "la cámara aparece en la mano",
+    "la cámara se enciende de noche",
+    "la cámara graba la calle"
+   ]
+  },
+  {
+   "frase": 9,
+   "idea": "la jefa quiere sangre",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma roja aparece en la oficina",
+    "la alarma suena",
+    "la oficina queda en silencio"
+   ]
+  },
+  {
+   "frase": 14,
+   "idea": "la detective busca al protagonista",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma roja aparece en la calle",
+    "la alarma suena otra vez",
+    "la detective queda en el fondo"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "azul noche de la ciudad y rojo de las alarmas",
+  "lugares": [
+   "carretera",
+   "ciudad",
+   "villa",
+   "oficina",
+   "calle",
+   "sala"
+  ],
+  "personajes": [
+   "tu",
+   "reportero",
+   "ayudante",
+   "jefa",
+   "detective",
+   "amigo"
+  ],
+  "objetos": [
+   "camara_espia",
+   "coche_latas",
+   "alarma"
+  ],
+  "icono": {
+   "objeto": "camara_espia",
+   "frases": [
+    1,
+    4,
+    7
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la cadena paga más por la sangre"
+   },
+   {
+    "frase": 5,
+    "momento": "la policía llega antes"
+   },
+   {
+    "frase": 12,
+    "momento": "el disparo"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "la regla de la sangre y el ladrón"
+   },
+   {
+    "frases": [
+     9,
+     10
+    ],
+    "momento": "la jefa y el dinero"
+   },
+   {
+    "frases": [
+     11,
+     12
+    ],
+    "momento": "el ayudante amenaza y recibe un disparo"
+   }
+  ],
+  "tema": "quien vende la tragedia de otros puede llegar más lejos de lo que imagina",
+  "spoilers": [
+   "el final del protagonista sin castigo",
+   "la reacción de la cadena al video",
+   "las furgonetas y el equipo de la última escena"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un ladrón sin trabajo ve un choque, aprende que las cadenas pagan por videos de accidentes y compra una cámara.",
+    "Acto 2: con un ayudante, filma crímenes, altera escenas para que sean más dramáticas y la jefa lo presiona por más sangre; el ayudante amenaza con delatarlo y recibe un disparo mientras filman.",
+    "Acto 3 y final (uso interno, nunca en la voz): la detective lo busca, pero él queda libre; la jefa lo defiende en pantalla y el protagonista termina con dos furgonetas y un equipo de becarios."
+   ],
+   "hitos": [
+    {
+     "hito": "una cadena paga más por videos con sangre",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "un ladrón sin trabajo aprende de un choque",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "un reportero explica que los videos se venden caros",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "compra una cámara con lo que roba",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "la policía llega antes que él",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el ayudante se queda atrás mientras filma",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "altera los restos del choque para que la imagen sea más dramática",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "filma a los asaltantes en la puerta de una villa",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "la jefa quiere sangre y paga más por ella",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "compra un coche rápido y una cámara mejor",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "el ayudante amenaza con contar lo que hizo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "el ayudante recibe un disparo mientras filman",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "la detective empieza a buscarlo",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el protagonista queda libre",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "las furgonetas y el equipo de becarios",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Ladrón sin trabajo que se convierte en camarógrafo de accidentes; barba, pelo corto y chaqueta oscura.",
+    "reportero": "Reportero independiente de pelo canoso, lentes y saco marrón; le enseña cómo se venden los videos.",
+    "ayudante": "Joven sin hogar, de pelo rizado y barba, que trabaja como asistente y pide más dinero.",
+    "jefa": "Jefa de noticias de la cadena, de pelo largo castaño y lentes; quiere imágenes con sangre.",
+    "detective": "Detective de pelo corto y placa; busca al protagonista por las grabaciones.",
+    "amigo": "Amigo de pelo corto rubio, lentes y camisa naranja; el destinatario de la invitación final."
+   },
+   "palabras_spoiler": [
+    "impune",
+    "libre",
+    "becarios",
+    "furgonetas"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Nightcrawler_(film)",
+    "https://www.cinemablend.com/movies/nightcrawler-ending-explained",
+    "https://thecinemaholic.com/nightcrawler-ending-explained",
+    "https://www.highonfilms.com/nightcrawler-2014-movie-ending-explained/"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "drama"
+   ],
+   "tono": "frío y tenso, con luces de carretera y alarmas rojas",
+   "gancho": "giro",
+   "por_que": "la regla se entiende en una frase: la cadena paga más mientras más sangre tenga el video"
+  },
+  "ambiente": {
+   "carretera": {
+    "luz": "faros y luces rojas de noche",
+    "clima": "asfalto húmedo y frío",
+    "color": "gris y rojo"
+   },
+   "ciudad": {
+    "luz": "luces de calles y edificios de noche",
+    "clima": "aire frío de madrugada",
+    "color": "azul y naranja"
+   },
+   "villa": {
+    "luz": "luz de patio de noche",
+    "clima": "césped húmedo",
+    "color": "verde oscuro y amarillo"
+   },
+   "oficina": {
+    "luz": "pantallas y tubos blancos de noche",
+    "clima": "aire acondicionado de oficina",
+    "color": "blanco y gris"
+   },
+   "calle": {
+    "luz": "farolas de noche",
+    "clima": "vereda húmeda",
+    "color": "gris y azul"
+   },
+   "sala": {
+    "luz": "lámpara cálida de noche",
+    "clima": "interior sencillo",
+    "color": "beige y marrón"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "carretera",
+    "rasgos_en_escena": "chaqueta oscura y barba; en la carretera sigue con la misma chaqueta y la cámara"
+   },
+   "reportero": {
+    "ambiente": "carretera",
+    "rasgos_en_escena": "saco marrón y lentes; en la carretera conserva el saco y habla de pie"
+   },
+   "ayudante": {
+    "ambiente": "carretera",
+    "rasgos_en_escena": "pelo rizado y barba; en la carretera se ve con ropa gastada y miedo"
+   },
+   "jefa": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "pelo largo y lentes; en la oficina lleva saco blanco y gesto serio"
+   },
+   "detective": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "placa y pelo corto; en la calle lleva su chaqueta oscura y placa"
+   },
+   "amigo": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "camisa naranja y lentes; en la sala mantiene el mismo look con gesto alegre"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Una cadena de noticias te paga más mientras más sangre tenga tu video.",
+   "clave": "SANGRE",
+   "promesa": true,
+   "escena": "carretera noche | tu:correr+senalar:decidido@-0.6~-0.2 | camara_espia@0.6, alarma@0.9 | general",
+   "ve": {
+    "cadena": "camara_espia",
+    "sangre": "alarma",
+    "video": "camara_espia"
+   }
+  },
+  {
+   "texto": "Eres un ladrón sin trabajo, y un choque te enseña cómo se gana dinero.",
+   "clave": "LADRÓN",
+   "escena": "carretera noche | tu:parado+senalar:decidido@-0.5 | coche_latas@0.5, dinero@0.2 | medio",
+   "ve": {
+    "ladrón": "tu",
+    "choque": "coche_latas",
+    "dinero": "dinero"
+   }
+  },
+  {
+   "texto": "Un reportero te explica que los videos de accidentes se pagan caro, pero no cómo.",
+   "clave": "REPORTERO",
+   "kicker": "EL DETONANTE",
+   "escena": "carretera noche | reportero:hablar+senalar:neutral@0.6, tu:parado:neutral@-0.5 | camara_espia@0.8 | medio",
+   "ve": {
+    "reportero": "reportero",
+    "videos": "camara_espia",
+    "caro": "camara_espia"
+   }
+  },
+  {
+   "texto": "Compras una cámara con lo que robas, y sales a grabar sin saber qué hallarás.",
+   "clave": "CÁMARA",
+   "kicker": "LA CÁMARA",
+   "escena": "ciudad noche | tu:caminar+senalar:decidido@-0.5~-0.2 | camara_espia@0.6 | medio",
+   "ve": {
+    "cámara": "camara_espia",
+    "grabar": "tu",
+    "sales": "tu"
+   }
+  },
+  {
+   "texto": "Pero la escena llega antes que la policía, y eso cambia tu trabajo.",
+   "clave": "POLICÍA",
+   "escena": "ciudad noche | tu:correr+senalar:decidido@-0.5~-0.1, detective:parado:neutral@0.7 | patrulla@0.8, camara_espia@0.2, alarma@0.9 | lateral temblor",
+   "ve": {
+    "policía": "patrulla",
+    "llega": "tu",
+    "trabajo": "camara_espia"
+   }
+  },
+  {
+   "texto": "Lo peor: tu ayudante teme por los inocentes, y tú retrasas llamar a la policía.",
+   "clave": "LO PEOR",
+   "escena": "carretera noche | tu:parado:neutral@0.6, ayudante:parado:miedo@-0.4 | patrulla@0.9, camara_espia@0.2 | general>primer_plano",
+   "ve": {
+    "ayudante": "ayudante",
+    "llamar": "tu",
+    "tú": "tu"
+   }
+  },
+  {
+   "texto": "Mueves los restos del choque para que la imagen sea más dramática.",
+   "clave": "MENTIRA",
+   "escena": "carretera noche | tu:caminar+senalar:decidido@-0.4~0.0 | restos@0.4, camara_espia@0.8 | general",
+   "ve": {
+    "restos": "restos",
+    "choque": "restos",
+    "imagen": "camara_espia"
+   }
+  },
+  {
+   "texto": "Llegas a una villa antes que la policía, y filmas a los asaltantes en la puerta.",
+   "clave": "VILLA",
+   "escena": "villa noche extras3 | tu:caminar@-0.6~-0.2, ayudante:parado:miedo@0.6 | patrulla@0.9, camara_espia@0.2 | general",
+   "ve": {
+    "villa": "villa",
+    "policía": "patrulla",
+    "asaltantes": "tu"
+   }
+  },
+  {
+   "texto": "El problema: la jefa de noticias, en su oficina, quiere sangre y te paga más.",
+   "clave": "LA JEFA",
+   "escena": "oficina noche | jefa:hablar+senalar:enojo@-0.4, tu:parado:neutral@0.7 | alarma@0.9 | general>primer_plano",
+   "ve": {
+    "jefa": "jefa",
+    "sangre": "alarma",
+    "paga": "jefa"
+   }
+  },
+  {
+   "texto": "Pero el dinero sube, y compras un coche rápido y una cámara mejor.",
+   "clave": "COCHE",
+   "escena": "oficina noche | tu:parado+senalar:decidido@-0.5, ayudante:parado:neutral@0.7 | coche_latas@0.8, dinero@0.2 | medio",
+   "ve": {
+    "dinero": "dinero",
+    "coche": "coche_latas",
+    "compras": "tu"
+   }
+  },
+  {
+   "texto": "Entonces tu ayudante quiere cobrar más, y amenaza con contar lo que hiciste.",
+   "clave": "AMENAZA",
+   "escena": "oficina noche | ayudante:hablar+senalar:enojo@-0.4, tu:parado:enojo@0.6 | | medio",
+   "ve": {
+    "ayudante": "ayudante",
+    "amenaza": "ayudante",
+    "hiciste": "tu"
+   }
+  },
+  {
+   "texto": "Tu ayudante recibe un disparo en la calle mientras tú sigues filmando.",
+   "clave": "DISPARO",
+   "escena": "calle noche | ayudante:acostado:miedo@0.0, tu:parado:neutral@-0.6 | alarma@0.9 | general>primer_plano temblor",
+   "ve": {
+    "ayudante": "ayudante",
+    "disparo": "alarma",
+    "filmando": "tu"
+   }
+  },
+  {
+   "texto": "Ahora sabes hasta dónde llegas por un solo video.",
+   "clave": "HASTA DÓNDE",
+   "estribillo": true,
+   "escena": "calle noche extras3 | tu:caminar@-0.4~0.0 | camara_espia@0.2 | medio",
+   "ve": {
+    "sabes": "tu",
+    "llegas": "tu",
+    "video": "camara_espia"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees que lo logras, la detective empieza a buscarte…",
+   "clave": "DE NUEVO",
+   "escena": "calle noche extras3 | detective:parado+senalar:decidido@0.45, tu:parado:miedo@-0.5 | alarma@0.9 | general temblor",
+   "ve": {
+    "logras": "tu",
+    "detective": "detective",
+    "buscarte": "tu"
+   }
+  },
+  {
+   "texto": "Nightcrawler.",
+   "titulo": true,
+   "clave": "NIGHTCRAWLER",
+   "escena": "ciudad noche | tu:parado:triste@-1.1, jefa:parado:triste@1.1 | | general"
+  },
+  {
+   "texto": "¿Filmarías sangre ajena si te hiciera rico?",
+   "clave": "¿FILMARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "calle noche | tu:pensar+senalar:neutral@-0.4, reportero:parado:neutral@0.7 | camara_espia@0.8, alarma@0.9 | general",
+   "ve": {
+    "filmarías": "tu",
+    "sangre": "alarma",
+    "rico": "tu"
+   }
+  },
+  {
+   "texto": "Envíasela a quien siempre dice que las noticias ya no informan.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "sala noche | amigo:hablar+gritar:feliz@-0.6, tu:parado:feliz@0.6 | | general",
+   "ve": {
+    "quien": "amigo",
+    "noticias": "amigo",
+    "informan": "amigo"
+   }
+  }
+ ]
+}
