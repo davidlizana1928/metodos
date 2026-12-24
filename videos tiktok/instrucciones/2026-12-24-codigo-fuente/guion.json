@@ -1,0 +1,637 @@
+{
+ "titulo": "Código fuente",
+ "anio": "2011",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1b2230",
+  "b": "#e8e2d0",
+  "acento": "#ff6a3a"
+ },
+ "reparto": {
+  "tu": "hombre pelo=corto colorPelo=#3a2418 piel=#e8b890 ropa=#5a6a4a placa pantalon=#3a3a3a zapatos=#14141a",
+  "mujer": "mujer pelo=largo colorPelo=#6a3a22 piel=#f2c8a6 ropa=#e8d8c0 pantalon=#3a3a44",
+  "bombardero": "hombre pelo=corto colorPelo=#2a2018 barba piel=#b08060 ropa=#2a3a2a pantalon=#2a2a2a zapatos=#0c0c10",
+  "jefe": "hombre pelo=calvo lentes piel=#c88a62 saco=#1c1c24 ropa=#ffffff corbata=#1c1c24 pantalon=#1c1c24 zapatos=#0c0c10",
+  "doctora": "mujer pelo=corto lentes piel=#e8b890 saco=#ffffff ropa=#ffffff pantalon=#2a2a2a",
+  "amigo": "hombre pelo=rizado colorPelo=negro lentes piel=#a86e48 ropa=#ff8a3a pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "despierta en el tren con ocho minutos"
+  },
+  {
+   "desde": 4,
+   "nombre": "la explosión lo devuelve al asiento"
+  },
+  {
+   "desde": 8,
+   "nombre": "la mujer del tren"
+  },
+  {
+   "desde": 9,
+   "nombre": "el jefe lo presiona"
+  },
+  {
+   "desde": 12,
+   "nombre": "la cara del bombardero"
+  }
+ ],
+ "plazo": {
+  "desde": 6,
+  "texto": "8 MINUTOS",
+  "tipo": "reloj"
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "el soldado sobresaltado en un tren de noche",
+   "obra": "en la película, un soldado despierta de golpe en un vagón lleno de pasajeros con un reloj de ocho minutos",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "el soldado de uniforme despierta en el tren",
+   "obra": "en la película, el protagonista despierta en el cuerpo de un pasajero que no conoce",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "el soldado habla con el jefe de la misión",
+   "obra": "en la película, el soldado recibe la misión de encontrar al bombardero antes de la explosión",
+   "elemento": "jefe"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "la explosión devuelve al soldado al asiento",
+   "obra": "en la película, el tren explota y el protagonista vuelve a despertar en el mismo asiento",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "la doctora frente a la pantalla del equipo",
+   "obra": "en la película, un equipo del gobierno lee los recuerdos de los pasajeros muertos",
+   "elemento": "doctora"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "el soldado busca al hombre de la maleta",
+   "obra": "en la película, el soldado tiene ocho minutos para identificar al hombre de la maleta",
+   "elemento": "bombardero"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "la explosión del tren de nuevo",
+   "obra": "en la película, cada vez que el protagonista se acerca al bombardero, el tren explota",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "la mujer del tren mira al soldado",
+   "obra": "en la película, el soldado conoce a una mujer del tren que cree que él es otro hombre",
+   "elemento": "mujer"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "el jefe pide al soldado que siga",
+   "obra": "en la película, el jefe de la misión insiste en que el soldado siga cada vez que muere",
+   "elemento": "jefe"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "el bombardero con la maleta cerca de la mujer",
+   "obra": "en la película, cada reinicio acerca al soldado al bombardero y a la mujer",
+   "elemento": "bombardero"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el soldado busca pistas entre los pasajeros",
+   "obra": "en la película, en cada reinicio el protagonista reúne pistas de los pasajeros",
+   "elemento": "lupa"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "el soldado ve la cara del bombardero",
+   "obra": "en la película, el protagonista ve por fin la cara del bombardero antes de que el tren explote",
+   "elemento": "bombardero"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el soldado corre hacia el bombardero",
+   "obra": "en la película, el soldado sabe quién es el bombardero y corre a detenerlo",
+   "elemento": "bombardero"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el tren explota de nuevo y el soldado grita",
+   "obra": "en la película, el tren explota otra vez justo cuando el protagonista cree que lo logra",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "el soldado piensa con el reloj en el tren",
+   "obra": "en la película, el protagonista debe repetir los mismos ocho minutos una y otra vez",
+   "elemento": "tu"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 7,
+   "idea": "el vagón vuelve a estallar",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma roja aparece en el vagón",
+    "la alarma suena otra vez",
+    "el vagón queda en silencio"
+   ]
+  },
+  {
+   "frase": 4,
+   "idea": "el vagón explota y vuelve al asiento",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma roja aparece en el vagón",
+    "la alarma suena",
+    "el asiento vuelve a aparecer"
+   ]
+  },
+  {
+   "frase": 3,
+   "idea": "la misión se firma",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato aparece en la oficina",
+    "el jefe lo firma",
+    "la misión queda asignada"
+   ]
+  },
+  {
+   "frase": 5,
+   "idea": "el equipo observa los recuerdos",
+   "elemento": "camara_espia",
+   "etapas": [
+    "la cámara aparece en el laboratorio",
+    "la cámara enfoca la pantalla",
+    "los recuerdos quedan bajo vigilancia"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "azul metálico del vagón y gris de la oficina, con naranja de alarma",
+  "lugares": [
+   "bus_dentro",
+   "oficina",
+   "sala"
+  ],
+  "personajes": [
+   "tu",
+   "mujer",
+   "bombardero",
+   "jefe",
+   "doctora",
+   "amigo"
+  ],
+  "objetos": [
+   "bomba_maleta",
+   "pantalla",
+   "alarma",
+   "contrato"
+  ],
+  "icono": {
+   "objeto": "bomba_maleta",
+   "frases": [
+    1,
+    6,
+    10,
+    13
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el soldado despierta en el tren"
+   },
+   {
+    "frase": 4,
+    "momento": "la explosión lo devuelve al asiento"
+   },
+   {
+    "frase": 12,
+    "momento": "ve la cara del bombardero"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "el soldado despierta en otro cuerpo"
+   },
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "la explosión y el equipo que lee recuerdos"
+   },
+   {
+    "frases": [
+     12,
+     13
+    ],
+    "momento": "la cara del bombardero y la carrera"
+   }
+  ],
+  "tema": "un hombre que repite el mismo día hasta cumplir su misión descubre lo que vale la vida de otros",
+  "spoilers": [
+   "que la máquina crea líneas de tiempo alternas",
+   "el final de la línea alterna",
+   "el destino de la mujer",
+   "el origen real del soldado"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un soldado despierta en el cuerpo de un pasajero de un tren, con ocho minutos antes de la explosión; su misión es encontrar al bombardero. Cada explosión lo devuelve al asiento y conoce a una mujer del tren.",
+    "Acto 2: un equipo del gobierno lee los recuerdos de los pasajeros muertos y lo envía a esos ocho minutos. Cada reinicio lo acerca al bombardero, y su jefe le pide que siga.",
+    "Acto 3 y final (uso interno, nunca en la voz): el protagonista ve la cara del bombardero y lo sigue; la máquina resulta crear líneas de tiempo alternas, y el final de esa línea no se cuenta."
+   ],
+   "hitos": [
+    {
+     "hito": "un soldado revive ocho minutos de un tren, una y otra vez",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      4
+     ]
+    },
+    {
+     "hito": "el soldado despierta en el cuerpo de un pasajero",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "debe encontrar al bombardero antes de la explosión",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3,
+      6
+     ]
+    },
+    {
+     "hito": "un equipo lee los recuerdos de los pasajeros muertos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "conoce a una mujer del tren",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "su jefe le pide que siga",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "cada reinicio lo acerca al bombardero",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "ve por fin la cara del bombardero",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "sabe quién es y tiene que detenerlo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "el tren explota otra vez justo cuando parece lograrlo",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "la máquina crea líneas de tiempo alternas",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final con la mujer en la línea alterna",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Soldado que despierta en el cuerpo de un pasajero del tren; uniforme caqui y placa de identificación; debe encontrar al bombardero.",
+    "mujer": "Mujer del tren, de pelo largo castaño y abrigo beige; la conoce en cada reinicio y lo mira como si ya lo conociera.",
+    "bombardero": "Hombre de pelo corto y barba, de chaqueta verde oscura, con una maleta; es quien pone la bomba.",
+    "jefe": "Jefe de la misión, calvo, con lentes y traje oscuro; le pide al soldado que siga cada vez que muere.",
+    "doctora": "Científica del equipo, de pelo corto y lentes, con bata blanca; lee los recuerdos de los pasajeros desde la pantalla.",
+    "amigo": "Amigo de pelo rizado, lentes y camisa naranja; el destinatario de la invitación final."
+   },
+   "palabras_spoiler": [
+    "simulación",
+    "línea alterna",
+    "líneas alternas",
+    "universo paralelo",
+    "final alterno"
+   ],
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Source_Code",
+    "https://m.imdb.com/title/tt0945513/plotsummary",
+    "https://www.looper.com/1284014/source-code-ending-explained",
+    "https://sportskeeda.com/us/movies/source-code-ending-explained-colter-finds-happiness",
+    "https://fictionhorizon.com/source-code-ending-explained-does-the-terrorist-attack-ever-happen/",
+    "https://tvtropes.org/pmwiki/pmwiki.php/YMMV/SourceCode"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia ficción",
+    "suspenso"
+   ],
+   "tono": "tenso y seco, con un reloj que corre desde la mitad",
+   "gancho": "giro",
+   "por_que": "la premisa se entiende en una frase: un hombre revive ocho minutos hasta encontrar a un bombardero"
+  },
+  "ambiente": {
+   "bus_dentro": {
+    "luz": "tubos de luz fría de noche",
+    "clima": "vidrios empañados y asientos vacíos",
+    "color": "azul metálico y gris"
+   },
+   "oficina": {
+    "luz": "pantallas de luz azul",
+    "clima": "frío de laboratorio",
+    "color": "azul y gris"
+   },
+   "sala": {
+    "luz": "lámpara cálida de noche",
+    "clima": "interior sencillo",
+    "color": "beige y marrón"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "bus_dentro",
+    "rasgos_en_escena": "uniforme caqui con placa, despierta en el cuerpo de otro"
+   },
+   "mujer": {
+    "ambiente": "bus_dentro",
+    "rasgos_en_escena": "abrigo beige y pelo largo, sentada frente al soldado"
+   },
+   "bombardero": {
+    "ambiente": "bus_dentro",
+    "rasgos_en_escena": "chaqueta verde y maleta negra junto a los asientos"
+   },
+   "jefe": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "traje oscuro y lentes frente a la pantalla"
+   },
+   "doctora": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "bata blanca y lentes frente a la pantalla"
+   },
+   "amigo": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "camisa naranja y pantalón azul, gesto alegre"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Cada 8 minutos, un soldado muere en el mismo vagón, y vuelve a empezar.",
+   "clave": "8 MINUTOS",
+   "escena": "bus_dentro noche extras3 | tu:caminar+gritar:miedo@-0.2~0.0, mujer:parado:miedo@1.1 | bomba_maleta@0.8 | general temblor",
+   "ve": {
+    "minutos": "bomba_maleta",
+    "soldado": "tu",
+    "muere": "tu"
+   }
+  },
+  {
+   "texto": "Eres ese soldado, pero despiertas en el cuerpo de un desconocido.",
+   "clave": "SOLDADO",
+   "escena": "bus_dentro noche | tu:parado+sorpresa:miedo@-0.5, mujer:parado:neutral@0.8 | | medio",
+   "ve": {
+    "soldado": "tu",
+    "despiertas": "tu",
+    "desconocido": "tu"
+   }
+  },
+  {
+   "texto": "Tu misión es encontrar al bombardero antes de que todo estalle.",
+   "clave": "MISIÓN",
+   "promesa": true,
+   "escena": "bus_dentro noche | tu:hablar+senalar:decidido@-0.5, jefe:hablar:neutral@0.9 | pantalla@0.85, contrato@0.2 | general",
+   "ve": {
+    "misión": "pantalla",
+    "encontrar": "tu",
+    "estalle": "pantalla"
+   }
+  },
+  {
+   "texto": "Pero el vagón explota, y vuelves a despertar en el mismo asiento.",
+   "clave": "EXPLOSIÓN",
+   "kicker": "EL DETONANTE",
+   "escena": "bus_dentro noche extras3 | tu:caminar+gritar:miedo@-0.4~-0.2, mujer:parado:miedo@0.8 | alarma@0.9 | lateral temblor",
+   "ve": {
+    "explota": "alarma",
+    "asiento": "tu",
+    "despertar": "tu"
+   }
+  },
+  {
+   "texto": "Un equipo lee los recuerdos de los muertos y te devuelve a ese momento.",
+   "clave": "MÁQUINA",
+   "escena": "oficina noche | doctora:hablar:neutral@-0.5, jefe:parado:neutral@0.9 | pantalla@0.85, camara_espia@0.2 | general>primer_plano",
+   "ve": {
+    "equipo": "doctora",
+    "recuerdos": "pantalla",
+    "momento": "pantalla"
+   }
+  },
+  {
+   "texto": "Solo tienes 8 minutos para encontrar al hombre de la maleta.",
+   "clave": "MALETA",
+   "escena": "bus_dentro noche extras3 | tu:caminar+hablar:decidido@-1.0~-0.5, bombardero:caminar:neutral@0.8 | bomba_maleta@0.8, maleta@0.2, reloj@0.15 | general",
+   "ve": {
+    "minutos": "reloj",
+    "hombre": "bombardero",
+    "maleta": "maleta"
+   }
+  },
+  {
+   "texto": "Cada vez que te acercas, el vagón vuelve a estallar.",
+   "clave": "OTRA VEZ",
+   "escena": "bus_dentro noche extras3 | tu:correr+gritar:decidido@-0.9~-0.4, bombardero:parado:neutral@0.8 | alarma@0.9 | lateral temblor",
+   "ve": {
+    "acercas": "tu",
+    "estallar": "alarma",
+    "vagón": "tu"
+   }
+  },
+  {
+   "texto": "Pero entre los pasajeros, una mujer te mira como si ya te conociera.",
+   "clave": "LA MUJER",
+   "escena": "bus_dentro noche extras3 | tu:parado+hablar:triste+sorpresa@-0.5, mujer:parado+hablar:feliz+neutral@0.7 | | general>primer_plano",
+   "ve": {
+    "mujer": "mujer",
+    "mira": "mujer",
+    "conociera": "tu"
+   }
+  },
+  {
+   "texto": "El problema: tu jefe te pide que sigas, aunque cada intento te cueste la vida.",
+   "clave": "EL JEFE",
+   "escena": "oficina noche | jefe:hablar+senalar:enojo@-0.5, tu:parado+sorpresa:miedo@0.6 | pantalla@0.9 | general>primer_plano",
+   "ve": {
+    "jefe": "jefe",
+    "pide": "jefe",
+    "sigas": "tu",
+    "intento": "pantalla",
+    "vida": "tu"
+   }
+  },
+  {
+   "texto": "Lo peor es que cada reinicio te acerca al bombardero, y también a ella.",
+   "clave": "LO PEOR",
+   "escena": "bus_dentro noche | tu:parado+hablar:triste+miedo@-0.5, mujer:parado:feliz@0.6, bombardero:parado:neutral@1.1 | bomba_maleta@1.0 | medio",
+   "ve": {
+    "reinicio": "tu",
+    "bombardero": "bombardero",
+    "ella": "mujer"
+   }
+  },
+  {
+   "texto": "Cada reinicio te muestra más pasajeros, y más pistas que no puedes ignorar.",
+   "clave": "PISTAS",
+   "escena": "bus_dentro noche extras4 | tu:parado+hablar:decidido@-0.6, bombardero:caminar@0.6~1.0 | lupa@0.3 | general",
+   "ve": {
+    "muestra": "tu",
+    "pasajeros": "bombardero",
+    "pistas": "lupa"
+   }
+  },
+  {
+   "texto": "Entonces, por fin ves su cara, y el reloj marca solo unos segundos.",
+   "clave": "SU CARA",
+   "escena": "bus_dentro noche | tu:parado+sorpresa:decidido@-0.75, bombardero:parado+senalar:enojo@0.55 | reloj@0.85 | general",
+   "ve": {
+    "cara": "bombardero",
+    "reloj": "reloj",
+    "segundos": "reloj"
+   }
+  },
+  {
+   "texto": "Ahora sabes quién es el bombardero, y tienes poco tiempo para detenerlo.",
+   "clave": "DETENERLO",
+   "estribillo": true,
+   "escena": "bus_dentro noche | tu:correr+gritar:decidido@-0.9~-0.5, bombardero:correr:miedo@0.7 | reloj@0.9, bomba_maleta@0.6 | general temblor",
+   "ve": {
+    "sabes": "tu",
+    "bombardero": "bombardero",
+    "tiempo": "reloj",
+    "detenerlo": "bombardero"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees que lo logras, el vagón vuelve a estallar…",
+   "clave": "DE NUEVO",
+   "escena": "bus_dentro noche | tu:caminar+gritar:miedo@-0.4~-0.2, bombardero:parado+senalar:neutral@0.6 | alarma@0.9 | contrapicado temblor",
+   "ve": {
+    "logras": "tu",
+    "estallar": "alarma"
+   }
+  },
+  {
+   "texto": "Código fuente.",
+   "titulo": true,
+   "clave": "CÓDIGO FUENTE",
+   "escena": "bus_dentro noche | tu:parado:triste@-1.1, mujer:parado:triste@1.1 | | general"
+  },
+  {
+   "texto": "¿Revivirías ocho minutos sin parar?",
+   "clave": "¿REVIVIRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "bus_dentro noche | tu:pensar+senalar:neutral+sorpresa@-0.4, mujer:parado:neutral@0.9 | reloj@0.8 | general",
+   "ve": {
+    "revivirías": "tu",
+    "minutos": "reloj"
+   }
+  },
+  {
+   "texto": "Envíasela al amigo que cree saber cómo termina.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "sala noche | amigo:hablar+gritar:feliz@-0.6, tu:parado:feliz@0.6 | | general",
+   "ve": {
+    "amigo": "amigo",
+    "termina": "amigo"
+   }
+  }
+ ]
+}
