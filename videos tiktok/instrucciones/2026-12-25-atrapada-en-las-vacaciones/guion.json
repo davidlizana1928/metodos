@@ -1,0 +1,656 @@
+{
+ "titulo": "Atrapada en las vacaciones",
+ "anio": "2026",
+ "tipo": "película",
+ "animo": "emocion",
+ "paleta": {
+  "a": "#1d4f7a",
+  "b": "#f4efe6",
+  "acento": "#e63946"
+ },
+ "reparto": {
+  "mae": "mujer pelo=largo colorPelo=#6a3a20 chaqueta=#c0392b ropa=#c0392b pantalon=#2a2a2a zapatos=#14141a",
+  "andrew": "hombre pelo=corto colorPelo=#2a1a0a barba saco=#3a5a7a ropa=#e6e6e6 pantalon=#2a2a2a zapatos=#14141a",
+  "theo": "hombre pelo=rizado colorPelo=#c8a060 ropa=#e8c040 pantalon=#2a3040 zapatos=#14141a",
+  "tio": "hombre pelo=canoso barba lentes ropa=#7a5a3a chaqueta=#6a4a2a pantalon=#3a3a3a zapatos=#2a1a0a",
+  "amigo": "hombre pelo=corto colorPelo=rubio lentes piel=#f2c8a6 ropa=#ff8a3a pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la Navidad que se repite"
+  },
+  {
+   "desde": 4,
+   "nombre": "el beso"
+  },
+  {
+   "desde": 6,
+   "nombre": "el choque"
+  },
+  {
+   "desde": 11,
+   "nombre": "los intentos fallidos"
+  },
+  {
+   "desde": 13,
+   "nombre": "dejar de calcular"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la película no tiene una cuenta regresiva en pantalla"
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "navidad en la escena de la frase",
+   "obra": "Una sola Navidad se repite cada vez que despiertas.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "cabaña en la escena de la frase",
+   "obra": "Llegas a la cabaña nevada de tu familia, como cada diciembre.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "enamorada en la escena de la frase",
+   "obra": "Llevas años enamorada del mayor, y este año por fin se lo dirás.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "el beso en la escena de la frase",
+   "obra": "Pero esa noche bebes de más, besas al menor y el mayor lo ve.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "venta en la escena de la frase",
+   "obra": "Lo peor: a la mañana siguiente, la familia anuncia que vende la cabaña en primavera.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "choque en la escena de la frase",
+   "obra": "Entonces, de regreso, el auto choca contra un camión.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "avión en la escena de la frase",
+   "obra": "Y despiertas otra vez en el avión, con el mismo día.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "golpe en la escena de la frase",
+   "obra": "Cada vez que te golpeas la cabeza, el día vuelve a empezar.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "el tío en la escena de la frase",
+   "obra": "Por eso solo tu tío, el único que te cree, sabe que es el mismo día.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "tradición en la escena de la frase",
+   "obra": "Mientras tanto intentas salvarlo todo aferrándote a cada tradición de la familia, y fracasas.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "sinceridad en la escena de la frase",
+   "obra": "El problema: pruebas la sinceridad brutal, y cada fallo te devuelve al principio.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "amor en la escena de la frase",
+   "obra": "De vuelta en la cabaña, tu tío te pide elegir por amor, no por miedo.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "corazón en la escena de la frase",
+   "obra": "Entonces dejas de calcular, y lo único que se repite es decidir con el corazón.",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "¿y ahora? en la escena de la frase",
+   "obra": "Y justo cuando crees que ya rompiste el bucle…",
+   "elemento": "mae"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "¿repetirías? en la escena de la frase",
+   "obra": "¿Repetirías la Navidad hasta decir la verdad?",
+   "elemento": "mae"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 1,
+   "idea": "la fecha que se repite",
+   "elemento": "calendario",
+   "etapas": [
+    "el calendario aparece en la pared",
+    "las hojas pasan y vuelven atrás",
+    "el calendario queda en la pared"
+   ]
+  },
+  {
+   "frase": 5,
+   "idea": "la cabaña se vende",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato aparece en la mesa",
+    "el contrato se acerca a la cámara",
+    "el contrato queda sobre la mesa"
+   ]
+  },
+  {
+   "frase": 7,
+   "idea": "el mismo día vuelve",
+   "elemento": "calendario",
+   "etapas": [
+    "el calendario aparece en la pared",
+    "la hoja vuelve al 21 de diciembre",
+    "el calendario queda en la pared"
+   ]
+  },
+  {
+   "frase": 16,
+   "idea": "la Navidad que se repite",
+   "elemento": "calendario",
+   "etapas": [
+    "el calendario aparece en la pared",
+    "las hojas pasan una tras otra",
+    "el calendario queda en la pared"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "azul de nieve, blanco cálido y rojo de Navidad",
+  "lugares": [
+   "casa_nevada",
+   "carretera",
+   "avion"
+  ],
+  "personajes": [
+   "mae",
+   "andrew",
+   "tio"
+  ],
+  "objetos": [
+   "calendario",
+   "auto",
+   "contrato"
+  ],
+  "icono": {
+   "objeto": "calendario",
+   "frases": [
+    1,
+    7,
+    16
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la Navidad que se repite"
+   },
+   {
+    "frase": 6,
+    "momento": "el choque"
+   },
+   {
+    "frase": 7,
+    "momento": "despertar en el avión"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "la Navidad que se repite y la cabaña"
+   },
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "el beso y la venta"
+   },
+   {
+    "frases": [
+     12,
+     13
+    ],
+    "momento": "el consejo y el cambio"
+   }
+  ],
+  "tema": "amar sin miedo, cuando el tiempo parece repetirse",
+  "spoilers": [
+   "cómo termina el bucle",
+   "el salto desde el techo",
+   "que la cabaña se salva",
+   "quién termina con quién"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en Navidad, una mujer en una cabaña nevada de Utah, con la familia de siempre, besa al hermano menor del chico que ama; al día siguiente la familia anuncia que vende la cabaña. Camino a casa, un accidente la devuelve al avión y el día se repite.",
+    "Acto 2: nadie la cree salvo su tío; ella prueba tradiciones y sinceridad brutal, y cada fallo la devuelve al avión. El tío le pide que elija por amor, no por miedo.",
+    "Acto 3 (uso interno, nunca en la voz): en la última vuelta deja de calcular, confiesa lo que siente frente a todos, salta desde el techo y el chico la atrapa; el bucle se rompe. La cabaña se salva y el final tiene una pareja definida."
+   ],
+   "hitos": [
+    {
+     "hito": "una mujer pasa la Navidad en una cabaña nevada de Utah con la familia de siempre",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "está enamorada del hijo mayor de esa familia",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "besa al hermano menor en Navidad y el hijo mayor lo ve",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "la familia anuncia que vende la cabaña",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "un accidente camino a casa la devuelve al avión y el día se repite",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      7
+     ]
+    },
+    {
+     "hito": "cada golpe en la cabeza reinicia la Navidad",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "solo su tío la cree",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "intenta salvar la cabaña con tradiciones y fracasa",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "la sinceridad brutal tampoco funciona",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "el tío le pide que elija por amor y no por miedo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "deja de calcular cada detalle",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "al final dice lo que siente frente a todos",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "cómo se rompe el bucle (salto desde el techo y el chico la atrapa)",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la cabaña se salva y quién termina con quién",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "mae": "Protagonista; cabello largo castaño y chaqueta roja. Repite la Navidad y busca cómo cambiar su futuro.",
+    "andrew": "Hijo mayor de la familia de la cabaña; cabello corto, barba y saco gris azulado. Es el chico que ella ama.",
+    "theo": "Hermano menor; cabello rizado rubio y suéter amarillo. Es el que la besa en la primera versión de la noche.",
+    "tio": "Tío de la protagonista; cabello canoso, barba, lentes y chaqueta marrón. Es el único que sabe del bucle.",
+    "amigo": "Amigo de la invitación final; pelo corto rubio, lentes y camisa naranja."
+   },
+   "palabras_spoiler": [
+    "techo",
+    "salto",
+    "atrapa",
+    "se salva"
+   ],
+   "fuentes": [
+    "https://totallythebomb.com/in-a-holidaze-ending-explained/",
+    "https://www.screen-report.com/netflix/in-a-holidaze-ending-explained-netflix",
+    "https://economictimes.indiatimes.com/magazines/panache/in-a-holidaze-ending-explained-does-mae-escape-the-christmas-time-loop-and-end-up-with-andrew/articleshow/136399370.cms",
+    "http://www.theguardian.com/film/2026/dec/02/in-a-holidaze-review-netflix-christmas-romcom",
+    "https://www.tvinsider.com/swooon/1315589/in-a-holidaze-maddie-ziegler-book-changes-rob-lowe-tiffany-paulsen-interview",
+    "https://endingexplained.in/movies/in-a-holidaze-ending-explained"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "comedia",
+    "drama"
+   ],
+   "tono": "cálido y con humor, con tensión en cada reinicio",
+   "gancho": "curiosidad",
+   "por_que": "una Navidad que se repite obliga a preguntar cuándo se rompe el ciclo"
+  },
+  "ambiente": {
+   "casa_nevada": {
+    "luz": "luz de nieve de día y luces cálidas de noche",
+    "clima": "nieve afuera",
+    "color": "blanco y rojo"
+   },
+   "carretera": {
+    "luz": "luz gris de invierno",
+    "clima": "nieve en el camino",
+    "color": "gris y blanco"
+   },
+   "avion": {
+    "luz": "luz fría de cabina de día",
+    "clima": "cabina cerrada",
+    "color": "gris y azul"
+   },
+   "sala": {
+    "luz": "chimenea cálida de noche",
+    "clima": "interior cálido",
+    "color": "naranja y café"
+   }
+  },
+  "caracterizacion": {
+   "mae": {
+    "ambiente": "casa_nevada",
+    "rasgos_en_escena": "chaqueta roja y cabello largo; en el avión lleva la misma chaqueta"
+   },
+   "andrew": {
+    "ambiente": "casa_nevada",
+    "rasgos_en_escena": "saco gris azulado; en la nieve lleva el mismo saco"
+   },
+   "tio": {
+    "ambiente": "casa_nevada",
+    "rasgos_en_escena": "chaqueta marrón y lentes; en la sala mantiene el mismo look"
+   },
+   "amigo": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "camisa naranja y lentes"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Una sola Navidad se repite cada vez que despiertas.",
+   "clave": "NAVIDAD",
+   "promesa": true,
+   "escena": "casa_nevada dia | mae:parado:neutral@-0.4, andrew:parado:feliz@0.9 | calendario@0.8+ | general>primer_plano",
+   "ve": {
+    "Navidad": "calendario",
+    "repite": "mae",
+    "despiertas": "mae"
+   }
+  },
+  {
+   "texto": "Llegas a la cabaña nevada de tu familia, como cada diciembre.",
+   "clave": "CABAÑA",
+   "kicker": "LA CABAÑA",
+   "escena": "casa_nevada dia extras3 | mae:caminar:feliz@-0.6~0.2, andrew:parado:neutral@0.9 | maleta@0.5 | general",
+   "ve": {
+    "Llegas": "mae",
+    "cabaña": "casa_nevada",
+    "nevada": "casa_nevada"
+   }
+  },
+  {
+   "texto": "Llevas años enamorada del mayor, y este año por fin se lo dirás.",
+   "clave": "ENAMORADA",
+   "kicker": "EL PLAN",
+   "escena": "casa_nevada dia | mae:parado:decidido@-0.5, andrew:parado:neutral@0.7 | | medio",
+   "ve": {
+    "enamorada": "mae",
+    "mayor": "andrew",
+    "dirás": "mae"
+   }
+  },
+  {
+   "texto": "Pero esa noche bebes de más, besas al menor y el mayor lo ve.",
+   "clave": "EL BESO",
+   "kicker": "PERO",
+   "momento": true,
+   "escena": "casa_nevada noche | mae:caminar:triste@-0.3~0.2, theo:parado:feliz@-0.8, andrew:parado:triste@0.9 | | primer_plano",
+   "ve": {
+    "bebes": "mae",
+    "menor": "theo",
+    "mayor": "andrew"
+   }
+  },
+  {
+   "texto": "Lo peor: a la mañana siguiente, la familia anuncia que vende la cabaña en primavera.",
+   "clave": "VENTA",
+   "kicker": "LO PEOR",
+   "momento": true,
+   "escena": "casa_nevada dia | mae:parado:triste@-0.6, andrew:parado:neutral@0.9 | contrato@0.5 | general",
+   "ve": {
+    "vende": "contrato",
+    "cabaña": "casa_nevada",
+    "anuncia": "andrew"
+   }
+  },
+  {
+   "texto": "Entonces, de regreso, el auto choca contra un camión.",
+   "clave": "CHOQUE",
+   "kicker": "ENTONCES",
+   "momento": true,
+   "escena": "carretera dia | mae:correr:miedo@-0.4~0.4 | auto@0.5 | contrapicado temblor",
+   "ve": {
+    "regreso": "carretera",
+    "auto": "auto",
+    "choca": "auto",
+    "camión": "auto"
+   }
+  },
+  {
+   "texto": "Y despiertas otra vez en el avión, con el mismo día.",
+   "clave": "AVIÓN",
+   "kicker": "DE NUEVO",
+   "escena": "avion dia | mae:caminar:miedo@-0.6~0.3 | calendario@0.9+ | medio",
+   "ve": {
+    "despiertas": "mae",
+    "avión": "avion",
+    "mismo": "calendario"
+   }
+  },
+  {
+   "texto": "Cada vez que te golpeas la cabeza, el día vuelve a empezar.",
+   "clave": "GOLPE",
+   "kicker": "LA REGLA",
+   "escena": "avion dia | mae:caminar:miedo@-0.4~0.3 | | medio temblor",
+   "ve": {
+    "golpeas": "mae",
+    "cabeza": "mae",
+    "vuelve": "mae"
+   }
+  },
+  {
+   "texto": "Por eso solo tu tío, el único que te cree, sabe que es el mismo día.",
+   "clave": "EL TÍO",
+   "kicker": "EL TÍO",
+   "escena": "casa_nevada dia | mae:parado:neutral@-0.5, tio:caminar:feliz@0.8~0.5 | | lateral",
+   "ve": {
+    "tío": "tio",
+    "cree": "tio",
+    "sabe": "tio"
+   }
+  },
+  {
+   "texto": "Mientras tanto intentas salvarlo todo aferrándote a cada tradición de la familia, y fracasas.",
+   "clave": "TRADICIÓN",
+   "kicker": "INTENTOS",
+   "escena": "casa_nevada dia | mae:caminar:decidido@-0.5~0.2, tio:parado:neutral@0.8 | | lateral",
+   "ve": {
+    "intentas": "mae",
+    "tradición": "tio",
+    "fracasas": "mae"
+   }
+  },
+  {
+   "texto": "El problema: pruebas la sinceridad brutal, y cada fallo te devuelve al principio.",
+   "clave": "SINCERIDAD",
+   "kicker": "EL PROBLEMA",
+   "momento": true,
+   "escena": "casa_nevada dia | mae:sentado:enojo@-0.3, tio:sentado:neutral@0.8 | | general>primer_plano",
+   "ve": {
+    "pruebas": "mae",
+    "fallo": "tio",
+    "principio": "casa_nevada"
+   }
+  },
+  {
+   "texto": "De vuelta en la cabaña, tu tío te pide elegir por amor, no por miedo.",
+   "clave": "AMOR",
+   "kicker": "EL CONSEJO",
+   "escena": "casa_nevada dia | mae:sentado:neutral@-0.4, tio:parado:feliz@0.8 | luces@0.8 | medio",
+   "ve": {
+    "cabaña": "casa_nevada",
+    "tío": "tio",
+    "amor": "tio"
+   }
+  },
+  {
+   "texto": "Entonces dejas de calcular, y lo único que se repite es decidir con el corazón.",
+   "clave": "CORAZÓN",
+   "kicker": "EL CAMBIO",
+   "momento": true,
+   "estribillo": true,
+   "escena": "casa_nevada dia | mae:caminar:decidido@-0.4~0.2, tio:parado:feliz@0.8 | | picado",
+   "ve": {
+    "calcular": "mae",
+    "decidir": "mae",
+    "corazón": "mae"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees que ya rompiste el bucle…",
+   "clave": "¿Y AHORA?",
+   "insinuado": true,
+   "escena": "casa_nevada noche | mae:parado:miedo@-1.0, andrew:parado:neutral@1.1 | | general",
+   "ve": {
+    "crees": "andrew",
+    "rompiste": "mae",
+    "bucle": "casa_nevada"
+   }
+  },
+  {
+   "texto": "Atrapada en las vacaciones.",
+   "clave": "ATRAPADA EN LAS VACACIONES",
+   "titulo": true,
+   "escena": "casa_nevada noche | mae:parado:triste@-1.1, andrew:parado:triste@1.1 | | general"
+  },
+  {
+   "texto": "¿Repetirías la Navidad hasta decir la verdad?",
+   "clave": "¿REPETIRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "casa_nevada noche | mae:parado:neutral@-0.6, andrew:parado:neutral@0.6 | calendario@0.7 | general>primer_plano",
+   "ve": {
+    "repetirías": "mae",
+    "Navidad": "calendario",
+    "verdad": "andrew"
+   }
+  },
+  {
+   "texto": "Envíasela a quien ama el romance.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "sala noche extras3 | amigo:hablar+senalar:feliz@-0.6, mae:parado:feliz@0.6 | | general",
+   "ve": {
+    "quien": "amigo",
+    "ama": "amigo",
+    "romance": "sala"
+   }
+  }
+ ]
+}

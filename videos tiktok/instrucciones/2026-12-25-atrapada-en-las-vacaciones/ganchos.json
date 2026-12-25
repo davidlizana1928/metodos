@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "Cada vez que despiertas, vuelve la misma Navidad.",
+  "ingles": "Every time you wake up, the same Christmas comes back.",
+  "forma": "cifra",
+  "puntaje": 50,
+  "puntaje_base": 40,
+  "banda": "WEAK",
+  "formula": "Unclassified",
+  "puntaje_es": 33,
+  "propiedades": {
+   "SPECIFICITY": 40,
+   "ADDRESS": 76,
+   "STAKES": 22,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Cada vez que despiertas, vuelve la misma Navidad.",
+   "ingles": "Every time you wake up, the same Christmas comes back.",
+   "forma": "cifra",
+   "puntaje": 50,
+   "puntaje_base": 40,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 33,
+   "propiedades": {
+    "SPECIFICITY": 40,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Qué harías si tus vacaciones se repitieran hasta que cambies?",
+   "ingles": "What would you do if your vacation kept repeating until you changed?",
+   "forma": "pregunta",
+   "puntaje": 49,
+   "puntaje_base": 49,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 76,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un accidente en la nieve y una Navidad que nunca termina.",
+   "ingles": "A crash in the snow and a Christmas that never ends.",
+   "forma": "cifra",
+   "puntaje": 48,
+   "puntaje_base": 38,
+   "banda": "WEAK",
+   "formula": "The Impossible Claim",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 40,
+    "ADDRESS": 26,
+    "STAKES": 48,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que tu accidente te deja atrapada en las mismas vacaciones.",
+   "ingles": "Imagine your accident leaves you stuck on the same vacation.",
+   "forma": "imagina",
+   "puntaje": 46,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un solo día de Navidad, repetido una y otra vez.",
+   "ingles": "One single Christmas Day, repeated again and again.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 46,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 89
+   }
+  }
+ ]
+}
