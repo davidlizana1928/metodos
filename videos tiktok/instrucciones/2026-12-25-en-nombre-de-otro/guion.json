@@ -1,0 +1,633 @@
+{
+ "titulo": "En nombre de otro",
+ "anio": "2026",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1f3a6a",
+  "b": "#f2e8d8",
+  "acento": "#ff2a4a"
+ },
+ "reparto": {
+  "hijo": "hombre pelo=melena colorPelo=#6a4a2a ropa=#2a2a2a pantalon=#2a3040 zapatos=#14141a",
+  "padre": "hombre pelo=canoso barba saco=#3a3a3a ropa=#2a2a2a pantalon=#1c1c1c zapatos=#0c0c10",
+  "inspector": "hombre pelo=rizado barba saco=#2a3a5a ropa=#e6e6e6 pantalon=#2a2a2a zapatos=#14141a",
+  "inspectora": "mujer pelo=largo colorPelo=#3a2a1a saco=#2a3a5a ropa=#e6e6e6 pantalon=#2a2a2a zapatos=#14141a",
+  "amigo": "hombre pelo=corto colorPelo=rubio lentes piel=#f2c8a6 ropa=#ff8a3a pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la confesión en la comisaría"
+  },
+  {
+   "desde": 7,
+   "nombre": "el caso se derrumba"
+  },
+  {
+   "desde": 8,
+   "nombre": "el café"
+  },
+  {
+   "desde": 11,
+   "nombre": "otro caso"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la película no fija una cuenta regresiva en pantalla"
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "nochebuena en la escena de la frase",
+   "obra": "Dos o tres muertos, una comisaría y una Nochebuena que nadie olvida.",
+   "elemento": "inspector"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "dos inspectores en la escena de la frase",
+   "obra": "Entra a la comisaría y tú ves que pide hablar solo con dos inspectores.",
+   "elemento": "inspectora"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "hijo en la escena de la frase",
+   "obra": "Su hijo fue abatido a tiros por la policía, y la justicia dijo que fue legítimo.",
+   "elemento": "padre"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "estafador en la escena de la frase",
+   "obra": "Según el caso, tú nunca lo habrías creído: era un estafador que seducía a mujeres ricas.",
+   "elemento": "inspectora"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "no cree en la escena de la frase",
+   "obra": "Pero el padre no cree nada de eso, y tú sospechas por qué.",
+   "elemento": "inspectora"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "detalle en la escena de la frase",
+   "obra": "El padre repite cada detalle, y nadie lo interrumpe.",
+   "elemento": "inspector"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "crímenes en la escena de la frase",
+   "obra": "Entonces el caso se derrumba poco a poco, y aparecen crímenes nuevos.",
+   "elemento": "inspectora"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "café en la escena de la frase",
+   "obra": "Lo peor: le dice al inspector que envenenó su café.",
+   "elemento": "inspector"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "mal en la escena de la frase",
+   "obra": "Tú ves que el inspector empieza a sentirse mal, y pide ayuda a su compañera.",
+   "elemento": "inspectora"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "confesión en la escena de la frase",
+   "obra": "Después, el padre le pide una sola cosa: que confiese lo que hizo aquella noche.",
+   "elemento": "inspector"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "otro caso en la escena de la frase",
+   "obra": "Entonces aparece otro caso, y el padre aún no suelta la verdad.",
+   "elemento": "inspectora"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "policías en la escena de la frase",
+   "obra": "Mientras tanto, la comisaría se llena de policías que no entienden nada de lo que pasa.",
+   "elemento": "inspector"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "cabos en la escena de la frase",
+   "obra": "Entonces la inspectora ata cabos, y ve que esos dos muertos no encajan.",
+   "elemento": "inspectora"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "¿quién? en la escena de la frase",
+   "obra": "Y justo cuando crees saber quién miente…",
+   "elemento": "inspector"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "¿mentirías? en la escena de la frase",
+   "obra": "¿Mentirías por tu hijo, aunque sean dos muertos?",
+   "elemento": "padre"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 3,
+   "idea": "la justicia declara legítimo el disparo",
+   "elemento": "balanza",
+   "etapas": [
+    "la balanza aparece en la mesa",
+    "la balanza se inclina hacia la policía",
+    "la balanza queda quieta"
+   ]
+  },
+  {
+   "frase": 11,
+   "idea": "el caso nuevo en el calendario",
+   "elemento": "calendario",
+   "etapas": [
+    "el calendario aparece en la pared",
+    "una fecha se marca en rojo",
+    "el calendario queda en la pared"
+   ]
+  },
+  {
+   "frase": 8,
+   "idea": "el café y la sospecha",
+   "elemento": "cafe_derrama",
+   "etapas": [
+    "la taza aparece sobre la mesa",
+    "el café se derrama",
+    "el inspector se queda mirando la taza"
+   ]
+  },
+  {
+   "frase": 9,
+   "idea": "la sospecha crece",
+   "elemento": "cafe_derrama",
+   "etapas": [
+    "la taza sigue en la mesa",
+    "el inspector la mira",
+    "la mano se aleja de la taza"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "azul noche de Navidad y rojo de peligro",
+  "lugares": [
+   "comisaria",
+   "oficina"
+  ],
+  "personajes": [
+   "padre",
+   "inspector",
+   "inspectora"
+  ],
+  "objetos": [
+   "pantalla",
+   "cafe_derrama",
+   "luces"
+  ],
+  "icono": {
+   "objeto": "cafe_derrama",
+   "frases": [
+    1,
+    8,
+    9
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la confesión en la comisaría"
+   },
+   {
+    "frase": 7,
+    "momento": "el caso se derrumba"
+   },
+   {
+    "frase": 8,
+    "momento": "el café"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "la confesión y la regla"
+   },
+   {
+    "frases": [
+     7,
+     8
+    ],
+    "momento": "el café envenenado"
+   },
+   {
+    "frases": [
+     12,
+     13
+    ],
+    "momento": "la policía y la inspectora"
+   }
+  ],
+  "tema": "mentir por quien se ama cuando la verdad cuesta caro",
+  "spoilers": [
+   "la muerte de los dos hombres de la apertura",
+   "el papel de la esposa del inspector",
+   "el antídoto que es veneno",
+   "el final del inspector"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en Nochebuena, un hombre entra a una comisaría y confiesa dos o tres asesinatos; solo habla con dos inspectores y pide que nadie lo interrumpa.",
+    "Acto 2: su hijo fue abatido a tiros por la policía y la justicia lo declaró legítimo; el padre cree que el chico era inocente de otro delito y cuestiona la versión; en la comisaría afirma haber envenenado el café del inspector.",
+    "Acto 3 (uso interno, nunca en la voz): la confesión era real; el antídoto que ofrece el padre es veneno; la esposa del inspector se hizo pasar por la testigo y el inspector mintió para protegerla."
+   ],
+   "hitos": [
+    {
+     "hito": "un hombre confiesa dos o tres asesinatos en Nochebuena",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "solo habla con dos inspectores",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "su hijo fue abatido a tiros por la policía",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "el hijo era un estafador de mujeres ricas, según el caso",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "el padre no cree la versión y decide hablar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el caso se derrumba y aparecen crímenes nuevos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "le dice al inspector que envenenó su café",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "el inspector se siente mal y pide ayuda",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "el padre pide que el inspector confiese",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "aparece otro caso",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "la inspectora ata cabos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "la esposa del inspector se hizo pasar por la testigo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el antídoto que ofrece el padre es veneno",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el padre confiesa tres asesinatos reales",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "padre": "Padre que se entrega en la comisaría; cabello canoso y barba; chaqueta oscura.",
+    "inspector": "Inspector que lleva el caso del hijo; cabello rizado y barba; saco azul marino.",
+    "inspectora": "Inspectora compañera del inspector; cabello largo castaño; saco azul marino.",
+    "amigo": "Amigo de la invitación final; pelo corto rubio, lentes y camisa naranja."
+   },
+   "palabras_spoiler": [
+    "antídoto",
+    "veneno",
+    "esposa",
+    "murió",
+    "asesinos reales"
+   ],
+   "fuentes": [
+    "https://media.netflix.com/en/only-on-netflix/82061938",
+    "https://www.netflix.com/title/82061938",
+    "https://www.elindependiente.com/tendencias/cine/2026/12/14/final-explicado-en-nombre-de-otro-mirna-victor",
+    "https://guides.justwatch.com/es/en-nombre-de-otro-final-explicado",
+    "https://butwhytho.net/2026/12/proxies-review-netflix-thriller",
+    "https://www.commonsensemedia.org/es/resenas-pelicula/en-nombre-de-otro"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "drama"
+   ],
+   "tono": "tenso y frío, con luces de Navidad que contrastan con el peligro",
+   "gancho": "giro",
+   "por_que": "la confesión de dos o tres asesinatos en Nochebuena obliga a preguntar quién miente"
+  },
+  "ambiente": {
+   "comisaria": {
+    "luz": "luces de Navidad y tubos blancos de noche",
+    "clima": "aire frío y cerrado",
+    "color": "azul y blanco con luz roja"
+   },
+   "interrogatorio": {
+    "luz": "lámpara cenital fría de noche",
+    "clima": "interior cerrado",
+    "color": "gris y azul"
+   },
+   "oficina": {
+    "luz": "pantallas verdes y tubos blancos de noche",
+    "clima": "interior cerrado",
+    "color": "gris y verde"
+   }
+  },
+  "caracterizacion": {
+   "padre": {
+    "ambiente": "comisaria",
+    "rasgos_en_escena": "chaqueta oscura y barba; en la comisaría lleva la misma chaqueta"
+   },
+   "inspector": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "saco azul marino; en el interrogatorio lo lleva abotonado"
+   },
+   "inspectora": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "cabello largo recogido y saco azul; en la oficina lleva el mismo saco"
+   },
+   "amigo": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "camisa naranja y lentes; en la sala mantiene el mismo look"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Dos o tres muertos, una comisaría y una Nochebuena que nadie olvida.",
+   "clave": "NOCHEBUENA",
+   "promesa": true,
+   "escena": "comisaria noche | padre:caminar+hablar:neutral@-0.9~0.2, inspector:parado:decidido@0.9 | luces@0.9+, cafe_derrama@0.5+ | general>primer_plano",
+   "ve": {
+    "comisaría": "luces",
+    "tres": "padre",
+    "nadie": "inspector"
+   }
+  },
+  {
+   "texto": "Entra a la comisaría y tú ves que pide hablar solo con dos inspectores.",
+   "clave": "DOS INSPECTORES",
+   "kicker": "LA REGLA",
+   "escena": "comisaria noche | padre:caminar:neutral@-0.9~0.2, inspectora:parado:neutral@0.9 | luces@0.9 | general",
+   "ve": {
+    "entra": "padre",
+    "inspectores": "inspectora",
+    "dos": "inspectora"
+   }
+  },
+  {
+   "texto": "Su hijo fue abatido a tiros por la policía, y la justicia dijo que fue legítimo.",
+   "clave": "HIJO",
+   "kicker": "EL HIJO",
+   "escena": "comisaria noche | padre:parado:triste@-0.6, hijo:parado:triste@0.5 | pantalla@0.8, balanza@0.7 | medio",
+   "ve": {
+    "abatido": "hijo",
+    "tiros": "pantalla",
+    "hijo": "hijo"
+   }
+  },
+  {
+   "texto": "Según el caso, tú nunca lo habrías creído: era un estafador que seducía a mujeres ricas.",
+   "clave": "ESTAFADOR",
+   "escena": "oficina noche | padre:caminar:enojo@-0.9~-0.5, inspectora:parado:neutral@0.9 | pantalla@0.8 | general",
+   "ve": {
+    "estafador": "pantalla",
+    "mujeres": "inspectora",
+    "caso": "inspectora"
+   }
+  },
+  {
+   "texto": "Pero el padre no cree nada de eso, y tú sospechas por qué.",
+   "clave": "NO CREE",
+   "kicker": "PERO",
+   "escena": "oficina noche | padre:caminar:decidido@-0.9~0.2, inspectora:parado:neutral@0.9 | | medio",
+   "ve": {
+    "padre": "padre",
+    "cree": "padre",
+    "sospechas": "inspectora"
+   }
+  },
+  {
+   "texto": "El padre repite cada detalle, y nadie lo interrumpe.",
+   "clave": "DETALLE",
+   "escena": "oficina noche | padre:caminar:decidido@-0.9~0.2, inspector:sentado:neutral@0.9 | | medio",
+   "ve": {
+    "padre": "padre",
+    "detalle": "padre",
+    "interrumpe": "inspector"
+   }
+  },
+  {
+   "texto": "Entonces el caso se derrumba poco a poco, y aparecen crímenes nuevos.",
+   "clave": "CRÍMENES",
+   "kicker": "ENTONCES",
+   "momento": true,
+   "escena": "oficina noche | inspector:parado:neutral@-0.9, inspectora:caminar:decidido@0.9~0.6 | pantalla@0.9+ | general>primer_plano",
+   "ve": {
+    "derrumba": "pantalla",
+    "crímenes": "inspectora",
+    "nuevos": "pantalla"
+   }
+  },
+  {
+   "texto": "Lo peor: le dice al inspector que envenenó su café.",
+   "clave": "CAFÉ",
+   "kicker": "LO PEOR",
+   "momento": true,
+   "escena": "oficina noche | padre:sentado:decidido@-0.9, inspector:sentado:miedo@0.9 | cafe_derrama@0.4 | primer_plano",
+   "ve": {
+    "envenenó": "cafe_derrama",
+    "café": "cafe_derrama",
+    "inspector": "inspector"
+   }
+  },
+  {
+   "texto": "Tú ves que el inspector empieza a sentirse mal, y pide ayuda a su compañera.",
+   "clave": "MAL",
+   "escena": "oficina noche | inspector:caminar+gritar:miedo@-0.9~-0.3, inspectora:correr:decidido@0.9 | cafe_derrama@0.4 | contrapicado temblor",
+   "ve": {
+    "mal": "inspector",
+    "compañera": "inspectora",
+    "ayuda": "inspectora"
+   }
+  },
+  {
+   "texto": "Después, el padre le pide una sola cosa: que confiese lo que hizo aquella noche.",
+   "clave": "CONFESIÓN",
+   "escena": "oficina noche | padre:parado:decidido@-0.9, inspector:sentado:miedo@0.9 | | primer_plano",
+   "ve": {
+    "pide": "padre",
+    "confiese": "inspector",
+    "hizo": "inspector"
+   }
+  },
+  {
+   "texto": "Entonces aparece otro caso, y el padre aún no suelta la verdad.",
+   "clave": "OTRO CASO",
+   "kicker": "EL PROBLEMA",
+   "momento": true,
+   "escena": "oficina noche | padre:parado:neutral@-0.9, inspectora:caminar:decidido@0.9~0.6 | pantalla@0.8, calendario@0.6 | general",
+   "ve": {
+    "caso": "pantalla",
+    "verdad": "padre",
+    "aparece": "inspectora"
+   }
+  },
+  {
+   "texto": "Mientras tanto, la comisaría se llena de policías que no entienden nada de lo que pasa.",
+   "clave": "POLICÍAS",
+   "escena": "comisaria noche extras3 | padre:parado:neutral@-0.9, inspector:parado:miedo@0.9 | luces@0.9 | general",
+   "ve": {
+    "comisaría": "luces",
+    "policías": "inspector",
+    "entienden": "inspector"
+   }
+  },
+  {
+   "texto": "Entonces la inspectora ata cabos, y ve que esos dos muertos no encajan.",
+   "clave": "CABOS",
+   "estribillo": true,
+   "escena": "oficina noche | inspectora:caminar+senalar:decidido@-0.9~0.0, inspector:parado:miedo@0.9 | pantalla@0.7 | general>primer_plano",
+   "ve": {
+    "ata": "inspectora",
+    "cabos": "pantalla",
+    "encajan": "inspectora"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees saber quién miente…",
+   "clave": "¿QUIÉN?",
+   "insinuado": true,
+   "escena": "oficina noche | padre:parado:neutral@-0.9, inspector:parado:miedo@0.9 | cafe_derrama@0.6 | general",
+   "ve": {
+    "crees": "inspector",
+    "miente": "padre"
+   }
+  },
+  {
+   "texto": "En nombre de otro.",
+   "clave": "EN NOMBRE DE OTRO",
+   "titulo": true,
+   "escena": "comisaria noche | padre:parado:triste@-1.1, inspectora:parado:triste@1.1 | | general"
+  },
+  {
+   "texto": "¿Mentirías por tu hijo, aunque sean dos muertos?",
+   "clave": "¿MENTIRÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "comisaria noche | hijo:parado:triste@-0.9, padre:parado:neutral@0.9 | luces@0.9 | primer_plano",
+   "ve": {
+    "mentirías": "padre",
+    "hijo": "padre",
+    "muertos": "luces"
+   }
+  },
+  {
+   "texto": "Envíasela a quien siempre busca un thriller con giros.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "sala noche | amigo:hablar+senalar:feliz@-0.6, inspectora:parado:feliz@0.6 | | general",
+   "ve": {
+    "quien": "amigo",
+    "busca": "amigo",
+    "giros": "inspectora"
+   }
+  }
+ ]
+}

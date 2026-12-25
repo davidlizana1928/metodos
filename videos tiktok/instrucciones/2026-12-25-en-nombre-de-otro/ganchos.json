@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "Dos o tres muertos, una comisaría y una Nochebuena que nadie olvida.",
+  "ingles": "Two or three dead, a police station and a Christmas Eve nobody forgets.",
+  "forma": "cifra",
+  "puntaje": 52,
+  "puntaje_base": 42,
+  "banda": "WEAK",
+  "formula": "Unclassified",
+  "puntaje_es": 34,
+  "propiedades": {
+   "SPECIFICITY": 46,
+   "ADDRESS": 26,
+   "STAKES": 48,
+   "CURIOSITY": 41,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Dos o tres muertos, una comisaría y una Nochebuena que nadie olvida.",
+   "ingles": "Two or three dead, a police station and a Christmas Eve nobody forgets.",
+   "forma": "cifra",
+   "puntaje": 52,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 46,
+    "ADDRESS": 26,
+    "STAKES": 48,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Confesar tres asesinatos la víspera de Navidad: ¿quién está mintiendo?",
+   "ingles": "Confessing three murders on Christmas Eve: who is lying?",
+   "forma": "cifra",
+   "puntaje": 47,
+   "puntaje_base": 37,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 46,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un hombre confiesa dos o tres asesinatos en Nochebuena, y solo habla con dos policías.",
+   "ingles": "A man confesses two or three murders on Christmas Eve, and only talks to two cops.",
+   "forma": "cifra",
+   "puntaje": 45,
+   "puntaje_base": 35,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 46,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que te entregas a la policía en Nochebuena y confiesas dos o tres asesinatos.",
+   "ingles": "Imagine turning yourself in on Christmas Eve and confessing two or three murders.",
+   "forma": "imagina",
+   "puntaje": 45,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 46,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Mentirías por tu hijo si la policía lo mató?",
+   "ingles": "Would you lie for your son if the police killed him?",
+   "forma": "pregunta",
+   "puntaje": 44,
+   "puntaje_base": 44,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  }
+ ]
+}
