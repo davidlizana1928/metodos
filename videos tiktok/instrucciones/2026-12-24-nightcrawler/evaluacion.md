@@ -3,7 +3,7 @@
 Ejecución programada «3 Videos YouTube» (5:46, hora de Chile), 24-12-2026. Modo autónomo: sin encargo, se eligió la obra con §2 y §3 de la skill.
 
 ## Tendencias
-- **yt-viral (escaneo de las 5:46 en `videos tiktok/tendencias/2026-12-24-4h/viral.json`):** no hubo un clip de *Nightcrawler* en el top. Lo más alto fue *Avengers: Doomsday* (133× su mediana) y un clip de *Geostorm*. Ninguno de los dos se eligió (ver Ideas).
+- **yt-viral (no se corrió en la ejecución de las 5:46):** los datos de tendencias vienen del escaneo de las 4:46 (`videos tiktok/tendencias/2026-12-24-4h/viral.json`), no de un escaneo propio de esta ejecución. Ahí no aparece *Nightcrawler*; lo más alto fue *Avengers: Doomsday* (133× su mediana) y un clip de *Geostorm*. Ninguno de los dos se eligió (ver Ideas).
 - **Búsqueda web (máx. 6):** no se encontró ranking de esta semana para *Nightcrawler* en Netflix Chile, TikTok ni Reddit (las redes directas están bloqueadas en este entorno).
 - **Cómo viralizarlo:** la premisa de la regla («la sangre paga más que un sueldo») se entiende en la primera frase, sin haber visto la obra. El dilema final («¿Filmarías sangre ajena si te hiciera rico?») pide una respuesta de sí o no, que es lo que más comentarios genera.
 - **Señal débil y declarada:** no hay una señal de tendencia fuerte para esta obra. Se eligió por la fuerza de la premisa y por no repetir el ángulo de bucle temporal de las últimas ejecuciones.

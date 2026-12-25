@@ -1,0 +1,663 @@
+{
+ "titulo": "Shelter",
+ "anio": "2026",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#14202c",
+  "b": "#e8e4d8",
+  "acento": "#ff9a3a"
+ },
+ "reparto": {
+  "tu": "hombre pelo=corto barba lentes piel=#c8956c chaqueta=#3a3a3a ropa=#2a2a2a pantalon=#1c1c1c zapatos=#0c0c10",
+  "niña": "nina pelo=largo colorPelo=#8a5a3a piel=#f2c8a6 ropa=#6a8a9a pantalon=#2a3040 zapatos=#14141a",
+  "tio": "hombre pelo=canoso barba piel=#d8a878 ropa=#5a6a4a pantalon=#3a3a3a zapatos=#14141a",
+  "jefe": "hombre pelo=canoso lentes piel=#e0b898 saco=#2a3050 ropa=#e6e6e6 pantalon=#2a2a2a zapatos=#14141a",
+  "mercenario": "hombre pelo=calvo barba piel=#b07850 chaqueta=#2a2a2a ropa=#3a3a3a pantalon=#1c1c1c zapatos=#0c0c10",
+  "soldado": "hombre casco piel=#c8956c ropa=#3a4a2a pantalon=#2a3020 zapatos=#0c0c10",
+  "amigo": "hombre pelo=corto colorPelo=rubio lentes piel=#f2c8a6 ropa=#ff8a3a pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la niña trae las compras"
+  },
+  {
+   "desde": 5,
+   "nombre": "la cámara lo reconoce"
+  },
+  {
+   "desde": 6,
+   "nombre": "el equipo de soldados"
+  },
+  {
+   "desde": 9,
+   "nombre": "la persecución"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la película no fija una cuenta regresiva en pantalla"
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "playa en la escena de la frase",
+   "obra": "Un ex asesino vive solo junto al mar, hasta que una niña le trae las compras.",
+   "elemento": "niña"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "tormenta en la escena de la frase",
+   "obra": "Una tormenta atrapa a la niña y a su tío en la costa.",
+   "elemento": "niña"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "tobillo en la escena de la frase",
+   "obra": "El tío se ahoga, y tú ves cómo ella se lastima un tobillo.",
+   "elemento": "niña"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "cabaña en la escena de la frase",
+   "obra": "Tú la acoges en tu cabaña hasta que sane, y la cuidas como si fuera tuya.",
+   "elemento": "niña"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "cámara en la escena de la frase",
+   "obra": "Pero al bajar al pueblo, una cámara te reconoce, y tu antiguo jefe lo sabe.",
+   "elemento": "jefe"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "soldados en la escena de la frase",
+   "obra": "El problema: tu exjefe envía un equipo de soldados a la playa para matarte.",
+   "elemento": "soldado"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "huida en la escena de la frase",
+   "obra": "Eliminas a los soldados y huyes con ella en un bote.",
+   "elemento": "soldado"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "granja en la escena de la frase",
+   "obra": "Lo peor: te escondes en una granja, y un mercenario de tu exjefe los encuentra.",
+   "elemento": "niña"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "persecución en la escena de la frase",
+   "obra": "Entonces huyen en un auto, y el mercenario los persigue por la carretera.",
+   "elemento": "niña"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "bar en la escena de la frase",
+   "obra": "Llegan a un bar nocturno, donde el mercenario entra con sus hombres.",
+   "elemento": "niña"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "salida en la escena de la frase",
+   "obra": "Tú eliminas a sus hombres, y sales del bar sin un rasguño.",
+   "elemento": "soldado"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "pelea en la escena de la frase",
+   "obra": "Después, el mercenario te enfrenta cara a cara, y tú sales vivo de la pelea.",
+   "elemento": "mercenario"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "niña en la escena de la frase",
+   "obra": "Tú llevas a la niña lejos, mientras el peligro se queda atrás en la costa.",
+   "elemento": "niña"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "de nuevo en la escena de la frase",
+   "obra": "Y justo cuando crees que estás a salvo, tu antiguo jefe da su última orden…",
+   "elemento": "jefe"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "¿confiarías? en la escena de la frase",
+   "obra": "¿Confiarías en un ex asesino con una niña?",
+   "elemento": "niña"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 5,
+   "idea": "la cámara reconoce al protagonista",
+   "elemento": "camara_espia",
+   "etapas": [
+    "la cámara aparece en la calle",
+    "la cámara enfoca al protagonista",
+    "el jefe recibe la imagen"
+   ]
+  },
+  {
+   "frase": 7,
+   "idea": "los soldados caen y la alarma suena",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma roja aparece en la playa",
+    "la alarma suena otra vez",
+    "los soldados quedan en la arena"
+   ]
+  },
+  {
+   "frase": 9,
+   "idea": "la persecución empieza",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma suena en el auto",
+    "el mercenario acelera",
+    "la carretera queda atrás"
+   ]
+  },
+  {
+   "frase": 6,
+   "idea": "el jefe envía soldados",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma roja aparece en la playa",
+    "la alarma suena",
+    "los soldados llegan a la orilla"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "azul de isla y naranja de peligro",
+  "lugares": [
+   "playa",
+   "calle",
+   "prado",
+   "carretera",
+   "bar",
+   "oficina",
+   "sala"
+  ],
+  "personajes": [
+   "tu",
+   "niña"
+  ],
+  "objetos": [
+   "ola",
+   "camara_espia",
+   "auto"
+  ],
+  "icono": {
+   "objeto": "ola",
+   "frases": [
+    1,
+    2,
+    3
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la niña trae las compras"
+   },
+   {
+    "frase": 5,
+    "momento": "la cámara lo reconoce"
+   },
+   {
+    "frase": 9,
+    "momento": "la persecución"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "la niña llega a la isla y la tormenta"
+   },
+   {
+    "frases": [
+     5,
+     6
+    ],
+    "momento": "la cámara delata y llegan los soldados"
+   },
+   {
+    "frases": [
+     11,
+     12
+    ],
+    "momento": "el bar y la pelea"
+   }
+  ],
+  "tema": "confiar en quien huye cuando alguien más lo necesita",
+  "spoilers": [
+   "la muerte del mercenario",
+   "la muerte del jefe",
+   "la niña escapa en barco a España",
+   "la pieza de ajedrez final"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: un ex agente escondido en una isla de Escocia recibe víveres de una niña; una tormenta mata al tío de ella y la hiere, y él la acoge.",
+    "Acto 2: al bajar al pueblo, una cámara conectada a los servicios secretos lo reconoce; su antiguo jefe manda soldados, él los elimina y huye con la niña; un mercenario los encuentra en una granja, los persigue y se enfrenta a él en un bar.",
+    "Acto 3 (uso interno, nunca en la voz): el mercenario y el jefe mueren; la niña sale del país en barco; una pieza de ajedrez llega a ella meses después."
+   ],
+   "hitos": [
+    {
+     "hito": "la niña trae víveres a la isla",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "una tormenta se lleva al tío y hiere a la niña",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "él la acoge en su cabaña",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "una cámara lo reconoce al bajar al pueblo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "su antiguo jefe envía soldados a la isla",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "elimina a los soldados y huye con la niña",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "un mercenario los encuentra en una granja",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "persecución en auto por la carretera",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "pelea en un bar con los hombres del mercenario",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "la niña queda lejos, a salvo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "el jefe da su última orden",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el mercenario muere",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el jefe muere y la niña sale del país en barco",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Ex asesino escondido junto al mar en Escocia; barba, lentes y chaqueta oscura.",
+    "niña": "Adolescente que lleva víveres a la isla; pelo largo castaño, ropa azul grisácea.",
+    "tio": "Tío de la niña, de pelo canoso y barba; muere en la tormenta fuera de cuadro.",
+    "jefe": "Antiguo jefe del protagonista, de pelo canoso y lentes; trabaja con la inteligencia británica.",
+    "mercenario": "Asesino a sueldo calvo, con barba y chaqueta negra; persigue al protagonista.",
+    "soldado": "Miembro del equipo de soldados que el jefe envía a la isla.",
+    "amigo": "Amigo de la invitación final; pelo corto rubio, lentes y camisa naranja."
+   },
+   "palabras_spoiler": [
+    "muere",
+    "ajedrez",
+    "España",
+    "barco",
+    "jefe murió"
+   ],
+   "fuentes": [
+    "https://m.imdb.com/title/tt32357218/plotsummary",
+    "https://memoria.film/shelter-2026-ending-explained",
+    "https://scrapsfromtheloft.com/movies/shelter-2026-transcript",
+    "https://www.nytimes.com/2026/01/29/movies/shelter-review-jason-statham.html"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "acción"
+   ],
+   "tono": "frío y tenso, con mar de noche y luz de peligro",
+   "gancho": "giro",
+   "por_que": "la regla se entiende en una frase: un ex agente vive solo, hasta que una niña le trae las compras"
+  },
+  "ambiente": {
+   "playa": {
+    "luz": "mar oscuro y viento de noche o día gris",
+    "clima": "lluvia y olas",
+    "color": "azul y gris"
+   },
+   "calle": {
+    "luz": "farolas de pueblo",
+    "clima": "aire frío",
+    "color": "ámbar y gris"
+   },
+   "prado": {
+    "luz": "luz suave de día",
+    "clima": "viento",
+    "color": "verde y marrón"
+   },
+   "carretera": {
+    "luz": "faros de noche",
+    "clima": "asfalto mojado",
+    "color": "gris y blanco"
+   },
+   "bar": {
+    "luz": "luces tenues de noche",
+    "clima": "aire cargado",
+    "color": "rojo y negro"
+   },
+   "oficina": {
+    "luz": "pantallas y tubos blancos de noche",
+    "clima": "aire acondicionado",
+    "color": "gris y azul"
+   },
+   "sala": {
+    "luz": "lámpara cálida de noche",
+    "clima": "interior sencillo",
+    "color": "beige"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "playa",
+    "rasgos_en_escena": "chaqueta oscura y barba; en la playa se ve mojado por la lluvia"
+   },
+   "niña": {
+    "ambiente": "playa",
+    "rasgos_en_escena": "pelo largo y ropa azul; en la playa tiene el pelo mojado"
+   },
+   "jefe": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "lentes y saco azul; en la oficina lleva el saco abotonado"
+   },
+   "mercenario": {
+    "ambiente": "carretera",
+    "rasgos_en_escena": "cabeza calva y chaqueta negra; en la carretera lleva la misma chaqueta"
+   },
+   "soldado": {
+    "ambiente": "playa",
+    "rasgos_en_escena": "casco y ropa verde; en la playa va con el mismo casco"
+   },
+   "amigo": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "camisa naranja y lentes; en la sala mantiene el mismo look"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Un ex asesino vive solo junto al mar, hasta que una niña le trae las compras.",
+   "clave": "PLAYA",
+   "promesa": true,
+   "escena": "playa dia | tu:parado:neutral@0.4, niña:caminar:feliz@-0.8~-0.3 | ola@0.9+ | general>primer_plano",
+   "ve": {
+    "mar": "ola",
+    "niña": "niña",
+    "compras": "niña"
+   }
+  },
+  {
+   "texto": "Una tormenta atrapa a la niña y a su tío en la costa.",
+   "clave": "TORMENTA",
+   "kicker": "LA TORMENTA",
+   "escena": "playa noche | tio:correr:miedo@-0.3, niña:correr:miedo@-0.7~-0.4 | ola@0.8, nubes@0.4 | general temblor",
+   "ve": {
+    "tormenta": "nubes",
+    "niña": "niña",
+    "costa": "ola"
+   }
+  },
+  {
+   "texto": "El tío se ahoga, y tú ves cómo ella se lastima un tobillo.",
+   "clave": "TOBILLO",
+   "escena": "playa noche | tu:caminar:neutral@0.0~0.3, niña:acostado:miedo@-0.4 | ola@0.8 | general",
+   "ve": {
+    "ahoga": "ola",
+    "tobillo": "niña",
+    "ves": "tu"
+   }
+  },
+  {
+   "texto": "Tú la acoges en tu cabaña hasta que sane, y la cuidas como si fuera tuya.",
+   "clave": "CABAÑA",
+   "kicker": "EL REFUGIO",
+   "escena": "cabina noche | tu:parado:neutral@-0.3, niña:sentado:miedo@0.5 | | medio",
+   "ve": {
+    "acoges": "tu",
+    "sane": "niña",
+    "cuidas": "tu"
+   }
+  },
+  {
+   "texto": "Pero al bajar al pueblo, una cámara te reconoce, y tu antiguo jefe lo sabe.",
+   "clave": "CÁMARA",
+   "momento": true,
+   "escena": "calle dia | tu:caminar:neutral@-0.4~0.0, jefe:parado:neutral@0.8 | camara_espia@0.6 | medio",
+   "ve": {
+    "cámara": "camara_espia",
+    "reconoce": "tu",
+    "jefe": "jefe"
+   }
+  },
+  {
+   "texto": "El problema: tu exjefe envía un equipo de soldados a la playa para matarte.",
+   "clave": "SOLDADOS",
+   "momento": true,
+   "kicker": "EL PROBLEMA",
+   "escena": "playa noche | tu:parado:decidido@-0.3, soldado:correr:enojo@0.8~0.5 | ola@0.9, alarma@0.4 | general>primer_plano",
+   "ve": {
+    "equipo": "soldado",
+    "soldados": "soldado",
+    "matarte": "tu"
+   }
+  },
+  {
+   "texto": "Eliminas a los soldados y huyes con ella en un bote.",
+   "clave": "HUIDA",
+   "escena": "playa noche | tu:pelear:decidido@-0.2~0.0, soldado:pelear:enojo@0.6 | ola@0.9, alarma@0.4 | general temblor",
+   "ve": {
+    "soldados": "soldado",
+    "eliminas": "tu",
+    "ella": "tu"
+   }
+  },
+  {
+   "texto": "Lo peor: te escondes en una granja, y un mercenario de tu exjefe los encuentra.",
+   "clave": "GRANJA",
+   "escena": "prado dia | tu:parado:decidido@-0.4, niña:parado:miedo@-0.1, mercenario:parado:enojo@0.92~0.8 | | general",
+   "ve": {
+    "encuentra": "mercenario",
+    "exjefe": "mercenario",
+    "los": "niña"
+   }
+  },
+  {
+   "texto": "Entonces huyen en un auto, y el mercenario los persigue por la carretera.",
+   "clave": "PERSECUCIÓN",
+   "momento": true,
+   "escena": "carretera noche | tu:correr+senalar:decidido@-0.3~0.2, niña:parado:miedo@-0.9, mercenario:correr:enojo@0.95~0.78 | auto@0.5, alarma@0.9 | general temblor",
+   "ve": {
+    "auto": "auto",
+    "persigue": "mercenario",
+    "carretera": "auto"
+   }
+  },
+  {
+   "texto": "Llegan a un bar nocturno, donde el mercenario entra con sus hombres.",
+   "clave": "BAR",
+   "escena": "bar noche extras3 | tu:caminar:decidido@-0.3~0.0, niña:parado:miedo@-0.7, mercenario:caminar:enojo@0.8~0.5 | | general",
+   "ve": {
+    "bar": "bar",
+    "hombres": "mercenario",
+    "entra": "mercenario"
+   }
+  },
+  {
+   "texto": "Tú eliminas a sus hombres, y sales del bar sin un rasguño.",
+   "clave": "SALIDA",
+   "escena": "bar noche extras3 | tu:caminar+pelear:decidido@-0.2~0.0, soldado:pelear:enojo@0.6 | mesa@0.3 | contrapicado temblor",
+   "ve": {
+    "eliminas": "tu",
+    "hombres": "soldado",
+    "sales": "tu"
+   }
+  },
+  {
+   "texto": "Después, el mercenario te enfrenta cara a cara, y tú sales vivo de la pelea.",
+   "clave": "PELEA",
+   "escena": "bar noche extras3 | tu:caminar+pelear:decidido@-0.2~0.2, mercenario:pelear:enojo@0.7 | | general>primer_plano temblor",
+   "ve": {
+    "enfrenta": "mercenario",
+    "pelea": "tu",
+    "vivo": "tu"
+   }
+  },
+  {
+   "texto": "Tú llevas a la niña lejos, mientras el peligro se queda atrás en la costa.",
+   "clave": "NIÑA",
+   "estribillo": true,
+   "escena": "playa noche | tu:caminar:decidido@-0.4~0.0, niña:caminar:miedo@0.3~0.6 | ola@0.9 | contrapicado",
+   "ve": {
+    "niña": "niña",
+    "lejos": "tu",
+    "costa": "ola"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees que estás a salvo, tu antiguo jefe da su última orden…",
+   "clave": "DE NUEVO",
+   "insinuado": true,
+   "escena": "oficina noche | jefe:hablar+senalar:enojo@-0.3, tu:parado:decidido@0.35 | camara_espia@0.8 | contrapicado",
+   "ve": {
+    "jefe": "jefe",
+    "orden": "jefe",
+    "crees": "tu"
+   }
+  },
+  {
+   "texto": "Shelter.",
+   "titulo": true,
+   "clave": "SHELTER",
+   "escena": "playa noche | tu:parado:triste@-1.1, niña:parado:triste@1.1 | | general"
+  },
+  {
+   "texto": "¿Confiarías en un ex asesino con una niña?",
+   "clave": "¿CONFIARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "playa noche | tu:parado:neutral@-0.3, niña:parado:neutral@0.4 | ola@0.9 | primer_plano",
+   "ve": {
+    "confiarías": "tu",
+    "asesino": "tu",
+    "niña": "niña"
+   }
+  },
+  {
+   "texto": "Envíasela a quien siempre busca una historia de supervivencia.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "sala noche | amigo:hablar+gritar:feliz@-0.6, tu:parado:feliz@0.6 | | general",
+   "ve": {
+    "quien": "amigo",
+    "busca": "amigo",
+    "supervivencia": "tu"
+   }
+  }
+ ]
+}
