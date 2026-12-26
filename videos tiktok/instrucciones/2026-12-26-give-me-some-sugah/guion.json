@@ -1,0 +1,667 @@
+{
+ "titulo": "Give Me Some Sugah",
+ "anio": "2026",
+ "tipo": "película",
+ "animo": "emocion",
+ "paleta": {
+  "a": "#5a3a20",
+  "b": "#f7ecd6",
+  "acento": "#e0457b"
+ },
+ "reparto": {
+  "tu": "mujer pelo=corto colorPelo=#3a2a20 lentes ropa=#f2c94c pantalon=#3a3a3a zapatos=#14141a",
+  "jefe": "hombre pelo=corto colorPelo=#777777 saco=#2a2a2a lentes ropa=#2a2a2a pantalon=#2a2a2a zapatos=#14141a",
+  "robert": "hombre pelo=corto barba saco=#2a2a2a ropa=#2a2a2a pantalon=#2a2a2a zapatos=#14141a",
+  "vamarr": "hombre pelo=corto colorPelo=#2a2a2a lentes ropa=#3a5a8a pantalon=#3a3a3a zapatos=#14141a",
+  "angie": "mujer pelo=largo colorPelo=#8a4a2a ropa=#e0a040 pantalon=#2a2a2a zapatos=#14141a",
+  "amigo": "hombre pelo=corto colorPelo=rubio lentes piel=#f2c8a6 ropa=#ff8a3a pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la negativa del ascenso"
+  },
+  {
+   "desde": 5,
+   "nombre": "el cliente que vuelve"
+  },
+  {
+   "desde": 7,
+   "nombre": "la llamada"
+  },
+  {
+   "desde": 9,
+   "nombre": "el diagnóstico"
+  },
+  {
+   "desde": 11,
+   "nombre": "el ultimátum"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la historia no tiene un reloj en pantalla"
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "el ascenso en la escena de la frase",
+   "obra": "Veinte años en la misma oficina y un ascenso que nunca llega.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "la negativa en la escena de la frase",
+   "obra": "Tú eres la más preparada, pero te descartan por tu edad.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "la decisión en la escena de la frase",
+   "obra": "Renuncias y usas tu indemnización para comprar un local viejo en Chicago.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "el marido en la escena de la frase",
+   "obra": "Tu marido, pastor, te dice que vas a fracasar, y abres igual el local.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "el cliente en la escena de la frase",
+   "obra": "Pero el primer cliente que entra es un joven que vuelve cada mañana.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "la ayuda en la escena de la frase",
+   "obra": "Un día te pide ayuda para encontrar a su familia de origen.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "el adn en la escena de la frase",
+   "obra": "Entonces ese ADN llega a un genealogista, y el teléfono del local suena.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "el miedo en la escena de la frase",
+   "obra": "Cuelgas, pero tienes miedo de lo que él pensará de ti.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "lo peor en la escena de la frase",
+   "obra": "Lo peor: tres meses después, cáncer de mama y números rojos en el negocio.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "la venta en la escena de la frase",
+   "obra": "Tu marido recibe una oferta, y el joven del mostrador deja su trabajo para salvarla.",
+   "elemento": "contrato"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el ultimátum en la escena de la frase",
+   "obra": "Entonces tú dices que no, y le das un ultimátum a tu marido.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "el silencio en la escena de la frase",
+   "obra": "En el templo, tu marido guarda silencio, y el miedo a perderlo todo crece.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "veinte años en la escena de la frase",
+   "obra": "Veinte años después, el ascenso que nunca llegó ya no importa.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "¿y ahora? en la escena de la frase",
+   "obra": "Y justo cuando crees que lo perdiste todo, llega la verdad sobre el cliente…",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "si fueras tú en la escena de la frase",
+   "obra": "¿Darías otra oportunidad tras veinte años?",
+   "elemento": "tu"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 3,
+   "idea": "la indemnización que financia la panadería",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato aparece sobre la mesa",
+    "el contrato se acerca a la cámara",
+    "el contrato queda firmado"
+   ]
+  },
+  {
+   "frase": 9,
+   "idea": "los tres meses de tratamiento",
+   "elemento": "calendario",
+   "etapas": [
+    "el calendario muestra tres meses",
+    "las hojas pasan una a una",
+    "el calendario queda en la última hoja"
+   ]
+  },
+  {
+   "frase": 10,
+   "idea": "la oferta de compra de la panadería",
+   "elemento": "contrato",
+   "etapas": [
+    "la oferta aparece sobre el mostrador",
+    "la oferta se acerca a la cámara",
+    "la oferta queda sin firmar"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "crema y ocre de panadería con rosa de la marca",
+  "lugares": [
+   "oficina",
+   "calle",
+   "cafe",
+   "hospital",
+   "templo"
+  ],
+  "personajes": [
+   "tu",
+   "robert",
+   "vamarr",
+   "jefe"
+  ],
+  "objetos": [
+   "calendario",
+   "contrato",
+   "cafe_derrama"
+  ],
+  "icono": {
+   "objeto": "calendario",
+   "frases": [
+    1,
+    2,
+    9
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "veinte años en la oficina"
+   },
+   {
+    "frase": 9,
+    "momento": "los meses de tratamiento"
+   },
+   {
+    "frase": 12,
+    "momento": "la iglesia"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "la negativa del ascenso"
+   },
+   {
+    "frases": [
+     5,
+     6
+    ],
+    "momento": "el cliente que vuelve"
+   },
+   {
+    "frases": [
+     10,
+     11
+    ],
+    "momento": "la venta y el ultimátum"
+   }
+  ],
+  "tema": "la segunda oportunidad y la familia que se elige",
+  "spoilers": [
+   "la identidad del cliente y su vínculo con la protagonista",
+   "la confesión en el parque",
+   "la escena final en la panadería"
+  ],
+  "ambiente": {
+   "oficina": {
+    "luz": "fluorescente fría de día",
+    "clima": "interior cerrado",
+    "color": "gris y azul"
+   },
+   "calle": {
+    "luz": "sol de invierno de día",
+    "clima": "frío y seco",
+    "color": "azul y ocre"
+   },
+   "cafe": {
+    "luz": "luz cálida de horno de día",
+    "clima": "interior cálido",
+    "color": "crema y ocre"
+   },
+   "hospital": {
+    "luz": "luz blanca fría de día",
+    "clima": "interior cerrado",
+    "color": "blanco y azul"
+   },
+   "templo": {
+    "luz": "luz de vitral de día",
+    "clima": "interior fresco",
+    "color": "azul y dorado"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "traje gris, lentes y carpeta; en la panadería, delantal blanco"
+   },
+   "robert": {
+    "ambiente": "cafe",
+    "rasgos_en_escena": "camisa oscura con cuello de pastor; en la iglesia, traje oscuro"
+   },
+   "vamarr": {
+    "ambiente": "cafe",
+    "rasgos_en_escena": "delantal azul y lentes; en la calle, chaqueta de invierno"
+   },
+   "jefe": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "saco oscuro y lentes, con la carpeta de ascensos en la mano"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: una contadora de años de oficina ve cómo su ascenso se lo dan a otro por su edad. Renuncia, usa su indemnización y compra un local viejo en el sur de Chicago para abrir una panadería. Su marido, pastor, duda del plan.",
+    "Acto 2: el primer cliente fiel de la panadería es un joven que vuelve cada mañana. Un día le pide ayuda para encontrar a su familia de origen; un genealogista analiza su ADN y llama a la panadería. Ella cuelga por miedo. Tres meses después le diagnostican cáncer de mama y la panadería entra en números rojos. Su marido recibe una oferta de compra; el joven deja su empleo para salvar el negocio. Ella dice que no y da un ultimátum a su marido.",
+    "Acto 3 (uso interno, nunca en la voz): el marido pide perdón en la iglesia por dudar de su fe; la verdad sobre el cliente sale a la luz en una confesión en el parque; la panadería sigue abierta con su familia reunida en una fiesta de Navidad."
+   ],
+   "hitos": [
+    {
+     "hito": "veinte años en la oficina y un ascenso que se lo dan a otro",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "la protagonista es descartada por su edad",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "renuncia y compra un local viejo para la panadería",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "el marido pastor duda del plan",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "el primer cliente es un joven que vuelve cada mañana",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el joven le pide ayuda para encontrar a su familia de origen",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "un genealogista analiza el ADN y llama a la panadería",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "ella cuelga por miedo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "el diagnóstico de cáncer de mama y los números rojos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "el marido recibe una oferta de compra y el joven deja su empleo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "ella dice que no y da un ultimátum al marido",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "el marido guarda silencio en el templo mientras crece el miedo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "la verdad sobre el cliente",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el marido pide perdón en la iglesia por dudar de su fe",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "quién es el cliente y su vínculo con la protagonista",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la confesión en el parque",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la fiesta de Navidad en la panadería",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tu": "Protagonista: contadora con años de oficina; se queda con la panadería; lentes y delantal.",
+    "robert": "Marido pastor: se opone al plan, luego pide perdón en la iglesia.",
+    "vamarr": "El primer cliente: joven fiel que se vuelve empleado de la panadería.",
+    "jefe": "Jefe de la oficina: el que da el ascenso a otro.",
+    "angie": "Amiga de la protagonista: la anima a hablar con el cliente.",
+    "amigo": "Amigo de la invitación final (personaje de la invitación, no de la película)."
+   },
+   "palabras_spoiler": [
+    "madre biológica",
+    "hijo",
+    "adopt"
+   ],
+   "fuentes": [
+    "https://www.netflix.com/tudum/articles/tyler-perry-give-me-some-sugah (sinopsis oficial, 13-11-2026)",
+    "https://www.variety.com/2026/film/reviews/give-me-some-sugah-review (reseña, 16-12-2026)",
+    "https://www.hollywoodreporter.com/movies/movie-reviews/give-me-some-sugah-review (reseña, 16-12-2026)",
+    "https://www.highonfilms.com/give-me-some-sugah-2026-movie-ending-explained (final, 21-12-2026)",
+    "https://memoria.film/give-me-some-sugah-ending-explained (final, 19-12-2026)",
+    "https://www.thereviewgeek.com/givemesomesugah-endingexplained (resumen, 17-12-2026)",
+    "https://www.melty.fr/cinema/le-sucre-de-la-vie-la-fin-du-film-expliquee-2370016.html (final y enfermedad, 19-12-2026)"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "drama"
+   ],
+   "tono": "cálido, emotivo, con humor de familia",
+   "gancho": "curiosidad",
+   "por_que": "una negativa injusta y un cliente que vuelve abren la curiosidad por la historia"
+  },
+  "ambiente_nota": "la luz cálida de la panadería contrasta con la oficina fría y el hospital blanco"
+ },
+ "frases": [
+  {
+   "texto": "Veinte años en la misma oficina y un ascenso que nunca llega.",
+   "clave": "EL ASCENSO",
+   "promesa": true,
+   "escena": "oficina dia | tu:parado:triste@-0.5, jefe:caminar:neutral@1.2~0.8 | calendario@0.8+ | general",
+   "ve": {
+    "oficina": "oficina",
+    "ascenso": "jefe",
+    "años": "calendario"
+   }
+  },
+  {
+   "texto": "Tú eres la más preparada, pero te descartan por tu edad.",
+   "clave": "LA NEGATIVA",
+   "escena": "oficina dia | tu:parado:triste@-0.4, jefe:parado:neutral@0.7 | calendario@0.8 | medio",
+   "ve": {
+    "preparada": "tu",
+    "descartan": "jefe",
+    "edad": "calendario"
+   }
+  },
+  {
+   "texto": "Renuncias y usas tu indemnización para comprar un local viejo en Chicago.",
+   "clave": "LA DECISIÓN",
+   "kicker": "LA DECISIÓN",
+   "escena": "calle dia | tu:caminar:feliz@-0.4~0.2 | contrato@0.5 | general",
+   "ve": {
+    "renuncias": "tu",
+    "indemnización": "contrato",
+    "local": "calle"
+   }
+  },
+  {
+   "texto": "Tu marido, pastor, te dice que vas a fracasar, y abres igual el local.",
+   "clave": "EL MARIDO",
+   "escena": "cafe dia | tu:parado:neutral@0.0, robert:parado:enojo@0.8 | | medio",
+   "ve": {
+    "marido": "robert",
+    "pastor": "robert",
+    "local": "cafe"
+   }
+  },
+  {
+   "texto": "Pero el primer cliente que entra es un joven que vuelve cada mañana.",
+   "clave": "EL CLIENTE",
+   "kicker": "EL CLIENTE",
+   "momento": true,
+   "escena": "cafe dia | tu:parado:feliz@-0.3, vamarr:caminar:feliz@0.7~0.4 | cafe_derrama@0.5 | general>primer_plano",
+   "ve": {
+    "cliente": "vamarr",
+    "joven": "vamarr",
+    "mañana": "vamarr"
+   }
+  },
+  {
+   "texto": "Un día te pide ayuda para encontrar a su familia de origen.",
+   "clave": "LA AYUDA",
+   "escena": "cafe dia | vamarr:caminar:triste@0.5~0.3, tu:parado:neutral@-0.4 | | medio",
+   "ve": {
+    "ayuda": "tu",
+    "familia": "vamarr",
+    "día": "cafe"
+   }
+  },
+  {
+   "texto": "Entonces ese ADN llega a un genealogista, y el teléfono del local suena.",
+   "clave": "EL ADN",
+   "kicker": "LA LLAMADA",
+   "momento": true,
+   "escena": "cafe dia | tu:telefono:miedo@-0.9, vamarr:caminar:neutral@1.2~0.8 | | medio",
+   "ve": {
+    "genealogista": "vamarr",
+    "ADN": "vamarr",
+    "teléfono": "tu"
+   },
+   "inserto": "documento ADN"
+  },
+  {
+   "texto": "Cuelgas, pero tienes miedo de lo que él pensará de ti.",
+   "clave": "EL MIEDO",
+   "escena": "cafe dia | tu:parado:miedo@-0.3, vamarr:caminar:neutral@0.8~0.5 | | medio",
+   "ve": {
+    "cuelgas": "tu",
+    "miedo": "tu",
+    "pensará": "vamarr"
+   }
+  },
+  {
+   "texto": "Lo peor: tres meses después, cáncer de mama y números rojos en el negocio.",
+   "clave": "LO PEOR",
+   "kicker": "LO PEOR",
+   "momento": true,
+   "escena": "hospital dia | tu:sentado:triste@0.0 | calendario@0.9 | general",
+   "ve": {
+    "tres": "calendario",
+    "meses": "calendario",
+    "cáncer": "tu"
+   }
+  },
+  {
+   "texto": "Tu marido recibe una oferta, y el joven del mostrador deja su trabajo para salvarla.",
+   "clave": "LA VENTA",
+   "kicker": "LA VENTA",
+   "escena": "cafe dia | robert:parado:neutral@0.7, vamarr:caminar:decidido@-0.5~-0.1 | contrato@0.6 | general",
+   "ve": {
+    "oferta": "contrato",
+    "joven": "vamarr",
+    "mostrador": "cafe"
+   }
+  },
+  {
+   "texto": "Entonces tú dices que no, y le das un ultimátum a tu marido.",
+   "clave": "EL ULTIMÁTUM",
+   "kicker": "EL ULTIMÁTUM",
+   "momento": true,
+   "escena": "cafe dia | tu:parado:decidido@-0.4, robert:parado:enojo@0.7 | | medio",
+   "ve": {
+    "dices": "tu",
+    "ultimátum": "tu",
+    "marido": "robert"
+   }
+  },
+  {
+   "texto": "En el templo, tu marido guarda silencio, y el miedo a perderlo todo crece.",
+   "clave": "EL SILENCIO",
+   "escena": "templo dia extras3 | robert:parado:triste@0.5, tu:parado:neutral@-0.5 | | general>primer_plano",
+   "ve": {
+    "templo": "templo",
+    "silencio": "robert",
+    "miedo": "tu"
+   }
+  },
+  {
+   "texto": "Veinte años después, el ascenso que nunca llegó ya no importa.",
+   "clave": "VEINTE AÑOS",
+   "estribillo": true,
+   "escena": "templo dia | tu:caminar:feliz@-0.3~0.2 | | general",
+   "ve": {
+    "años": "tu",
+    "ascenso": "tu",
+    "importa": "tu"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees que lo perdiste todo, llega la verdad sobre el cliente…",
+   "clave": "¿Y AHORA?",
+   "insinuado": true,
+   "escena": "templo dia | tu:parado:sorpresa@-0.2, vamarr:caminar:sorpresa@0.7~0.4 | | acercar",
+   "ve": {
+    "crees": "tu",
+    "verdad": "vamarr",
+    "cliente": "vamarr"
+   }
+  },
+  {
+   "texto": "Give Me Some Sugah.",
+   "clave": "GIVE ME SOME SUGAH",
+   "titulo": true,
+   "escena": "calle dia | tu:parado:feliz@-1.1, vamarr:parado:feliz@1.1 | | general"
+  },
+  {
+   "texto": "¿Darías otra oportunidad tras veinte años?",
+   "clave": "SI FUERAS TÚ",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "calle dia | tu:parado:neutral@-0.6, vamarr:parado:triste@0.6 | | general>primer_plano",
+   "ve": {
+    "darías": "tu",
+    "oportunidad": "vamarr",
+    "veinte": "tu"
+   }
+  },
+  {
+   "texto": "Envíasela a quien quiere cambiar de vida.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "calle dia extras3 | amigo:hablar+senalar:feliz@-0.6, tu:parado:feliz@0.6 | | general",
+   "ve": {
+    "quien": "amigo",
+    "vida": "tu",
+    "cambiar": "tu"
+   }
+  }
+ ]
+}

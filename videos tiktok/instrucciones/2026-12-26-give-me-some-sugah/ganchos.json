@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "Veinte años en la misma oficina y un ascenso que nunca llega.",
+  "ingles": "Twenty years in the same office and a promotion that never comes.",
+  "forma": "cifra",
+  "puntaje": 47,
+  "puntaje_base": 37,
+  "banda": "WEAK",
+  "formula": "The Impossible Claim",
+  "puntaje_es": 34,
+  "propiedades": {
+   "SPECIFICITY": 34,
+   "ADDRESS": 26,
+   "STAKES": 48,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Veinte años en la misma oficina y un ascenso que nunca llega.",
+   "ingles": "Twenty years in the same office and a promotion that never comes.",
+   "forma": "cifra",
+   "puntaje": 47,
+   "puntaje_base": 37,
+   "banda": "WEAK",
+   "formula": "The Impossible Claim",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 48,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Abrirías una panadería con todos tus ahorros después de perder un ascenso?",
+   "ingles": "Would you open a bakery with all your savings after losing a promotion?",
+   "forma": "pregunta",
+   "puntaje": 44,
+   "puntaje_base": 44,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Veinte años de contabilidad y una panadería con todos sus ahorros.",
+   "ingles": "Twenty years of accounting and a bakery with all her savings.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Veinte años de números y, de pronto, una panadería que cambia todo.",
+   "ingles": "Twenty years of numbers and, suddenly, a bakery that changes everything.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que te niegan un ascenso por tu edad y gastas todos tus ahorros en una panadería.",
+   "ingles": "Imagine they deny you a promotion because of your age and you spend all your savings on a bakery.",
+   "forma": "imagina",
+   "puntaje": 38,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 6,
+    "BREVITY": 100
+   }
+  }
+ ]
+}
