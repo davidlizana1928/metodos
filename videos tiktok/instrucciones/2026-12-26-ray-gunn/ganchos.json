@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "Dos muertos, una estrella del pop y una pistola imposible.",
+  "ingles": "Two dead, a pop star and an impossible gun.",
+  "forma": "cifra",
+  "puntaje": 47,
+  "puntaje_base": 37,
+  "banda": "WEAK",
+  "formula": "Unclassified",
+  "puntaje_es": 34,
+  "propiedades": {
+   "SPECIFICITY": 34,
+   "ADDRESS": 26,
+   "STAKES": 48,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Dos muertos, una estrella del pop y una pistola imposible.",
+   "ingles": "Two dead, a pop star and an impossible gun.",
+   "forma": "cifra",
+   "puntaje": 47,
+   "puntaje_base": 37,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 48,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Una pistola puede guardar a una persona dentro de ella.",
+   "ingles": "A pistol can keep a person trapped inside it.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un detective privado, una ciudad futura y un arma que guarda personas.",
+   "ingles": "A private eye, a future city and a gun that keeps people.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Y si la estrella del pop está viva, guardada dentro de una pistola?",
+   "ingles": "What if the pop star is alive, kept inside a gun?",
+   "forma": "pregunta",
+   "puntaje": 38,
+   "puntaje_base": 38,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 59,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que una estrella del pop desaparece, y el detective tiene un arma que la guarda.",
+   "ingles": "Imagine a pop star vanishes, and the detective has a gun that can hold her.",
+   "forma": "imagina",
+   "puntaje": 38,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}

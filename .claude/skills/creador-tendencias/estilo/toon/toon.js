@@ -1546,6 +1546,8 @@ const PROPS = {
   // bomba en la maleta: maleta negra con cables y un visor rojo (la obra gira en torno a ella)
   bomba_maleta: { capa: "main", f: (x) => G(`translate(${x},${PISO - 200}) scale(1.2)`, R(-90, -70, 180, 120, "#2a2a30", `rx="16" ${ol(6)}`) + R(-30, -98, 60, 34, "#1a1a20", `rx="8" ${ol(4)}`) + R(-64, -36, 128, 46, "#101014", `rx="8"`) + R(-56, -30, 112, 34, "#ff3a2a", `rx="5" opacity=".9"`) + Pa("M-70,20 L-30,50 L10,20 L50,50 L86,20", "none", 'stroke="#ffd23f" stroke-width="7" stroke-linecap="round"')) },
   bota: { capa: "main", f: (x) => `<g data-a="arco" data-b="translate(${x},${PISO - 380}) scale(1.5)" data-v="0" transform="translate(${x},${PISO - 380}) scale(1.5)">${Pa("M-30,-70 L14,-70 L14,-10 L52,4 Q62,14 56,26 L-34,26 Q-42,0 -30,-70Z", "#6a4428", ol(6))}${R(-36, 16, 96, 12, "#2a1a10", 'rx="5"')}${R(-28, -58, 40, 10, "#8a5e3a")}</g>` },
+  // pistola de mercado negro: cañón metálico y un halo verde que guarda a quien dispara
+  pistola: { capa: "main", f: (x) => G(`translate(${x},${PISO - 300}) scale(2.2)`, Ci(0, -20, 170, "#5affb0", 'opacity=".35"') + R(-120, -40, 230, 70, "#ffd23f", `rx="12" ${ol(7)}`) + R(-30, 20, 60, 140, "#ff3b5c", `rx="10" ${ol(6)}`) + R(110, -30, 60, 36, "#ffd23f", `rx="8" ${ol(5)}`) + Ci(0, -4, 22, "#5affb0", ol(4))) },
   // maleta junto al personaje
   maleta: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, R(-110, -230, 220, 200, "#8a4a2a", `rx="18" ${ol(6)}`) + R(-45, -270, 90, 44, "none", `rx="14" stroke="${OL}" stroke-width="12"`) + R(-110, -150, 220, 18, "#5a2e1a") + R(-80, -238, 20, 216, "#c89a4a") + R(60, -238, 20, 216, "#c89a4a") + Ci(-70, -14, 14, OL) + Ci(70, -14, 14, OL)) },
   // fajos de billetes y billetes que caen

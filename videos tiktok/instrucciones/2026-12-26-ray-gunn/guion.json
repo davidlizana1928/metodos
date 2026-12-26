@@ -1,0 +1,670 @@
+{
+ "titulo": "Ray Gunn",
+ "anio": "2026",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#2a4ab0",
+  "b": "#f0e6d2",
+  "acento": "#ff3b5c"
+ },
+ "reparto": {
+  "ray": "hombre pelo=corto colorPelo=#2a2a2a chaqueta=#8a6a3a ropa=#e0d6c0 pantalon=#3a3024 zapatos=#14141a placa",
+  "eyera": "oso ficticio un_ojo orejas capa=#6a3ab0 ropa=#6a3ab0 piel=#7aa0c8 zapatos=#14141a",
+  "venus": "mujer pelo=largo colorPelo=#d8462a ropa=#e0e0ff pantalon=#2a2a2a zapatos=#14141a",
+  "dom": "hombre pelo=corto barba saco=#2a2a2a ropa=#e6e6e6 pantalon=#2a2a2a zapatos=#14141a",
+  "levity": "mujer pelo=largo colorPelo=#e8c0d0 ropa=#f06090 pantalon=#2a2a2a zapatos=#14141a",
+  "slugsy": "oso ficticio antenas orejas armadura=#4a4a50 capa=#6a1a1a piel=#7aa05a ropa=#3a1a1a zapatos=#111111",
+  "amigo": "hombre pelo=corto colorPelo=rubio lentes piel=#f2c8a6 ropa=#ff8a3a pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "dos muertos y una pistola"
+  },
+  {
+   "desde": 4,
+   "nombre": "la trampa del divorcio"
+  },
+  {
+   "desde": 6,
+   "nombre": "la culpa"
+  },
+  {
+   "desde": 9,
+   "nombre": "la pistola falla"
+  },
+  {
+   "desde": 10,
+   "nombre": "el disfraz"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la película no tiene una cuenta regresiva en pantalla"
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "dos muertos en la escena de la frase",
+   "obra": "Dos muertos, una estrella del pop y una pistola imposible.",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "detective en la escena de la frase",
+   "obra": "Eres el último humano en este oficio, y tu socio es un alien de un ojo.",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "la cantante en la escena de la frase",
+   "obra": "Un hombre te contrata para vigilar a la cantante más famosa de la ciudad.",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "la trampa en la escena de la frase",
+   "obra": "Pero es una trampa: él finge una infidelidad para ganar el divorcio.",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "muerto en la escena de la frase",
+   "obra": "Lo peor: poco después, el hombre aparece muerto en la casa de su doble.",
+   "elemento": "dom"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "culpable en la escena de la frase",
+   "obra": "Entonces la prensa culpa a la cantante, y sus discos se venden como nunca.",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "la planta en la escena de la frase",
+   "obra": "Tú sigues al jefe de la mafia alien hasta una planta de baterías ilegales.",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "la pistola en la escena de la frase",
+   "obra": "Esa pistola del mercado negro atrapa a su objetivo y lo guarda dentro.",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "la falla en la escena de la frase",
+   "obra": "Pero el arma falla en una pelea, y tu cuerpo se funde con dos matones.",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "disfraz en la escena de la frase",
+   "obra": "El problema: la estrella del pop aparece en un bar, disfrazada de pelirroja.",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "romance en la escena de la frase",
+   "obra": "Y entre los dos nace un romance que nadie debía tener.",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "contrato en la escena de la frase",
+   "obra": "Mientras tanto un mafioso la obliga a firmar un contrato para cantar en su club.",
+   "elemento": "venus"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "la ciudad en la escena de la frase",
+   "obra": "Entonces el caso se complica: toda la ciudad señala a la estrella del pop.",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "¿y ahora? en la escena de la frase",
+   "obra": "Y justo cuando crees saber quién apretó el gatillo…",
+   "elemento": "ray"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "¿guardarías? en la escena de la frase",
+   "obra": "¿Guardarías dentro de una pistola a quien amas?",
+   "elemento": "ray"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 6,
+   "idea": "la prensa muestra el titular contra la cantante",
+   "elemento": "holograma",
+   "etapas": [
+    "el holograma muestra el titular",
+    "el titular se acerca a la cámara",
+    "el titular queda en el holograma"
+   ]
+  },
+  {
+   "frase": 12,
+   "idea": "el contrato que la obliga a cantar",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato aparece sobre la mesa",
+    "el contrato se acerca a la cámara",
+    "el contrato queda firmado en la mesa"
+   ]
+  },
+  {
+   "frase": 13,
+   "idea": "la ciudad mira a Venus en los hologramas",
+   "elemento": "holograma",
+   "etapas": [
+    "el holograma muestra a Venus",
+    "la imagen se acerca a la cámara",
+    "la ciudad entera queda mirando el holograma"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "neón azul de ciudad futura y rojo de peligro",
+  "lugares": [
+   "oficina",
+   "sotano",
+   "bar",
+   "calle"
+  ],
+  "personajes": [
+   "ray",
+   "eyera",
+   "venus",
+   "slugsy"
+  ],
+  "objetos": [
+   "pistola",
+   "holograma",
+   "contrato"
+  ],
+  "icono": {
+   "objeto": "pistola",
+   "frases": [
+    1,
+    8,
+    16
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la pistola imposible"
+   },
+   {
+    "frase": 8,
+    "momento": "la pistola de mercado negro"
+   },
+   {
+    "frase": 9,
+    "momento": "la pistola falla"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "dos muertos y el detective"
+   },
+   {
+    "frases": [
+     7,
+     8
+    ],
+    "momento": "la planta y la pistola"
+   },
+   {
+    "frases": [
+     12,
+     13
+    ],
+    "momento": "el contrato y la culpa"
+   }
+  ],
+  "tema": "quién controla la verdad cuando la fama vale más que la vida",
+  "spoilers": [
+   "el asesino real es el manager de Venus, Barry Vogel",
+   "la pistola guarda a Venus y ella reaparece en la cabaña",
+   "la caída de Vogel al huir",
+   "Venus revela en el concierto que es mitad alien"
+  ],
+  "ficha": {
+   "actos": [
+    "Acto 1: en Metropia, una ciudad futura con aire de 1939, el detective Ray Gunn y su socio alien Eye-Ra Kadok, de un solo ojo, apenas tienen trabajo. Arnold Dom, esposo de la estrella pop Venus Nova, los contrata para vigilarla. Dom finge una infidelidad para ganar el divorcio, y poco después aparece muerto en casa de Levity Love, la doble de Venus. La prensa culpa a Venus y sus ventas se disparan.",
+    "Acto 2: en una tienda de armas, Ray compra una pistola de mercado negro que atrapa a su objetivo y lo guarda dentro. Sigue al jefe mafioso Slugsy hasta su planta de baterías ilegales. Una pelea falla la pistola y Ray queda fusionado con dos matones. Para salvarlo, Venus acepta cantar en el club de Slugsy. En el club Nowhere, Ray descubre que la pelirroja es Venus disfrazada, y nace un romance.",
+    "Acto 3 (uso interno, nunca en la voz): Ray descubre que Megamax usa las baterías de Slugsy en hologramas que espían las casas. Su manager y exesposo, Barry Vogel, mató a Dom y a Levity y culpó a Venus. Venus escapa en auto, se estrella y parece morir, pero Ray la había guardado dentro de la pistola. Vogel cae al vacío al huir. En la cabaña de los padres de Ray, él dispara y Venus reaparece."
+   ],
+   "hitos": [
+    {
+     "hito": "dos muertos, una estrella del pop y una pistola imposible",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "el detective y su socio alien trabajan en Metropia",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "Dom contrata a Ray para vigilar a Venus",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "Dom finge una infidelidad para ganar el divorcio",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "Dom muere baleado en casa de la doble de Venus",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "la prensa culpa a Venus y sus ventas suben",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "Ray sigue a Slugsy hasta la planta de baterías ilegales",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "la pistola de mercado negro atrapa y guarda a su objetivo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "la pistola falla en una pelea y Ray se funde con dos matones",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "Venus aparece disfrazada de pelirroja en el club Nowhere",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "Slugsy obliga a Venus a firmar un contrato para cantar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "la ciudad entera señala a Venus",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "quién apretó el gatillo",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el asesino real es Barry Vogel",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "Venus reaparece dentro de la pistola en la cabaña",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la caída de Vogel al huir",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "ray": "Ray Gunn: ex policía convertido en detective privado; chaqueta marrón, cabello corto oscuro y placa. Vive en su oficina.",
+    "eyera": "Eye-Ra Kadok: socio alien de un solo ojo, con orejas y capa violeta; trabaja como cámara viviente.",
+    "venus": "Venus Nova: estrella del pop; cabello rojizo y disfraz de pelirroja en el club Nowhere; vestuario plateado en público.",
+    "dom": "Arnold Dom: esposo de Venus; barba, saco oscuro; contrata a Ray.",
+    "levity": "Levity Love: doble de Venus; cabello largo rosado; canta sus éxitos en el Moon Room.",
+    "slugsy": "Slugsy: jefe mafioso alien con antenas, armadura gris, capa roja y piel verdosa; dueño del club de Venus.",
+    "amigo": "Amigo de la invitación final; pelo corto rubio, lentes y camisa naranja (personaje de la invitación, no de la película)."
+   },
+   "palabras_spoiler": [
+    "asesino",
+    "caída",
+    "reaparece"
+   ],
+   "fuentes": [
+    "https://www.netflix.com/title/81756797 (sinopsis oficial: 2026, Sci-Fi, Metropia, Ray Gunn y Venus Nova)",
+    "https://www.netflix.com/tudum/articles/ray-gunn-cast-guide (personajes y reparto)",
+    "https://scrapsfromtheloft.com/movies/ray-gunn-2026-transcript (trama completa, 19-12-2026)",
+    "https://neanlatiyor.com/en/film/ray-gunn-2026 (resumen y final, 18-12-2026)",
+    "https://www.indiatimes.com/trending/ray-gunn-ending-explained (Vogel y Megamax, 18-12-2026)",
+    "https://guides.justwatch.com/es/ray-gunn-final-explicado (Slugsy y las baterías, 11-12-2026)"
+   ]
+  },
+  "tratamiento": {
+   "genero": [
+    "ciencia_ficcion",
+    "suspenso"
+   ],
+   "tono": "noir retrofuturista, rápido y con humor seco",
+   "gancho": "giro",
+   "por_que": "dos muertos y una pistola imposible obligan a preguntar quién apretó el gatillo"
+  },
+  "ambiente": {
+   "oficina": {
+    "luz": "neón azul y pantallas de noche",
+    "clima": "interior cerrado",
+    "color": "azul y gris"
+   },
+   "sotano": {
+    "luz": "luz industrial amarilla de noche",
+    "clima": "aire viciado",
+    "color": "ocre y verde"
+   },
+   "bar": {
+    "luz": "luces de neón rosa y violeta de noche",
+    "clima": "interior cálido",
+    "color": "violeta y rojo"
+   },
+   "calle": {
+    "luz": "neón de la ciudad y pantallas holográficas de noche",
+    "clima": "húmedo",
+    "color": "azul y magenta"
+   }
+  },
+  "caracterizacion": {
+   "ray": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "chaqueta marrón y placa; en el sótano lleva la misma chaqueta"
+   },
+   "eyera": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "capa violeta y un ojo; en el bar mantiene la capa"
+   },
+   "venus": {
+    "ambiente": "bar",
+    "rasgos_en_escena": "cabello rojizo en el bar; vestuario plateado en público"
+   },
+   "slugsy": {
+    "ambiente": "sotano",
+    "rasgos_en_escena": "capa roja y armadura gris; en el bar mantiene la capa"
+   },
+   "amigo": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "camisa naranja y lentes"
+   }
+  }
+ },
+ "frases": [
+  {
+   "texto": "Dos muertos, una estrella del pop y una pistola imposible.",
+   "clave": "DOS MUERTOS",
+   "promesa": true,
+   "escena": "oficina noche | ray:parado:neutral@-0.4, venus:parado:triste@0.8 | pistola@0.8 | general>primer_plano",
+   "ve": {
+    "muertos": "ray",
+    "estrella": "venus",
+    "pistola": "pistola"
+   }
+  },
+  {
+   "texto": "Eres el último humano en este oficio, y tu socio es un alien de un ojo.",
+   "clave": "DETECTIVE",
+   "kicker": "EL DETECTIVE",
+   "escena": "oficina noche | ray:caminar:neutral@-0.5~0.2, eyera:parado:neutral@0.9 | | medio",
+   "ve": {
+    "humano": "ray",
+    "socio": "eyera",
+    "alien": "eyera"
+   }
+  },
+  {
+   "texto": "Un hombre te contrata para vigilar a la cantante más famosa de la ciudad.",
+   "clave": "LA CANTANTE",
+   "kicker": "EL CLIENTE",
+   "escena": "calle noche extras3 | dom:caminar:neutral@-0.2~0.2, ray:parado:neutral@-0.6, venus:parado:feliz@1.1 | | medio",
+   "ve": {
+    "hombre": "dom",
+    "contrata": "dom",
+    "cantante": "venus"
+   }
+  },
+  {
+   "texto": "Pero es una trampa: él finge una infidelidad para ganar el divorcio.",
+   "clave": "LA TRAMPA",
+   "kicker": "PERO",
+   "momento": true,
+   "escena": "calle noche | dom:caminar:feliz@-0.4~-0.1, ray:parado:miedo@0.6 | | primer_plano",
+   "ve": {
+    "trampa": "dom",
+    "finge": "dom",
+    "divorcio": "dom"
+   }
+  },
+  {
+   "texto": "Lo peor: poco después, el hombre aparece muerto en la casa de su doble.",
+   "clave": "MUERTO",
+   "kicker": "LO PEOR",
+   "momento": true,
+   "escena": "dormitorio noche | dom:sentado:miedo@0.0, levity:caminar:triste@0.8~0.5 | | general",
+   "ve": {
+    "muerto": "dom",
+    "casa": "dormitorio",
+    "doble": "levity"
+   }
+  },
+  {
+   "texto": "Entonces la prensa culpa a la cantante, y sus discos se venden como nunca.",
+   "clave": "CULPABLE",
+   "kicker": "ENTONCES",
+   "momento": true,
+   "escena": "calle noche | venus:parado:triste@0.5, ray:caminar:neutral@-0.8~-0.4 | holograma@0.8 | general>primer_plano",
+   "ve": {
+    "prensa": "holograma",
+    "cantante": "venus",
+    "discos": "holograma"
+   }
+  },
+  {
+   "texto": "Tú sigues al jefe de la mafia alien hasta una planta de baterías ilegales.",
+   "clave": "LA PLANTA",
+   "kicker": "LA PISTA",
+   "escena": "sotano noche | ray:caminar:decidido@-0.9~-0.6, slugsy:parado:enojo@1.0 | nucleo | general",
+   "ve": {
+    "sigues": "ray",
+    "mafia": "slugsy",
+    "planta": "sotano"
+   }
+  },
+  {
+   "texto": "Esa pistola del mercado negro atrapa a su objetivo y lo guarda dentro.",
+   "clave": "LA PISTOLA",
+   "kicker": "REGLA",
+   "escena": "sotano noche | ray:parado:decidido@-0.6, slugsy:caminar:miedo@0.7~0.5 | pistola@0.5+ | medio",
+   "ve": {
+    "pistola": "pistola",
+    "atrapa": "ray",
+    "guarda": "ray"
+   }
+  },
+  {
+   "texto": "Pero el arma falla en una pelea, y tu cuerpo se funde con dos matones.",
+   "clave": "LA FALLA",
+   "kicker": "LA FALLA",
+   "momento": true,
+   "escena": "sotano noche | ray:correr:miedo@-0.4~0.3, slugsy:parado:enojo@0.5 | pistola@0.5+ | contrapicado temblor",
+   "ve": {
+    "arma": "pistola",
+    "pelea": "sotano",
+    "matones": "slugsy"
+   }
+  },
+  {
+   "texto": "El problema: la estrella del pop aparece en un bar, disfrazada de pelirroja.",
+   "clave": "DISFRAZ",
+   "kicker": "EL PROBLEMA",
+   "momento": true,
+   "escena": "bar noche extras3 | venus:parado:neutral@0.4, ray:parado:feliz@-0.6 | | medio",
+   "ve": {
+    "estrella": "venus",
+    "bar": "bar",
+    "disfrazada": "venus"
+   },
+   "inserto": "documento PELIRROJA"
+  },
+  {
+   "texto": "Y entre los dos nace un romance que nadie debía tener.",
+   "clave": "ROMANCE",
+   "kicker": "EL ROMANCE",
+   "escena": "bar noche | ray:caminar:feliz@-0.5~-0.2, venus:parado:feliz@0.5 | | medio",
+   "ve": {
+    "romance": "venus",
+    "entre": "ray",
+    "nadie": "ray"
+   }
+  },
+  {
+   "texto": "Mientras tanto un mafioso la obliga a firmar un contrato para cantar en su club.",
+   "clave": "CONTRATO",
+   "kicker": "LA AMENAZA",
+   "escena": "bar noche | slugsy:parado:enojo@0.8, venus:parado:triste@0.3 | contrato@0.6 | general",
+   "ve": {
+    "mafioso": "slugsy",
+    "firmar": "contrato",
+    "cantar": "venus"
+   }
+  },
+  {
+   "texto": "Entonces el caso se complica: toda la ciudad señala a la estrella del pop.",
+   "clave": "LA CIUDAD",
+   "kicker": "EL CASO",
+   "momento": true,
+   "estribillo": true,
+   "escena": "calle noche | ray:parado:neutral@-0.4, venus:parado:triste@0.7 | holograma@0.8 | general>primer_plano",
+   "ve": {
+    "caso": "ray",
+    "ciudad": "holograma",
+    "estrella": "venus"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees saber quién apretó el gatillo…",
+   "clave": "¿Y AHORA?",
+   "insinuado": true,
+   "escena": "calle noche | ray:parado:miedo@-0.4, eyera:parado:neutral@0.9 | pistola@0.5 | general",
+   "ve": {
+    "crees": "ray",
+    "apretó": "ray",
+    "gatillo": "pistola"
+   }
+  },
+  {
+   "texto": "Ray Gunn.",
+   "clave": "RAY GUNN",
+   "titulo": true,
+   "escena": "calle noche | ray:parado:triste@-1.1, eyera:parado:triste@1.1 | | general"
+  },
+  {
+   "texto": "¿Guardarías dentro de una pistola a quien amas?",
+   "clave": "¿GUARDARÍAS?",
+   "kicker": "SI FUERAS TÚ",
+   "escena": "calle noche | ray:parado:neutral@-0.6, venus:parado:triste@0.6 | pistola@0.8 | general>primer_plano",
+   "ve": {
+    "guardarías": "ray",
+    "pistola": "pistola",
+    "amas": "venus"
+   }
+  },
+  {
+   "texto": "Envíasela a quien ama la ciencia ficción.",
+   "clave": "ESE AMIGO",
+   "compartir": true,
+   "escena": "sala noche extras3 | amigo:hablar+senalar:feliz@-0.6, ray:parado:feliz@0.6 | | general",
+   "ve": {
+    "quien": "amigo",
+    "ama": "amigo",
+    "ficción": "sala"
+   }
+  }
+ ]
+}
