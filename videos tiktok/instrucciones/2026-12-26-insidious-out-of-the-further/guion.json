@@ -1,0 +1,611 @@
+{
+ "titulo": "Insidious: Out of the Further",
+ "anio": "2026",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1a1a2a",
+  "b": "#e8e0f0",
+  "acento": "#ff3b5c"
+ },
+ "reparto": {
+  "tu": "mujer pelo=corto colorPelo=#3a2a20 lentes ropa=#4aa3c8 pantalon=#2a2a2a zapatos=#14141a",
+  "madre": "mujer pelo=largo colorPelo=#2a2a2a ropa=#5a5a5a pantalon=#2a2a2a zapatos=#14141a",
+  "nina": "nina pelo=corto colorPelo=#3a2a20 ropa=#4aa3c8 pantalon=#2a2a2a zapatos=#14141a",
+  "hija": "nina pelo=largo colorPelo=#2a2a2a ropa=#e05a7a pantalon=#3a3a3a zapatos=#14141a",
+  "paciente": "hombre pelo=corto colorPelo=#cfcfcf barba ropa=#5a5a5a pantalon=#2a2a2a zapatos=#14141a",
+  "experta": "mujer pelo=largo colorPelo=#5a2a5a ropa=#5a2a6a pantalon=#2a2a2a zapatos=#14141a",
+  "villano": "hombre pelo=corto colorPelo=#2a2a2a saco=#2a2a2a ropa=#2a2a2a pantalon=#2a2a2a zapatos=#14141a",
+  "amigo": "hombre pelo=corto colorPelo=rubio lentes piel=#f2c8a6 ropa=#ff8a3a pantalon=#3a5a8a zapatos=#ffffff"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la regla imposible"
+  },
+  {
+   "desde": 4,
+   "nombre": "la tragedia"
+  },
+  {
+   "desde": 6,
+   "nombre": "el paciente"
+  },
+  {
+   "desde": 9,
+   "nombre": "la mensajera"
+  },
+  {
+   "desde": 12,
+   "nombre": "la invasión"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la historia no tiene un reloj en pantalla"
+ },
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "el mundo en la escena de la frase",
+   "obra": "Imagina que puedes traer demonios desde el mundo de los muertos a tu propia casa.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "casa en la escena de la frase",
+   "obra": "Veinte años después, una puerta roja empieza a abrirse en la casa donde creciste.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "la vida en la escena de la frase",
+   "obra": "Trabajas como higienista dental, con tu hija, en una vida que parece normal.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "la tragedia en la escena de la frase",
+   "obra": "Pero tu madre murió de forma terrible en 1999, cuando eras niña.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "las presencias en la escena de la frase",
+   "obra": "Y empiezan las presencias: tu hija y tú las ven, y las luces parpadean.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "el paciente en la escena de la frase",
+   "obra": "Pero en la clínica, un paciente con dos dentaduras te muerde y caes.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "el mundo de los muertos en la escena de la frase",
+   "obra": "Despiertas en una cueva de almas perdidas, con un laberinto sin fin y sombras.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "la salida en la escena de la frase",
+   "obra": "Allí las sombras se acercan, y tú no sabes cómo volver.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "la mensajera en la escena de la frase",
+   "obra": "Entonces descubres lo que eres: una mensajera, capaz de traer cosas desde allí.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "la experta en la escena de la frase",
+   "obra": "Ahí aparece una especialista en lo oculto que te salva y te envía de vuelta.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el villano en la escena de la frase",
+   "obra": "Pero el villano lo sabe y quiere usar tu poder para cruzar al mundo real.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "la invasión en la escena de la frase",
+   "obra": "Lo peor: tu hija queda atrapada, y los demonios entran por la puerta roja.",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "¿y ahora? en la escena de la frase",
+   "obra": "Y justo cuando crees que ya no hay salida, algo cruza la puerta roja…",
+   "elemento": "tu"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "si fueras tú en la escena de la frase",
+   "obra": "¿Dejarías entrar demonios a tu casa?",
+   "elemento": "tu"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 2,
+   "idea": "veinte años después",
+   "elemento": "calendario",
+   "etapas": [
+    "el calendario marca el día",
+    "las hojas pasan una a una",
+    "el calendario queda en la última hoja"
+   ]
+  },
+  {
+   "frase": 9,
+   "idea": "el poder que se hereda",
+   "elemento": "contrato",
+   "etapas": [
+    "la identidad aparece en pantalla",
+    "la identidad se acerca a la cámara",
+    "la identidad queda marcada"
+   ]
+  },
+  {
+   "frase": 11,
+   "idea": "el trato del villano",
+   "elemento": "contrato",
+   "etapas": [
+    "el holograma aparece sobre la mesa",
+    "el holograma se acerca a la cámara",
+    "el holograma queda encendido"
+   ]
+  }
+ ],
+ "firma": {
+  "paleta": "azul frío y rojo de la puerta, con sombras violeta",
+  "lugares": [
+   "sala",
+   "pasillo",
+   "hospital",
+   "cueva"
+  ],
+  "personajes": [
+   "tu",
+   "hija",
+   "paciente",
+   "experta",
+   "villano"
+  ],
+  "objetos": [
+   "puerta_roja",
+   "sombra",
+   "luces"
+  ],
+  "icono": {
+   "objeto": "puerta_roja",
+   "frases": [
+    1,
+    11,
+    12,
+    14
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la puerta roja de la casa"
+   },
+   {
+    "frase": 11,
+    "momento": "los demonios entran"
+   },
+   {
+    "frase": 12,
+    "momento": "algo cruza la puerta"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "la regla imposible"
+   },
+   {
+    "frases": [
+     9,
+     10
+    ],
+    "momento": "la mensajera y el villano"
+   }
+  ],
+  "tema": "la familia que se protege de lo que heredó",
+  "tratamiento": {
+   "genero": [
+    "terror"
+   ],
+   "tono": "tenso y sobrio, con sustos cortos y silencios",
+   "gancho": "curiosidad",
+   "por_que": "una regla imposible, una casa con historia y una puerta que se abre"
+  },
+  "spoilers": [
+   "la verdad sobre la madre y su poder",
+   "el destino del villano",
+   "el final en la casa y el epílogo"
+  ],
+  "ambiente": {
+   "pasillo": {
+    "luz": "penumbra de noche con luz amarilla",
+    "clima": "interior silencioso",
+    "color": "gris y azul"
+   },
+   "sala": {
+    "luz": "luz de noche con lámpara encendida",
+    "clima": "interior silencioso",
+    "color": "azul y violeta"
+   },
+   "hospital": {
+    "luz": "luz blanca fría de día",
+    "clima": "interior cerrado",
+    "color": "blanco y celeste"
+   },
+   "cueva": {
+    "luz": "penumbra violeta sin fuente de luz",
+    "clima": "aire denso y sombrío",
+    "color": "violeta oscuro y rojo"
+   }
+  },
+  "caracterizacion": {
+   "tu": {
+    "ambiente": "hospital",
+    "rasgos_en_escena": "ambo celeste y lentes; en la casa, suéter oscuro"
+   },
+   "hija": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "cabello suelto, chaqueta rosada y mochila; en la casa, pijama con las luces encendidas"
+   },
+   "paciente": {
+    "ambiente": "hospital",
+    "rasgos_en_escena": "barba blanca, bata gris y mirada perdida; en la clínica se sienta en el sillón de la consulta"
+   },
+   "experta": {
+    "ambiente": "cueva",
+    "rasgos_en_escena": "cabello largo, túnica violeta y un símbolo blanco en el pecho; en la cueva su luz es tenue"
+   },
+   "villano": {
+    "ambiente": "cueva",
+    "rasgos_en_escena": "traje oscuro, camisa negra y mirada fija; en la cueva su silueta crece con las sombras"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: una higienista dental y su hija viven en la casa donde ella creció. Su madre murió de forma terrible cuando era niña. Empiezan presencias en la casa.",
+    "Acto 2: en la clínica, un paciente la muerde y ella cae en el mundo de los muertos. Una experta la salva y la envía de vuelta. Descubre que es una mensajera, capaz de traer cosas de ese mundo.",
+    "Acto 3 (uso interno, nunca en la voz): el villano quiere usar su poder para cruzar al mundo de los vivos. Su hija queda atrapada, los demonios entran por la puerta roja y la familia lucha por cerrarla."
+   ],
+   "hitos": [
+    {
+     "hito": "la protagonista es higienista dental y vive con su hija en la casa donde creció",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "la madre murió de forma terrible cuando la protagonista era niña",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "empiezan las presencias en la casa",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "un paciente con dos dentaduras la muerde y ella cae en el mundo de los muertos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "en el mundo de los muertos hay un laberinto sin fin y sombras",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "una especialista en lo oculto la salva y la envía de vuelta",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "descubre que es una mensajera capaz de traer cosas de ese mundo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "el villano quiere usar su poder para cruzar al mundo real",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "algo cruza la puerta roja (sin revelar quién ni qué)",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "la hija queda atrapada y los demonios entran por la puerta roja",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "la verdad sobre la madre y su poder",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el destino del villano",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final en la casa y el epílogo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "fuentes": [
+    "Sony Pictures, sinopsis oficial (sonypictures.com/movies/insidiousoutofthefurther), 2026",
+    "Variety, reseña (19-08-2026), casa, madre y presencias",
+    "The Hollywood Reporter, reseña (19-08-2026): madre que murió de forma terrible en la secuencia inicial",
+    "Deadline, reseña (19-08-2026): higienista dental, laberinto sin fin",
+    "Looper, final explicado (20-08-2026): mensajera, paciente y experta",
+    "PlotExplained, resumen (21-08-2026): paciente con dos dentaduras, salida de la mujer hacia el mundo de los muertos"
+   ],
+   "personajes": {
+    "tu": "Protagonista: higienista dental; vuelve a la casa donde creció; ambo celeste y lentes; quiere proteger a su hija.",
+    "hija": "Su hija: de cabello suelto; siente las presencias con ella; queda atrapada en la casa.",
+    "madre": "Recuerdo de la madre: murió de forma terrible cuando la protagonista era niña.",
+    "paciente": "Paciente de la clínica con dos dentaduras; la muerde y la hace caer al mundo de los muertos.",
+    "experta": "Especialista en lo oculto: la salva en el mundo de los muertos y la envía de vuelta; túnica violeta.",
+    "villano": "Villano del mundo de los muertos: quiere usar su poder para cruzar al mundo real; traje oscuro."
+   },
+   "palabras_spoiler": [
+    "post-créditos",
+    "confesión",
+    "epílogo",
+    "destino del villano",
+    "Lam"
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que puedes traer demonios desde el mundo de los muertos a tu propia casa.",
+   "clave": "EL MUNDO",
+   "escena": "sala noche | tu:parado:sorpresa@-0.6 | puerta_roja@0.6+ | general>primer_plano",
+   "ve": {
+    "casa": "sala",
+    "tu": "tu",
+    "traer": "puerta_roja"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Veinte años después, una puerta roja empieza a abrirse en la casa donde creciste.",
+   "clave": "CASA",
+   "escena": "sala noche | tu:caminar:sorpresa@-0.8~-0.2 | puerta_roja@0.8, calendario@0.4 | general",
+   "ve": {
+    "puerta": "puerta_roja",
+    "casa": "sala",
+    "abrirse": "puerta_roja"
+   }
+  },
+  {
+   "texto": "Trabajas como higienista dental, con tu hija, en una vida que parece normal.",
+   "clave": "LA VIDA",
+   "escena": "sala dia | tu:caminar:neutral@-0.9~-0.5, hija:parado:feliz@0.9 | | general",
+   "ve": {
+    "higienista": "tu",
+    "tu": "tu",
+    "hija": "hija"
+   }
+  },
+  {
+   "texto": "Pero tu madre murió de forma terrible en 1999, cuando eras niña.",
+   "clave": "LA TRAGEDIA",
+   "escena": "sala noche | nina:parado:triste@-0.5, madre:caminar:triste@1.3~0.7, tu:parado:triste@-1.0 | | primer_plano",
+   "ve": {
+    "madre": "madre",
+    "murió": "madre",
+    "niña": "nina",
+    "tu": "tu"
+   },
+   "inserto": "dato 1999",
+   "momento": true
+  },
+  {
+   "texto": "Y empiezan las presencias: tu hija y tú las ven, y las luces parpadean.",
+   "clave": "LAS PRESENCIAS",
+   "escena": "pasillo noche | tu:parado:miedo@-0.5, hija:caminar:miedo@0.9~0.4 | luces | general>primer_plano",
+   "ve": {
+    "presencias": "luces",
+    "luces": "luces",
+    "hija": "hija"
+   }
+  },
+  {
+   "texto": "Pero en la clínica, un paciente con dos dentaduras te muerde y caes.",
+   "clave": "EL PACIENTE",
+   "escena": "hospital dia | tu:caminar:miedo@-1.0~-0.6, paciente:parado:neutral@0.6 | sombra@0.3+ | medio>primer_plano",
+   "ve": {
+    "clínica": "hospital",
+    "paciente": "paciente",
+    "caes": "sombra"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Despiertas en una cueva de almas perdidas, con un laberinto sin fin y sombras.",
+   "clave": "EL MUNDO DE LOS MUERTOS",
+   "escena": "cueva noche | tu:correr:miedo@-0.5~0.5 | laberinto, sombra@0.8+ | general temblor",
+   "ve": {
+    "laberinto": "cueva",
+    "sombras": "sombra",
+    "despiertas": "tu"
+   }
+  },
+  {
+   "texto": "Allí las sombras se acercan, y tú no sabes cómo volver.",
+   "clave": "LA SALIDA",
+   "escena": "cueva noche | tu:parado:miedo@-0.5, villano:caminar:enojo@1.3~0.8 | sombra@0.8 | picado",
+   "ve": {
+    "sombras": "sombra",
+    "acercan": "sombra",
+    "tú": "tu"
+   }
+  },
+  {
+   "texto": "Entonces descubres lo que eres: una mensajera, capaz de traer cosas desde allí.",
+   "clave": "LA MENSAJERA",
+   "escena": "cueva noche | tu:caminar:sorpresa@-0.4~0.1 | contrato@0.9 | primer_plano",
+   "ve": {
+    "descubres": "tu",
+    "mensajera": "tu",
+    "allí": "cueva"
+   },
+   "inserto": "documento MENSAJERA",
+   "momento": true
+  },
+  {
+   "texto": "Ahí aparece una especialista en lo oculto que te salva y te envía de vuelta.",
+   "clave": "LA EXPERTA",
+   "escena": "cueva noche extras3 | tu:parado:miedo@-0.5, experta:caminar:neutral@0.6~0.2 | | primer_plano",
+   "ve": {
+    "especialista": "experta",
+    "salva": "experta",
+    "vuelta": "cueva"
+   }
+  },
+  {
+   "texto": "Pero el villano lo sabe y quiere usar tu poder para cruzar al mundo real.",
+   "clave": "EL VILLANO",
+   "escena": "cueva noche extras3 | tu:parado:miedo@-0.5, villano:caminar:enojo@1.3~0.9 | contrato@0.9 | picado",
+   "ve": {
+    "villano": "villano",
+    "cruzar": "villano",
+    "tu": "tu"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Lo peor: tu hija queda atrapada, y los demonios entran por la puerta roja.",
+   "clave": "LA INVASIÓN",
+   "escena": "pasillo noche | hija:correr:miedo@0.5~0.2, tu:parado:decidido@-0.5 | puerta_roja@0.8 | general>primer_plano temblor",
+   "ve": {
+    "hija": "hija",
+    "atrapada": "hija",
+    "puerta": "puerta_roja"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Y justo cuando crees que ya no hay salida, algo cruza la puerta roja…",
+   "clave": "¿Y AHORA?",
+   "escena": "sala noche | tu:caminar:sorpresa@-0.4~-0.9, hija:parado:miedo@0.6 | puerta_roja@0.8+ | acercar temblor",
+   "ve": {
+    "cruza": "puerta_roja",
+    "puerta": "puerta_roja",
+    "crees": "tu"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "Insidious: Out of the Further.",
+   "clave": "INSIDIOUS",
+   "escena": "sala noche | tu:parado:triste@-1.1, hija:parado:miedo@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "¿Dejarías entrar demonios a tu casa?",
+   "clave": "SI FUERAS TÚ",
+   "escena": "sala noche | tu:parado:neutral@-0.5, hija:caminar:miedo@0.6~0.9 | puerta_roja@0.8 | general>primer_plano",
+   "ve": {
+    "casa": "sala",
+    "demonios": "puerta_roja",
+    "tu": "tu"
+   }
+  },
+  {
+   "texto": "Envíasela a quien no duerme con las luces apagadas.",
+   "clave": "ESE AMIGO",
+   "escena": "sala noche extras3 | amigo:hablar+senalar:feliz@-0.6, tu:parado:feliz@0.6 | luces | general",
+   "ve": {
+    "quien": "amigo",
+    "duerme": "amigo",
+    "luces": "luces"
+   },
+   "compartir": true
+  }
+ ]
+}

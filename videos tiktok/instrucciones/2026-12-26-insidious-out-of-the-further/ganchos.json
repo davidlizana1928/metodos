@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "Imagina que puedes traer demonios desde el mundo de los muertos a tu propia casa.",
+  "ingles": "Imagine you can bring demons from the world of the dead into your own home.",
+  "forma": "imagina",
+  "puntaje": 50,
+  "puntaje_base": 46,
+  "banda": "WEAK",
+  "formula": "Unclassified",
+  "puntaje_es": 34,
+  "propiedades": {
+   "SPECIFICITY": 34,
+   "ADDRESS": 96,
+   "STAKES": 48,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Imagina que puedes traer demonios desde el mundo de los muertos a tu propia casa.",
+   "ingles": "Imagine you can bring demons from the world of the dead into your own home.",
+   "forma": "imagina",
+   "puntaje": 50,
+   "puntaje_base": 46,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 48,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Veinte años después, una puerta roja se abre en tu propia casa.",
+   "ingles": "Twenty years later, a red door opens in your own house.",
+   "forma": "cifra",
+   "puntaje": 46,
+   "puntaje_base": 36,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 46,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Tres generaciones de mujeres, una puerta roja y ningún escape.",
+   "ingles": "Three generations of women, a red door and no way out.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Dos mundos, una puerta roja y una mujer que puede abrirla.",
+   "ingles": "Two worlds, a red door and a woman who can open it.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Abrirías una puerta que nadie debería cruzar?",
+   "ingles": "Would you open a door nobody should cross?",
+   "forma": "pregunta",
+   "puntaje": 42,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 59,
+    "BREVITY": 89
+   }
+  }
+ ]
+}

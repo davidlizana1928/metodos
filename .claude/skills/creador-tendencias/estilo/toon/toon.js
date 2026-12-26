@@ -1548,6 +1548,8 @@ const PROPS = {
   bota: { capa: "main", f: (x) => `<g data-a="arco" data-b="translate(${x},${PISO - 380}) scale(1.5)" data-v="0" transform="translate(${x},${PISO - 380}) scale(1.5)">${Pa("M-30,-70 L14,-70 L14,-10 L52,4 Q62,14 56,26 L-34,26 Q-42,0 -30,-70Z", "#6a4428", ol(6))}${R(-36, 16, 96, 12, "#2a1a10", 'rx="5"')}${R(-28, -58, 40, 10, "#8a5e3a")}</g>` },
   // pistola de mercado negro: cañón metálico y un halo verde que guarda a quien dispara
   pistola: { capa: "main", f: (x) => G(`translate(${x},${PISO - 300}) scale(2.2)`, Ci(0, -20, 170, "#5affb0", 'opacity=".35"') + R(-120, -40, 230, 70, "#ffd23f", `rx="12" ${ol(7)}`) + R(-30, 20, 60, 140, "#ff3b5c", `rx="10" ${ol(6)}`) + R(110, -30, 60, 36, "#ffd23f", `rx="8" ${ol(5)}`) + Ci(0, -4, 22, "#5affb0", ol(4))) },
+  // puerta roja de la casa: marco oscuro, hoja roja con paneles y un halo que se filtra por la rendija
+  puerta_roja: { capa: "main", f: (x) => G(`translate(${x},${PISO - 210}) scale(1.25)`, Ci(0, 0, 230, "#ff3b5c", 'opacity=".22"') + R(-100, -170, 200, 340, "#2a0a14", `rx="8" ${ol(6)}`) + R(-80, -150, 160, 300, "#c81e3c", `rx="6" ${ol(6)}`) + R(-52, -120, 104, 110, "#a1162f", `rx="4" ${ol(4)}`) + R(-52, 10, 104, 110, "#a1162f", `rx="4" ${ol(4)}`) + R(-80, -152, 160, 6, "#ff9ab0", 'opacity=".7"') + Ci(56, 10, 9, "#ffd23f", ol(3))) },
   // maleta junto al personaje
   maleta: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, R(-110, -230, 220, 200, "#8a4a2a", `rx="18" ${ol(6)}`) + R(-45, -270, 90, 44, "none", `rx="14" stroke="${OL}" stroke-width="12"`) + R(-110, -150, 220, 18, "#5a2e1a") + R(-80, -238, 20, 216, "#c89a4a") + R(60, -238, 20, 216, "#c89a4a") + Ci(-70, -14, 14, OL) + Ci(70, -14, 14, OL)) },
   // fajos de billetes y billetes que caen
