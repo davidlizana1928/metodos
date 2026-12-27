@@ -1,0 +1,624 @@
+{
+ "titulo": "Shooter",
+ "anio": "2007",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1a2a3a",
+  "b": "#e8eef4",
+  "acento": "#ffb020"
+ },
+ "reparto": {
+  "tirador": "hombre barba pelo=corto colorPelo=#5a4a3a saco=#4a5a3a ropa=#4a5a3a pantalon=#2a2a2a zapatos=#14141a",
+  "coronel": "hombre pelo=corto colorPelo=#8a8a8a saco=#1a1a2a ropa=#f0f0f0 pantalon=#2a2a2a zapatos=#14141a",
+  "agente": "hombre pelo=corto colorPelo=#2a1a10 placa saco=#2a2a2a ropa=#f5f5f5 pantalon=#2a2a2a zapatos=#14141a",
+  "viuda": "mujer pelo=largo colorPelo=#6a3a1a ropa=#c04a6a pantalon=#3a3a3a zapatos=#14141a",
+  "senador": "hombre pelo=corto colorPelo=#c0c0c0 saco=#2a2a2a ropa=#f0f0f0 pantalon=#2a2a2a zapatos=#14141a",
+  "policia": "hombre pelo=corto colorPelo=#1a1a1a placa ropa=#1a2a4a pantalon=#1a2a4a zapatos=#14141a"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el disparo"
+  },
+  {
+   "desde": 3,
+   "nombre": "la oferta"
+  },
+  {
+   "desde": 6,
+   "nombre": "el atentado"
+  },
+  {
+   "desde": 9,
+   "nombre": "la viuda"
+  }
+ ],
+ "plazo": {
+  "ninguno": "ninguna fuente confirma un reloj en la trama"
+ },
+ "firma": {
+  "paleta": "azul nocturno de montaña con nieve blanca y verde oliva",
+  "lugares": [
+   "bosque",
+   "ciudad",
+   "calle",
+   "comisaria",
+   "oficina"
+  ],
+  "personajes": [
+   "tirador",
+   "coronel",
+   "agente",
+   "viuda",
+   "senador"
+  ],
+  "objetos": [
+   "pistola",
+   "contrato",
+   "mira"
+  ],
+  "icono": {
+   "objeto": "pistola",
+   "frases": [
+    1,
+    4,
+    6,
+    12
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el tirador con su rifle en la nieve"
+   },
+   {
+    "frase": 6,
+    "momento": "el disparo que cae en el atentado"
+   },
+   {
+    "frase": 12,
+    "momento": "la prueba de la inocencia"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "el francotirador retirado y su disparo"
+   },
+   {
+    "frases": [
+     6,
+     7
+    ],
+    "momento": "el atentado y la fuga"
+   }
+  ],
+  "tema": "hasta dónde llega un hombre para demostrar su inocencia",
+  "spoilers": [
+   "el final en la montaña nevada",
+   "el destino del senador y del coronel",
+   "la cinta que se quema",
+   "la prueba que se presenta en la audiencia",
+   "la trampa de la bala"
+  ],
+  "tratamiento": {
+   "genero": [
+    "suspenso"
+   ],
+   "tono": "tenso, de acción y conspiración, con cámara cerrada y temblor en el giro",
+   "gancho": "curiosidad",
+   "por_que": "un tirador que acepta un trabajo legítimo y termina culpado convierte una misión sencilla en una lucha por demostrar su inocencia"
+  },
+  "ambiente": {
+   "bosque": {
+    "luz": "luz de noche con nieve y bruma",
+    "clima": "aire frío de montaña",
+    "color": "azul y blanco"
+   },
+   "ciudad": {
+    "luz": "luz de día en calle de ciudad",
+    "clima": "aire seco",
+    "color": "gris y ocre"
+   },
+   "calle": {
+    "luz": "luz de farol de noche",
+    "clima": "aire frío",
+    "color": "azul y dorado"
+   },
+   "comisaria": {
+    "luz": "luz blanca de día",
+    "clima": "interior cerrado",
+    "color": "gris y azul"
+   },
+   "oficina": {
+    "luz": "luz de día en oficina",
+    "clima": "interior cerrado",
+    "color": "beige y gris"
+   }
+  },
+  "caracterizacion": {
+   "tirador": {
+    "ambiente": "bosque",
+    "rasgos_en_escena": "abrigo verde oliva y barba; de noche en la montaña, con el rifle al hombro"
+   },
+   "coronel": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "traje oscuro y pelo gris; en la ciudad, serio y formal"
+   },
+   "agente": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "traje claro y placa; de noche en la calle, buscando pistas"
+   },
+   "viuda": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "ropa rosada y pelo largo; de noche en la calle, con la mirada firme"
+   },
+   "senador": {
+    "ambiente": "oficina",
+    "rasgos_en_escena": "traje oscuro y pelo gris; en la oficina, sentado y tenso"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: un francotirador retirado, tras una misión fallida en Etiopía, vive aislado en las montañas de Wyoming; un coronel de la agencia le pide ayuda para impedir un atentado contra el presidente; le encargan calcular el mejor punto de disparo en tres ciudades; en Filadelfia, el día del evento, un disparo mata al arzobispo de Etiopía y el tirador queda incriminado.",
+    "Acto 2: el tirador huye herido; un agente del FBI empieza a dudar de la versión oficial; la viuda de su compañero le ofrece refugio; sin apoyo oficial, rastrea la trampa y descubre que un senador y el coronel estaban detrás del plan.",
+    "Acto 3 (uso interno, nunca en la voz): el tirador confronta a los responsables en la montaña nevada, una cinta que prueba la conspiración se quema, y en la audiencia demuestra su inocencia; el destino del senador y del coronel no se cuenta."
+   ],
+   "hitos": [
+    {
+     "hito": "el francotirador retirado vive aislado en la montaña",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "un coronel le ofrece ayudar a impedir un atentado contra el presidente",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "el tirador calcula los puntos de disparo en tres ciudades",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4,
+      5
+     ]
+    },
+    {
+     "hito": "el disparo mata al arzobispo y el tirador queda incriminado",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6,
+      8
+     ]
+    },
+    {
+     "hito": "el tirador huye herido y el país lo busca",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "un agente del FBI empieza a dudar y una viuda le ofrece refugio",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "quién le tendió la trampa tiene contactos en lo más alto",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "el giro cuando el tirador cree tener todo",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "el destino del senador y del coronel",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la cinta quemada y la audiencia de inocencia",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "tirador": "Francotirador retirado de la marina; barba y abrigo verde oliva; su rasgo es el rifle y el aislamiento en la montaña.",
+    "coronel": "Coronel de la agencia que le ofrece el trabajo; traje oscuro y pelo gris; manipula la misión.",
+    "agente": "Agente del FBI que empieza a dudar de la versión oficial; placa y traje claro.",
+    "viuda": "Viuda de su compañero de la misión fallida; pelo largo; le ofrece refugio.",
+    "senador": "Senador con poder en el gobierno; pelo gris y traje oscuro; está detrás de la conspiración."
+   },
+   "palabras_spoiler": [
+    "cinta",
+    "percutor",
+    "suicida",
+    "muere el senador",
+    "muere el coronel",
+    "final",
+    "audiencia"
+   ],
+   "fuentes": [
+    "Wikipedia, Shooter (2007 film): misión en Etiopía, el coronel, Filadelfia, el arzobispo muerto y el tirador incriminado.",
+    "Paramount, sinopsis oficial (2007): retirado tras una misión que sale mal, vuelve al servicio, es traicionado y perseguido.",
+    "Arcplot (plot explained): la misión en Filadelfia y la ruta de los puntos de disparo, con el atentado y la huida.",
+    "Variety (23-03-2007) y The Hollywood Reporter (22-03-2007): el coronel le pide calcular el disparo; el tiro mata al arzobispo.",
+    "Cinefilos (10-10-2025): la trama del film, el coronel de la agencia, el senador y la viuda."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Dos balas en el cuerpo, y el país te busca por un disparo que no hiciste.",
+   "clave": "DOS BALAS",
+   "escena": "bosque noche | tirador:parado:miedo@-0.3 | pistola@0.5+ | general>primer_plano temblor",
+   "ve": {
+    "balas": "pistola",
+    "disparo": "pistola",
+    "país": "tirador"
+   },
+   "inserto": "dato 2 BALAS"
+  },
+  {
+   "texto": "Eres un francotirador retirado. Vives solo en una cueva de la montaña, lejos de todo.",
+   "clave": "LA MONTAÑA",
+   "escena": "cueva dia | tirador:sentado:neutral@-0.4 | pistola@-0.5 | primer_plano",
+   "ve": {
+    "francotirador": "tirador",
+    "montaña": "tirador",
+    "solo": "tirador"
+   }
+  },
+  {
+   "texto": "Pero un coronel llega con una oferta: impedir el asesinato de un presidente.",
+   "clave": "LA OFERTA",
+   "escena": "cueva dia | tirador:parado:neutral@-0.4, coronel:caminar:neutral@1.2~0.5 | balanza@0.7 | general",
+   "ve": {
+    "coronel": "coronel",
+    "oferta": "coronel",
+    "presidente": "coronel"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Tú solo tienes que elegir el mejor lugar para disparar, como si fueras el asesino.",
+   "clave": "EL LUGAR",
+   "escena": "ciudad dia | tirador:parado:neutral@-0.5 | pistola@0.6+ | primer_plano",
+   "ve": {
+    "elegir": "tirador",
+    "disparar": "pistola",
+    "asesino": "tirador"
+   },
+   "inserto": "mira LUGAR"
+  },
+  {
+   "texto": "Recorres tres ciudades, como Filadelfia, y calculas el viento a una milla.",
+   "clave": "UNA MILLA",
+   "escena": "ciudad dia | tirador:caminar:neutral@-1.0~-0.2 | | general",
+   "ve": {
+    "ciudades": "tirador",
+    "milla": "tirador",
+    "viento": "tirador"
+   },
+   "momento": true,
+   "inserto": "mapa montaña>Filadelfia"
+  },
+  {
+   "texto": "Pero el día del evento, el disparo cae en otro lugar, y muere un arzobispo.",
+   "clave": "EL ATENTADO",
+   "escena": "calle dia extras3 | coronel:parado:neutral@1.4, tirador:parado:sorpresa@-0.5 | pistola@0.3, alarma@0.8 | general>primer_plano temblor",
+   "ve": {
+    "disparo": "pistola",
+    "evento": "coronel",
+    "arzobispo": "coronel"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Te hieren, te escapas, y en minutos el país entero te busca.",
+   "clave": "LA FUGA",
+   "escena": "calle noche | tirador:correr:miedo@-0.2~0.6, policia:parado:enojo@1.4 | | medio",
+   "ve": {
+    "escapas": "tirador",
+    "busca": "policia",
+    "hieren": "tirador"
+   }
+  },
+  {
+   "texto": "Ahora te acusan del crimen, y tu cara sale en todas las noticias.",
+   "clave": "LA ACUSACIÓN",
+   "escena": "comisaria dia | policia:parado:enojo@0.9, agente:caminar:neutral@-0.6~-0.2 | | primer_plano",
+   "ve": {
+    "acusan": "policia",
+    "noticias": "agente",
+    "cara": "agente"
+   }
+  },
+  {
+   "texto": "Entonces un agente del FBI empieza a dudar, y una viuda te ofrece refugio.",
+   "clave": "LA VIUDA",
+   "escena": "calle noche | agente:caminar:neutral@-0.6~-0.2, viuda:parado:feliz@0.8 | | primer_plano",
+   "ve": {
+    "agente": "agente",
+    "viuda": "viuda",
+    "refugio": "viuda"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Sin ayuda oficial, tienes que demostrar tu inocencia.",
+   "clave": "LA INOCENCIA",
+   "escena": "bosque noche | tirador:parado:neutral@-0.3 | | medio>primer_plano",
+   "ve": {
+    "inocencia": "tirador",
+    "demostrar": "tirador"
+   }
+  },
+  {
+   "texto": "Lo peor: quien te tendió la trampa tiene contactos en lo más alto.",
+   "clave": "LO PEOR",
+   "escena": "oficina dia | senador:sentado:enojo@0.7, coronel:parado:neutral@-0.8 | contrato@0.5 | general",
+   "ve": {
+    "trampa": "senador",
+    "contactos": "senador",
+    "alto": "coronel"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Buscas la clave que falta, y cada pista te acerca al senador.",
+   "clave": "LA PISTA",
+   "escena": "oficina noche | tirador:caminar:neutral@-0.8~0.2, senador:parado:miedo@0.9 | pistola@0.2+ | primer_plano",
+   "ve": {
+    "clave": "tirador",
+    "pista": "tirador",
+    "senador": "senador"
+   }
+  },
+  {
+   "texto": "Pero encuentras la prueba que demuestra tu inocencia, y el presidente sigue a salvo.",
+   "clave": "LA PRUEBA",
+   "escena": "oficina noche | tirador:parado:feliz@-0.4, coronel:parado:miedo@1.0 | | general",
+   "ve": {
+    "prueba": "tirador",
+    "inocencia": "tirador",
+    "presidente": "coronel"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "El tema es simple: hasta dónde llegarías por demostrar tu inocencia.",
+   "clave": "EL TEMA",
+   "escena": "oficina noche | tirador:parado:neutral@-0.5 | | medio",
+   "ve": {
+    "tema": "tirador",
+    "inocencia": "tirador",
+    "llegarías": "tirador"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees tener todo, la historia da un giro…",
+   "clave": "EL GIRO",
+   "escena": "oficina noche | tirador:correr:sorpresa@-0.4~0.4 | | general>primer_plano temblor",
+   "ve": {
+    "crees": "tirador",
+    "giro": "tirador"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "Shooter.",
+   "clave": "SHOOTER",
+   "escena": "bosque noche | tirador:parado:neutral@-1.1, viuda:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "¿Confiarías en quien te pide un solo disparo?",
+   "clave": "CONFIARÍAS",
+   "escena": "calle noche | tirador:parado:neutral@-0.5 | pistola@0.5 | medio",
+   "ve": {
+    "confiarías": "tirador",
+    "disparo": "pistola"
+   }
+  },
+  {
+   "texto": "Envíasela a quien siempre quiere ver una película de acción.",
+   "clave": "ENVÍASELA",
+   "escena": "calle dia extras3 | tirador:hablar+senalar:feliz@-0.6, viuda:parado:feliz@0.6 | | general",
+   "ve": {
+    "quien": "tirador",
+    "acción": "viuda"
+   },
+   "compartir": true
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "dos balas en la escena de la frase",
+   "obra": "Dos balas en el cuerpo, y el país te busca por un disparo que no hiciste.",
+   "elemento": "pistola"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "la montaña en la escena de la frase",
+   "obra": "Eres un francotirador retirado. Vives solo en una cueva de la montaña, lejos de todo.",
+   "elemento": "tirador"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "la oferta en la escena de la frase",
+   "obra": "Pero un coronel llega con una oferta: impedir el asesinato de un presidente.",
+   "elemento": "coronel"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "el lugar en la escena de la frase",
+   "obra": "Tú solo tienes que elegir el mejor lugar para disparar, como si fueras el asesino.",
+   "elemento": "tirador"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "una milla en la escena de la frase",
+   "obra": "Recorres tres ciudades, como Filadelfia, y calculas el viento a una milla.",
+   "elemento": "tirador"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "el atentado en la escena de la frase",
+   "obra": "Pero el día del evento, el disparo cae en otro lugar, y muere un arzobispo.",
+   "elemento": "pistola"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "la fuga en la escena de la frase",
+   "obra": "Te hieren, te escapas, y en minutos el país entero te busca.",
+   "elemento": "tirador"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "la acusación en la escena de la frase",
+   "obra": "Ahora te acusan del crimen, y tu cara sale en todas las noticias.",
+   "elemento": "policia"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "la viuda en la escena de la frase",
+   "obra": "Entonces un agente del FBI empieza a dudar, y una viuda te ofrece refugio.",
+   "elemento": "agente"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "la inocencia en la escena de la frase",
+   "obra": "Sin ayuda oficial, tienes que demostrar tu inocencia.",
+   "elemento": "tirador"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "lo peor en la escena de la frase",
+   "obra": "Lo peor: quien te tendió la trampa tiene contactos en lo más alto.",
+   "elemento": "senador"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "la pista en la escena de la frase",
+   "obra": "Buscas la clave que falta, y cada pista te acerca al senador.",
+   "elemento": "tirador"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "la prueba en la escena de la frase",
+   "obra": "Pero encuentras la prueba que demuestra tu inocencia, y el presidente sigue a salvo.",
+   "elemento": "tirador"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el tema en la escena de la frase",
+   "obra": "El tema es simple: hasta dónde llegarías por demostrar tu inocencia.",
+   "elemento": "tirador"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "el giro en la escena de la frase",
+   "obra": "Y justo cuando crees tener todo, la historia da un giro…",
+   "elemento": "tirador"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "confiarías en la escena de la frase",
+   "obra": "¿Confiarías en quien te pide un solo disparo?",
+   "elemento": "tirador"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 3,
+   "idea": "la oferta del coronel",
+   "elemento": "balanza",
+   "etapas": [
+    "la balanza aparece en la mesa",
+    "la balanza se inclina",
+    "la balanza queda en equilibrio"
+   ]
+  },
+  {
+   "frase": 6,
+   "idea": "el disparo que suena como alarma",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma aparece en la calle",
+    "la alarma se acerca a la cámara",
+    "la alarma queda sonando"
+   ]
+  },
+  {
+   "frase": 11,
+   "idea": "el senador y sus contactos",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato del senador aparece",
+    "el contrato se acerca al senador",
+    "el contrato queda como prueba"
+   ]
+  }
+ ]
+}

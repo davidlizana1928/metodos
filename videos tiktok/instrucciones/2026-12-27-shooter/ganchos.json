@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "Dos balas en el cuerpo y todo el país te persigue por un disparo que no hiciste.",
+  "ingles": "Two bullets in your body and the whole country hunts you for a shot you never took.",
+  "forma": "cifra",
+  "puntaje": 56,
+  "puntaje_base": 46,
+  "banda": "WEAK",
+  "formula": "The Impossible Claim",
+  "puntaje_es": 34,
+  "propiedades": {
+   "SPECIFICITY": 34,
+   "ADDRESS": 100,
+   "STAKES": 48,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Dos balas en el cuerpo y todo el país te persigue por un disparo que no hiciste.",
+   "ingles": "Two bullets in your body and the whole country hunts you for a shot you never took.",
+   "forma": "cifra",
+   "puntaje": 56,
+   "puntaje_base": 46,
+   "banda": "WEAK",
+   "formula": "The Impossible Claim",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 48,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que te piden impedir un asesinato... y te convierten en el sospechoso.",
+   "ingles": "Imagine they ask you to stop an assassination... and make you the suspect.",
+   "forma": "imagina",
+   "puntaje": 50,
+   "puntaje_base": 46,
+   "banda": "WEAK",
+   "formula": "The Mistake",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 48,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un francotirador retirado y una milla de distancia: el disparo que nunca hizo.",
+   "ingles": "A retired sniper and one mile away: the shot he never took.",
+   "forma": "cifra",
+   "puntaje": 47,
+   "puntaje_base": 37,
+   "banda": "WEAK",
+   "formula": "The Impossible Claim",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 48,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Confiarías en quien te pide salvar al presidente con un solo disparo?",
+   "ingles": "Would you trust the man who asks you to save the president with one shot?",
+   "forma": "pregunta",
+   "puntaje": 44,
+   "puntaje_base": 44,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Una milla de distancia, un disparo, y el tirador es el culpable perfecto.",
+   "ingles": "One mile away, one shot, and the sniper is the perfect culprit.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}
