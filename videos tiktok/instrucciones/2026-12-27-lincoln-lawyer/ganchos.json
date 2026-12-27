@@ -1,0 +1,141 @@
+{
+ "ganador": {
+  "gancho": "Tu libertad depende de un abogado con oficina en su auto.",
+  "ingles": "Your freedom depends on a lawyer with an office in his car.",
+  "forma": "cifra",
+  "puntaje": 50,
+  "puntaje_base": 40,
+  "banda": "WEAK",
+  "formula": "Unclassified",
+  "puntaje_es": 34,
+  "propiedades": {
+   "SPECIFICITY": 34,
+   "ADDRESS": 76,
+   "STAKES": 22,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Tu libertad depende de un abogado con oficina en su auto.",
+   "ingles": "Your freedom depends on a lawyer with an office in his car.",
+   "forma": "cifra",
+   "puntaje": 50,
+   "puntaje_base": 40,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Confiarías tu libertad a un abogado que trabaja en su auto?",
+   "ingles": "Would you trust your freedom to a lawyer who works from his car?",
+   "forma": "pregunta",
+   "puntaje": 44,
+   "puntaje_base": 44,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un abogado que trabaja desde el asiento trasero de su auto gana casos imposibles.",
+   "ingles": "A lawyer who works from his car's back seat wins impossible cases.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que tu abogado trabaja desde el asiento trasero de su auto.",
+   "ingles": "Imagine your lawyer works from the back seat of his car.",
+   "forma": "imagina",
+   "puntaje": 44,
+   "puntaje_base": 40,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un abogado con oficina en su auto y un millonario que miente.",
+   "ingles": "A lawyer with an office in his car and a millionaire who lies.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un millonario acusado de atacar a una mujer, y un caso que parece pan comido.",
+   "ingles": "A millionaire accused of attacking a woman, and a case that looks like an easy win.",
+   "forma": "cifra",
+   "puntaje": 43,
+   "puntaje_base": 33,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 29,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un caso que parece pan comido y termina en un crimen del pasado.",
+   "ingles": "A case that looks like an easy win ends up tied to a past crime.",
+   "forma": "cifra",
+   "puntaje": 43,
+   "puntaje_base": 33,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 29,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}

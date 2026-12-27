@@ -1,0 +1,629 @@
+{
+ "titulo": "The Lincoln Lawyer",
+ "anio": "2011",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1a2a3a",
+  "b": "#f2e6c8",
+  "acento": "#ffb020"
+ },
+ "reparto": {
+  "abogado": "hombre pelo=corto colorPelo=#3a2a1a saco=#1a1a1a ropa=#f2f2f2 pantalon=#2a2a2a zapatos=#14141a",
+  "cliente": "hombre pelo=corto colorPelo=rubio saco=#e8e0d0 ropa=#f0f0f0 pantalon=#3a3a3a zapatos=#14141a",
+  "investigador": "hombre barba colorPelo=#8a8a8a ropa=#4a4a3a pantalon=#2a2a2a zapatos=#14141a",
+  "fiscal": "mujer pelo=corto colorPelo=#2a1a10 saco=#2a2a2a ropa=#2a2a2a pantalon=#2a2a2a zapatos=#14141a",
+  "mujer": "mujer pelo=largo colorPelo=#6a3a1a ropa=#c04a6a pantalon=#3a3a3a zapatos=#14141a",
+  "hija": "nina pelo=largo colorPelo=#3a2a1a ropa=#f5c0d0 pantalon=#3a3a3a zapatos=#14141a",
+  "policia": "hombre pelo=corto colorPelo=#1a1a1a placa ropa=#1a2a4a pantalon=#1a2a4a zapatos=#14141a"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el asiento trasero"
+  },
+  {
+   "desde": 5,
+   "nombre": "el caso parecido"
+  },
+  {
+   "desde": 8,
+   "nombre": "el arma"
+  },
+  {
+   "desde": 10,
+   "nombre": "la amenaza"
+  }
+ ],
+ "plazo": {
+  "ninguno": "ninguna fuente confirma un reloj dentro de la trama"
+ },
+ "firma": {
+  "paleta": "azul noche de ciudad con dorado de luz de calle",
+  "lugares": [
+   "calle",
+   "juzgado",
+   "sala",
+   "carretera",
+   "comisaria",
+   "oficina"
+  ],
+  "personajes": [
+   "abogado",
+   "cliente",
+   "investigador",
+   "fiscal"
+  ],
+  "objetos": [
+   "auto_viejo",
+   "pistola",
+   "dinero"
+  ],
+  "icono": {
+   "objeto": "auto_viejo",
+   "frases": [
+    1,
+    7,
+    16
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el abogado en su auto"
+   },
+   {
+    "frase": 8,
+    "momento": "el investigador y el arma"
+   },
+   {
+    "frase": 10,
+    "momento": "la amenaza a la hija"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "la oficina sobre ruedas y los casos pequeños"
+   },
+   {
+    "frases": [
+     7,
+     8
+    ],
+    "momento": "el investigador y el arma del abogado"
+   }
+  ],
+  "tema": "hasta dónde llega un abogado por su cliente",
+  "spoilers": [
+   "quién mató al investigador",
+   "la madre del cliente",
+   "el desenlace de la pelea final",
+   "la multa de estacionamiento que delata",
+   "el final y el destino del abogado"
+  ],
+  "tratamiento": {
+   "genero": [
+    "suspenso"
+   ],
+   "tono": "tenso, de calle y de juicio, con cámara cerrada y voz controlada",
+   "gancho": "curiosidad",
+   "por_que": "un abogado que trabaja desde su auto convierte un caso sencillo en una trampa que pone en riesgo a su familia"
+  },
+  "ambiente": {
+   "calle": {
+    "luz": "luz de farol de noche",
+    "clima": "aire frío de ciudad",
+    "color": "azul y dorado"
+   },
+   "juzgado": {
+    "luz": "luz de día en sala de tribunal",
+    "clima": "interior cerrado",
+    "color": "madera y gris"
+   },
+   "sala": {
+    "luz": "sol cálido de día",
+    "clima": "aire seco de colina",
+    "color": "verde y blanco"
+   },
+   "carretera": {
+    "luz": "oscuridad con faros",
+    "clima": "noche fría",
+    "color": "negro y azul"
+   },
+   "comisaria": {
+    "luz": "luz blanca de día",
+    "clima": "interior cerrado",
+    "color": "gris y azul"
+   },
+   "oficina": {
+    "luz": "luz de día en oficina",
+    "clima": "interior cerrado",
+    "color": "beige y gris"
+   }
+  },
+  "caracterizacion": {
+   "abogado": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "traje oscuro y camisa blanca; sentado en su auto con carpetas"
+   },
+   "cliente": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "saco claro y pelo rubio; en la mansión, relajado y elegante"
+   },
+   "investigador": {
+    "ambiente": "carretera",
+    "rasgos_en_escena": "barba gris y chaqueta de campo; de noche, en la carretera"
+   },
+   "fiscal": {
+    "ambiente": "juzgado",
+    "rasgos_en_escena": "saco oscuro y gesto serio; en la sala del juzgado"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: un abogado de Los Ángeles que trabaja desde el asiento trasero de su auto recibe el caso de un millonario acusado de atacar a una mujer; el caso parece sencillo y bien pagado.",
+    "Acto 2: el abogado nota que el caso se parece al de un hombre que lleva años preso; su investigador muere con un arma que era del abogado, y el abogado pasa a ser el sospechoso principal.",
+    "Acto 3 (uso interno, nunca en la voz): la amenaza llega a su hija; la fiscal, su ex esposa, critica sus métodos; una pista final, de la que no se habla en el video, revela quién está detrás de los crímenes y cómo termina el juicio."
+   ],
+   "hitos": [
+    {
+     "hito": "el abogado trabaja desde el asiento trasero de su auto",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "defiende a delincuentes pequeños",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "el millonario acusado de atacar a una mujer",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "el caso parece sencillo y bien pagado",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "el caso se parece al de un hombre que lleva años preso",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "el investigador muere y el arma es del abogado",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "el abogado pasa a ser el sospechoso principal",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "el cliente amenaza a la hija del abogado",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "la fiscal, ex esposa del abogado, critica sus métodos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "el giro del caso cuando el abogado cree tener la prueba",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "quién mató al investigador",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el destino del cliente y del abogado",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "abogado": "Defensor penal de Los Ángeles que trabaja desde el asiento trasero de su auto; de traje oscuro y camisa blanca; su rasgo es el auto y la oficina sobre ruedas.",
+    "cliente": "Millonario rubio acusado de atacar a una mujer; saco claro; sus rasgos son el pelo rubio y la mansión.",
+    "investigador": "Investigador de confianza del abogado, con barba gris y chaqueta de campo; muere en la carretera.",
+    "fiscal": "Fiscal y ex esposa del abogado; saco oscuro; critica sus métodos y después se cruza con su caso."
+   },
+   "palabras_spoiler": [
+    "madre",
+    "multa",
+    "estacionamiento",
+    "culpable",
+    "asesino",
+    "mató",
+    "cómplice",
+    "desenlace"
+   ],
+   "fuentes": [
+    "Moviespoilers, final explicado (sin fecha de publicación): caso del millonario, investigador muerto con la pistola del abogado, amenaza a la hija.",
+    "Plot Explained, resumen (18-03-2011): abogado que trabaja en su auto, caso del millonario, Jesús Martínez y el investigador Frank Levin.",
+    "The New York Times, reseña (18-03-2011): el caso parece un triunfo fácil; el abogado tiene una oficina en el auto.",
+    "NPR, reseña (17-03-2011): el abogado Mick Haller, el caso y la fiscal ex esposa.",
+    "Turner Classic Movies, sinopsis: abogado de Los Ángeles que opera desde su Lincoln y acepta el caso de un playboy de Beverly Hills.",
+    "IMDb, resumen de trama: abogado de Los Ángeles y su oficina en el asiento trasero de un Lincoln Town Car de 1986."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Nunca pisa una oficina. Tu libertad depende de un abogado que trabaja en su auto.",
+   "clave": "TU LIBERTAD",
+   "escena": "calle noche | abogado:parado:neutral@-0.4 | auto_viejo@0.4+ | general>primer_plano",
+   "ve": {
+    "oficina": "auto_viejo",
+    "libertad": "abogado",
+    "auto": "auto_viejo"
+   },
+   "kicker": "LA REGLA"
+  },
+  {
+   "texto": "Él defiende a delincuentes pequeños en los juzgados, y casi nunca tiene un trabajo limpio.",
+   "clave": "DELINCUENTES",
+   "escena": "juzgado dia extras3 | abogado:caminar:neutral@-1.0~-0.3, fiscal:parado:enojo@1.0 | | primer_plano",
+   "ve": {
+    "delincuentes": "abogado",
+    "pequeños": "abogado",
+    "trabajo": "fiscal"
+   }
+  },
+  {
+   "texto": "Pero llega un millonario, desde su sala en Beverly Hills, acusado de atacar a una mujer.",
+   "clave": "EL CLIENTE",
+   "escena": "sala dia | cliente:parado:miedo@0.6, abogado:caminar:neutral@-1.2~-0.8, mujer:parado:triste@1.2 | | general temblor",
+   "ve": {
+    "millonario": "cliente",
+    "acusado": "cliente",
+    "mujer": "mujer"
+   }
+  },
+  {
+   "texto": "El caso parece pan comido, y tú cobrarías muy bien.",
+   "clave": "PAN COMIDO",
+   "escena": "sala dia | cliente:hablar:feliz@0.7, abogado:parado:feliz@-0.7 | dinero@0.2+, contrato@0.8 | general",
+   "ve": {
+    "caso": "abogado",
+    "cobrarías": "dinero",
+    "pan": "abogado"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Pero él nota algo raro: el expediente se parece a uno que perdió.",
+   "clave": "EL CASO PARECIDO",
+   "escena": "juzgado dia | abogado:parado:sorpresa@-0.5, fiscal:parado:neutral@0.9 | contrato@0.8 | primer_plano",
+   "ve": {
+    "raro": "abogado",
+    "perdió": "abogado",
+    "expediente": "fiscal"
+   },
+   "kicker": "EL CASO",
+   "momento": true
+  },
+  {
+   "texto": "Tú sabes que un hombre sigue preso por un crimen que tal vez no cometió.",
+   "clave": "EL CRIMEN",
+   "escena": "comisaria dia | policia:parado:neutral@0.6, abogado:parado:triste@-0.6 | | primer_plano",
+   "ve": {
+    "preso": "policia",
+    "crimen": "policia",
+    "hombre": "abogado"
+   },
+   "inserto": "documento CRIMEN"
+  },
+  {
+   "texto": "Por eso, el investigador empieza a buscar pruebas, en silencio y de noche.",
+   "clave": "EL INVESTIGADOR",
+   "escena": "carretera noche | investigador:caminar:neutral@-0.6~0.2 | auto_viejo@0.8, lupa@0.5+ | general",
+   "ve": {
+    "investigador": "investigador",
+    "buscar": "investigador",
+    "noche": "investigador"
+   }
+  },
+  {
+   "texto": "Entonces el investigador aparece muerto, con un arma que era del abogado.",
+   "clave": "EL ARMA",
+   "escena": "carretera noche | investigador:sentado:neutral@0.3 | pistola@0.7+ | medio>detalle",
+   "ve": {
+    "muerto": "investigador",
+    "arma": "pistola",
+    "aparece": "investigador"
+   },
+   "momento": true,
+   "inserto": "titular ARMA"
+  },
+  {
+   "texto": "Ahora el abogado queda bajo sospecha principal, y tú sabes cuánto le cuesta probar su inocencia.",
+   "clave": "EL SOSPECHOSO",
+   "escena": "comisaria dia | policia:parado:enojo@0.8, abogado:parado:miedo@-0.5 | contrato@0.9 | primer_plano",
+   "ve": {
+    "sospecha": "abogado",
+    "inocencia": "abogado",
+    "abogado": "abogado"
+   }
+  },
+  {
+   "texto": "Lo peor: el cliente amenaza a su hija, y nadie puede protegerla.",
+   "clave": "LO PEOR",
+   "escena": "sala dia | cliente:caminar:enojo@0.7~0.4, hija:parado:miedo@-0.9 | | medio",
+   "ve": {
+    "amenaza": "cliente",
+    "hija": "hija",
+    "protegerla": "hija"
+   },
+   "momento": true,
+   "inserto": "mensaje AMENAZA"
+  },
+  {
+   "texto": "Entonces su ex esposa, fiscal, critica cada uno de sus métodos.",
+   "clave": "LA FISCAL",
+   "escena": "juzgado dia | fiscal:caminar:decidido@0.8~0.4, abogado:parado:neutral@-0.6 | | general>medio",
+   "ve": {
+    "fiscal": "fiscal",
+    "métodos": "fiscal",
+    "esposa": "fiscal"
+   }
+  },
+  {
+   "texto": "Revisa cada papel: el caso no es pan comido, y un detalle pequeño cambia todo.",
+   "clave": "EL PAPEL",
+   "escena": "oficina dia | abogado:sentado:neutral@-0.6, investigador:parado:neutral@1.4 | | medio",
+   "ve": {
+    "papel": "abogado",
+    "detalle": "abogado",
+    "pan": "abogado"
+   },
+   "estribillo": true,
+   "inserto": "documento PAPEL",
+   "inserto_pos": "arriba"
+  },
+  {
+   "texto": "Por eso el tema es simple: hasta dónde llega un abogado, y hasta dónde llegarías tú.",
+   "clave": "EL TEMA",
+   "escena": "juzgado dia | abogado:caminar:neutral@-1.0~-0.4, cliente:parado:miedo@0.8 | | medio",
+   "ve": {
+    "tema": "abogado",
+    "abogado": "abogado",
+    "llegarías": "abogado"
+   }
+  },
+  {
+   "texto": "Y justo cuando cree tener la prueba, la historia da un giro…",
+   "clave": "EL GIRO",
+   "escena": "oficina dia | abogado:correr:sorpresa@-0.4~0.4 | | general>primer_plano temblor",
+   "ve": {
+    "prueba": "abogado",
+    "giro": "abogado",
+    "cree": "abogado"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "The Lincoln Lawyer.",
+   "clave": "THE",
+   "escena": "calle tarde | abogado:parado:neutral@-1.1, cliente:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "¿Confiarías tu libertad a un abogado de auto?",
+   "clave": "CONFIARÍAS",
+   "escena": "calle noche | abogado:parado:neutral@-0.5 | auto_viejo@0.5 | primer_plano",
+   "ve": {
+    "libertad": "abogado",
+    "auto": "auto_viejo",
+    "abogado": "abogado"
+   }
+  },
+  {
+   "texto": "Envíasela a quien siempre quiere ganar un juicio.",
+   "clave": "ENVÍASELA",
+   "escena": "calle dia extras3 | abogado:hablar+senalar:feliz@-0.6, cliente:parado:feliz@0.6 | | general",
+   "ve": {
+    "quien": "abogado",
+    "juicio": "cliente"
+   },
+   "compartir": true
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "tu libertad en la escena de la frase",
+   "obra": "Nunca pisa una oficina. Tu libertad depende de un abogado que trabaja en su auto.",
+   "elemento": "auto_viejo"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "delincuentes en la escena de la frase",
+   "obra": "Él defiende a delincuentes pequeños en los juzgados, y casi nunca tiene un trabajo limpio.",
+   "elemento": "abogado"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "el cliente en la escena de la frase",
+   "obra": "Pero llega un millonario, desde su sala en Beverly Hills, acusado de atacar a una mujer.",
+   "elemento": "cliente"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "pan comido en la escena de la frase",
+   "obra": "El caso parece pan comido, y tú cobrarías muy bien.",
+   "elemento": "abogado"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "el caso parecido en la escena de la frase",
+   "obra": "Pero él nota algo raro: el expediente se parece a uno que perdió.",
+   "elemento": "abogado"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "el crimen en la escena de la frase",
+   "obra": "Tú sabes que un hombre sigue preso por un crimen que tal vez no cometió.",
+   "elemento": "policia"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "el investigador en la escena de la frase",
+   "obra": "Por eso, el investigador empieza a buscar pruebas, en silencio y de noche.",
+   "elemento": "investigador"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "el arma en la escena de la frase",
+   "obra": "Entonces el investigador aparece muerto, con un arma que era del abogado.",
+   "elemento": "investigador"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "el sospechoso en la escena de la frase",
+   "obra": "Ahora el abogado queda bajo sospecha principal, y tú sabes cuánto le cuesta probar su inocencia.",
+   "elemento": "abogado"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "lo peor en la escena de la frase",
+   "obra": "Lo peor: el cliente amenaza a su hija, y nadie puede protegerla.",
+   "elemento": "cliente"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "la fiscal en la escena de la frase",
+   "obra": "Entonces su ex esposa, fiscal, critica cada uno de sus métodos.",
+   "elemento": "fiscal"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "el papel en la escena de la frase",
+   "obra": "Revisa cada papel: el caso no es pan comido, y un detalle pequeño cambia todo.",
+   "elemento": "abogado"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el tema en la escena de la frase",
+   "obra": "Por eso el tema es simple: hasta dónde llega un abogado, y hasta dónde llegarías tú.",
+   "elemento": "abogado"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el giro en la escena de la frase",
+   "obra": "Y justo cuando cree tener la prueba, la historia da un giro…",
+   "elemento": "abogado"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "confiarías en la escena de la frase",
+   "obra": "¿Confiarías tu libertad a un abogado de auto?",
+   "elemento": "abogado"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 4,
+   "idea": "el caso que parece sencillo",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato aparece sobre la mesa",
+    "el contrato se acerca a la cámara",
+    "el contrato queda firmado"
+   ]
+  },
+  {
+   "frase": 5,
+   "idea": "el expediente que se parece a otro",
+   "elemento": "contrato",
+   "etapas": [
+    "la identidad aparece en la carpeta",
+    "la identidad se acerca a la cámara",
+    "la identidad queda en duda"
+   ]
+  },
+  {
+   "frase": 9,
+   "idea": "el abogado sospechoso",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato del caso aparece",
+    "el contrato se acerca al abogado",
+    "el contrato queda marcado como sospecha"
+   ]
+  }
+ ]
+}
