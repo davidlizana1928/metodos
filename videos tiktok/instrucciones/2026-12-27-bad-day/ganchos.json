@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "Treinta dólares y te acusan de asaltar un banco: así empieza el peor día de una madre.",
+  "ingles": "Thirty dollars and you get accused of robbing a bank: that is how a mother's worst day begins.",
+  "forma": "cifra",
+  "puntaje": 52,
+  "puntaje_base": 42,
+  "banda": "WEAK",
+  "formula": "Unclassified",
+  "puntaje_es": 34,
+  "propiedades": {
+   "SPECIFICITY": 34,
+   "ADDRESS": 76,
+   "STAKES": 22,
+   "CURIOSITY": 41,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Treinta dólares y te acusan de asaltar un banco: así empieza el peor día de una madre.",
+   "ingles": "Thirty dollars and you get accused of robbing a bank: that is how a mother's worst day begins.",
+   "forma": "cifra",
+   "puntaje": 52,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Dos detectives te persiguen por cumplir una promesa de meñique.",
+   "ingles": "Two detectives chase you for keeping a pinky promise.",
+   "forma": "cifra",
+   "puntaje": 50,
+   "puntaje_base": 40,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que tu coche se lo lleva la grúa y te acusan de asaltar un banco por treinta dólares.",
+   "ingles": "Imagine your car gets towed and you are accused of robbing a bank over thirty dollars.",
+   "forma": "imagina",
+   "puntaje": 46,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Tres policías y un autobús robado, solo por llegar al partido de tu hija.",
+   "ingles": "Three cops and a stolen bus, all to reach your daughter's game.",
+   "forma": "cifra",
+   "puntaje": 46,
+   "puntaje_base": 36,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 46,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Cumplirías una promesa de meñique aunque toda la ciudad te persiga?",
+   "ingles": "Would you keep a pinky promise even if the whole city chased you?",
+   "forma": "pregunta",
+   "puntaje": 44,
+   "puntaje_base": 44,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  }
+ ]
+}
