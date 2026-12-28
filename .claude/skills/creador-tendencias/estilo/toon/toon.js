@@ -670,6 +670,19 @@ const LUG = {
     const fore = R(-620, -500, 150, 2400, "#0a0f0b", ol(6)) + R(1560, -500, 170, 2400, "#0a0f0b", ol(6)) + El(-200, PISO + 220, 300, 120, "#0d1a10") + El(1300, PISO + 230, 320, 130, "#0d1a10");
     return { far, mid, main, fore };
   },
+  selva(op, P, r) {
+    const n = op.noche;
+    const far = cielo(n, P, op.tarde) + (n ? estrellas(r, 40, 500) + luna(800, 300) : sol(800, 300, "#ffd08a"));
+    let mid = "";
+    for (let i = 0; i < 16; i++) {
+      const x = -800 + i * 120 + r() * 50, y = PISO - 460 - r() * 260, col = mix(n ? "#0c2a1c" : "#2a7a3a", "#06140c", r() * 0.5);
+      mid += Pa(`M${x},${y} Q${x + 110},${y - 150} ${x + 240},${y} Q${x + 110},${y + 70} ${x},${y}Z`, col, ol(4));
+    }
+    for (let i = 0; i < 7; i++) { const x = -720 + i * 240 + r() * 60; mid += R(x, PISO - 900, 46, 1100, mix("#4a3424", "#140c08", 0.25 + r() * 0.4), ol(5)); }
+    const main = R(-800, PISO - 140, 2700, 1400, grad(n ? [[0, "#123620"], [1, "#050c08"]] : [[0, "#2f7a3e"], [1, "#0f3018"]])) + Li(300, -500, 380, PISO - 300, "#1a4a22", 10) + Li(900, -500, 820, PISO - 300, "#1a4a22", 10);
+    const fore = El(-600, PISO + 80, 260, 110, n ? "#0a1e12" : "#153a22", ol(6)) + El(1600, PISO + 90, 300, 120, n ? "#0a1e12" : "#153a22", ol(6));
+    return { far, mid, main, fore };
+  },
   carretera(op, P, r) {
     const n = op.noche, hz = 1150;
     const far = cielo(n, P, !n) + (n ? estrellas(r, 70, 900) + luna(300, 360) : sol(540, hz - 60, "#ffb070"))
@@ -1587,6 +1600,14 @@ const PROPS = {
     + Ci(-30, -10, 12, "#f4f0e6") + Ci(26, -10, 12, "#f4f0e6") + Pa("M-34,40 q30,22 62,0", "none", `stroke="#f4f0e6" stroke-width="9" stroke-linecap="round"`)) },
   fogata: { capa: "main", f: (x) => luz(x, PISO - 80, 500, "#ff9a3a", 0.8, 'data-a="parp" data-b=""') + Pa(`M${x - 60},${PISO} Q${x},${PISO - 220} ${x + 60},${PISO}Z`, "#ffb03a", anim("llama", "")) + Li(x - 80, PISO, x + 80, PISO - 20, "#5a3a20", 22) },
 };
+PROPS.tablero_juego = { capa: "main", f: (x) => G(`translate(${x},${PISO})`, R(-190, -300, 380, 300, "#d8a050", ol(7)) + Ci(0, -150, 110, "#f0d090", ol(6)) + Ci(-40, -170, 30, "#c0392b") + Ci(50, -120, 26, "#2a7ac8") + Ci(-10, -80, 18, "#3aa86a")) };
+PROPS.dados = { capa: "main", f: (x) => G(`translate(${x},${PISO})`, R(-60, -130, 120, 120, "#fff8e8", ol(6)) + Ci(-30, -100, 10, "#222") + Ci(30, -40, 10, "#222") + Ci(0, -70, 10, "#222")) };
+PROPS.mono_selva = { capa: "mid", f: (x) => G(`translate(${x},${PISO - 420})`, Pa("M-10,40 Q0,120 14,-20 L-10,-20Z", "#6a4a2a", ol(4)) + El(0, -40, 58, 52, "#9a7448", ol(5)) + Ci(-20, -54, 12, "#fff") + Ci(20, -54, 12, "#fff") + Ci(-20, -54, 5, "#111") + Ci(20, -54, 5, "#111")) };
+PROPS.rinoceronte = { capa: "main", f: (x) => G(`translate(${x},${PISO})`, El(0, -160, 240, 120, "#7a7f88", ol(7)) + El(230, -190, 70, 50, "#7a7f88", ol(6)) + Pa("M270,-200 L320,-290 L290,-200Z", "#eee8d8", ol(4)) + R(-170, -60, 56, 60, "#5a5f68", ol(5)) + R(110, -60, 56, 60, "#5a5f68", ol(5))) };
+PROPS.mosquitos = { capa: "mid", f: (x) => [0, 1, 2].map((i) => G(`translate(${x + i * 70 - 70},${PISO - 600 - i * 40})`, El(0, 0, 26, 12, "#1a1a1a", ol(3)) + Li(-26, -2, -48, -22, "#1a1a1a", 3) + Li(26, -2, 48, -22, "#1a1a1a", 3))).join("") };
+PROPS.ficha_avanza = { capa: "main", f: (x) => G(`translate(${x},${PISO - 150})`, paso(0.05, 0.9, [0, 0, 0, 1, 1], [260, 0, 0, 1, 1], Ci(0, 0, 26, "#c0392b", ol(4)))) };
+PROPS.dado_cae = { capa: "main", f: (x) => G(`translate(${x},${PISO - 80})`, paso(0.1, 0.5, [0, -420, 0, 1, 1], [0, 0, 0, 1, 1], R(-50, -50, 100, 100, "#fff8e8", ol(6)) + Ci(-28, -28, 8, "#222") + Ci(28, 28, 8, "#222") + Ci(0, 0, 8, "#222"), 0, 0, 1)) };
+PROPS.enredadera_crece = { capa: "main", f: (x) => G(`translate(${x},${PISO})`, paso(0.05, 0.9, [0, 0, 0, 0.05, 1], [0, 0, 0, 1, 1], Pa("M-30,0 Q-70,-120 -10,-220 Q40,-320 -20,-420 Q-60,-500 10,-560", "none", 'stroke="#2f7a3e" stroke-width="14" stroke-linecap="round"') + El(20, -560, 40, 26, "#3aa86a", ol(4)) + El(-40, -420, 30, 20, "#3aa86a", ol(4)))) };
 for (let n = 0; n <= 8; n++) PROPS["salida" + n] = { capa: "main", f: (x) => G(`translate(${x},${PISO - 830})`, Li(-120, -260, -120, -60, "#5a5a5a", 10) + Li(120, -260, 120, -60, "#5a5a5a", 10) + R(-260, -70, 520, 190, "#ffd21a", `rx="14" ${ol(7)}`)
   + R(-240, -50, 150, 150, "#1a1a1a", 'rx="10"') + `<text x="-165" y="72" font-size="130" font-weight="900" text-anchor="middle" fill="#ffd21a" font-family="Arial Black, Arial, sans-serif">${n}</text>`
   + Pa("M-40,25 L150,25 L150,-10 L230,45 L150,100 L150,65 L-40,65Z", "#1a1a1a") + luz(0, 20, 420, "#fff2a0", 0.45)) };

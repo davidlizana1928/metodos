@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "Imagina que un juego de mesa te atrapa 26 años, y solo sales si lo terminas.",
+  "ingles": "Imagine a board game trapping you for 26 years, and you only leave if you finish it.",
+  "forma": "imagina",
+  "puntaje": 50,
+  "puntaje_base": 46,
+  "banda": "WEAK",
+  "formula": "Unclassified",
+  "puntaje_es": 39,
+  "propiedades": {
+   "SPECIFICITY": 40,
+   "ADDRESS": 100,
+   "STAKES": 36,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Imagina que un juego de mesa te atrapa 26 años, y solo sales si lo terminas.",
+   "ingles": "Imagine a board game trapping you for 26 years, and you only leave if you finish it.",
+   "forma": "imagina",
+   "puntaje": 50,
+   "puntaje_base": 46,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 40,
+    "ADDRESS": 100,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un juego de mesa de 1969 atrapa a un niño durante 26 años.",
+   "ingles": "A 1969 board game traps a boy for 26 years.",
+   "forma": "cifra",
+   "puntaje": 49,
+   "puntaje_base": 39,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 62,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un niño encuentra un juego de mesa y desaparece 26 años en la selva.",
+   "ingles": "A boy finds a board game and vanishes into the jungle for 26 years.",
+   "forma": "cifra",
+   "puntaje": 47,
+   "puntaje_base": 37,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 40,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Cuando caen los dados, la selva entra a la casa y nadie sale igual.",
+   "ingles": "When the dice fall, the jungle enters the house and no one leaves the same.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Terminarías un juego de mesa si la selva entra a tu casa?",
+   "ingles": "Would you finish a board game if the jungle came into your house?",
+   "forma": "pregunta",
+   "puntaje": 41,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 18,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  }
+ ]
+}

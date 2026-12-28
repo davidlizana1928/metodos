@@ -1,0 +1,635 @@
+{
+ "titulo": "Jumanji",
+ "anio": "1995",
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#1f3a22",
+  "b": "#e8c060",
+  "acento": "#e0a040"
+ },
+ "reparto": {
+  "alan": "nino pelo=corto colorPelo=#3a2a1a saco=#4a7ac8 chaleco=#2c3a5a ropa=#4a7ac8 pantalon=#3a3a4a zapatos=#1a1a1e",
+  "alan_adulto": "hombre pelo=corto colorPelo=#6a4a2a barba saco=#5a6a3a ropa=#7a8a5a pantalon=#4a4a3a zapatos=#2a2a22",
+  "judy": "nina pelo=corto colorPelo=#c8943a saco=#e8c040 lentes ropa=#e8c040 pantalon=#3a4a6a zapatos=#2a2a2a",
+  "peter": "nino pelo=corto colorPelo=#6a4a2a saco=#c8503a gorra=#c8503a ropa=#c8503a pantalon=#3a4a6a zapatos=#2a2a2a",
+  "sarah": "nina pelo=corto colorPelo=#3a2a1a saco=#7a4ac8 chaleco=#6a3a9a ropa=#7a4ac8 pantalon=#2a2a3a zapatos=#2a2a2a",
+  "van_pelt": "hombre pelo=corto colorPelo=#a0a0a0 barba sombrero=#5a4a2a ropa=#6a5a3a pantalon=#5a4a2a zapatos=#2a1a10"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el juego de 1969"
+  },
+  {
+   "desde": 4,
+   "nombre": "la casa de la familia"
+  },
+  {
+   "desde": 6,
+   "nombre": "lo peor: el adulto"
+  },
+  {
+   "desde": 7,
+   "nombre": "la caza"
+  },
+  {
+   "desde": 10,
+   "nombre": "el rinoceronte"
+  },
+  {
+   "desde": 11,
+   "nombre": "la tormenta"
+  }
+ ],
+ "plazo": {
+  "ninguno": "ninguna fuente confirma un reloj en la trama"
+ },
+ "firma": {
+  "paleta": "selva verde y ámbar, la sala de 1969 en tonos cálidos y la noche de la selva en azul",
+  "lugares": [
+   "selva",
+   "sala",
+   "calle"
+  ],
+  "personajes": [
+   "alan",
+   "alan_adulto",
+   "judy",
+   "peter",
+   "sarah",
+   "van_pelt"
+  ],
+  "objetos": [
+   "tablero_juego",
+   "dado_cae",
+   "mono_selva",
+   "mosquitos",
+   "rinoceronte",
+   "enredadera_crece"
+  ],
+  "icono": {
+   "objeto": "tablero_juego",
+   "frases": [
+    1,
+    3,
+    4
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el tablero del juego en la selva"
+   },
+   {
+    "frase": 5,
+    "momento": "los monos que salen del juego"
+   },
+   {
+    "frase": 10,
+    "momento": "el rinoceronte en la selva"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "el juego que atrapa"
+   },
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "la familia que encuentra el juego"
+   }
+  ],
+  "tema": "terminar lo que uno empieza, aunque dé miedo, para poder seguir viviendo",
+  "spoilers": [
+   "la forma en que el adulto gana la partida",
+   "la palabra final que deshace el juego",
+   "el regreso a 1969 con los recuerdos",
+   "el reencuentro en la Navidad de 1995"
+  ],
+  "tratamiento": {
+   "genero": [
+    "aventura",
+    "fantasía"
+   ],
+   "tono": "aventura de selva dentro de una casa: cámara abierta, luz cálida de sala, temblor en la estampida, verde y ámbar en la selva",
+   "gancho": "curiosidad",
+   "por_que": "un juego de mesa que atrapa 26 años y obliga a terminarlo mientras la selva invade la casa"
+  },
+  "ambiente": {
+   "selva": {
+    "luz": "luz verde filtrada de día, azul de noche",
+    "clima": "humedad y calor",
+    "color": "verdes y marrón oscuro"
+   },
+   "sala": {
+    "luz": "luz cálida de día por la ventana",
+    "clima": "interior",
+    "color": "ámbar y madera"
+   },
+   "calle": {
+    "luz": "luz de farol de noche",
+    "clima": "aire frío de la noche",
+    "color": "azul y gris"
+   }
+  },
+  "caracterizacion": {
+   "alan": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "chaleco azul de niño; en la selva, despeinado y con polvo"
+   },
+   "alan_adulto": {
+    "ambiente": "selva",
+    "rasgos_en_escena": "camisa verde de adulto y barba; en la sala, con las mismas ropas"
+   },
+   "judy": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "chaqueta amarilla de niña con lentes; en la selva, con las mismas ropas"
+   },
+   "peter": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "camiseta roja y gorra de niño; en la selva, despeinado"
+   },
+   "sarah": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "chaleco morado de niña; en la calle, de noche"
+   },
+   "van_pelt": {
+    "ambiente": "selva",
+    "rasgos_en_escena": "sombrero y barba de cazador; con el rifle en la selva"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: en 1969 Alan, de 12 años, encuentra el juego de mesa; al jugar con Sarah desaparece dentro de la selva del juego.",
+    "Acto 2: 26 años después, Judy y Peter se mudan a la casa vacía, encuentran el juego y lo reanudan; el adulto aparece, y los monos, mosquitos, rinocerontes y la tormenta invaden la casa; buscan a Sarah.",
+    "Acto 3 (uso interno, nunca en la voz): el adulto llega a la última casilla, enfrenta a Van Pelt y grita la palabra del juego; todo lo que salió vuelve al tablero; él y Sarah regresan a 1969 como niños con sus recuerdos, y tiran el juego al río; más tarde el juego aparece en una playa."
+   ],
+   "hitos": [
+    {
+     "hito": "el niño encuentra el juego de mesa en 1969",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "el niño desaparece al jugar con Sarah",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "dos hermanos se mudan a la casa vacía y encuentran el juego",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "salen monos y mosquitos del tablero",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "el adulto aparece tras 26 años",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "el cazador Van Pelt apunta con su rifle",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "hay que encontrar a la amiga para terminar la partida",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "la estampida de rinocerontes",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "la tormenta que invade la sala",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "encuentran a Sarah",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "el último lanzamiento del dado",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "la palabra final que deshace el juego",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el regreso a 1969 con los recuerdos",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "alan": "Niño de 12 años de 1969; el juego lo atrapa al jugar con Sarah.",
+    "alan_adulto": "Alan después de 26 años dentro del juego; lleva la culpa de su padre y tiene miedo de huir.",
+    "judy": "Niña huérfana que encuentra el juego con su hermano y su tía.",
+    "peter": "Niño, hermano de Judy, que lanza los dados con ella.",
+    "sarah": "Amiga de Alan en 1969; se negó a terminar la partida y vive con ese miedo.",
+    "van_pelt": "Cazador capturado por el juego; persigue a Alan con un rifle."
+   },
+   "palabras_spoiler": [
+    "gana",
+    "ganas",
+    "playa",
+    "río",
+    "regresan a 1969",
+    "se casan",
+    "Navidad de 1995"
+   ],
+   "fuentes": [
+    "Wikipedia, Jumanji (film): la búsqueda en 1969, los 26 años atrapado, los hermanos que reanudan el juego y la búsqueda de Sarah.",
+    "Roger Ebert, reseña (15-12-1995): 1869 y 1969, el juego enterrado en una obra, Alan en el juego y la casa de la familia.",
+    "Sony Pictures (1995): sinopsis oficial, 26 años y la liberación por dos niños.",
+    "TCM (1995): 1969, el juego, los 26 años y el regreso a la casa de Alan.",
+    "The Review Geek (30-12-2023), Spoiler Town (01-08-2025) y OrderToWatch (17-10-2026): el final (la palabra del juego, el regreso a 1969, el río y la playa); solo para el acto 3, no en la voz."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Imagina que un juego de mesa te atrapa 26 años, y solo sales si lo terminas.",
+   "clave": "EL JUEGO",
+   "escena": "selva dia | alan:caminar:miedo@-1.3~-0.5 | tablero_juego@0.4+, mono_selva@0.9 | general>primer_plano temblor",
+   "ve": {
+    "juego": "tablero_juego",
+    "terminas": "tablero_juego",
+    "atrapa": "alan"
+   },
+   "inserto": "dato 26 AÑOS"
+  },
+  {
+   "texto": "Eres un chico de 12 años, y en 1969 encuentras un juego de mesa enterrado.",
+   "clave": "EL NIÑO",
+   "escena": "calle dia | alan:caminar:feliz@-0.3~0.3 | tablero_juego@0.8 | medio",
+   "ve": {
+    "chico": "alan",
+    "encuentras": "tablero_juego",
+    "juego": "tablero_juego",
+    "enterrado": "tablero_juego"
+   },
+   "promesa": true,
+   "inserto": "titular 1969"
+  },
+  {
+   "texto": "Y al jugar con tu amiga de la infancia, algo te arrastra y desapareces del mundo.",
+   "clave": "LA DESAPARICIÓN",
+   "escena": "sala dia | alan:correr:miedo@-0.9~-0.4, sarah:parado:sorpresa@0.7 | tablero_juego@0.4+, ficha_avanza@0.1 | lateral",
+   "ve": {
+    "amiga": "sarah",
+    "arrastra": "ficha_avanza",
+    "desapareces": "alan"
+   }
+  },
+  {
+   "texto": "Pero veintiséis años después, dos hermanos se mudan a esa casa vacía y hallan el tablero.",
+   "clave": "LA CASA",
+   "escena": "sala dia | judy:parado:feliz@-0.4, peter:caminar:neutral@0.7~0.9 | tablero_juego@0.1 | general",
+   "ve": {
+    "hermanos": "judy",
+    "hallan": "tablero_juego",
+    "tablero": "tablero_juego"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Entonces, al tirar los dados, salen monos que te miran desde la sala.",
+   "clave": "LOS MONOS",
+   "escena": "sala dia extras3 | judy:parado:sorpresa@-0.6, peter:caminar:miedo@0.2~0.5 | mono_selva@0.8+, dado_cae@0.2 | lateral",
+   "ve": {
+    "dados": "dado_cae",
+    "monos": "mono_selva",
+    "miran": "peter"
+   }
+  },
+  {
+   "texto": "Lo peor: el hombre que sale del tablero lleva más de dos décadas atrapado.",
+   "clave": "LO PEOR",
+   "escena": "sala dia | alan_adulto:caminar:sorpresa@-1.3~0.2, judy:parado:miedo@-0.5 | mosquitos@0.6+ | general",
+   "ve": {
+    "hombre": "alan_adulto",
+    "atrapado": "alan_adulto",
+    "sale": "alan_adulto"
+   },
+   "momento": true,
+   "inserto": "dato DOS DÉCADAS"
+  },
+  {
+   "texto": "Entonces, en la selva que invadió el salón, un cazador te apunta sin piedad.",
+   "clave": "LA CAZA",
+   "escena": "selva dia | van_pelt:caminar:enojo@0.8~0.6, alan_adulto:parado:miedo@-0.6 | | primer_plano",
+   "ve": {
+    "cazador": "van_pelt",
+    "apunta": "van_pelt",
+    "piedad": "van_pelt"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Pero el adulto no huye: lanza el dado y su ficha avanza.",
+   "clave": "EL DADO",
+   "escena": "selva dia | alan_adulto:caminar:decidido@-0.8~-0.5, van_pelt:parado:enojo@0.6 | dado_cae@-0.2+, ficha_avanza@0.3 | general>primer_plano temblor",
+   "ve": {
+    "dado": "dado_cae",
+    "ficha": "ficha_avanza",
+    "adulto": "alan_adulto"
+   }
+  },
+  {
+   "texto": "Para cerrarlo necesitan a su amiga, que se negó a jugar hace más de dos décadas.",
+   "clave": "LA AMIGA",
+   "escena": "calle noche | judy:caminar:miedo@-0.6~-0.3, peter:caminar:miedo@0.5~0.7 | | general",
+   "ve": {
+    "amiga": "judy",
+    "necesitan": "judy",
+    "jugar": "peter"
+   }
+  },
+  {
+   "texto": "El problema: la selva no se detiene, y un rinoceronte avanza hacia ti.",
+   "clave": "EL RINOCERONTE",
+   "escena": "selva dia | judy:correr:miedo@-0.8~-0.6, peter:correr:miedo@0.8~0.9 | rinoceronte@-0.1+ | general temblor",
+   "ve": {
+    "rinoceronte": "rinoceronte",
+    "avanza": "rinoceronte",
+    "hacia": "judy"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Pero luego llega una tormenta y la selva se traga la sala.",
+   "clave": "LA TORMENTA",
+   "escena": "selva noche | judy:parado:miedo@0.6, peter:caminar:miedo@-1.3~-0.7 | enredadera_crece@0.9+ | general",
+   "ve": {
+    "tormenta": "enredadera_crece",
+    "selva": "enredadera_crece",
+    "traga": "enredadera_crece"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Entonces encuentran a su amiga, y ella acepta volver a jugar.",
+   "clave": "EL REENCUENTRO",
+   "escena": "calle noche | sarah:caminar:neutral@0.2~0.5, judy:caminar:feliz@-0.5~-0.1 | | medio",
+   "ve": {
+    "amiga": "sarah",
+    "volver": "sarah",
+    "jugar": "sarah"
+   }
+  },
+  {
+   "texto": "Mientras tanto, el cazador sigue detrás, y el juego no para hasta que alguien tenga coraje.",
+   "clave": "CORAJE",
+   "escena": "selva dia | alan_adulto:parado:miedo@-0.6, van_pelt:caminar:enojo@0.4~0.3 | | medio",
+   "ve": {
+    "cazador": "van_pelt",
+    "coraje": "alan_adulto",
+    "detrás": "van_pelt"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees que ya lo sabes todo, la última tirada cambia el destino…",
+   "clave": "EL GIRO",
+   "escena": "selva dia | alan_adulto:correr:sorpresa@-0.6~-0.4, van_pelt:parado:enojo@0.4 | dado_cae@0.0 | general>primer_plano temblor",
+   "ve": {
+    "tirada": "dado_cae",
+    "destino": "alan_adulto",
+    "cambia": "dado_cae"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "Jumanji.",
+   "clave": "JUMANJI",
+   "escena": "selva dia | alan_adulto:parado:neutral@-1.1, judy:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "¿Te atreverías a jugar un juego así?",
+   "clave": "TE",
+   "escena": "calle noche | alan_adulto:caminar:neutral@-0.5~0.2 | dado_cae@0.6 | medio",
+   "ve": {
+    "juego": "dado_cae",
+    "atreverías": "alan_adulto",
+    "jugar": "alan_adulto"
+   }
+  },
+  {
+   "texto": "Envíasela a quien ama la aventura.",
+   "clave": "ENVÍASELA",
+   "escena": "calle dia extras3 | judy:hablar+senalar:feliz@-0.6, peter:parado:feliz@0.6 | | general",
+   "ve": {
+    "aventura": "judy",
+    "quien": "peter"
+   },
+   "compartir": true
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "el juego en la escena de la frase",
+   "obra": "Imagina que un juego de mesa te atrapa 26 años, y solo sales si lo terminas.",
+   "elemento": "tablero_juego"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "el niño en la escena de la frase",
+   "obra": "Eres un chico de 12 años, y en 1969 encuentras un juego de mesa enterrado.",
+   "elemento": "alan"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "la desaparición en la escena de la frase",
+   "obra": "Y al jugar con tu amiga de la infancia, algo te arrastra y desapareces del mundo.",
+   "elemento": "sarah"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "la casa en la escena de la frase",
+   "obra": "Pero veintiséis años después, dos hermanos se mudan a esa casa vacía y hallan el tablero.",
+   "elemento": "judy"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "los monos en la escena de la frase",
+   "obra": "Entonces, al tirar los dados, salen monos que te miran desde la sala.",
+   "elemento": "dado_cae"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "lo peor en la escena de la frase",
+   "obra": "Lo peor: el hombre que sale del tablero lleva más de dos décadas atrapado.",
+   "elemento": "alan_adulto"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "la caza en la escena de la frase",
+   "obra": "Entonces, en la selva que invadió el salón, un cazador te apunta sin piedad.",
+   "elemento": "van_pelt"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "el dado en la escena de la frase",
+   "obra": "Pero el adulto no huye: lanza el dado y su ficha avanza.",
+   "elemento": "dado_cae"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "la amiga en la escena de la frase",
+   "obra": "Para cerrarlo necesitan a su amiga, que se negó a jugar hace más de dos décadas.",
+   "elemento": "judy"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "el rinoceronte en la escena de la frase",
+   "obra": "El problema: la selva no se detiene, y un rinoceronte avanza hacia ti.",
+   "elemento": "rinoceronte"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "la tormenta en la escena de la frase",
+   "obra": "Pero luego llega una tormenta y la selva se traga la sala.",
+   "elemento": "enredadera_crece"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "el reencuentro en la escena de la frase",
+   "obra": "Entonces encuentran a su amiga, y ella acepta volver a jugar.",
+   "elemento": "sarah"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "coraje en la escena de la frase",
+   "obra": "Mientras tanto, el cazador sigue detrás, y el juego no para hasta que alguien tenga coraje.",
+   "elemento": "van_pelt"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el giro en la escena de la frase",
+   "obra": "Y justo cuando crees que ya lo sabes todo, la última tirada cambia el destino…",
+   "elemento": "dado_cae"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "te en la escena de la frase",
+   "obra": "¿Te atreverías a jugar un juego así?",
+   "elemento": "dado_cae"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 3,
+   "idea": "el juego te arrastra al jugar",
+   "elemento": "ficha_avanza",
+   "etapas": [
+    "la ficha avanza casilla a casilla",
+    "la ficha llega al borde y te arrastra"
+   ]
+  },
+  {
+   "frase": 8,
+   "idea": "el dado decide la casilla",
+   "elemento": "dado_cae",
+   "etapas": [
+    "el dado cae sobre el tablero",
+    "el dado rebota y marca el número"
+   ]
+  },
+  {
+   "frase": 11,
+   "idea": "la selva crece sobre la casa",
+   "elemento": "enredadera_crece",
+   "etapas": [
+    "la enredadera brota del piso",
+    "la enredadera sube por la pared"
+   ]
+  }
+ ]
+}

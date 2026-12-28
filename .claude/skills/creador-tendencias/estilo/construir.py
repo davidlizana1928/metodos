@@ -186,7 +186,7 @@ def e(s):
 
 
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
-LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "carretera",
+LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "selva", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
            "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano",
            "pasillo", "oficina", "sala_juntas", "sala_castigo",
@@ -196,7 +196,7 @@ LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatori
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar", "bajar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
-PROPS = {"guante", "pulsera_gato","casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
+PROPS = {"tablero_juego", "dado_cae", "ficha_avanza", "mono_selva", "mosquitos", "rinoceronte", "enredadera_crece", "dados", "guante", "pulsera_gato","casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "pelota", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
          "agujero_gusano", "ola", "maleta", "bomba_maleta", "pistola", "puerta_roja", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora", "maquina_tiempo", "maquina_88", "torre_reloj", "cara_arcilla", "jeringa",
@@ -617,7 +617,7 @@ def escenas(g):
 
 
 # Objetos con animación por etapas: enseñan una idea de la obra paso a paso (la nota que baja, el chip que parte la memoria).
-EXPLICAN = {"ascensor", "memoria_partida", "alarma", "maquina_88", "torre_reloj", "cara_arcilla", "tele_gemela", "votos", "espejo",
+EXPLICAN = {"ficha_avanza", "dado_cae", "enredadera_crece", "ascensor", "memoria_partida", "alarma", "maquina_88", "torre_reloj", "cara_arcilla", "tele_gemela", "votos", "espejo",
             "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "zapatos", "invitacion",
             "traje_rojo", "santa_cae", "traje_nieve", "letra_chica", "identidad", "calendario", "balanza", "afeitada", "mazo", "contrato", "transforma",
             "velocimetro", "salto_auto", "coche_latas", "tramo_falta", "salto_bus", "bajo_bus", "sin_gasolina", "camara_espia",
@@ -723,6 +723,7 @@ LUGAR_REGLAS = [
     (r"torre del reloj|campanario", (), ("torre_reloj",), "la torre del reloj (objeto torre_reloj)"),
     (r"\bba[ñn]os?\b|ba[ñn]era|inodoro|retrete|azulejos", ("bano", "bano_pastel"), (), "el baño (lugar bano: azulejos sucios, tubos, bañera e inodoro)"),
     (r"bosque", ("bosque",), (), "bosque"),
+    (r"selva|jungla", ("selva",), (), "la selva (lugar selva)"),
     (r"hospital|cl[ií]nica|quir[oó]fano|cirug", ("hospital",), (), "hospital"),
     (r"carretera|autopista", ("carretera", "autopista", "puente_cortado", "bus_volante"), (), "carretera"),
     (r"\bautos?\b|al volante|conduc[eií]|manej|barranco|choque", ("carretera", "calle", "ciudad", "autopista", "bus_volante", "bus_dentro"), ("auto", "auto_viejo", "salto_auto", "patrulla", "casa_rodante", "maquina_tiempo", "maquina_88"), "el auto en la calle o la carretera"),
@@ -757,7 +758,7 @@ LUGAR_REGLAS = [
     (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle", "metro", "anden", "pasillo", "casa_modelo", "bano_pastel", "cuarto_pastel", "casa_nevada", "cielo_navidad", "bano_casa"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
 ]
 # Lugares que el motor todavía no dibuja: si la voz los nombra, se agregan a toon.js (LUG) antes de seguir.
-SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|\bisla\b|selva|\bmina\b|submarino|museo|laboratorio|\bhotel\b|estadio|\bcirco\b|cementerio|\bpalacio\b"
+SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|\bisla\b|\bmina\b|submarino|museo|laboratorio|\bhotel\b|estadio|\bcirco\b|cementerio|\bpalacio\b"
 
 
 # La voz anuncia que la acción salta a otra parte: el fondo puede cambiar sin nombrar el lugar.
