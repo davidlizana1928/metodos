@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "Un bar de 1970, un desconocido y una historia que dura casi media película.",
+  "ingles": "A 1970 bar, a stranger, and a story that lasts almost half the film.",
+  "forma": "cifra",
+  "puntaje": 51,
+  "puntaje_base": 41,
+  "banda": "WEAK",
+  "formula": "Unclassified",
+  "puntaje_es": 39,
+  "propiedades": {
+   "SPECIFICITY": 56,
+   "ADDRESS": 26,
+   "STAKES": 36,
+   "CURIOSITY": 41,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Un bar de 1970, un desconocido y una historia que dura casi media película.",
+   "ingles": "A 1970 bar, a stranger, and a story that lasts almost half the film.",
+   "forma": "cifra",
+   "puntaje": 51,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un agente viaja en el tiempo para atrapar a un bombardero que nadie logra detener.",
+   "ingles": "A time agent travels back to catch a bomber nobody can stop.",
+   "forma": "cifra",
+   "puntaje": 50,
+   "puntaje_base": 40,
+   "banda": "WEAK",
+   "formula": "The Warning",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 48,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "En 1975 una bomba le quema la cara a un agente del tiempo, y su historia apenas empieza.",
+   "ingles": "In 1975 a bomb burns a time agent's face, and his story has barely begun.",
+   "forma": "cifra",
+   "puntaje": 49,
+   "puntaje_base": 39,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que puedes viajar en el tiempo, pero solo para perseguir al mismo criminal.",
+   "ingles": "Imagine you could travel through time, but only to chase the same criminal.",
+   "forma": "imagina",
+   "puntaje": 46,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Cambiarías tu cara, tu vida y tu pasado por atrapar a un solo criminal?",
+   "ingles": "Would you change your face, your life and your past to catch one criminal?",
+   "forma": "pregunta",
+   "puntaje": 45,
+   "puntaje_base": 45,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  }
+ ]
+}

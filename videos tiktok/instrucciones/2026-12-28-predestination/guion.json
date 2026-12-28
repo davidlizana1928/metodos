@@ -1,0 +1,583 @@
+{
+ "titulo": "Predestination",
+ "anio": "2014",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1f1a2a",
+  "b": "#f2e6c8",
+  "acento": "#e0a040"
+ },
+ "reparto": {
+  "agente": "hombre barba pelo=corto colorPelo=#3a2a1a saco=#5a4a3a ropa=#5a4a3a pantalon=#2a2a2a zapatos=#14141a",
+  "desconocido": "hombre pelo=corto colorPelo=#2a1a10 saco=#7a2a2a ropa=#e8e8e8 pantalon=#2a2a2a zapatos=#14141a"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el bar de 1970"
+  },
+  {
+   "desde": 3,
+   "nombre": "el atentado de 1975"
+  },
+  {
+   "desde": 5,
+   "nombre": "la barra"
+  },
+  {
+   "desde": 6,
+   "nombre": "el desconocido"
+  },
+  {
+   "desde": 9,
+   "nombre": "la infancia"
+  }
+ ],
+ "plazo": {
+  "ninguno": "ninguna fuente confirma un reloj en la trama"
+ },
+ "firma": {
+  "paleta": "bar de 1970 con luz ámbar y humo, sótano de 1975 con llamas, y la nieve fría del hospital",
+  "lugares": [
+   "bar",
+   "sotano",
+   "hospital",
+   "dormitorio",
+   "ciudad"
+  ],
+  "personajes": [
+   "agente",
+   "desconocido"
+  ],
+  "objetos": [
+   "maquina_tiempo",
+   "bomba_oculta",
+   "incendio",
+   "espejo",
+   "calendario"
+  ],
+  "icono": {
+   "objeto": "maquina_tiempo",
+   "frases": [
+    1,
+    2,
+    5
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el bar de 1970 con el aparato del tiempo"
+   },
+   {
+    "frase": 3,
+    "momento": "la bomba del sótano en llamas"
+   },
+   {
+    "frase": 4,
+    "momento": "el espejo del agente tras la cirugía"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "el bar y el aparato del tiempo"
+   },
+   {
+    "frases": [
+     3,
+     4
+    ],
+    "momento": "la bomba de 1975 y la cara reconstruida"
+   }
+  ],
+  "tema": "hasta dónde llega una persona para atrapar a quien la persigue cuando el tiempo no tiene principio ni final",
+  "spoilers": [
+   "el desconocido es el propio agente",
+   "el bombardero es su yo futuro",
+   "el disparo final en el laboratorio",
+   "el bebé robado y el bucle del tiempo"
+  ],
+  "tratamiento": {
+   "genero": [
+    "ciencia ficción",
+    "suspenso"
+   ],
+   "tono": "misterio de bar y tiempo: cámara cerrada, luz cálida de bar, temblor en la bomba, pasos lentos en el relato",
+   "gancho": "curiosidad",
+   "por_que": "un agente del tiempo en un bar de 1970 espera una bomba mientras un desconocido cuenta una historia que parece imposible"
+  },
+  "ambiente": {
+   "bar": {
+    "luz": "luz ámbar de bar de noche con humo",
+    "clima": "interior cálido",
+    "color": "ámbar y marrón"
+   },
+   "sotano": {
+    "luz": "luz de sótano con llamas",
+    "clima": "humo y calor",
+    "color": "naranja y gris"
+   },
+   "hospital": {
+    "luz": "luz blanca fría de día",
+    "clima": "interior cerrado",
+    "color": "blanco y azul"
+   },
+   "dormitorio": {
+    "luz": "luz de día suave por la ventana",
+    "clima": "frío de invierno",
+    "color": "beige y gris"
+   },
+   "ciudad": {
+    "luz": "luz de neón de noche en 1975",
+    "clima": "aire frío urbano",
+    "color": "azul y rojo"
+   }
+  },
+  "caracterizacion": {
+   "agente": {
+    "ambiente": "bar",
+    "rasgos_en_escena": "camisa blanca y delantal de barman; en el bar, detrás de la barra"
+   },
+   "desconocido": {
+    "ambiente": "bar",
+    "rasgos_en_escena": "chaqueta roja y pelo corto; en el bar, sentado y hablando"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: un agente del tiempo, herido en 1975 al intentar desarmar una bomba, recibe una cara nueva; lo mandan a 1970 para esperar en un bar de Nueva York; un desconocido apuesta que su vida es la historia más extraña.",
+    "Acto 2: el desconocido cuenta su vida, que incluye un orfanato de Cleveland en 1945; el agente nota que la historia le suena familiar; en 1975 sigue el rastro de la bomba.",
+    "Acto 3 (uso interno, nunca en la voz): la historia se cierra sobre sí misma; el bombardero es el propio agente en el futuro; el disparo final y el bucle del tiempo no se cuentan."
+   ],
+   "hitos": [
+    {
+     "hito": "un agente del tiempo es enviado a un bar de 1970",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2,
+      5
+     ]
+    },
+    {
+     "hito": "una bomba le quema la cara en el sótano de 1975",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "la cirugía le deja una cara nueva",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "un desconocido apuesta que su vida es la historia más extraña",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "la infancia en un orfanato de Cleveland en 1945",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "el agente nota que la historia le suena familiar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "el giro cuando el agente cree entender la historia",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "la identidad del desconocido y el bombardero",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el disparo final y el bucle del tiempo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "agente": "Agente del tiempo con cirugía reconstructiva tras la bomba; en el bar es el barman; su rasgo es el aparato del tiempo.",
+    "desconocido": "Escritor de historias de confesión, duro y cínico; cuenta su vida en el bar y apuesta una botella."
+   },
+   "palabras_spoiler": [
+    "futuro",
+    "bebé",
+    "madre",
+    "padre",
+    "bucle",
+    "disparo final",
+    "él mismo"
+   ],
+   "fuentes": [
+    "Wikipedia, Predestination (film): el agente quemado en 1975, la cirugía, el bar de 1970, el desconocido que cuenta su vida, el orfanato de Cleveland en 1945 y el bombardero.",
+    "Variety (SXSW, 09-03-2014): la bomba de 1975 que quema al agente, el bar y la historia del desconocido.",
+    "Sony Pictures, sinopsis oficial (2014): agente temporal de la Oficina del Tiempo y su última misión.",
+    "Classics Authority (27-03-2025) y Digital Spy (15-05-2023): recorrido de la trama, sin revelar el final en la voz."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Un bar de 1970, un desconocido y una historia que dura casi media película.",
+   "clave": "EL BAR",
+   "escena": "bar noche | agente:parado:neutral@-0.6, desconocido:sentado:neutral@0.5 | maquina_tiempo@0.9+ | medio",
+   "ve": {
+    "bar": "agente",
+    "desconocido": "desconocido",
+    "historia": "desconocido"
+   },
+   "inserto": "dato 1970 BAR"
+  },
+  {
+   "texto": "Eres un agente del tiempo, y tu último encargo es quedarte en ese bar.",
+   "clave": "EL ENCARGO",
+   "escena": "bar noche | agente:caminar:neutral@-0.4~0.2 | maquina_tiempo@0.8+ | primer_plano",
+   "ve": {
+    "agente": "agente",
+    "encargo": "agente",
+    "tiempo": "maquina_tiempo"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Pero en 1975, en un sótano, una bomba le quema la cara al desarmarla.",
+   "clave": "EL ATENTADO",
+   "escena": "sotano noche | agente:correr:miedo@-0.5~0 | bomba_oculta@0.5+, incendio@0.9+, alarma@0.9 | general>primer_plano temblor",
+   "ve": {
+    "bomba": "bomba_oculta",
+    "quema": "incendio",
+    "desarmarla": "agente"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Los cirujanos del hospital te reconstruyen la cara, y al despertar ya no te reconoces.",
+   "clave": "LA CARA",
+   "escena": "hospital dia | agente:parado:miedo@-0.3 | espejo@0.7+ | acercar",
+   "ve": {
+    "cirujanos": "agente",
+    "cara": "espejo",
+    "despertar": "agente"
+   },
+   "inserto": "documento CARA"
+  },
+  {
+   "texto": "Pero, con la cara nueva, te envían a un bar de 1970 a cumplir tu encargo.",
+   "clave": "LA BARRA",
+   "escena": "bar noche | agente:parado:neutral@-0.5 | maquina_tiempo@0.8+ | medio>primer_plano",
+   "ve": {
+    "bar": "agente",
+    "encargo": "maquina_tiempo",
+    "envían": "agente"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Entonces llega un desconocido que apuesta que su vida es el relato más extraño.",
+   "clave": "EL DESCONOCIDO",
+   "escena": "bar noche | agente:parado:neutral@-0.6, desconocido:sentado:enojo@0.5~0.3 | | contrapicado",
+   "ve": {
+    "desconocido": "desconocido",
+    "apuesta": "desconocido",
+    "relato": "desconocido"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Y empieza a contarla, con un tono duro que no esperabas.",
+   "clave": "LA HISTORIA",
+   "escena": "bar noche | desconocido:hablar:enojo@0.5~0.3, agente:parado:sorpresa@-0.6 | | primer_plano",
+   "ve": {
+    "contarla": "desconocido",
+    "tono": "desconocido",
+    "esperabas": "agente"
+   }
+  },
+  {
+   "texto": "Lo peor: el relato parece imposible, y no puedes dejar de escucharlo.",
+   "clave": "LO PEOR",
+   "escena": "bar noche | desconocido:hablar:enojo@0.8~0.5, agente:parado:miedo@-0.5 | | general>primer_plano temblor",
+   "ve": {
+    "imposible": "desconocido",
+    "escucharla": "agente"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Pero la infancia de ese desconocido empieza en 1945, en un cuarto frío de Cleveland.",
+   "clave": "LA INFANCIA",
+   "escena": "dormitorio dia | desconocido:parado:neutral@0.3, agente:parado:neutral@-0.5 | cama@0.6+ | lateral",
+   "ve": {
+    "infancia": "desconocido",
+    "cuarto": "cama",
+    "Cleveland": "desconocido"
+   },
+   "momento": true
+  },
+  {
+   "texto": "El agente nota algo: las fechas de ese relato le suenan demasiado familiares.",
+   "clave": "LAS FECHAS",
+   "escena": "dormitorio dia | agente:parado:sorpresa@-0.5, desconocido:sentado:neutral@0.6 | calendario@0.5+ | acercar",
+   "ve": {
+    "fechas": "calendario",
+    "familiares": "agente",
+    "relato": "desconocido"
+   }
+  },
+  {
+   "texto": "Mientras tanto, en 1975, la bomba sigue activa en un sótano de Nueva York.",
+   "clave": "LA BOMBA",
+   "escena": "sotano noche | agente:caminar:miedo@-0.5~0.2 | bomba_oculta@0.6+ | aerea",
+   "ve": {
+    "bomba": "bomba_oculta",
+    "sótano": "agente",
+    "activa": "bomba_oculta"
+   }
+  },
+  {
+   "texto": "Entonces, en la ciudad de 1975, sigues el rastro del atentado.",
+   "clave": "LA CIUDAD",
+   "escena": "ciudad noche | agente:caminar:neutral@-0.6~0.3 | huellas@0.6+, calendario@0.95 | general",
+   "ve": {
+    "ciudad": "agente",
+    "rastro": "agente",
+    "atentado": "calendario"
+   },
+   "momento": true
+  },
+  {
+   "texto": "La promesa se cumple: el rastro del atentado te obliga a cumplir tu último encargo.",
+   "clave": "LA PROMESA",
+   "escena": "ciudad noche | agente:caminar:neutral@-0.6~0.2 | lupa@0.5+, calendario@0.95 | medio",
+   "ve": {
+    "promesa": "agente",
+    "rastro": "lupa",
+    "encargo": "calendario"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees entender lo que pasa, el tiempo vuelve a empezar…",
+   "clave": "EL GIRO",
+   "escena": "bar noche | agente:correr:sorpresa@-0.4~0.4 | maquina_tiempo@0.6+ | general>primer_plano temblor",
+   "ve": {
+    "crees": "agente",
+    "entender": "agente",
+    "tiempo": "maquina_tiempo",
+    "vuelve": "maquina_tiempo"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "Predestination.",
+   "clave": "PREDESTINATION",
+   "escena": "bar noche | agente:parado:neutral@-1.1, desconocido:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "¿Cambiarías tu historia para atrapar a quien te persigue?",
+   "clave": "CAMBIARÍAS",
+   "escena": "calle noche | agente:caminar:neutral@-0.5~0.2 | maquina_tiempo@0.6 | medio",
+   "ve": {
+    "historia": "agente",
+    "atrapar": "agente"
+   }
+  },
+  {
+   "texto": "Envíasela a quien ama las películas que dan vueltas.",
+   "clave": "ENVÍASELA",
+   "escena": "calle dia extras3 | agente:hablar+senalar:feliz@-0.6, desconocido:parado:feliz@0.6 | | general",
+   "ve": {
+    "quien": "agente",
+    "películas": "desconocido"
+   },
+   "compartir": true
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "el bar en la escena de la frase",
+   "obra": "Un bar de 1970, un desconocido y una historia que dura casi media película.",
+   "elemento": "agente"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "el encargo en la escena de la frase",
+   "obra": "Eres un agente del tiempo, y tu último encargo es quedarte en ese bar.",
+   "elemento": "agente"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "el atentado en la escena de la frase",
+   "obra": "Pero en 1975, en un sótano, una bomba le quema la cara al desarmarla.",
+   "elemento": "bomba_oculta"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "la cara en la escena de la frase",
+   "obra": "Los cirujanos del hospital te reconstruyen la cara, y al despertar ya no te reconoces.",
+   "elemento": "agente"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "la barra en la escena de la frase",
+   "obra": "Pero, con la cara nueva, te envían a un bar de 1970 a cumplir tu encargo.",
+   "elemento": "agente"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "el desconocido en la escena de la frase",
+   "obra": "Entonces llega un desconocido que apuesta que su vida es el relato más extraño.",
+   "elemento": "desconocido"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "la historia en la escena de la frase",
+   "obra": "Y empieza a contarla, con un tono duro que no esperabas.",
+   "elemento": "desconocido"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "lo peor en la escena de la frase",
+   "obra": "Lo peor: el relato parece imposible, y no puedes dejar de escucharlo.",
+   "elemento": "desconocido"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "la infancia en la escena de la frase",
+   "obra": "Pero la infancia de ese desconocido empieza en 1945, en un cuarto frío de Cleveland.",
+   "elemento": "desconocido"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "las fechas en la escena de la frase",
+   "obra": "El agente nota algo: las fechas de ese relato le suenan demasiado familiares.",
+   "elemento": "calendario"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "la bomba en la escena de la frase",
+   "obra": "Mientras tanto, en 1975, la bomba sigue activa en un sótano de Nueva York.",
+   "elemento": "bomba_oculta"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "la ciudad en la escena de la frase",
+   "obra": "Entonces, en la ciudad de 1975, sigues el rastro del atentado.",
+   "elemento": "agente"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "la promesa en la escena de la frase",
+   "obra": "La promesa se cumple: el rastro del atentado te obliga a cumplir tu último encargo.",
+   "elemento": "agente"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el giro en la escena de la frase",
+   "obra": "Y justo cuando crees entender lo que pasa, el tiempo vuelve a empezar…",
+   "elemento": "agente"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "cambiarías en la escena de la frase",
+   "obra": "¿Cambiarías tu historia para atrapar a quien te persigue?",
+   "elemento": "agente"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 3,
+   "idea": "la alarma de la bomba",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma aparece en el sótano",
+    "la alarma se acerca a la cámara",
+    "la alarma queda sonando"
+   ]
+  },
+  {
+   "frase": 4,
+   "idea": "la cara que ya no es la suya",
+   "elemento": "espejo",
+   "etapas": [
+    "el espejo aparece en el hospital",
+    "el espejo se acerca al agente",
+    "el espejo queda mostrando una cara nueva"
+   ]
+  },
+  {
+   "frase": 10,
+   "idea": "las fechas que se repiten",
+   "elemento": "calendario",
+   "etapas": [
+    "el calendario aparece en el dormitorio",
+    "el calendario se acerca a la cámara",
+    "el calendario queda marcando 1975"
+   ]
+  }
+ ]
+}
