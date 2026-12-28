@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "Una corporación quiere tu tierra y el agua de tu valle: un hombre solo decide pelear.",
+  "ingles": "A corporation wants your land and your valley's water: one lone man decides to fight.",
+  "forma": "cifra",
+  "puntaje": 52,
+  "puntaje_base": 42,
+  "banda": "WEAK",
+  "formula": "Unclassified",
+  "puntaje_es": 34,
+  "propiedades": {
+   "SPECIFICITY": 34,
+   "ADDRESS": 96,
+   "STAKES": 22,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Una corporación quiere tu tierra y el agua de tu valle: un hombre solo decide pelear.",
+   "ingles": "A corporation wants your land and your valley's water: one lone man decides to fight.",
+   "forma": "cifra",
+   "puntaje": 52,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un soldado retirado, un arma que nadie vio y cinco mercenarios en tu puerta.",
+   "ingles": "A retired soldier, a weapon nobody has seen, and five mercenaries at your door.",
+   "forma": "cifra",
+   "puntaje": 48,
+   "puntaje_base": 38,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 46,
+    "STAKES": 22,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Qué harías si una empresa quisiera quitarte tu casa y tu agua?",
+   "ingles": "What would you do if a company wanted to take your house and your water?",
+   "forma": "pregunta",
+   "puntaje": 47,
+   "puntaje_base": 47,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 59,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que una empresa quiere tu casa y te ofrece dinero para irte.",
+   "ingles": "Imagine a company wants your house and offers you money to leave.",
+   "forma": "imagina",
+   "puntaje": 46,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Cinco mercenarios queman una casa en Wyoming. Un hombre retirado decide que se acabó la paz.",
+   "ingles": "Five mercenaries burn a house in Wyoming. A retired man decides the peace is over.",
+   "forma": "cifra",
+   "puntaje": 45,
+   "puntaje_base": 35,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 35,
+   "propiedades": {
+    "SPECIFICITY": 46,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}
