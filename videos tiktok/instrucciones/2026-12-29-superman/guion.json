@@ -1,0 +1,603 @@
+{
+ "titulo": "Superman",
+ "anio": "2025",
+ "tipo": "película",
+ "animo": "accion",
+ "paleta": {
+  "a": "#1e2a4a",
+  "b": "#f0c040",
+  "acento": "#c83030"
+ },
+ "reparto": {
+  "heroe": "hombre ficticio pelo=corto colorPelo=#2a1a10 capa=#c83030 emblema=#f0c040 botas=#c83030 cinturon=#f0c040 ropa=#2a4a9a pantalon=#2a4a9a",
+  "periodista": "mujer pelo=largo colorPelo=#5a3a22 saco=#7a5a3a ropa=#7a5a3a pantalon=#3a3a3a zapatos=#1a1a1e",
+  "villano": "hombre pelo=corto colorPelo=#8a7a6a saco=#3a2a4a corbata=#5a2a8a ropa=#3a2a4a pantalon=#2a2a2a zapatos=#111",
+  "presidente": "hombre barba saco=#2a3a2a corbata=#c8a040 ropa=#2a3a2a pantalon=#2a2a2a zapatos=#111"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el dilema"
+  },
+  {
+   "desde": 5,
+   "nombre": "la derrota"
+  },
+  {
+   "desde": 7,
+   "nombre": "la campaña"
+  },
+  {
+   "desde": 9,
+   "nombre": "el mundo de bolsillo"
+  },
+  {
+   "desde": 11,
+   "nombre": "el mensaje"
+  },
+  {
+   "desde": 13,
+   "nombre": "el giro"
+  }
+ ],
+ "plazo": {
+  "ninguno": "ninguna fuente marca un reloj dentro de la trama de la reseña"
+ },
+ "firma": {
+  "paleta": "ciudad de día con cielo azul, héroe de traje azul y capa roja, y ámbar en las salas",
+  "lugares": [
+   "ciudad",
+   "calle",
+   "oficina",
+   "oficina_lujo",
+   "sala"
+  ],
+  "personajes": [
+   "heroe",
+   "periodista",
+   "villano",
+   "presidente"
+  ],
+  "objetos": [
+   "pistola",
+   "pantalla",
+   "luces",
+   "contrato",
+   "tele_gemela",
+   "holograma"
+  ],
+  "icono": {
+   "objeto": "pistola",
+   "frases": [
+    1,
+    8,
+    15
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el héroe caminando en la ciudad, con el villano enfrente"
+   },
+   {
+    "frase": 5,
+    "momento": "la fortaleza de soledad con luces de portal"
+   },
+   {
+    "frase": 13,
+    "momento": "la ciudad que empieza a temblar"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "el héroe que nadie cree"
+   },
+   {
+    "frases": [
+     6,
+     7
+    ],
+    "momento": "el socio oculto y la campaña de mentiras"
+   }
+  ],
+  "tema": "la confianza frente a la mentira: quién merece ser creído cuando el mundo lo necesita",
+  "spoilers": [
+   "el clon creado a partir de un mechón de pelo",
+   "cómo se cierra la grieta de la ciudad",
+   "el destino del villano en prisión",
+   "la escena final de la fortaleza"
+  ],
+  "tratamiento": {
+   "genero": [
+    "accion",
+    "ciencia_ficcion"
+   ],
+   "tono": "superhéroe de acción: cámara en movimiento, luz de día en la ciudad, temblor en los picos",
+   "gancho": "pregunta",
+   "por_que": "un héroe que se entrega por su mundo y pierde la confianza de la gente por una mentira"
+  },
+  "ambiente": {
+   "ciudad": {
+    "luz": "luz de día, cielo azul",
+    "clima": "aire limpio",
+    "color": "azul y gris"
+   },
+   "calle": {
+    "luz": "luz de día",
+    "clima": "aire limpio",
+    "color": "azul y amarillo"
+   },
+   "base": {
+    "luz": "luz fría azul y blanca",
+    "clima": "frío y silencioso",
+    "color": "azul hielo"
+   },
+   "oficina_lujo": {
+    "luz": "luz de oficina, ventanales",
+    "clima": "aire acondicionado",
+    "color": "morado y gris"
+   },
+   "oficina": {
+    "luz": "luz de oficina, tubos fluorescentes",
+    "clima": "aire acondicionado",
+    "color": "verde y gris"
+   },
+   "sala": {
+    "luz": "luz de pantalla en la oscuridad",
+    "clima": "interior",
+    "color": "azul y negro"
+   }
+  },
+  "caracterizacion": {
+   "heroe": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "traje azul con capa roja y emblema amarillo; en la base, con el mismo traje"
+   },
+   "periodista": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "chaqueta café y pelo largo; en la sala, con la misma chaqueta"
+   },
+   "villano": {
+    "ambiente": "oficina_lujo",
+    "rasgos_en_escena": "traje oscuro y corbata morada; en la sala, con el mismo traje"
+   },
+   "presidente": {
+    "ambiente": "oficina_lujo",
+    "rasgos_en_escena": "traje verde oscuro y corbata dorada; en la ciudad, con el mismo traje"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: el héroe frena la invasión de Boravia a Jarhanpur, pierde en la ciudad ante un enemigo y se refugia en su fortaleza.",
+    "Acto 2: el villano, socio de Boravia, lanza una campaña de mentiras; el héroe se enfrenta al villano por su mascota, se entrega al gobierno y el villano lo encierra en un mundo de bolsillo; el villano transmite un mensaje kryptoniano y el mundo se vuelve contra el héroe.",
+    "Acto 3 (uso interno, nunca en la voz): el villano abre una grieta en la ciudad, aparece un clon del héroe, la grieta se cierra y el villano queda preso."
+   ],
+   "hitos": [
+    {
+     "hito": "el héroe frena la invasión de Boravia a Jarhanpur",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "el héroe es derrotado por un enemigo en la ciudad y se refugia en su fortaleza",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el presidente de Boravia tiene un socio oculto, el villano",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "el villano lanza una campaña de mentiras y la gente se vuelve contra el héroe",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "el héroe se enfrenta al villano por su mascota y se entrega al gobierno",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "el gobierno entrega al héroe al villano, que lo encierra en un mundo de bolsillo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "Boravia prepara otra invasión mientras el héroe está preso",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "el villano transmite un mensaje kryptoniano y el mundo cree que el héroe es un enemigo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "la periodista le cree al héroe",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "la ciudad empieza a temblar",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "el clon del héroe y la grieta de la ciudad",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el destino del villano en prisión",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "heroe": "Superman (Clark Kent): héroe que protege a la humanidad, de traje azul y capa roja; el mundo deja de creerle por la campaña del villano.",
+    "periodista": "Lois Lane: periodista del Daily Planet que le cree y lo ayuda a demostrar la verdad.",
+    "villano": "Lex Luthor: magnate enemigo del héroe, socio del presidente de Boravia; manipula a la opinión pública.",
+    "presidente": "presidente de Boravia: país que quiere invadir a su vecino Jarhanpur, con apoyo del villano."
+   },
+   "palabras_spoiler": [
+    "clon",
+    "grieta",
+    "prisión",
+    "Belle Reve",
+    "Supergirl",
+    "muere"
+   ],
+   "fuentes": [
+    "Wikipedia, Superman (2025 film), sinopsis (07-07-2025): invasión de Boravia a Jarhanpur, derrota en la ciudad, fortaleza, campaña, entrega y mundo de bolsillo.",
+    "IGN (18-07-2025), Superman ending explained: el villano y el presidente de Boravia; la invasión de Jarhanpur (acto 1 y 2; la grieta solo en acto 3).",
+    "GamesRadar (11-07-2025), Superman ending explained: el villano orquestó el conflicto; el mensaje kryptoniano; la entrega (acto 2).",
+    "Variety (08-07-2025), reseña: Boravia invade Jarhanpur y el presidente es títere del villano.",
+    "Indian Express (12-07-2025), ending explained: la campaña de odio en internet y la grieta (solo acto 3).",
+    "People (11-07-2025) y EW (11-07-2025): la invasión, el villano y el final (solo acto 3)."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "¿Te entregarías a tu peor enemigo para salvar a tu mundo?",
+   "clave": "EL DILEMA",
+   "escena": "ciudad dia | heroe:caminar:decidido@-0.4~-0.1, villano:parado:enojo@0.8 | pistola@0.3+, pantalla@0.8 | general>primer_plano",
+   "ve": {
+    "entregarías": "heroe",
+    "enemigo": "villano",
+    "mundo": "pantalla"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Eres el héroe que protege a todos, y hoy nadie te cree.",
+   "clave": "EL HÉROE",
+   "escena": "calle dia | heroe:parado:triste@-0.2, periodista:caminar:neutral@0.7~0.4 | pantalla@0.7 | medio",
+   "ve": {
+    "protege": "heroe",
+    "cree": "pantalla"
+   }
+  },
+  {
+   "texto": "Ese héroe enfrenta a Boravia, que quiere invadir Jarhanpur, un país cercano.",
+   "clave": "EL DETONANTE",
+   "escena": "ciudad dia | heroe:caminar:decidido@-0.6~-0.3 | pantalla@0.6+ | general",
+   "ve": {
+    "enfrenta": "heroe",
+    "invadir": "pantalla",
+    "país": "pantalla"
+   },
+   "inserto": "mapa BORAVIA>JARHANPUR"
+  },
+  {
+   "texto": "El héroe corre a detenerlo, como siempre, y tú lo sabes.",
+   "clave": "LA ACCIÓN",
+   "escena": "ciudad dia | heroe:correr:decidido@-0.5~-0.1 | | general temblor",
+   "ve": {
+    "corre": "heroe",
+    "detenerlo": "heroe"
+   }
+  },
+  {
+   "texto": "Pero un rival lo derrota en la calle, y el héroe huye.",
+   "clave": "LA DERROTA",
+   "escena": "calle dia | heroe:correr:triste@-0.4~-0.2, villano:parado:enojo@0.8 | pistola@0.4+ | medio",
+   "ve": {
+    "rival": "villano",
+    "derrota": "heroe",
+    "huye": "heroe"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Tú sabes que, en su oficina, el presidente de Boravia tiene un socio oculto: el villano.",
+   "clave": "EL SOCIO",
+   "escena": "oficina dia | presidente:parado:enojo@-0.4, villano:parado:feliz@0.6 | contrato@0.1+, pantalla@0.8 | general>primer_plano",
+   "ve": {
+    "presidente": "presidente",
+    "socio": "contrato",
+    "oculto": "villano"
+   }
+  },
+  {
+   "texto": "Entonces el villano lanza una campaña de mentiras, y la gente le da la espalda.",
+   "clave": "LA CAMPAÑA",
+   "escena": "oficina noche | villano:parado:feliz@0.6, heroe:caminar:triste@-0.5~-0.3 | tele_gemela@0.6+, luces@0.9 | general",
+   "ve": {
+    "campaña": "tele_gemela",
+    "mentiras": "tele_gemela",
+    "espalda": "heroe"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Después, el héroe se enfrenta al villano por su mascota, y se rinde al gobierno.",
+   "clave": "LA ENTREGA",
+   "escena": "oficina_lujo noche | heroe:caminar:decidido@-0.5~-0.2, villano:parado:enojo@0.5 | pistola@0.4+ | general>primer_plano",
+   "ve": {
+    "enfrenta": "villano",
+    "mascota": "villano",
+    "rinde": "heroe"
+   }
+  },
+  {
+   "texto": "El problema: el villano lo encierra en un mundo de bolsillo.",
+   "clave": "EL MUNDO DE BOLSILLO",
+   "escena": "sala noche | villano:parado:feliz@0.6, heroe:parado:triste@-0.4 | luces@0.7+ | medio",
+   "ve": {
+    "encierra": "luces",
+    "bolsillo": "luces",
+    "villano": "villano"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Mientras tanto, Boravia prepara otra invasión, y nadie lo protege.",
+   "clave": "MIENTRAS TANTO",
+   "escena": "ciudad dia | presidente:parado:enojo@0.5 | pantalla@0.7+ | general",
+   "ve": {
+    "invasión": "presidente",
+    "prepara": "presidente"
+   }
+  },
+  {
+   "texto": "Lo peor: el villano transmite un mensaje kryptoniano, y la gente cree que es un enemigo.",
+   "clave": "EL MENSAJE",
+   "escena": "sala noche | villano:parado:feliz@0.6, periodista:parado:miedo@-0.5 | holograma@0.6+ | general>primer_plano",
+   "ve": {
+    "transmite": "holograma",
+    "mensaje": "holograma",
+    "enemigo": "villano"
+   },
+   "momento": true,
+   "estribillo": true
+  },
+  {
+   "texto": "Solo la periodista le cree al héroe, y eso le basta para seguir.",
+   "clave": "LA CONFIANZA",
+   "escena": "calle dia | periodista:parado:feliz@0.5, heroe:caminar:decidido@-0.4~-0.2 | | medio",
+   "ve": {
+    "periodista": "periodista",
+    "cree": "periodista",
+    "seguir": "heroe"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees que el villano lo tiene controlado, la ciudad empieza a temblar…",
+   "clave": "EL GIRO",
+   "escena": "ciudad noche | villano:parado:feliz@0.5, heroe:caminar:sorpresa@-0.5~-0.3 | | general temblor",
+   "ve": {
+    "crees": "villano",
+    "controlado": "villano",
+    "temblar": "heroe"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "Se trata de Superman.",
+   "clave": "SE",
+   "escena": "ciudad noche | heroe:parado:neutral@-1.1, periodista:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿te entregarías a un enemigo?",
+   "clave": "SI",
+   "escena": "calle dia | heroe:parado:neutral@-0.2, periodista:parado:feliz@0.8 | pistola@0.6+ | medio",
+   "ve": {
+    "entregarías": "heroe",
+    "fueras": "periodista"
+   }
+  },
+  {
+   "texto": "Envíasela a quien ame los superhéroes.",
+   "clave": "ENVÍASELA",
+   "escena": "calle dia extras3 | periodista:hablar+senalar:feliz@-0.5, heroe:parado:neutral@0.6 | | general",
+   "ve": {
+    "superhéroes": "heroe",
+    "ame": "periodista"
+   },
+   "compartir": true
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "el dilema en la escena de la frase",
+   "obra": "¿Te entregarías a tu peor enemigo para salvar a tu mundo?",
+   "elemento": "heroe"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "el héroe en la escena de la frase",
+   "obra": "Eres el héroe que protege a todos, y hoy nadie te cree.",
+   "elemento": "heroe"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "el detonante en la escena de la frase",
+   "obra": "Ese héroe enfrenta a Boravia, que quiere invadir Jarhanpur, un país cercano.",
+   "elemento": "heroe"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "la acción en la escena de la frase",
+   "obra": "El héroe corre a detenerlo, como siempre, y tú lo sabes.",
+   "elemento": "heroe"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "la derrota en la escena de la frase",
+   "obra": "Pero un rival lo derrota en la calle, y el héroe huye.",
+   "elemento": "villano"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "el socio en la escena de la frase",
+   "obra": "Tú sabes que, en su oficina, el presidente de Boravia tiene un socio oculto: el villano.",
+   "elemento": "presidente"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "la campaña en la escena de la frase",
+   "obra": "Entonces el villano lanza una campaña de mentiras, y la gente le da la espalda.",
+   "elemento": "tele_gemela"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "la entrega en la escena de la frase",
+   "obra": "Después, el héroe se enfrenta al villano por su mascota, y se rinde al gobierno.",
+   "elemento": "villano"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "el mundo de bolsillo en la escena de la frase",
+   "obra": "El problema: el villano lo encierra en un mundo de bolsillo.",
+   "elemento": "luces"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "mientras tanto en la escena de la frase",
+   "obra": "Mientras tanto, Boravia prepara otra invasión, y nadie lo protege.",
+   "elemento": "presidente"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el mensaje en la escena de la frase",
+   "obra": "Lo peor: el villano transmite un mensaje kryptoniano, y la gente cree que es un enemigo.",
+   "elemento": "holograma"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "la confianza en la escena de la frase",
+   "obra": "Solo la periodista le cree al héroe, y eso le basta para seguir.",
+   "elemento": "periodista"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el giro en la escena de la frase",
+   "obra": "Y justo cuando crees que el villano lo tiene controlado, la ciudad empieza a temblar…",
+   "elemento": "villano"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "si en la escena de la frase",
+   "obra": "Si fueras tú, ¿te entregarías a un enemigo?",
+   "elemento": "heroe"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 6,
+   "idea": "el socio oculto",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato aparece sobre la mesa",
+    "el contrato se abre y deja ver el acuerdo"
+   ]
+  },
+  {
+   "frase": 7,
+   "idea": "la campaña de mentiras",
+   "elemento": "tele_gemela",
+   "etapas": [
+    "la primera pantalla se enciende con el mensaje",
+    "la segunda pantalla repite la mentira"
+   ]
+  },
+  {
+   "frase": 11,
+   "idea": "el mensaje del villano",
+   "elemento": "holograma",
+   "etapas": [
+    "el holograma aparece en la sala",
+    "el holograma transmite el mensaje"
+   ]
+  }
+ ]
+}

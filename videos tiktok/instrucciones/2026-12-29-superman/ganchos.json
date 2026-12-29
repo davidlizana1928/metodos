@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "¿Te entregarías a tu peor enemigo para salvar a tu mundo?",
+  "ingles": "Would you surrender to your worst enemy to save your world?",
+  "forma": "pregunta",
+  "puntaje": 45,
+  "puntaje_base": 45,
+  "banda": "WEAK",
+  "formula": "The Question",
+  "puntaje_es": 36,
+  "propiedades": {
+   "SPECIFICITY": 34,
+   "ADDRESS": 100,
+   "STAKES": 22,
+   "CURIOSITY": 42,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "¿Te entregarías a tu peor enemigo para salvar a tu mundo?",
+   "ingles": "Would you surrender to your worst enemy to save your world?",
+   "forma": "pregunta",
+   "puntaje": 45,
+   "puntaje_base": 45,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Una sola mentira derrota a un hombre que detiene balas.",
+   "ingles": "A single lie defeats a man who stops bullets.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Dos países, una ciudad y un héroe que se entrega a su peor enemigo.",
+   "ingles": "Two countries, one city, and a hero who surrenders to his worst enemy.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un hombre que detiene balas con el pecho se entrega sin pelear.",
+   "ingles": "A man who stops bullets with his chest surrenders without a fight.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "The Impossible Claim",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que el héroe más fuerte del mundo se entrega a su peor enemigo.",
+   "ingles": "Imagine the world's strongest hero surrendering to his worst enemy.",
+   "forma": "imagina",
+   "puntaje": 38,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}
