@@ -1,0 +1,614 @@
+{
+ "titulo": "The Further Mis-Adventures of Cliff Booth",
+ "anio": "2026",
+ "tipo": "película",
+ "animo": "misterio",
+ "paleta": {
+  "a": "#2a2a3a",
+  "b": "#f0a040",
+  "acento": "#e8803a"
+ },
+ "reparto": {
+  "cliff": "hombre pelo=corto colorPelo=#8a6a3a estampado=#e8803a lentes ropa=#e8803a pantalon=#d8c8a0 zapatos=#3a2a1a",
+  "karen": "mujer pelo=largo colorPelo=#c8943a saco=#e0c8b0 chaleco=#2a2a40 ropa=#e0c8b0 pantalon=#2a2a40 zapatos=#2a2a2a",
+  "charlie": "hombre pelo=corto colorPelo=#3a2a1a saco=#3a4a7a corbata=#c83030 ropa=#3a4a7a pantalon=#2a2a3a zapatos=#1a1a1e",
+  "toni": "mujer pelo=largo colorPelo=#a04040 chaleco=#6a3a9a ropa=#6a3a9a pantalon=#2a2a2a zapatos=#2a2a2a",
+  "hot_rod": "hombre barba saco=#c8503a ropa=#c8503a pantalon=#3a3a3a zapatos=#1a1a1e",
+  "eddie": "hombre pelo=corto colorPelo=#1a1412 gorra=#2a2a2a barba ropa=#2a2a2a pantalon=#3a3a3a zapatos=#111",
+  "fernando": "hombre pelo=corto colorPelo=#1a1412 lentes ropa=#4a4a2a sombrero=#4a3a2a pantalon=#3a3a3a zapatos=#111"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el doble de acción"
+  },
+  {
+   "desde": 3,
+   "nombre": "el encargo"
+  },
+  {
+   "desde": 5,
+   "nombre": "el trato"
+  },
+  {
+   "desde": 8,
+   "nombre": "lo peor: la extorsión"
+  },
+  {
+   "desde": 11,
+   "nombre": "la pelea"
+  },
+  {
+   "desde": 13,
+   "nombre": "el giro"
+  }
+ ],
+ "plazo": {
+  "ninguno": "ninguna fuente marca un reloj dentro de la trama de la reseña"
+ },
+ "firma": {
+  "paleta": "noche de Los Ángeles en tonos azules y ámbar; la sala de cine con luz cálida de proyector",
+  "lugares": [
+   "sala",
+   "bar",
+   "calle"
+  ],
+  "personajes": [
+   "cliff",
+   "karen",
+   "charlie",
+   "toni",
+   "hot_rod",
+   "eddie",
+   "fernando"
+  ],
+  "objetos": [
+   "proyector",
+   "telefono_publico",
+   "contrato",
+   "balanza",
+   "letra_chica",
+   "pistola",
+   "incendio"
+  ],
+  "icono": {
+   "objeto": "proyector",
+   "frases": [
+    1,
+    2,
+    6
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el proyector de cine encendido"
+   },
+   {
+    "frase": 3,
+    "momento": "la llamada desde el teléfono público"
+   },
+   {
+    "frase": 11,
+    "momento": "la pelea en el bar"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     1,
+     2
+    ],
+    "momento": "el doble que arregla problemas en silencio"
+   },
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "el trato que el actor hizo con los hermanos"
+   }
+  ],
+  "tema": "cargar con el error de otro y decidir si se paga el precio",
+  "spoilers": [
+   "cómo termina la pelea",
+   "qué le pasa a Cliff al final",
+   "el destino de los hermanos",
+   "la resolución del trato"
+  ],
+  "tratamiento": {
+   "genero": [
+    "crimen",
+    "comedia"
+   ],
+   "tono": "caper de Hollywood: cámara estable, luz de sala de cine y de bar, temblor solo en la pelea, azul de noche y ámbar",
+   "gancho": "curiosidad",
+   "por_que": "un doble retirado que resuelve problemas de Hollywood en silencio y se mete en un trato que sale mal"
+  },
+  "ambiente": {
+   "sala": {
+    "luz": "luz cálida de proyector en la oscuridad",
+    "clima": "interior",
+    "color": "ámbar y negro"
+   },
+   "bar": {
+    "luz": "luz de neón en la noche",
+    "clima": "aire cerrado",
+    "color": "rojo y azul"
+   },
+   "calle": {
+    "luz": "luz de farol de noche",
+    "clima": "aire frío de la noche",
+    "color": "azul y gris"
+   }
+  },
+  "caracterizacion": {
+   "cliff": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "camisa hawaiana y lentes; en la calle, con la misma camisa"
+   },
+   "karen": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "saco claro y pelo largo; en el bar, con el mismo saco"
+   },
+   "charlie": {
+    "ambiente": "bar",
+    "rasgos_en_escena": "saco azul y corbata roja; en la calle, con las mismas ropas"
+   },
+   "toni": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "chaleco morado y pelo largo; en la calle, con la misma ropa"
+   },
+   "hot_rod": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "barba y saco rojo; en el bar, con las mismas ropas"
+   },
+   "eddie": {
+    "ambiente": "bar",
+    "rasgos_en_escena": "gorra y barba; en la calle, con la misma ropa"
+   },
+   "fernando": {
+    "ambiente": "bar",
+    "rasgos_en_escena": "lentes y sombrero; en la calle, con las mismas ropas"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: en 1977, Cliff Booth (exdoble de acción) trabaja de proyeccionista y arreglador en Los Ángeles; Karen Crosby lo llama por un favor para Charlie Peters, un actor que hace sus propias acrobacias.",
+    "Acto 2: Charlie contrató a los hermanos Verdusco para un trabajo que cancela; los hermanos pasan a la extorsión y hieren a Roderick «Hot Rod» Harrison; Cliff, fan de Hot Rod, acepta negociar.",
+    "Acto 3 (uso interno, nunca en la voz): la negociación se rompe, hay una pelea con fuego y Cliff resulta herido; el final se resuelve en esa misma noche y no se cuenta."
+   ],
+   "hitos": [
+    {
+     "hito": "Cliff trabaja como proyeccionista y arreglador en 1977",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "Karen llama a Cliff por un encargo",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "Charlie, borracho en Manila, contrata a los hermanos Verdusco para matar a su esposa",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "Charlie quiere que alguien resuelva lo que él empezó",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "la esposa de Charlie corre peligro",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "los hermanos pasan a la extorsión y hieren a Hot Rod",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "Cliff es fan de Hot Rod y se enfurece",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "Cliff acepta negociar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "Cliff deja de confiar en la negociación tras la paliza a Hot Rod",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "una bala cambia la noche",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "cómo termina la pelea y qué pasa con Cliff",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el destino de los hermanos",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "cliff": "Cliff Booth: exdoble de acción, ahora proyeccionista y arreglador; tiene pocos escrúpulos y un código propio.",
+    "karen": "Karen Crosby: agente de estrellas que llama a Cliff por un favor discreto.",
+    "charlie": "Charlie Peters: actor famoso que hace sus propias acrobacias; contrató a los hermanos para matar a su esposa, se arrepintió y ahora necesita ayuda.",
+    "toni": "Toni: esposa de Charlie, tiene una relación pasada con Cliff y queda en peligro por el trato de su marido.",
+    "hot_rod": "Roderick «Hot Rod» Harrison: ex campeón de fútbol americano convertido en estrella de cine.",
+    "eddie": "Eddie Verdusco: hermano mayor que extorsiona a Charlie, cobra por callar y usa un mazo como arma de trabajo.",
+    "fernando": "Fernando Verdusco: hermano que acompaña a Eddie en la extorsión."
+   },
+   "palabras_spoiler": [
+    "se incendia",
+    "fuego le",
+    "pierde",
+    "dedo",
+    "sobrevive",
+    "la bala le alcanza",
+    "muere"
+   ],
+   "fuentes": [
+    "Netflix Tudum (25-11-2026): sinopsis oficial (1977, Cliff, Karen Crosby, Charlie Peters, Hot Rod y los hermanos Verdusco).",
+    "AFI Silver Theatre (2026): sinopsis y personajes (Toni, Hot Rod y los hermanos Verdusco).",
+    "The New York Times (24-11-2026) y BBC (19-11-2026): reseñas, 1977, una semana de junio y Cliff como fixer.",
+    "Sight and Sound / BFI (07-12-2026): Cliff como fixer, el trato con Charlie y la extorsión.",
+    "No Film School y TV Insider (30-11-2026): trama y final; solo para el acto 3, no en la voz.",
+    "People (23-12-2026): final explicado; solo para el acto 3, no en la voz."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "1977: un doble retirado arregla los problemas de Hollywood sin que nadie lo sepa.",
+   "clave": "EL DOBLE",
+   "escena": "sala noche | cliff:caminar:neutral@-0.35~-0.1 | proyector@0.4+, luces@0.6 | medio",
+   "ve": {
+    "doble": "cliff",
+    "arregla": "cliff",
+    "hollywood": "luces"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Eres proyeccionista de cine: ya no haces acrobacias, pero sí resuelves favores.",
+   "clave": "EL NUEVO TRABAJO",
+   "escena": "sala dia | cliff:caminar:neutral@-0.2~0.2 | proyector@0.4 | medio",
+   "ve": {
+    "proyeccionista": "proyector",
+    "resuelves": "cliff",
+    "favores": "cliff"
+   },
+   "momento": true,
+   "inserto": "dato 1977"
+  },
+  {
+   "texto": "Pero una representante de estrellas te llama con un encargo discreto.",
+   "clave": "EL ENCARGO",
+   "escena": "calle noche | karen:caminar:feliz@0.6~0.3, cliff:parado:sorpresa@-0.4 | telefono_publico@0.7+ | general",
+   "ve": {
+    "representante": "karen",
+    "llama": "telefono_publico",
+    "encargo": "karen"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Su cliente es un actor famoso que hace sus propias acrobacias, y tiene un problema grave.",
+   "clave": "EL ACTOR",
+   "escena": "bar noche | charlie:caminar:enojo@0.2~0.5 | | medio",
+   "ve": {
+    "cliente": "charlie",
+    "acrobacias": "charlie",
+    "problema": "charlie"
+   }
+  },
+  {
+   "texto": "Entonces, borracho en Manila, el actor contrató a dos hermanos para matar a su pareja.",
+   "clave": "EL TRATO",
+   "escena": "bar noche | charlie:parado:miedo@-0.2, eddie:caminar:enojo@0.8~0.7 | contrato@0.1+ | general",
+   "ve": {
+    "contrató": "contrato",
+    "hermanos": "eddie",
+    "matar": "charlie"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Y ahora quiere que resuelvas tú lo que él mismo empezó.",
+   "clave": "LA CULPA",
+   "escena": "sala noche | charlie:caminar:enojo@0.4~0.1 | | medio",
+   "ve": {
+    "resuelva": "charlie",
+    "empezó": "charlie",
+    "quiere": "charlie"
+   }
+  },
+  {
+   "texto": "Su pareja corre peligro, y tú sabes que los gángsteres no olvidan un pago.",
+   "clave": "LA ESPOSA",
+   "escena": "sala noche | toni:parado:miedo@0.5, cliff:caminar:decidido@-0.6~-0.3 | balanza@0.1+, proyector@0.7 | medio",
+   "ve": {
+    "pareja": "toni",
+    "pago": "balanza",
+    "olvidan": "balanza"
+   }
+  },
+  {
+   "texto": "Lo peor: esos hermanos pasan a la extorsión y hieren a un compañero de rodaje.",
+   "clave": "LO PEOR",
+   "escena": "calle noche | eddie:caminar:enojo@0.6~0.35, fernando:parado:enojo@0.95, hot_rod:parado:miedo@-0.2 | letra_chica@-0.5+ | general",
+   "ve": {
+    "extorsión": "letra_chica",
+    "hieren": "hot_rod",
+    "compañero": "hot_rod"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Cliff se enfurece, y tú lo entiendes: ese actor es su gran fan.",
+   "clave": "EL FAN",
+   "escena": "calle noche | cliff:caminar:enojo@-0.6~-0.2, hot_rod:parado:miedo@0.5 | | medio",
+   "ve": {
+    "enfurece": "cliff",
+    "fan": "cliff",
+    "actor": "hot_rod"
+   }
+  },
+  {
+   "texto": "Por eso acepta el encargo: negociar con los hermanos y cuidar a su pareja.",
+   "clave": "LA DECISIÓN",
+   "escena": "bar noche | cliff:caminar:decidido@-0.7~-0.4, eddie:parado:enojo@0.15, toni:parado:miedo@0.8 | | general>primer_plano",
+   "ve": {
+    "encargo": "cliff",
+    "negociar": "cliff",
+    "hermanos": "eddie"
+   }
+  },
+  {
+   "texto": "El problema: la negociación se tuerce, y tú ya no confías en nadie.",
+   "clave": "LA PELEA",
+   "escena": "bar noche | cliff:correr:miedo@-0.4~-0.1, eddie:caminar:enojo@0.8~0.6 | incendio@0.2+ | general temblor",
+   "ve": {
+    "negociación": "cliff",
+    "tuerce": "cliff",
+    "confías": "eddie"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Así que esa noche decide arreglarlo él mismo, en el bar donde trabaja.",
+   "clave": "EL PRECIO",
+   "escena": "bar noche | cliff:correr:miedo@-0.5~-0.2, eddie:caminar:enojo@0.8~0.6 | pistola@0.3+ | general>primer_plano temblor",
+   "ve": {
+    "decide": "cliff",
+    "arreglarlo": "cliff",
+    "bar": "eddie"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees que lo tiene controlado, una bala cambia la noche…",
+   "clave": "EL GIRO",
+   "escena": "bar noche | cliff:caminar:sorpresa@-0.5~-0.3, eddie:parado:enojo@0.8 | pistola@0.3+ | primer_plano>general",
+   "ve": {
+    "bala": "pistola",
+    "cambia": "pistola",
+    "noche": "cliff"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "Se trata de The Further Mis-Adventures of Cliff Booth.",
+   "clave": "SE",
+   "escena": "sala noche | cliff:parado:neutral@-1.1, karen:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿lo arreglarías?",
+   "clave": "SI",
+   "escena": "calle noche | cliff:caminar:neutral@-0.3~0.1 | telefono_publico@0.6 | medio",
+   "ve": {
+    "arreglarías": "cliff",
+    "tú": "cliff",
+    "fueras": "telefono_publico"
+   }
+  },
+  {
+   "texto": "Envíasela a quien ame Hollywood.",
+   "clave": "ENVÍASELA",
+   "escena": "calle dia extras3 | karen:hablar+senalar:feliz@-0.5, cliff:parado:neutral@0.6 | | general",
+   "ve": {
+    "ame": "karen",
+    "quien": "cliff"
+   },
+   "compartir": true
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "el doble en la escena de la frase",
+   "obra": "1977: un doble retirado arregla los problemas de Hollywood sin que nadie lo sepa.",
+   "elemento": "cliff"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "el nuevo trabajo en la escena de la frase",
+   "obra": "Eres proyeccionista de cine: ya no haces acrobacias, pero sí resuelves favores.",
+   "elemento": "proyector"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "el encargo en la escena de la frase",
+   "obra": "Pero una representante de estrellas te llama con un encargo discreto.",
+   "elemento": "karen"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "el actor en la escena de la frase",
+   "obra": "Su cliente es un actor famoso que hace sus propias acrobacias, y tiene un problema grave.",
+   "elemento": "charlie"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "el trato en la escena de la frase",
+   "obra": "Entonces, borracho en Manila, el actor contrató a dos hermanos para matar a su pareja.",
+   "elemento": "contrato"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "la culpa en la escena de la frase",
+   "obra": "Y ahora quiere que resuelvas tú lo que él mismo empezó.",
+   "elemento": "charlie"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "la esposa en la escena de la frase",
+   "obra": "Su pareja corre peligro, y tú sabes que los gángsteres no olvidan un pago.",
+   "elemento": "toni"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "lo peor en la escena de la frase",
+   "obra": "Lo peor: esos hermanos pasan a la extorsión y hieren a un compañero de rodaje.",
+   "elemento": "letra_chica"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "el fan en la escena de la frase",
+   "obra": "Cliff se enfurece, y tú lo entiendes: ese actor es su gran fan.",
+   "elemento": "cliff"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "la decisión en la escena de la frase",
+   "obra": "Por eso acepta el encargo: negociar con los hermanos y cuidar a su pareja.",
+   "elemento": "cliff"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "la pelea en la escena de la frase",
+   "obra": "El problema: la negociación se tuerce, y tú ya no confías en nadie.",
+   "elemento": "cliff"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "el precio en la escena de la frase",
+   "obra": "Así que esa noche decide arreglarlo él mismo, en el bar donde trabaja.",
+   "elemento": "cliff"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el giro en la escena de la frase",
+   "obra": "Y justo cuando crees que lo tiene controlado, una bala cambia la noche…",
+   "elemento": "pistola"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "si en la escena de la frase",
+   "obra": "Si fueras tú, ¿lo arreglarías?",
+   "elemento": "cliff"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 5,
+   "idea": "el trato se firma con letra chica",
+   "elemento": "contrato",
+   "etapas": [
+    "el contrato aparece sobre la mesa",
+    "el contrato se abre y deja ver la letra"
+   ]
+  },
+  {
+   "frase": 7,
+   "idea": "el pago que pesa",
+   "elemento": "balanza",
+   "etapas": [
+    "la balanza se inclina hacia el dinero",
+    "la balanza queda desequilibrada"
+   ]
+  },
+  {
+   "frase": 8,
+   "idea": "la extorsión por partes",
+   "elemento": "letra_chica",
+   "etapas": [
+    "la letra chica aparece",
+    "la letra chica se extiende sobre el papel"
+   ]
+  }
+ ]
+}
