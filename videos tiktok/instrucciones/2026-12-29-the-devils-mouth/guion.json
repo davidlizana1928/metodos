@@ -1,0 +1,588 @@
+{
+ "titulo": "The Devil's Mouth",
+ "anio": "2026",
+ "tipo": "película",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#0c2a34",
+  "b": "#9fe6ff",
+  "acento": "#f0c040"
+ },
+ "reparto": {
+  "sara": "mujer pelo=largo colorPelo=#3a2a1a casco=#f0c040 ropa=#1e3a5a pantalon=#1e3a5a zapatos=#111",
+  "max": "mujer pelo=corto colorPelo=#1a1412 chaleco=#2c3a5a ropa=#2a2a2a pantalon=#2a2a2a zapatos=#111",
+  "james": "hombre pelo=corto colorPelo=#2a1e14 chaleco=#3a4a2a ropa=#3a4a2a pantalon=#2a2a22 zapatos=#111",
+  "adrienne": "mujer pelo=corto colorPelo=#6a4a2a chaleco=#5a2a2a ropa=#5a2a2a pantalon=#2a2a2a zapatos=#111"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la cueva"
+  },
+  {
+   "desde": 5,
+   "nombre": "la ruptura"
+  },
+  {
+   "desde": 7,
+   "nombre": "el tiburón"
+  },
+  {
+   "desde": 12,
+   "nombre": "el techo"
+  },
+  {
+   "desde": 13,
+   "nombre": "el ataque"
+  }
+ ],
+ "plazo": {
+  "ninguno": "ninguna fuente marca un reloj dentro de la historia de la reseña"
+ },
+ "firma": {
+  "paleta": "agua verde azulada y roca oscura, con rayos de linterna y luz de bengala",
+  "lugares": [
+   "cueva_agua",
+   "calle"
+  ],
+  "personajes": [
+   "sara",
+   "max",
+   "james",
+   "adrienne"
+  ],
+  "objetos": [
+   "tiburon",
+   "luces"
+  ],
+  "icono": {
+   "objeto": "tiburon",
+   "frases": [
+    1,
+    6,
+    9
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la cueva inundada con el tiburón en el agua"
+   },
+   {
+    "frase": 9,
+    "momento": "la bengala que hiere al tiburón"
+   },
+   {
+    "frase": 12,
+    "momento": "el techo que se derrumba"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     7,
+     8
+    ],
+    "momento": "el tiburón aparece y persigue entre rocas"
+   },
+   {
+    "frases": [
+     9,
+     10
+    ],
+    "momento": "la bengala que hiere al tiburón"
+   }
+  ],
+  "tema": "la confianza y el liderazgo en el peligro: quién manda cuando el grupo está en riesgo",
+  "spoilers": [
+   "quién sobrevive al final",
+   "el desenlace del tiburón",
+   "la forma en que termina la historia en la cueva"
+  ],
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "aventura"
+   ],
+   "tono": "thriller de supervivencia: cámara cerrada, agua oscura, temblor cuando el techo cruje",
+   "gancho": "giro",
+   "por_que": "cinco personas atrapadas en una cueva con un tiburón, sin salida fácil"
+  },
+  "ambiente": {
+   "cueva_agua": {
+    "luz": "luz azul verdosa, rayos de linterna que bajan del techo y destellos de bengala",
+    "clima": "húmedo y frío, agua quieta",
+    "color": "verde azulado y roca oscura"
+   },
+   "calle": {
+    "luz": "luz de día, cielo claro",
+    "clima": "aire templado",
+    "color": "gris y verde"
+   }
+  },
+  "caracterizacion": {
+   "sara": {
+    "ambiente": "cueva_agua",
+    "rasgos_en_escena": "traje de buzo azul oscuro con casco amarillo; en el agua, con el mismo traje"
+   },
+   "max": {
+    "ambiente": "cueva_agua",
+    "rasgos_en_escena": "traje de buzo gris con chaleco azul; pelo corto, mismo traje en toda la cueva"
+   },
+   "james": {
+    "ambiente": "cueva_agua",
+    "rasgos_en_escena": "chaleco verde oliva y pantalón oscuro; mismo traje en toda la cueva"
+   },
+   "adrienne": {
+    "ambiente": "cueva_agua",
+    "rasgos_en_escena": "traje rojo oscuro; pierna lastimada, se mueve con dificultad"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: Sara paga un viaje de graduación a Tailandia. El grupo entra a una cueva inundada y, en un momento, uno de ellos insiste en bajar más allá de lo previsto.",
+    "Acto 2: Adrienne se lastima la pierna y el grupo se rompe. James y Max chocan por el liderazgo de Max. Aparece un tiburón toro en la cueva, que persigue a los personajes entre rocas.",
+    "Acto 3 (uso interno, nunca en la voz): Sara usa una bengala para distraer al tiburón y lo hiere; luego usa las paredes inestables de la cueva. El techo cede y el tiburón queda aplastado. Solo Sara sobrevive."
+   ],
+   "hitos": [
+    {
+     "hito": "Sara paga el viaje de graduación de sus amigos a Tailandia",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "el grupo entra a la cueva inundada y uno insiste en bajar más",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "Adrienne se lastima la pierna",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "James y Max chocan por el liderazgo de Max, y el grupo se separa",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "aparece el tiburón toro y persigue a los personajes",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "Sara usa una bengala y hiere al tiburón",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10
+     ]
+    },
+    {
+     "hito": "el techo cruje y el agua sube",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "el techo empieza a ceder",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "el tiburón queda aplastado por el derrumbe",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "Solo Sara sobrevive",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "sara": "Sara (Kathryn Newton): la que paga el viaje y luego usa la bengala y las paredes de la cueva; es la protagonista.",
+    "max": "Max (Lana Condor): amiga del grupo que quiere mandar; choca con James.",
+    "james": "James (Nico Hiraga): choca con Max por el liderazgo y se separa del grupo.",
+    "adrienne": "Adrienne (Tommi Rose): se lastima la pierna en la cueva."
+   },
+   "palabras_spoiler": [
+    "sobrevive",
+    "muere",
+    "aplastado",
+    "final",
+    "desenlace"
+   ],
+   "fuentes": [
+    "Apple TV, ficha de The Devil's Mouth (2026): reparto y personajes (Sara, Max, James, Adrienne, Greg, Wat).",
+    "Wikipedia, The Devil's Mouth (film): Sara financia el viaje de graduación de sus amigos a una cueva de Tailandia.",
+    "HighOnFilms, The Devil's Mouth 2026 ending explained: la cueva inundada, el tiburón toro, la lesión de Adrienne, la bengala, las paredes inestables y el derrumbe (acto 3, solo uso interno).",
+    "The Playlist (trailer): Kathryn Newton y Lana Condor en el sistema de cuevas de Wadlow, con un tiburón.",
+    "Pinkvilla (estreno en Prime Video, julio de 2026): thriller de supervivencia con Kathryn Newton."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Tú y 4 amigos bajan a una cueva inundada, y un tiburón toro cierra la salida.",
+   "clave": "LA CUEVA",
+   "escena": "cueva_agua dia | sara:caminar:decidido@-1.3~-0.4, max:caminar:neutral@1.4~0.6 | tiburon@0.6+, luces@0.2+ | general",
+   "ve": {
+    "cueva": "luces",
+    "inundada": "luces",
+    "tiburón": "tiburon"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Eres la que paga el viaje a Tailandia de todos.",
+   "clave": "EL VIAJE",
+   "escena": "cueva_agua dia | sara:caminar:neutral@-0.6~-0.3 | | medio",
+   "ve": {
+    "paga": "sara",
+    "viaje": "sara"
+   },
+   "inserto": "mapa TAILANDIA>CUEVA"
+  },
+  {
+   "texto": "Uno insiste en bajar más, y tú no puedes frenarlo, hasta que pasa algo.",
+   "clave": "LA INSISTENCIA",
+   "escena": "cueva_agua dia | max:caminar:enojo@0.7~1.0, sara:parado:neutral@-0.4 | | general",
+   "ve": {
+    "bajar": "max",
+    "insiste": "max",
+    "frenarlo": "sara"
+   }
+  },
+  {
+   "texto": "Adrienne se lastima la pierna, y tú ves al grupo romperse.",
+   "clave": "LA LESIÓN",
+   "escena": "cueva_agua dia | adrienne:parado:miedo@0.0, sara:caminar:miedo@-0.6 | | primer_plano>general",
+   "ve": {
+    "lastima": "adrienne",
+    "pierna": "adrienne"
+   }
+  },
+  {
+   "texto": "Pero James y Max chocan por el mando, y tú quedas en medio.",
+   "clave": "LA RUPTURA",
+   "escena": "cueva_agua dia | james:parado:enojo@0.5, max:parado:enojo@-0.5 | | lateral",
+   "ve": {
+    "chocan": "james",
+    "mando": "max",
+    "quedas": "max"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Max quiere mandar, y el grupo se separa en dos.",
+   "clave": "EL GRUPO",
+   "escena": "cueva_agua dia | max:hablar+senalar:enojo@0.6, james:caminar:neutral@-0.5~-0.3 | mazo@0.3+ | general>primer_plano",
+   "ve": {
+    "mandar": "max",
+    "separa": "james"
+   }
+  },
+  {
+   "texto": "Entonces aparece el tiburón, y el agua deja de ser segura.",
+   "clave": "EL TIBURÓN",
+   "escena": "cueva_agua dia | sara:parado:miedo@-0.3 | tiburon@0.4+, alarma@0.8+ | contrapicado",
+   "ve": {
+    "tiburón": "tiburon",
+    "aparece": "tiburon"
+   },
+   "momento": true,
+   "inserto": "mensaje TIBURÓN TORO"
+  },
+  {
+   "texto": "Hasta que te persigue entre rocas que se estrechan.",
+   "clave": "LA PERSECUCIÓN",
+   "escena": "cueva_agua dia | sara:correr:miedo@-0.6~-0.2 | tiburon@0.5, velocimetro@0.8+ | general",
+   "ve": {
+    "persigue": "tiburon",
+    "rocas": "tiburon"
+   },
+   "inserto": "pulso CORAZÓN ACELERADO"
+  },
+  {
+   "texto": "Nadie sabe qué hacer, pero tú sacas una bengala y la enciendes.",
+   "clave": "LA BENGALA",
+   "escena": "cueva_agua dia | sara:hablar+senalar:decidido@-0.9 | luces@0.4+ | general>primer_plano",
+   "ve": {
+    "bengala": "luces",
+    "sacas": "sara"
+   }
+  },
+  {
+   "texto": "El problema: la bengala lo hiere, y el tiburón se revuelve contra la roca.",
+   "clave": "LA HERIDA",
+   "escena": "cueva_agua dia | sara:parado:decidido@-0.4 | tiburon@0.4+, luces@0.5 | general",
+   "ve": {
+    "bengala": "luces",
+    "hiere": "tiburon",
+    "revuelve": "tiburon"
+   },
+   "inserto": "dato BENGALA"
+  },
+  {
+   "texto": "Y tú no puedes ver qué hará después, en el agua oscura.",
+   "clave": "LA DUDA",
+   "escena": "cueva_agua dia | james:parado:miedo@0.5, sara:parado:miedo@-0.4 | | general>primer_plano",
+   "ve": {
+    "oscura": "sara",
+    "ver": "james"
+   }
+  },
+  {
+   "texto": "Pero el techo cruje, y tú sientes el agua subir.",
+   "clave": "EL TECHO",
+   "escena": "cueva_agua dia | sara:correr:miedo@-0.6, adrienne:caminar:miedo@0.9~0.7 | | general temblor",
+   "ve": {
+    "techo": "sara",
+    "sientes": "sara"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Lo peor: el tiburón embiste la pared una y otra vez.",
+   "clave": "EL ATAQUE",
+   "escena": "cueva_agua dia | sara:parado:miedo@-0.4 | tiburon@0.5 | primer_plano>general temblor",
+   "ve": {
+    "embiste": "tiburon",
+    "pared": "tiburon"
+   },
+   "momento": true,
+   "estribillo": true
+  },
+  {
+   "texto": "Tú lo ves venir, y no hay tiempo para correr.",
+   "clave": "SIN TIEMPO",
+   "escena": "cueva_agua dia | sara:correr:miedo@-0.5~-0.2, adrienne:parado:miedo@1.1 | | general",
+   "ve": {
+    "correr": "sara",
+    "tiempo": "adrienne"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees que no hay salida, el techo empieza a ceder…",
+   "clave": "EL GIRO",
+   "escena": "cueva_agua dia | sara:parado:sorpresa@-0.3, james:parado:miedo@0.4 | | general temblor",
+   "ve": {
+    "crees": "sara",
+    "salida": "james",
+    "ceder": "james"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "Se trata de The Devil's Mouth.",
+   "clave": "SE",
+   "escena": "cueva_agua dia | sara:parado:neutral@-1.1, max:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿bajarías a esa cueva inundada?",
+   "clave": "SI",
+   "escena": "cueva_agua dia | sara:parado:neutral@-0.2, max:parado:miedo@0.6 | | medio",
+   "ve": {
+    "fueras": "sara",
+    "cueva": "max"
+   }
+  },
+  {
+   "texto": "Envíasela a quien le guste el terror.",
+   "clave": "ENVÍASELA",
+   "escena": "calle dia extras3 | max:hablar+senalar:feliz@-0.5, sara:parado:neutral@0.6 | | general",
+   "ve": {
+    "terror": "max",
+    "envíasela": "sara"
+   },
+   "compartir": true
+  }
+ ],
+ "explica": [
+  {
+   "frase": 6,
+   "idea": "quién manda en el grupo",
+   "elemento": "mazo",
+   "etapas": [
+    "el mazo aparece sobre la mesa de la cueva",
+    "el mazo cae y Max cree que ya manda"
+   ]
+  },
+  {
+   "frase": 7,
+   "idea": "el peligro llega",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma se enciende en la pared de la cueva",
+    "la alarma gira y avisa del tiburón"
+   ]
+  },
+  {
+   "frase": 8,
+   "idea": "la velocidad del tiburón",
+   "elemento": "velocimetro",
+   "etapas": [
+    "la aguja sube con el tiburón",
+    "la aguja llega al máximo mientras te persigue"
+   ]
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "tiburón y cueva inundada",
+   "obra": "en la película, la cueva se llena de agua y un tiburón toro aparece en el agua",
+   "elemento": "tiburon"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "el viaje a Tailandia",
+   "obra": "en la película, Sara paga el viaje de graduación de sus amigos",
+   "elemento": "sara"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "el grupo que baja más",
+   "obra": "en la película, uno del grupo insiste en bajar más allá de lo previsto",
+   "elemento": "max"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "la pierna lastimada",
+   "obra": "en la película, Adrienne se lastima la pierna durante la exploración",
+   "elemento": "adrienne"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "la pelea por el mando",
+   "obra": "en la película, James y Max chocan por el liderazgo de Max",
+   "elemento": "james"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "el liderazgo de Max",
+   "obra": "en la película, Max quiere mandar y el grupo se separa",
+   "elemento": "mazo"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "el tiburón que aparece",
+   "obra": "en la película, el tiburón toro aparece en la cueva inundada",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "la persecución",
+   "obra": "en la película, el tiburón persigue a los personajes entre las rocas",
+   "elemento": "velocimetro"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "la bengala",
+   "obra": "en la película, Sara usa una bengala para distraer al tiburón",
+   "elemento": "luces"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "la bengala que hiere",
+   "obra": "en la película, la bengala hiere al tiburón",
+   "elemento": "tiburon"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el agua oscura",
+   "obra": "en la película, el agua oscura de la cueva oculta lo que viene",
+   "elemento": "sara"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "el techo que cruje",
+   "obra": "en la película, el techo de la cueva cruje y el agua sube",
+   "elemento": "sara"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el ataque del tiburón",
+   "obra": "en la película, el tiburón embiste la pared una y otra vez",
+   "elemento": "tiburon"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el poco tiempo",
+   "obra": "en la película, los personajes no tienen tiempo para correr",
+   "elemento": "adrienne"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "la pregunta final",
+   "obra": "en la película, la cueva inundada es el lugar de la decisión final",
+   "elemento": "max"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "la salida que se cierra",
+   "obra": "en la película, el techo empieza a ceder cuando ya no hay salida",
+   "elemento": "james"
+  }
+ ]
+}

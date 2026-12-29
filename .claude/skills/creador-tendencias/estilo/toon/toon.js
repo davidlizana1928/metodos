@@ -953,6 +953,18 @@ const LUG = {
     const main = R(-800, PISO - 140, 2700, 1400, grad([[0, "#4a423a"], [1, "#221e1a"]])) + monton(-420, "#6a8a4a") + monton(1500, "#8a5a7a");
     return { far, mid, main, fore: nieve(r, 30, 900) + luz(540, 700, 500, "#cfe0ff", 0.25) };
   },
+  // cueva inundada: roca oscura con rayos de linterna que bajan del techo y agua verde azulada en el suelo; sin cielo
+  cueva_agua(op, P, r) {
+    const far = R(-800, -500, 2700, 3100, grad([[0, "#123e4c"], [1, "#1f5e6c"]]))
+      + Array.from({ length: 8 }, (_, i) => luz(-500 + i * 330, 260 + (i % 3) * 90, 150 + (i % 2) * 40, "#9fe6ff", 0.22)).join("");
+    let mid = Pa("M-800,-500 L1900,-500 L1900,1500 L1500,1100 Q1300,700 900,640 Q540,600 300,760 Q-100,640 -360,900 L-800,1200Z", "#34434b", ol(10));
+    for (let i = 0; i < 24; i++) mid += El(-800 + r() * 2700, -500 + r() * 1400, 30 + r() * 60, 40 + r() * 90, "#10171b", 'opacity=".75"');
+    mid += Array.from({ length: 9 }, (_, i) => Pa(`M${-600 + i * 300},-500 L${-500 + i * 300},-500 L${-540 + i * 300},${-80 - (i % 3) * 110}Z`, "#2b363d", ol(5))).join("");
+    const agua = R(-800, PISO - 300, 2700, 1700, grad([[0, "#3d9aa6"], [1, "#0f4550"]]))
+      + Li(-800, PISO - 300, 1900, PISO - 300, "#9fe6ff", 6, 'opacity=".5"');
+    const olas = Array.from({ length: 5 }, (_, i) => Pa(`M${-200 + i * 380},${PISO - 300} q 60,-30 120,0 t 120,0`, "none", 'stroke="#c8f4ff" stroke-width="6" opacity=".35"')).join("");
+    return { far, mid, main: agua + olas, fore: luz(420, 200, 460, "#ffe9b0", 0.22) + luz(1100, 260, 380, "#9fe6ff", 0.18) };
+  },
   monumento(op, P, r) {
     // explanada con el gran obelisco blanco: ventanitas del mirador arriba, anillo de banderas a rayas y una cúpula a lo lejos
     const n = op.noche, piedra = n ? "#b8b4ac" : "#ece6da";
@@ -1196,6 +1208,8 @@ const bomba = (x, y, k) => G(`translate(${x},${y}) scale(${k})`, luz(0, 0, 170, 
 const busMini = (k, giro = 0) => G(`scale(${k}) rotate(${giro})`, R(-430, -350, 860, 300, "#e8ecee", `rx="40" ${ol(9)}`) + R(-426, -150, 852, 44, "#2f6ac0") + R(-426, -98, 852, 16, "#ff8a2a") + [-390, -240, -90, 60].map((x, i) => R(x, -310, 130, 124, "#9fd4ee", `rx="14" ${ol(6)}`) + Ci(x + 65, -226, 34, ["#c88a62", "#f0c8a4", "#8a5a3a", "#e8b890"][i], ol(5)) + Pa(`M${x + 30},-232 Q${x + 65},-292 ${x + 100},-232 Q${x + 65},-250 ${x + 30},-232Z`, ["#2a1a16", "#c8b89a", "#1a1210", "#a85a2e"][i], ol(4)) + Ci(x + 65, -212, 8, "#4a1418")).join("") + Pa("M220,-310 L392,-310 Q424,-300 426,-190 L220,-190Z", "#9fd4ee", ol(6)) + Ci(320, -232, 40, "#f2c8a6", ol(5)) + Pa("M276,-226 Q278,-300 322,-294 Q366,-292 362,-228 Q344,-262 314,-262 Q290,-258 290,-200 L278,-190Z", "#4a2c1e", ol(4)) + Ci(332, -232, 5, OL) + Ci(348, -232, 5, OL) + El(338, -212, 8, 10, "#4a1418") + R(404, -110, 26, 30, "#fff4b0", ol(4)) + rueda(-270, -40, 62) + rueda(270, -40, 62) + bomba(0, -22, 0.6));
 const POLI = { tipo: "hombre", pelo: "corto", colorPelo: "#1a1412", piel: "#efc6a2", ropa: "#ffffff", chaleco: "#2c3a5a", placa: true, pantalon: "#4a4438", zapatos: "#1a1a1e" };
 const PROPS = {
+  // tiburón toro bajo el agua: aleta dorsal, cola y ojo; queda quieto en el agua
+  tiburon: { capa: "main", f: (x) => G(`translate(${x},${PISO - 150})`, Pa("M-300,0 Q-150,-110 40,-60 L210,-200 L190,-40 L300,70 L200,20 Q40,90 -120,50 Q-240,40 -300,0Z", "#7a8a94", ol(8)) + Pa("M-80,-60 L-20,-170 L40,-60Z", "#7a8a94", ol(7)) + Ci(-190, -10, 14, "#15191c") + Ci(-188, -14, 4, "#ffffff")) },
   // ── el anillo que rebobina 57 segundos ──
   // anillo gigante: un dedo toca la piedra, sale la onda y el reloj retrocede
   anillo: { capa: "main", f: () => "", sobre: (x, P, r, e) => { const y = 850, onda = [0, 1, 2].map((i) => paso(0.34 + i * 0.07, 0.62 + i * 0.07, [0, 0, 0, 0.3, 1], [0, 0, 0, 3 + i * 0.8, 0], Ci(x, y - 118, 100, "none", 'stroke="#5ae0ff" stroke-width="16"'), x, y - 118)).join("");

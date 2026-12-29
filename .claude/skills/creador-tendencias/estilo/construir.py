@@ -188,7 +188,7 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "selva", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano",
+           "muralla", "pista", "boveda", "villa", "cueva", "cueva_agua", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano",
            "pasillo", "oficina", "sala_juntas", "sala_castigo",
            "barrio_pastel", "bano_pastel", "cuarto_pastel", "casa_modelo", "boda", "cabina_camion",
            "casa_nevada", "cielo_navidad", "taller_polo", "jugueteria", "juzgado", "bano_casa",
@@ -196,7 +196,7 @@ LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatori
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar", "bajar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
-PROPS = {"proyector", "tablero_juego", "dado_cae", "ficha_avanza", "mono_selva", "mosquitos", "rinoceronte", "enredadera_crece", "dados", "guante", "pulsera_gato","casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
+PROPS = {"proyector", "tiburon", "tablero_juego", "dado_cae", "ficha_avanza", "mono_selva", "mosquitos", "rinoceronte", "enredadera_crece", "dados", "guante", "pulsera_gato","casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "pelota", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
          "agujero_gusano", "ola", "maleta", "bomba_maleta", "pistola", "puerta_roja", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora", "maquina_tiempo", "maquina_88", "torre_reloj", "cara_arcilla", "jeringa",
@@ -737,6 +737,7 @@ LUGAR_REGLAS = [
     (r"\blagos?\b|lagunas?\b|campamento", ("lago",), (), "el lago o el campamento (lugar lago)"),
     (r"\bgranja\b|\bprado\b|pradera|pastizal|\bpasto\b|colinas?\b|campiña", ("prado",), ("maizal",), "el prado (lugar prado) o el cultivo (maizal)"),
     (r"\bparques?\b|\bplaza de juegos", ("prado", "calle"), (), "el parque (prado con pasto y árboles, o calle)"),
+    (r"cueva inundada|cueva.*agua|bajo el agua|cueva submarina", ("cueva_agua",), (), "la cueva inundada (lugar cueva_agua)"),
     (r"\bcueva\b|monta[ñn]a|\bcima\b", ("cueva",), (), "la cueva de la montaña (lugar cueva)"),
     (r"monumento|obelisco|washington", ("monumento",), (), "el monumento (lugar monumento: el gran obelisco)"),
     (r"\bferry\b|transbordador", ("ferry",), (), "el ferry (lugar ferry)"),
@@ -835,7 +836,7 @@ REGLAS = [
 # Objetos que el motor todavía no dibuja: si la voz los nombra, se dibujan en toon.js (PROPS) antes de seguir,
 # salvo que un inserto los muestre (una carta como mensaje o documento, una foto).
 SIN_OBJETO = (r"cuchillo|corona|diamante|\bjoyas?\b|guitarra|micr[oó]fono|\bpiano\b|\bmotos?\b|helic[oó]ptero"
-              r"|caballo|tibur[oó]n|dinosaurio|\bcarta\b|\bvelas?\b|\bespada|escopeta|rifle|jeringa|\bp[ií]ldora")
+              r"|caballo|dinosaurio|\bcarta\b|\bvelas?\b|\bespada|escopeta|rifle|jeringa|\bp[ií]ldora")
 
 
 def _norm(t):

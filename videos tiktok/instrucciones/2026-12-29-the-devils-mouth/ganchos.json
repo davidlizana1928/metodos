@@ -1,0 +1,141 @@
+{
+ "ganador": {
+  "gancho": "Tú y 4 amigos bajan a una cueva inundada, y un tiburón toro cierra la salida.",
+  "ingles": "You and 4 friends dive into a flooded cave, and a bull shark closes the way out.",
+  "forma": "cifra",
+  "puntaje": 55,
+  "puntaje_base": 45,
+  "banda": "WEAK",
+  "formula": "Unclassified",
+  "puntaje_es": 39,
+  "propiedades": {
+   "SPECIFICITY": 56,
+   "ADDRESS": 76,
+   "STAKES": 36,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Tú y 4 amigos bajan a una cueva inundada, y un tiburón toro cierra la salida.",
+   "ingles": "You and 4 friends dive into a flooded cave, and a bull shark closes the way out.",
+   "forma": "cifra",
+   "puntaje": 55,
+   "puntaje_base": 45,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 76,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "5 amigos, 1 cueva inundada y un tiburón toro que no deja salir.",
+   "ingles": "5 friends, 1 flooded cave and a bull shark that won't let anyone out.",
+   "forma": "cifra",
+   "puntaje": 51,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "5 amigos bajan a una cueva inundada de Tailandia, y un tiburón toro les cierra la salida.",
+   "ingles": "5 friends dive into a flooded Thai cave, and a bull shark cuts off the way out.",
+   "forma": "cifra",
+   "puntaje": 49,
+   "puntaje_base": 39,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 62,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un tiburón toro en una cueva de Tailandia: 5 amigos, una sola salida.",
+   "ingles": "A bull shark in a Thai cave: 5 friends, one way out.",
+   "forma": "cifra",
+   "puntaje": 49,
+   "puntaje_base": 39,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 62,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que bajas a una cueva inundada y, en el agua, algo te está esperando.",
+   "ingles": "Imagine you dive into a flooded cave, and something in the water is waiting for you.",
+   "forma": "imagina",
+   "puntaje": 46,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Bajarías a una cueva inundada si sabes que hay un tiburón?",
+   "ingles": "Would you dive into a flooded cave if you knew there was a shark?",
+   "forma": "pregunta",
+   "puntaje": 44,
+   "puntaje_base": 44,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un tiburón toro bloquea la única salida de una cueva inundada.",
+   "ingles": "A bull shark blocks the only way out of a flooded cave.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "The Superlative",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}
