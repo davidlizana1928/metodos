@@ -1,0 +1,595 @@
+{
+ "titulo": "Above the Below",
+ "anio": "2026",
+ "tipo": "pelicula",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#0b1e2e",
+  "b": "#e8f2f8",
+  "acento": "#f0a040"
+ },
+ "reparto": {
+  "jackson": "hombre pelo=corto colorPelo=#2a1a10 barba chaleco=#e07020 pantalon=#3a4a5a zapatos=#111",
+  "brooks": "mujer pelo=largo colorPelo=#6a3a20 chaleco=#2a6a9a lentes pantalon=#2a3a4a zapatos=#111",
+  "rhodes": "hombre pelo=corto colorPelo=#c8b070 chaleco=#e07020 pantalon=#3a4a5a zapatos=#111"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la cápsula"
+  },
+  {
+   "desde": 4,
+   "nombre": "el agua sube"
+  },
+  {
+   "desde": 9,
+   "nombre": "la señal rota"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la reseña no marca un reloj en pantalla; el oxígeno se nombra en la voz"
+ },
+ "firma": {
+  "paleta": "azul profundo del mar con luz de emergencia roja dentro de la cápsula",
+  "lugares": [
+   "nave",
+   "cueva_agua",
+   "espacio"
+  ],
+  "personajes": [
+   "jackson",
+   "brooks",
+   "rhodes"
+  ],
+  "objetos": [
+   "capsula",
+   "tiburon",
+   "alarma"
+  ],
+  "icono": {
+   "objeto": "capsula",
+   "frases": [
+    1,
+    4,
+    12
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la cápsula bajo el agua"
+   },
+   {
+    "frase": 9,
+    "momento": "el tiburón en el agua"
+   },
+   {
+    "frase": 13,
+    "momento": "la señal interna"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "la cápsula que se hunde y el agua que sube"
+   },
+   {
+    "frases": [
+     12,
+     13
+    ],
+    "momento": "el rescate del novato y la señal interna"
+   }
+  ],
+  "tema": "la decisión bajo presión: quién arriesga todo para salvar a los demás",
+  "spoilers": [
+   "el final de la señal en la superficie",
+   "quién llega primero a la superficie",
+   "el rescate posterior"
+  ],
+  "tratamiento": {
+   "genero": [
+    "suspenso"
+   ],
+   "tono": "supervivencia en un espacio cerrado: planos cercanos en la discusión, temblor en los golpes, luz de emergencia",
+   "gancho": "curiosidad",
+   "por_que": "tres personas, una cápsula y un océano: el peligro se entiende en un segundo"
+  },
+  "ambiente": {
+   "nave": {
+    "luz": "luz roja de emergencia dentro de la cápsula, metal y paneles",
+    "clima": "interior cerrado y húmedo",
+    "color": "rojo y gris metálico"
+   },
+   "cueva_agua": {
+    "luz": "luz azul oscura bajo el agua, con partículas",
+    "clima": "agua fría y profunda",
+    "color": "azul profundo y verde oscuro"
+   },
+   "espacio": {
+    "luz": "negro con estrellas y la luz de la reentrada",
+    "clima": "vacío",
+    "color": "negro y azul"
+   }
+  },
+  "caracterizacion": {
+   "jackson": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "chaleco naranja, barba, pelo corto; igual en la nave y bajo el agua"
+   },
+   "brooks": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "chaleco azul, lentes, pelo largo recogido; igual en toda la nave"
+   },
+   "rhodes": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "chaleco naranja, pelo corto rubio; igual en la nave"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: tres astronautas vuelven a la Tierra tras seis meses en el espacio; la nave pierde el rumbo en la reentrada y se hunde en el océano, cortados del control.",
+    "Acto 2: adentro, el agua sube y el oxígeno se acaba. El novato se rompe la pierna. El piloto y la ingeniera discuten; ella nada hacia la superficie y un tiburón le quita el tanque de oxígeno. La señal de rescate está rota y nadie sabe dónde están. El novato pierde el conocimiento; ellos vuelven y le dan oxígeno, y ella activa la señal interna.",
+    "Acto 3 (uso interno, nunca en la voz): la señal interna llega a la superficie y señala su posición; no se muestra el rescate ni lo que pasa después."
+   ],
+   "hitos": [
+    {
+     "hito": "tres astronautas vuelven a la Tierra tras seis meses en el espacio",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "la nave pierde el rumbo en la reentrada",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "la cápsula se hunde en el océano y pierden contacto",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "el agua entra y el oxígeno se acaba",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el novato se rompe la pierna al caer",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "el piloto quiere actuar y ella sigue el protocolo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "ella nada hacia la superficie para pedir ayuda",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "un tiburón le quita a ella su tanque de oxígeno",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "la señal de rescate está rota y nadie sabe dónde están",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "el novato pierde el conocimiento bajo el agua y ellos le dan oxígeno",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "ella activa la señal interna",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "la señal interna llega a la superficie",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el rescate posterior",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "quién llega primero a la superficie",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "jackson": "Idris Elba en el papel de Jackson: el piloto, impulsivo, que choca con el protocolo. Sin nombre en la voz.",
+    "brooks": "Caitlin FitzGerald en el papel de Brooks: estricta con el protocolo, nada a la superficie. Sin nombre en la voz.",
+    "rhodes": "Hero Fiennes Tiffin en el papel de Rhodes: el novato ingeniero; se rompe la pierna. Sin nombre en la voz."
+   },
+   "palabras_spoiler": [
+    "Jackson",
+    "Brooks",
+    "Rhodes",
+    "Idris",
+    "Elba",
+    "Caitlin",
+    "Hero",
+    "Fiennes",
+    "rescate"
+   ],
+   "fuentes": [
+    "Wikipedia (en), «Above the Below»: película de supervivencia de 2026, dirigida por Idris Elba y Martin Owen; tres astronautas atrapados en su cápsula que se hunde en el océano; reparto. Leída el 8-12-2026.",
+    "The Review Geek, «Above the Below (2026) Recap & Ending Explained» (8-12-2026): tras 6 meses en el espacio; meteoritos destruyen la estación; escape por la cápsula; caen al mar; el piloto impulsivo y la estricta chocan; el novato se rompe la pierna; un tiburón quita el oxígeno; la señal rota; la señal interna llega a la superficie.",
+    "Nota: The Review Geek menciona una tormenta de meteoritos; no lo confirmamos con otra fuente y no entra en la voz."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "1 cápsula, 3 astronautas y un océano que se traga el aire.",
+   "clave": "LA CÁPSULA",
+   "escena": "cueva_agua noche | jackson:parado:miedo@-0.6, brooks:parado:miedo@0.2, rhodes:parado:neutral@0.9 | capsula@0.4+ | general>primer_plano",
+   "ve": {
+    "astronautas": "brooks",
+    "océano": "capsula"
+   }
+  },
+  {
+   "texto": "Ellos llevan 6 meses en el espacio, pero hoy vuelven a la Tierra.",
+   "clave": "EL REGRESO",
+   "escena": "espacio dia | jackson:caminar:decidido@-0.9~-0.3, brooks:parado:neutral@1.0 | capsula@0.2+, tierra@0.7+ | general",
+   "ve": {
+    "espacio": "capsula",
+    "Tierra": "jackson",
+    "meses": "capsula"
+   }
+  },
+  {
+   "texto": "Tú ves cómo la nave pierde el rumbo en la reentrada, y nadie sabe qué pasará.",
+   "clave": "EL RUMBO",
+   "escena": "espacio noche | jackson:parado:miedo@-0.4, brooks:parado:miedo@0.6 | capsula@0.2+ | lateral temblor",
+   "ve": {
+    "nave": "capsula",
+    "rumbo": "jackson",
+    "pierde": "capsula"
+   }
+  },
+  {
+   "texto": "Pero la cápsula se hunde, y el aire puede acabarse antes de llegar a la superficie.",
+   "clave": "EL HUNDIMIENTO",
+   "escena": "nave noche | jackson:caminar:miedo@-1.3~-0.3, rhodes:parado:miedo@0.8 | alarma@0.5+ | primer_plano>general",
+   "ve": {
+    "cápsula": "alarma",
+    "aire": "jackson",
+    "hunde": "alarma"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Adentro, el agua sube y el oxígeno se acaba.",
+   "clave": "EL AGUA",
+   "escena": "cueva_agua noche | jackson:parado:miedo@-0.4, brooks:caminar:neutral@0.5~0.2 | | medio",
+   "ve": {
+    "agua": "brooks",
+    "oxígeno": "jackson"
+   }
+  },
+  {
+   "texto": "Tú ves al novato caer y romperse la pierna.",
+   "clave": "LA PIERNA",
+   "escena": "nave noche | rhodes:caminar:triste@0.4~0.2, jackson:parado:miedo@-0.5 | alarma@0.6+ | picado",
+   "ve": {
+    "novato": "rhodes",
+    "pierna": "rhodes"
+   }
+  },
+  {
+   "texto": "El piloto quiere actuar, pero ella sigue el protocolo.",
+   "clave": "EL PROTOCOLO",
+   "escena": "nave noche | jackson:hablar+senalar:enojo@-0.6, brooks:hablar:neutral@0.6 | | medio",
+   "ve": {
+    "piloto": "jackson",
+    "protocolo": "brooks"
+   }
+  },
+  {
+   "texto": "Por eso, ella decide nadar hasta la superficie para pedir ayuda.",
+   "clave": "NADAR",
+   "escena": "cueva_agua noche | brooks:caminar:decidido@-0.3~0.8, jackson:parado:miedo@-0.7 | | lateral",
+   "ve": {
+    "nadar": "brooks",
+    "ayuda": "brooks"
+   }
+  },
+  {
+   "texto": "Pero en el agua aparece un tiburón, y tú ves cómo ella pierde su tanque.",
+   "clave": "EL TIBURÓN",
+   "escena": "cueva_agua noche | brooks:caminar:miedo@0.2~0.8 | tiburon@0.8+ | general>primer_plano",
+   "ve": {
+    "tiburón": "tiburon",
+    "tanque": "brooks",
+    "aparece": "tiburon"
+   }
+  },
+  {
+   "texto": "Lo peor: tú ves la señal rota, y nadie sabe dónde están.",
+   "clave": "LA SEÑAL",
+   "escena": "cueva_agua noche | brooks:parado:miedo@0.3, jackson:parado:miedo@-0.5 | holograma@0.8+ | primer_plano",
+   "ve": {
+    "señal": "jackson",
+    "dónde": "brooks"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Entonces el novato pierde el conocimiento bajo el agua.",
+   "clave": "EL DESMAYO",
+   "escena": "cueva_agua noche | rhodes:parado:miedo@0.5 | | medio",
+   "ve": {
+    "novato": "rhodes",
+    "agua": "rhodes"
+   }
+  },
+  {
+   "texto": "Pero el piloto y ella llegan a tiempo y le dan oxígeno.",
+   "clave": "EL OXÍGENO",
+   "escena": "cueva_agua noche | jackson:caminar:decidido@-1.3~-0.2, brooks:caminar:decidido@1.3~0.4 | | general>primer_plano",
+   "ve": {
+    "llegan": "jackson",
+    "oxígeno": "brooks"
+   }
+  },
+  {
+   "texto": "Ella activa la señal interna para llegar a la superficie.",
+   "clave": "LA SUPERFICIE",
+   "escena": "nave dia | brooks:hablar+senalar:decidido@0.2, jackson:caminar:neutral@-1.3~-0.6 | alarma@0.5+ | primer_plano",
+   "ve": {
+    "activa": "brooks",
+    "superficie": "alarma"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees que todo acabó, la señal llega arriba…",
+   "clave": null,
+   "escena": "espacio noche | brooks:parado:sorpresa@0.2, jackson:caminar:sorpresa@-1.3~-0.5 | capsula@0.4 | general temblor",
+   "ve": {
+    "señal": "capsula",
+    "llega": "jackson"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "Se trata de Above the Below.",
+   "clave": null,
+   "escena": "dormitorio dia | jackson:parado:neutral@-1.1, brooks:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿te quedarías en el océano?",
+   "clave": "EL DILEMA",
+   "escena": "cueva_agua noche | jackson:parado:miedo@-0.5, brooks:parado:miedo@0.5 | capsula@0.6 | lateral",
+   "ve": {
+    "océano": "capsula",
+    "quedarías": "jackson"
+   }
+  },
+  {
+   "texto": "Envíasela a quien ame sobrevivir.",
+   "clave": null,
+   "escena": "cueva_agua dia extras3 | jackson:caminar:feliz@-0.4, brooks:parado:feliz@0.6 | | general",
+   "ve": {
+    "ame": "brooks",
+    "sobrevivir": "jackson"
+   },
+   "compartir": true
+  }
+ ],
+ "explica": [
+  {
+   "frase": 10,
+   "idea": "la señal de rescate que se corta",
+   "elemento": "holograma",
+   "etapas": [
+    "aparece la señal en la pantalla",
+    "la señal se corta"
+   ]
+  },
+  {
+   "frase": 4,
+   "idea": "la cápsula que se hunde",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma se enciende",
+    "la alarma suena y la cápsula cae"
+   ]
+  },
+  {
+   "frase": 13,
+   "idea": "la señal interna que se activa",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma se enciende",
+    "la señal interna se activa"
+   ]
+  },
+  {
+   "frase": 1,
+   "idea": "la cápsula bajo el agua",
+   "elemento": "capsula",
+   "etapas": [
+    "la cápsula aparece",
+    "la cápsula se hunde"
+   ]
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "la cápsula bajo el agua",
+   "obra": "la cápsula y el océano",
+   "elemento": "capsula"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "el regreso",
+   "obra": "seis meses en el espacio y el regreso a la Tierra",
+   "elemento": "capsula"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "la reentrada",
+   "obra": "la nave pierde el rumbo en la reentrada",
+   "elemento": "capsula"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "la cápsula que se hunde",
+   "obra": "la cápsula se hunde en el océano",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "el agua que sube",
+   "obra": "el agua entra en la nave",
+   "elemento": "brooks"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "la pierna del novato",
+   "obra": "el novato se rompe la pierna",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "la discusión",
+   "obra": "el piloto quiere actuar y ella sigue el protocolo",
+   "elemento": "jackson"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "nadar a la superficie",
+   "obra": "ella nada hacia la superficie",
+   "elemento": "brooks"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "el tiburón",
+   "obra": "un tiburón le quita el tanque de oxígeno",
+   "elemento": "tiburon"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "la señal rota",
+   "obra": "la señal de rescate está rota",
+   "elemento": "jackson"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el desmayo",
+   "obra": "el novato pierde el conocimiento",
+   "elemento": "rhodes"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "el oxígeno",
+   "obra": "le dan oxígeno al novato",
+   "elemento": "brooks"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "la señal interna",
+   "obra": "ella activa la señal interna",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "la señal que llega arriba",
+   "obra": "la señal llega a la superficie",
+   "elemento": "capsula"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "el dilema",
+   "obra": "en la película, la tripulación debe decidir quién sube a la superficie y quién se queda",
+   "elemento": "capsula"
+  }
+ ]
+}
