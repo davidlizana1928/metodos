@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "1 carta, 1 noche de Halloween y un secreto.",
+  "ingles": "1 letter, 1 Halloween night and one secret.",
+  "forma": "cifra",
+  "puntaje": 51,
+  "puntaje_base": 41,
+  "banda": "WEAK",
+  "formula": "The List",
+  "puntaje_es": 42,
+  "propiedades": {
+   "SPECIFICITY": 84,
+   "ADDRESS": 26,
+   "STAKES": 36,
+   "CURIOSITY": 24,
+   "BREVITY": 89
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "1 carta, 1 noche de Halloween y un secreto.",
+   "ingles": "1 letter, 1 Halloween night and one secret.",
+   "forma": "cifra",
+   "puntaje": 51,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 42,
+   "propiedades": {
+    "SPECIFICITY": 84,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 89
+   }
+  },
+  {
+   "gancho": "¿Qué harías si descubres que eres mago el día de tu cumpleaños?",
+   "ingles": "What would you do if you found out you're a wizard on your birthday?",
+   "forma": "pregunta",
+   "puntaje": 47,
+   "puntaje_base": 47,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 59,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un niño descubre que es mago, y nadie se lo había dicho.",
+   "ingles": "A boy finds out he's a wizard, and nobody had told him.",
+   "forma": "cifra",
+   "puntaje": 46,
+   "puntaje_base": 36,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Una serpiente, un vidrio que desaparece y un niño que no entiende nada.",
+   "ingles": "A snake, a glass that disappears and a boy who understands nothing.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que una carta llega y te dice que eres mago.",
+   "ingles": "Imagine a letter arrives and tells you you're a wizard.",
+   "forma": "imagina",
+   "puntaje": 42,
+   "puntaje_base": 38,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 66,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}

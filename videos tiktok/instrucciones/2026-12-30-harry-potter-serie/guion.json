@@ -1,0 +1,601 @@
+{
+ "titulo": "Harry Potter",
+ "anio": "2026",
+ "tipo": "serie",
+ "animo": "misterio",
+ "paleta": {
+  "a": "#1a1d2e",
+  "b": "#f2e6c9",
+  "acento": "#f0c040"
+ },
+ "reparto": {
+  "nino": "nino pelo=corto colorPelo=#1a1412 lentes ropa=#4a3a2a saco=#5a3a20 pantalon=#2a2a2a zapatos=#111",
+  "primo": "nino pelo=corto colorPelo=#d0b070 ropa=#2a4a7a saco=#2a4a7a corbata=#8a1a1a pantalon=#2a4a7a zapatos=#111",
+  "familiar": "hombre pelo=corto colorPelo=#6a6a6a chaleco=#5a5a5a ropa=#5a5a5a pantalon=#2a2a2a zapatos=#111",
+  "gigante": "hombre ficticio pelo=largo colorPelo=#3a2a1a barba capa=#5a3a20 botas=#3a2a1a cinturon=#2a1a0a panuelo=#7a4a2a ropa=#5a3a20 pantalon=#2a2a2a"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la carta"
+  },
+  {
+   "desde": 9,
+   "nombre": "lo peor"
+  },
+  {
+   "desde": 15,
+   "nombre": "la pregunta"
+  }
+ ],
+ "plazo": {
+  "ninguno": "el capítulo no marca un reloj dentro de la reseña"
+ },
+ "firma": {
+  "paleta": "noche azul con luces cálidas en el interior, y calle de tiendas con colores vivos",
+  "lugares": [
+   "sala",
+   "dormitorio",
+   "calle"
+  ],
+  "personajes": [
+   "nino",
+   "primo",
+   "familiar",
+   "gigante"
+  ],
+  "objetos": [
+   "serpientes",
+   "memoria_partida",
+   "espejo",
+   "alarma"
+  ],
+  "icono": {
+   "objeto": "serpientes",
+   "frases": [
+    1,
+    5,
+    6
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 2,
+    "momento": "la noche de Halloween en que mueren los padres"
+   },
+   {
+    "frase": 6,
+    "momento": "la serpiente y el vidrio que desaparece"
+   },
+   {
+    "frase": 11,
+    "momento": "la calle de tiendas"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     2,
+     3
+    ],
+    "momento": "la noche de Halloween y la familia que lo cría"
+   },
+   {
+    "frases": [
+     11,
+     12
+    ],
+    "momento": "la calle de tiendas y el hombre enorme en el cumpleaños"
+   }
+  ],
+  "tema": "la identidad: quién es uno cuando descubre un mundo que no conocía",
+  "spoilers": [
+   "quién mató a los padres",
+   "la selección en la casa de Hogwarts",
+   "el resto de la temporada"
+  ],
+  "tratamiento": {
+   "genero": [
+    "misterio"
+   ],
+   "tono": "fantasía de misterio: planos cercanos cuando el niño descubre algo, luz nocturna en la casa y temblor en el giro",
+   "gancho": "curiosidad",
+   "por_que": "una carta y una noche de Halloween, con un secreto que se entiende en un segundo"
+  },
+  "ambiente": {
+   "sala": {
+    "luz": "luz cálida de lámparas en una casa común; de noche, sombras",
+    "clima": "interior cerrado, cálido",
+    "color": "beige y marrón"
+   },
+   "dormitorio": {
+    "luz": "luz tenue de noche y de día por la ventana",
+    "clima": "interior silencioso",
+    "color": "azul y crema"
+   },
+   "calle": {
+    "luz": "día con cielo claro y vitrinas con luces",
+    "clima": "templado",
+    "color": "colores vivos y verde"
+   }
+  },
+  "caracterizacion": {
+   "nino": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "lentes redondos, pelo desordenado oscuro, chaqueta marrón; igual en la casa y en la calle"
+   },
+   "primo": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "pelo rubio corto, ropa azul; igual en toda la casa"
+   },
+   "familiar": {
+    "ambiente": "sala",
+    "rasgos_en_escena": "chaleco gris y pantalón oscuro; igual en toda la casa"
+   },
+   "gigante": {
+    "ambiente": "calle",
+    "rasgos_en_escena": "barba, chaleco marrón, saco de piel y botas gruesas; igual en la calle"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: la serie empieza la noche de Halloween en que mueren los padres del protagonista. Después, el capítulo sigue su vida con una familia que lo cría, en un día común.",
+    "Acto 2: en el zoológico un día, el protagonista habla con una serpiente y el vidrio que separaba al primo desaparece. Nadie entiende cómo pasó. Luego llega una carta con su nombre y su vida cambia. Un hombre enorme lo lleva a una calle de tiendas en su cumpleaños.",
+    "Acto 3 (uso interno, nunca en la voz): el primer episodio termina con la calle de tiendas y la pregunta de quién mató a sus padres abierta. El segundo episodio sigue en la calle y lleva al Hogwarts Express y a la ceremonia de selección."
+   ],
+   "hitos": [
+    {
+     "hito": "la serie empieza la noche de Halloween en que mueren los padres",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "el protagonista vive con una familia que lo cría",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "habla con una serpiente y el vidrio desaparece entre ella y su primo",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "llega una carta con su nombre",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "un hombre enorme lo acompaña de compras en su cumpleaños en una calle de tiendas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11,
+      12
+     ]
+    },
+    {
+     "hito": "la pregunta de quién mató a sus padres sigue abierta",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "algo más grande aparece al final del capítulo",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      16
+     ]
+    },
+    {
+     "hito": "quién mató a los padres",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la selección en la casa de Hogwarts",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "nino": "Harry Potter: el protagonista; vive con su familia de crianza, habla con una serpiente y recibe una carta. Sin nombre en la voz.",
+    "primo": "Dudley: primo del protagonista; está en la sala cuando desaparece el vidrio. Sin nombre en la voz.",
+    "familiar": "la familia que lo cría (los Dursley): sin nombre en la voz.",
+    "gigante": "Hagrid: acompaña al protagonista de compras en su cumpleaños. Sin nombre en la voz; se describe por rasgos de firma."
+   },
+   "palabras_spoiler": [
+    "Voldemort",
+    "Hogwarts",
+    "Dudley",
+    "Hagrid",
+    "Dursley",
+    "Hedwig",
+    "sobrevive",
+    "final"
+   ],
+   "fuentes": [
+    "TVLine, recap del episodio 1 (Harry Potter, serie HBO): temporada 1 con 8 episodios, estreno en Navidad de 2026; el episodio arranca la noche en que mueren los padres; vida con los Dursley; visita al zoológico; la serpiente y el vidrio; aprende que es mago. Extracto de búsqueda.",
+    "Harry Potter (sitio oficial), recap del episodio 1 «The Boy Who Lived»: zoológico, serpiente, Diagon Alley. Extracto de búsqueda.",
+    "TVLine, recap del episodio 2: el episodio empieza donde termina el 1, en Diagon Alley, con Harry y Hagrid de compras en su cumpleaños; Hogwarts Express y ceremonia de selección. Extracto de búsqueda.",
+    "Cinemaholic, recap de los episodios 1 y 2: la carta de Hogwarts tras el episodio del teléfono público. Extracto de búsqueda.",
+    "No confirmado y fuera de la voz: la edad exacta (11 años) y la aparición de Hedwig; las fuentes no lo dijeron."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "1 carta, 1 noche de Halloween y un secreto.",
+   "clave": "UNA CARTA",
+   "escena": "sala noche | nino:parado:miedo@-0.4 | serpientes@0.8+, carta@0.2+ | general>primer_plano",
+   "ve": {
+    "carta": "carta",
+    "secreto": "nino"
+   },
+   "inserto": "mensaje CARTA CON SU NOMBRE"
+  },
+  {
+   "texto": "La serie empieza esa noche, cuando sus padres son asesinados.",
+   "clave": "LA NOCHE",
+   "escena": "dormitorio noche | nino:caminar:miedo@-0.5~-0.1 | memoria_partida@0.5+ | general>primer_plano",
+   "ve": {
+    "noche": "memoria_partida",
+    "padres": "nino"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Después, tú ves a un niño que vive con su familia.",
+   "clave": "LA FAMILIA",
+   "escena": "sala dia | familiar:caminar:neutral@0.6~0.3, nino:parado:neutral@-0.4 | | lateral",
+   "ve": {
+    "vive": "familiar",
+    "familia": "familiar",
+    "niño": "nino"
+   }
+  },
+  {
+   "texto": "Su día parece igual a los demás, y tú lo sabes.",
+   "clave": "EL DÍA",
+   "escena": "sala dia | nino:caminar:neutral@-1.3~-0.3, primo:parado:feliz@0.8 | calendario@0.7+ | medio",
+   "ve": {
+    "día": "nino",
+    "sabes": "nino"
+   }
+  },
+  {
+   "texto": "Y la casa guarda un silencio que nadie rompe.",
+   "clave": "EL SILENCIO",
+   "escena": "sala dia | nino:parado:neutral@-0.4, familiar:parado:neutral@0.7 | serpientes@0.3+ | lateral temblor",
+   "ve": {
+    "silencio": "familiar",
+    "nadie": "nino"
+   }
+  },
+  {
+   "texto": "Frente a una serpiente, tú ves desaparecer el vidrio que la separa de tu primo.",
+   "clave": "LA SERPIENTE",
+   "escena": "sala dia | nino:parado:sorpresa@-0.5, primo:caminar:miedo@0.6~0.3 | serpientes@0.5+ | primer_plano>general",
+   "ve": {
+    "serpiente": "serpientes",
+    "vidrio": "serpientes",
+    "primo": "primo"
+   }
+  },
+  {
+   "texto": "Nadie entiende cómo pasó, y tú tampoco.",
+   "clave": "EL REFLEJO",
+   "escena": "sala dia | nino:parado:sorpresa@-0.4 | espejo@0.6+ | medio",
+   "ve": {
+    "entiende": "nino",
+    "tampoco": "nino"
+   }
+  },
+  {
+   "texto": "Entonces llega una carta con su nombre, y todo cambia.",
+   "clave": "LA CARTA",
+   "escena": "sala dia | nino:parado:sorpresa@-0.4, familiar:caminar:miedo@-1.3~0.7 | carta@0.4+ | general",
+   "ve": {
+    "carta": "carta",
+    "nombre": "nino"
+   }
+  },
+  {
+   "texto": "Lo peor: el sobre cambia la vida que conocía, y no hay vuelta atrás.",
+   "clave": "LO PEOR",
+   "escena": "dormitorio dia | nino:caminar:triste@-0.3~-0.8 | | primer_plano>general",
+   "ve": {
+    "sobre": "nino",
+    "vuelta": "nino",
+    "conocía": "nino"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Tú ves su cara cambiar, y el silencio se vuelve pesado.",
+   "clave": "LA CARA",
+   "escena": "sala noche | nino:parado:sorpresa@-0.3, familiar:caminar:miedo@-1.3~1.0 | | medio",
+   "ve": {
+    "cara": "nino",
+    "silencio": "familiar"
+   }
+  },
+  {
+   "texto": "Entonces lo llevan a una calle llena de tiendas raras y luces.",
+   "clave": "LA CALLE",
+   "escena": "calle dia extras3 | gigante:caminar:feliz@-1.3~0.4 | luces@0.4 | lateral",
+   "ve": {
+    "calle": "gigante",
+    "tiendas": "gigante",
+    "luces": "luces"
+   }
+  },
+  {
+   "texto": "Es su cumpleaños, y un hombre enorme, con barba y botas gruesas, lo acompaña de compras.",
+   "clave": "EL CUMPLEAÑOS",
+   "escena": "calle dia | gigante:caminar:feliz@1.3~0.5, nino:parado:sorpresa@-0.4 | luces@0.4 | medio",
+   "ve": {
+    "cumpleaños": "nino",
+    "enorme": "gigante",
+    "botas": "gigante"
+   }
+  },
+  {
+   "texto": "Cada tienda tiene algo que el niño nunca había visto.",
+   "clave": "LAS TIENDAS",
+   "escena": "calle dia extras3 | gigante:caminar:feliz@0.8~0.4, nino:caminar:feliz@-0.4~-0.2 | | general>primer_plano",
+   "ve": {
+    "tiendas": "gigante",
+    "visto": "nino"
+   }
+  },
+  {
+   "texto": "Tú sientes que cada paso lo acerca a una verdad más grande.",
+   "clave": "EL PASO",
+   "escena": "calle dia | nino:caminar:sorpresa@-0.3~0.0, gigante:parado:feliz@0.8 | luces@0.4 | detalle",
+   "ve": {
+    "paso": "gigante",
+    "acerca": "nino"
+   }
+  },
+  {
+   "texto": "Pero la pregunta sigue abierta: quién mató a sus padres.",
+   "clave": "LA PREGUNTA",
+   "escena": "sala noche | nino:parado:miedo@-0.3 | memoria_partida@0.6+ | primer_plano>general",
+   "ve": {
+    "padres": "memoria_partida",
+    "pregunta": "nino"
+   },
+   "momento": true,
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees que lo entiendes, algo más grande aparece…",
+   "clave": "EL GIRO",
+   "escena": "sala noche | nino:parado:sorpresa@-0.3, familiar:parado:miedo@0.7 | alarma@0.6+ | general temblor",
+   "ve": {
+    "aparece": "alarma",
+    "entiendes": "nino"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "Se trata de Harry Potter.",
+   "clave": null,
+   "escena": "dormitorio dia | nino:parado:neutral@-1.1, gigante:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿querrías saber el secreto?",
+   "clave": "SI FUERAS TÚ",
+   "escena": "sala noche | nino:parado:miedo@-0.3, familiar:caminar:neutral@0.8~0.5 | | lateral",
+   "ve": {
+    "secreto": "nino",
+    "saber": "nino"
+   }
+  },
+  {
+   "texto": "Envíasela a quien quiera recibir una carta así.",
+   "clave": null,
+   "escena": "calle noche extras3 | nino:parado:feliz@-0.5, primo:parado:feliz@0.6 | | general",
+   "ve": {
+    "carta": "primo",
+    "quien": "nino"
+   },
+   "compartir": true
+  }
+ ],
+ "explica": [
+  {
+   "frase": 2,
+   "idea": "la noche que falta en la memoria",
+   "elemento": "memoria_partida",
+   "etapas": [
+    "la memoria se parte en dos",
+    "el niño recuerda la noche"
+   ]
+  },
+  {
+   "frase": 4,
+   "idea": "el día que se repite igual",
+   "elemento": "calendario",
+   "etapas": [
+    "aparece el calendario",
+    "las hojas pasan y el día sigue igual"
+   ]
+  },
+  {
+   "frase": 7,
+   "idea": "el reflejo de un niño que no entiende",
+   "elemento": "espejo",
+   "etapas": [
+    "el espejo aparece frente al niño",
+    "el niño se mira y no entiende"
+   ]
+  },
+  {
+   "frase": 16,
+   "idea": "el giro del capítulo",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma se enciende",
+    "la alarma suena y algo aparece"
+   ]
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "la carta y el secreto",
+   "obra": "en la serie, el protagonista descubre un secreto la noche de Halloween",
+   "elemento": "carta"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "la noche de Halloween",
+   "obra": "en la serie, el primer episodio arranca la noche en que mueren los padres",
+   "elemento": "memoria_partida"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "la familia que lo cría",
+   "obra": "en la serie, el protagonista vive con una familia que lo cría",
+   "elemento": "familiar"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "el día común",
+   "obra": "en la serie, su día parece igual a los demás",
+   "elemento": "nino"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "el silencio de la casa",
+   "obra": "en la serie, la casa guarda un silencio",
+   "elemento": "familiar"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "la serpiente y el vidrio",
+   "obra": "en la serie, el protagonista habla con una serpiente y el vidrio desaparece",
+   "elemento": "serpientes"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "el reflejo",
+   "obra": "en la serie, nadie entiende lo que pasó",
+   "elemento": "espejo"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "la carta con su nombre",
+   "obra": "en la serie, llega una carta con el nombre del protagonista",
+   "elemento": "carta"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "lo peor",
+   "obra": "en la serie, el sobre cambia la vida que conocía",
+   "elemento": "nino"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "la cara que cambia",
+   "obra": "en la serie, la familia reacciona con miedo",
+   "elemento": "familiar"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "la calle de tiendas",
+   "obra": "en la serie, lo llevan a una calle de tiendas",
+   "elemento": "gigante"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "el cumpleaños",
+   "obra": "en la serie, la visita a la calle ocurre en su cumpleaños",
+   "elemento": "gigante"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "las tiendas",
+   "obra": "en la serie, cada tienda muestra algo nuevo",
+   "elemento": "gigante"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el paso hacia algo más grande",
+   "obra": "en la serie, cada paso acerca al protagonista a una verdad mayor",
+   "elemento": "gigante"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "la pregunta abierta",
+   "obra": "en la serie, la pregunta de quién mató a sus padres sigue abierta",
+   "elemento": "memoria_partida"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "el giro",
+   "obra": "en la serie, algo más grande aparece al final del capítulo",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    18
+   ],
+   "que": "la pregunta final",
+   "obra": "en la serie, el protagonista decide si quiere saber el secreto",
+   "elemento": "nino"
+  }
+ ]
+}
