@@ -196,7 +196,7 @@ LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatori
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar", "bajar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
-PROPS = {"proyector", "tiburon", "tablero_juego", "dado_cae", "ficha_avanza", "mono_selva", "mosquitos", "rinoceronte", "enredadera_crece", "dados", "guante", "pulsera_gato","casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
+PROPS = {"proyector", "tiburon", "tren_polar", "campana", "tablero_juego", "dado_cae", "ficha_avanza", "mono_selva", "mosquitos", "rinoceronte", "enredadera_crece", "dados", "guante", "pulsera_gato","casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "pelota", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
          "agujero_gusano", "ola", "maleta", "bomba_maleta", "pistola", "puerta_roja", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora", "maquina_tiempo", "maquina_88", "torre_reloj", "cara_arcilla", "jeringa",
@@ -737,6 +737,7 @@ LUGAR_REGLAS = [
     (r"\blagos?\b|lagunas?\b|campamento", ("lago",), (), "el lago o el campamento (lugar lago)"),
     (r"\bgranja\b|\bprado\b|pradera|pastizal|\bpasto\b|colinas?\b|campiña", ("prado",), ("maizal",), "el prado (lugar prado) o el cultivo (maizal)"),
     (r"\bparques?\b|\bplaza de juegos", ("prado", "calle"), (), "el parque (prado con pasto y árboles, o calle)"),
+    (r"vag[oó]n|dentro del tren", ("bus_dentro",), (), "el vagón del tren (lugar bus_dentro, interior de vehículo)"),
     (r"cueva inundada|cueva.*agua|bajo el agua|cueva submarina", ("cueva_agua",), (), "la cueva inundada (lugar cueva_agua)"),
     (r"\bcueva\b|monta[ñn]a|\bcima\b", ("cueva",), (), "la cueva de la montaña (lugar cueva)"),
     (r"monumento|obelisco|washington", ("monumento",), (), "el monumento (lugar monumento: el gran obelisco)"),
@@ -759,7 +760,7 @@ LUGAR_REGLAS = [
     (r"\bcasa\b|mansi[oó]n|\bhogar\b|departamento|\bsala\b|living|comedor|dormitorio|habitaci[oó]n|\bpieza\b|pasillo", ("sala", "comedor", "dormitorio", "sotano", "calle", "metro", "anden", "pasillo", "casa_modelo", "bano_pastel", "cuarto_pastel", "casa_nevada", "cielo_navidad", "bano_casa"), ("casa_rodante",), "la casa (sala, comedor, dormitorio, sotano o calle)"),
 ]
 # Lugares que el motor todavía no dibuja: si la voz los nombra, se agregan a toon.js (LUG) antes de seguir.
-SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|\btren\b|estaci[oó]n de tren|\bisla\b|\bmina\b|submarino|museo|laboratorio|\bhotel\b|estadio|\bcirco\b|cementerio|\bpalacio\b"
+SIN_DIBUJO = r"c[aá]rcel|prisi[oó]n|iglesia|castillo|\bbarco\b|crucero|estaci[oó]n de tren|\bisla\b|\bmina\b|submarino|museo|laboratorio|\bhotel\b|estadio|\bcirco\b|cementerio|\bpalacio\b"
 
 
 # La voz anuncia que la acción salta a otra parte: el fondo puede cambiar sin nombrar el lugar.

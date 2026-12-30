@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "1 niño, 1 tren y una noche para volver a creer.",
+  "ingles": "1 boy, 1 train and one night to believe again.",
+  "forma": "cifra",
+  "puntaje": 51,
+  "puntaje_base": 41,
+  "banda": "WEAK",
+  "formula": "The List",
+  "puntaje_es": 41,
+  "propiedades": {
+   "SPECIFICITY": 78,
+   "ADDRESS": 26,
+   "STAKES": 36,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "1 niño, 1 tren y una noche para volver a creer.",
+   "ingles": "1 boy, 1 train and one night to believe again.",
+   "forma": "cifra",
+   "puntaje": 51,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Nochebuena: un tren se detiene frente a tu ventana y te invita a subir.",
+   "ingles": "On Christmas Eve, a train stops outside your window and invites you aboard.",
+   "forma": "cifra",
+   "puntaje": 50,
+   "puntaje_base": 40,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 46,
+    "ADDRESS": 66,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Un tren va al Polo Norte y para frente a tu casa a medianoche.",
+   "ingles": "A train bound for the North Pole stops outside your house at midnight.",
+   "forma": "cifra",
+   "puntaje": 47,
+   "puntaje_base": 37,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 35,
+   "propiedades": {
+    "SPECIFICITY": 46,
+    "ADDRESS": 46,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que un tren se detiene en tu ventana y te pide subir.",
+   "ingles": "Imagine a train stops at your window and asks you to board.",
+   "forma": "imagina",
+   "puntaje": 46,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Subirías a un tren que va al Polo Norte en Nochebuena?",
+   "ingles": "Would you board a train to the North Pole on Christmas Eve?",
+   "forma": "pregunta",
+   "puntaje": 44,
+   "puntaje_base": 44,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 38,
+   "propiedades": {
+    "SPECIFICITY": 52,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  }
+ ]
+}

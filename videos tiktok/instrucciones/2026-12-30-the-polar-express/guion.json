@@ -1,0 +1,576 @@
+{
+ "titulo": "The Polar Express",
+ "anio": "2004",
+ "tipo": "película",
+ "animo": "drama",
+ "paleta": {
+  "a": "#0b1d3a",
+  "b": "#e8f4ff",
+  "acento": "#f0c040"
+ },
+ "reparto": {
+  "nino": "nino pelo=corto colorPelo=#6a4a2a saco=#b3202a ropa=#b3202a pantalon=#2a3a5a zapatos=#111",
+  "conductor": "hombre pelo=corto colorPelo=#2a2a2a gorra=#1a1a1a chaleco=#1a1a1a ropa=#1a1a1a pantalon=#1a1a1a zapatos=#111",
+  "nina": "nina pelo=largo colorPelo=#c09040 ropa=#2a7a4a pantalon=#2a7a4a zapatos=#111",
+  "hermana": "nina pelo=largo colorPelo=#d8a050 ropa=#c85a9a pantalon=#3a3a5a zapatos=#111",
+  "mesero": "hombre pelo=corto colorPelo=#3a2a1a chaleco=#e8e8e8 ropa=#f0f0f0 pantalon=#1a1a1a zapatos=#111",
+  "anciano": "anciano pelo=corto colorPelo=#eeeeee barba gorra=#b3202a saco=#b3202a ropa=#b3202a pantalon=#222 zapatos=#111"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el tren"
+  },
+  {
+   "desde": 8,
+   "nombre": "la prueba"
+  },
+  {
+   "desde": 12,
+   "nombre": "la campana"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la historia no tiene un reloj dentro de la reseña"
+ },
+ "firma": {
+  "paleta": "noche azul con nieve blanca, luz cálida de ventanas y del taller, y acentos rojo y dorado",
+  "lugares": [
+   "casa_nevada",
+   "bus_dentro",
+   "taller_polo",
+   "calle"
+  ],
+  "personajes": [
+   "nino",
+   "conductor",
+   "hermana",
+   "anciano"
+  ],
+  "objetos": [
+   "tren_polar",
+   "campana",
+   "mesa"
+  ],
+  "icono": {
+   "objeto": "tren_polar",
+   "frases": [
+    1,
+    2,
+    11
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el tren detenido frente a la ventana en Nochebuena"
+   },
+   {
+    "frase": 7,
+    "momento": "el chocolate caliente servido en el tren"
+   },
+   {
+    "frase": 9,
+    "momento": "la llegada al Polo Norte"
+   },
+   {
+    "frase": 12,
+    "momento": "la campana perdida"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     8,
+     9
+    ],
+    "momento": "el viaje pone a prueba al niño y llega al Polo Norte"
+   },
+   {
+    "frases": [
+     12,
+     13
+    ],
+    "momento": "la campana que solo suena para quien cree"
+   }
+  ],
+  "tema": "creer: la magia solo se oye si todavía crees",
+  "spoilers": [
+   "el regalo y la nota de Papá Noel",
+   "la mañana de Navidad y lo que encuentra el niño",
+   "la hermana y el final de la historia"
+  ],
+  "tratamiento": {
+   "genero": [
+    "drama"
+   ],
+   "tono": "drama familiar con fantasía: luz cálida, planos cercanos cuando el niño duda, cámara quieta en el taller",
+   "gancho": "curiosidad",
+   "por_que": "un tren que aparece en la ventana en Nochebuena es una regla imposible que se entiende en un segundo"
+  },
+  "ambiente": {
+   "casa_nevada": {
+    "luz": "noche con nieve afuera y luz cálida de la ventana",
+    "clima": "frío, nieve en el suelo",
+    "color": "azul noche y blanco"
+   },
+   "bus_dentro": {
+    "luz": "lámparas amarillas dentro del tren, ventanas con nieve",
+    "clima": "cálido por dentro, frío afuera",
+    "color": "rojo y dorado sobre azul"
+   },
+   "taller_polo": {
+    "luz": "luz cálida de lámparas y del taller",
+    "clima": "frío y quieto",
+    "color": "rojo, verde y dorado"
+   },
+   "calle": {
+    "luz": "noche con farolas",
+    "clima": "frío",
+    "color": "azul y blanco"
+   }
+  },
+  "caracterizacion": {
+   "nino": {
+    "ambiente": "casa_nevada",
+    "rasgos_en_escena": "chaqueta roja y pantalón azul; pelo corto; igual en el tren y en el taller"
+   },
+   "conductor": {
+    "ambiente": "bus_dentro",
+    "rasgos_en_escena": "gorra y uniforme oscuro; mismo traje en todo el viaje"
+   },
+   "hermana": {
+    "ambiente": "casa_nevada",
+    "rasgos_en_escena": "vestido rosado, pelo largo; se queda en casa"
+   },
+   "anciano": {
+    "ambiente": "taller_polo",
+    "rasgos_en_escena": "barba blanca, gorra y saco rojos; mismo traje en el taller"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: en Nochebuena, un niño ve un tren que se detiene frente a su ventana. El conductor lo invita a subir, y el tren va al Polo Norte con otros niños.",
+    "Acto 2: el tren hace una parada y sube otro niño; los meseros sirven chocolate caliente. Al llegar al Polo Norte, Papá Noel se prepara para la Navidad. La hermana del protagonista no subió al tren.",
+    "Acto 3 (uso interno, nunca en la voz): el niño pierde su campana, la que solo suena para quien cree. Al final, en la mañana de Navidad, aparece un regalo con su campana y una nota de Papá Noel."
+   ],
+   "hitos": [
+    {
+     "hito": "un tren se detiene frente a la ventana y el conductor invita a subir",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "otros niños van a ver a Papá Noel",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "otro niño sube en una parada",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "los meseros sirven chocolate caliente",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "llegan al Polo Norte, donde Papá Noel se prepara para la Navidad",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "la hermana no subió al tren",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "el niño pierde su campana, que solo suena para quien cree",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "la campana vuelve a sonar cuando el niño la daba por perdida",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el regalo con la campana y la nota de Papá Noel",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la mañana de Navidad con la hermana",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "nino": "Hero Boy (nombre de la comunidad de fans): el protagonista; ve el tren y sube; pierde su campana.",
+    "conductor": "el conductor del tren: invita al niño a subir y dirige el viaje.",
+    "hermana": "Sarah: la hermana menor; es el único niño importante que nunca subió al tren.",
+    "anciano": "Papá Noel: se prepara para la Navidad en el Polo Norte."
+   },
+   "palabras_spoiler": [
+    "regalo",
+    "nota",
+    "despierta",
+    "mañana de navidad",
+    "final"
+   ],
+   "fuentes": [
+    "Wikipedia, The Polar Express (film): sinopsis (Nochebuena, tren al Polo Norte, niños, chocolate caliente). Extracto de búsqueda, no página completa.",
+    "Fandom de The Polar Express: nombre del protagonista en la comunidad de fans (Hero Boy). Extracto de búsqueda.",
+    "Resúmenes de búsqueda sobre el final (campana y nota de Papá Noel; la hermana como único niño principal que nunca subió). Extractos, no páginas completas; las fuentes difieren sobre quién encuentra primero el regalo, y ese detalle no se usa.",
+    "Ficha de la película: dirigida por Robert Zemeckis, basada en el libro de Chris Van Allsburg (1985). Extracto de búsqueda."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "1 niño, 1 tren y una noche para volver a creer.",
+   "clave": "UN TREN",
+   "escena": "casa_nevada noche | nino:parado:sorpresa@-0.5 | tren_polar@0.7+ | general",
+   "ve": {
+    "niño": "nino",
+    "tren": "tren_polar"
+   }
+  },
+  {
+   "texto": "En Nochebuena, una locomotora se detiene frente a tu ventana.",
+   "clave": "LA VENTANA",
+   "escena": "casa_nevada noche | nino:parado:sorpresa@-0.6 | tren_polar@0.8 | general>primer_plano",
+   "ve": {
+    "locomotora": "tren_polar",
+    "ventana": "nino"
+   }
+  },
+  {
+   "texto": "El conductor te invita a subir al vagón, y el tren se pone en marcha.",
+   "clave": "EL VIAJE",
+   "escena": "bus_dentro noche | conductor:parado:neutral@0.5, nino:caminar:sorpresa@-0.5~-0.2 | ficha_avanza@0.6+ | general",
+   "ve": {
+    "conductor": "conductor",
+    "subir": "nino",
+    "vagón": "nino"
+   }
+  },
+  {
+   "texto": "Adentro ya hay otros niños, y tú sabes que todos quieren ver a Papá Noel.",
+   "clave": "LOS NIÑOS",
+   "escena": "bus_dentro noche extras3 | nina:parado:feliz@-0.8, nino:parado:sorpresa@0.2, nina:caminar:feliz@1.2~0.9 | | general",
+   "ve": {
+    "niños": "nina",
+    "todos": "nino",
+    "ver": "nina"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Pero el viaje es largo, y cada ventana muestra una noche distinta.",
+   "clave": "LA NOCHE",
+   "escena": "bus_dentro noche | nino:parado:feliz@-0.5, nina:caminar:feliz@0.8~0.5 | | medio",
+   "ve": {
+    "ventana": "nino",
+    "noche": "nina"
+   }
+  },
+  {
+   "texto": "En una parada sube otro niño, y el viaje sigue a toda velocidad.",
+   "clave": "LA PARADA",
+   "escena": "bus_dentro noche | nino:parado:sorpresa@-0.5, nina:caminar:sorpresa@0.9~0.4 | | general temblor",
+   "ve": {
+    "parada": "nina",
+    "niño": "nina",
+    "viaje": "nino"
+   }
+  },
+  {
+   "texto": "Un mesero te sirve chocolate humeante mientras el vagón sigue su camino.",
+   "clave": "CHOCOLATE",
+   "escena": "bus_dentro noche | nino:parado:feliz@-0.4, mesero:caminar:neutral@0.8~0.4 | mesa@0.3 | medio",
+   "ve": {
+    "chocolate": "mesa",
+    "sirve": "mesero"
+   }
+  },
+  {
+   "texto": "Pero el viaje pone a prueba algo más que el camino: si todavía crees.",
+   "clave": "LA PRUEBA",
+   "escena": "bus_dentro noche | nino:parado:miedo@-0.4, conductor:parado:neutral@0.8 | mesa@0.4 | primer_plano>general",
+   "ve": {
+    "prueba": "nino",
+    "crees": "nino",
+    "viaje": "conductor"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Entonces llegan al Polo Norte, donde Papá Noel se prepara para la Navidad.",
+   "clave": "EL POLO",
+   "escena": "taller_polo noche | nino:caminar:sorpresa@-0.6~-0.2, anciano:parado:feliz@1.0 | | general",
+   "ve": {
+    "Papá": "anciano",
+    "Navidad": "nino",
+    "Polo": "anciano"
+   }
+  },
+  {
+   "texto": "Ahí, en el taller, la luz es cálida y el silencio se siente en cada rincón.",
+   "clave": "EL TALLER",
+   "escena": "taller_polo noche extras3 | anciano:parado:neutral@0.7, nino:parado:sorpresa@-0.6 | | contrapicado",
+   "ve": {
+    "taller": "anciano",
+    "luz": "anciano",
+    "silencio": "nino"
+   }
+  },
+  {
+   "texto": "Tu hermana se queda en casa, y tú sientes que la dejas atrás.",
+   "clave": "LA HERMANA",
+   "escena": "casa_nevada noche | nino:parado:triste@-0.9, hermana:parado:triste@0.7 | tren_polar@-0.9+ | general",
+   "ve": {
+    "hermana": "hermana",
+    "casa": "hermana",
+    "atrás": "nino"
+   }
+  },
+  {
+   "texto": "Lo peor: pierdes tu campana, la que solo suena para quien cree en Papá Noel.",
+   "clave": "LA CAMPANA",
+   "escena": "casa_nevada noche | nino:parado:triste@-0.4 | campana@0.4+ | primer_plano",
+   "ve": {
+    "campana": "campana",
+    "suena": "campana",
+    "pierdes": "nino"
+   },
+   "momento": true,
+   "inserto": "dato CAMPANA",
+   "estribillo": true
+  },
+  {
+   "texto": "Ese sonido llega solo a quien todavía cree.",
+   "clave": "PARA QUIEN CREE",
+   "escena": "casa_nevada noche | nino:caminar:feliz@-0.3~-0.1, hermana:parado:feliz@0.8 | campana@0.3, alarma@0.6+ | primer_plano>general",
+   "ve": {
+    "sonido": "campana",
+    "cree": "nino"
+   }
+  },
+  {
+   "texto": "Y justo cuando crees que la has perdido para siempre, algo suena…",
+   "clave": "EL SONIDO",
+   "escena": "casa_nevada noche | nino:parado:sorpresa@-0.6 | campana@0.5 | medio temblor",
+   "ve": {
+    "suena": "campana",
+    "perdido": "nino"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "Se trata de The Polar Express.",
+   "clave": null,
+   "escena": "casa_nevada noche | nino:parado:neutral@-1.1, conductor:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿volverías a creer?",
+   "clave": "SI FUERAS TÚ",
+   "escena": "casa_nevada noche | nino:parado:miedo@-0.3, hermana:parado:feliz@0.8 | espejo@0.6+ | medio",
+   "ve": {
+    "fueras": "nino",
+    "creer": "nino"
+   }
+  },
+  {
+   "texto": "Envíasela a quien le guste la magia de Navidad.",
+   "clave": null,
+   "escena": "calle noche extras3 | conductor:parado:feliz@-0.5, hermana:parado:neutral@0.6 | | general",
+   "ve": {
+    "quien": "hermana",
+    "magia": "conductor"
+   },
+   "compartir": true
+  }
+ ],
+ "explica": [
+  {
+   "frase": 3,
+   "idea": "el tren se pone en marcha",
+   "elemento": "ficha_avanza",
+   "etapas": [
+    "la ficha sale del vagón",
+    "la ficha avanza por la ruta"
+   ]
+  },
+  {
+   "frase": 13,
+   "idea": "el sonido llega solo a quien cree",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma se enciende",
+    "la alarma suena para quien escucha"
+   ]
+  },
+  {
+   "frase": 16,
+   "idea": "la decisión de creer",
+   "elemento": "espejo",
+   "etapas": [
+    "el espejo aparece frente al niño",
+    "el niño se mira y decide"
+   ]
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "un niño y un tren",
+   "obra": "en la película, un niño ve un tren que se detiene frente a su ventana en Nochebuena",
+   "elemento": "tren_polar"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "el tren frente a la ventana",
+   "obra": "en la película, el tren se detiene frente a la ventana del niño",
+   "elemento": "tren_polar"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "el conductor que invita",
+   "obra": "en la película, el conductor invita al niño a subir al tren",
+   "elemento": "conductor"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "otros niños",
+   "obra": "en la película, otros niños viajan para ver a Papá Noel",
+   "elemento": "nina"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "la noche que pasa",
+   "obra": "en la película, el viaje transcurre de noche",
+   "elemento": "nino"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "otro niño en la parada",
+   "obra": "en la película, en una parada sube otro niño",
+   "elemento": "nina"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "el chocolate caliente",
+   "obra": "en la película, los meseros sirven chocolate caliente",
+   "elemento": "mesero"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "la prueba de creer",
+   "obra": "en la película, el viaje pone a prueba la fe del niño",
+   "elemento": "nino"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "el Polo Norte",
+   "obra": "en la película, el tren llega al Polo Norte, donde Papá Noel se prepara para la Navidad",
+   "elemento": "anciano"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "el taller",
+   "obra": "en la película, el taller del Polo Norte tiene luz cálida",
+   "elemento": "anciano"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "la hermana que se queda",
+   "obra": "en la película, la hermana no viaja en el tren",
+   "elemento": "hermana"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "la campana perdida",
+   "obra": "en la película, el niño pierde su campana, que solo suena para quien cree",
+   "elemento": "campana"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el sonido de la campana",
+   "obra": "en la película, la campana vuelve a sonar cuando el niño la daba por perdida",
+   "elemento": "campana"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el sonido para quien cree",
+   "obra": "en la película, el sonido solo llega a quien todavía cree",
+   "elemento": "campana"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "volver a creer",
+   "obra": "en la película, el niño debe decidir si sigue creyendo",
+   "elemento": "nino"
+  }
+ ]
+}
