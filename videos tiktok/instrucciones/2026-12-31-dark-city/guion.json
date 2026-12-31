@@ -1,0 +1,644 @@
+{
+ "titulo": "Dark City",
+ "anio": "1998",
+ "tipo": "pelicula",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1c1a2a",
+  "b": "#e8e2d0",
+  "acento": "#ffb020"
+ },
+ "reparto": {
+  "protagonista": "hombre pelo=corto colorPelo=#2a2420 saco=#2f5a9a ropa=#e8e4da pantalon=#2a2a33 zapatos=#222",
+  "esposa": "mujer pelo=largo colorPelo=#3b2a1f ropa=#e6dcc8 pantalon=#2a2a33",
+  "policia": "hombre placa gorra=#2c3446 saco=#2c3446 corbata=#8a1f1f ropa=#e0e0e6 pantalon=#2c3446 bigote",
+  "extrano": "hombre ficticio piel=#e9e6dd saco=#3a3a40 sombrero=#2b2b30 pantalon=#2b2b30 zapatos=#111 ropa=#2b2b30 lentes cicatriz cinturon=#1a1a1a guantes=#2b2b30",
+  "extrano_b": "hombre ficticio piel=#e9e6dd saco=#3a3a40 sombrero=#2b2b30 pantalon=#2b2b30 zapatos=#111 ropa=#2b2b30 lentes cicatriz cinturon=#1a1a1a guantes=#2b2b30"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la ciudad sin sol"
+  },
+  {
+   "desde": 7,
+   "nombre": "la medianoche"
+  },
+  {
+   "desde": 11,
+   "nombre": "los recuerdos ajenos"
+  },
+  {
+   "desde": 13,
+   "nombre": "la muralla"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la medianoche es la regla del mundo, no una cuenta regresiva"
+ },
+ "firma": {
+  "paleta": "noche azul y violeta de ciudad perpetua, con luz ámbar de farolas",
+  "lugares": [
+   "ciudad",
+   "bano",
+   "sala_juntas",
+   "muralla",
+   "playa"
+  ],
+  "personajes": [
+   "protagonista",
+   "esposa",
+   "policia",
+   "extrano",
+   "extrano_b"
+  ],
+  "objetos": [
+   "torre_reloj",
+   "telefono_publico",
+   "alarma",
+   "memoria_partida",
+   "grieta",
+   "cartel"
+  ],
+  "icono": {
+   "objeto": "torre_reloj",
+   "frases": [
+    1,
+    7,
+    16
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la ciudad nocturna con el reloj gigante"
+   },
+   {
+    "frase": 4,
+    "momento": "los hombres pálidos con sombrero"
+   },
+   {
+    "frase": 7,
+    "momento": "la medianoche con la ciudad detenida"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     6,
+     7
+    ],
+    "momento": "la medianoche y los que se duermen"
+   },
+   {
+    "frases": [
+     11,
+     12
+    ],
+    "momento": "los recuerdos ajenos y el fallo"
+   }
+  ],
+  "tema": "la identidad: ¿qué te hace quien eres, tus recuerdos o tu elección?",
+  "spoilers": [
+   "la verdad sobre la ciudad y quién la controla",
+   "cómo el protagonista usa su poder para cambiar la ciudad",
+   "el final en el espacio y el sol que aparece"
+  ],
+  "tratamiento": {
+   "genero": [
+    "suspenso",
+    "ciencia_ficcion"
+   ],
+   "tono": "ciudad siempre de noche: luz ámbar de farolas, sombras largas, cámara cercana en la duda y temblor en la medianoche",
+   "gancho": "curiosidad",
+   "por_que": "un hombre sin memoria en una ciudad que cambia cada medianoche: la regla se entiende en una frase"
+  },
+  "ambiente": {
+   "playa": {
+    "luz": "noche sobre la arena, farolas lejanas",
+    "clima": "viento frío en la costa",
+    "color": "azul marino y espuma pálida"
+   },
+   "ciudad": {
+    "luz": "noche perpetua con farolas ámbar",
+    "clima": "quieto, sin sol, calles vacías",
+    "color": "azul y violeta con destellos ámbar"
+   },
+   "bano": {
+    "luz": "luz blanca de hotel, con vapor",
+    "clima": "encierro húmedo",
+    "color": "blanco y verde pálido"
+   },
+   "comisaria": {
+    "luz": "luz amarilla de oficina",
+    "clima": "frío y cerrado",
+    "color": "ocre y gris"
+   },
+   "sala_juntas": {
+    "luz": "luz fría de tubos fluorescentes",
+    "clima": "silencio clínico",
+    "color": "gris y azul pálido"
+   },
+   "muralla": {
+    "luz": "luz ámbar lateral sobre el muro",
+    "clima": "tensión, viento en el borde",
+    "color": "gris de acero y violeta"
+   }
+  },
+  "caracterizacion": {
+   "protagonista": {
+    "ambiente": "bano",
+    "rasgos_en_escena": "chaqueta azul, camisa clara, pelo corto; igual en la ciudad"
+   },
+   "esposa": {
+    "ambiente": "bano",
+    "rasgos_en_escena": "pelo largo castaño, vestido claro; igual en todo el video"
+   },
+   "policia": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "traje azul oscuro, corbata roja, placa y bigote"
+   },
+   "extrano": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "piel pálida, gabardina oscura y sombrero; igual en toda la ciudad"
+   },
+   "extrano_b": {
+    "ambiente": "ciudad",
+    "rasgos_en_escena": "piel pálida, gabardina oscura y sombrero; igual en toda la ciudad"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: un hombre despierta en una bañera de hotel sin memoria. Una llamada le pide huir; hombres pálidos lo persiguen y un inspector lo acusa de un asesinato. Descubre que tiene una esposa.",
+    "Acto 2: a medianoche la ciudad se detiene, todos se duermen y los extraños la cambian con la mente. Los extraños implantan recuerdos ajenos, y el protagonista empieza a recordar lo que no debía. Escapa junto al inspector hacia la muralla.",
+    "Acto 3 (uso interno, nunca en la voz): la muralla se abre al espacio; la ciudad es un hábitat. El protagonista usa su poder para dar sol a la ciudad y encuentra la playa de su pasado."
+   ],
+   "hitos": [
+    {
+     "hito": "despierta en una bañera de hotel sin memoria",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "una llamada le pide que huya",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "hombres pálidos con gabardina y sombrero lo persiguen",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "un inspector lo acusa de un asesinato",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "tiene una esposa que lo espera",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "a medianoche la ciudad se detiene y todos se duermen",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "los extraños mueven la ciudad con la mente",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "existe un pueblo de playa que nadie encuentra",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "el camino desaparece y la ciudad vuelve a cambiar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "un extraño le implanta recuerdos ajenos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "empieza a recordar lo que no debía",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "escapa junto al inspector hacia la muralla",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "la muralla se rompe",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "la ciudad es un hábitat en el espacio",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el protagonista usa su poder para dar sol a la ciudad",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "protagonista": "John Murdoch (Rufus Sewell): hombre sin memoria, acusado de asesinato; su poder se revela al final.",
+    "esposa": "Emma Murdoch (Jennifer Connelly): su esposa; en la película es reprogramada con una nueva identidad.",
+    "policia": "Frank Bumstead (William Hurt): inspector que duda de la culpabilidad del protagonista.",
+    "extrano": "Los Extraños (Kiefer Sutherland como el doctor Schreber, entre otros): seres que controlan la ciudad con la mente.",
+    "extrano_b": "Un extraño más, igual al anterior: pálido, con gabardina oscura, sombrero y guantes negros que no se quitan nunca."
+   },
+   "palabras_spoiler": [
+    "Murdoch",
+    "Emma",
+    "Bumstead",
+    "Schreber",
+    "Strangers",
+    "Shell",
+    "Beach",
+    "Anna",
+    "Proyas",
+    "Sewell",
+    "Connelly",
+    "Sutherland",
+    "Hurt",
+    "Hand"
+   ],
+   "fuentes": [
+    "Wikipedia (en), «Dark City (1998 film)»: neo-noir de ciencia ficción dirigida por Alex Proyas; estrenada el 27-02-1998. Trama: amnesia, llamada del doctor Schreber, la ciudad siempre de noche, medianoche con reordenamiento de la ciudad, memorias implantadas, la muralla que lleva al espacio, la playa Shell Beach. Leída el 31-12-2026.",
+    "Búsqueda web sobre el final (Wikipedia, Filmsite, tvtropes, rogerebert): confirma el hábitat espacial y la playa al final. Solo el final se usa como spoiler; no entra en la voz.",
+    "Nota: los nombres de actores y personajes no entran en la voz ni en pantalla; se usan solo en la ficha y la descripción."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "1 ciudad sin sol, 1 hombre sin memoria y una medianoche fatal.",
+   "clave": "LA CIUDAD",
+   "escena": "ciudad noche | protagonista:correr:miedo@-0.3~0.2 | torre_reloj@0.8+ | general>primer_plano",
+   "ve": {
+    "ciudad": "ciudad",
+    "medianoche": "torre_reloj",
+    "sol": "ciudad"
+   }
+  },
+  {
+   "texto": "Despiertas en una bañera, sin saber tu nombre ni por qué estás ahí.",
+   "clave": "EL DESPERTAR",
+   "escena": "bano noche | protagonista:parado:miedo@-0.2 | | medio",
+   "ve": {
+    "bañera": "bano",
+    "despiertas": "protagonista",
+    "nombre": "protagonista"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Pero suena un teléfono, y una voz te pide que huyas de inmediato, sin mirar atrás.",
+   "clave": "LA LLAMADA",
+   "escena": "bano noche | protagonista:telefono:miedo@-0.3 | telefono_publico@0.5+, alarma@0.8+ | primer_plano",
+   "ve": {
+    "teléfono": "telefono_publico",
+    "voz": "protagonista",
+    "huyas": "protagonista"
+   }
+  },
+  {
+   "texto": "Afuera te esperan hombres pálidos con gabardina y sombrero.",
+   "clave": "LOS EXTRAÑOS",
+   "escena": "ciudad noche extras3 | protagonista:caminar:miedo@-1.1~-0.8, extrano:parado:neutral@0.1, extrano_b:parado:neutral@0.9 | | general",
+   "ve": {
+    "hombres": "extrano",
+    "sombrero": "extrano_b",
+    "pálidos": "extrano"
+   }
+  },
+  {
+   "texto": "Un inspector te identifica como culpable de un asesinato.",
+   "clave": "EL CULPABLE",
+   "escena": "ciudad noche | protagonista:parado:miedo@-0.9, policia:senalar:enojo@0.5 | | general",
+   "ve": {
+    "inspector": "policia",
+    "culpable": "protagonista",
+    "asesinato": "policia"
+   }
+  },
+  {
+   "texto": "Descubres tu nombre, y que tienes una esposa que te espera.",
+   "clave": "LA ESPOSA",
+   "escena": "bano noche | protagonista:pensar:sorpresa@-0.4, esposa:parado:triste@0.5 | | medio",
+   "ve": {
+    "nombre": "protagonista",
+    "esposa": "esposa"
+   }
+  },
+  {
+   "texto": "Entonces, a medianoche, todo se detiene y todos se duermen menos tú.",
+   "clave": "LA MEDIANOCHE",
+   "escena": "ciudad noche extras3 | protagonista:miedo@-0.6, extrano:parado:neutral@0.6 | torre_reloj@0.7+ | general",
+   "ve": {
+    "medianoche": "torre_reloj",
+    "duermen": "extras",
+    "detiene": "torre_reloj"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Y ves a los extraños mover los edificios con la mente, como si fuera un juego.",
+   "clave": "LA MENTE",
+   "escena": "ciudad noche | protagonista:sorpresa@-0.5, extrano:hablar:neutral@0.6 | torre_reloj@0.8 | general",
+   "ve": {
+    "extraños": "extrano",
+    "mente": "extrano",
+    "edificios": "ciudad"
+   }
+  },
+  {
+   "texto": "Lo peor es que existe un pueblo de playa que todos conocen y nadie encuentra.",
+   "clave": "EL PUEBLO",
+   "escena": "playa noche | protagonista:pensar:miedo@-0.5 | cartel@0.6+ | medio",
+   "ve": {
+    "pueblo": "cartel",
+    "playa": "cartel",
+    "encuentra": "protagonista"
+   }
+  },
+  {
+   "texto": "Buscas el camino, pero cada vez que llegas, todo vuelve a cambiar.",
+   "clave": "EL CAMINO",
+   "escena": "playa noche | protagonista:correr:miedo@-1.0~-0.6 | | general",
+   "ve": {
+    "camino": "protagonista",
+    "cambiar": "protagonista"
+   },
+   "inserto": "documento CAMINO"
+  },
+  {
+   "texto": "Entonces un extraño te encierra y te llena la cabeza con recuerdos ajenos.",
+   "clave": null,
+   "escena": "sala_juntas noche | extrano:hablar:neutral@0.5, protagonista:parado:miedo@-0.6 | memoria_partida@-0.3+ | medio",
+   "ve": {
+    "extraño": "extrano",
+    "recuerdos": "memoria_partida",
+    "encierra": "protagonista"
+   }
+  },
+  {
+   "texto": "Pero algo falla y recuerdas lo que no debías. Por eso no confías en nadie.",
+   "clave": "EL FALLO",
+   "escena": "sala_juntas noche | protagonista:gritar:miedo@-0.4 | | primer_plano",
+   "ve": {
+    "falla": "protagonista",
+    "recuerdas": "protagonista",
+    "confías": "protagonista",
+    "nadie": "protagonista"
+   }
+  },
+  {
+   "texto": "Entonces, junto al inspector, corres hacia la muralla para recordar tu nombre.",
+   "clave": "LA MURALLA",
+   "escena": "muralla noche | protagonista:correr:decidido@-0.6~0.2, policia:correr:decidido@-1.0~-0.4 | | general>primer_plano",
+   "ve": {
+    "inspector": "policia",
+    "corres": "protagonista",
+    "muralla": "muralla"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees que la muralla no cede, algo se rompe…",
+   "clave": "LA GRIETA",
+   "escena": "muralla noche | protagonista:miedo@-0.2, policia:miedo@-1.0 | grieta@0.7+ | general>primer_plano temblor",
+   "ve": {
+    "muralla": "muralla",
+    "rompe": "grieta"
+   }
+  },
+  {
+   "texto": "Se trata de Dark City.",
+   "clave": null,
+   "escena": "ciudad noche | protagonista:parado:neutral@-1.1, esposa:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿te quedarías en esta ciudad?",
+   "clave": "EL DILEMA",
+   "escena": "ciudad noche | protagonista:parado:miedo@-0.5, extrano:parado:neutral@0.5 | torre_reloj@0.8+ | lateral",
+   "ve": {
+    "ciudad": "ciudad",
+    "quedarías": "protagonista"
+   }
+  },
+  {
+   "texto": "Envíasela a quien ame los misterios.",
+   "clave": null,
+   "escena": "ciudad noche extras3 | protagonista:caminar:feliz@-0.4~-0.1, esposa:parado:feliz@0.7 | | general",
+   "ve": {
+    "misterios": "protagonista"
+   },
+   "compartir": true
+  }
+ ],
+ "explica": [
+  {
+   "frase": 3,
+   "idea": "la llamada que te pide huir",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma suena",
+    "la alarma se apaga"
+   ]
+  },
+  {
+   "frase": 7,
+   "idea": "la medianoche que detiene la ciudad",
+   "elemento": "torre_reloj",
+   "etapas": [
+    "el reloj marca las doce",
+    "la ciudad se detiene"
+   ]
+  },
+  {
+   "frase": 11,
+   "idea": "los recuerdos que se implantan",
+   "elemento": "memoria_partida",
+   "etapas": [
+    "la memoria se llena",
+    "la memoria se parte"
+   ]
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "1 ciudad sin sol, 1 hombre sin memoria y",
+   "obra": "1 ciudad sin sol, 1 hombre sin memoria y una medianoche fatal.",
+   "elemento": "ciudad"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "Despiertas en una bañera, sin saber tu n",
+   "obra": "Despiertas en una bañera, sin saber tu nombre ni por qué estás ahí.",
+   "elemento": "bano"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "Pero suena un teléfono, y una voz te pid",
+   "obra": "Pero suena un teléfono, y una voz te pide que huyas de inmediato, sin mirar atrás.",
+   "elemento": "telefono_publico"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "Afuera te esperan hombres pálidos con ga",
+   "obra": "Afuera te esperan hombres pálidos con gabardina y sombrero.",
+   "elemento": "extrano"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "Un inspector te identifica como culpable",
+   "obra": "Un inspector te identifica como culpable de un asesinato.",
+   "elemento": "policia"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "Descubres tu nombre, y que tienes una es",
+   "obra": "Descubres tu nombre, y que tienes una esposa que te espera.",
+   "elemento": "protagonista"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "Entonces, a medianoche, todo se detiene ",
+   "obra": "Entonces, a medianoche, todo se detiene y todos se duermen menos tú.",
+   "elemento": "torre_reloj"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "Y ves a los extraños mover los edificios",
+   "obra": "Y ves a los extraños mover los edificios con la mente, como si fuera un juego.",
+   "elemento": "extrano"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "Lo peor es que existe un pueblo de playa",
+   "obra": "Lo peor es que existe un pueblo de playa que todos conocen y nadie encuentra.",
+   "elemento": "cartel"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "Buscas el camino, pero cada vez que lleg",
+   "obra": "Buscas el camino, pero cada vez que llegas, todo vuelve a cambiar.",
+   "elemento": "protagonista"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "Entonces un extraño te encierra y te lle",
+   "obra": "Entonces un extraño te encierra y te llena la cabeza con recuerdos ajenos.",
+   "elemento": "extrano"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "Pero algo falla y recuerdas lo que no de",
+   "obra": "Pero algo falla y recuerdas lo que no debías. Por eso no confías en nadie.",
+   "elemento": "protagonista"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "Entonces, junto al inspector, corres hac",
+   "obra": "Entonces, junto al inspector, corres hacia la muralla para recordar tu nombre.",
+   "elemento": "policia"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "Y justo cuando crees que la muralla no c",
+   "obra": "Y justo cuando crees que la muralla no cede, algo se rompe…",
+   "elemento": "muralla"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "Si fueras tú, ¿te quedarías en esta ciud",
+   "obra": "Si fueras tú, ¿te quedarías en esta ciudad?",
+   "elemento": "ciudad"
+  }
+ ]
+}

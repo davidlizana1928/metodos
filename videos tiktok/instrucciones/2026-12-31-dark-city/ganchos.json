@@ -1,0 +1,165 @@
+{
+ "ganador": null,
+ "empate": [
+  "1 hombre, 1 ciudad sin sol y una policía que lo busca por asesinato.",
+  "1 ciudad sin sol, 1 hombre sin memoria y una medianoche que lo cambia todo.",
+  "1 hombre sin memoria, 1 policía tras él y una ciudad que cambia a medianoche.",
+  "1 ciudad sin sol, 1 hombre sin memoria y una medianoche fatal.",
+  "1 hombre sin memoria, una policía tras él y 1 ciudad que cambia."
+ ],
+ "ranking": [
+  {
+   "gancho": "1 hombre, 1 ciudad sin sol y una policía que lo busca por asesinato.",
+   "ingles": "1 man, 1 city without sunlight and a police force hunting him for murder.",
+   "forma": "cifra",
+   "puntaje": 51,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "1 ciudad sin sol, 1 hombre sin memoria y una medianoche que lo cambia todo.",
+   "ingles": "1 city without sunlight, 1 man without memory and a midnight that changes everything.",
+   "forma": "cifra",
+   "puntaje": 51,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "1 hombre sin memoria, 1 policía tras él y una ciudad que cambia a medianoche.",
+   "ingles": "1 man without memory, 1 police force after him and a city that changes at midnight.",
+   "forma": "cifra",
+   "puntaje": 51,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "1 ciudad sin sol, 1 hombre sin memoria y una medianoche fatal.",
+   "ingles": "1 city without sunlight, 1 man without memory and one fatal midnight.",
+   "forma": "cifra",
+   "puntaje": 51,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "1 hombre sin memoria, una policía tras él y 1 ciudad que cambia.",
+   "ingles": "1 man without memory, a police force after him and 1 city that changes.",
+   "forma": "cifra",
+   "puntaje": 51,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "1 ciudad que cambia cada medianoche, y un hombre que no recuerda quién es.",
+   "ingles": "1 city that changes every midnight, and a man who can't remember who he is.",
+   "forma": "cifra",
+   "puntaje": 49,
+   "puntaje_base": 39,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Y si tu ciudad cambia cada medianoche y solo tú lo notas?",
+   "ingles": "What if your city changed every midnight and only you noticed?",
+   "forma": "pregunta",
+   "puntaje": 46,
+   "puntaje_base": 46,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 59,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Cada medianoche la ciudad cambia, todos se duermen y tú despiertas.",
+   "ingles": "Every midnight the city changes, everyone falls asleep, and you wake up.",
+   "forma": "cifra",
+   "puntaje": 46,
+   "puntaje_base": 36,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 46,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que despiertas en una bañera sin recordar tu nombre.",
+   "ingles": "Imagine waking up in a bathtub without remembering your name.",
+   "forma": "imagina",
+   "puntaje": 40,
+   "puntaje_base": 36,
+   "banda": "WEAK",
+   "formula": "The Impossible Claim",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 46,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}
