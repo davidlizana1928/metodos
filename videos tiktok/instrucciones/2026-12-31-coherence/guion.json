@@ -1,0 +1,650 @@
+{
+ "titulo": "Coherence",
+ "anio": "2013",
+ "tipo": "pelicula",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#1a1420",
+  "b": "#f4e8d0",
+  "acento": "#e8a040"
+ },
+ "reparto": {
+  "ella": "mujer pelo=largo colorPelo=#5a3520 lentes saco=#8a3a3a pantalon=#2a2a3a zapatos=#111",
+  "ella_b": "mujer pelo=largo colorPelo=#5a3520 lentes saco=#8a3a3a pantalon=#2a2a3a zapatos=#111",
+  "novio": "hombre pelo=corto colorPelo=#2a2a2a saco=#3a3a4a corbata=#8a2a2a pantalon=#2a2a3a zapatos=#111",
+  "anfitrion": "hombre pelo=corto colorPelo=#6a4a30 barba chaleco=#2a6a4a pantalon=#3a3a3a zapatos=#111",
+  "cientifico": "hombre pelo=corto colorPelo=#8a7a60 lentes chaleco=#5a3a20 pantalon=#3a3a3a zapatos=#111"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la cena y el cometa"
+  },
+  {
+   "desde": 3,
+   "nombre": "la caja de fotos"
+  },
+  {
+   "desde": 9,
+   "nombre": "la búsqueda de casas idénticas"
+  },
+  {
+   "desde": 10,
+   "nombre": "la casa feliz"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la reseña no marca un reloj en pantalla; el cometa y la oscuridad se nombran en la voz"
+ },
+ "firma": {
+  "paleta": "luz cálida de vela en el comedor, con noche azul y oscura afuera",
+  "lugares": [
+   "comedor",
+   "calle",
+   "bano",
+   "sala",
+   "dormitorio"
+  ],
+  "personajes": [
+   "ella",
+   "novio",
+   "anfitrion",
+   "cientifico"
+  ],
+  "objetos": [
+   "mesa_ocho",
+   "caja_fotos",
+   "zona_oscura",
+   "maletero",
+   "telefono"
+  ],
+  "icono": {
+   "objeto": "mesa_ocho",
+   "frases": [
+    1,
+    5,
+    10
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la cena de ocho en la mesa"
+   },
+   {
+    "frase": 7,
+    "momento": "la zona oscura de la calle"
+   },
+   {
+    "frase": 15,
+    "momento": "el teléfono que suena"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     3,
+     4
+    ],
+    "momento": "la caja con fotos numeradas"
+   },
+   {
+    "frases": [
+     7,
+     8
+    ],
+    "momento": "la zona oscura que cambia de realidad"
+   },
+   {
+    "frases": [
+     11,
+     12
+    ],
+    "momento": "la versión que ocupa el lugar de otra"
+   }
+  ],
+  "tema": "la identidad: qué te hace tú cuando hay versiones idénticas de ti",
+  "spoilers": [
+   "el final: quién llama por teléfono",
+   "quién queda como la versión original",
+   "qué pasa con la versión encerrada en el auto"
+  ],
+  "tratamiento": {
+   "genero": [
+    "suspenso"
+   ],
+   "tono": "encierro y paranoia en una casa: planos cercanos en la discusión, temblor en los golpes, luz de vela que se vuelve fría",
+   "gancho": "curiosidad",
+   "por_que": "ocho amigos, una cena y un cometa: el misterio se entiende en un segundo"
+  },
+  "ambiente": {
+   "comedor": {
+    "luz": "luz cálida de vela y lámpara, con mesa servida",
+    "clima": "interior cálido y cerrado",
+    "color": "crema y marrón"
+   },
+   "calle": {
+    "luz": "luz de farola fría; zona de sombra completamente oscura",
+    "clima": "noche húmeda y silenciosa",
+    "color": "azul noche y negro"
+   },
+   "bano": {
+    "luz": "luz blanca fría de tubo, azulejos",
+    "clima": "interior frío",
+    "color": "blanco y azul pálido"
+   },
+   "sala": {
+    "luz": "luz tenue de lámpara en la sala; de día, luz natural suave",
+    "clima": "interior cerrado",
+    "color": "gris y crema"
+   },
+   "dormitorio": {
+    "luz": "luz azul de pantalla en la oscuridad",
+    "clima": "interior nocturno",
+    "color": "azul oscuro"
+   }
+  },
+  "caracterizacion": {
+   "ella": {
+    "ambiente": "comedor",
+    "rasgos_en_escena": "saco rojo oscuro, lentes, pelo largo; igual en toda la casa"
+   },
+   "ella_b": {
+    "ambiente": "comedor",
+    "rasgos_en_escena": "idéntica a ella: saco rojo oscuro, lentes, pelo largo"
+   },
+   "novio": {
+    "ambiente": "comedor",
+    "rasgos_en_escena": "saco gris azulado, corbata roja, pelo corto; igual en la casa"
+   },
+   "anfitrion": {
+    "ambiente": "comedor",
+    "rasgos_en_escena": "chaleco verde, barba, pelo corto; igual en la casa"
+   },
+   "cientifico": {
+    "ambiente": "comedor",
+    "rasgos_en_escena": "chaleco marrón, lentes, pelo corto; igual en la casa"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: ocho amigos cenan la noche que pasa un cometa. Se corta la luz. Dos de ellos cruzan la calle hasta la única casa con luz y vuelven con una caja con fotos numeradas y una paleta de ping pong. Desde otra casa ven una mesa puesta para ocho: son versiones de su propio grupo.",
+    "Acto 2: cruzar una zona oscura lleva a otra realidad, al azar. Ella sale a buscar y encuentra casas idénticas con otros grupos. En una, todo va bien y ella tiene a su novio; ella encierra a su versión, toma su lugar y, después, otra versión se esconde en el baño. Ella se desmaya en la sala, y al despertar nadie nota el cambio.",
+    "Acto 3 (uso interno, nunca en la voz): el teléfono del novio suena y quien llama es ella. No se muestra quién queda como la versión original."
+   ],
+   "hitos": [
+    {
+     "hito": "ocho amigos cenan la noche que pasa un cometa",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2
+     ]
+    },
+    {
+     "hito": "se corta la luz",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "dos amigos vuelven con una caja con fotos numeradas y una paleta de ping pong",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3,
+      4
+     ]
+    },
+    {
+     "hito": "desde otra casa ven una mesa puesta para ocho",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5,
+      6
+     ]
+    },
+    {
+     "hito": "cruzar la zona oscura cambia de realidad, al azar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "ella busca y encuentra casas idénticas con otros grupos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "en una casa todo va bien y ella tiene a su novio",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "ella encierra a su versión y toma su lugar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "otra versión se arrastra al baño y ella la domina",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "ella se desmaya en la sala y al despertar nadie nota el cambio",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13,
+      14
+     ]
+    },
+    {
+     "hito": "el teléfono del novio suena",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "quién llama y quién queda como original",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "qué pasa con la versión encerrada en el auto",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "ella": "Emily: la protagonista; su versión 'feliz' y la versión encerrada son copias de ella.",
+    "novio": "Kevin: su pareja; en la casa feliz es su novio de siempre.",
+    "anfitrion": "Mike: el anfitrión de la cena; se prepara para pelear contra sus copias.",
+    "cientifico": "Hugh: el amigo que cruza la calle y trae la caja; su hermano escribió un libro de física cuántica."
+   },
+   "palabras_spoiler": [
+    "Emily",
+    "Kevin",
+    "Mike",
+    "Hugh",
+    "Amir",
+    "Laurie",
+    "Lee",
+    "Beth",
+    "Miller"
+   ],
+   "fuentes": [
+    "Wikipedia (en), «Coherence (film)»: director y guion James Ward Byrkit; ocho amigos en la cena la noche del paso de un cometa; la caja con fotos numeradas y la paleta; la mesa puesta para ocho; la zona oscura que cambia de realidad al azar; la versión encerrada y la otra versión que se arrastra al baño; el desmayo y el teléfono. Leída el 31-12-2026.",
+    "Looper, «The Ending Of Coherence Explained» (17-06-2022): las realidades son al azar al cruzar la oscuridad; la casa feliz; el cambio de lugar con la versión; la caja con los objetos de cada realidad; el final con la llamada. Leída el 31-12-2026.",
+    "Nota: el nombre del cometa aparece en Wikipedia («Miller's Comet») y en Looper no; no entra en la voz. Los nombres de los personajes solo van en la ficha."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "8 amigos, 1 cometa y 4 versiones de la misma casa.",
+   "clave": "LA CENA",
+   "escena": "comedor noche | ella:caminar:sorpresa@-1.0~-0.7, novio:parado:neutral@0.4, anfitrion:parado:neutral@1.1 | mesa_ocho@0.2+ | general",
+   "ve": {
+    "amigos": "novio",
+    "casa": "mesa_ocho",
+    "cometa": "mesa_ocho"
+   }
+  },
+  {
+   "texto": "Pero esa noche, el cometa pasa cerca, y nadie sabe que cambiará quiénes son.",
+   "clave": "LA NOCHE",
+   "escena": "comedor noche | ella:parado:miedo@-0.4, novio:caminar:miedo@0.6~0.3, anfitrion:parado:sorpresa@1.0 | zona_oscura@0.9+ | general temblor",
+   "ve": {
+    "cometa": "zona_oscura",
+    "cambiará": "ella",
+    "noche": "zona_oscura"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Entonces, el científico y el anfitrión cruzan la calle y vuelven con una caja.",
+   "clave": "LA CAJA",
+   "escena": "calle noche | cientifico:caminar:decidido@-0.9~-0.3, anfitrion:caminar:neutral@1.1~0.6 | caja_fotos@0.4+ | lateral",
+   "ve": {
+    "cruzan": "cientifico",
+    "caja": "caja_fotos",
+    "científico": "cientifico",
+    "anfitrión": "anfitrion"
+   }
+  },
+  {
+   "texto": "Dentro hay fotos de todos, numeradas, y tú ves una paleta de ping pong.",
+   "clave": "LAS FOTOS",
+   "escena": "comedor noche | novio:parado:sorpresa@-0.6, ella:parado:miedo@0.6 | caja_fotos@0.5, dado_cae@0.85+ | primer_plano>medio",
+   "ve": {
+    "fotos": "caja_fotos",
+    "numeradas": "caja_fotos",
+    "paleta": "caja_fotos"
+   },
+   "inserto": "lista FOTOS NUMERADAS"
+  },
+  {
+   "texto": "Y por la ventana de al lado, tú ves una mesa puesta para ocho.",
+   "clave": "LA MESA",
+   "escena": "comedor noche | anfitrion:parado:sorpresa@-0.9, cientifico:caminar:miedo@0.9~0.5 | mesa_ocho@0.4 | medio",
+   "ve": {
+    "ventana": "anfitrion",
+    "mesa": "mesa_ocho",
+    "ocho": "mesa_ocho"
+   },
+   "inserto": "documento MESA PARA OCHO"
+  },
+  {
+   "texto": "Entonces entienden: ese lugar podría ser una versión del suyo.",
+   "clave": "LA VERSIÓN",
+   "escena": "comedor noche | ella:parado:miedo@-0.3, novio:parado:miedo@0.7 | | medio",
+   "ve": {
+    "versión": "ella",
+    "lugar": "novio"
+   }
+  },
+  {
+   "texto": "Tú cruzas una zona oscura afuera, y despiertas en otra realidad.",
+   "clave": "LA ZONA OSCURA",
+   "escena": "calle noche | ella:caminar:miedo@-0.8~-0.2 | zona_oscura@0.2+ | general>primer_plano",
+   "ve": {
+    "zona": "zona_oscura",
+    "oscura": "zona_oscura",
+    "realidad": "ella"
+   },
+   "inserto": "mapa CALLE>OTRA REALIDAD"
+  },
+  {
+   "texto": "El destino es al azar, así que volver depende de la suerte.",
+   "clave": "EL AZAR",
+   "escena": "calle noche | novio:parado:miedo@-0.5, ella:parado:miedo@0.6 | zona_oscura@0.2 | medio",
+   "ve": {
+    "azar": "zona_oscura",
+    "suerte": "novio"
+   }
+  },
+  {
+   "texto": "Entonces ella sale a buscar, y tú ves cuatro casas idénticas con otros grupos.",
+   "clave": "LA BÚSQUEDA",
+   "escena": "calle dia extras3 | ella:caminar:decidido@-0.8~0.2 | | general",
+   "ve": {
+    "buscar": "ella",
+    "casas": "ella",
+    "grupos": "ella"
+   },
+   "inserto": "lista CASAS IDÉNTICAS"
+  },
+  {
+   "texto": "Pero encuentra una donde todo va bien, y tiene a su novio.",
+   "clave": "LA CASA FELIZ",
+   "escena": "comedor noche | ella:parado:feliz@0.5, novio:parado:feliz@-0.4 | mesa_ocho@0.6 | medio",
+   "ve": {
+    "encuentra": "ella",
+    "novio": "novio",
+    "va": "mesa_ocho"
+   }
+  },
+  {
+   "texto": "Tú ves cómo ella la duerme, la encierra en el auto y ocupa su lugar.",
+   "clave": "EL CAMBIO",
+   "escena": "calle noche | ella:hablar:enojo@-0.9, ella_b:caminar:miedo@0.9~0.5 | maletero@0.1 | primer_plano>general",
+   "ve": {
+    "encierra": "maletero",
+    "lugar": "ella",
+    "duerme": "ella_b"
+   }
+  },
+  {
+   "texto": "Lo peor es que otra versión de ella se arrastra al baño, y hay que dominarla.",
+   "clave": "EL BAÑO",
+   "escena": "bano noche | ella:parado:miedo@-0.4, ella_b:agachado:miedo@0.8 | espejo@0.6+ | medio",
+   "ve": {
+    "versión": "ella_b",
+    "baño": "ella_b",
+    "dominarla": "ella"
+   }
+  },
+  {
+   "texto": "Tú la ves ocultar a la otra, y luego se desmaya en la sala.",
+   "clave": "EL DESMAYO",
+   "escena": "sala noche | ella:acostado:neutral@0.2, novio:parado:miedo@-0.8 | | general",
+   "ve": {
+    "ocultar": "ella",
+    "sala": "novio",
+    "desmaya": "ella"
+   }
+  },
+  {
+   "texto": "Al despertar, todo parece igual. Nadie nota el cambio.",
+   "clave": "LA CALMA",
+   "escena": "sala dia | ella:parado:neutral@-0.4, novio:caminar:neutral@0.8~0.4, anfitrion:parado:neutral@1.2 | | general",
+   "ve": {
+    "despertar": "ella",
+    "nadie": "anfitrion",
+    "cambio": "ella"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees que todo acabó, el teléfono de él suena…",
+   "clave": null,
+   "escena": "dormitorio dia | novio:telefono:sorpresa@-0.6, ella:parado:sorpresa@0.6 | tele_gemela@-0.8+ | primer_plano",
+   "ve": {
+    "teléfono": "tele_gemela",
+    "suena": "novio",
+    "acabó": "ella"
+   },
+   "insinuado": true,
+   "inserto": "telefono TELÉFONO SUENA"
+  },
+  {
+   "texto": "Se trata de Coherence.",
+   "clave": null,
+   "escena": "sala noche | ella:parado:neutral@-1.1, novio:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿te quedarías con tus amigos?",
+   "clave": "EL DILEMA",
+   "escena": "comedor noche | ella:caminar:miedo@-0.5~-0.2, novio:parado:miedo@0.5 | mesa_ocho@0.6 | lateral",
+   "ve": {
+    "amigos": "novio",
+    "quedarías": "ella"
+   }
+  },
+  {
+   "texto": "Envíasela a ese amigo con quien cenas siempre.",
+   "clave": null,
+   "escena": "comedor dia extras3 | ella:parado:feliz@-0.4, novio:caminar:feliz@0.6~0.2 | mesa_ocho@0.9 | general",
+   "ve": {
+    "amigo": "novio",
+    "cenas": "mesa_ocho"
+   },
+   "compartir": true
+  }
+ ],
+ "explica": [
+  {
+   "frase": 12,
+   "idea": "la otra versión que se esconde",
+   "elemento": "espejo",
+   "etapas": [
+    "aparece el reflejo",
+    "la versión se aleja"
+   ]
+  },
+  {
+   "frase": 4,
+   "idea": "los números de las fotos salen de tirar un dado",
+   "elemento": "dado_cae",
+   "etapas": [
+    "el dado cae sobre la mesa",
+    "sale el número de la foto"
+   ]
+  },
+  {
+   "frase": 15,
+   "idea": "la llamada que llega desde otra versión",
+   "elemento": "tele_gemela",
+   "etapas": [
+    "la pantalla se enciende",
+    "la llamada entra"
+   ]
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "la cena de ocho",
+   "obra": "ocho amigos cenan la noche que pasa un cometa",
+   "elemento": "mesa_ocho"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "la noche del cometa",
+   "obra": "el cometa pasa cerca de la Tierra y se corta la luz",
+   "elemento": "zona_oscura"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "la caja",
+   "obra": "dos amigos vuelven con una caja misteriosa",
+   "elemento": "caja_fotos"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "las fotos numeradas",
+   "obra": "dentro hay fotos de todos, numeradas, y una paleta de ping pong",
+   "elemento": "caja_fotos"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "la mesa de ocho",
+   "obra": "desde la ventana de otra casa, una mesa puesta para ocho",
+   "elemento": "mesa_ocho"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "la versión de la casa",
+   "obra": "la casa podría ser una versión de la suya",
+   "elemento": "ella"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "la zona oscura",
+   "obra": "zona oscura que lleva a otra realidad",
+   "elemento": "zona_oscura"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "el azar",
+   "obra": "el destino al azar al cruzar la oscuridad",
+   "elemento": "zona_oscura"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "las casas idénticas",
+   "obra": "casas idénticas con otros grupos de amigos",
+   "elemento": "ella"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "la casa feliz",
+   "obra": "una casa donde todo va bien y ella tiene a su novio",
+   "elemento": "novio"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el cambio de lugar",
+   "obra": "ella encierra a su versión y ocupa su lugar",
+   "elemento": "maletero"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "la versión del baño",
+   "obra": "otra versión se arrastra al baño y ella la domina",
+   "elemento": "ella_b"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el desmayo",
+   "obra": "ella se desmaya en la sala",
+   "elemento": "ella"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "el despertar",
+   "obra": "al despertar, nadie nota el cambio",
+   "elemento": "ella"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "el teléfono",
+   "obra": "el teléfono del novio suena",
+   "elemento": "telefono"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "la pregunta",
+   "obra": "si fueras tú, ¿te quedarías en esa casa?",
+   "elemento": "mesa_ocho"
+  }
+ ]
+}

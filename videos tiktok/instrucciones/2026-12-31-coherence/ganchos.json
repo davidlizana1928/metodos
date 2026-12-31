@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "8 amigos, 1 cometa y 4 versiones de la misma casa.",
+  "ingles": "8 friends, 1 comet and 4 versions of the same house.",
+  "forma": "cifra",
+  "puntaje": 54,
+  "puntaje_base": 44,
+  "banda": "WEAK",
+  "formula": "The List",
+  "puntaje_es": 44,
+  "propiedades": {
+   "SPECIFICITY": 100,
+   "ADDRESS": 26,
+   "STAKES": 36,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "8 amigos, 1 cometa y 4 versiones de la misma casa.",
+   "ingles": "8 friends, 1 comet and 4 versions of the same house.",
+   "forma": "cifra",
+   "puntaje": 54,
+   "puntaje_base": 44,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 44,
+   "propiedades": {
+    "SPECIFICITY": 100,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "1 cometa apaga la luz, y ninguno de ellos vuelve a ser el mismo.",
+   "ingles": "1 comet turns off the lights, and none of them ever becomes the same again.",
+   "forma": "cifra",
+   "puntaje": 49,
+   "puntaje_base": 39,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Y si al cruzar la calle despiertas en otra versión de tu vida?",
+   "ingles": "What if crossing the street you wake up in another version of your life?",
+   "forma": "pregunta",
+   "puntaje": 46,
+   "puntaje_base": 46,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 59,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que una cena con tus amigos se repite cuatro veces.",
+   "ingles": "Imagine a dinner with your friends repeating four times.",
+   "forma": "imagina",
+   "puntaje": 44,
+   "puntaje_base": 40,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Una cena, un cometa y ocho amigos que ya no son los mismos.",
+   "ingles": "A dinner, a comet and eight friends who are no longer the same.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "The Deadline",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}

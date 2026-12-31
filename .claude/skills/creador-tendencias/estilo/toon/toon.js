@@ -1606,6 +1606,14 @@ const PROPS = {
   mutos: { capa: "mid", f: (x) => G(`translate(${x},620)`, `<g data-a="barre" data-b="">${Array.from({ length: 7 }, (_, i) => { const px = (i % 4) * 110 - 160, py = Math.floor(i / 4) * 90 + (i % 2) * 30, c = ["#ff5ab8", "#ffd84a", "#5ad8ff"][i % 3]; return Pa(`M${px - 40},${py} Q${px - 20},${py - 30} ${px},${py} Q${px + 20},${py - 30} ${px + 40},${py}`, c, ol(4)) + Ci(px, py + 4, 10, c, ol(3)); }).join("")}</g>`) },
   // libro abierto (la novela que se lee en voz alta)
   carta: { capa: "main", f: (x) => G(`translate(${x},${PISO - 260}) rotate(-6)`, Pa("M-120,-70 L120,-70 L120,70 L-120,70Z", "#fbf6ea", ol(6)) + Pa("M-120,-70 L0,18 L120,-70", "none", `stroke="#8a2a2a" stroke-width="8"`) + R(-120, 40, 240, 4, "#c9bfa6")) },
+  // caja de cartón con cinta, donde están las fotos numeradas
+  caja_fotos: { capa: "main", f: (x) => R(x - 150, PISO - 200, 300, 200, "#b88a50", ol(6)) + R(x - 162, PISO - 236, 324, 42, "#c9a06a", ol(5)) + R(x - 22, PISO - 236, 44, 236, "#e6d3a6", ol(3)) },
+  // mesa larga para ocho: ocho platos en fila, la cena que se repite
+  mesa_ocho: { capa: "fore", f: (x) => R(x - 460, 1320, 920, 46, "#6a4a32", ol(6)) + R(x - 440, 1366, 40, 500, "#5a3a26", ol(5)) + R(x + 400, 1366, 40, 500, "#5a3a26", ol(5)) + Array.from({ length: 8 }, (_, i) => El(x - 385 + i * 110, 1300, 40, 14, "#fbf6ea", ol(3))).join("") },
+  // zona oscura que cambia de realidad: un hueco negro con anillo azul
+  zona_oscura: { capa: "mid", f: (x) => El(x, PISO - 150, 300, 220, "#05060a", 'opacity=".95"') + El(x, PISO - 150, 320, 240, "none", 'stroke="#58c4ff" stroke-width="6" opacity=".7"') },
+  // maletero abierto de un auto, con la tapa levantada
+  maletero: { capa: "main", f: (x) => R(x - 160, PISO - 170, 320, 130, "#1a1a20", ol(5)) + Pa(`M${x - 160},${PISO - 170} L${x - 200},${PISO - 260} L${x + 160},${PISO - 270} L${x + 160},${PISO - 170}Z`, "#3a3a44", ol(6)) },
   libro: { capa: "main", f: (x) => G(`translate(${x},${PISO - 330}) rotate(-8)`, Pa("M0,0 Q-70,-24 -130,-6 L-130,90 Q-70,72 0,96Z", "#fbf6ea", ol(5)) + Pa("M0,0 Q70,-24 130,-6 L130,90 Q70,72 0,96Z", "#f4eedc", ol(5)) + R(-6, -2, 12, 100, "#8a2a2a") + Array.from({ length: 5 }, (_, i) => Li(-110, 14 + i * 14, -20, 18 + i * 14, "#9a9080", 4) + Li(20, 18 + i * 14, 110, 14 + i * 14, "#9a9080", 4)).join("") + Pa("M-140,94 Q-70,80 0,104 Q70,80 140,94", "none", `stroke="#8a2a2a" stroke-width="10"`)) },
   // huellas que aparecen una tras otra en el suelo (un rastro que se sigue)
   huellas: { capa: "main", f: (x) => Array.from({ length: 8 }, (_, i) => { const hx = x - 420 + i * 120, hy = PISO + 60 + (i % 2) * 50; return `<g data-a="huella" data-b="" data-v="${i}" opacity="0">${El(hx - 12, hy, 12, 20, "#5a3a22", 'opacity=".75"')}${El(hx + 12, hy, 12, 20, "#5a3a22", 'opacity=".75"')}</g>`; }).join("") },
