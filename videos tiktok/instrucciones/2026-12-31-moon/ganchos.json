@@ -1,0 +1,141 @@
+{
+ "ganador": {
+  "gancho": "1 astronauta, 3 años solo en la Luna, y 2 semanas para volver.",
+  "ingles": "1 astronaut, 3 years alone on the Moon, and 2 weeks to go home.",
+  "forma": "cifra",
+  "puntaje": 54,
+  "puntaje_base": 44,
+  "banda": "WEAK",
+  "formula": "The List",
+  "puntaje_es": 44,
+  "propiedades": {
+   "SPECIFICITY": 100,
+   "ADDRESS": 26,
+   "STAKES": 36,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "1 astronauta, 3 años solo en la Luna, y 2 semanas para volver.",
+   "ingles": "1 astronaut, 3 years alone on the Moon, and 2 weeks to go home.",
+   "forma": "cifra",
+   "puntaje": 54,
+   "puntaje_base": 44,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 44,
+   "propiedades": {
+    "SPECIFICITY": 100,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que llevas 3 años solo en la Luna, y tu única compañía es un robot.",
+   "ingles": "Imagine you have spent 3 years alone on the Moon, and your only company is a robot.",
+   "forma": "imagina",
+   "puntaje": 52,
+   "puntaje_base": 48,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 62,
+    "ADDRESS": 96,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "3 años solos en la Luna, y tu contrato termina en dos semanas.",
+   "ingles": "3 years alone on the Moon, and your contract ends in two weeks.",
+   "forma": "cifra",
+   "puntaje": 52,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Someone Else's Result",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 62,
+    "ADDRESS": 46,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina 3 años solo en la Luna, con un robot como única compañía.",
+   "ingles": "Imagine 3 years alone on the Moon, with a robot as your only company.",
+   "forma": "cifra",
+   "puntaje": 52,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 62,
+    "ADDRESS": 46,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "1 hombre, 2 versiones de sí mismo y una base lunar que miente.",
+   "ingles": "1 man, 2 versions of himself and a lunar base that lies.",
+   "forma": "cifra",
+   "puntaje": 51,
+   "puntaje_base": 41,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "1 astronauta, 3 años solos en la Luna y un secreto que lo cambia todo.",
+   "ingles": "1 astronaut, 3 years alone on the Moon and a secret that changes everything.",
+   "forma": "cifra",
+   "puntaje": 50,
+   "puntaje_base": 40,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 42,
+   "propiedades": {
+    "SPECIFICITY": 68,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Y si al abrir la puerta de la base te encuentras con otro tú?",
+   "ingles": "What if when you open the base door you find another you?",
+   "forma": "pregunta",
+   "puntaje": 47,
+   "puntaje_base": 47,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 59,
+    "BREVITY": 100
+   }
+  }
+ ]
+}

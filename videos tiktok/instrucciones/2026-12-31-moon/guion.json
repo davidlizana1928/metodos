@@ -1,0 +1,602 @@
+{
+ "titulo": "Moon",
+ "anio": "2009",
+ "tipo": "pelicula",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#0b2a4f",
+  "b": "#e8eef4",
+  "acento": "#ff7a1a"
+ },
+ "reparto": {
+  "astronauta": "hombre pelo=corto colorPelo=#3a2a1e chaleco=#c8d0d8 saco=#8a9098 pantalon=#4a4e58 zapatos=#111",
+  "clon": "hombre pelo=corto colorPelo=#3a2a1e chaleco=#c8d0d8 saco=#8a9098 pantalon=#4a4e58 zapatos=#111",
+  "robot": "hombre ficticio robot panel=#2a3340 brillo=#00e5ff piel=#c8d0d8 ropa=#4a5260 pantalon=#3a3f48"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el contrato de 3 años"
+  },
+  {
+   "desde": 5,
+   "nombre": "el accidente y la copia"
+  },
+  {
+   "desde": 9,
+   "nombre": "la bóveda de clones"
+  },
+  {
+   "desde": 12,
+   "nombre": "la antena destruida"
+  }
+ ],
+ "plazo": {
+  "desde": 3,
+  "texto": "2 SEMANAS",
+  "tipo": "reloj"
+ },
+ "firma": {
+  "paleta": "gris lunar y negro del espacio, con la luz fría de la base",
+  "lugares": [
+   "espacio",
+   "base",
+   "boveda"
+  ],
+  "personajes": [
+   "astronauta",
+   "clon",
+   "robot"
+  ],
+  "objetos": [
+   "nucleo",
+   "rover_lunar",
+   "tripode",
+   "espejo",
+   "alarma",
+   "avion",
+   "tele_gemela",
+   "bloques",
+   "cama"
+  ],
+  "icono": {
+   "objeto": "rover_lunar",
+   "frases": [
+    1,
+    5,
+    6
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el astronauta caminando sobre la Luna"
+   },
+   {
+    "frase": 9,
+    "momento": "la bóveda de copias"
+   },
+   {
+    "frase": 13,
+    "momento": "el equipo de rescate"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     5,
+     6
+    ],
+    "momento": "el accidente y la copia inconsciente"
+   },
+   {
+    "frases": [
+     9,
+     10
+    ],
+    "momento": "la bóveda y la señal bloqueada"
+   },
+   {
+    "frases": [
+     11,
+     12
+    ],
+    "momento": "el sacrificio y la antena destruida"
+   }
+  ],
+  "tema": "la identidad: ¿qué te hace real, el recuerdo o el cuerpo?",
+  "spoilers": [
+   "el destino final de cada clon",
+   "quién llega a la Tierra y cómo se engaña al rescate",
+   "la hija que contesta por radio"
+  ],
+  "tratamiento": {
+   "genero": [
+    "suspenso"
+   ],
+   "tono": "encierro en la Luna: planos cercanos en la discusión, luz de base fría, silencio del espacio y temblor en los golpes",
+   "gancho": "curiosidad",
+   "por_que": "un astronauta, dos versiones de sí mismo y una base que miente: el misterio se entiende en un segundo"
+  },
+  "ambiente": {
+   "espacio": {
+    "luz": "luz gris del suelo lunar bajo el sol duro",
+    "clima": "vacío, sin aire",
+    "color": "gris y negro"
+   },
+   "base": {
+    "luz": "luz blanca fría de la base, con paneles",
+    "clima": "interior cerrado y silencioso",
+    "color": "blanco y azul pálido"
+   },
+   "boveda": {
+    "luz": "luz azul tenue de cápsulas en fila",
+    "clima": "frío y oscuro",
+    "color": "azul y gris"
+   }
+  },
+  "caracterizacion": {
+   "astronauta": {
+    "ambiente": "base",
+    "rasgos_en_escena": "chaleco claro, saco gris, pelo corto; igual en la base y en la Luna"
+   },
+   "clon": {
+    "ambiente": "base",
+    "rasgos_en_escena": "idéntico al astronauta: chaleco claro, saco gris, pelo corto"
+   },
+   "robot": {
+    "ambiente": "base",
+    "rasgos_en_escena": "robot con panel de luz azul y antena; igual en toda la base"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: un astronauta extrae helio-3 en el lado oculto de la Luna para una empresa. Le quedan dos semanas de contrato. Tras un accidente con el rover despierta en la enfermería sin recordarlo.",
+    "Acto 2: encuentra a su copia inconsciente. El robot confiesa que ambos son clones. Los clones anteriores enfermaron al terminar su contrato; hay cientos de copias dormidas en una bóveda secreta. La empresa bloquea la señal. El mayor decide ayudar al más joven a escapar, y el más joven destruye la antena de bloqueo con una máquina.",
+    "Acto 3 (uso interno, nunca en la voz): llega el equipo de rescate; no se cuenta cómo se engaña al equipo ni el destino final de cada clon."
+   ],
+   "hitos": [
+    {
+     "hito": "extrae helio-3 en el lado oculto de la Luna y le quedan dos semanas de contrato",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "hito": "su única compañía es un robot con inteligencia artificial",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "un accidente con el rover y despertar en la enfermería sin recuerdos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "encuentra a su copia inconsciente entre los restos del rover",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "el robot confiesa que ambos son clones",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "los clones anteriores enfermaron al terminar su contrato",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "hay cientos de copias dormidas en una bóveda secreta",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9
+     ]
+    },
+    {
+     "hito": "la empresa bloquea la señal para que ningún clon hable con la Tierra",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "el mayor decide ayudar al más joven a escapar",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "el más joven destruye la antena de bloqueo con una máquina",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "llega el equipo de rescate",
+     "acto": 3,
+     "tipo": "insinuado",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "cómo se engaña al equipo de rescate",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el destino final de cada clon y quién llega a la Tierra",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "astronauta": "Sam Bell (Sam Rockwell): el astronauta del contrato de tres años; el original.",
+    "clon": "Sam Bell, copia más joven: despierta con los recuerdos implantados de su esposa e hija.",
+    "robot": "GERTY (voz de Kevin Spacey): la inteligencia artificial de la base; sin nombre en la voz."
+   },
+   "palabras_spoiler": [
+    "Sam",
+    "Bell",
+    "Rockwell",
+    "Spacey",
+    "GERTY",
+    "Tess",
+    "Eve",
+    "Lunar",
+    "Industries",
+    "Sarang",
+    "Duncan",
+    "Jones",
+    "Helium"
+   ],
+   "fuentes": [
+    "Wikipedia (en), «Moon (2009 film)»: dirigida por Duncan Jones; un astronauta en un contrato de tres años de minería de helio-3 en el lado oculto de la Luna; accidente con el rover; GERTY confiesa que ambos son clones; los clones anteriores enfermaron al terminar su contrato; bóveda con cientos de clones dormidos; bloqueo de la señal; el más joven destruye la antena con una cosechadora. Leída el 31-12-2026.",
+    "Extractos de búsqueda web de explicaciones de Slash Film y High On Films sobre el final (31-12-2026): confirman a los clones y el bloqueo de la señal; difieren en la última secuencia, que no se usa.",
+    "Nota: el nombre de la empresa (Lunar Industries) y el de la estación (Sarang) aparecen en Wikipedia; no entran en la voz. La cosechadora se describe como «máquina» en la voz."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "1 astronauta, 3 años solo en la Luna, y 2 semanas para volver.",
+   "clave": "LA LUNA",
+   "escena": "espacio dia | astronauta:caminar:neutral@-0.6~-0.2 | rover_lunar@0.8+ | general>primer_plano",
+   "ve": {
+    "astronauta": "astronauta",
+    "Luna": "espacio",
+    "solo": "astronauta"
+   }
+  },
+  {
+   "texto": "Extrae helio-3 en el lado oculto de la Luna, para una empresa que vende combustible.",
+   "clave": "EL HELIO",
+   "escena": "espacio dia | astronauta:caminar:decidido@-0.5~0.2 | nucleo@0.8+ | lateral",
+   "ve": {
+    "Extrae": "astronauta",
+    "Luna": "espacio",
+    "empresa": "nucleo"
+   }
+  },
+  {
+   "texto": "Le quedan dos semanas, y nadie sabe qué le espera al terminar su contrato.",
+   "clave": "EL CONTRATO",
+   "escena": "base noche | astronauta:parado:miedo@-0.3 | cama@0.8 | medio",
+   "ve": {
+    "semanas": "cama",
+    "contrato": "astronauta",
+    "espera": "astronauta"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Tú ves que su única compañía es un robot con inteligencia artificial.",
+   "clave": "LA COMPAÑÍA",
+   "escena": "base dia | astronauta:parado:neutral@-0.4, robot:parado:neutral@0.7 | | primer_plano",
+   "ve": {
+    "compañía": "robot",
+    "robot": "robot",
+    "inteligencia": "robot"
+   }
+  },
+  {
+   "texto": "Pero tras un accidente con el rover, despierta en la enfermería, sin recordar nada.",
+   "clave": "EL ACCIDENTE",
+   "escena": "base noche | astronauta:caminar:miedo@-0.5~-0.2 | alarma@0.6+, rover_lunar@0.9 | lateral",
+   "ve": {
+    "accidente": "alarma",
+    "despierta": "astronauta",
+    "enfermería": "astronauta"
+   }
+  },
+  {
+   "texto": "Entonces encuentra a otro él, inconsciente, entre los restos del rover.",
+   "clave": "LA COPIA",
+   "escena": "espacio dia | clon:acostado:neutral@0.1, astronauta:caminar:sorpresa@-0.7~-0.4 | rover_lunar@0.7, restos@0.5 | general>primer_plano",
+   "ve": {
+    "encuentra": "astronauta",
+    "inconsciente": "clon",
+    "restos": "restos"
+   }
+  },
+  {
+   "texto": "Tú ves a los dos iguales discutir, y el robot confiesa que ambos son copias.",
+   "clave": "LA VERDAD",
+   "escena": "base dia | astronauta:parado:enojo@-0.5, clon:parado:enojo@0.5, robot:parado:neutral@1.0 | espejo@-0.2+ | primer_plano",
+   "ve": {
+    "iguales": "espejo",
+    "discutir": "astronauta",
+    "copias": "clon"
+   }
+  },
+  {
+   "texto": "Lo peor es que los clones anteriores enfermaron al terminar su contrato.",
+   "clave": "EL DESTINO",
+   "escena": "base noche | astronauta:parado:triste@-1.0 | cama@-0.2 | lateral",
+   "ve": {
+    "clones": "astronauta",
+    "enfermaron": "cama",
+    "contrato": "cama"
+   }
+  },
+  {
+   "texto": "Entonces la empresa guarda cientos de copias dormidas en una bóveda secreta.",
+   "clave": "LA BÓVEDA",
+   "escena": "boveda noche extras3 | astronauta:parado:miedo@-0.7, clon:acostado:miedo@-0.1 | bloques@-1.5+ | general",
+   "ve": {
+    "empresa": "bloques",
+    "copias": "bloques",
+    "bóveda": "bloques"
+   },
+   "inserto": "lista COPIAS DORMIDAS"
+  },
+  {
+   "texto": "Tú ves cómo la empresa bloquea la señal, para que ningún clon hable con la Tierra.",
+   "clave": "LA SEÑAL",
+   "escena": "boveda noche | astronauta:hablar:enojo@-1.3, clon:parado:miedo@-0.8 | tele_gemela@-0.2+, tierra@0.9+ | medio",
+   "ve": {
+    "señal": "tele_gemela",
+    "bloquea": "tele_gemela",
+    "clon": "clon"
+   }
+  },
+  {
+   "texto": "Por eso, el mayor empeora y decide ayudar al más joven a escapar.",
+   "clave": "EL SACRIFICIO",
+   "escena": "espacio dia | astronauta:caminar:miedo@-0.9~-0.5, clon:caminar:decidido@0.7~0.3 | | general",
+   "ve": {
+    "mayor": "astronauta",
+    "joven": "clon",
+    "escapar": "clon"
+   }
+  },
+  {
+   "texto": "Pero tú ves cómo el más joven destruye la antena de bloqueo, sin importarle su contrato.",
+   "clave": "LA ANTENA",
+   "escena": "espacio noche | clon:correr:decidido@-0.4~0.4 | tripode@0.8+ | general>primer_plano temblor",
+   "ve": {
+    "antena": "tripode",
+    "destruye": "clon",
+    "bloqueo": "tripode"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees que todo acabó, llega el equipo de rescate…",
+   "clave": null,
+   "escena": "espacio dia | astronauta:caminar:miedo@-1.0~-0.8, clon:parado:miedo@0.2 | avion@1.0+ | general",
+   "ve": {
+    "equipo": "avion",
+    "rescate": "avion",
+    "acabó": "astronauta"
+   },
+   "insinuado": true
+  },
+  {
+   "texto": "Se trata de Moon.",
+   "clave": null,
+   "escena": "espacio noche | astronauta:parado:neutral@-1.1, clon:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿te quedarías en la Luna?",
+   "clave": "EL DILEMA",
+   "escena": "espacio noche | astronauta:parado:miedo@-0.5, clon:parado:miedo@0.5 | | lateral",
+   "ve": {
+    "Luna": "espacio",
+    "quedarías": "astronauta"
+   }
+  },
+  {
+   "texto": "Envíasela a quien ame la buena ciencia ficción.",
+   "clave": null,
+   "escena": "base dia extras3 | astronauta:caminar:feliz@-0.4~-0.1, robot:parado:feliz@0.7 | | general",
+   "ve": {
+    "ficción": "robot",
+    "ame": "astronauta"
+   },
+   "compartir": true
+  }
+ ],
+ "explica": [
+  {
+   "frase": 5,
+   "idea": "el accidente que te deja sin memoria",
+   "elemento": "alarma",
+   "etapas": [
+    "la alarma se enciende",
+    "la alarma suena tras el choque"
+   ]
+  },
+  {
+   "frase": 7,
+   "idea": "la copia que es un reflejo del original",
+   "elemento": "espejo",
+   "etapas": [
+    "aparece el reflejo",
+    "la copia se aleja"
+   ]
+  },
+  {
+   "frase": 10,
+   "idea": "la señal que se bloquea",
+   "elemento": "tele_gemela",
+   "etapas": [
+    "la pantalla se enciende",
+    "la señal se corta"
+   ]
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "el astronauta en la Luna",
+   "obra": "un astronauta camina por la Luna, solo, con 2 semanas de contrato",
+   "elemento": "rover_lunar"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "el helio-3",
+   "obra": "extrae helio-3 en el lado oculto de la Luna",
+   "elemento": "nucleo"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "el contrato",
+   "obra": "el contrato termina en la Luna y nadie sabe qué espera",
+   "elemento": "cama"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "el robot",
+   "obra": "su única compañía es un robot con inteligencia artificial",
+   "elemento": "robot"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "el accidente",
+   "obra": "tras un accidente, despierta en la enfermería",
+   "elemento": "alarma"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "la copia",
+   "obra": "encuentra a otro él inconsciente entre los restos",
+   "elemento": "clon"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "el robot confiesa",
+   "obra": "el robot confiesa que ambos son copias",
+   "elemento": "espejo"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "los clones anteriores",
+   "obra": "clones anteriores que enfermaron al terminar su contrato",
+   "elemento": "cama"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "la bóveda",
+   "obra": "cientos de copias dormidas en una bóveda secreta",
+   "elemento": "bloques"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "la señal bloqueada",
+   "obra": "la empresa bloquea la señal para que nadie hable con la Tierra",
+   "elemento": "tele_gemela"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "el sacrificio",
+   "obra": "el mayor decide ayudar al más joven a escapar",
+   "elemento": "clon"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "la antena destruida",
+   "obra": "el más joven destruye la antena de bloqueo",
+   "elemento": "tripode"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "el rescate",
+   "obra": "llega el equipo de rescate",
+   "elemento": "avion"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "la Luna",
+   "obra": "si fueras tú, ¿te quedarías en la Luna?",
+   "elemento": "espacio"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "la ciencia ficción",
+   "obra": "envíasela a quien ame la ciencia ficción",
+   "elemento": "robot"
+  }
+ ]
+}
