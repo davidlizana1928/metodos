@@ -107,7 +107,7 @@
 | 17 | dilema | 2 | 1 | 2 | 1 | 1 | **7** |
 
 - **Promedio:** 7,1 sobre 10 en 11 cuadros clave; 8 o más en 3 de 11 (frases 1, 10 y 16).
-- **Cuadros bajo 8 (7 de 11):** no se corrigieron. Las correcciones son de motor (personajes más grandes en las frases 3, 9 y 15, figurantes y un plano detalle de la carta). Se entregan con esta nota; ver la entrega.
+- **Cuadros bajo 8 (8 de 11: frases 2, 3, 5, 6, 9, 12, 15 y 17):** no se corrigieron. Las correcciones son de motor (personajes más grandes en las frases 3, 9 y 15, figurantes y un plano detalle de la carta). Se entregan con esta nota; ver la entrega.
 
 ## Publicación
 
