@@ -1,0 +1,629 @@
+{
+ "titulo": "La llegada",
+ "anio": "2016",
+ "tipo": "pelicula",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#0f1722",
+  "b": "#e9eef2",
+  "acento": "#7fd4ff"
+ },
+ "reparto": {
+  "protagonista": "mujer pelo=corto colorPelo=#3b2a1f ropa=#5a6a7a saco=#2f3a4a pantalon=#2a2a33 zapatos=#222",
+  "ian": "hombre pelo=corto colorPelo=#2a2420 lentes ropa=#e8e4da saco=#4a3a2a pantalon=#2a2a33 zapatos=#222",
+  "militar": "hombre placa gorra=#3d4a2e saco=#3d4a2e corbata=#1a1a1a ropa=#d8d8d0 pantalon=#3d4a2e zapatos=#111 bigote"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el mensaje de las naves"
+  },
+  {
+   "desde": 6,
+   "nombre": "la amenaza y la palabra arma"
+  },
+  {
+   "desde": 12,
+   "nombre": "las visiones"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la historia no tiene una cuenta regresiva; el «no hay tiempo» es el mensaje, no un reloj"
+ },
+ "firma": {
+  "paleta": "azul noche y gris frío, con luz celeste de la nave",
+  "lugares": [
+   "espacio",
+   "desierto",
+   "base",
+   "sala_juntas",
+   "nave"
+  ],
+  "personajes": [
+   "protagonista",
+   "ian",
+   "militar"
+  ],
+  "objetos": [
+   "nave_alien",
+   "logograma"
+  ],
+  "icono": {
+   "objeto": "nave_alien",
+   "frases": [
+    1,
+    3,
+    15
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la nave oscura sobre el desierto de noche"
+   },
+   {
+    "frase": 3,
+    "momento": "las doce naves de más de 500 metros"
+   },
+   {
+    "frase": 4,
+    "momento": "los símbolos circulares en el suelo"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     8,
+     9
+    ],
+    "momento": "la palabra herramienta y la nave"
+   },
+   {
+    "frases": [
+     10,
+     11
+    ],
+    "momento": "el símbolo del tiempo y las doce naves"
+   }
+  ],
+  "tema": "la comunicación: ¿qué significa un mensaje cuando no hay tiempo para entenderlo?",
+  "spoilers": [
+   "la hija de la protagonista y su destino",
+   "el final y cómo se resuelve la tensión entre países",
+   "el porqué del lenguaje como regalo"
+  ],
+  "tratamiento": {
+   "genero": [
+    "ciencia_ficcion",
+    "suspenso"
+   ],
+   "tono": "noche azul y fría, cámara cercana en la duda, temblor en el giro y sala de juntas con luz de tubos",
+   "gancho": "curiosidad",
+   "por_que": "un mensaje de 12 naves que dice «no hay tiempo» se entiende en una frase y el resto es tensión"
+  },
+  "ambiente": {
+   "espacio": {
+    "luz": "noche cerrada con luz celeste",
+    "clima": "silencio, sin aire",
+    "color": "azul noche y celeste"
+   },
+   "desierto": {
+    "luz": "noche fría o día seco bajo el cielo abierto",
+    "clima": "viento en la arena",
+    "color": "ocre, gris y azul noche"
+   },
+   "nave": {
+    "luz": "luz celeste de la nave, con columnas iluminadas",
+    "clima": "silencio tenso",
+    "color": "gris azulado y celeste"
+   },
+   "base": {
+    "luz": "luz diurna fría de campamento",
+    "clima": "frío seco",
+    "color": "gris y verde oliva"
+   },
+   "sala_juntas": {
+    "luz": "luz fría de tubos fluorescentes",
+    "clima": "silencio clínico",
+    "color": "gris y azul pálido"
+   }
+  },
+  "caracterizacion": {
+   "protagonista": {
+    "ambiente": "base",
+    "rasgos_en_escena": "chaqueta gris azulada, pelo corto; igual en todo el video"
+   },
+   "ian": {
+    "ambiente": "base",
+    "rasgos_en_escena": "lentes, camisa clara y saco marrón; igual en todo el video"
+   },
+   "militar": {
+    "ambiente": "sala_juntas",
+    "rasgos_en_escena": "uniforme verde oliva, gorra, placa y bigote"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: doce naves de más de 500 metros llegan y se sitúan en distintos puntos del planeta. El gobierno de Estados Unidos recluta a una lingüista y la lleva a Montana junto a un físico. Descubren una escritura de símbolos circulares.",
+    "Acto 2: la protagonista aprende el idioma y empieza a tener visiones. Rusia traduce «no hay tiempo» como posible amenaza; China traduce una palabra como «arma». Ella sostiene que significa «herramienta». El físico descubre que el símbolo del tiempo está en todo el mensaje, repartido entre las doce naves.",
+    "Acto 3 (uso interno, nunca en la voz): la hija de la protagonista, el destino de esa hija y cómo el lenguaje le da a la protagonista la memoria del futuro; la tensión entre países se resuelve con una decisión suya."
+   ],
+   "hitos": [
+    {
+     "hito": "doce naves de más de 500 metros llegan y se reparten por el planeta",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "el gobierno de Estados Unidos recluta a una lingüista y la lleva a Montana",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "la escritura usa símbolos circulares",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "la protagonista empieza a tener visiones",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "Rusia traduce «no hay tiempo» como posible amenaza",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "China traduce una palabra como «arma»",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "ella sostiene que la palabra significa «herramienta»",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "el símbolo del tiempo aparece en todo el mensaje",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "el mensaje está repartido entre las doce naves",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "ella ve escenas que todavía no ocurren (sin explicar por qué)",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "la hija de la protagonista y su destino",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el final y cómo se resuelve la tensión entre países",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el porqué del lenguaje como regalo",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "protagonista": "Louise Banks (Amy Adams): lingüista reclutada por el gobierno; su poder es entender el idioma, y en la película ese idioma le cambia la percepción del tiempo.",
+    "ian": "Ian Donnelly (Jeremy Renner): físico que trabaja con ella en Montana; encuentra el símbolo del tiempo en el mensaje.",
+    "militar": "Militar de la base (no se nombra en la voz): representa la presión del gobierno de Estados Unidos.",
+    "visitantes": "Los visitantes (heptápodos en la película): seres de siete extremidades parecidos a cefalópodos; se aluden con la nave y los símbolos, sin dibujarlos."
+   },
+   "palabras_spoiler": [
+    "Louise",
+    "Banks",
+    "Donnelly",
+    "Ian",
+    "Abbott",
+    "Costello",
+    "Shang",
+    "Heptapod",
+    "heptápodo",
+    "Hannah",
+    "Adams",
+    "Renner",
+    "Villeneuve",
+    "Heisserer",
+    "Chiang",
+    "Stuhlbarg",
+    "Weber"
+   ],
+   "fuentes": [
+    "Wikipedia (es), «La llegada»: título en Chile La llegada; original Arrival; 2016; dirigida por Denis Villeneuve; guion de Eric Heisserer; basada en el relato «La historia de tu vida» (Story of Your Life) de Ted Chiang. Estreno en Venecia el 1 de septiembre de 2016 y en Estados Unidos el 11 de noviembre de 2016. Leída el 01-01-2027.",
+    "Wikipedia (en), «Arrival (film)»: doce naves de más de 500 metros; Louise Banks y Ian Donnelly viajan a Montana; seres de siete extremidades (heptápodos); Donnelly los apoda Abbott y Costello; escritura con logogramas; Rusia traduce «no hay tiempo» como posible amenaza; China traduce «arma»; la palabra se relaciona con «herramienta»; el símbolo del tiempo aparece en todo el mensaje; el mensaje está repartido entre las doce naves; el lenguaje cambia la percepción lineal del tiempo. Leída el 01-01-2027.",
+    "Nota: los nombres de actores, personajes y el nombre de la hija no entran en la voz ni en pantalla; el destino de la hija y el final son spoilers y no se cuentan."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "1 mensaje extraterrestre dice: no hay tiempo. Y tú no sabes qué significa.",
+   "clave": "EL MENSAJE",
+   "escena": "desierto noche | protagonista:pensar:miedo@-0.5 | nave_alien@0.5+ | general>primer_plano",
+   "ve": {
+    "mensaje": "nave_alien",
+    "tiempo": "nave_alien",
+    "significa": "protagonista"
+   }
+  },
+  {
+   "texto": "Para leerlo, el gobierno recluta a una lingüista y la lleva a una base.",
+   "clave": "LA LINGÜISTA",
+   "escena": "base dia | protagonista:caminar:neutral@-1.3~-0.7, ian:caminar:neutral@0.5~0.3 | | medio",
+   "ve": {
+    "lingüista": "protagonista",
+    "gobierno": "base",
+    "base": "base"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Ante eso, en el planeta hay 12 naves de más de 500 metros, y ninguna responde.",
+   "clave": "LAS NAVES",
+   "escena": "desierto dia | protagonista:pensar:sorpresa@-1.0, ian:pensar:sorpresa@-0.3 | nave_alien@0.5+ | contrapicado",
+   "ve": {
+    "planeta": "desierto",
+    "naves": "nave_alien",
+    "metros": "nave_alien",
+    "responde": "nave_alien"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Y su escritura usa símbolos circulares, y tú no sabes cómo se lee.",
+   "clave": "LOS SÍMBOLOS",
+   "escena": "desierto dia | protagonista:pensar:sorpresa@-0.4, ian:caminar:neutral@1.3~0.4 | logograma@0.5+ | medio",
+   "ve": {
+    "símbolos": "logograma",
+    "circulares": "logograma",
+    "escritura": "logograma"
+   }
+  },
+  {
+   "texto": "Por eso, cada palabra que aprende le cambia algo por dentro, como si tú lo sintieras.",
+   "clave": "LAS VISIONES",
+   "escena": "desierto noche | protagonista:pensar:miedo@-0.4~-0.1 | logograma@0.5 | primer_plano",
+   "ve": {
+    "palabra": "logograma",
+    "cambia": "protagonista",
+    "sintieras": "protagonista"
+   }
+  },
+  {
+   "texto": "Pero Rusia traduce «no hay tiempo» como posible amenaza.",
+   "clave": "LA AMENAZA",
+   "escena": "sala_juntas dia | militar:hablar:enojo@0.5, protagonista:parado:miedo@-0.6 | logograma@0.4+ | medio",
+   "ve": {
+    "tiempo": "logograma",
+    "amenaza": "militar"
+   },
+   "momento": true,
+   "inserto": "documento AMENAZA"
+  },
+  {
+   "texto": "China traduce una palabra como «arma», pero nadie sabe si es cierto.",
+   "clave": "EL ARMA",
+   "escena": "sala_juntas dia | militar:hablar:enojo@0.6~0.2, protagonista:parado:miedo@-0.7 | logograma@0.5 | general>primer_plano",
+   "ve": {
+    "China": "militar",
+    "arma": "logograma",
+    "cierto": "protagonista"
+   }
+  },
+  {
+   "texto": "Entonces ella sostiene que esa palabra significa herramienta, y no arma.",
+   "clave": "LA HERRAMIENTA",
+   "escena": "sala_juntas dia | protagonista:hablar:decidido@-0.5 | logograma@0.5+ | medio",
+   "ve": {
+    "herramienta": "logograma",
+    "arma": "logograma",
+    "palabra": "logograma"
+   }
+  },
+  {
+   "texto": "Por eso vuelve una y otra vez a la nave, y tú empiezas a seguirla.",
+   "clave": "LA NAVE",
+   "escena": "nave noche | protagonista:caminar:decidido@-1.3~0.2 | nave_alien@0.5 | general",
+   "ve": {
+    "vuelve": "protagonista",
+    "nave": "nave_alien",
+    "seguirla": "protagonista"
+   }
+  },
+  {
+   "texto": "Pero un físico descubre que el símbolo del tiempo aparece en todo el texto.",
+   "clave": "EL TIEMPO",
+   "escena": "nave dia | ian:pensar:sorpresa@0.2 | logograma@0.5+ | primer_plano",
+   "ve": {
+    "físico": "ian",
+    "símbolo": "logograma",
+    "tiempo": "logograma",
+    "texto": "logograma"
+   },
+   "inserto": "dato TIEMPO"
+  },
+  {
+   "texto": "Porque cada nave guarda una parte de lo escrito, y tú solo ves un pedazo.",
+   "clave": "LAS DOCE",
+   "escena": "nave dia | | nave_alien@0.5+, logograma@0.2 | general",
+   "ve": {
+    "nave": "nave_alien",
+    "escrito": "logograma",
+    "pedazo": "logograma"
+   }
+  },
+  {
+   "texto": "Entonces ella empieza a ver escenas que todavía no ocurren, y eso lo cambia todo.",
+   "clave": "LA DUDA",
+   "escena": "nave dia | protagonista:pensar:sorpresa@-0.4 | logograma@0.4+ | primer_plano",
+   "ve": {
+    "escenas": "logograma",
+    "ocurren": "protagonista",
+    "cambia": "protagonista"
+   },
+   "momento": true,
+   "inserto": "documento ESCENAS"
+  },
+  {
+   "texto": "Lo peor es que los países comparten lo que descubren, pero cada uno guarda sus dudas.",
+   "clave": "LAS NACIONES",
+   "escena": "sala_juntas dia | militar:parado:enojo@0.6, protagonista:parado:neutral@-0.6 | logograma@0.4+ | medio",
+   "ve": {
+    "países": "militar",
+    "dudas": "protagonista",
+    "descubren": "logograma"
+   }
+  },
+  {
+   "texto": "Así que, por fin, la lingüista entiende el texto, y debe decidir qué decir.",
+   "clave": "LA DECISIÓN",
+   "escena": "sala_juntas dia | protagonista:hablar:decidido@-0.5, militar:parado:enojo@0.7 | logograma@0.5+ | general>primer_plano",
+   "ve": {
+    "lingüista": "protagonista",
+    "texto": "logograma",
+    "decidir": "protagonista"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees que lo escrito es una amenaza, algo cambia…",
+   "clave": "EL GIRO",
+   "escena": "nave dia | protagonista:parado:sorpresa@-0.3 | nave_alien@0.4+, logograma@0.3 | general>primer_plano temblor",
+   "ve": {
+    "escrito": "logograma",
+    "amenaza": "nave_alien",
+    "cambia": "protagonista"
+   }
+  },
+  {
+   "texto": "Se trata de La llegada.",
+   "clave": null,
+   "escena": "espacio noche | protagonista:parado:neutral@-1.1, ian:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿descifrarías ese mensaje?",
+   "clave": "EL DILEMA",
+   "escena": "nave noche | protagonista:parado:miedo@-0.5, militar:parado:neutral@0.6 | logograma@0.5+ | lateral",
+   "ve": {
+    "fueras": "protagonista",
+    "mensaje": "logograma"
+   }
+  },
+  {
+   "texto": "Envíasela a quien ame la ciencia ficción.",
+   "clave": null,
+   "escena": "base dia | protagonista:caminar:feliz@-1.3~-0.1, ian:parado:feliz@0.7 | | general",
+   "ve": {
+    "Envíasela": "protagonista",
+    "quien": "ian"
+   },
+   "compartir": true
+  }
+ ],
+ "explica": [
+  {
+   "frase": 3,
+   "idea": "la nave que llega al desierto",
+   "elemento": "nave_alien",
+   "etapas": [
+    "la nave aparece",
+    "la nave se enciende"
+   ]
+  },
+  {
+   "frase": 4,
+   "idea": "el símbolo circular de la escritura",
+   "elemento": "logograma",
+   "etapas": [
+    "el símbolo se dibuja",
+    "el círculo se cierra"
+   ]
+  },
+  {
+   "frase": 10,
+   "idea": "el símbolo del tiempo en todo el texto",
+   "elemento": "logograma",
+   "etapas": [
+    "el símbolo aparece",
+    "el símbolo se repite"
+   ]
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "1 mensaje extraterrestre dice: no hay ti",
+   "obra": "1 mensaje extraterrestre dice: no hay tiempo. Y tú no sabes qué significa.",
+   "elemento": "nave_alien"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "Para leerlo, el gobierno recluta a una l",
+   "obra": "Para leerlo, el gobierno recluta a una lingüista y la lleva a una base.",
+   "elemento": "protagonista"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "Ante eso, en el planeta hay 12 naves de ",
+   "obra": "Ante eso, en el planeta hay 12 naves de más de 500 metros, y ninguna responde.",
+   "elemento": "desierto"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "Y su escritura usa símbolos circulares, ",
+   "obra": "Y su escritura usa símbolos circulares, y tú no sabes cómo se lee.",
+   "elemento": "logograma"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "Por eso, cada palabra que aprende le cam",
+   "obra": "Por eso, cada palabra que aprende le cambia algo por dentro, como si tú lo sintieras.",
+   "elemento": "logograma"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "Pero Rusia traduce «no hay tiempo» como ",
+   "obra": "Pero Rusia traduce «no hay tiempo» como posible amenaza.",
+   "elemento": "logograma"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "China traduce una palabra como «arma», p",
+   "obra": "China traduce una palabra como «arma», pero nadie sabe si es cierto.",
+   "elemento": "militar"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "Entonces ella sostiene que esa palabra s",
+   "obra": "Entonces ella sostiene que esa palabra significa herramienta, y no arma.",
+   "elemento": "logograma"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "Por eso vuelve una y otra vez a la nave,",
+   "obra": "Por eso vuelve una y otra vez a la nave, y tú empiezas a seguirla.",
+   "elemento": "protagonista"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "Pero un físico descubre que el símbolo d",
+   "obra": "Pero un físico descubre que el símbolo del tiempo aparece en todo el texto.",
+   "elemento": "ian"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "Porque cada nave guarda una parte de lo ",
+   "obra": "Porque cada nave guarda una parte de lo escrito, y tú solo ves un pedazo.",
+   "elemento": "nave_alien"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "Entonces ella empieza a ver escenas que ",
+   "obra": "Entonces ella empieza a ver escenas que todavía no ocurren, y eso lo cambia todo.",
+   "elemento": "logograma"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "Lo peor es que los países comparten lo q",
+   "obra": "Lo peor es que los países comparten lo que descubren, pero cada uno guarda sus dudas.",
+   "elemento": "militar"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "Así que, por fin, la lingüista entiende ",
+   "obra": "Así que, por fin, la lingüista entiende el texto, y debe decidir qué decir.",
+   "elemento": "protagonista"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "Y justo cuando crees que lo escrito es u",
+   "obra": "Y justo cuando crees que lo escrito es una amenaza, algo cambia…",
+   "elemento": "logograma"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "Si fueras tú, ¿descifrarías ese mensaje?",
+   "obra": "Si fueras tú, ¿descifrarías ese mensaje?",
+   "elemento": "protagonista"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "ganador": null,
+ "empate": [
+  "1 lingüista, 12 naves y un idioma que nadie entiende.",
+  "1 mensaje extraterrestre dice: no hay tiempo. Y nadie sabe qué significa."
+ ],
+ "ranking": [
+  {
+   "gancho": "1 lingüista, 12 naves y un idioma que nadie entiende.",
+   "ingles": "1 linguist, 12 ships and a language nobody understands.",
+   "forma": "cifra",
+   "puntaje": 54,
+   "puntaje_base": 44,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "1 mensaje extraterrestre dice: no hay tiempo. Y nadie sabe qué significa.",
+   "ingles": "1 alien message says: there is no time. And nobody knows what it means.",
+   "forma": "cifra",
+   "puntaje": 54,
+   "puntaje_base": 44,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 62,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 58,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Descifrarías un mensaje de 12 naves que dice: no hay tiempo?",
+   "ingles": "Would you decode a 12-ship message that says: there is no time?",
+   "forma": "pregunta",
+   "puntaje": 52,
+   "puntaje_base": 52,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 42,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 76,
+    "STAKES": 36,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "12 naves llegan del espacio, y solo una lingüista puede leer su mensaje.",
+   "ingles": "12 ships arrive from space, and only one linguist can read their message.",
+   "forma": "cifra",
+   "puntaje": 49,
+   "puntaje_base": 39,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que 12 naves llegan y solo una mujer puede leer su mensaje.",
+   "ingles": "Imagine 12 ships arrive and only one woman can read their message.",
+   "forma": "imagina",
+   "puntaje": 43,
+   "puntaje_base": 39,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}
