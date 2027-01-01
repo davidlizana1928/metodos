@@ -621,7 +621,7 @@ EXPLICAN = {"nave_alien", "logograma", "bomba_estelar", "ficha_avanza", "dado_ca
             "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "zapatos", "invitacion",
             "traje_rojo", "santa_cae", "traje_nieve", "letra_chica", "identidad", "calendario", "balanza", "afeitada", "mazo", "contrato", "transforma",
             "velocimetro", "salto_auto", "coche_latas", "tramo_falta", "salto_bus", "bajo_bus", "sin_gasolina", "camara_espia",
-            "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula"}
+            "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula", "carta"}
 
 
 # Movimiento (ref08): la escena cambia, alguien entra o cruza, la cámara corta, el fondo vive.

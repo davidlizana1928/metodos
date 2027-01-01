@@ -24,6 +24,7 @@
 
 ## Tendencias (fuentes con fecha; no medido donde se indica)
 
+- **yt-viral (156 videos, 13 canales, 01-01-2027 08:48):** los de mayor múltiplo son «final explicado» (73,2x), «escena más intensa» (19,3x) y un dilema de casa nueva (11,3x). *Zodiaco* no aparece en el top; su encaje es por formato (cifra y dilema), no por título.
 - **Sin datos de posición** en Netflix Chile, FlixPatrol, TikTok, Reels, X, Reddit ni Google Trends para esta película; no se usan cifras de esas redes.
 - **Señal débil:** un artículo sobre la película del 13-12-2026 (listentruecrime.com), sin medición de alcance.
 - **Ángulo:** cifra (51 años) y la frase del asesino («Este es el Zodiaco hablando»), parafraseada. Encaja con el patrón de cifra imposible; el dilema final es de periodismo: publicar o no.
@@ -82,12 +83,41 @@
 
 ## Revisión visual
 
-Pendiente: se completa tras revisar `frames/contactos.jpg`.
+- **Frames (revisión de `frames/contactos.jpg` y `f01.png`):** título legible, lugares y personajes como dice la voz, sello rojo sobre la carta en las frases 2 y 7, cifra 51 visible en la frase 1. Sin ojos tapados. **Avisos que quedan:** 0 figurantes en escenas, sin plano detalle, 3 lugares (la referencia pide 6 o más cambios).
+- **MP4 (hoja de 1 cuadro cada 2 s):** sin textos pisados ni cortes de escena, voz 6,6 sílabas/s, cierre tras el título 7,9 s (máximo 8).
+- **Personaje al borde:** en las frases 5 y 6 el protagonista queda parcialmente fuera del cuadro por la izquierda. No tapa la cara de nadie; se deja como está.
+- **Tratamiento:** el suspenso se ve en la luz de noche, las farolas y el sepia de la redacción, pero la pared de madera de día aún reduce el contraste.
+- **Prueba de reconocimiento:** sin el título, la hoja no se reconoce como *Zodiaco* por sí sola: se delata por el sello de la carta, la cifra de 340 caracteres y la ciudad de noche.
+- **Revisión visual:** ok con los avisos anotados.
 
 ## Autoevaluación de cuadros
 
-Pendiente.
+| Frase | Cuadro | Coherencia | Detalle | Legibilidad | Composición | Ambiente | Puntaje |
+|---|---|---|---|---|---|---|---|
+| 1 | gancho (51 AÑOS) | 2 | 2 | 2 | 2 | 0 | **8** |
+| 2 | asesino y carta | 2 | 1 | 1 | 2 | 1 | **7** |
+| 3 | primera clave | 2 | 1 | 1 | 1 | 1 | **6** |
+| 5 | 5 personas | 2 | 1 | 2 | 1 | 1 | **7** |
+| 6 | el Zodiaco | 2 | 1 | 2 | 1 | 1 | **7** |
+| 9 | la pareja | 1 | 1 | 1 | 2 | 1 | **6** |
+| 10 | 340 caracteres | 2 | 2 | 2 | 1 | 1 | **8** |
+| 12 | 1974 mensajes | 2 | 1 | 2 | 1 | 1 | **7** |
+| 15 | el giro | 2 | 1 | 2 | 1 | 1 | **7** |
+| 16 | título | 2 | 2 | 2 | 2 | 2 | **8** |
+| 17 | dilema | 2 | 1 | 2 | 1 | 1 | **7** |
+
+- **Promedio:** 7,1 sobre 10 en 11 cuadros clave; 8 o más en 4 de 11 (frases 1, 10, 16 y, con justo, 8).
+- **Cuadros bajo 8 (7 de 11):** no se corrigieron. Las correcciones son de motor (personajes más grandes en las frases 3, 9 y 15, figurantes y un plano detalle de la carta). Se entregan con esta nota; ver la entrega.
 
 ## Publicación
 
-Pendiente.
+- **Título (Shorts y primera línea, sin pregunta):** «Zodiaco (2007) | Un asesino exige portada y nadie lo atrapa» (59 caracteres, 98/100 en el linter). El formato con pregunta (88/100) se descarta por la regla vigente.
+- **Portada:** «51 AÑOS» (no repite palabras del título). Cuadro de 76,0 s, con el título asentado y centrado.
+- **Descripción:** «Películas recomendadas: *Zodiaco* (2007), suspenso sobre un asesino que escribe a los diarios y exige portada. Reseña sin spoilers.»
+- **Hashtags (5):** #fyp #zodiaco #movies #recommendations #suspenso
+- **Comentario fijado (3 versiones; se queda la 1):**
+  1. «¿Publicarías la carta de un asesino? Sí o no. En mi perfil hay otra reseña de suspenso con una regla imposible.»
+  2. «¿Te atreverías a publicarla? Cuéntame en un comentario.»
+  3. «¿Qué habrías hecho tú en la redacción? Te leo.»
+- **Ranking de títulos:** 98 (elegido), 88 (con pregunta, descartado), 84 (dos alternativas), 66 (las demás, por repetir el «51» con la portada o por tener más de 60 caracteres).
+
