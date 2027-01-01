@@ -1,0 +1,596 @@
+{
+ "titulo": "Sunshine",
+ "anio": "2007",
+ "tipo": "pelicula",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#0b0d14",
+  "b": "#f3e6d0",
+  "acento": "#ffb347"
+ },
+ "reparto": {
+  "fisico": "hombre pelo=corto colorPelo=#2a2420 ropa=#dfe6ee saco=#3a4558 pantalon=#2a2a33 zapatos=#222",
+  "ingeniera": "mujer pelo=largo colorPelo=#6b3a2a ropa=#e8e4da saco=#4a5a6a pantalon=#2a2a33 zapatos=#222",
+  "tripulante": "hombre barba ropa=#9aa3ad saco=#5a6472 pantalon=#2a2a33 zapatos=#222"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la misión de 2057"
+  },
+  {
+   "desde": 5,
+   "nombre": "la explosión y el traje único"
+  }
+ ],
+ "plazo": {
+  "ninguno": "el oxígeno se dice en la voz; no hay cifra de la obra que se pueda mostrar en un reloj sin inventarla"
+ },
+ "firma": {
+  "paleta": "negro espacial, sol naranja y blanco, nave gris acero con alerta ámbar",
+  "lugares": [
+   "espacio",
+   "nave"
+  ],
+  "personajes": [
+   "fisico",
+   "ingeniera",
+   "tripulante"
+  ],
+  "objetos": [
+   "bomba_estelar",
+   "sol_moribundo"
+  ],
+  "icono": {
+   "objeto": "sol_moribundo",
+   "frases": [
+    1,
+    9,
+    17
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "el sol moribundo en el espacio"
+   },
+   {
+    "frase": 2,
+    "momento": "la bomba estelar en la nave"
+   },
+   {
+    "frase": 5,
+    "momento": "la explosión entre las dos naves"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     9,
+     10
+    ],
+    "momento": "la misión: última oportunidad"
+   },
+   {
+    "frases": [
+     5,
+     6
+    ],
+    "momento": "la explosión y el traje único"
+   }
+  ],
+  "tema": "el sacrificio de una sola persona cuando todo depende de ella",
+  "spoilers": [
+   "el tripulante de la nave abandonada y lo que hizo",
+   "cómo el físico llega a la bomba y la activa",
+   "el final: si la bomba funciona y qué pasa con el Sol",
+   "la radiación que destruye la nave"
+  ],
+  "tratamiento": {
+   "genero": [
+    "ciencia_ficcion",
+    "suspenso"
+   ],
+   "tono": "negro espacial con el Sol como luz naranja, cámara cercana en la decisión, temblor en la explosión",
+   "gancho": "curiosidad",
+   "por_que": "la cifra 2057 y la regla del Sol se entienden en una frase; el resto es tensión"
+  },
+  "ambiente": {
+   "espacio": {
+    "luz": "negro con el Sol encendido a lo lejos",
+    "clima": "silencio sin aire",
+    "color": "negro, naranja y blanco"
+   },
+   "nave": {
+    "luz": "luz fría de pasillo metálico con alerta ámbar",
+    "clima": "aire reciclado y silencio tenso",
+    "color": "gris acero y azul frío con ámbar"
+   }
+  },
+  "caracterizacion": {
+   "fisico": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "ropa de tripulación, pelo corto; en la nave abandonada, traje blanco con visor"
+   },
+   "ingeniera": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "pelo largo recogido, chaqueta clara; igual en todo el video"
+   },
+   "tripulante": {
+    "ambiente": "nave",
+    "rasgos_en_escena": "barba corta y chaqueta gris; igual en todo el video"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: en 2057 el Sol se apaga y la Tierra se congela. Ocho astronautas viajan en la nave Icarus II con una bomba estelar para volver a encender el Sol; es su última oportunidad.",
+    "Acto 2: la nave se acopla a Icarus I, una nave abandonada, para recoger recursos. Una explosión separa las naves y deja a cuatro tripulantes atrapados. Solo hay un traje intacto, y el físico es el único que puede armar la bomba, así que debe ir él.",
+    "Acto 3 (uso interno, nunca en la voz): el físico llega a la bomba, se enfrenta a un tripulante que perdió la cordura y la activa; el Sol se reenciende y el físico queda en su superficie. La nave se destruye por la radiación solar."
+   ],
+   "hitos": [
+    {
+     "hito": "en 2057 el Sol se apaga y la Tierra se congela",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "ocho astronautas viajan en la nave Icarus II con una bomba estelar",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "la computadora de la nave, Icarus, habla con la tripulación como una persona",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "la nave se acopla a Icarus I, abandonada, para recoger recursos",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "una explosión separa las naves y deja a cuatro tripulantes atrapados",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "solo hay un traje intacto y el físico es el único que puede armar la bomba",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "un tripulante protesta; el físico recibe el traje",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7,
+      8
+     ]
+    },
+    {
+     "hito": "el físico llega a la bomba y la activa",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el tripulante de la nave abandonada pierde la cordura",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el Sol se reenciende y el físico llega a su superficie",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "la radiación solar destruye la nave",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "fisico": "Robert Capa (Cillian Murphy): físico de la misión, el único que puede armar la bomba; carácter sereno bajo presión.",
+    "ingeniera": "Cassie (Rose Byrne): tripulante de la nave Icarus II; aparece en el interior de la nave y en la toma de decisiones.",
+    "tripulante": "Harvey (Benedict Wong): tripulante que protesta por el envío del físico; el personaje ficticio tiene barba y chaqueta gris en el dibujo.",
+    "nota": "Los nombres de actores y personajes no se dicen en la voz ni se muestran en pantalla; solo entran en esta ficha."
+   },
+   "palabras_spoiler": [
+    "Capa",
+    "Searle",
+    "Mace",
+    "Harvey",
+    "Cassie",
+    "Corazon",
+    "Trey",
+    "Pinbacker",
+    "Kaneda",
+    "Cillian",
+    "Murphy",
+    "Rose",
+    "Byrne",
+    "Evans",
+    "Yeoh",
+    "Sanada",
+    "Boyle",
+    "Garland",
+    "Pinback",
+    "Icarus I"
+   ],
+   "fuentes": [
+    "Wikipedia (en), «Sunshine (2007 film)»: 2057; el Sol se apaga y la Tierra se congela; ocho astronautas en la nave Icarus II con una bomba estelar; Icarus I abandonada; explosión que separa las naves; un solo traje intacto y el físico como único capaz de armar la bomba; dirección de Danny Boyle, guion de Alex Garland; estrenos: 23 de marzo de 2007 (Fantasy Filmfest), 6 de abril de 2007 (Reino Unido), 27 de julio de 2007 (Estados Unidos). Leída el 01-01-2027.",
+    "Disney+ Chile, «Sunshine: Alerta solar»: sinopsis oficial (2007, 1 h 48 min, ciencia ficción y suspenso). Leída el 01-01-2027.",
+    "Colorfans, «Dónde ver Sunshine (2007) en Chile»: plataformas Disney+, Apple TV y Movistar TV (al 4-12-2026)."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "2057: el Sol se apaga y la Tierra se congela.",
+   "clave": "EL SOL",
+   "escena": "espacio dia | fisico:pensar:miedo@-0.6 | sol_moribundo@0.4+, tierra@-0.6 | general>primer_plano",
+   "ve": {
+    "2057": "sol_moribundo",
+    "Sol": "sol_moribundo",
+    "Tierra": "tierra",
+    "congela": "fisico"
+   }
+  },
+  {
+   "texto": "Para salvarla, 8 astronautas viajan en la nave Icarus II con una bomba estelar.",
+   "clave": "8 ASTRONAUTAS",
+   "escena": "nave dia extras2 | fisico:parado:decidido@-0.8, ingeniera:parado:neutral@0.6 | bomba_estelar@0.5+ | medio",
+   "ve": {
+    "astronautas": "ingeniera",
+    "nave": "nave",
+    "bomba": "bomba_estelar",
+    "estelar": "bomba_estelar"
+   },
+   "promesa": true,
+   "inserto": "dato 8 ASTRONAUTAS"
+  },
+  {
+   "texto": "En el interior, la computadora Icarus habla como si fuera una persona, y tú le crees.",
+   "clave": "LA VOZ",
+   "escena": "nave dia | ingeniera:hablar:neutral@0.5, tripulante:parado:neutral@-0.9 | pantalla@0.2 | medio",
+   "ve": {
+    "computadora": "pantalla",
+    "Icarus": "pantalla",
+    "persona": "ingeniera"
+   },
+   "inserto": "mensaje ICARUS"
+  },
+  {
+   "texto": "Sin suficiente oxígeno, la Icarus II se acopla a otra abandonada para recoger recursos.",
+   "clave": "LA OTRA NAVE",
+   "escena": "nave noche | fisico:caminar:neutral@-1.2~-0.4 | | general",
+   "ve": {
+    "oxígeno": "nave",
+    "acopla": "nave",
+    "abandonada": "nave",
+    "recursos": "nave"
+   },
+   "inserto": "pulso OXÍGENO"
+  },
+  {
+   "texto": "Pero una explosión separa las naves y deja a cuatro tripulantes atrapados, y tú lo ves.",
+   "clave": "LA EXPLOSIÓN",
+   "escena": "nave noche | fisico:parado:miedo@-0.8, tripulante:hablar:enojo@0.7 | bomba_estelar@0.4 | general>primer_plano temblor",
+   "ve": {
+    "explosión": "nave",
+    "separa": "nave",
+    "tripulantes": "tripulante",
+    "atrapados": "tripulante"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Eso deja un traje intacto, y el físico es el único que puede armar el artefacto.",
+   "clave": "EL TRAJE",
+   "escena": "nave noche | fisico:pensar:decidido@-0.6, ingeniera:parado:miedo@0.8 | bomba_estelar@0.5 | medio",
+   "ve": {
+    "traje": "fisico",
+    "artefacto": "bomba_estelar",
+    "armar": "bomba_estelar",
+    "físico": "fisico"
+   },
+   "inserto": "documento TRAJE"
+  },
+  {
+   "texto": "Sin oxígeno, cada minuto cuenta, y tú oyes cómo otro tripulante protesta.",
+   "clave": "SIN AIRE",
+   "escena": "nave noche | fisico:caminar:decidido@-1.2~-0.2, tripulante:hablar:enojo@0.8 | | general",
+   "ve": {
+    "oxígeno": "nave",
+    "minuto": "nave",
+    "protesta": "tripulante"
+   }
+  },
+  {
+   "texto": "Entonces él se pone el traje, y tú sientes el peso de cada decisión.",
+   "clave": "EL PESO",
+   "escena": "nave noche | fisico:caminar:decidido@-1.3~-0.6 | | primer_plano",
+   "ve": {
+    "traje": "fisico",
+    "peso": "fisico",
+    "decisión": "fisico"
+   }
+  },
+  {
+   "texto": "La misión depende de un solo hombre, y nadie tiene otra opción.",
+   "clave": "LA MISIÓN",
+   "escena": "espacio dia | fisico:caminar:decidido@-1.3~-0.4 | sol_moribundo@0.5 | general",
+   "ve": {
+    "misión": "fisico",
+    "hombre": "fisico",
+    "opción": "sol_moribundo"
+   }
+  },
+  {
+   "texto": "Si la misión falla, el planeta sigue congelándose, sin otra oportunidad.",
+   "clave": "SIN SEGUNDA VEZ",
+   "escena": "espacio dia | fisico:caminar:neutral@-1.3~-0.6 | sol_moribundo@0.5, tierra@-0.3 | medio",
+   "ve": {
+    "misión": "fisico",
+    "planeta": "tierra",
+    "oportunidad": "fisico"
+   }
+  },
+  {
+   "texto": "Es la última oportunidad, y tú lo entiendes desde la primera escena.",
+   "clave": "LA ÚLTIMA VEZ",
+   "escena": "nave dia | fisico:caminar:miedo@-1.2~-0.4, ingeniera:parado:miedo@0.7 | | medio",
+   "ve": {
+    "última": "fisico",
+    "entiendes": "fisico"
+   }
+  },
+  {
+   "texto": "Lo peor es que tú no puedes volver atrás, y el oxígeno no espera.",
+   "clave": "LO PEOR",
+   "escena": "nave dia | tripulante:hablar:enojo@0.7, fisico:caminar:neutral@-1.3~-0.7 | | medio",
+   "ve": {
+    "volver": "fisico",
+    "espera": "tripulante",
+    "oxígeno": "tripulante"
+   }
+  },
+  {
+   "texto": "Por eso, tú ves que cuatro tripulantes ya no pueden regresar.",
+   "clave": "LOS QUE QUEDAN",
+   "escena": "nave dia | ingeniera:caminar:miedo@0.5~0.1, tripulante:parado:miedo@-0.7 | | general>primer_plano",
+   "ve": {
+    "regresar": "ingeniera",
+    "tripulantes": "tripulante"
+   }
+  },
+  {
+   "texto": "Así que el físico, uno de los 8 astronautas, cruza, y tú no apartas la vista.",
+   "clave": "LA BOMBA",
+   "escena": "nave noche | fisico:caminar:decidido@-1.2~0.2, tripulante:parado:neutral@1.1 | bomba_estelar@0.6+ | general>primer_plano",
+   "ve": {
+    "físico": "fisico",
+    "astronautas": "tripulante",
+    "cruza": "fisico"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees que la carga es la única salida, algo cambia…",
+   "clave": "EL GIRO",
+   "escena": "nave noche | fisico:pensar:sorpresa@-0.3, ingeniera:parado:sorpresa@0.6 | bomba_estelar@0.4 | general>primer_plano temblor",
+   "ve": {
+    "carga": "bomba_estelar",
+    "salida": "bomba_estelar",
+    "cambia": "fisico"
+   }
+  },
+  {
+   "texto": "Se trata de Sunshine.",
+   "clave": null,
+   "escena": "espacio noche | fisico:parado:neutral@-1.1, ingeniera:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿salvarías al Sol?",
+   "clave": "EL DILEMA",
+   "escena": "espacio dia | fisico:parado:miedo@-0.5, tripulante:parado:neutral@0.6 | sol_moribundo@0.6, tierra@-0.7 | lateral",
+   "ve": {
+    "fueras": "fisico",
+    "Sol": "sol_moribundo",
+    "salvarías": "fisico"
+   }
+  },
+  {
+   "texto": "Envíasela a quien ame el espacio.",
+   "clave": null,
+   "escena": "espacio dia | ingeniera:caminar:feliz@-1.3~-0.1, tripulante:parado:feliz@0.7 | | general",
+   "ve": {
+    "Envíasela": "ingeniera",
+    "espacio": "tripulante"
+   },
+   "compartir": true
+  }
+ ],
+ "explica": [
+  {
+   "frase": 2,
+   "idea": "la bomba que van a llevar",
+   "elemento": "bomba_estelar",
+   "etapas": [
+    "la bomba aparece",
+    "la bomba brilla"
+   ]
+  },
+  {
+   "frase": 6,
+   "idea": "armar la bomba",
+   "elemento": "bomba_estelar",
+   "etapas": [
+    "la bomba se prepara",
+    "el núcleo enciende"
+   ]
+  },
+  {
+   "frase": 14,
+   "idea": "cargar la bomba para el viaje",
+   "elemento": "bomba_estelar",
+   "etapas": [
+    "se carga",
+    "se aleja"
+   ]
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "2057: el Sol se apaga y la Tierra se con",
+   "obra": "2057: el Sol se apaga y la Tierra se congela.",
+   "elemento": "sol_moribundo"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "Para salvarla, 8 astronautas viajan en l",
+   "obra": "Para salvarla, 8 astronautas viajan en la nave Icarus II con una bomba estelar.",
+   "elemento": "ingeniera"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "En el interior, la computadora Icarus ha",
+   "obra": "En el interior, la computadora Icarus habla como si fuera una persona, y tú le crees.",
+   "elemento": "pantalla"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "Sin suficiente oxígeno, la Icarus II se ",
+   "obra": "Sin suficiente oxígeno, la Icarus II se acopla a otra abandonada para recoger recursos.",
+   "elemento": "nave"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "Pero una explosión separa las naves y de",
+   "obra": "Pero una explosión separa las naves y deja a cuatro tripulantes atrapados, y tú lo ves.",
+   "elemento": "nave"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "Eso deja un traje intacto, y el físico e",
+   "obra": "Eso deja un traje intacto, y el físico es el único que puede armar el artefacto.",
+   "elemento": "fisico"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "Sin oxígeno, cada minuto cuenta, y tú oy",
+   "obra": "Sin oxígeno, cada minuto cuenta, y tú oyes cómo otro tripulante protesta.",
+   "elemento": "nave"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "Entonces él se pone el traje, y tú sient",
+   "obra": "Entonces él se pone el traje, y tú sientes el peso de cada decisión.",
+   "elemento": "fisico"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "La misión depende de un solo hombre, y n",
+   "obra": "La misión depende de un solo hombre, y nadie tiene otra opción.",
+   "elemento": "fisico"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "Si la misión falla, el planeta sigue con",
+   "obra": "Si la misión falla, el planeta sigue congelándose, sin otra oportunidad.",
+   "elemento": "fisico"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "Es la última oportunidad, y tú lo entien",
+   "obra": "Es la última oportunidad, y tú lo entiendes desde la primera escena.",
+   "elemento": "fisico"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "Lo peor es que tú no puedes volver atrás",
+   "obra": "Lo peor es que tú no puedes volver atrás, y el oxígeno no espera.",
+   "elemento": "fisico"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "Por eso, tú ves que cuatro tripulantes y",
+   "obra": "Por eso, tú ves que cuatro tripulantes ya no pueden regresar.",
+   "elemento": "ingeniera"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "Así que el físico, uno de los 8 astronau",
+   "obra": "Así que el físico, uno de los 8 astronautas, cruza, y tú no apartas la vista.",
+   "elemento": "fisico"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "Y justo cuando crees que la carga es la ",
+   "obra": "Y justo cuando crees que la carga es la única salida, algo cambia…",
+   "elemento": "bomba_estelar"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "Si fueras tú, ¿salvarías al Sol?",
+   "obra": "Si fueras tú, ¿salvarías al Sol?",
+   "elemento": "fisico"
+  }
+ ]
+}

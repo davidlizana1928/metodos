@@ -196,7 +196,7 @@ LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatori
 POSES = {"parado", "caminar", "correr", "sentado", "senalar", "sorpresa", "miedo", "llorar", "hablar", "telefono", "pelear",
          "agachado", "acostado", "buscar", "linterna", "abrazar", "pensar", "gritar", "flotar", "bajar"}
 EMOS = {"neutral", "feliz", "triste", "miedo", "enojo", "sorpresa", "decidido", "grito"}
-PROPS = {"nave_alien", "logograma", "proyector", "carta", "caja_fotos", "rover_lunar", "mesa_ocho", "zona_oscura", "maletero", "tiburon", "tren_polar", "campana", "tablero_juego", "dado_cae", "ficha_avanza", "mono_selva", "mosquitos", "rinoceronte", "enredadera_crece", "dados", "guante", "pulsera_gato","casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
+PROPS = {"nave_alien", "logograma", "bomba_estelar", "sol_moribundo", "proyector", "carta", "caja_fotos", "rover_lunar", "mesa_ocho", "zona_oscura", "maletero", "tiburon", "tren_polar", "campana", "tablero_juego", "dado_cae", "ficha_avanza", "mono_selva", "mosquitos", "rinoceronte", "enredadera_crece", "dados", "guante", "pulsera_gato","casa_rodante", "patrulla", "auto", "cama", "mesa", "laberinto", "serpientes", "reloj", "cartel", "pizarra",
          "puerta", "sombra", "arbol", "fogata", "pelota", "avion", "incendio", "trineo", "arbol_navidad", "chimenea", "tripode", "cajero", "restos", "nucleo", "bloques", "grieta",
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
          "agujero_gusano", "ola", "maleta", "bomba_maleta", "pistola", "puerta_roja", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora", "maquina_tiempo", "maquina_88", "torre_reloj", "cara_arcilla", "jeringa",
@@ -617,7 +617,7 @@ def escenas(g):
 
 
 # Objetos con animación por etapas: enseñan una idea de la obra paso a paso (la nota que baja, el chip que parte la memoria).
-EXPLICAN = {"nave_alien", "logograma", "ficha_avanza", "dado_cae", "enredadera_crece", "ascensor", "memoria_partida", "alarma", "maquina_88", "torre_reloj", "cara_arcilla", "tele_gemela", "votos", "espejo",
+EXPLICAN = {"nave_alien", "logograma", "bomba_estelar", "ficha_avanza", "dado_cae", "enredadera_crece", "ascensor", "memoria_partida", "alarma", "maquina_88", "torre_reloj", "cara_arcilla", "tele_gemela", "votos", "espejo",
             "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "zapatos", "invitacion",
             "traje_rojo", "santa_cae", "traje_nieve", "letra_chica", "identidad", "calendario", "balanza", "afeitada", "mazo", "contrato", "transforma",
             "velocimetro", "salto_auto", "coche_latas", "tramo_falta", "salto_bus", "bajo_bus", "sin_gasolina", "camara_espia",
@@ -831,7 +831,7 @@ REGLAS = [
     (r"\banillo\b", lambda e: _tiene(e, props=("anillo", "rebobina", "recuerda", "anillo_cae")), "el anillo (objeto anillo)"),
     (r"\bbotella", lambda e: _tiene(e, props=("botellazo",)), "la botella (objeto botellazo)"),
     (r"caja fuerte", lambda e: _tiene(e, props=("caja_secreta",)), "la caja fuerte (objeto caja_secreta)"),
-    (r"\bbombas?\b", lambda e: _tiene(e, props=("bus_bomba", "bomba_oculta", "bajo_bus", "coche_latas")), "la bomba (objeto bus_bomba, bomba_oculta o bajo_bus)"),
+    (r"\bbombas?\b", lambda e: _tiene(e, props=("bus_bomba", "bomba_oculta", "bajo_bus", "coche_latas", "bomba_estelar")), "la bomba (objeto bus_bomba, bomba_oculta o bajo_bus)"),
     (r"computador|ordenador|monitor|pantalla|televis", lambda e: _tiene(e, props=("pantalla", "terminal", "tele_gemela", "dentro_tele")), "la pantalla (objeto pantalla, terminal o tele_gemela)"),
 ]
 # Objetos que el motor todavía no dibuja: si la voz los nombra, se dibujan en toon.js (PROPS) antes de seguir,
