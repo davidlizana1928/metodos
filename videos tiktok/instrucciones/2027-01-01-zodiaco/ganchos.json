@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "51 años tardaron en leer una sola carta del Zodiaco.",
+  "ingles": "51 years passed before anyone read one Zodiac letter.",
+  "forma": "cifra",
+  "puntaje": 55,
+  "puntaje_base": 45,
+  "banda": "WEAK",
+  "formula": "The List",
+  "puntaje_es": 39,
+  "propiedades": {
+   "SPECIFICITY": 62,
+   "ADDRESS": 26,
+   "STAKES": 62,
+   "CURIOSITY": 41,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "51 años tardaron en leer una sola carta del Zodiaco.",
+   "ingles": "51 years passed before anyone read one Zodiac letter.",
+   "forma": "cifra",
+   "puntaje": 55,
+   "puntaje_base": 45,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 62,
+    "ADDRESS": 26,
+    "STAKES": 62,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "5 personas murieron y el asesino exigió portada en los diarios.",
+   "ingles": "5 people died and the killer demanded front pages.",
+   "forma": "cifra",
+   "puntaje": 49,
+   "puntaje_base": 39,
+   "banda": "WEAK",
+   "formula": "The List",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que un asesino te escribe y exige tu portada.",
+   "ingles": "Imagine a killer writes to you and demands your front page.",
+   "forma": "imagina",
+   "puntaje": 46,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Regla: el asesino escribe a los diarios y exige portada.",
+   "ingles": "Rule: the killer writes to newspapers and demands the front page.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Publicarías la carta de un asesino para salvar una vida?",
+   "ingles": "Would you publish a killer's letter to save a life?",
+   "forma": "pregunta",
+   "puntaje": 42,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  }
+ ]
+}
