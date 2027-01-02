@@ -1,0 +1,639 @@
+{
+ "titulo": "Gremlins",
+ "anio": "1984",
+ "tipo": "pelicula",
+ "animo": "comedia",
+ "paleta": {
+  "a": "#0d2a3a",
+  "b": "#e8f0e0",
+  "acento": "#ff3b2e"
+ },
+ "reparto": {
+  "billy": "hombre joven saco=#3a3a3a cinturon=#2a2a2a chaqueta=#3a6fa0 pelo=#5a3a1e",
+  "padre": "hombre saco=#4a4a4a corbata=#8a2a2a abrigo=#6b4a2a pelo=#3a3a3a",
+  "madre": "mujer chaleco=#c9a0a0 cuello=#ffffff pelo=#7a4a2a",
+  "novia": "mujer gorro=#b83a3a chaleco=#b83a3a abrigo=#b83a3a pelo=#2a1a10",
+  "amigo": "hombre gorra=#d4a24a cinturon=#2a2a2a chaqueta=#d4a24a pelo=#5a3a1e"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "las tres reglas"
+  },
+  {
+   "desde": 5,
+   "nombre": "el agua y las criaturas"
+  },
+  {
+   "desde": 10,
+   "nombre": "lo peor: el pueblo lleno de gremlins"
+  },
+  {
+   "desde": 14,
+   "nombre": "el refugio en el banco"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la historia transcurre en una sola noche de Nochebuena, sin reloj visible más allá del cable cortado"
+ },
+ "firma": {
+  "paleta": "noche de Navidad azul y blanca, nieve, luces cálidas en las casas; criaturas verdes y un mogwai claro",
+  "lugares": [
+   "tienda",
+   "casa_nevada",
+   "calle",
+   "banco"
+  ],
+  "personajes": [
+   "billy",
+   "padre",
+   "madre",
+   "novia",
+   "amigo"
+  ],
+  "objetos": [
+   "mogwai",
+   "gremlin",
+   "reloj",
+   "patrulla"
+  ],
+  "icono": {
+   "objeto": "mogwai",
+   "frases": [
+    1,
+    2,
+    3,
+    15
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la tienda con el mogwai en una caja"
+   },
+   {
+    "frase": 10,
+    "momento": "el pueblo lleno de gremlins"
+   },
+   {
+    "frase": 16,
+    "momento": "la criatura que se pregunta si alimentar"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     5,
+     6
+    ],
+    "momento": "el agua y el nacimiento de las criaturas"
+   },
+   {
+    "frases": [
+     10,
+     11
+    ],
+    "momento": "el pueblo en caos"
+   }
+  ],
+  "tema": "la responsabilidad: romper una regla sencilla desata el caos",
+  "spoilers": [
+   "el destino del líder",
+   "cómo termina el mogwai original",
+   "el destino del padre y de la tienda"
+  ],
+  "tratamiento": {
+   "genero": [
+    "terror",
+    "comedia"
+   ],
+   "tono": "noche nevada, cámara cercana en los sustos, humor en el caos, temblor solo en los ataques",
+   "gancho": "curiosidad",
+   "por_que": "tres reglas en una frase: el espectador entiende el peligro sin haber visto la película"
+  },
+  "ambiente": {
+   "tienda": {
+    "luz": "lámpara cálida en una tienda oscura",
+    "clima": "cerrado, polvo y madera",
+    "color": "marrón y dorado"
+   },
+   "casa_nevada": {
+    "luz": "noche de Navidad con luces cálidas dentro",
+    "clima": "frío de nieve afuera",
+    "color": "azul noche y naranja"
+   },
+   "calle": {
+    "luz": "farolas en la nieve",
+    "clima": "nevado y caótico",
+    "color": "azul y blanco"
+   },
+   "banco": {
+    "luz": "luz fría de noche en el interior",
+    "clima": "cerrado y tenso",
+    "color": "gris y azul"
+   }
+  },
+  "caracterizacion": {
+   "billy": {
+    "ambiente": "casa_nevada",
+    "rasgos_en_escena": "chaqueta azul, pelo castaño; en la calle, con bufanda; igual en todo el video"
+   },
+   "padre": {
+    "ambiente": "tienda",
+    "rasgos_en_escena": "gafas, abrigo marrón; igual en todo el video"
+   },
+   "madre": {
+    "ambiente": "casa_nevada",
+    "rasgos_en_escena": "delantal rosa, pelo recogido; igual en todo el video"
+   },
+   "novia": {
+    "ambiente": "banco",
+    "rasgos_en_escena": "gorro rojo, abrigo rojo; igual en todo el video"
+   },
+   "amigo": {
+    "ambiente": "casa_nevada",
+    "rasgos_en_escena": "gorra amarilla, chaqueta amarilla; igual en todo el video"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: en Navidad, un inventor compra un mogwai en una tienda de Chinatown para su hijo; el dueño advierte tres reglas: no mojarlo, no darle luz fuerte y no darle de comer después de medianoche.",
+    "Acto 2: el hijo moja al mogwai y nacen criaturas; un líder de cresta blanca manipula el reloj para darles de comer después de medianoche; nacen los gremlins y atacan Kingston Falls.",
+    "Acto 3 (uso interno, nunca en la voz): el caos de la Nochebuena y el desenlace con la luz del sol, sin contarlo."
+   ],
+   "hitos": [
+    {
+     "hito": "tres reglas del mogwai: luz, agua y medianoche",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1,
+      3
+     ]
+    },
+    {
+     "hito": "regalo de Navidad del padre",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "el pueblo de Kingston Falls bajo la nieve",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "el amigo moja al mogwai y nacen cinco criaturas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "el líder de cresta blanca",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "el reloj cortado y la comida después de medianoche",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "los capullos se abren y nacen los gremlins",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "los gremlins atacan el pueblo y la patrulla",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "hito": "la madre se enfrenta a los gremlins en el comedor",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12
+     ]
+    },
+    {
+     "hito": "el refugio en el banco",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      13
+     ]
+    },
+    {
+     "hito": "el líder sale al centro comercial y el sol lo mata",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "el mogwai original regresa con el dueño de la tienda",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "billy": "Protagonista, joven que trabaja en el banco de Kingston Falls; en la historia recibe el mogwai y sufre el caos (nombre solo en la ficha).",
+    "padre": "Inventor fracasado que compra el mogwai en la tienda de Chinatown (nombre solo en la ficha).",
+    "madre": "Madre de Billy, que enfrenta a los gremlins en la cocina de la casa (nombre solo en la ficha).",
+    "novia": "Novia de Billy, empleada del bar del pueblo (nombre solo en la ficha).",
+    "amigo": "Amigo de Billy que moja al mogwai por accidente (nombre solo en la ficha).",
+    "mogwai": "Criatura peluda, de ojos grandes y orejas largas; su nombre es Gizmo (solo en la ficha).",
+    "gremlin_blanco": "Líder de los gremlins, con cresta blanca (solo en la ficha: Stripe).",
+    "nota": "Ningún actor ni director se nombra en la voz ni en pantalla; solo aparecen en esta ficha."
+   },
+   "palabras_spoiler": [
+    "Stripe",
+    "Gizmo",
+    "Randall",
+    "Kate",
+    "Billy",
+    "Peltzer",
+    "Spielberg",
+    "Dante",
+    "Columbus",
+    "Gipe",
+    "Wing",
+    "Deagle",
+    "Hanson",
+    "Eggers"
+   ],
+   "fuentes": [
+    "Wikipedia en inglés, «Gremlins», leída el 02-01-2027: película de 1984 dirigida por Joe Dante y escrita por Chris Columbus; tres reglas; el líder con cresta blanca; el ataque en Kingston Falls.",
+    "AFI Catalog, «Gremlins (1984)», leída el 02-01-2027: las tres reglas del mogwai: luz, agua y nunca comer después de medianoche.",
+    "Classics Authority, «Gremlins (1984)», leída el 02-01-2027: el mogwai en una tienda de Chinatown, el pueblo de Kingston Falls, el cable del reloj y la madre que enfrenta a los gremlins en la cocina.",
+    "Roger Ebert, reseña de 1984, leída el 02-01-2027: las tres reglas y la tradición de los cuentos de hadas.",
+    "Amblin Entertainment, «Gremlins», leída el 02-01-2027: reglas y el pueblo de Kingston Falls."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Pasadas las doce, nunca le des de comer: el regalo que nadie debió aceptar.",
+   "clave": "LAS REGLAS",
+   "escena": "tienda noche | padre:caminar:decidido@-0.3 | mogwai@0.4+ | general",
+   "ve": {
+    "comer": "mogwai",
+    "regalo": "mogwai",
+    "aceptar": "padre"
+   },
+   "momento": true
+  },
+  {
+   "texto": "En casa, tu padre te trae un regalo de Navidad: un animal peludo con ojos enormes.",
+   "clave": "EL REGALO",
+   "escena": "casa_nevada noche | padre:caminar:feliz@-0.6~-0.3, billy:parado:sorpresa@0.6 | mogwai@0.2 | medio",
+   "ve": {
+    "padre": "padre",
+    "regalo": "mogwai",
+    "animal": "mogwai"
+   }
+  },
+  {
+   "texto": "Es un mogwai, parece un peluche, pero cuidarlo es más difícil de lo que crees.",
+   "clave": null,
+   "escena": "casa_nevada noche | billy:parado:neutral@-0.4 | mogwai@0.3 | primer_plano",
+   "ve": {
+    "peluche": "mogwai",
+    "mogwai": "mogwai",
+    "cuidarlo": "billy"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Afuera, Kingston Falls duerme bajo la nieve.",
+   "clave": null,
+   "escena": "calle nieve noche | billy:caminar:neutral@-0.6~-0.2 | | general",
+   "ve": {
+    "Afuera": "calle",
+    "duerme": "calle",
+    "nieve": "calle"
+   },
+   "inserto": "mapa BANCO>KINGSTON FALLS"
+  },
+  {
+   "texto": "Pero en casa, tu amigo moja al mogwai, y de su espalda brotan cinco bolitas peludas.",
+   "clave": "EL AGUA",
+   "escena": "casa_nevada noche | billy:parado:sorpresa@-0.6, amigo:caminar:miedo@0.6~0.3 | mogwai@0.3+, mancha@0.3 | primer_plano",
+   "ve": {
+    "moja": "mancha",
+    "espalda": "mogwai",
+    "bolitas": "mogwai"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Ellas, las recién nacidas, son más traviesas, y su líder tiene una cresta blanca.",
+   "clave": "LA CRESTA",
+   "escena": "casa_nevada noche | billy:parado:miedo@-0.6 | gremlin_blanco@0.3+, gremlin@0.7+ | medio",
+   "ve": {
+    "recién": "gremlin",
+    "cresta": "gremlin_blanco",
+    "traviesas": "gremlin"
+   }
+  },
+  {
+   "texto": "Lo peor: cortan el cable del reloj, y tú les das de comer a medianoche.",
+   "clave": "LO PEOR",
+   "escena": "casa_nevada noche | billy:agachado:decidido@-0.95 | reloj@0.7, gremlin@0.3 | general>primer_plano",
+   "ve": {
+    "cable": "reloj",
+    "reloj": "reloj",
+    "comer": "gremlin"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Al sonar las doce, los capullos se abren y nacen los gremlins, verdes y con dientes.",
+   "clave": "LA MEDIANOCHE",
+   "escena": "casa_nevada noche | billy:parado:miedo@-0.7 | gremlin@0.3+, gremlin_blanco@0.7 | general>primer_plano",
+   "ve": {
+    "capullos": "gremlin",
+    "verdes": "gremlin",
+    "dientes": "gremlin"
+   }
+  },
+  {
+   "texto": "Pero ya no son animales tiernos: muerden, destruyen y se ríen de ti.",
+   "clave": "LOS GREMLINS",
+   "escena": "calle nieve noche | billy:caminar:miedo@-0.8~-0.3 | gremlin@0.2, gremlin@0.9 | medio",
+   "ve": {
+    "muerden": "gremlin",
+    "ríen": "gremlin",
+    "animales": "gremlin"
+   }
+  },
+  {
+   "texto": "Lo peor: la calle entera se llena de gremlins.",
+   "clave": "EL PUEBLO",
+   "escena": "calle nieve noche | billy:correr:miedo@-0.8~-0.3 | gremlin@0.3, gremlin@0.6, gremlin@0.9, patrulla@0.7 | general>primer_plano",
+   "ve": {
+    "calle": "calle",
+    "gremlins": "gremlin"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Entonces ellos cortan los frenos de una patrulla, y el coche se estrella contra un muro.",
+   "clave": "LOS FRENOS",
+   "escena": "calle nieve noche | padre:caminar:miedo@-0.8~-0.4 | gremlin@0.4, patrulla@0.6 | general",
+   "ve": {
+    "ellos": "gremlin",
+    "frenos": "patrulla",
+    "coche": "patrulla"
+   },
+   "inserto": "documento FRENOS"
+  },
+  {
+   "texto": "Mientras, tu madre pelea con ellos en el comedor, sin miedo.",
+   "clave": "TU MADRE",
+   "escena": "comedor noche | madre:caminar:decidido@-0.3~0.3 | gremlin@0.8+ | general>primer_plano",
+   "ve": {
+    "madre": "madre",
+    "comedor": "comedor",
+    "pelea": "gremlin"
+   }
+  },
+  {
+   "texto": "Por eso el mogwai ya rompió las reglas, y tú corres al banco con tu novia.",
+   "clave": "EL REFUGIO",
+   "escena": "banco noche | billy:correr:miedo@-0.6~-0.1, novia:correr:decidido@1.0~0.7 | puerta@0.6 | general",
+   "ve": {
+    "banco": "banco",
+    "corres": "billy",
+    "novia": "novia"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees que todo terminó, algo sigue vivo…",
+   "clave": null,
+   "escena": "banco noche | billy:parado:miedo@-0.4 | | general",
+   "ve": {
+    "algo": "billy",
+    "terminó": "banco",
+    "vivo": "billy"
+   }
+  },
+  {
+   "texto": "Se trata de Gremlins.",
+   "clave": null,
+   "escena": "casa_nevada noche | billy:parado:neutral@-1.1, madre:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿darías de comer a medianoche?",
+   "clave": "EL DILEMA",
+   "escena": "casa_nevada noche | billy:parado:miedo@0.0 | mogwai@0.6+ | lateral",
+   "ve": {
+    "fueras": "billy",
+    "comer": "mogwai"
+   }
+  },
+  {
+   "texto": "Envíasela a quien olvida la advertencia.",
+   "clave": null,
+   "escena": "casa_nevada noche | billy:caminar:neutral@0.0~-0.3 | | general",
+   "ve": {
+    "Envíasela": "billy",
+    "olvida": "billy",
+    "advertencia": "billy"
+   },
+   "compartir": true
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "mogwai en la frase 1",
+   "obra": "en la película se ve así: Pasadas las doce, nunca le des de comer: el regalo que nadie debió aceptar.",
+   "elemento": "mogwai"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "mogwai en la frase 2",
+   "obra": "en la película se ve así: En casa, tu padre te trae un regalo de Navidad: un animal peludo con ojos enormes.",
+   "elemento": "mogwai"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "mogwai en la frase 3",
+   "obra": "en la película se ve así: Es un mogwai, parece un peluche, pero cuidarlo es más difícil de lo que crees.",
+   "elemento": "mogwai"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "calle en la frase 4",
+   "obra": "en la película se ve así: Afuera, Kingston Falls duerme bajo la nieve.",
+   "elemento": "calle"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "mogwai en la frase 5",
+   "obra": "en la película se ve así: Pero en casa, tu amigo moja al mogwai, y de su espalda brotan cinco bolitas peludas.",
+   "elemento": "mogwai"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "gremlin_blanco en la frase 6",
+   "obra": "en la película se ve así: Ellas, las recién nacidas, son más traviesas, y su líder tiene una cresta blanca.",
+   "elemento": "gremlin_blanco"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "reloj en la frase 7",
+   "obra": "en la película se ve así: Lo peor: cortan el cable del reloj, y tú les das de comer a medianoche.",
+   "elemento": "reloj"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "gremlin en la frase 8",
+   "obra": "en la película se ve así: Al sonar las doce, los capullos se abren y nacen los gremlins, verdes y con dientes.",
+   "elemento": "gremlin"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "gremlin en la frase 9",
+   "obra": "en la película se ve así: Pero ya no son animales tiernos: muerden, destruyen y se ríen de ti.",
+   "elemento": "gremlin"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "gremlin en la frase 10",
+   "obra": "en la película se ve así: Lo peor: la calle entera se llena de gremlins.",
+   "elemento": "gremlin"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "gremlin en la frase 11",
+   "obra": "en la película se ve así: Entonces ellos cortan los frenos de una patrulla, y el coche se estrella contra un muro.",
+   "elemento": "gremlin"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "gremlin en la frase 12",
+   "obra": "en la película se ve así: Mientras, tu madre pelea con ellos en el comedor, sin miedo.",
+   "elemento": "gremlin"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "puerta en la frase 13",
+   "obra": "en la película se ve así: Por eso el mogwai ya rompió las reglas, y tú corres al banco con tu novia.",
+   "elemento": "puerta"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "banco en la frase 14",
+   "obra": "en la película se ve así: Y justo cuando crees que todo terminó, algo sigue vivo…",
+   "elemento": "banco"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "casa_nevada en la frase 15",
+   "obra": "en la película se ve así: Se trata de Gremlins.",
+   "elemento": "casa_nevada"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "mogwai en la frase 16",
+   "obra": "en la película se ve así: Si fueras tú, ¿darías de comer a medianoche?",
+   "elemento": "mogwai"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "casa_nevada en la frase 17",
+   "obra": "en la película se ve así: Envíasela a quien olvida la advertencia.",
+   "elemento": "casa_nevada"
+  }
+ ],
+ "explica": [
+  {
+   "frase": 5,
+   "idea": "el mogwai mojado se multiplica",
+   "elemento": "mogwai",
+   "etapas": [
+    "el mogwai se moja",
+    "nacen bolitas peludas de su espalda"
+   ]
+  },
+  {
+   "frase": 8,
+   "idea": "la comida después de medianoche crea gremlins",
+   "elemento": "gremlin",
+   "etapas": [
+    "aparece un capullo",
+    "sale un gremlin verde"
+   ]
+  },
+  {
+   "frase": 10,
+   "idea": "los gremlins se multiplican en la calle",
+   "elemento": "gremlin",
+   "etapas": [
+    "aparecen más gremlins",
+    "la calle se llena"
+   ]
+  }
+ ]
+}

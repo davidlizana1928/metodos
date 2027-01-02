@@ -145,3 +145,4 @@ Sunshine | Sunshine | 2007 | video ok 2027-01-01 05:30
 Zodiaco | Zodiac | 2007 | video ok 2027-01-01 06:21
 Enterrado | Buried | 2010 | video ok 2027-01-02 04:30
 Fuga de Alcatraz | Escape from Alcatraz | 1979 | video ok 2027-01-02 05:26
+Gremlins | Gremlins | 1984 | video ok 2027-01-02 06:32

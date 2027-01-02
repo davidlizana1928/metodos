@@ -974,6 +974,12 @@ const LUG = {
     const olas = Array.from({ length: 9 }, (_, i) => Pa(`M${-800 + i * 300},${PISO - 240} q60,-40 120,0 t120,0 t120,0`, "none", 'stroke="#4fb3e0" stroke-width="10"')).join("");
     return { far: R(-800, -600, 2700, 2700, "#0a2a4a") + Ci(820, -260, 120, "#e9edf2", ""), mid: R(-800, PISO - 700, 2700, 500, "#1a6a96") + olas + Pa(`M-800,${PISO - 200} L-320,${PISO - 520} L-120,${PISO - 380} L220,${PISO - 600} L800,${PISO - 200} Z`, "#1c1c22", ol(4)), main: R(-800, PISO - 240, 2700, 300, "#1b4f73", ol(6)) + luz(820, -260, 520, "#cfe3ff", 0.25), fore: luz(420, 200, 640, "#9fc3e0", 0.16) };
   },
+  tienda(op, P, r) {
+    // tienda de antigüedades de noche: estantes de madera llenos de cajas y una lámpara cálida
+    const estantes = Array.from({ length: 4 }, (_, i) => R(-800, -420 + i * 260, 2700, 36, "#6b3e22", ol(4))).join("");
+    const cajas = Array.from({ length: 10 }, (_, i) => R(-760 + i * 260, -470, 160, 50, "#b08a5a", ol(3))).join("");
+    return { far: R(-800, -600, 2700, 2700, "#2a1a14"), mid: R(-800, -600, 2700, 2700, "#4a2a1c") + estantes + cajas, main: R(-800, PISO - 240, 2700, 300, "#3e2416", ol(6)) + luz(600, 300, 600, "#ffd27a", 0.4), fore: luz(700, -200, 420, "#ffe9b0", 0.25) };
+  },
   ataud(op, P, r) {
     const tablas = Array.from({ length: 7 }, (_, i) => R(-800, -600 + i * 280, 2700, 60, "#8a5a34", ol(4))).join("");
     const clavos = Array.from({ length: 12 }, (_, i) => Ci(-700 + i * 220, -380 + (i % 2) * 900, 10, "#8a8f96")).join("");
@@ -1638,6 +1644,12 @@ const PROPS = {
   bote: { capa: "main", f: (x) => G(`translate(${x},${PISO - 110})`, R(-170, -30, 340, 70, "#1b1b1b", ol(5)) + R(-150, -14, 300, 10, "#4a4a4a", "") + Li(-200, 0, -170, -10, "#8a6a3a", 10) + Li(200, 0, 170, -10, "#8a6a3a", 10)), sobre: (x) => paso(0.2, 0.9, [0, 60, 0, 1, 0], [0, 0, 0, 1, 1], Li(x - 140, PISO - 90, x + 140, PISO - 90, "#4fb3e0", 8) + Li(x - 120, PISO - 70, x + 120, PISO - 70, "#4fb3e0", 6), x, PISO - 110) },
   // cabeza de papel maché con pelo real: el pelo aparece al final
   cabeza_papel: { capa: "main", f: (x) => G(`translate(${x},${PISO - 330})`, Ci(0, 0, 60, "#e8d9b8", ol(5)) + Pa("M-62,-6 Q0,-100 62,-6 Q40,-44 0,-54 Q-40,-44 -62,-6Z", "#3b2a1a", ol(3))), sobre: (x) => paso(0.2, 0.8, [0, 0, -20, 0.9, 0], [0, 0, 0, 1, 1], Pa(`M${x - 50},${PISO - 340} q-20,-40 -10,-80 M${x + 50},${PISO - 340} q20,-40 10,-80`, "none", 'stroke="#3b2a1a" stroke-width="6"'), x, PISO - 330) },
+  // mogwai: criatura peluda, ojos grandes y orejas largas
+  mogwai: { capa: "main", f: (x) => G(`translate(${x},${PISO - 120})`, El(0, 0, 70, 60, "#c9a27a", ol(5)) + El(-44, -74, 14, 30, "#c9a27a", ol(4)) + El(44, -74, 14, 30, "#c9a27a", ol(4)) + Ci(-26, -30, 20, "#ffffff", ol(4)) + Ci(26, -30, 20, "#ffffff", ol(4)) + Ci(-26, -30, 8, "#111111") + Ci(26, -30, 8, "#111111")), sobre: (x) => paso(0.2, 0.9, [0, 0, 0, 1, 0], [0, 0, 0, 1, 1], Ci(x + 110, PISO - 70, 24, "#c9a27a", ol(3)) + Ci(x + 150, PISO - 40, 20, "#c9a27a", ol(3)) + Ci(x - 120, PISO - 60, 22, "#c9a27a", ol(3)), x, PISO) },
+  // gremlin: verde, con dientes afilados y brazos largos
+  gremlin: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, El(0, -120, 70, 110, "#3f8f3a", ol(5)) + Ci(0, -250, 60, "#4fa84a", ol(5)) + Ci(-20, -256, 12, "#ff3b2e") + Ci(20, -256, 12, "#ff3b2e") + Pa("M-30,-222 L-22,-206 L-14,-222 L-6,-206 L2,-222 L10,-206 L18,-222 L26,-206 L30,-222 Z", "#ffffff", ol(2)) + Li(-60, -100, -120, -30, "#3f8f3a", 16) + Li(60, -100, 120, -30, "#3f8f3a", 16) + Li(-30, 0, -40, 40, "#3f8f3a", 18) + Li(30, 0, 40, 40, "#3f8f3a", 18)), sobre: (x) => paso(0.2, 0.9, [0, 0, 0, 1, 0], [0, 0, 0, 1, 1], El(x, PISO - 200, 120, 190, "#e9e2c8", ol(5)) + Li(x - 60, PISO - 120, x + 60, PISO - 120, "#b8a878", 6), x, PISO) },
+  // gremlin de cresta blanca: el líder de la manada
+  gremlin_blanco: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, El(0, -120, 70, 110, "#3a7a36", ol(5)) + Ci(0, -250, 60, "#4fa84a", ol(5)) + El(0, -300, 16, 34, "#f4f4f4", ol(3)) + Ci(-20, -256, 12, "#ff3b2e") + Ci(20, -256, 12, "#ff3b2e") + Pa("M-30,-222 L-22,-206 L-14,-222 L-6,-206 L2,-222 L10,-206 L18,-222 L26,-206 L30,-222 Z", "#ffffff", ol(2)) + Li(-60, -100, -120, -30, "#3a7a36", 16) + Li(60, -100, 120, -30, "#3a7a36", 16) + Li(-30, 0, -40, 40, "#3a7a36", 18) + Li(30, 0, 40, 40, "#3a7a36", 18)) },
   // rover lunar de seis ruedas con antena parabólica, la máquina de la superficie
   rover_lunar: { capa: "main", f: (x) => El(x, PISO + 10, 260, 24, "#000", 'opacity=".35"') + R(x - 170, PISO - 120, 340, 50, "#c8ccd4", ol(6)) + R(x - 120, PISO - 175, 200, 56, "#9aa0aa", ol(5)) + Pa(`M${x + 60},${PISO - 175} L${x + 120},${PISO - 270}`, "none", 'stroke="#c8ccd4" stroke-width="8"') + El(x + 120, PISO - 280, 42, 24, "#e0e4ea", ol(4)) + El(x - 120, PISO - 52, 44, 44, "#3a3f48", ol(6)) + El(x, PISO - 52, 44, 44, "#3a3f48", ol(6)) + El(x + 120, PISO - 52, 44, 44, "#3a3f48", ol(6)) },
   // caja de cartón con cinta, donde están las fotos numeradas

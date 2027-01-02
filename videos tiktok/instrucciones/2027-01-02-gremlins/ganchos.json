@@ -1,0 +1,107 @@
+{
+ "ganador": {
+  "gancho": "Pasadas las doce, nunca le des de comer: el regalo que nadie debió aceptar.",
+  "ingles": "After midnight, never feed it: the gift nobody should have accepted.",
+  "forma": "cifra",
+  "puntaje": 50,
+  "puntaje_base": 40,
+  "banda": "WEAK",
+  "formula": "The Impossible Claim",
+  "puntaje_es": 34,
+  "propiedades": {
+   "SPECIFICITY": 34,
+   "ADDRESS": 26,
+   "STAKES": 48,
+   "CURIOSITY": 41,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Pasadas las doce, nunca le des de comer: el regalo que nadie debió aceptar.",
+   "ingles": "After midnight, never feed it: the gift nobody should have accepted.",
+   "forma": "cifra",
+   "puntaje": 50,
+   "puntaje_base": 40,
+   "banda": "WEAK",
+   "formula": "The Impossible Claim",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 48,
+    "CURIOSITY": 41,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Tres reglas: nada de mojarlo, nada de luz y nunca comer a medianoche.",
+   "ingles": "Three rules: no water, no light, and never feed it after midnight.",
+   "forma": "cifra",
+   "puntaje": 47,
+   "puntaje_base": 37,
+   "banda": "WEAK",
+   "formula": "The Impossible Claim",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 48,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que tienes una criatura que se multiplica si la mojas.",
+   "ingles": "Imagine you have a creature that multiplies if you get it wet.",
+   "forma": "imagina",
+   "puntaje": 46,
+   "puntaje_base": 42,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 96,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Tres reglas para una criatura: si las rompes, se multiplica.",
+   "ingles": "Three rules for a creature: break them and it multiplies.",
+   "forma": "cifra",
+   "puntaje": 44,
+   "puntaje_base": 34,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 34,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 26,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "¿Te atreverías a darle de comer a medianoche?",
+   "ingles": "Would you dare feed it at midnight?",
+   "forma": "pregunta",
+   "puntaje": 39,
+   "puntaje_base": 39,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 78
+   }
+  }
+ ]
+}

@@ -188,7 +188,7 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "selva", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva", "cueva_agua", "ataud", "celda", "bahia", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano",
+           "muralla", "pista", "boveda", "villa", "cueva", "cueva_agua", "ataud", "celda", "bahia", "tienda", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano",
            "pasillo", "oficina", "sala_juntas", "sala_castigo",
            "barrio_pastel", "bano_pastel", "cuarto_pastel", "casa_modelo", "boda", "cabina_camion",
            "casa_nevada", "cielo_navidad", "taller_polo", "jugueteria", "juzgado", "bano_casa",
@@ -201,10 +201,10 @@ PROPS = {"nave_alien", "logograma", "bomba_estelar", "sol_moribundo", "proyector
          "nubes", "pajaros", "estante", "libros_caen", "polvo", "maizal", "cohete", "planeta", "tierra", "agujero_negro",
          "agujero_gusano", "ola", "maleta", "bomba_maleta", "pistola", "puerta_roja", "dinero", "pantalla", "luces", "libro", "huellas", "lupa", "mancha", "bicicleta", "cuervos", "aguila", "cartel_ojos", "agujero_lago", "vhs", "cornucopia", "mutos", "caza", "escuadron", "blindado", "bota", "telefono_publico", "laser", "cadena", "sierra", "grabadora", "maquina_tiempo", "maquina_88", "torre_reloj", "cara_arcilla", "jeringa",
          "ascensor", "memoria_partida", "terminal", "mesa_juntas", "parlante", "tele_gemela", "nota", "alarma", "puerta_salida", "dentro_tele",
-         "votos", "espejo", "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "tablero", "zapatos", "invitacion", "discurso",
+         "votos", "espejo", "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "mogwai", "gremlin", "auto_viejo", "tablero", "zapatos", "invitacion", "discurso",
          "traje_rojo", "santa_cae", "traje_nieve", "trineo_vuela", "duendes", "letra_chica", "identidad", "calendario", "balanza", "afeitada", "mazo", "estrado", "saco_regalos", "boca_chimenea", "contrato",
          "bus_bomba", "velocimetro", "salto_auto", "disparo", "volante", "coche_latas", "tramo_falta", "salto_bus", "vueltas", "bajo_bus", "sin_gasolina", "camara_espia", "bomba_oculta",
-         "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula", "celular", "mechero", "cuchara", "bote", "cabeza_papel"} | {f"salida{n}" for n in range(9)}
+         "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula", "celular", "mechero", "cuchara", "bote", "cabeza_papel", "mogwai", "gremlin", "gremlin_blanco"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
 PJ_RE = re.compile(r"^(\w+(?:>\w+)?)(?::(\w*(?:\+\w+)?))?(?::(\w*(?:\+\w+)?))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?(?:#([\d.]+|\?)(?:_([\d.]+))?)?([<>])?$")
@@ -621,7 +621,7 @@ EXPLICAN = {"nave_alien", "logograma", "bomba_estelar", "ficha_avanza", "dado_ca
             "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "zapatos", "invitacion",
             "traje_rojo", "santa_cae", "traje_nieve", "letra_chica", "identidad", "calendario", "balanza", "afeitada", "mazo", "contrato", "transforma",
             "velocimetro", "salto_auto", "coche_latas", "tramo_falta", "salto_bus", "bajo_bus", "sin_gasolina", "camara_espia",
-            "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula", "carta", "celular", "mechero", "cuchara", "bote", "cabeza_papel"}
+            "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula", "carta", "celular", "mechero", "cuchara", "bote", "cabeza_papel", "mogwai", "gremlin", "gremlin_blanco"}
 
 
 # Movimiento (ref08): la escena cambia, alguien entra o cruza, la cámara corta, el fondo vive.
