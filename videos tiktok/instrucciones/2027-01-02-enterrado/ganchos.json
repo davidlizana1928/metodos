@@ -1,0 +1,141 @@
+{
+ "ganador": {
+  "gancho": "Tienes 90 minutos de aire: llamas o mueres enterrado vivo.",
+  "ingles": "You have 90 minutes of air: you call or you die buried alive.",
+  "forma": "cifra",
+  "puntaje": 61,
+  "puntaje_base": 51,
+  "banda": "WEAK",
+  "formula": "The Insider",
+  "puntaje_es": 39,
+  "propiedades": {
+   "SPECIFICITY": 56,
+   "ADDRESS": 100,
+   "STAKES": 62,
+   "CURIOSITY": 24,
+   "BREVITY": 100
+  }
+ },
+ "empate": [],
+ "ranking": [
+  {
+   "gancho": "Tienes 90 minutos de aire: llamas o mueres enterrado vivo.",
+   "ingles": "You have 90 minutes of air: you call or you die buried alive.",
+   "forma": "cifra",
+   "puntaje": 61,
+   "puntaje_base": 51,
+   "banda": "WEAK",
+   "formula": "The Insider",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 100,
+    "STAKES": 62,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Tienes 90 minutos de aire y 5 millones para salvarte.",
+   "ingles": "You have 90 minutes of air and 5 million to save yourself.",
+   "forma": "cifra",
+   "puntaje": 60,
+   "puntaje_base": 50,
+   "banda": "WEAK",
+   "formula": "Unclassified",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 96,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Tienes 90 minutos de aire y estás enterrado vivo.",
+   "ingles": "You have 90 minutes of air and you are buried alive.",
+   "forma": "cifra",
+   "puntaje": 57,
+   "puntaje_base": 47,
+   "banda": "WEAK",
+   "formula": "The Insider",
+   "puntaje_es": 39,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 96,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Tienes 90 minutos de aire: despiertas enterrado vivo.",
+   "ingles": "You have 90 minutes of air: you wake up buried alive.",
+   "forma": "cifra",
+   "puntaje": 57,
+   "puntaje_base": 47,
+   "banda": "WEAK",
+   "formula": "The Insider",
+   "puntaje_es": 37,
+   "propiedades": {
+    "SPECIFICITY": 56,
+    "ADDRESS": 96,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Enterrado vivo: 90 minutos y 5 millones de dólares.",
+   "ingles": "Buried alive: 90 minutes and 5 million dollars.",
+   "forma": "cifra",
+   "puntaje": 50,
+   "puntaje_base": 40,
+   "banda": "WEAK",
+   "formula": "The Insider",
+   "puntaje_es": 41,
+   "propiedades": {
+    "SPECIFICITY": 78,
+    "ADDRESS": 26,
+    "STAKES": 36,
+    "CURIOSITY": 24,
+    "BREVITY": 89
+   }
+  },
+  {
+   "gancho": "¿Llamarías a tu jefe si estuvieras enterrado vivo?",
+   "ingles": "Would you call your boss if you were buried alive?",
+   "forma": "pregunta",
+   "puntaje": 45,
+   "puntaje_base": 45,
+   "banda": "WEAK",
+   "formula": "The Question",
+   "puntaje_es": 36,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 100,
+    "STAKES": 22,
+    "CURIOSITY": 42,
+    "BREVITY": 100
+   }
+  },
+  {
+   "gancho": "Imagina que despiertas enterrado vivo con un celular.",
+   "ingles": "Imagine you wake up buried alive with a cell phone.",
+   "forma": "imagina",
+   "puntaje": 44,
+   "puntaje_base": 40,
+   "banda": "WEAK",
+   "formula": "The Insider",
+   "puntaje_es": 32,
+   "propiedades": {
+    "SPECIFICITY": 34,
+    "ADDRESS": 76,
+    "STAKES": 22,
+    "CURIOSITY": 24,
+    "BREVITY": 100
+   }
+  }
+ ]
+}

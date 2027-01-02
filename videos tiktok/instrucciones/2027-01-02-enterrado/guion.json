@@ -1,0 +1,603 @@
+{
+ "titulo": "Enterrado",
+ "anio": "2010",
+ "tipo": "pelicula",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#0a0705",
+  "b": "#e8dcc8",
+  "acento": "#ffb347"
+ },
+ "reparto": {
+  "paul": "hombre barba camisa=#5a6b7a pantalon=#2a2a2a botas=#3a2a1a pelo=#3a2a1a",
+  "captor": "hombre capucha ropa=#2a2a2a pantalon=#1a1a1a botas=#111"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "el despertar en el ataúd"
+  },
+  {
+   "desde": 6,
+   "nombre": "las llamadas y el rescate"
+  },
+  {
+   "desde": 10,
+   "nombre": "el video de súplica"
+  }
+ ],
+ "plazo": {
+  "desde": 2,
+  "texto": "90 MINUTOS",
+  "tipo": "reloj"
+ },
+ "firma": {
+  "paleta": "noche total, naranja de mechero, azul frío de la pantalla del celular, tablas de madera",
+  "lugares": [
+   "ataud",
+   "desierto"
+  ],
+  "personajes": [
+   "paul",
+   "captor"
+  ],
+  "objetos": [
+   "celular",
+   "mechero",
+   "tierra"
+  ],
+  "icono": {
+   "objeto": "celular",
+   "frases": [
+    4,
+    10,
+    17
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "despertar con el mechero"
+   },
+   {
+    "frase": 10,
+    "momento": "el video de súplica"
+   },
+   {
+    "frase": 17,
+    "momento": "la pantalla que parpadea"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     4,
+     5
+    ],
+    "momento": "el encendedor y el teléfono"
+   },
+   {
+    "frases": [
+     7,
+     8
+    ],
+    "momento": "el rescate y el no negociar"
+   }
+  ],
+  "tema": "qué haces cuando no tienes tiempo, nadie te ayuda y tu única salida es un teléfono con poca carga",
+  "spoilers": [
+   "el final y el giro del tercer acto",
+   "quién lo enterró y por qué",
+   "el desenlace de la carga"
+  ],
+  "tratamiento": {
+   "genero": [
+    "suspenso"
+   ],
+   "tono": "noche total, cámara cerrada en la duda, luz de mechero, temblor solo en el giro",
+   "gancho": "curiosidad",
+   "por_que": "la cifra de 90 minutos se entiende en una frase; el resto es encierro verificado"
+  },
+  "ambiente": {
+   "ataud": {
+    "luz": "mechero y pantalla del celular, sin otra luz",
+    "clima": "aire que se acaba, tierra húmeda",
+    "color": "negro y naranja"
+   },
+   "desierto": {
+    "luz": "sol de día claro, polvo en el aire",
+    "clima": "calor seco y polvo",
+    "color": "ocre y azul"
+   }
+  },
+  "caracterizacion": {
+   "paul": {
+    "ambiente": "ataud",
+    "rasgos_en_escena": "camisa gris, barba de dos días, sin saco; igual en todo el video"
+   },
+   "captor": {
+    "ambiente": "desierto",
+    "rasgos_en_escena": "capucha negra y ropa oscura; igual en todo el video"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: Paul Conroy, civil contratista en Irak en 2006, despierta enterrado vivo en un ataúd de madera con un encendedor y un celular.",
+    "Acto 2: llama a emergencias y a la empresa; un captor exige 5 millones de dólares y el gobierno no negocia; el captor exige un video de súplica.",
+    "Acto 3 (uso interno, nunca en la voz): la carga se acaba y el desenlace de la película."
+   ],
+   "hitos": [
+    {
+     "hito": "un camión con suministros cruza el desierto de Irak en 2006",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "despierta enterrado vivo en un ataúd de madera",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "tiene un encendedor y un celular con poca carga",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "llama a emergencias y a la empresa",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      6
+     ]
+    },
+    {
+     "hito": "un captor exige 5 millones de dólares",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "el gobierno no negocia con terroristas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      8
+     ]
+    },
+    {
+     "hito": "el captor exige un video de súplica y Paul lo sube",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      10
+     ]
+    },
+    {
+     "hito": "la carga del teléfono se acaba",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      17
+     ]
+    },
+    {
+     "hito": "el final y el giro del tercer acto",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "quién lo enterró y por qué",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "paul": "Paul Conroy (Ryan Reynolds): civil contratista que maneja un camión de suministros en Irak; 30 años, con familia; el único personaje en pantalla.",
+    "captor": "El captor (voz): exige 5 millones de dólares; no aparece en pantalla.",
+    "gobierno": "El Departamento de Estado (voz): no negocia con terroristas; no aparece en pantalla.",
+    "nota": "Ni actores ni director se nombran en la voz ni en pantalla; solo entran en esta ficha."
+   },
+   "palabras_spoiler": [
+    "Reynolds",
+    "Cortés",
+    "Conroy",
+    "Jabir",
+    "Brenner",
+    "Davenport",
+    "Linda",
+    "Pamela",
+    "Ryan"
+   ],
+   "fuentes": [
+    "Wikipedia, «Buried (film)», leída el 02-01-2027: 23 de octubre de 2006, Irak; ataúd de madera con encendedor, celular, linterna, cuchillo, pluma, lápiz y barras luminosas; captor que exige 5 millones de dólares.",
+    "New York Times, reseña de Stephen Holden (23-09-2010), leída el 02-01-2027: captor que exige 5 millones de dólares; llamadas a la policía federal y al Departamento de Estado; video de súplica.",
+    "Variety, reseña (25-01-2010), leída el 02-01-2027: convoy atacado; captor que exige el depósito de 5 millones; el gobierno no negocia con terroristas; Paul sube un video.",
+    "KQED, reseña de Jeannette Catsoulis (23-09-2010), leída el 02-01-2027: ataúd, celular, encendedor y barras luminosas.",
+    "RTVE (11-07-2025), leída el 02-01-2027: 90 minutos de oxígeno y encendedor con celular poco cargado."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Tienes 90 minutos de aire: pides ayuda o mueres enterrado vivo.",
+   "clave": "EL AIRE",
+   "escena": "ataud noche | paul:parado:miedo@0.0 | celular@0.7+ | general>primer_plano",
+   "ve": {
+    "minutos": "celular",
+    "enterrado": "paul"
+   },
+   "momento": true,
+   "inserto": "dato 90 MINUTOS"
+  },
+  {
+   "texto": "Despiertas en un ataúd de madera, a seis pies bajo tierra.",
+   "clave": "EL ATAÚD",
+   "escena": "ataud noche | paul:caminar:miedo@-0.6~0.2 | tierra@0.5 | lateral",
+   "ve": {
+    "despiertas": "paul",
+    "tierra": "tierra",
+    "ataúd": "paul"
+   }
+  },
+  {
+   "texto": "Hace minutos, tu camión cruzaba el desierto de Irak, con suministros.",
+   "clave": "EL CONVOY",
+   "escena": "desierto dia | captor:caminar:neutral@1.0~0.6, paul:parado:neutral@-0.6 | tierra@0.5+ | general",
+   "ve": {
+    "desierto": "tierra",
+    "camión": "captor"
+   }
+  },
+  {
+   "texto": "En el ataúd solo tienes un encendedor y un celular con poca carga.",
+   "clave": "LA LUZ",
+   "escena": "ataud noche | paul:parado:miedo@-0.4 | celular@0.7+ | acercar",
+   "ve": {
+    "celular": "celular",
+    "encendedor": "paul",
+    "carga": "celular"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "De pronto, el teléfono tiene señal, y empiezas a hablar con alguien.",
+   "clave": "LA LLAMADA",
+   "escena": "ataud noche | paul:telefono:decidido@-0.2 | celular@0.7 | acercar",
+   "ve": {
+    "teléfono": "celular",
+    "señal": "celular",
+    "hablar": "paul"
+   }
+  },
+  {
+   "texto": "Entonces marcas a emergencias y a la empresa que te contrató.",
+   "clave": "NADIE",
+   "escena": "ataud noche | paul:hablar:enojo@-0.2 | celular@0.7 | general>primer_plano",
+   "ve": {
+    "emergencias": "celular",
+    "empresa": "paul"
+   },
+   "momento": true,
+   "inserto": "telefono EMERGENCIAS"
+  },
+  {
+   "texto": "Un captor te exige 5 millones de dólares para dejarte vivir.",
+   "clave": "EL RESCATE",
+   "escena": "ataud noche | paul:pensar:miedo@-0.9 | celular@0.9 | medio",
+   "ve": {
+    "captor": "celular",
+    "millones": "paul"
+   },
+   "inserto": "dato 5 DÓLARES"
+  },
+  {
+   "texto": "Te responden que no negocian con terroristas.",
+   "clave": "NO NEGOCIAN",
+   "escena": "ataud noche | paul:hablar:enojo@-0.4 | celular@0.7 | medio",
+   "ve": {
+    "responden": "celular",
+    "terroristas": "paul"
+   }
+  },
+  {
+   "texto": "Mientras tanto, quedan 90 minutos de aire: cada llamada gasta carga.",
+   "clave": "EL ÚLTIMO AIRE",
+   "escena": "ataud noche | paul:telefono:miedo@-0.3 | celular@0.7 | lateral",
+   "ve": {
+    "aire": "paul",
+    "carga": "celular"
+   }
+  },
+  {
+   "texto": "Lo peor: el captor exige un video, y tú lo grabas con el teléfono.",
+   "clave": "EL VIDEO",
+   "escena": "ataud noche | paul:telefono:miedo@-0.3 | celular@0.7+ | general>primer_plano",
+   "ve": {
+    "captor": "paul",
+    "video": "celular",
+    "teléfono": "celular"
+   },
+   "momento": true,
+   "inserto": "mensaje VIDEO"
+  },
+  {
+   "texto": "Tu voz pide ayuda con la luz de un mechero en la cara.",
+   "clave": "EL MECHERO",
+   "escena": "ataud noche | paul:caminar:miedo@-0.3~0.1 | mechero@0.7 | primer_plano",
+   "ve": {
+    "voz": "paul",
+    "mechero": "mechero",
+    "luz": "mechero"
+   }
+  },
+  {
+   "texto": "Entonces sube el video, y el captor te escucha.",
+   "clave": "LA SÚPLICA",
+   "escena": "ataud noche | paul:caminar:enojo@-0.2~0.2 | celular@0.7+ | general",
+   "ve": {
+    "video": "celular",
+    "captor": "paul"
+   }
+  },
+  {
+   "texto": "Pero nadie te responde, y el silencio pesa más que la tierra.",
+   "clave": "EL SILENCIO",
+   "escena": "ataud noche | paul:pensar:miedo@-0.3 | tierra@0.5 | medio",
+   "ve": {
+    "silencio": "paul",
+    "tierra": "tierra"
+   }
+  },
+  {
+   "texto": "Entonces el aire baja, y la luz del mechero también.",
+   "clave": "EL AIRE BAJA",
+   "escena": "ataud noche | paul:caminar:miedo@-0.6~0.3 | mechero@0.6 | lateral",
+   "ve": {
+    "aire": "paul",
+    "luz": "mechero"
+   }
+  },
+  {
+   "texto": "Tus manos golpean la tapa, y la madera responde con un eco.",
+   "clave": "EL ECO",
+   "escena": "ataud noche | paul:caminar:miedo@-0.3~0.3 | tierra@0.5+ | acercar",
+   "ve": {
+    "manos": "paul",
+    "madera": "tierra"
+   }
+  },
+  {
+   "texto": "Nadie sabe que el teléfono tiene poca carga, ni siquiera tú.",
+   "clave": "SIN SABER",
+   "escena": "ataud noche | paul:telefono:miedo@0.0 | celular@0.6 | primer_plano",
+   "ve": {
+    "teléfono": "celular",
+    "carga": "celular"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando crees que el teléfono aguanta, la luz se apaga…",
+   "clave": "EL GIRO",
+   "escena": "ataud noche | paul:telefono:sorpresa@-0.2 | celular@0.7+ | general>primer_plano temblor",
+   "ve": {
+    "teléfono": "celular",
+    "luz": "celular"
+   }
+  },
+  {
+   "texto": "Se trata de Enterrado.",
+   "clave": null,
+   "escena": "ataud noche | paul:parado:neutral@-1.1, captor:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿llamarías antes de morir enterrado?",
+   "clave": "EL DILEMA",
+   "escena": "ataud noche | paul:parado:miedo@0.0 | celular@0.7+ | lateral",
+   "ve": {
+    "llamarías": "celular",
+    "enterrado": "paul"
+   }
+  },
+  {
+   "texto": "Envíasela a quien odie estar encerrado.",
+   "clave": null,
+   "escena": "ataud noche | paul:parado:neutral@0.0 | | general",
+   "ve": {
+    "Envíasela": "paul",
+    "encerrado": "paul"
+   },
+   "compartir": true
+  }
+ ],
+ "explica": [
+  {
+   "frase": 4,
+   "idea": "el celular con poca carga",
+   "elemento": "celular",
+   "etapas": [
+    "la pantalla se enciende",
+    "la carga baja"
+   ]
+  },
+  {
+   "frase": 10,
+   "idea": "el video de súplica",
+   "elemento": "celular",
+   "etapas": [
+    "la pantalla graba",
+    "el video se envía"
+   ]
+  },
+  {
+   "frase": 14,
+   "idea": "la luz del mechero",
+   "elemento": "mechero",
+   "etapas": [
+    "la llama arde",
+    "la llama baja"
+   ]
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "Tienes 90 minutos de aire: pides ayuda o",
+   "obra": "Tienes 90 minutos de aire: pides ayuda o mueres enterrado vivo.",
+   "elemento": "celular"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "Despiertas en un ataúd de madera, a seis",
+   "obra": "Despiertas en un ataúd de madera, a seis pies bajo tierra.",
+   "elemento": "paul"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "Hace minutos, tu camión cruzaba el desie",
+   "obra": "Hace minutos, tu camión cruzaba el desierto de Irak, con suministros.",
+   "elemento": "tierra"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "En el ataúd solo tienes un encendedor y ",
+   "obra": "En el ataúd solo tienes un encendedor y un celular con poca carga.",
+   "elemento": "celular"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "De pronto, el teléfono tiene señal, y em",
+   "obra": "De pronto, el teléfono tiene señal, y empiezas a hablar con alguien.",
+   "elemento": "celular"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "Entonces marcas a emergencias y a la emp",
+   "obra": "Entonces marcas a emergencias y a la empresa que te contrató.",
+   "elemento": "celular"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "Un captor te exige 5 millones de dólares",
+   "obra": "Un captor te exige 5 millones de dólares para dejarte vivir.",
+   "elemento": "celular"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "Te responden que no negocian con terrori",
+   "obra": "Te responden que no negocian con terroristas.",
+   "elemento": "celular"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "Mientras tanto, quedan 90 minutos de air",
+   "obra": "Mientras tanto, quedan 90 minutos de aire: cada llamada gasta carga.",
+   "elemento": "paul"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "Lo peor: el captor exige un video, y tú ",
+   "obra": "Lo peor: el captor exige un video, y tú lo grabas con el teléfono.",
+   "elemento": "paul"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "Tu voz pide ayuda con la luz de un meche",
+   "obra": "Tu voz pide ayuda con la luz de un mechero en la cara.",
+   "elemento": "paul"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "Entonces sube el video, y el captor te e",
+   "obra": "Entonces sube el video, y el captor te escucha.",
+   "elemento": "celular"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "Pero nadie te responde, y el silencio pe",
+   "obra": "Pero nadie te responde, y el silencio pesa más que la tierra.",
+   "elemento": "paul"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "Entonces el aire baja, y la luz del mech",
+   "obra": "Entonces el aire baja, y la luz del mechero también.",
+   "elemento": "paul"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "Tus manos golpean la tapa, y la madera r",
+   "obra": "Tus manos golpean la tapa, y la madera responde con un eco.",
+   "elemento": "paul"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "Nadie sabe que el teléfono tiene poca ca",
+   "obra": "Nadie sabe que el teléfono tiene poca carga, ni siquiera tú.",
+   "elemento": "celular"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "Y justo cuando crees que el teléfono agu",
+   "obra": "Y justo cuando crees que el teléfono aguanta, la luz se apaga…",
+   "elemento": "celular"
+  },
+  {
+   "frases": [
+    19
+   ],
+   "que": "Si fueras tú, ¿llamarías antes de morir ",
+   "obra": "Si fueras tú, ¿llamarías antes de morir enterrado?",
+   "elemento": "celular"
+  }
+ ]
+}

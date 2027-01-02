@@ -188,7 +188,7 @@ def e(s):
 CAMS = ["acercar", "medio", "orbitar", "lateral", "primer_plano", "contrapicado", "general", "picado"]
 LUGARES = {"calle", "sala", "comedor", "dormitorio", "comisaria", "interrogatorio", "sotano", "bosque", "selva", "carretera",
            "ciudad", "hospital", "nave", "espacio", "playa", "aula", "bar", "aeropuerto", "avion", "templo", "base", "desierto",
-           "muralla", "pista", "boveda", "villa", "cueva", "cueva_agua", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano",
+           "muralla", "pista", "boveda", "villa", "cueva", "cueva_agua", "ataud", "monumento", "ferry", "prado", "aldea", "metro", "anden", "lago", "distrito", "cosecha", "capitolio", "arena", "canon", "cabina", "cafe", "banco", "bano",
            "pasillo", "oficina", "sala_juntas", "sala_castigo",
            "barrio_pastel", "bano_pastel", "cuarto_pastel", "casa_modelo", "boda", "cabina_camion",
            "casa_nevada", "cielo_navidad", "taller_polo", "jugueteria", "juzgado", "bano_casa",
@@ -204,7 +204,7 @@ PROPS = {"nave_alien", "logograma", "bomba_estelar", "sol_moribundo", "proyector
          "votos", "espejo", "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "tablero", "zapatos", "invitacion", "discurso",
          "traje_rojo", "santa_cae", "traje_nieve", "trineo_vuela", "duendes", "letra_chica", "identidad", "calendario", "balanza", "afeitada", "mazo", "estrado", "saco_regalos", "boca_chimenea", "contrato",
          "bus_bomba", "velocimetro", "salto_auto", "disparo", "volante", "coche_latas", "tramo_falta", "salto_bus", "vueltas", "bajo_bus", "sin_gasolina", "camara_espia", "bomba_oculta",
-         "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula"} | {f"salida{n}" for n in range(9)}
+         "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula", "celular", "mechero"} | {f"salida{n}" for n in range(9)}
 TIPOS = {"hombre", "mujer", "nino", "nina", "anciano", "anciana", "oveja", "oso"}
 ANIMALES = {"oveja", "oso"}
 PJ_RE = re.compile(r"^(\w+(?:>\w+)?)(?::(\w*(?:\+\w+)?))?(?::(\w*(?:\+\w+)?))?(?:@(-?[\d.]+)(?:~(-?[\d.]+))?)?(?:#([\d.]+|\?)(?:_([\d.]+))?)?([<>])?$")
@@ -621,7 +621,7 @@ EXPLICAN = {"nave_alien", "logograma", "bomba_estelar", "ficha_avanza", "dado_ca
             "holograma", "muneco", "cafe_derrama", "mostrador", "groseria", "voto_doble", "auto_viejo", "zapatos", "invitacion",
             "traje_rojo", "santa_cae", "traje_nieve", "letra_chica", "identidad", "calendario", "balanza", "afeitada", "mazo", "contrato", "transforma",
             "velocimetro", "salto_auto", "coche_latas", "tramo_falta", "salto_bus", "bajo_bus", "sin_gasolina", "camara_espia",
-            "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula", "carta"}
+            "anillo", "rebobina", "ruleta", "premio", "intentos", "pastillas", "gemela", "botellazo", "recuerda", "caja_secreta", "anillo_cae", "rebobina_corta", "capsula", "carta", "celular", "mechero"}
 
 
 # Movimiento (ref08): la escena cambia, alguien entra o cruza, la cámara corta, el fondo vive.
@@ -739,6 +739,7 @@ LUGAR_REGLAS = [
     (r"\bparques?\b|\bplaza de juegos", ("prado", "calle"), (), "el parque (prado con pasto y árboles, o calle)"),
     (r"vag[oó]n|dentro del tren", ("bus_dentro",), (), "el vagón del tren (lugar bus_dentro, interior de vehículo)"),
     (r"cueva inundada|cueva.*agua|bajo el agua|cueva submarina", ("cueva_agua",), (), "la cueva inundada (lugar cueva_agua)"),
+    (r"ataúd|ataud|enterrad|bajo tierra|tumba", ("ataud",), (), "el ataúd (lugar ataud: tablas de madera, clavos y la luz del mechero)"),
     (r"\bcueva\b|monta[ñn]a|\bcima\b", ("cueva",), (), "la cueva de la montaña (lugar cueva)"),
     (r"monumento|obelisco|washington", ("monumento",), (), "el monumento (lugar monumento: el gran obelisco)"),
     (r"\bferry\b|transbordador", ("ferry",), (), "el ferry (lugar ferry)"),
