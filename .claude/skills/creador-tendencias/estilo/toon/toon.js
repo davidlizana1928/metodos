@@ -966,6 +966,14 @@ const LUG = {
     return { far, mid, main: agua + olas, fore: luz(420, 200, 460, "#ffe9b0", 0.22) + luz(1100, 260, 380, "#9fe6ff", 0.18) };
   },
   // ataúd de madera por dentro: tablas oscuras y clavos; el fuego del mechero y la luz del celular son lo único que se ve
+  celda(op, P, r) {
+    const barrotes = Array.from({ length: 6 }, (_, i) => Li(-600 + i * 240, -600, -600 + i * 240, PISO - 240, "#2b2b2b", 18)).join("");
+    return { far: R(-800, -600, 2700, 2700, "#9c6b3f"), mid: R(-800, -600, 2700, 2700, "#c08a52") + R(-800, 200, 2700, 30, "#7a4a2a") + R(-800, 700, 2700, 30, "#7a4a2a"), main: R(-800, PISO - 240, 2700, 300, "#7a4e2c", ol(6)) + R(-120, PISO - 700, 240, 60, "#3a3a3a", ol(4)) + R(-520, PISO - 620, 160, 30, "#5d5f63", ol(4)) + luz(540, -200, 620, "#ffe9a0", 0.28), fore: "" };
+  },
+  bahia(op, P, r) {
+    const olas = Array.from({ length: 9 }, (_, i) => Pa(`M${-800 + i * 300},${PISO - 240} q60,-40 120,0 t120,0 t120,0`, "none", 'stroke="#4fb3e0" stroke-width="10"')).join("");
+    return { far: R(-800, -600, 2700, 2700, "#0a2a4a") + Ci(820, -260, 120, "#e9edf2", ""), mid: R(-800, PISO - 700, 2700, 500, "#1a6a96") + olas + Pa(`M-800,${PISO - 200} L-320,${PISO - 520} L-120,${PISO - 380} L220,${PISO - 600} L800,${PISO - 200} Z`, "#1c1c22", ol(4)), main: R(-800, PISO - 240, 2700, 300, "#1b4f73", ol(6)) + luz(820, -260, 520, "#cfe3ff", 0.25), fore: luz(420, 200, 640, "#9fc3e0", 0.16) };
+  },
   ataud(op, P, r) {
     const tablas = Array.from({ length: 7 }, (_, i) => R(-800, -600 + i * 280, 2700, 60, "#8a5a34", ol(4))).join("");
     const clavos = Array.from({ length: 12 }, (_, i) => Ci(-700 + i * 220, -380 + (i % 2) * 900, 10, "#8a8f96")).join("");
@@ -1461,7 +1469,7 @@ const PROPS = {
     + R(-120, -600, 240, 380, "#3a3e46", `rx="10" ${ol(6)}`) + R(-90, -570, 180, 110, "#3a8ad8", ol(4)) + luz(0, -515, 120, "#6ab8ff", 0.6) + Array.from({ length: 9 }, (_, i) => R(-60 + (i % 3) * 44, -430 + Math.floor(i / 3) * 36, 32, 26, "#c8ccd2", ol(2))).join("") + R(-70, -300, 140, 14, "#111")
     + luz(150, -420, 220, "#b04aff", 0.85) + Pa("M120,-480 l40,30 l-20,10 l50,40 l-60,-20 l10,30 l-50,-50Z", "#e8c8ff", ol(3))) },
   // escombros de la invasión: bloques, vigas torcidas y piezas de metal alienígena con vetas moradas
-  restos: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, Array.from({ length: 7 }, (_, i) => R(-300 + i * 85, -150 - (i % 3) * 50, 120, 110, i % 2 ? "#8a8478" : "#6e6a62", `transform="rotate(${(i * 29) % 50 - 25} ${-240 + i * 85} -100)" ${ol(5)}`)).join("")
+  restos: { capa: "main", f: (x) => G(`translate(${x},${PISO})`, Array.from({ length: 7 }, (_, i) => R(-300 + i * 85, -150 - (i % 3) * 50, 120, 110, i % 2 ? "#8a8478" : "#7a4a2a", `transform="rotate(${(i * 29) % 50 - 25} ${-240 + i * 85} -100)" ${ol(5)}`)).join("")
     + Li(-280, -60, -40, -330, "#9a4a2a", 22) + Li(-40, -330, 120, -260, "#9a4a2a", 22) + Pa("M40,-120 L210,-260 L300,-190 L240,-40 L80,-20Z", "#34363e", ol(6)) + Pa("M90,-80 L200,-200 M150,-40 L260,-170", "none", `stroke="#c060ff" stroke-width="7"`) + luz(190, -140, 200, "#b04aff", 0.7)) },
   // núcleo de energía alienígena: cilindro con luz morada
   nucleo: { capa: "main", f: (x) => G(`translate(${x},${PISO - 90})`, luz(0, -60, 260, "#b04aff", 0.95, 'data-a="parp" data-b=""') + R(-46, -140, 92, 150, "#2a2a34", `rx="14" ${ol(6)}`) + R(-30, -124, 60, 118, "#d8a0ff", `rx="10" ${ol(3)}`) + R(-50, -150, 100, 24, "#4a4a58", `rx="8" ${ol(4)}`) + R(-50, 0, 100, 24, "#4a4a58", `rx="8" ${ol(4)}`)) },
@@ -1624,6 +1632,12 @@ const PROPS = {
   celular: { capa: "main", f: (x) => G(`translate(${x},${PISO - 300})`, R(-90, -170, 180, 340, "#1b1d22", ol(6)) + R(-74, -150, 148, 270, "#1c3d5a", ol(4)) + R(-30, -162, 60, 10, "#0a0a0a") + R(-60, -120, 120, 16, "#0a0a0a") + R(-62, -110, 112, 0, "none")), sobre: (x) => paso(0.2, 0.9, [0, 0, 0, 1, 1], [0, 0, 0, 0.08, 1], R(x - 58, PISO - 418, 116, 14, "#7fd4ff"), x - 58, PISO - 411) },
   // mechero de metal con la llama encendida: la llama baja hasta casi apagarse
   mechero: { capa: "main", f: (x) => G(`translate(${x},${PISO - 260})`, R(-40, -10, 80, 120, "#c8ccd4", ol(5)) + R(-40, -10, 80, 18, "#9aa0aa", ol(4))), sobre: (x) => paso(0.2, 0.9, [0, 0, 0, 1, 1], [0, 0, 0, 0.3, 1], Pa(`M${x - 26},${PISO - 270} Q${x - 18},${PISO - 380} ${x},${PISO - 330} Q${x + 18},${PISO - 400} ${x + 10},${PISO - 270}Z`, "#ffb347", 'stroke="#e0782c" stroke-width="4"'), x, PISO - 270) },
+  // cuchara de metal: entra en la pared y raspa; el hueco se agranda por etapas
+  cuchara: { capa: "main", f: (x) => G(`translate(${x},${PISO - 300}) rotate(-20)`, El(0, 0, 12, 30, "#c8ccd4", ol(3)) + R(-5, 26, 10, 120, "#aab0b8", ol(3))), sobre: (x) => paso(0.2, 0.8, [0, 0, 0, 1, 0], [0, 0, 0, 1, 1], Li(x + 190, PISO - 420, x + 270, PISO - 380, "#ffd27a", 8) + Li(x + 210, PISO - 350, x + 290, PISO - 310, "#ffd27a", 8), x, PISO - 300) },
+  // bote improvisado de impermeables cosidos: sube al agua por etapas
+  bote: { capa: "main", f: (x) => G(`translate(${x},${PISO - 110})`, R(-170, -30, 340, 70, "#1b1b1b", ol(5)) + R(-150, -14, 300, 10, "#4a4a4a", "") + Li(-200, 0, -170, -10, "#8a6a3a", 10) + Li(200, 0, 170, -10, "#8a6a3a", 10)), sobre: (x) => paso(0.2, 0.9, [0, 60, 0, 1, 0], [0, 0, 0, 1, 1], Li(x - 140, PISO - 90, x + 140, PISO - 90, "#4fb3e0", 8) + Li(x - 120, PISO - 70, x + 120, PISO - 70, "#4fb3e0", 6), x, PISO - 110) },
+  // cabeza de papel maché con pelo real: el pelo aparece al final
+  cabeza_papel: { capa: "main", f: (x) => G(`translate(${x},${PISO - 330})`, Ci(0, 0, 60, "#e8d9b8", ol(5)) + Pa("M-62,-6 Q0,-100 62,-6 Q40,-44 0,-54 Q-40,-44 -62,-6Z", "#3b2a1a", ol(3))), sobre: (x) => paso(0.2, 0.8, [0, 0, -20, 0.9, 0], [0, 0, 0, 1, 1], Pa(`M${x - 50},${PISO - 340} q-20,-40 -10,-80 M${x + 50},${PISO - 340} q20,-40 10,-80`, "none", 'stroke="#3b2a1a" stroke-width="6"'), x, PISO - 330) },
   // rover lunar de seis ruedas con antena parabólica, la máquina de la superficie
   rover_lunar: { capa: "main", f: (x) => El(x, PISO + 10, 260, 24, "#000", 'opacity=".35"') + R(x - 170, PISO - 120, 340, 50, "#c8ccd4", ol(6)) + R(x - 120, PISO - 175, 200, 56, "#9aa0aa", ol(5)) + Pa(`M${x + 60},${PISO - 175} L${x + 120},${PISO - 270}`, "none", 'stroke="#c8ccd4" stroke-width="8"') + El(x + 120, PISO - 280, 42, 24, "#e0e4ea", ol(4)) + El(x - 120, PISO - 52, 44, 44, "#3a3f48", ol(6)) + El(x, PISO - 52, 44, 44, "#3a3f48", ol(6)) + El(x + 120, PISO - 52, 44, 44, "#3a3f48", ol(6)) },
   // caja de cartón con cinta, donde están las fotos numeradas

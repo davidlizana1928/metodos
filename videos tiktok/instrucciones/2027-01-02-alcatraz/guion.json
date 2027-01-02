@@ -1,0 +1,648 @@
+{
+ "titulo": "Fuga de Alcatraz",
+ "anio": "1979",
+ "tipo": "pelicula",
+ "animo": "suspenso",
+ "paleta": {
+  "a": "#0d1a2b",
+  "b": "#d8d4c8",
+  "acento": "#ffb347"
+ },
+ "reparto": {
+  "preso": "hombre barba cinturon ropa=#8a8f96 pantalon=#4a4a4a pelo=#2d2d2d",
+  "colega": "hombre bigote lentes ropa=#6b5a3a pantalon=#3a3a3a pelo=#2a2a2a",
+  "guardia": "hombre gorra=#2b3a55 placa ropa=#2b3a55 pantalon=#1b2233 pelo=#222"
+ },
+ "momentos": [
+  {
+   "desde": 1,
+   "nombre": "la regla de Alcatraz y la celda"
+  },
+  {
+   "desde": 5,
+   "nombre": "las cucharas y el guardia"
+  },
+  {
+   "desde": 10,
+   "nombre": "lo peor: las camas revisadas"
+  },
+  {
+   "desde": 15,
+   "nombre": "el agua helada"
+  }
+ ],
+ "plazo": {
+  "ninguno": "la historia ocurre en una sola noche, sin un reloj visible en pantalla"
+ },
+ "firma": {
+  "paleta": "noche azul y gris frío, luz de bombilla amarilla en la celda, cucharas de metal que brillan",
+  "lugares": [
+   "celda",
+   "bahia"
+  ],
+  "personajes": [
+   "preso",
+   "colega",
+   "guardia"
+  ],
+  "objetos": [
+   "cuchara",
+   "bote",
+   "cabeza_papel"
+  ],
+  "icono": {
+   "objeto": "cuchara",
+   "frases": [
+    1,
+    5,
+    19
+   ]
+  },
+  "escenas": [
+   {
+    "frase": 1,
+    "momento": "la celda con la cuchara en la pared"
+   },
+   {
+    "frase": 12,
+    "momento": "el bote de impermeables"
+   },
+   {
+    "frase": 16,
+    "momento": "las cucharas abren el hueco"
+   }
+  ],
+  "claves": [
+   {
+    "frases": [
+     5,
+     6
+    ],
+    "momento": "las cucharas y el guardia"
+   },
+   {
+    "frases": [
+     11,
+     12
+    ],
+    "momento": "las cabezas y el bote"
+   }
+  ],
+  "tema": "la paciencia y la libertad de quien no tiene nada que perder",
+  "spoilers": [
+   "el desenlace: si llegaron a tierra o murieron",
+   "las conclusiones del FBI sobre el ahogamiento",
+   "el final de la película"
+  ],
+  "tratamiento": {
+   "genero": [
+    "suspenso"
+   ],
+   "tono": "noche cerrada, cámara cercana, luz fría en el agua, temblor solo en el peligro",
+   "gancho": "curiosidad",
+   "por_que": "la regla de la prisión se entiende en una frase; el resto es un plan verificado paso a paso"
+  },
+  "ambiente": {
+   "celda": {
+    "luz": "bombilla de techo amarilla y penumbra",
+    "clima": "húmedo, olor a concreto y aire de bahía",
+    "color": "gris concreto y óxido marrón"
+   },
+   "bahia": {
+    "luz": "noche cerrada con luna fría (y una mañana gris en la orilla)",
+    "clima": "niebla baja y viento helado",
+    "color": "azul oscuro y gris"
+   }
+  },
+  "caracterizacion": {
+   "preso": {
+    "ambiente": "celda",
+    "rasgos_en_escena": "camiseta gris de preso, pantalón gris, barba corta y cinturón de cuero; en la bahía, mojado y con impermeable; igual en todo el video"
+   },
+   "colega": {
+    "ambiente": "celda",
+    "rasgos_en_escena": "camisa marrón, bigote, lentes, pelo oscuro; igual en todo el video"
+   },
+   "guardia": {
+    "ambiente": "celda",
+    "rasgos_en_escena": "uniforme azul marino, placa en el pecho y gorra; igual en todo el video"
+   }
+  },
+  "ficha": {
+   "actos": [
+    "Acto 1: Alcatraz, la prisión de una isla en la bahía de San Francisco, donde la regla es que nadie escapa; tres presos con un plan.",
+    "Acto 2: cavan el ducto con cucharas, fabrican cabezas de papel y un bote de impermeables, y planean la noche del 11 de junio de 1962.",
+    "Acto 3 (uso interno, nunca en la voz): el bote en el agua y el desenlace, sin resolver en la historia real."
+   ],
+   "hitos": [
+    {
+     "hito": "nadie escapa de Alcatraz, la regla de la prisión",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      1
+     ]
+    },
+    {
+     "hito": "celda de concreto en la prisión más vigilada",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      2
+     ]
+    },
+    {
+     "hito": "tres presos con un plan de cucharas",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      3
+     ]
+    },
+    {
+     "hito": "el líder es un ladrón de bancos",
+     "acto": 1,
+     "tipo": "seguro",
+     "frases": [
+      4
+     ]
+    },
+    {
+     "hito": "raspan el concreto junto al ducto con cucharas",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      5
+     ]
+    },
+    {
+     "hito": "rejillas de papel hechas con revistas de la biblioteca",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      7
+     ]
+    },
+    {
+     "hito": "cabezas de papel y jabón con pelo real",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      11
+     ]
+    },
+    {
+     "hito": "un bote de más de 50 impermeables sellado con vapor",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      12,
+      13
+     ]
+    },
+    {
+     "hito": "el 11 de junio de 1962 bajan hasta el agua",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      14
+     ]
+    },
+    {
+     "hito": "el agua helada y la corriente",
+     "acto": 2,
+     "tipo": "seguro",
+     "frases": [
+      15
+     ]
+    },
+    {
+     "hito": "la mañana revela la trampa de las cabezas",
+     "acto": 2,
+     "tipo": "insinuado",
+     "frases": [
+      17
+     ]
+    },
+    {
+     "hito": "el desenlace: si llegaron a tierra o murieron",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    },
+    {
+     "hito": "las conclusiones del FBI sobre el ahogamiento",
+     "acto": 3,
+     "tipo": "spoiler",
+     "frases": []
+    }
+   ],
+   "personajes": {
+    "preso": "Líder del plan, ladrón de bancos en la historia real (en la voz: «el líder»); barba, cinturón, camiseta gris de preso, paciente y callado.",
+    "colega": "Uno de los hermanos Anglin en la historia real (en la voz: «tres presos» y «tu compañero»); bigote, lentes, camisa marrón, cava con el líder.",
+    "guardia": "Oficial de la prisión que hace las revisiones nocturnas y descubre la trampa a la mañana siguiente.",
+    "nota": "Ningún actor ni director se nombra en la voz ni en pantalla; solo aparecen en esta ficha."
+   },
+   "palabras_spoiler": [
+    "Morris",
+    "Anglin",
+    "Eastwood",
+    "Siegel",
+    "McGoohan",
+    "Tuggle"
+   ],
+   "fuentes": [
+    "BBC Culture (07-06-2024), leída el 02-01-2027: cucharas de metal del comedor, taladro con motor de aspiradora, cabezas de papel maché y jabón con pelo de la barbería, rejillas de revistas de la biblioteca, bote de 6 x 14 pies con más de 50 impermeables sellado con el vapor de las tuberías.",
+    "Britannica, «Alcatraz escape of June 1962», leída el 02-01-2027: 11 de junio de 1962, cabezas de papel maché con pelo real, bote de más de 50 impermeables; el FBI cerró el caso en 1979 concluyendo que probablemente se ahogaron.",
+    "History.com, «Escape From Alcatraz: June 11, 1962», leída el 02-01-2027: cucharas afiladas, cabezas de papel, jabón y pelo; corrientes frías y rápidas; desaparecidos y presumidos ahogados. Nota: dice «tres meses» de excavación; BBC dice «varios meses»; en el guion se usa «cucharas» sin cifra de meses.",
+    "FBI, «A Byte Out of History» (07-06-2007), leída el 02-01-2027: cabezas de utilería con pelo real que engañaron a los guardias; bote de impermeables cosido y vulcanizado con las tuberías de vapor.",
+    "Bureau of Prisons, «Alcatraz» (historia), leída el 02-01-2027: cabezas de utilería con pelo real, tuberías de servicio y bajada por un tubo de desagüe hacia el agua.",
+    "Turner Classic Movies, ficha de la película, leída el 02-01-2027: 1979, 1 h 52 min, dirigida por Don Siegel; sinopsis: tres presos con nada que perder y un plan.",
+    "Roger Ebert (22-06-1979) y Wikipedia en español, leídas el 02-01-2027: estreno en Estados Unidos el 22-06-1979; títulos: Fuga de Alcatraz (España), La fuga de Alcatraz y Alcatraz: Fuga imposible (Hispanoamérica)."
+   ]
+  }
+ },
+ "frases": [
+  {
+   "texto": "Hasta 1962, nadie escapa de Alcatraz, o eso se decía.",
+   "clave": "LA REGLA",
+   "escena": "celda noche | preso:caminar:decidido@-0.3~0.3 | cuchara@0.3+ | primer_plano",
+   "ve": {
+    "nadie": "preso",
+    "escapa": "preso",
+    "1962": "cuchara"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Estás en una celda de concreto, y nadie te ayuda.",
+   "clave": null,
+   "escena": "celda noche | preso:caminar:miedo@-0.3~0.2 | | medio",
+   "ve": {
+    "celda": "celda",
+    "concreto": "celda",
+    "ayuda": "preso"
+   }
+  },
+  {
+   "texto": "De pronto, tres presos tienen un plan con cucharas: salir sin que los guardias lo noten.",
+   "clave": null,
+   "escena": "celda noche | preso:hablar:decidido@-0.4, colega:caminar:neutral@0.9~0.6 | | medio",
+   "ve": {
+    "presos": "colega",
+    "plan": "preso",
+    "salir": "preso"
+   },
+   "promesa": true
+  },
+  {
+   "texto": "Ese líder es un ladrón profesional, paciente como una piedra.",
+   "clave": null,
+   "escena": "celda noche | preso:sentado:neutral@-0.3, colega:caminar:feliz@0.9~0.5 | | medio",
+   "ve": {
+    "líder": "preso",
+    "ladrón": "preso",
+    "paciente": "preso"
+   }
+  },
+  {
+   "texto": "Entonces tú y tu compañero raspan el concreto junto al ducto de ventilación con metal afilado.",
+   "clave": "LAS CUCHARAS",
+   "escena": "celda noche | preso:agachado:decidido@-0.3 | cuchara@0.3+ | medio",
+   "ve": {
+    "raspan": "preso",
+    "ventilación": "cuchara",
+    "metal": "cuchara"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Un guardia pasa cada noche, y tú debes dejar el hueco como una pared intacta.",
+   "clave": "EL GUARDIA",
+   "escena": "celda noche | guardia:caminar:neutral@1.2~0.9 | | general",
+   "ve": {
+    "guardia": "guardia",
+    "pared": "celda",
+    "noche": "celda"
+   }
+  },
+  {
+   "texto": "La solución: tú tapas el hueco con rejillas de papel hechas con revistas de la biblioteca.",
+   "clave": "LAS REJILLAS",
+   "escena": "celda noche | preso:caminar:decidido@-0.2~0.1 | libros_caen@0.7 | medio",
+   "ve": {
+    "revistas": "libros_caen",
+    "rejillas": "preso",
+    "papel": "libros_caen"
+   },
+   "inserto": "documento REJILLAS"
+  },
+  {
+   "texto": "Detrás de la pared corre un pasillo oculto, pero el ruido del raspado puede delatarlos.",
+   "clave": "EL PASILLO",
+   "escena": "pasillo noche | preso:caminar:miedo@-0.3~0.2 | | lateral",
+   "ve": {
+    "pasillo": "pasillo",
+    "ruido": "pasillo",
+    "delatarlos": "pasillo"
+   }
+  },
+  {
+   "texto": "Desde el pasillo, tú subes por las tuberías hasta el techo del bloque.",
+   "clave": "EL TECHO",
+   "escena": "pasillo noche | preso:correr:miedo@-0.3~0.4 | | general>primer_plano",
+   "ve": {
+    "subes": "preso",
+    "tuberías": "preso",
+    "techo": "preso"
+   },
+   "inserto": "mapa PASILLO>TECHO"
+  },
+  {
+   "texto": "Lo peor: el guardia revisa las camas de la celda, y ellos no están ahí.",
+   "clave": "LO PEOR",
+   "escena": "celda noche | guardia:caminar:neutral@0.9~0.6 | cama@0.4 | general>primer_plano",
+   "ve": {
+    "guardia": "guardia",
+    "camas": "cama",
+    "celda": "celda"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Por eso tú fabricas cabezas de papel y jabón, con pelo real de la barbería.",
+   "clave": "LAS CABEZAS",
+   "escena": "celda noche | preso:agachado:decidido@-0.3 | cabeza_papel@0.6+ | primer_plano",
+   "ve": {
+    "cabezas": "cabeza_papel",
+    "pelo": "cabeza_papel",
+    "jabón": "cabeza_papel"
+   }
+  },
+  {
+   "texto": "Para salir, tú necesitas flotar: un bote hecho con más de 50 impermeables.",
+   "clave": "EL BOTE",
+   "escena": "bahia noche | preso:caminar:decidido@-0.5~-0.1 | bote@0.5+ | general",
+   "ve": {
+    "flotar": "preso",
+    "bote": "bote",
+    "impermeables": "bote"
+   },
+   "inserto": "dato 50 IMPERMEABLES"
+  },
+  {
+   "texto": "Ese bote se sella con vapor, pero tú debes asegurar cada costura.",
+   "clave": "EL SELLADO",
+   "escena": "bahia noche | preso:agachado:decidido@-0.2 | bote@0.5 | primer_plano",
+   "ve": {
+    "bote": "bote",
+    "vapor": "bote",
+    "costura": "bote"
+   }
+  },
+  {
+   "texto": "Con el bote listo, el 11 de junio de 1962 bajan hasta el agua.",
+   "clave": "LA NOCHE",
+   "escena": "bahia noche | preso:caminar:decidido@-0.5~-0.1, colega:caminar:miedo@1.4~1.1 | bote@0.5 | general>primer_plano",
+   "ve": {
+    "bote": "bote",
+    "agua": "bahia",
+    "bajan": "preso"
+   }
+  },
+  {
+   "texto": "Lo peor: tú sientes el agua helada, y la corriente arrastra más fuerte que tus brazos.",
+   "clave": "EL AGUA",
+   "escena": "bahia noche | preso:flotar:miedo@-0.3 | bote@0.6 | general temblor",
+   "ve": {
+    "agua": "bahia",
+    "helada": "bahia",
+    "corriente": "bahia"
+   },
+   "momento": true
+  },
+  {
+   "texto": "Las cucharas hicieron el hueco que nadie creía posible, y el bote llega al agua.",
+   "clave": "CUCHARAS",
+   "escena": "bahia noche | preso:flotar:decidido@-0.3~0.2 | bote@0.6 | general>primer_plano temblor",
+   "ve": {
+    "bote": "bote",
+    "agua": "bahia",
+    "hueco": "preso"
+   },
+   "estribillo": true
+  },
+  {
+   "texto": "Y justo cuando tú crees que lo lograron, la mañana revela la trampa…",
+   "clave": "EL GIRO",
+   "escena": "bahia dia | guardia:parado:sorpresa@0.8 | bote@0.2 | general>primer_plano temblor",
+   "ve": {
+    "trampa": "bote",
+    "mañana": "bahia",
+    "revela": "guardia"
+   }
+  },
+  {
+   "texto": "Se trata de Fuga de Alcatraz.",
+   "clave": null,
+   "escena": "celda noche | preso:parado:neutral@-1.1, guardia:parado:neutral@1.1 | | general",
+   "ve": {},
+   "titulo": true
+  },
+  {
+   "texto": "Si fueras tú, ¿escaparías de Alcatraz?",
+   "clave": "EL DILEMA",
+   "escena": "celda noche | preso:parado:miedo@0.0 | cuchara@0.6+ | lateral",
+   "ve": {
+    "escaparías": "preso",
+    "Alcatraz": "celda"
+   }
+  },
+  {
+   "texto": "Envíasela a quien sueña con escapar.",
+   "clave": null,
+   "escena": "celda noche | preso:caminar:neutral@0.0~-0.3 | | general",
+   "ve": {
+    "Envíasela": "preso",
+    "escapar": "preso",
+    "sueña": "preso"
+   },
+   "compartir": true
+  }
+ ],
+ "explica": [
+  {
+   "frase": 5,
+   "idea": "las cucharas raspan el concreto",
+   "elemento": "cuchara",
+   "etapas": [
+    "la cuchara raspa la pared",
+    "el hueco se agranda"
+   ]
+  },
+  {
+   "frase": 11,
+   "idea": "la cabeza de papel engaña al guardia",
+   "elemento": "cabeza_papel",
+   "etapas": [
+    "la cabeza se arma con papel y jabón",
+    "el pelo aparece en la cabeza"
+   ]
+  },
+  {
+   "frase": 12,
+   "idea": "el bote de impermeables",
+   "elemento": "bote",
+   "etapas": [
+    "el bote aparece",
+    "el agua lo sostiene"
+   ]
+  }
+ ],
+ "pide": [
+  {
+   "frases": [
+    1
+   ],
+   "que": "Hasta 1962, nadie escapa de Alcatraz, o ",
+   "obra": "Hasta 1962, nadie escapa de Alcatraz, o eso se decía.",
+   "elemento": "preso"
+  },
+  {
+   "frases": [
+    2
+   ],
+   "que": "Estás en una celda de concreto, y nadie ",
+   "obra": "Estás en una celda de concreto, y nadie te ayuda.",
+   "elemento": "celda"
+  },
+  {
+   "frases": [
+    3
+   ],
+   "que": "De pronto, tres presos tienen un plan co",
+   "obra": "De pronto, tres presos tienen un plan con cucharas: salir sin que los guardias lo noten.",
+   "elemento": "colega"
+  },
+  {
+   "frases": [
+    4
+   ],
+   "que": "Ese líder es un ladrón profesional, paci",
+   "obra": "Ese líder es un ladrón profesional, paciente como una piedra.",
+   "elemento": "preso"
+  },
+  {
+   "frases": [
+    5
+   ],
+   "que": "Entonces tú y tu compañero raspan el con",
+   "obra": "Entonces tú y tu compañero raspan el concreto junto al ducto de ventilación con metal afilado.",
+   "elemento": "preso"
+  },
+  {
+   "frases": [
+    6
+   ],
+   "que": "Un guardia pasa cada noche, y tú debes d",
+   "obra": "Un guardia pasa cada noche, y tú debes dejar el hueco como una pared intacta.",
+   "elemento": "guardia"
+  },
+  {
+   "frases": [
+    7
+   ],
+   "que": "La solución: tú tapas el hueco con rejil",
+   "obra": "La solución: tú tapas el hueco con rejillas de papel hechas con revistas de la biblioteca.",
+   "elemento": "libros_caen"
+  },
+  {
+   "frases": [
+    8
+   ],
+   "que": "Detrás de la pared corre un pasillo ocul",
+   "obra": "Detrás de la pared corre un pasillo oculto, pero el ruido del raspado puede delatarlos.",
+   "elemento": "pasillo"
+  },
+  {
+   "frases": [
+    9
+   ],
+   "que": "Desde el pasillo, tú subes por las tuber",
+   "obra": "Desde el pasillo, tú subes por las tuberías hasta el techo del bloque.",
+   "elemento": "preso"
+  },
+  {
+   "frases": [
+    10
+   ],
+   "que": "Lo peor: el guardia revisa las camas de ",
+   "obra": "Lo peor: el guardia revisa las camas de la celda, y ellos no están ahí.",
+   "elemento": "guardia"
+  },
+  {
+   "frases": [
+    11
+   ],
+   "que": "Por eso tú fabricas cabezas de papel y j",
+   "obra": "Por eso tú fabricas cabezas de papel y jabón, con pelo real de la barbería.",
+   "elemento": "cabeza_papel"
+  },
+  {
+   "frases": [
+    12
+   ],
+   "que": "Para salir, tú necesitas flotar: un bote",
+   "obra": "Para salir, tú necesitas flotar: un bote hecho con más de 50 impermeables.",
+   "elemento": "preso"
+  },
+  {
+   "frases": [
+    13
+   ],
+   "que": "Ese bote se sella con vapor, pero tú deb",
+   "obra": "Ese bote se sella con vapor, pero tú debes asegurar cada costura.",
+   "elemento": "bote"
+  },
+  {
+   "frases": [
+    14
+   ],
+   "que": "Con el bote listo, el 11 de junio de 196",
+   "obra": "Con el bote listo, el 11 de junio de 1962 bajan hasta el agua.",
+   "elemento": "bote"
+  },
+  {
+   "frases": [
+    15
+   ],
+   "que": "Lo peor: tú sientes el agua helada, y la",
+   "obra": "Lo peor: tú sientes el agua helada, y la corriente arrastra más fuerte que tus brazos.",
+   "elemento": "bahia"
+  },
+  {
+   "frases": [
+    16
+   ],
+   "que": "Las cucharas hicieron el hueco que nadie",
+   "obra": "Las cucharas hicieron el hueco que nadie creía posible, y el bote llega al agua.",
+   "elemento": "bote"
+  },
+  {
+   "frases": [
+    17
+   ],
+   "que": "Y justo cuando tú crees que lo lograron,",
+   "obra": "Y justo cuando tú crees que lo lograron, la mañana revela la trampa…",
+   "elemento": "bote"
+  },
+  {
+   "frases": [
+    19
+   ],
+   "que": "Si fueras tú, ¿escaparías de Alcatraz?",
+   "obra": "Si fueras tú, ¿escaparías de Alcatraz?",
+   "elemento": "preso"
+  }
+ ]
+}
